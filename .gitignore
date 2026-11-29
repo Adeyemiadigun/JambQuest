@@ -1,0 +1,52 @@
+# JamQuest .gitignore
+
+## .NET
+[Bb]in/
+[Oo]bj/
+out/
+*.user
+*.userosscache
+*.sln.docstates
+*.nupkg
+*.nuget.props
+*.nuget.targets
+**/.DS_Store
+
+## Visual Studio
+.vs/
+*.suo
+*.ntvs*analysis.dat
+*.nodejstoolsproject
+
+## Rider / JetBrains
+.idea/
+*.sln.iml
+
+## VS Code
+.vscode/*.json
+.vscode/*!
+!vscode/settings.json
+!vscode/tasks.json
+!vscode/launch.json
+!vscode/extensions.json
+*.code-workspace
+
+## Local secrets & config
+appsettings.Development.json
+appsettings.*.local.json
+usersecrets/
+.secrets
+.env
+
+## Test results
+TestResults/
+*.trx
+coverage/
+
+## Temporary files
+*.tmp
+*.temp
+*.log
+
+## Docker
+.docker/

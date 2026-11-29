@@ -1,0 +1,131 @@
+# JamQuest
+
+Gamified JAMB UTME preparation platform — topic-tagged CBT practice for Nigerian science students.
+
+## Architecture
+
+Clean Architecture (ASP.NET Core Web API):
+
+- `src/JamQuest.Domain` — entities and business rules
+- `src/JamQuest.Application` — CQRS commands/queries, handlers, validators
+- `src/JamQuest.Infrastructure` — EF Core + PostgreSQL, repositories, auth, AI embeddings
+- `src/JamQuest.API` — REST endpoints, middleware, Swagger
+- `src/JamQuest.Tests` — xUnit tests
+
+## Tech Stack
+
+- .NET 11, C#
+- ASP.NET Core Web API
+- Entity Framework Core + Npgsql (PostgreSQL)
+- MediatR (CQRS), FluentValidation
+- Serilog, JWT access tokens + rotating refresh tokens
+- Swagger/OpenAPI
+- xUnit, Moq, Testcontainers
+- Docker Compose for local PostgreSQL
+
+## Database
+
+Production: **Supabase Postgres**  
+Local development: Docker Postgres (`docker-compose.yml`)
+
+Set the connection string in `src/JamQuest.API/appsettings.Development.json` or via environment variables. Never commit real secrets.
+
+## Getting Started
+
+### Prerequisites
+
+- .NET 11 SDK
+- Docker & Docker Compose (for local Postgres and Testcontainers tests)
+
+### 1. Configure the API
+
+```bash
+cp src/JamQuest.API/appsettings.Development.json.example src/JamQuest.API/appsettings.Development.json
+```
+
+Edit the connection string and `Jwt:Key`. The JWT key must be at least 32 bytes.
+
+### 2. Start local Postgres
+
+```bash
+docker compose up -d postgres
+```
+
+### 3. Apply migrations
+
+```bash
+dotnet ef database update --project src/JamQuest.Infrastructure --startup-project src/JamQuest.API
+```
+
+### 4. Run the API
+
+```bash
+dotnet run --project src/JamQuest.API
+```
+
+Swagger UI: `http://localhost:5173/swagger`  
+Health check: `http://localhost:5173/health`
+
+To build and run the API in Docker as well:
+
+```bash
+docker compose up --build
+```
+
+The API container is published at `http://localhost:5173` and waits for Postgres to become healthy.
+
+## Question Bank Import
+
+The first owned bank is `src/JamQuest.API/SeedData/jamb_physics_part_1_chapters_1_to_6.json` (292 questions, chapters 1–6).
+
+Import requires an authenticated user with `Role = "Admin"`. For the first admin, register normally, then set that user's `Role` to `Admin` in Postgres.
+
+```bash
+curl -X POST http://localhost:5173/api/v1/admin/question-bank/upload \
+  -H "Authorization: Bearer <admin-access-token>" \
+  -F "file=@src/JamQuest.API/SeedData/jamb_physics_part_1_chapters_1_to_6.json"
+```
+
+Answer keys and explanations are never returned with question delivery. They are only returned after an attempt is submitted.
+
+## Analytics
+
+SQL topic trends work without any AI key:
+
+```bash
+curl -X POST http://localhost:5173/api/v1/admin/analytics/compute-trends/1 \
+  -H "Authorization: Bearer <admin-access-token>"
+```
+
+Semantic embeddings require `Nvidia:ApiKey` (or `NVIDIA_API_KEY`) on the server. The phone client never calls NVIDIA directly.
+
+Compute and read stored recurring-question models:
+
+```bash
+curl -X POST "http://localhost:5173/api/v1/admin/analytics/compute-question-models/1?similarityThreshold=0.82" \
+  -H "Authorization: Bearer <admin-access-token>"
+
+curl http://localhost:5173/api/v1/analytics/subjects/1/question-models \
+  -H "Authorization: Bearer <access-token>"
+```
+
+The compute endpoint calls NVIDIA in batches on the server, clusters similar questions across exam years, stores the resulting models, and the read endpoint serves precomputed results to clients.
+
+## Running Tests
+
+Build and run the current suite:
+
+```bash
+dotnet build src/JamQuest.slnx
+dotnet test src/JamQuest.slnx
+```
+
+Current suite covers domain rules, answer-key leakage, attempt persistence/scoring, refresh-token rotation, semantic clustering, JSON binding, the seeded Physics bank, and API smoke tests. The Postgres Testcontainers test runs when Docker is available and skips otherwise.
+
+## Progress Tracker
+
+See `docs/IMPLEMENTATION_PLAN.md` for phased milestones and key-milestone status.
+
+## License
+
+Private — Adeyemi Mubarak

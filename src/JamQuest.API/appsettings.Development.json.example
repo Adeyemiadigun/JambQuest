@@ -1,0 +1,26 @@
+{
+  "Serilog": {
+    "MinimumLevel": {
+      "Default": "Information",
+      "Override": {
+        "Microsoft.AspNetCore": "Warning",
+        "Microsoft.EntityFrameworkCore.Database.Command": "Information"
+      }
+    }
+  },
+  "ConnectionStrings": {
+    "Default": "Host=localhost;Port=5432;Database=jamquest;Username=jamquest;Password=jamquest"
+  },
+  "Jwt": {
+    "Key": "replace-with-a-32-byte-or-longer-development-key",
+    "Issuer": "jamquest",
+    "Audience": "jamquest-app",
+    "AccessTokenExpiryMinutes": 15,
+    "RefreshTokenExpiryDays": 7
+  },
+  "Nvidia": {
+    "ApiKey": "",
+    "EmbeddingModel": "nvidia/nv-embedqa-e5-v5",
+    "BaseUrl": "https://integrate.api.nvidia.com/v1"
+  }
+}

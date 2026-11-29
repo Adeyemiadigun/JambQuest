@@ -1,0 +1,10 @@
+global using JamQuest.Application.DTOs;
+global using JamQuest.Application.Interfaces;
+global using JamQuest.Application.Behaviors;
+global using JamQuest.Domain.Entities;
+global using JamQuest.Domain.Exceptions;
+global using JamQuest.Domain.Services;
+global using FluentValidation;
+global using MediatR;
+global using Microsoft.Extensions.Configuration;
+global using Microsoft.Extensions.Logging;

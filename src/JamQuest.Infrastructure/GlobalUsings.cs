@@ -1,0 +1,10 @@
+global using JamQuest.Application.DTOs;
+global using JamQuest.Application.Interfaces;
+global using JamQuest.Domain.Entities;
+global using JamQuest.Domain.Services;
+global using JamQuest.Infrastructure.Data;
+global using JamQuest.Infrastructure.Data.Configurations;
+global using JamQuest.Infrastructure.Repositories;
+global using JamQuest.Infrastructure.Services;
+global using Microsoft.EntityFrameworkCore;
+global using Microsoft.Extensions.Configuration;

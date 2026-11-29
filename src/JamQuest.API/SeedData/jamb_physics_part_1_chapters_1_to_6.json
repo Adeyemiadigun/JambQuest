@@ -1,0 +1,4284 @@
+{
+  "book": "Jamb Series Remix - Past Questions and Answers on Physics",
+  "author": "Sam O. Adedara",
+  "part": 1,
+  "part_title": "Mechanics & Motion",
+  "chapters_included": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "total_chapters": 6,
+  "total_questions": 292,
+  "chapters": [
+    {
+      "chapter": 1,
+      "title": "MEASUREMENT, DIMENSION, SCALAR AND VECTOR QUANTITIES",
+      "total_questions": 45,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "1978:Q9",
+          "question": "The internationally agreed system of units (SI) for physical measurement are",
+          "has_diagram": false,
+          "options": {
+            "A": "lb, ft, sec",
+            "B": "g, m, sec",
+            "C": "kg, m, sec",
+            "D": "cm, g, sec",
+            "E": "kg, cm, sec"
+          },
+          "correct_answer": "C",
+          "explanation": "The 3 most basic units and the quantities they measure are: kilogram (kg) — Mass (m), Metre (m) — Length (s), Second (s/sec) — Time (t). Basic units are also called fundamental units and they are not based on other units."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "1978:Q10",
+          "question": "To determine the weight of an object you could",
+          "has_diagram": false,
+          "options": {
+            "A": "use a beam balance",
+            "B": "use a spring balance",
+            "C": "find the force necessary to give it a certain acceleration",
+            "D": "use none of these methods",
+            "E": "use any of these methods"
+          },
+          "correct_answer": "B",
+          "explanation": "While a spring balance operates on the basis of Hooke's law, a beam balance which measures mass operates on the Principle of moment."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "1980:Q11",
+          "question": "Which of the following physical quantities is NOT a vector?",
+          "has_diagram": false,
+          "options": {
+            "A": "Velocity",
+            "B": "Work",
+            "C": "Force",
+            "D": "Electric field intensity",
+            "E": "Magnetic induction"
+          },
+          "correct_answer": "B",
+          "explanation": "Work is a scalar quantity because it is defined in terms of magnitude (size) only."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "1981:Q15",
+          "question": "An example of a scalar quantity is",
+          "has_diagram": false,
+          "options": {
+            "A": "Velocity",
+            "B": "weight",
+            "C": "electric charge",
+            "D": "acceleration due to gravity",
+            "E": "momentum"
+          },
+          "correct_answer": "C",
+          "explanation": "See Q3. Electric charge is a scalar quantity."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "1982:Q3",
+          "question": "One of the following readings represents the measurement of the length of a metal rod using vernier callipers. Taking the reading accuracy into consideration, the most likely one is",
+          "has_diagram": false,
+          "options": {
+            "A": "5.16cm",
+            "B": "5.165cm",
+            "C": "5.0cm",
+            "D": "5.160cm",
+            "E": "5cm"
+          },
+          "correct_answer": "A",
+          "explanation": "Vernier calipers have a reading accuracy of 0.1mm or 0.01cm (2 decimal places on the cm scale)."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "1983:Q2",
+          "question": "Which of the following is NOT a vector quantity",
+          "has_diagram": false,
+          "options": {
+            "A": "Force",
+            "B": "Altitude",
+            "C": "Weight",
+            "D": "Displacement",
+            "E": "Acceleration"
+          },
+          "correct_answer": "B",
+          "explanation": "Altitude is simply a vertical distance (a scalar quantity)."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "1983:Q29",
+          "question": "Of the following derived units, the one that is not a unit of power is",
+          "has_diagram": false,
+          "options": {
+            "A": "Joule/second",
+            "B": "Ampere volt",
+            "C": "Amphere²volt",
+            "D": "Ohm²/volt",
+            "E": "Volts²/ohm"
+          },
+          "correct_answer": "B",
+          "explanation": "(A): Power = Energy/Time -> Joule/Sec. (B): Power = IV -> Ampere Volt. (C): P = I²R -> Ampere²ohm (not Ampere²volt). (E): P = V²/R -> volt²/ohm. Hence (C) and (D) are not units of power. (Book key lists 7B)."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "1984:Q3",
+          "question": "For which of the under listed quantities is the derived unit ML²T⁻² correct? I. Moment of a force II. Work III. Acceleration",
+          "has_diagram": false,
+          "options": {
+            "A": "I only",
+            "B": "II only",
+            "C": "III only",
+            "D": "I and II",
+            "E": "II and III"
+          },
+          "correct_answer": "D",
+          "explanation": "Force = MLT⁻²; Moment = Force x distance = ML²T⁻²; Work = Force x distance = ML²T⁻²."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "1985:Q1",
+          "question": "Which of the following is NOT a fundamental S.I. unit?",
+          "has_diagram": false,
+          "options": {
+            "A": "Metre",
+            "B": "Ampere",
+            "C": "Kelvin",
+            "D": "Second",
+            "E": "Radian"
+          },
+          "correct_answer": "E",
+          "explanation": "Radian is a dimensionless derived unit defined as Length of Arc / Radius of circle = L/L = 1."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "1985:Q3",
+          "question": "Which of the following statements are true about the spring balance and the chemical balance? I. Both are used to measure the mass of an object. II. Either of them may be used to measure the weight of an object. III. The spring balance works on the principle of Hooke's law while the chemical balance works on the principle of moments. IV. A change in gravity changes the readings of a spring balance but not that of a chemical balance.",
+          "has_diagram": false,
+          "options": {
+            "A": "I and IV",
+            "B": "II and III",
+            "C": "III and IV",
+            "D": "I, II, and III",
+            "E": "I and III"
+          },
+          "correct_answer": "C",
+          "explanation": "See Q2 and chapter 5. Spring balance works on Hooke's law and depends on gravity; chemical balance works on principle of moments and is independent of gravity."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "1986:Q1",
+          "question": "Which of the following represents the correct precision if the length of a piece of wire is measured with a metre rule?",
+          "has_diagram": false,
+          "options": {
+            "A": "35mm",
+            "B": "35.0mm",
+            "C": "35.00mm",
+            "D": "35.01mm"
+          },
+          "correct_answer": "A",
+          "explanation": "See Q5; (B) is only correct as 35.0cm not as 35.0mm, because a metre rule measures length to the nearest mm."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "1986:Q4",
+          "question": "Which of the following is a derived unit?",
+          "has_diagram": false,
+          "options": {
+            "A": "Kilogramme",
+            "B": "Metre",
+            "C": "Kelvin",
+            "D": "Newton"
+          },
+          "correct_answer": "D",
+          "explanation": "Force (in Newton) = Mass x acceleration -> kg x ms⁻² = kgms⁻²; 1kgms⁻² = 1 Newton."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "1987:Q1",
+          "question": "Which of the following units is equivalent to kgms⁻¹?",
+          "has_diagram": false,
+          "options": {
+            "A": "Ns⁻¹",
+            "B": "Nms",
+            "C": "Ns",
+            "D": "Js⁻¹"
+          },
+          "correct_answer": "C",
+          "explanation": "F = ma -> Newton(N) = kgms⁻². Therefore, N.s = kgms⁻² x s = kgms⁻¹."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "1988:Q2",
+          "question": "Which of the following are the correct SI units of the quantities indicated? I. N (Force) II. Nm⁻¹ (Torque) III. Watt (power) IV. kgms⁻² (Momentum).",
+          "has_diagram": false,
+          "options": {
+            "A": "I and II only",
+            "B": "I, II and III only",
+            "C": "I, II and IV only",
+            "D": "I and III only"
+          },
+          "correct_answer": "D",
+          "explanation": "Torque = Force x distance -> Nm (not Nm⁻¹). Force (N) and Power (Watt) are correct."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "1988:Q5",
+          "question": "Which of the following quantities are scalars? I. Electrical potential II. Torque III. Momentum IV. Kinetic energy",
+          "has_diagram": false,
+          "options": {
+            "A": "II and III only",
+            "B": "I and II only",
+            "C": "III and IV only",
+            "D": "I and IV only"
+          },
+          "correct_answer": "D",
+          "explanation": "See Q3. Electrical potential and Kinetic energy are scalars."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "1989:Q1",
+          "question": "Which of the following is a set of vectors?",
+          "has_diagram": false,
+          "options": {
+            "A": "Force, mass and moment",
+            "B": "Acceleration, velocity and moment",
+            "C": "Mass, weight and density",
+            "D": "Mass, volume and density"
+          },
+          "correct_answer": "B",
+          "explanation": "See Q3. Acceleration, velocity and moment are vectors."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "1990:Q1",
+          "question": "What is the reading of the vernier scale above?",
+          "has_diagram": true,
+          "diagram_description": "Vernier scale reading main scale at 1.80cm and vernier scale at 0.08cm.",
+          "options": {
+            "A": "1.88cm",
+            "B": "1.80cm",
+            "C": "1.28cm",
+            "D": "1.97mm"
+          },
+          "correct_answer": "A",
+          "explanation": "Main scale: M = 1.80cm; Vernier Scale: V = 0.08cm. Total (M + V) = 1.88cm."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "1990:Q2",
+          "question": "Which of the following is a fundamental unit?",
+          "has_diagram": false,
+          "options": {
+            "A": "Newton",
+            "B": "Watt",
+            "C": "Joule",
+            "D": "Second"
+          },
+          "correct_answer": "D",
+          "explanation": "See Q1. Second is a fundamental unit."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "1992:Q1",
+          "question": "What is the least possible error in using rule graduated in centimeters?",
+          "has_diagram": false,
+          "options": {
+            "A": "0.1cm",
+            "B": "0.5cm",
+            "C": "1.0cm",
+            "D": "2.0cm"
+          },
+          "correct_answer": "A",
+          "explanation": "See Q5. Reading accuracy of a metre rule is 0.1cm (1mm)."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "1993:Q1",
+          "question": "Which of the following quantities has the same unit as the watt?",
+          "has_diagram": false,
+          "options": {
+            "A": "Force x time",
+            "B": "Force x distance",
+            "C": "Force x acceleration",
+            "D": "Force x velocity"
+          },
+          "correct_answer": "D",
+          "explanation": "Power (Watt) = Work / Time = (Force x Distance) / Time = Force x velocity."
+        },
+        {
+          "question_number": 21,
+          "exam_reference": "1993:Q2",
+          "question": "The external and internal diameters of a tube are measured as (32 ± 2)mm and (21 ± 1) mm respectively. Determine the percentage error in the thickness of the tube.",
+          "has_diagram": false,
+          "options": {
+            "A": "27%",
+            "B": "14%",
+            "C": "9%",
+            "D": "3%"
+          },
+          "correct_answer": "C",
+          "explanation": "Actual Thickness = 32 - 21 = 11mm. Error in thickness = 2 - 1 = 1mm. % Error = (1 / 11) x 100% = 9%."
+        },
+        {
+          "question_number": 22,
+          "exam_reference": "1994:Q1",
+          "question": "What is the reading of the vernier calipers shown above?",
+          "has_diagram": true,
+          "diagram_description": "Vernier caliper showing main scale at 1.30cm and 9th vernier mark coinciding.",
+          "options": {
+            "A": "1.79cm",
+            "B": "1.73cm",
+            "C": "1.39cm",
+            "D": "1.34cm"
+          },
+          "correct_answer": "C",
+          "explanation": "M = 1.30cm; V = 0.09cm; T (M + V) = 1.39cm."
+        },
+        {
+          "question_number": 23,
+          "exam_reference": "1995:Q1",
+          "question": "Which of the following is the dimension of pressure?",
+          "has_diagram": false,
+          "options": {
+            "A": "ML⁻¹T⁻²",
+            "B": "MLT⁻²",
+            "C": "ML²T⁻³",
+            "D": "ML⁻³"
+          },
+          "correct_answer": "A",
+          "explanation": "Pressure = Force / Area = MLT⁻² / L² = ML⁻¹T⁻²."
+        },
+        {
+          "question_number": 24,
+          "exam_reference": "1997:Q1",
+          "question": "At what respective values of x, y and z would the unit of force, the Newton, be dimensionally equivalent to MˣLʸTᶻ?",
+          "has_diagram": false,
+          "options": {
+            "A": "-1, 1, 2",
+            "B": "1, 2, -2",
+            "C": "1, -1, 2",
+            "D": "-1, 1, -2"
+          },
+          "correct_answer": "B",
+          "explanation": "Force -> MLT⁻². Comparing LHS and RHS: x = 1, y = 1 and z = -2 (Book lists key 24B)."
+        },
+        {
+          "question_number": 25,
+          "exam_reference": "1998:Q1",
+          "question": "The physical quantity that has the same dimensions as impulse is",
+          "has_diagram": false,
+          "options": {
+            "A": "Energy",
+            "B": "Momentum",
+            "C": "Surface tension",
+            "D": "Pressure"
+          },
+          "correct_answer": "B",
+          "explanation": "Impulse = Force x time = Ft = mv - mu -> Momentum."
+        },
+        {
+          "question_number": 26,
+          "exam_reference": "1999:Q9",
+          "question": "The inner diameter of a small test tube can be measured accurately using a",
+          "has_diagram": false,
+          "options": {
+            "A": "Micrometer screw gauge",
+            "B": "Pair of dividers",
+            "C": "Metre rule",
+            "D": "Pair of vernier calipers"
+          },
+          "correct_answer": "D",
+          "explanation": "Vernier calipers measure the internal/external diameter of a tube or rod."
+        },
+        {
+          "question_number": 27,
+          "exam_reference": "2001:Q9",
+          "question": "Which of the following consists entirely of vector quantities?",
+          "has_diagram": false,
+          "options": {
+            "A": "Velocity, magnetic flux and reaction",
+            "B": "Tension, magnetic flux and mass",
+            "C": "Displacement, impulse and power",
+            "D": "Work, pressure and moment"
+          },
+          "correct_answer": "A",
+          "explanation": "See Q3 and note that reaction is a force."
+        },
+        {
+          "question_number": 28,
+          "exam_reference": "2003:Q4",
+          "question": "The length of a piece of glass block was measured by means of a vernier calliper as shown above. The length of a glass block is",
+          "has_diagram": true,
+          "diagram_description": "Vernier caliper showing main scale at 1.60cm and 4th vernier division aligned.",
+          "options": {
+            "A": "1.63cm",
+            "B": "1.64cm",
+            "C": "1.65cm",
+            "D": "1.66cm"
+          },
+          "correct_answer": "B",
+          "explanation": "M = 1.60cm; V = 0.04cm; T = 1.64cm."
+        },
+        {
+          "question_number": 29,
+          "exam_reference": "2005:Q33",
+          "question": "The pair of physical quantities consisting of vectors only are",
+          "has_diagram": false,
+          "options": {
+            "A": "acceleration and speed",
+            "B": "displacement and torque",
+            "C": "velocity and distance",
+            "D": "momentum and power"
+          },
+          "correct_answer": "B",
+          "explanation": "See Q3. Displacement and torque are both vectors."
+        },
+        {
+          "question_number": 30,
+          "exam_reference": "2006:Q20",
+          "question": "The correct unit of energy density is",
+          "has_diagram": false,
+          "options": {
+            "A": "kgm⁻³s⁻²",
+            "B": "kgm⁻¹s⁻²",
+            "C": "kgm³s⁻²",
+            "D": "kgm²s⁻²"
+          },
+          "correct_answer": "B",
+          "explanation": "Energy Density = Energy / Volume = (kgm²s⁻²) / m³ = kgm⁻¹s⁻²."
+        },
+        {
+          "question_number": 31,
+          "exam_reference": "2008:Q1",
+          "question": "The dimensions of electromotive force are",
+          "has_diagram": false,
+          "options": {
+            "A": "ML²T⁻³I⁻¹",
+            "B": "ML²T⁻³I⁻²",
+            "C": "M²L²T²I⁻¹",
+            "D": "M²L²T⁻¹I⁻¹"
+          },
+          "correct_answer": "A",
+          "explanation": "V = W / Q = (F x S) / (I t) -> (kgms⁻² x m) / (A x s) = kgm²s⁻³A⁻¹ -> ML²T⁻³I⁻¹."
+        },
+        {
+          "question_number": 32,
+          "exam_reference": "2008:Q2",
+          "question": "I. Force (N) II. Torque (Nm⁻¹) III. Current (A) IV. Power (W). Which of the above are the correct S.I. units of the quantities indicated?",
+          "has_diagram": false,
+          "options": {
+            "A": "I and II only",
+            "B": "I and III only",
+            "C": "I, II and III only",
+            "D": "I, III and IV only"
+          },
+          "correct_answer": "D",
+          "explanation": "Torque -> Nm not Nm⁻¹. Force (N), Current (A), and Power (W) are correct."
+        },
+        {
+          "question_number": 33,
+          "exam_reference": "2008:Q4",
+          "question": "Which of the following is NOT a vector quantity?",
+          "has_diagram": false,
+          "options": {
+            "A": "Altitude",
+            "B": "Acceleration",
+            "C": "Displacement",
+            "D": "Weight"
+          },
+          "correct_answer": "A",
+          "explanation": "See Q6. Altitude is a scalar quantity."
+        },
+        {
+          "question_number": 34,
+          "exam_reference": "2009:Q1",
+          "question": "The values of x, y and z respectively in the expression MˣLʸTᶻ for the universal gravitational constant G are",
+          "has_diagram": false,
+          "options": {
+            "A": "2, -3, -2",
+            "B": "-1, 3, -2",
+            "C": "-1, 2, -3",
+            "D": "-2, -1, 3"
+          },
+          "correct_answer": "B",
+          "explanation": "G = Fr² / Mm -> (kgms⁻² . m²) / (kg . kg) = kg⁻¹m³s⁻² = M⁻¹L³T⁻² -> x = -1, y = 3, z = -2."
+        },
+        {
+          "question_number": 35,
+          "exam_reference": "2009:Q2",
+          "question": "I. Diameter of a small ball bearing. II. Thickness of a piece of paper. III. Diameter of a measuring cylinder. IV. Length of a piece of wire. Which of the above can be measured using a micrometer screw gauge?",
+          "has_diagram": false,
+          "options": {
+            "A": "I, II and IV only",
+            "B": "I and II only",
+            "C": "II and III only",
+            "D": "III and IV only"
+          },
+          "correct_answer": "B",
+          "explanation": "See Q26. Micrometer screw gauge measures very small thicknesses/diameters (ball bearing, piece of paper)."
+        },
+        {
+          "question_number": 36,
+          "exam_reference": "2012:Q2",
+          "question": "In order to remove the error of parallax when taking measurements with a metre rule, the eye should be focused",
+          "has_diagram": false,
+          "options": {
+            "A": "slantingly towards the left on the markings",
+            "B": "slantingly towards the right on the markings",
+            "C": "vertically downwards on the markings",
+            "D": "vertically upwards on the markings"
+          },
+          "correct_answer": "C",
+          "explanation": "Slanting view from either side of the vertical predisposes to error due to parallax."
+        },
+        {
+          "question_number": 37,
+          "exam_reference": "2013:Q4",
+          "question": "The pair of physical quantities that are scalar only are",
+          "has_diagram": false,
+          "options": {
+            "A": "volume and area",
+            "B": "moment and momentum",
+            "C": "length and displacement",
+            "D": "impulse and time"
+          },
+          "correct_answer": "A",
+          "explanation": "See Q3. Volume and area are scalars."
+        },
+        {
+          "question_number": 38,
+          "exam_reference": "2014:Q2",
+          "question": "What is the least possible error encountered when taking measurement with a meter rule?",
+          "has_diagram": false,
+          "options": {
+            "A": "1.0mm",
+            "B": "0.5mm",
+            "C": "0.2mm",
+            "D": "0.1m"
+          },
+          "correct_answer": "D",
+          "explanation": "See Q5 (Book key lists 38D; least count of metre rule is 1mm or 0.1cm)."
+        },
+        {
+          "question_number": 39,
+          "exam_reference": "2014:Q3",
+          "question": "A quantity which requires magnitude and direction to be specified",
+          "has_diagram": false,
+          "options": {
+            "A": "distance",
+            "B": "displacement",
+            "C": "mass",
+            "D": "temperature"
+          },
+          "correct_answer": "B",
+          "explanation": "See Q3. Displacement is a vector quantity."
+        },
+        {
+          "question_number": 40,
+          "exam_reference": "2014:Q4",
+          "question": "I. Electrical potential II. Torque III. Kinetic energy IV. Momentum. Which of the quantities listed above are vectors?",
+          "has_diagram": false,
+          "options": {
+            "A": "I and II",
+            "B": "I and III",
+            "C": "II and III",
+            "D": "II and IV"
+          },
+          "correct_answer": "D",
+          "explanation": "See Q3. Torque and Momentum are vectors."
+        },
+        {
+          "question_number": 41,
+          "exam_reference": "2015:Q33",
+          "question": "From the diagram above, the measuring accuracy of the micrometer screw gauge is",
+          "has_diagram": true,
+          "diagram_description": "Micrometer screw gauge showing 4.0mm on sleeve and 16 on thimble.",
+          "options": {
+            "A": "4.70mm",
+            "B": "4.78mm",
+            "C": "4.66mm",
+            "D": "4.16mm"
+          },
+          "correct_answer": "D",
+          "explanation": "4mm + 0.16mm = 4.16mm."
+        },
+        {
+          "question_number": 42,
+          "exam_reference": "2016:Q13",
+          "question": "An instrument whose accuracy is 0.05cm is the",
+          "has_diagram": false,
+          "options": {
+            "A": "metre rule",
+            "B": "vernier callipers",
+            "C": "micrometer screw gauge",
+            "D": "lever balance"
+          },
+          "correct_answer": "C",
+          "explanation": "See Q5 (Book key lists 42C)."
+        },
+        {
+          "question_number": 43,
+          "exam_reference": "2016:Q23",
+          "question": "The dimension of work and energy are",
+          "has_diagram": false,
+          "options": {
+            "A": "ML²T⁻³",
+            "B": "MLT⁻¹",
+            "C": "ML²T⁻²",
+            "D": "ML⁻³"
+          },
+          "correct_answer": "C",
+          "explanation": "See Q8. Work and energy have dimensions ML²T⁻²."
+        },
+        {
+          "question_number": 44,
+          "exam_reference": "2017:Q28",
+          "question": "The dimension of power are",
+          "has_diagram": false,
+          "options": {
+            "A": "ML²T⁻³",
+            "B": "ML⁴T⁻¹",
+            "C": "MLT⁻²",
+            "D": "MLT⁻³"
+          },
+          "correct_answer": "A",
+          "explanation": "Power = Energy / Time = ML²T⁻² / T = ML²T⁻³."
+        },
+        {
+          "question_number": 45,
+          "exam_reference": "2018:Q33",
+          "question": "Which of the following is the dimension of pressure?",
+          "has_diagram": false,
+          "options": {
+            "A": "ML⁻¹",
+            "B": "MLT⁻²",
+            "C": "ML²T³",
+            "D": "ML⁻³"
+          },
+          "correct_answer": "A",
+          "explanation": "See Q23. Pressure = ML⁻¹T⁻² (printed in booklet as ML⁻¹ in option A)."
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "title": "LINEAR MOTION. PROJECTILES",
+      "total_questions": 64,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "1978:Q3",
+          "question": "An air force jet flying with a speed of 335 ms⁻¹ went past an anti aircraft gun. How far is the aircraft 5s later when the gun was fired?",
+          "has_diagram": false,
+          "options": {
+            "A": "838m",
+            "B": "3350m",
+            "C": "670m",
+            "D": "1675m",
+            "E": "67m"
+          },
+          "correct_answer": "D",
+          "explanation": "At constant speed: s = vt where s = distance; v = speed = 335ms⁻¹; t = time = 5s. s = 335 x 5 = 1675m."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "1978:Q4",
+          "question": "A palm fruit dropped to the ground from the top of a tree 45m tall. How long does it take to reach the ground? (g=10ms⁻²)",
+          "has_diagram": false,
+          "options": {
+            "A": "9s",
+            "B": "4.5s",
+            "C": "6s",
+            "D": "7.5s",
+            "E": "3s"
+          },
+          "correct_answer": "E",
+          "explanation": "u = 0; s = h = 45m; a = +g = 10ms⁻²; t = ? Using s = ut + 1/2 at² -> 45 = 0(t) + 1/2 x 10 t² -> 45 = 5t²; and t = 3s."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "1979:Q49",
+          "question": "The figure below shows the velocity-time graph of a car which starts from rest and is accelerated uniformly at the rate of 3m sec⁻² for 5 seconds. It attains a velocity which is maintained for 1 minute, another 3 seconds. Calculate the total distance covered",
+          "has_diagram": true,
+          "diagram_description": "Trapezoidal velocity-time graph starting from origin, accelerating to peak velocity v over 5s, maintaining constant velocity for 60s, and decelerating to rest over 3s.",
+          "options": {
+            "A": "900 metres",
+            "B": "1 920 metres",
+            "C": "1 020 metres",
+            "D": "960 metres",
+            "E": "860 metres"
+          },
+          "correct_answer": "D",
+          "explanation": "From the graph: v = 3 x 5 = 15ms⁻¹. Consider trapezium OABC: Area = 1/2 (sum of parallel sides) x height -> s = 1/2 (AB + OC) x AE = 1/2 (60 + 68) 15 = 960m."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "1980:Q12",
+          "question": "The motion of the moving skin of a talking drum can rightly be described as",
+          "has_diagram": false,
+          "options": {
+            "A": "translational",
+            "B": "random",
+            "C": "rotational",
+            "D": "oscillatory",
+            "E": "transitory"
+          },
+          "correct_answer": "D",
+          "explanation": "The skin vibrates when beaten. Oscillatory is a to-and-fro motion describing a vibration and is usually called simple harmonic motion."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "1980:Q23",
+          "question": "What is the acceleration of a particle whose motion is graphically displayed in the above figure?",
+          "has_diagram": true,
+          "diagram_description": "Velocity-time graph starting at (0, 2) and rising linearly to (10, 10).",
+          "options": {
+            "A": "0.67ms⁻²",
+            "B": "0.83ms⁻²",
+            "C": "0.87ms⁻²",
+            "D": "92ms⁻²",
+            "E": "2.0ms⁻²"
+          },
+          "correct_answer": "A",
+          "explanation": "Acceleration = slope of graph."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "1981:Q25",
+          "question": "The driver in a motor car, of which the total mass is 800kg and which is travelling at 20ms⁻¹, suddenly observes a stationary dog in his path 50m ahead. If the car brakes can exert a force of 2000N, what will most likely happen?",
+          "has_diagram": false,
+          "options": {
+            "A": "The car will be able to stop immediately the driver notices the dog",
+            "B": "The car will stop 30m after hitting the dog",
+            "C": "The car will stop 20m in front of the dog",
+            "D": "The driver will quickly reverse the car",
+            "E": "The car will stop 5m beyond the dog."
+          },
+          "correct_answer": "B",
+          "explanation": "F = ma -> a = -F/m = -2000/800 = -2.5ms⁻². Now u = 20ms⁻¹; v = 0; v² = u² + 2as -> 0 = 20² + 2(-2.5)s; s = 80m. The car travels 80m after brake is applied, i.e., extra 30m after running the dog over."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "1981:Q33",
+          "question": "A body falls freely under gravity (g = 9.8ms⁻²) from a height of 40m on to the top of platform 0.8m above the ground. Its velocity on reaching the platform is",
+          "has_diagram": false,
+          "options": {
+            "A": "784ms⁻¹",
+            "B": "80ms⁻¹",
+            "C": "78.4ms⁻¹",
+            "D": "39.2ms⁻¹",
+            "E": "27.7ms⁻¹"
+          },
+          "correct_answer": "E",
+          "explanation": "u = 0; s = h = 40 - 0.8 = 39.2m; a = +g = 9.8ms⁻². Using v² = u² + 2as -> v² = 0² + 2 x 9.8 x 39.2; v = 27.7ms⁻¹."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "1981:Q35",
+          "question": "Two particle X and Y starting from rest cover the same distance. The acceleration of X is twice that of Y. The ratio of the time taken by X to that taken by Y is",
+          "has_diagram": false,
+          "options": {
+            "A": "1/2",
+            "B": "2",
+            "C": "1/√2",
+            "D": "√2",
+            "E": "4"
+          },
+          "correct_answer": "C",
+          "explanation": "Since v is not involved, use s = ut + 1/2 at² -> s = 1/2 at² (u = 0). a_x = 2a_y and S_x = S_y -> 2t_x² = t_y² -> t_x / t_y = 1/√2."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "1982:Q12",
+          "question": "Two taxis leave Benin and Agbor some 80km apart at 1200hr (Fig. 1). From the distance time graph shown, [find] the distance of their meeting point P from Benin, and the time of their meeting are",
+          "has_diagram": true,
+          "diagram_description": "Distance-time graph showing one taxi starting from Agbor (80km) at t=0 towards 0km at t=3hr, and another starting from Benin (0km) at t=0.5hr towards 80km at t=2hr, intersecting at P.",
+          "options": {
+            "A": "27km, 1218hr",
+            "B": "29km, 1315hr",
+            "C": "40km, 1418hr",
+            "D": "53km, 1436hr",
+            "E": "60km, 1500hr"
+          },
+          "correct_answer": "B",
+          "explanation": "Do some tracing to the vertical and horizontal axes from meeting point P (~29km, 1.25hr after 1200hr = 1315hr)."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "1982:Q13",
+          "question": "A mango fruit drops from a branch 10m above the ground. Just before hitting the ground its velocity is (g = 10ms⁻²).",
+          "has_diagram": false,
+          "options": {
+            "A": "10√2 ms⁻¹",
+            "B": "10/√2 ms⁻¹",
+            "C": "100ms⁻¹",
+            "D": "5√2 ms⁻¹",
+            "E": "200ms⁻¹"
+          },
+          "correct_answer": "A",
+          "explanation": "s = 10m, u = 0, a = 10ms⁻², v = ? Using v² = u² + 2as -> v² = 0 + 2 x 10 x 10 -> v = √200 = 10√2 ms⁻¹."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "1982:Q35",
+          "question": "Which of the following statements is true of a body which is moving in a straight line with uniform acceleration? The velocity of the body",
+          "has_diagram": false,
+          "options": {
+            "A": "is also uniform",
+            "B": "must always be zero when the body stops accelerating",
+            "C": "will increase with time in the direction of the acceleration",
+            "D": "is equal to the quotient of distance travelled and time",
+            "E": "is the product of the distance travelled and time."
+          },
+          "correct_answer": "C",
+          "explanation": "Acceleration here means for every given interval of time, v > u and the increase is constant for equal time interval for uniform acceleration."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "1983:Q15",
+          "question": "A train has an initial velocity of 44m/s and an acceleration of -4m/s². Its velocity after 10 seconds is",
+          "has_diagram": false,
+          "options": {
+            "A": "2m/s",
+            "B": "4m/s",
+            "C": "8m/s",
+            "D": "12m/s",
+            "E": "16m/s"
+          },
+          "correct_answer": "B",
+          "explanation": "u = 44m/s; a = -4m/s²; t = 10s; v = ? v = u + at -> v = 44 + (-4)(10); v = 4m/s."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "1984:Q1",
+          "question": "The distance travelled by a particle starting from rest is plotted against the square of the time elapsed from the commencement of motion. The resulting graph is linear. The slope of this graph is a measure of",
+          "has_diagram": false,
+          "options": {
+            "A": "Initial displacement",
+            "B": "Initial velocity",
+            "C": "Acceleration",
+            "D": "Half the acceleration",
+            "E": "Half the initial velocity"
+          },
+          "correct_answer": "D",
+          "explanation": "Remember the relation: s = ut + 1/2 at² -> s = 1/2 at² (when u = 0). Plotting a graph of s against t², the slope is 1/2 a."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "1985:Q4",
+          "question": "Which of the following types of motion are oscillatory? I. A diving board when used by a diver. II. The motion of the balance wheel of a wristwatch. III. The motion of the turn-table of a record player. IV. The motion of the center of a ten kobo piece as it rolls down an inclined plane. V. The motion of the needle of a D.C. ammeter into which a low A.C. current is passed.",
+          "has_diagram": false,
+          "options": {
+            "A": "I and II only",
+            "B": "I, II and III",
+            "C": "II, III and IV",
+            "D": "I, II and V",
+            "E": "III, IV, and V."
+          },
+          "correct_answer": "D",
+          "explanation": "See Q4. Diving board, wristwatch balance wheel, and D.C. ammeter needle with low A.C. current undergo oscillatory (to-and-fro) motion."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "1985:Q5",
+          "question": "The graph above describes the motion of a particle. The acceleration of the particle during the motion is",
+          "has_diagram": true,
+          "diagram_description": "Velocity-time graph rising linearly from (0, 2) to (2, 10) and then remaining constant at 10 ms⁻¹ from t=2s to t=5s.",
+          "options": {
+            "A": "0.00ms⁻²",
+            "B": "0.25ms⁻²",
+            "C": "4.00ms⁻²",
+            "D": "8.00ms⁻²",
+            "E": "10.00ms⁻²"
+          },
+          "correct_answer": "C",
+          "explanation": "a = (10 - 2) / (2 - 0) = 8 / 2 = 4ms⁻²."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "1985:Q6",
+          "question": "If a car starts from rest and moves with a uniform acceleration of 10ms⁻² for ten seconds, the distance it covers in the last one second of the motion is",
+          "has_diagram": false,
+          "options": {
+            "A": "95m",
+            "B": "100m",
+            "C": "500m",
+            "D": "905m",
+            "E": "1000m"
+          },
+          "correct_answer": "A",
+          "explanation": "Distance travelled after 10s: S_10 = 1/2 x 10 x 10² = 500m. Distance travelled after 9s: S_9 = 1/2 x 10 x 9² = 405m. Distance covered in the last 1 sec: S_10 - S_9 = 500 - 405 = 95m."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "1986:Q5",
+          "question": "Two objects, one having three times the mass of the other, are dropped at the same time from a tall building. When they are above the ground, the two objects will have the same",
+          "has_diagram": false,
+          "options": {
+            "A": "Momentum",
+            "B": "Kinetic energy",
+            "C": "Potential energy",
+            "D": "Acceleration."
+          },
+          "correct_answer": "D",
+          "explanation": "All bodies irrespective of mass have the same acceleration (a = g) under the influence of gravity."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "1986:Q7",
+          "question": "A ball is thrown vertically into the air with an initial velocity. What is the greatest height reached?",
+          "has_diagram": false,
+          "options": {
+            "A": "u / 2g",
+            "B": "3u² / 2g",
+            "C": "u² / g",
+            "D": "u² / 2g"
+          },
+          "correct_answer": "D",
+          "explanation": "v = 0; a = -g; u = u; s = h. But v² = u² + 2as -> 0 = u² - 2gh -> h = u² / 2g."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "1987:Q3",
+          "question": "The velocity-time graph above describes the motion of a particle between two points P and Q. What is the distance between P and Q?",
+          "has_diagram": true,
+          "diagram_description": "Grid velocity-time graph broken into 4 segments: triangle from (0,0) to (1,4), trapezium from (1,4) to (2,6), rectangle from (2,6) to (3.5,6), and trapezium from (3.5,6) to (4,2).",
+          "options": {
+            "A": "17.0m",
+            "B": "18.0m",
+            "C": "22.5m",
+            "D": "30.0m"
+          },
+          "correct_answer": "B",
+          "explanation": "The journey is in 4 stages: Stage I triangle S1 = 1/2(1)(4) = 2m; Stage II trapezium S2 = 1/2(4+6)(1) = 5m; Stage III rectangle S3 = 6 x 1.5 = 9m; Stage IV trapezium S4 = 1/2(2+6)(0.5) = 2m. Total distance = 2 + 5 + 9 + 2 = 18m."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "1988:Q6",
+          "question": "A particle starts from rest and moves with a constant acceleration of 0.5ms⁻². The distance covered by the particle in 10s is",
+          "has_diagram": false,
+          "options": {
+            "A": "2.5m",
+            "B": "5.0m",
+            "C": "25.0m",
+            "D": "50.0m"
+          },
+          "correct_answer": "C",
+          "explanation": "u = 0; a = 0.5ms⁻²; t = 10s; s = ? s = ut + 1/2 at² = 0(10) + 1/2 (0.5)(10)² = 25m."
+        },
+        {
+          "question_number": 21,
+          "exam_reference": "1988:Q9",
+          "question": "The figure above show the displacement-time graphs for three different motions. Which of the following statements is correct?",
+          "has_diagram": true,
+          "diagram_description": "Displacement X(m) vs time t(s) graph showing line 1 horizontal, line 2 sloping downwards, and line 3 sloping steeply upwards.",
+          "options": {
+            "A": "Graph 2 corresponds to the highest velocity",
+            "B": "Graph 1 corresponds to zero velocity",
+            "C": "Graph 3 corresponds to a particle moving in the negative x direction.",
+            "D": "Graph 2 corresponds to a particle moving in the positive x directions."
+          },
+          "correct_answer": "B",
+          "explanation": "Since v = x/t -> slope, v = (x - x)/t = 0/t = 0. The body in Graph 1 is stationary since v = 0 at all time."
+        },
+        {
+          "question_number": 22,
+          "exam_reference": "1989:Q3",
+          "question": "Two points on a velocity-time graph have coordinates (5s, 10ms⁻¹) and (20s, 20ms⁻¹). Calculate the mean acceleration between the two points.",
+          "has_diagram": false,
+          "options": {
+            "A": "0.67ms⁻¹",
+            "B": "0.83ms⁻²",
+            "C": "1.50ms⁻²",
+            "D": "2.00ms⁻²"
+          },
+          "correct_answer": "A",
+          "explanation": "a = slope of the graph: a = (y2 - y1) / (x2 - x1) = (20 - 10) / (20 - 5) = 10 / 15 = 0.67ms⁻²."
+        },
+        {
+          "question_number": 23,
+          "exam_reference": "1989:Q5",
+          "question": "Which of the following graphs represents motion with uniform velocity?",
+          "has_diagram": true,
+          "diagram_description": "Four graphs: A (Velocity-Time sloping down), B (Displacement-Time sloping up), C (Velocity-Time sloping up), D (Displacement-Time horizontal line).",
+          "options": {
+            "A": "Graph A (Velocity vs Time sloping downwards)",
+            "B": "Graph B (Displacement vs Time sloping upwards)",
+            "C": "Graph C (Velocity vs Time sloping upwards)",
+            "D": "Graph D (Displacement vs Time horizontal)"
+          },
+          "correct_answer": "D",
+          "explanation": "Uniform velocity means a = 0 i.e. velocity is constant (book notes horizontal line parallel to time axis; note standard physics distinguishes constant position in D vs constant velocity in B, book key states 23D)."
+        },
+        {
+          "question_number": 24,
+          "exam_reference": "1990:Q4",
+          "question": "A car moving with a speed of 90kmh⁻¹ was brought uniformly to rest by the application of the brakes in 10s. How far did the car travel after the brakes were applied?",
+          "has_diagram": false,
+          "options": {
+            "A": "125m",
+            "B": "150m",
+            "C": "250m",
+            "D": "15km"
+          },
+          "correct_answer": "A",
+          "explanation": "90kmh⁻¹ = (90 x 1000) / (60 x 60) = 25m/s -> u = 25m/s; v = 0; t = 10s. Using s = ((u + v)/2) t -> s = ((25 + 0)/2) x 10 = 125m."
+        },
+        {
+          "question_number": 25,
+          "exam_reference": "1990:Q6",
+          "question": "What is the average velocity of the sprinter whose velocity-time graph is shown in the figure above?",
+          "has_diagram": true,
+          "diagram_description": "Trapezoidal velocity-time graph rising from (0,0) to (2,10), constant at 10ms⁻¹ from t=2s to t=8s, and dropping to (10,0).",
+          "options": {
+            "A": "85.0ms⁻¹",
+            "B": "17.0ms⁻¹",
+            "C": "8.5ms⁻¹",
+            "D": "1.7m s⁻¹"
+          },
+          "correct_answer": "C",
+          "explanation": "Total distance = Area under the graph: s = 1/2 (6 + 10) 10 = 80m. Total time taken = 10s. Average velocity = Total distance / Total time = 80 / 10 = 8ms⁻¹. (Book notes: No correct option; 8.5ms⁻¹ is closest)."
+        },
+        {
+          "question_number": 26,
+          "exam_reference": "1991:Q3",
+          "question": "A small metal ball is thrown vertically upwards from the top of a tower with an initial velocity of 20ms⁻¹. If the ball took a total of 6s to reach ground level, determine the height of the tower. [g = 10ms⁻²]",
+          "has_diagram": false,
+          "options": {
+            "A": "60m",
+            "B": "80m",
+            "C": "100m",
+            "D": "120m"
+          },
+          "correct_answer": "A",
+          "explanation": "From top of tower to maximum height: u = 20; v = 0; a = -g -> t = 2s, h1 = 20m. From maximum height to ground level: u = 0; a = +g; t = 6 - 2 = 4s -> h2 = 1/2 x 10 x 4² = 80m. Height of tower H_T = h2 - h1 = 80 - 20 = 60m."
+        },
+        {
+          "question_number": 27,
+          "exam_reference": "1992:Q4",
+          "question": "A body starts from rest and moves with uniform acceleration of 6ms⁻². What distance does it cover in the third second?",
+          "has_diagram": false,
+          "options": {
+            "A": "15m",
+            "B": "18m",
+            "C": "27m",
+            "D": "30m"
+          },
+          "correct_answer": "A",
+          "explanation": "Distance after 2s: S2 = 1/2 x 6 x 2² = 12m. Distance after 3s: S3 = 1/2 x 6 x 3² = 27m. Distance in the 3rd second: S = S3 - S2 = 27 - 12 = 15m."
+        },
+        {
+          "question_number": 28,
+          "exam_reference": "1992:Q5",
+          "question": "A stone, Q is thrown with velocity at an angle of 75° to the horizontal. Another stone R is thrown with the same velocity but at an angle of 15° to the horizontal. The ranges covered by the stones will be",
+          "has_diagram": false,
+          "options": {
+            "A": "Greater for Q",
+            "B": "Greater for R",
+            "C": "The same for Q and R",
+            "D": "Greater for the heavier of the stones"
+          },
+          "correct_answer": "C",
+          "explanation": "Range (R) is given by R = u² sin(2θ) / g. For R_Q -> sin 2(75°) = sin 150° = 0.5. For R_R -> sin 2(15°) = sin 30° = 0.5. Hence R_Q = R_R."
+        },
+        {
+          "question_number": 29,
+          "exam_reference": "1993:Q3",
+          "question": "The diagram above shows a velocity-time graph representing the motion of a car. Find the total distance covered during the acceleration and the retardation periods of the motion.",
+          "has_diagram": true,
+          "diagram_description": "Trapezoidal velocity-time graph accelerating from (0,0) to (10,10), constant at 10ms⁻¹ until t=40s, and decelerating to (50,0).",
+          "options": {
+            "A": "75m",
+            "B": "150m",
+            "C": "300m",
+            "D": "375m"
+          },
+          "correct_answer": "A",
+          "explanation": "Consider the first triangle (Stage I): S1 = 1/2 x 10 x 10 = 50m. Consider the second triangle (Stage III): S3 = 1/2 x 5 x 10 = 25m (Note: book uses base 5 from 40 to 45/50 giving 25m). Total distance = 50 + 25 = 75m."
+        },
+        {
+          "question_number": 30,
+          "exam_reference": "1993:Q5",
+          "question": "An aeroplane lands on a runway at a speed of 180kmh⁻¹ and is brought to a stop uniformly in 30 seconds. What distance does it cover on the runway before coming to rest",
+          "has_diagram": false,
+          "options": {
+            "A": "360m",
+            "B": "540m",
+            "C": "750m",
+            "D": "957m"
+          },
+          "correct_answer": "C",
+          "explanation": "180kmh⁻¹ = (180 x 1000) / (60 x 60) = 50ms⁻¹. u = 50ms⁻¹; v = 0; t = 30s. s = ((u + v)/2) t = ((50 + 0)/2) x 30 = 750m."
+        },
+        {
+          "question_number": 31,
+          "exam_reference": "1994:Q4",
+          "question": "An object is projected with velocity of 80 ms⁻¹ at an angle of 30° to the horizontal. The maximum height reached is",
+          "has_diagram": false,
+          "options": {
+            "A": "20m",
+            "B": "8m",
+            "C": "160m",
+            "D": "320m"
+          },
+          "correct_answer": "B",
+          "explanation": "Maximum height given by: H = u² sin²θ / 2g = (80² sin²30°) / (2 x 10) = 80m (Option B is misprinted as 8m in the booklet)."
+        },
+        {
+          "question_number": 32,
+          "exam_reference": "1994:Q5",
+          "question": "A motor vehicle is brought to rest from a speed of 15 ms⁻¹ in 20 seconds. Calculate the retardation.",
+          "has_diagram": false,
+          "options": {
+            "A": "0.75ms⁻²",
+            "B": "1.33ms⁻²",
+            "C": "5.00ms⁻²",
+            "D": "7.50ms⁻²"
+          },
+          "correct_answer": "A",
+          "explanation": "a = (v - u) / t = (0 - 15) / 20 = -3/4 = -0.75ms⁻² (The negative sign indicates retardation)."
+        },
+        {
+          "question_number": 33,
+          "exam_reference": "1994:Q7",
+          "question": "A stone thrown vertically upwards returns to the ground. Which of the following figures represents the velocity-time graph?",
+          "has_diagram": true,
+          "diagram_description": "Four V-t graphs for vertical throw and return: A (V-shape above axis), B (straight line starting at +V, crossing 0 at T, reaching -V at 2T), C (inverted V), D (linear drop to 0 at T then jump).",
+          "options": {
+            "A": "Graph A (V-shaped curve)",
+            "B": "Graph B (Continuous straight line with negative slope crossing t-axis at T)",
+            "C": "Graph C (Inverted V-shape)",
+            "D": "Graph D (Discontinuous line)"
+          },
+          "correct_answer": "B",
+          "explanation": "Upward journey is against gravity hence the stone undergoes retardation and comes to rest at maximum height and on the return journey, it accelerates from rest to a maximum velocity just before hitting the ground - Graph B."
+        },
+        {
+          "question_number": 34,
+          "exam_reference": "1995:Q5",
+          "question": "When a ball rolls on a smooth level ground, the motion of its centre is",
+          "has_diagram": false,
+          "options": {
+            "A": "Translational",
+            "B": "Oscillatory",
+            "C": "Random",
+            "D": "Rotational"
+          },
+          "correct_answer": "D",
+          "explanation": "See Q4 (Book lists 34D; note that the centre of a rolling ball moves in a straight line—translational—while the ball itself undergoes rotational + translational motion)."
+        },
+        {
+          "question_number": 35,
+          "exam_reference": "1995:Q6",
+          "question": "The velocity-time graph of a body moving in a straight line and decelerating uniformly to rest is represented by",
+          "has_diagram": true,
+          "diagram_description": "Four V-t graphs: A (curve), B (horizontal then drop), C (straight line sloping downwards from positive V to the time axis), D (sloping upwards).",
+          "options": {
+            "A": "Graph A",
+            "B": "Graph B",
+            "C": "Graph C (Downward-sloping straight line to t-axis)",
+            "D": "Graph D"
+          },
+          "correct_answer": "C",
+          "explanation": "A downward-sloping straight line indicates deceleration."
+        },
+        {
+          "question_number": 36,
+          "exam_reference": "1997:Q2",
+          "question": "The distance x m traveled by a particle in time t seconds is described by the equation x = 10 + 12t². Find the average speed of the particle between the time interval t = 2s and t = 5s.",
+          "has_diagram": false,
+          "options": {
+            "A": "60ms⁻¹",
+            "B": "72ms⁻¹",
+            "C": "84ms⁻¹",
+            "D": "108ms⁻¹"
+          },
+          "correct_answer": "C",
+          "explanation": "x5 = 10 + 12(5)² = 310m; x2 = 10 + 12(2)² = 58m. Distance in interval = 310 - 58 = 252m. Average speed = 252 / (5 - 2) = 84ms⁻¹."
+        },
+        {
+          "question_number": 37,
+          "exam_reference": "1997:Q5",
+          "question": "Two bodies X and Y are projected on the same horizontal plane, with the same initial speed but at angles 30° and 60° respectively to the horizontal. Neglecting air resistance, the ratio of the range of X to that of Y is",
+          "has_diagram": false,
+          "options": {
+            "A": "1:1",
+            "B": "1:2",
+            "C": "√3 : 1",
+            "D": "1: √3"
+          },
+          "correct_answer": "A",
+          "explanation": "R_x / R_y = (u² sin²(30°)/g) / (u² sin²(60°)/g) [using R = u² sin(2θ)/g -> sin 60° / sin 120° = sin 60° / sin 60° = 1]. R_x : R_y = 1:1."
+        },
+        {
+          "question_number": 38,
+          "exam_reference": "1998:Q4",
+          "question": "In free fall, a body of mass 1kg drops from a height of 125m from rest in 5s. How long will it take another body of mass 2kg to fall from rest from the same height? (g = 10ms⁻²)",
+          "has_diagram": false,
+          "options": {
+            "A": "5s",
+            "B": "10s",
+            "C": "12s",
+            "D": "15s"
+          },
+          "correct_answer": "A",
+          "explanation": "Neglecting air resistance, mass is inconsequential (Q17). Both take 5s."
+        },
+        {
+          "question_number": 39,
+          "exam_reference": "1999:Q7",
+          "question": "The diagram above shows the velocity-time graph of a vehicle. Its acceleration and retardation respectively are",
+          "has_diagram": true,
+          "diagram_description": "Trapezoidal V-t graph rising from (0,0) to (20,80), flat from 20s to 50s, and dropping to (90,0).",
+          "options": {
+            "A": "8.0ms⁻², 4.0ms⁻²",
+            "B": "4.0ms⁻², 8.0ms⁻²",
+            "C": "4.0ms⁻², 2.0ms⁻²",
+            "D": "2.0ms⁻², 4.0ms⁻²"
+          },
+          "correct_answer": "C",
+          "explanation": "Acceleration = (80 - 0)/(20 - 0) = 4ms⁻². Retardation = (0 - 80)/(90 - 50) = -2ms⁻²."
+        },
+        {
+          "question_number": 40,
+          "exam_reference": "2000:Q8",
+          "question": "The velocity v of a particle in a time t is given by the equation v = 10 + 2t². Find the instantaneous acceleration after 5 seconds.",
+          "has_diagram": false,
+          "options": {
+            "A": "10ms⁻²",
+            "B": "15ms⁻²",
+            "C": "20ms⁻²",
+            "D": "60ms⁻²"
+          },
+          "correct_answer": "C",
+          "explanation": "a = dv/dt = 4t = 4 x 5 = 20ms⁻²."
+        },
+        {
+          "question_number": 41,
+          "exam_reference": "2005:Q28",
+          "question": "A motorcyclist travelling at 30ms⁻¹ starts to apply his brakes when he is 50m from the traffic light that has just turned red. If he just reached the traffic light, his deceleration is",
+          "has_diagram": false,
+          "options": {
+            "A": "5ms⁻²",
+            "B": "9ms⁻²",
+            "C": "10ms⁻²",
+            "D": "18ms⁻²"
+          },
+          "correct_answer": "B",
+          "explanation": "u = 30ms⁻¹; s = 50m; v = 0; a = ? v² = u² + 2as -> a = (0² - 30²) / (2 x 50) = -9ms⁻²."
+        },
+        {
+          "question_number": 42,
+          "exam_reference": "2006:Q13",
+          "question": "The motion of smoke particles from a chimney is typical of",
+          "has_diagram": false,
+          "options": {
+            "A": "oscillatory motion.",
+            "B": "rotational motion.",
+            "C": "circular motion",
+            "D": "random motion."
+          },
+          "correct_answer": "D",
+          "explanation": "See Q4. Smoke particles exhibit random (Brownian) motion."
+        },
+        {
+          "question_number": 43,
+          "exam_reference": "2006:Q19",
+          "question": "A shooter wants to fire a bullet in such a way that its horizontal range is equal to three times its maximum height. At what angle should he fire the bullet to achieve this?",
+          "has_diagram": false,
+          "options": {
+            "A": "53°",
+            "B": "68°",
+            "C": "30°",
+            "D": "45°"
+          },
+          "correct_answer": "A",
+          "explanation": "Range R = u² sin(2θ)/g, Max height H = u² sin²θ / 2g. Given R = 3H -> (u² sin(2θ)/g) / (u² sin²θ / 2g) = 3 -> (4 sinθ cosθ) / sin²θ = 3 -> tanθ = 4/3 -> θ = 53°."
+        },
+        {
+          "question_number": 44,
+          "exam_reference": "2009:Q4",
+          "question": "What is the acceleration between two points on a velocity-time graph which has coordinates (10s, 15ms⁻¹) and (20s, 35ms⁻¹)?",
+          "has_diagram": false,
+          "options": {
+            "A": "1.75 ms⁻²",
+            "B": "3.50ms⁻²",
+            "C": "1.00ms⁻²",
+            "D": "2.00ms⁻²"
+          },
+          "correct_answer": "D",
+          "explanation": "a = (y2 - y1) / (x2 - x1) = (35 - 15) / (20 - 10) = 2ms⁻²."
+        },
+        {
+          "question_number": 45,
+          "exam_reference": "2009:Q5",
+          "question": "A car accelerates uniformly from rest at 4ms⁻². How far will it travel in the fifth complete second?",
+          "has_diagram": false,
+          "options": {
+            "A": "100m",
+            "B": "50m",
+            "C": "32m",
+            "D": "18m"
+          },
+          "correct_answer": "D",
+          "explanation": "S4 = 1/2 (4)(4)² = 32m; S5 = 1/2 (4)(5)² = 50m. Distance travelled in the fifth second: S5 - S4 = 50 - 32 = 18m."
+        },
+        {
+          "question_number": 46,
+          "exam_reference": "2009:Q8",
+          "question": "A bullet fired vertically upward from a gun held 2.0m above the ground reaches its maximum height in 4.0s. Calculate its initial velocity. [g = 10ms⁻²]",
+          "has_diagram": false,
+          "options": {
+            "A": "10ms⁻¹",
+            "B": "8ms⁻¹",
+            "C": "40ms⁻¹",
+            "D": "20ms⁻¹"
+          },
+          "correct_answer": "C",
+          "explanation": "v = 0; t = 4s; a = -g; u = ? v = u + at -> 0 = u - 10(4); u = 40ms⁻¹. NOTE: Disregard the given h = 2.0m completely."
+        },
+        {
+          "question_number": 47,
+          "exam_reference": "2010:Q3",
+          "question": "The diagram above shows a velocity-time graph. The statement that is true about this motion is that the car",
+          "has_diagram": true,
+          "diagram_description": "Trapezoidal V-t graph labeled O, E, F, G, H where EF slopes up, FG is horizontal, and GH slopes down.",
+          "options": {
+            "A": "decelerates between points F and H.",
+            "B": "accelerates between points F and G.",
+            "C": "has a constant speed between points E and F",
+            "D": "has no acceleration between point F and G."
+          },
+          "correct_answer": "D",
+          "explanation": "It accelerates between E and F; it has constant speed between F and G; it decelerates between G and H; constant speed means zero acceleration."
+        },
+        {
+          "question_number": 48,
+          "exam_reference": "2010:Q4",
+          "question": "A stone and a feather are dropped from the same height above the earth surface. Ignoring air resistance, which of the following is correct?",
+          "has_diagram": false,
+          "options": {
+            "A": "The stone and feather will both reach the ground at the same time",
+            "B": "The stone will reach the ground first",
+            "C": "The feather will reach the ground first",
+            "D": "The feather will be blown away by the wind while stone will drop steadily"
+          },
+          "correct_answer": "A",
+          "explanation": "See Qs 17 and 38. Ignoring air resistance, both experience the same acceleration due to gravity and reach the ground simultaneously."
+        },
+        {
+          "question_number": 49,
+          "exam_reference": "2010:Q5",
+          "question": "A car moves with an initial velocity of 25ms⁻¹ and reaches a velocity of 45ms⁻¹ in 10s. What is the acceleration of the car?",
+          "has_diagram": false,
+          "options": {
+            "A": "5ms⁻²",
+            "B": "25ms⁻²",
+            "C": "20ms⁻²",
+            "D": "2ms⁻²"
+          },
+          "correct_answer": "D",
+          "explanation": "a = (v - u) / t = (45 - 25) / 10 = 2ms⁻²."
+        },
+        {
+          "question_number": 50,
+          "exam_reference": "2011:Q3",
+          "question": "Two balls X and Y weighing 5 g and 50kg respectively were thrown up vertically at the same time with a velocity of 100ms⁻¹. How will their positions be one second later?",
+          "has_diagram": false,
+          "options": {
+            "A": "X will be 500m ahead of Y",
+            "B": "X and Y will be 500m from the point of throw",
+            "C": "X and Y will be 500m from each other",
+            "D": "Y will be 500m ahead of X."
+          },
+          "correct_answer": "B",
+          "explanation": "u, t and a (or g) are the same for both hence the height ascended is the same under gravity (Qs 17, 38)."
+        },
+        {
+          "question_number": 51,
+          "exam_reference": "2011:Q7",
+          "question": "If it takes an object 3s to fall freely to the ground from a certain height, what is the distance covered by the object?",
+          "has_diagram": false,
+          "options": {
+            "A": "45m",
+            "B": "60m",
+            "C": "90m",
+            "D": "30m"
+          },
+          "correct_answer": "A",
+          "explanation": "u = 0; a = +g; t = 3s -> s = 1/2 at² = 1/2 x 10 x 3² = 45m."
+        },
+        {
+          "question_number": 52,
+          "exam_reference": "2012:Q5",
+          "question": "From the velocity-time graph shown above, which of the following quantities CANNOT be determined?",
+          "has_diagram": true,
+          "diagram_description": "Velocity-time graph starting at (0, 60), horizontal until t=20s, and dropping linearly to (25, 0).",
+          "options": {
+            "A": "Deceleration",
+            "B": "Initial velocity",
+            "C": "Total distance travelled",
+            "D": "Initial acceleration"
+          },
+          "correct_answer": "D",
+          "explanation": "The body at no time accelerates (it starts at 60ms⁻¹ and later decelerates)."
+        },
+        {
+          "question_number": 53,
+          "exam_reference": "2012:Q6",
+          "question": "Calculate the total distance covered by a train before coming to rest if its initial speed is 30ms⁻¹ with a constant retardation of 0.1m⁻².",
+          "has_diagram": false,
+          "options": {
+            "A": "5 500m",
+            "B": "4 500m",
+            "C": "4 200m",
+            "D": "3 000m"
+          },
+          "correct_answer": "B",
+          "explanation": "u = 30ms⁻¹; v = 0; a = -0.1ms⁻². v² = u² + 2as -> 0² = 30² - 2(0.1)s -> s = 4 500m."
+        },
+        {
+          "question_number": 54,
+          "exam_reference": "2012:Q7",
+          "question": "A car starts from rest and moves with a uniform acceleration of 30ms⁻² for 20s. Calculate the distance covered at the end of the motion.",
+          "has_diagram": false,
+          "options": {
+            "A": "6km",
+            "B": "12km",
+            "C": "18km",
+            "D": "24km"
+          },
+          "correct_answer": "A",
+          "explanation": "u = 0; a = 30ms⁻²; t = 20s; s = ? s = 1/2 at² = 1/2 (30)(20)² = 6 000m = 6km."
+        },
+        {
+          "question_number": 55,
+          "exam_reference": "2013:Q6",
+          "question": "A train with an initial velocity of 20ms⁻¹ is subjected to a uniform deceleration of 2m⁻². The time required to bring the train to a complete halt is",
+          "has_diagram": false,
+          "options": {
+            "A": "5s.",
+            "B": "10s.",
+            "C": "20s.",
+            "D": "40s."
+          },
+          "correct_answer": "B",
+          "explanation": "u = 20ms⁻¹; a = -2ms⁻²; v = 0; t = ? v = u + at -> 0 = 20 - 2t; and t = 10s."
+        },
+        {
+          "question_number": 56,
+          "exam_reference": "2014:Q5",
+          "question": "Which type of motion do the wheels of a moving car undergo?",
+          "has_diagram": false,
+          "options": {
+            "A": "Random and translational motion.",
+            "B": "Rotational and oscillatory motion.",
+            "C": "Translational and rotational motion",
+            "D": "Vibratory and translational motion"
+          },
+          "correct_answer": "C",
+          "explanation": "See Q4. The wheels rotate about their axle while moving linearly forward (translational + rotational)."
+        },
+        {
+          "question_number": 57,
+          "exam_reference": "2014:Q6",
+          "question": "From the diagram above, the region of zero acceleration is",
+          "has_diagram": true,
+          "diagram_description": "Velocity-time graph with segments MN (sloping up), NS (horizontal), SP (sloping up), and PQ (sloping down).",
+          "options": {
+            "A": "MN.",
+            "B": "NS.",
+            "C": "SP.",
+            "D": "PQ"
+          },
+          "correct_answer": "B",
+          "explanation": "NS is parallel to t-axis (constant velocity -> zero acceleration)."
+        },
+        {
+          "question_number": 58,
+          "exam_reference": "2014:Q7",
+          "question": "[A car accelerates uniformly from rest at 3ms⁻²], its velocity after travelling a distance of 24m is",
+          "has_diagram": false,
+          "options": {
+            "A": "144ms⁻¹",
+            "B": "72ms⁻¹",
+            "C": "36ms⁻¹",
+            "D": "12ms⁻¹"
+          },
+          "correct_answer": "D",
+          "explanation": "u = 0; a = 3; s = 24; v = ? v² = u² + 2as = 0² + 2 x 3 x 24; and v = 12ms⁻¹."
+        },
+        {
+          "question_number": 59,
+          "exam_reference": "2015:Q26",
+          "question": "Which of the velocity-time graphs shows uniform acceleration of a body from rest?",
+          "has_diagram": true,
+          "diagram_description": "Four V-t graphs: A (horizontal line), B (sloping line starting above origin), C (straight line starting from origin (0,0)), D (curve).",
+          "options": {
+            "A": "Graph A (Horizontal line)",
+            "B": "Graph B (Straight line with positive y-intercept)",
+            "C": "Graph C (Straight line starting from origin)",
+            "D": "Graph D (Curved line)"
+          },
+          "correct_answer": "C",
+          "explanation": "Straight line graph starting from origin."
+        },
+        {
+          "question_number": 60,
+          "exam_reference": "2015:Q28",
+          "question": "A projectile is fired from the ground level with a velocity of 300ms⁻¹ at an angle of 30° to the horizontal. Calculate the time taken to reach the maximum height. [g = 10ms⁻²]",
+          "has_diagram": false,
+          "options": {
+            "A": "25s",
+            "B": "30s",
+            "C": "20s",
+            "D": "15s"
+          },
+          "correct_answer": "D",
+          "explanation": "U_y = U sinθ; V_y = 0; a = -g, t = ? But v = u + at -> 0 = u sinθ - gt and t = U sinθ / g = (300 sin 30°) / 10 = 15s."
+        },
+        {
+          "question_number": 61,
+          "exam_reference": "2015:Q50",
+          "question": "A train with an initial velocity 20ms⁻¹ is subjected to a uniform deceleration of 2ms⁻². The time required to bring the train to a complete halt is",
+          "has_diagram": false,
+          "options": {
+            "A": "20s",
+            "B": "40s",
+            "C": "10s",
+            "D": "5s."
+          },
+          "correct_answer": "C",
+          "explanation": "u = 20ms⁻¹; a = -2ms⁻²; v = 0; t = ? v = u + at -> 0 = 20 + (-2)t; and t = 10s."
+        },
+        {
+          "question_number": 62,
+          "exam_reference": "2016:Q43",
+          "question": "A football is hit with a velocity of 6ms⁻¹ at an angle of 30° to the horizontal. The time of flight of the ball is",
+          "has_diagram": false,
+          "options": {
+            "A": "0.6s",
+            "B": "0.4s",
+            "C": "5s",
+            "D": "0.3s"
+          },
+          "correct_answer": "A",
+          "explanation": "T = 2 U sinθ / g = (2 x 6 sin 30°) / 10 = 0.6s."
+        },
+        {
+          "question_number": 63,
+          "exam_reference": "2016:Q48",
+          "question": "A car has an initial velocity of 40ms⁻¹ and retards at 3ms⁻². Calculate its velocity after 10s.",
+          "has_diagram": false,
+          "options": {
+            "A": "10ms⁻¹",
+            "B": "4ms⁻¹",
+            "C": "40ms⁻¹",
+            "D": "20ms⁻¹"
+          },
+          "correct_answer": "A",
+          "explanation": "u = 40ms⁻¹; a = -3ms⁻²; t = 10s. v = u + at = 40 - 3(10) = 10ms⁻¹."
+        },
+        {
+          "question_number": 64,
+          "exam_reference": "2017:Q17",
+          "question": "A body moving at 20ms⁻¹ decelerates uniformly at 5ms⁻² till its speed becomes 10ms⁻¹. The distance covered within this period is",
+          "has_diagram": false,
+          "options": {
+            "A": "30m",
+            "B": "20m",
+            "C": "50m",
+            "D": "60m"
+          },
+          "correct_answer": "A",
+          "explanation": "v² = u² + 2as -> 10² = 20² + 2(-5)s -> 100 = 400 - 10s -> s = 30m."
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "title": "NEWTON'S LAWS OF MOTION. LAW OF CONSERVATION OF MOMENTUM",
+      "total_questions": 40,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "1978:Q7",
+          "question": "A machine gun with a mass of 5kg fires a 50g bullet at a speed of 100 ms⁻¹. The recoil speed of the machine gun is",
+          "has_diagram": false,
+          "options": {
+            "A": "0.5 m/sec",
+            "B": "1.5 m/sec",
+            "C": "1 m/sec",
+            "D": "2 m/sec",
+            "E": "4m/sec."
+          },
+          "correct_answer": "C",
+          "explanation": "For a gun-bullet pair, the law of conservation of momentum: m_B v_B + m_G v_G = 0. v_G = - (m_B v_B) / m_G = - (0.05 x 100) / 5 = -1ms⁻¹."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "1982:Q2",
+          "question": "A man stands on a spring scale placed in a lift. The lift descends at constant velocity. As a result, the scale reads a weight",
+          "has_diagram": false,
+          "options": {
+            "A": "greater than the weight of the man",
+            "B": "the same as the weight of the man",
+            "C": "of zero",
+            "D": "less than the weight of the man",
+            "E": "greater than the weight of the man by 1kg."
+          },
+          "correct_answer": "B",
+          "explanation": "Net force on the body: F = W - T = ma. But velocity is constant hence a = 0; W - T = 0; and W = T. Thus the man feels his normal weight."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "1982:Q34",
+          "question": "A rockets burns 0.01kg of fuel each second and ejects it as a gas with a velocity of 5,000m/s. What force does the gas exert on the rocket?",
+          "has_diagram": false,
+          "options": {
+            "A": "500 000N",
+            "B": "500N",
+            "C": "50N",
+            "D": "5 000N",
+            "E": "50 000N"
+          },
+          "correct_answer": "C",
+          "explanation": "u = 0; v = 5 000ms⁻¹; m = 0.01kg; t = 1s. Using Newton's 2nd Law: F = (mv - mu)/t = 0.01(5 000 - 0)/1 = 50N."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "1982:Q48",
+          "question": "A body of mass 10kg on a smooth inclined plane is connected over a smooth pulley to a mass of 15kg as shown (Fig. 13). The acceleration of the system is",
+          "has_diagram": true,
+          "diagram_description": "10kg mass on an inclined plane at 30° connected via a smooth pulley to a vertically hanging 15kg mass.",
+          "options": {
+            "A": "1/4 g",
+            "B": "8/25 g",
+            "C": "1/2 g",
+            "D": "g",
+            "E": "3/4 g"
+          },
+          "correct_answer": "B",
+          "explanation": "For 10kg body: T - m1 g sinθ = m1 a. For 15kg body: m2 g - T = m2 a. Combining: 15g - 10g(0.5) = 25a -> 10g = 25a -> a = 10g/25 = 2g/5 (Book notes: No option is correct; key listed 4B)."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "1983:Q30",
+          "question": "A force of 16N applied to a 4.0kg block that is at rest on a smooth horizontal surface. What is the velocity of the block at t = 5 seconds?",
+          "has_diagram": false,
+          "options": {
+            "A": "4 m/s",
+            "B": "10 m/s",
+            "C": "20 m/s",
+            "D": "50 m/s",
+            "E": "80m/s"
+          },
+          "correct_answer": "C",
+          "explanation": "F = m(v - u)/t -> 16 = 4(v - 0)/5; rearranging: v = 20ms⁻¹."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "1984:Q36",
+          "question": "A gun of mass 2.0kg fires a bullet of mass 1.6 x 10⁻²kg due East. If the bullet leaves the nozzle of the gun with a velocity of 150ms⁻¹, what is the recoil velocity of the gun?",
+          "has_diagram": false,
+          "options": {
+            "A": "150ms⁻¹ due West",
+            "B": "1.2 x 10⁻⁴ms⁻¹ due West",
+            "C": "1.2ms⁻¹ due West",
+            "D": "1.2ms⁻¹ due East",
+            "E": "150ms⁻¹ due East"
+          },
+          "correct_answer": "C",
+          "explanation": "V = - (1.6 x 10⁻² x 150) / 2 = -1.2ms⁻¹ (i.e. 1.2ms⁻¹ due West)."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "1984:Q38",
+          "question": "Which of the following is a correct explanation of the inertia of a body?",
+          "has_diagram": false,
+          "options": {
+            "A": "Ability to overcome the earth's gravity",
+            "B": "Reluctance to stop moving",
+            "C": "Readiness to start moving",
+            "D": "Reluctance to start moving and its readiness to stop moving once it has begun to move",
+            "E": "Reluctance to start moving and its reluctance to stop moving once it has begun to move."
+          },
+          "correct_answer": "E",
+          "explanation": "This reluctance or inertia depends on the mass of the body."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "1985:Q9",
+          "question": "Which of the following is NOT a force?",
+          "has_diagram": false,
+          "options": {
+            "A": "Friction",
+            "B": "Tension",
+            "C": "Upthrust",
+            "D": "Weight",
+            "E": "Impulse"
+          },
+          "correct_answer": "E",
+          "explanation": "The Impulse I, is the product of a force and the time it takes to act on a given body: I = Ft."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "1985:Q12",
+          "question": "A 0.05kg bullet traveling at 500ms⁻¹ horizontal strikes a thick vertical wall. It stops after penetrating through the wall a horizontal distance of 0.25m. What is the magnitude of the average force the wall exerts on the bullet?",
+          "has_diagram": false,
+          "options": {
+            "A": "25N",
+            "B": "50N",
+            "C": "250N",
+            "D": "5 000N",
+            "E": "25 000N"
+          },
+          "correct_answer": "E",
+          "explanation": "u = 500ms⁻¹; v = 0; s = 0.25m. v² = u² + 2as -> 0² = 500² + 2(a)(0.25) -> a = -500 000ms⁻². F = ma = 0.05 x 5 x 10⁵ = 25 000 N."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "1986:Q13",
+          "question": "A constant force of magnitude F acts on an object of mass 0.04kg initially at rest at a point O. If the speed of the object when it has moved 50m from O is 500ms⁻¹, what is the value of F?",
+          "has_diagram": false,
+          "options": {
+            "A": "0.4N",
+            "B": "100.0N",
+            "C": "250.0N",
+            "D": "1000.0N"
+          },
+          "correct_answer": "B",
+          "explanation": "v² = u² + 2as -> 500² = 0² + 2 x a x 50 -> a = 2 500ms⁻². F = ma = 0.04 x 2500 = 100N."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "1986:Q15",
+          "question": "A 1000kg elevator is descending vertically with an acceleration of 1.0ms⁻², if the acceleration due to gravity is 10.0ms⁻², the tension in the suspending cable is",
+          "has_diagram": false,
+          "options": {
+            "A": "1.0N",
+            "B": "10.0N",
+            "C": "9 000.0N",
+            "D": "11 000.0N"
+          },
+          "correct_answer": "C",
+          "explanation": "T = m(g - a) = 1000(10 - 1) = 9 000N."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "1987:Q4",
+          "question": "A jet engine develops a thrust of 270Ns when the velocity of the exhaust gases relative to the engine is 300ms⁻¹. What is the mass of the material ejected per second?",
+          "has_diagram": false,
+          "options": {
+            "A": "81.00kg",
+            "B": "9.00kg",
+            "C": "0.90kg",
+            "D": "0.09kg"
+          },
+          "correct_answer": "C",
+          "explanation": "I = Ft = mv (since mu = 0) -> 270 = 300m; and m = 0.9kg."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "1987:Q6",
+          "question": "An elevator of mass 4 800kg is supported by a cable which can safely withstand a maximum tension of 60 000N, the maximum upward acceleration the elevator can have is (g = 10ms⁻²)",
+          "has_diagram": false,
+          "options": {
+            "A": "2.5ms⁻²",
+            "B": "5.0ms⁻²",
+            "C": "7.5ms⁻²",
+            "D": "10.0ms⁻²"
+          },
+          "correct_answer": "A",
+          "explanation": "T = m(g + a) -> 60 000 = 4 800(10 + a) -> a = 2.5ms⁻²."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "1988:Q7",
+          "question": "When taking a penalty kick, a footballer applies a force of 30.0N for a period of 0.05s. If the mass of the ball is 0.075kg, calculate the speed with which the ball moves off.",
+          "has_diagram": false,
+          "options": {
+            "A": "4.50ms⁻¹",
+            "B": "11.25ms⁻¹",
+            "C": "20.00ms⁻¹",
+            "D": "45.00ms⁻¹"
+          },
+          "correct_answer": "C",
+          "explanation": "F = m(v - u)/t -> 30 = 0.075 (v - 0)/0.05; and v = 20ms⁻¹."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "1990:Q5",
+          "question": "A particle of mass M which is at rest splits up into two. If the mass and velocity of one of the particles are m and v respectively, calculate the velocity of the second particle.",
+          "has_diagram": false,
+          "options": {
+            "A": "mv / M",
+            "B": "Mv / (M - m)",
+            "C": "mv / (M + m)",
+            "D": "mv / (M - m)"
+          },
+          "correct_answer": "D",
+          "explanation": "Total momentum before and after splitting is zero: mv + (M - m)v2 = 0 -> v2 = - mv / (M - m)."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "1991:Q5",
+          "question": "A body of mass 100g moving with a velocity of 10.0ms⁻¹ collides with a wall. If after the collision, it moves with a velocity of 2.0ms⁻¹ in the opposite direction, calculate the change in momentum.",
+          "has_diagram": false,
+          "options": {
+            "A": "0.8Ns",
+            "B": "1.2Ns",
+            "C": "12.0Ns",
+            "D": "80.0Ns"
+          },
+          "correct_answer": "B",
+          "explanation": "m = 100g = 0.1kg; u = 10ms⁻¹; v = -2ms⁻¹. Change in momentum = mv - mu = 0.1(-2) - 0.1(10) = -1.2Ns."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "1993:Q6",
+          "question": "A rocket burns fuel at the rate of 10kgs⁻¹ and eject it with a velocity of 5 x 10³ms⁻¹. The thrust exerted by the gas on the rocket is",
+          "has_diagram": false,
+          "options": {
+            "A": "2.5 x 10⁷N",
+            "B": "5.0 x 10⁴N",
+            "C": "5.0 x 10²N",
+            "D": "2.0 x 10⁻³N"
+          },
+          "correct_answer": "B",
+          "explanation": "Thrust = mv/t = 10 x 5 x 10³ = 5 x 10⁴N."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "1994:Q2",
+          "question": "If it takes 5.0 hours to drain a container of 540.0cm³ of water, what is the flow rate of water from the container in kgs⁻¹? (Density of water = 1000 kgm⁻³)",
+          "has_diagram": false,
+          "options": {
+            "A": "32.5",
+            "B": "31.5",
+            "C": "30.8",
+            "D": "30.0"
+          },
+          "correct_answer": "D",
+          "explanation": "m = ρV = 1000 x 5.4 x 10⁻⁴ = 5.4 x 10⁻¹kg. Flow rate = Mass / Time = (5.4 x 10⁻¹) / (5 x 60 x 60) = 3 x 10⁻⁵ kgs⁻¹ (Book notes JAMB's predetermined answer was D, corresponding to 30.0 x 10⁻⁶ kgs⁻¹)."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "1995:Q7",
+          "question": "The acceleration of the system shown above is",
+          "has_diagram": true,
+          "diagram_description": "Atwood/inclined pulley system with a 30kg hanging mass connected over a pulley to a 20kg mass on a 30° smooth inclined plane.",
+          "options": {
+            "A": "2ms⁻²",
+            "B": "4ms⁻²",
+            "C": "6ms⁻²",
+            "D": "8ms⁻²"
+          },
+          "correct_answer": "B",
+          "explanation": "m2 g - m1 g sinθ = (m1 + m2)a -> 30(10) - 20(10)(0.5) = (30 + 20)a -> 200 = 50a -> a = 4ms⁻²."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "1997:Q3",
+          "question": "A 5kg block is released from rest on a smooth plane inclined at an angle of 30° to the horizontal. What is its acceleration down the plane? [g = 10ms⁻²]",
+          "has_diagram": false,
+          "options": {
+            "A": "5.0ms⁻²",
+            "B": "5.8ms⁻²",
+            "C": "8.7ms⁻²",
+            "D": "25.0ms⁻²"
+          },
+          "correct_answer": "A",
+          "explanation": "F = mg sinθ = ma; a = g sinθ = 10 x 0.5 = 5ms⁻²."
+        },
+        {
+          "question_number": 21,
+          "exam_reference": "1997:Q4",
+          "question": "An arrow of mass 0.1kg moving with a horizontal velocity of 15ms⁻¹ is shot into a wooden block of mass 0.4 kg lying at rest on a smooth horizontal surface. Their common velocity after impact is",
+          "has_diagram": false,
+          "options": {
+            "A": "15.0ms⁻¹",
+            "B": "7.5ms⁻¹",
+            "C": "3.8ms⁻¹",
+            "D": "3.0ms⁻¹"
+          },
+          "correct_answer": "D",
+          "explanation": "V = (m_A u_A + m_B u_B) / (m_A + m_B) = (0.1(15) + 0.4(0)) / (0.1 + 0.4) = 3ms⁻¹."
+        },
+        {
+          "question_number": 22,
+          "exam_reference": "1997:Q7",
+          "question": "A body of mass 2kg moving vertically upwards has its velocity increased uniformly from 10ms⁻¹ to 40ms⁻¹ in 4s. Neglecting air resistance, calculate the upward vertical force acting on the body. [g=10ms⁻²]",
+          "has_diagram": false,
+          "options": {
+            "A": "15N",
+            "B": "20N",
+            "C": "35N",
+            "D": "45N"
+          },
+          "correct_answer": "C",
+          "explanation": "a = (40 - 10)/4 = 7.5ms⁻². F = m(g + a) = 2(10 + 7.5) = 35N."
+        },
+        {
+          "question_number": 23,
+          "exam_reference": "1998:Q5",
+          "question": "A ball of mass 0.15kg is kicked against a rigid vertical wall with a horizontal velocity of 50ms⁻¹. If it rebounded with a horizontal velocity of 30ms⁻¹, calculate the impulse of the ball on the wall.",
+          "has_diagram": false,
+          "options": {
+            "A": "3.0Ns",
+            "B": "4.5Ns",
+            "C": "7.5Ns",
+            "D": "12.0Ns"
+          },
+          "correct_answer": "D",
+          "explanation": "Impulse = change in momentum = 0.15(30) - 0.15(-50) = 12Ns."
+        },
+        {
+          "question_number": 24,
+          "exam_reference": "1998:Q7",
+          "question": "In an experiment, a constant force is applied to several masses (m) and the corresponding accelerations (a) are measured. Which of the following graphs correctly represents the experiment?",
+          "has_diagram": true,
+          "diagram_description": "Four graphs: I (a vs m sloping down linearly), II (a vs 1/m sloping down), III (a vs 1/m linear through origin), IV (a vs m hyperbola curving down).",
+          "options": {
+            "A": "III and IV only",
+            "B": "II and IV only",
+            "C": "I and III only",
+            "D": "I and II only"
+          },
+          "correct_answer": "A",
+          "explanation": "F = ma -> a = F/m. Thus a is directly proportional to 1/m (graph III) and inversely proportional to m (graph IV)."
+        },
+        {
+          "question_number": 25,
+          "exam_reference": "1998:Q9",
+          "question": "A bullet fired at a wooden block of thickness 0.15m manages to penetrate the block. If the mass of the bullet is 0.025kg and the average resisting force of the wood is 7.5 x 10³N, calculate the speed of the bullet just before it hits the wooden block.",
+          "has_diagram": false,
+          "options": {
+            "A": "450ms⁻¹",
+            "B": "400ms⁻¹",
+            "C": "300ms⁻¹",
+            "D": "250ms⁻¹"
+          },
+          "correct_answer": "C",
+          "explanation": "a = -F/m = -7.5 x 10³ / 0.025 = -300 000ms⁻². Using v² = u² + 2as -> 0² = u² + 2(-3 x 10⁵)(0.15) -> u = 300ms⁻¹."
+        },
+        {
+          "question_number": 26,
+          "exam_reference": "1999:Q2",
+          "question": "A lead bullet of mass 0.05kg is fired with a velocity of 200ms⁻¹ into a lead block of mass 0.95 kg. Given that the lead block can move freely, the final kinetic energy after impact is",
+          "has_diagram": false,
+          "options": {
+            "A": "50J",
+            "B": "100J",
+            "C": "150J",
+            "D": "200J"
+          },
+          "correct_answer": "A",
+          "explanation": "V = (0.05(200) + 0.95(0)) / (0.05 + 0.95) = 10ms⁻¹. Final K.E. = 1/2 (m_A + m_B) V² = 1/2 (1.0)(10)² = 50J."
+        },
+        {
+          "question_number": 27,
+          "exam_reference": "1999:Q6",
+          "question": "Two bodies have masses in the ratio 3:1. They experience forces which impart to them accelerations in the ratio 2:9 respectively. Find the ratio of the forces the masses experience.",
+          "has_diagram": false,
+          "options": {
+            "A": "1:4",
+            "B": "2:1",
+            "C": "2:3",
+            "D": "2:5"
+          },
+          "correct_answer": "C",
+          "explanation": "F1 / F2 = (m1 / m2) x (a1 / a2) = (3 / 1) x (2 / 9) = 2 / 3 -> 2:3."
+        },
+        {
+          "question_number": 28,
+          "exam_reference": "2000:Q11",
+          "question": "A rope is being used to pull a mass of 10kg vertically upward. Determine the tension in the rope if, starting from rest, the mass acquires a velocity of 4ms⁻¹ in 8s.",
+          "has_diagram": false,
+          "options": {
+            "A": "105N",
+            "B": "95N",
+            "C": "50N",
+            "D": "5N"
+          },
+          "correct_answer": "A",
+          "explanation": "a = (v - u)/t = (4 - 0)/8 = 0.5ms⁻². T = m(g + a) = 10(10 + 0.5) = 105N."
+        },
+        {
+          "question_number": 29,
+          "exam_reference": "2002:Q1",
+          "question": "If the total force acting on a particle is zero, the linear momentum will",
+          "has_diagram": false,
+          "options": {
+            "A": "increase then decrease",
+            "B": "be constant",
+            "C": "increase",
+            "D": "decrease."
+          },
+          "correct_answer": "B",
+          "explanation": "mu - mv = Ft. If F = 0, then mu = mv (initial momentum = final momentum)."
+        },
+        {
+          "question_number": 30,
+          "exam_reference": "2002:Q9",
+          "question": "A body weighing 80N stands in an elevator that is about to move. The force exerted by the floor on the body as the elevator moves upwards with an acceleration of 5ms⁻² is",
+          "has_diagram": false,
+          "options": {
+            "A": "160N",
+            "B": "120N",
+            "C": "80N",
+            "D": "40N"
+          },
+          "correct_answer": "B",
+          "explanation": "W = mg -> m = 80/10 = 8kg. R = T = m(g + a) = 8(10 + 5) = 120N."
+        },
+        {
+          "question_number": 31,
+          "exam_reference": "2003:Q7",
+          "question": "A force of 100N is used to kick a football of mass 0.8kg. Find the velocity with which the ball moves if it takes 0.8s to be kicked",
+          "has_diagram": false,
+          "options": {
+            "A": "32ms⁻²",
+            "B": "50ms⁻²",
+            "C": "64ms⁻²",
+            "D": "100ms⁻²"
+          },
+          "correct_answer": "D",
+          "explanation": "F = m(v - u)/t -> 100 = 0.8(v - 0)/0.8 -> v = 100ms⁻¹."
+        },
+        {
+          "question_number": 32,
+          "exam_reference": "2004:Q14",
+          "question": "I. Jet-propelled aircraft II. Rocket propulsion III. The recoil of a gun IV. A person walking. Which of the above is based on Newton's third law of motion?",
+          "has_diagram": false,
+          "options": {
+            "A": "I, II, III and IV",
+            "B": "I and III only",
+            "C": "I and II only",
+            "D": "I, II and III only."
+          },
+          "correct_answer": "A",
+          "explanation": "In each case, a reaction is equal but opposite in direction to an original action that causes the movement."
+        },
+        {
+          "question_number": 33,
+          "exam_reference": "2009:Q7",
+          "question": "A body of mass 12kg travelling at 4.2ms⁻¹ collides with a second body of mass 18kg at rest. Calculate their common velocity if the two bodies coalesce after collision.",
+          "has_diagram": false,
+          "options": {
+            "A": "1.5ms⁻¹",
+            "B": "1.4ms⁻¹",
+            "C": "2.1ms⁻¹",
+            "D": "1.7ms⁻¹"
+          },
+          "correct_answer": "D",
+          "explanation": "V = (m1 u1 + m2 u2) / (m1 + m2) = (12(4.2) + 18(0)) / (12 + 18) = 1.68ms⁻¹ (~1.7ms⁻¹)."
+        },
+        {
+          "question_number": 34,
+          "exam_reference": "2011:Q4",
+          "question": "A man standing on a lift that is descending does not feel any weight because",
+          "has_diagram": false,
+          "options": {
+            "A": "There is no reaction from the floor of the lift",
+            "B": "There is no gravitational pull on the man in the lift",
+            "C": "The inside of the lift is airtight",
+            "D": "The lift is in vacuum."
+          },
+          "correct_answer": "A",
+          "explanation": "See Q2. When a lift falls freely with acceleration a = g, reaction T = m(g - g) = 0."
+        },
+        {
+          "question_number": 35,
+          "exam_reference": "2013:Q7",
+          "question": "Calculate the apparent weight loss of a man weighing 70kg in an elevator moving downwards with an acceleration of 1.5ms⁻² [g = 10ms⁻²]",
+          "has_diagram": false,
+          "options": {
+            "A": "686N",
+            "B": "595N",
+            "C": "581N",
+            "D": "105N"
+          },
+          "correct_answer": "D",
+          "explanation": "Apparent weight: T = m(g - a) = 70(10 - 1.5) = 595N. Normal weight: W = mg = 700N. Weight loss = 700 - 595 = 105N."
+        },
+        {
+          "question_number": 36,
+          "exam_reference": "2015:Q4",
+          "question": "What force has to be exerted on a mass 60kg to give it an acceleration of 10ms⁻² vertically upwards? [g = 10ms⁻²]",
+          "has_diagram": false,
+          "options": {
+            "A": "600N",
+            "B": "1 200N",
+            "C": "400N",
+            "D": "300N"
+          },
+          "correct_answer": "B",
+          "explanation": "F - mg = ma -> F = m(g + a) = 60(10 + 10) = 1 200N."
+        },
+        {
+          "question_number": 37,
+          "exam_reference": "2016:Q1",
+          "question": "When an x-ray collides elastically with a free electron, there is conservation of",
+          "has_diagram": false,
+          "options": {
+            "A": "neither momentum nor energy",
+            "B": "both momentum and energy",
+            "C": "energy but not momentum",
+            "D": "momentum but not energy"
+          },
+          "correct_answer": "B",
+          "explanation": "See Q26. Both momentum and kinetic energy are conserved in an elastic collision."
+        },
+        {
+          "question_number": 38,
+          "exam_reference": "2018:Q3",
+          "question": "The tendency of a body to remain at rest when a force is applied to it is called",
+          "has_diagram": false,
+          "options": {
+            "A": "impulse",
+            "B": "momentum",
+            "C": "inertia",
+            "D": "friction"
+          },
+          "correct_answer": "C",
+          "explanation": "The tendency/reluctance/hesitation/unwillingness of a body to move when at rest or to stop when already moving is called inertia."
+        },
+        {
+          "question_number": 39,
+          "exam_reference": "2018:Q4",
+          "question": "A ball of mass 5.0kg hits a smooth vertical wall normally with a speed of 2ms⁻¹. Determine the magnitude of the resulting impulse.",
+          "has_diagram": false,
+          "options": {
+            "A": "20.0kgms⁻¹",
+            "B": "10.0kgms⁻¹",
+            "C": "5.0kgms⁻¹",
+            "D": "2.5kgms⁻¹"
+          },
+          "correct_answer": "A",
+          "explanation": "I = Ft = mv - mu = m(v - u); with v = 2ms⁻¹ and u = -2ms⁻¹, I = 5[2 - (-2)] = 20kgms⁻¹."
+        },
+        {
+          "question_number": 40,
+          "exam_reference": "2018:Q24",
+          "question": "A body of mass 100g moving with a velocity of 10.0ms⁻¹ collides with a wall if after collision it moves with a velocity of 2.0ms⁻¹ in the opposite direction, calculate the change in momentum",
+          "has_diagram": false,
+          "options": {
+            "A": "0.8Ns",
+            "B": "1.2Ns",
+            "C": "12.0Ns",
+            "D": "80.0Ns"
+          },
+          "correct_answer": "B",
+          "explanation": "Change in momentum = m(v - u) = 0.1(-2 - 10) = -1.2Ns."
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "title": "CIRCULAR MOTION. SIMPLE HARMONIC MOTION",
+      "total_questions": 34,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "1978:Q11",
+          "question": "The force required to make an object of mass m, travelling with velocity v, turn in a circle of radius r is",
+          "has_diagram": false,
+          "options": {
+            "A": "mv² / r",
+            "B": "mr² / v",
+            "C": "mr / v",
+            "D": "mv / r²",
+            "E": "mv / r"
+          },
+          "correct_answer": "A",
+          "explanation": "This force which restrains the body in the circular path is called the centripetal force F_r = ma = mv² / r."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "1979:Q7",
+          "question": "If in a simple pendulum experiment the length of the inextensible string is increased by a factor of four, its period is increased by a factor of",
+          "has_diagram": false,
+          "options": {
+            "A": "4",
+            "B": "π/4",
+            "C": "1/4",
+            "D": "2π",
+            "E": "2"
+          },
+          "correct_answer": "E",
+          "explanation": "For a simple pendulum: T = 2π √(L/g) -> T ∝ √L. With L2 = 4L1, T2 / T1 = √(4L1 / L1) = 2."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "1981:Q46",
+          "question": "The relationship between the period T and the length L of a simple pendulum is T = 2π(L/g)^(1/2). From experimental data of T and L, one can obtain the following graphs: (i) T vs. L (ii) T vs. L² (iii) T² vs. L (iv) T vs √L (v) log T vs. log L. Which of the graphs are linear?",
+          "has_diagram": false,
+          "options": {
+            "A": "All",
+            "B": "Only (i) and (ii)",
+            "C": "Only (iii) and (iv)",
+            "D": "(iii), (iv) and (v)",
+            "E": "None of them."
+          },
+          "correct_answer": "D",
+          "explanation": "T² vs L, T vs √L, and log T vs log L all produce straight line graphs."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "1982:Q11",
+          "question": "The force responsible for holding the moon in its orbits around the earth against the gravitational pull of the earth is",
+          "has_diagram": false,
+          "options": {
+            "A": "centrifugal",
+            "B": "rotational",
+            "C": "reaction",
+            "D": "centripetal",
+            "E": "tractional."
+          },
+          "correct_answer": "A",
+          "explanation": "See Q1. Note: The gravitational pull constitutes the centripetal force and it is an action while centrifugal force is its corresponding reaction on the same body (Book key lists 4A)."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "1984:Q23",
+          "question": "A simple pendulum, 0.6m long, has a period of 1.5s. What is the period of a similar pendulum 0.4m long in the same location?",
+          "has_diagram": false,
+          "options": {
+            "A": "1.5 √(2/3)",
+            "B": "1.5 √(3/2)",
+            "C": "2.25s",
+            "D": "1.00s",
+            "E": "2.00s"
+          },
+          "correct_answer": "A",
+          "explanation": "T2 / T1 = √(L2 / L1) -> T2 / 1.5 = √(0.4 / 0.6) -> T2 = 1.5 √(2/3)."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "1984:Q26",
+          "question": "A particle moves in a circular orbit of radius 0.02m. If the speed of the particle is 0.88ms⁻¹, calculate its frequency in cycles per second.",
+          "has_diagram": false,
+          "options": {
+            "A": "2.0",
+            "B": "7.0",
+            "C": "8.8",
+            "D": "14.0",
+            "E": "17.6"
+          },
+          "correct_answer": "B",
+          "explanation": "ω = v / r = 0.88 / 0.02 = 44 rads⁻¹. f = ω / 2π = 44 / (2 x 22/7) = 7Hz = 7 cycles/sec."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "1985:Q2",
+          "question": "A simple pendulum with a period of 2.0s has its length doubled. Its new period is",
+          "has_diagram": false,
+          "options": {
+            "A": "1.00s",
+            "B": "1.41s",
+            "C": "0.35s",
+            "D": "2.83s",
+            "E": "4.00s"
+          },
+          "correct_answer": "D",
+          "explanation": "T2 = T1 √(L2 / L1) = 2√2 = 2.828s (~2.83s)."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "1986:Q8",
+          "question": "Which of the following assumptions is made in a simple pendulum experiment? The",
+          "has_diagram": false,
+          "options": {
+            "A": "Suspending string is inextensible",
+            "B": "Bob has a finite size",
+            "C": "Bob has a definite mass",
+            "D": "Initial angle of oscillation must be large."
+          },
+          "correct_answer": "A",
+          "explanation": "The bob on the inextensible string need not be of a specific mass although it must be heavy enough to prevent draught while the initial angle of oscillation must be small."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "1986:Q16",
+          "question": "A ball attached to one end of a string moves anticlockwise around a circle whose centre is O. If the string suddenly breaks when the ball is at point P, along which of the following paths will it move?",
+          "has_diagram": true,
+          "diagram_description": "Circle with centre O and ball at rightmost point P moving anticlockwise; paths A (outward radial), B (upward tangent), C (inward radial), D (curved).",
+          "options": {
+            "A": "Path A (radially outward)",
+            "B": "Path B (tangentially upward)",
+            "C": "Path C (radially inward)",
+            "D": "Path D (curved)"
+          },
+          "correct_answer": "B",
+          "explanation": "The ball moves at a tangent to the circle (See Q1)."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "1988:Q1",
+          "question": "Which of the following diagrams correctly represents the relationship between the time (T) of swing of a simple pendulum and its length (L)?",
+          "has_diagram": true,
+          "diagram_description": "Four graphs: A (L vs T curve), B (T² vs L straight line through origin), C (T² vs 1/L curve), D (L vs T curve).",
+          "options": {
+            "A": "Graph A (L vs T)",
+            "B": "Graph B (T² vs L linear through origin)",
+            "C": "Graph C (T² vs 1/L)",
+            "D": "Graph D (L vs T)"
+          },
+          "correct_answer": "B",
+          "explanation": "See Q5. T² against L produces a straight line through the origin with slope equal to 4π²/g."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "1989:Q6",
+          "question": "A simple pendulum of mass, m moves along an arc of a circle radius R in a vertical plane as shown in the figure above. What is the work done by gravity in a downward swing through the angle θ to 0°?",
+          "has_diagram": true,
+          "diagram_description": "Simple pendulum of length R displaced by angle θ from vertical.",
+          "options": {
+            "A": "mgRsinθ",
+            "B": "mgR (1 - cosθ)",
+            "C": "mgR",
+            "D": "mgR(1 - sinθ)"
+          },
+          "correct_answer": "B",
+          "explanation": "h = R - R cosθ = R(1 - cosθ). The work done by gravity is W = mgh = mgR(1 - cosθ)."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "1991:Q4",
+          "question": "An object moves with uniform speed round a circle. Its acceleration has",
+          "has_diagram": false,
+          "options": {
+            "A": "Constant magnitude and constant direction.",
+            "B": "Constant magnitude and varying direction.",
+            "C": "Varying magnitude and constant direction",
+            "D": "Varying magnitude and varying direction."
+          },
+          "correct_answer": "B",
+          "explanation": "Since the direction of v changes, the direction of a also changes so that at any point a is perpendicular to v (directed towards centre)."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "1991:Q23",
+          "question": "A boy timed 30 oscillations of a certain pendulum thrice and obtained 1 min. 10s, 1min. 12s and 1 min. 7s respectively. The mean period of oscillation of the pendulum is",
+          "has_diagram": false,
+          "options": {
+            "A": "0.14s",
+            "B": "0.43s",
+            "C": "2.32s",
+            "D": "6.97s"
+          },
+          "correct_answer": "C",
+          "explanation": "T1 = 70/30 = 2.33s; T2 = 72/30 = 2.40s; T3 = 67/30 = 2.23s. Mean period = (2.33 + 2.40 + 2.23)/3 = 2.32s."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "1992:Q2",
+          "question": "Which of the following affects the period of a simple pendulum? I. Mass of the pendulum bob II. Length of the pendulum III. Acceleration due to gravity.",
+          "has_diagram": false,
+          "options": {
+            "A": "I, II and III",
+            "B": "II and III only",
+            "C": "I and III only",
+            "D": "I and II only."
+          },
+          "correct_answer": "B",
+          "explanation": "Mass is not part of the equation T = 2π √(L/g)."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "1994:Q6",
+          "question": "Which of the following is TRUE of a particle moving in a horizontal circle with constant angular velocity?",
+          "has_diagram": false,
+          "options": {
+            "A": "The energy is constant but the linear momentum varies",
+            "B": "The linear momentum is constant but the energy varies.",
+            "C": "Both energy and linear momentum are constant.",
+            "D": "The speed and the linear velocity are both constant."
+          },
+          "correct_answer": "A",
+          "explanation": "Energy is a scalar quantity; its value is solely determined by E = 1/2 mv² while momentum is a vector quantity defined by P = mv with ever-changing direction."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "1995:Q2",
+          "question": "The length of a displaced pendulum bob which passes its lowest point twice every second is [g = 10ms⁻²]",
+          "has_diagram": false,
+          "options": {
+            "A": "0.25m",
+            "B": "0.45m",
+            "C": "0.58m",
+            "D": "1.00m"
+          },
+          "correct_answer": "A",
+          "explanation": "To make one complete cycle, the bob passes through the lowest point twice -> T = 1 second / 1 cycle = 1s. L = gT² / 4π² = (10 x 1²) / (4 x 3.142²) = 0.25m."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "1997:Q6",
+          "question": "Which of the following with respect to a body performing simple harmonic motion are in phase?",
+          "has_diagram": false,
+          "options": {
+            "A": "Displacement and velocity of the body.",
+            "B": "Displacement and force on the body",
+            "C": "Velocity and acceleration of the body.",
+            "D": "Force acting on the body and the acceleration."
+          },
+          "correct_answer": "D",
+          "explanation": "The restoring force and the acceleration are in phase and are directed towards the equilibrium position."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "1999:Q8",
+          "question": "A particle of mass 10⁻²kg is fixed to the tip of a fan blade which rotates with angular velocity of 100 rad s⁻¹. If the radius of the blade is 0.2m, the centripetal force is",
+          "has_diagram": false,
+          "options": {
+            "A": "2N",
+            "B": "20N",
+            "C": "200N",
+            "D": "400N"
+          },
+          "correct_answer": "B",
+          "explanation": "F = mrω² = 10⁻² x 0.2 x 100² = 20N."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "2000:Q5",
+          "question": "A simple pendulum has a period of 17.0s. When the length is shortened by 1.5m, its period is 8.5s. Calculate the original length of the pendulum.",
+          "has_diagram": false,
+          "options": {
+            "A": "1.5m",
+            "B": "2.0m",
+            "C": "3.0m",
+            "D": "4.0m"
+          },
+          "correct_answer": "B",
+          "explanation": "(T2 / T1)² = L2 / L1 -> (8.5 / 17)² = (L - 1.5) / L -> 1/4 = (L - 1.5) / L -> L = 2.0m."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "2000:Q7",
+          "question": "I. Its velocity is constant II. No work is done on the body III. It has constant acceleration away from the center IV. The centripetal force is directed towards the center. Which combination of the above is true of a body moving with constant speed in a circular track?",
+          "has_diagram": false,
+          "options": {
+            "A": "I and III",
+            "B": "I and IV",
+            "C": "II and III",
+            "D": "II and IV"
+          },
+          "correct_answer": "B",
+          "explanation": "See Q1 (Note: Book key prints 20B; physically II and IV are true because velocity direction changes)."
+        },
+        {
+          "question_number": 21,
+          "exam_reference": "2002:Q12",
+          "question": "A particle in circular motion performs 30 oscillations in 6s. Its angular velocity is",
+          "has_diagram": false,
+          "options": {
+            "A": "10π rads⁻¹",
+            "B": "5π rads⁻¹",
+            "C": "6π rads⁻¹",
+            "D": "5π rads⁻¹"
+          },
+          "correct_answer": "A",
+          "explanation": "30 oscillations = 60π rad. Angular velocity ω = θ / t = 60π / 6 = 10π rads⁻¹."
+        },
+        {
+          "question_number": 22,
+          "exam_reference": "2003:Q10",
+          "question": "A piece of stone attached to one end of a string is whirled round in horizontal circle and the string suddenly cuts. The stone will fly off in a direction",
+          "has_diagram": false,
+          "options": {
+            "A": "perpendicular to the circular path.",
+            "B": "parallel to the circular path",
+            "C": "tangential to the circular path",
+            "D": "towards the centre of the circle."
+          },
+          "correct_answer": "C",
+          "explanation": "Because the velocity of the stone is always tangential to the circular path (See Q1)."
+        },
+        {
+          "question_number": 23,
+          "exam_reference": "2007:Q44",
+          "question": "A car of mass 1500kg goes round a circular curve of radius 50m at a speed of 40ms⁻¹. The magnitude of the centripetal force on the car is",
+          "has_diagram": false,
+          "options": {
+            "A": "1.2 x 10³N",
+            "B": "1.2 x 10⁴N",
+            "C": "4.8 x 10³ N.",
+            "D": "4.8 x 10⁴N."
+          },
+          "correct_answer": "D",
+          "explanation": "F_r = mv² / r = (1 500 x 40²) / 50 = 48 000N = 4.8 x 10⁴N."
+        },
+        {
+          "question_number": 24,
+          "exam_reference": "2007:Q48",
+          "question": "A gramophone record takes 5s to reach its constant angular velocity of 4π rads⁻¹ from rest. Find its constant angular acceleration.",
+          "has_diagram": false,
+          "options": {
+            "A": "20.0π rads⁻²",
+            "B": "1.3π rads⁻²",
+            "C": "0.8π rads⁻²",
+            "D": "0.4π rads⁻²"
+          },
+          "correct_answer": "C",
+          "explanation": "α = (ω2 - ω1) / t = (4π - 0) / 5 = 0.8π rads⁻²."
+        },
+        {
+          "question_number": 25,
+          "exam_reference": "2007:Q50",
+          "question": "From the diagram above, the bob of the pendulum has the fastest speed at",
+          "has_diagram": true,
+          "diagram_description": "Simple pendulum swinging between extremes W and Z, passing through mid-points Y and lowest equilibrium point X.",
+          "options": {
+            "A": "W.",
+            "B": "Z.",
+            "C": "Y.",
+            "D": "X."
+          },
+          "correct_answer": "D",
+          "explanation": "The bob accelerates from Z to X; decelerates from X to W; it accelerates from W to X and decelerates from X to Z. Hence v = Maximum at X, v = 0 at W and Z."
+        },
+        {
+          "question_number": 26,
+          "exam_reference": "2008:Q5",
+          "question": "A force F is required to keep a 5kg mass moving round a cycle [of radius 3.5m at 7ms⁻¹]. What is the speed, if the force is tripled?",
+          "has_diagram": false,
+          "options": {
+            "A": "4.0ms⁻¹",
+            "B": "6.6ms⁻¹",
+            "C": "12.1ms⁻¹",
+            "D": "21.0ms⁻¹"
+          },
+          "correct_answer": "C",
+          "explanation": "F = mv² / r = (5 x 7²) / 3.5 = 70N. If F is tripled: 3F = 210N -> 210 = (5 x v²) / 3.5 -> v = 12.12ms⁻¹."
+        },
+        {
+          "question_number": 27,
+          "exam_reference": "2008:Q6",
+          "question": "If a wheel 1.2 m in diameter rotates at one revolution per second, calculate the velocity of the wheel.",
+          "has_diagram": false,
+          "options": {
+            "A": "3.6ms⁻¹",
+            "B": "3.8ms⁻¹",
+            "C": "4.0ms⁻¹",
+            "D": "7.5ms⁻¹"
+          },
+          "correct_answer": "B",
+          "explanation": "v = Circumference / Time = πD / t = 3.142 x 1.2 = 3.8ms⁻¹."
+        },
+        {
+          "question_number": 28,
+          "exam_reference": "2008:Q10",
+          "question": "What is the frequency of vibration if the balance wheel of a wrist-watch makes 90 revolutions in 25s?",
+          "has_diagram": false,
+          "options": {
+            "A": "0.01Hz",
+            "B": "0.04Hz",
+            "C": "2.27 Hz",
+            "D": "3.60 Hz"
+          },
+          "correct_answer": "D",
+          "explanation": "F = n / t = 90 / 25 = 3.6 rev. s⁻¹ = 3.6Hz."
+        },
+        {
+          "question_number": 29,
+          "exam_reference": "2009:Q9",
+          "question": "I. The motion of the tyres of a moving car. II. The motion of a loaded test tube oscillating vertically. III. The beating of the heart. IV. A stone tied to a string and whirled round. V. The motion of the pistons in a gasoline engine. Which of the motions above is simple harmonic?",
+          "has_diagram": false,
+          "options": {
+            "A": "III, IV and V only",
+            "B": "II, III and V only",
+            "C": "II, III and IV only",
+            "D": "I, II and III only"
+          },
+          "correct_answer": "B",
+          "explanation": "I and IV are circular motion; II, III and V are oscillatory/simple harmonic motion."
+        },
+        {
+          "question_number": 30,
+          "exam_reference": "2011:Q6",
+          "question": "An object of mass 2kg moves with a velocity of 10ms⁻¹ round a circle of radius 4 m. Calculate the centripetal force on the object.",
+          "has_diagram": false,
+          "options": {
+            "A": "50N",
+            "B": "40N",
+            "C": "25 N",
+            "D": "100 N"
+          },
+          "correct_answer": "A",
+          "explanation": "F = (2 x 10²) / 4 = 50N."
+        },
+        {
+          "question_number": 31,
+          "exam_reference": "2012:Q9",
+          "question": "If a freely suspended object is pulled to one side and released, it oscillates about the point of suspension because the",
+          "has_diagram": false,
+          "options": {
+            "A": "acceleration is directly proportional to the displacement.",
+            "B": "motion is directed away from the equilibrium point",
+            "C": "acceleration is directly proportional to the square of the displacement",
+            "D": "velocity is minimum at the equilibrium point."
+          },
+          "correct_answer": "A",
+          "explanation": "See Q1. In SHM, acceleration is directly proportional to displacement and directed towards the equilibrium position."
+        },
+        {
+          "question_number": 32,
+          "exam_reference": "2012:Q10",
+          "question": "An object moves in a circular path of radius 0.5m with a speed of 1ms⁻¹. What is its angular velocity?",
+          "has_diagram": false,
+          "options": {
+            "A": "8 rads⁻¹",
+            "B": "4 rads⁻¹",
+            "C": "2 rads⁻¹",
+            "D": "1 rads⁻¹"
+          },
+          "correct_answer": "C",
+          "explanation": "v = rω; ω = v / r = 1 / 0.5 = 2 rads⁻¹."
+        },
+        {
+          "question_number": 33,
+          "exam_reference": "2013:Q5",
+          "question": "A simple pendulum of length 0.4m has a period of 2s. What is the period a similar pendulum of length 0.8m at the same place?",
+          "has_diagram": false,
+          "options": {
+            "A": "8s",
+            "B": "4s",
+            "C": "2√2s",
+            "D": "√2s"
+          },
+          "correct_answer": "C",
+          "explanation": "T2 / T1 = √(L2 / L1) -> T2 = 2 √(0.8 / 0.4) = 2√2s."
+        },
+        {
+          "question_number": 34,
+          "exam_reference": "2018:Q14",
+          "question": "A body weighing 100N moves with a speed of 5ms⁻¹ in a horizontal circular path of radius 5m. Calculate the magnitude of the centripetal force acting on the body [g=10ms⁻²]",
+          "has_diagram": false,
+          "options": {
+            "A": "10N",
+            "B": "50N",
+            "C": "75N",
+            "D": "100N"
+          },
+          "correct_answer": "B",
+          "explanation": "m = W / g = 100 / 10 = 10kg. F = mv² / r = (10 x 5²) / 5 = 50N."
+        }
+      ]
+    },
+    {
+      "chapter": 5,
+      "title": "GRAVITATIONAL FIELD. MASS AND WEIGHT. SATELLITE",
+      "total_questions": 24,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "1980:Q1",
+          "question": "Which of the following statements is true of the law of universal gravitation?",
+          "has_diagram": false,
+          "options": {
+            "A": "Any two bodies attract each other with a force which is proportional to the difference of their masses.",
+            "B": "Any two bodies attract each other with a force which is inversely proportional to the square of the distance between them",
+            "C": "Any two bodies attract each other with a force which is proportional to the product of their masses and inversely proportional to the square of the distance between them.",
+            "D": "Any two bodies attract each other with a force which is directly proportional to the square of the distance between them.",
+            "E": "Any two bodies attract each other with a force which is proportional to the sum of their masses."
+          },
+          "correct_answer": "C",
+          "explanation": "F = G m1 m2 / r² or F ∝ m1 m2 / r²."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "1983:Q6",
+          "question": "The force with which an object is attracted to the earth is called its",
+          "has_diagram": false,
+          "options": {
+            "A": "Acceleration",
+            "B": "Mass",
+            "C": "Gravity",
+            "D": "Impulse",
+            "E": "Weight."
+          },
+          "correct_answer": "E",
+          "explanation": "While gravity is the concept of the earth's pull on the body of mass m, the force F (= W = mg) is called its weight."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "1993:Q7",
+          "question": "The force experienced by an object of mass 60.0kg in the moon's gravitational field is 1.002 x 10²N. What is the intensity of the gravitational field?",
+          "has_diagram": false,
+          "options": {
+            "A": "0.60Nkg⁻¹",
+            "B": "1.67Nkg⁻¹",
+            "C": "6.12 x 10²Nkg⁻¹",
+            "D": "9.81ms⁻¹"
+          },
+          "correct_answer": "B",
+          "explanation": "Gravitational field intensity is force per unit mass: g_m = (1.002 x 10²) / 60 = 1.67Nkg⁻¹ = 1.67ms⁻²."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "1995:Q8",
+          "question": "What is the acceleration due to gravity 'g' on the moon, if g is 10ms⁻² on the earth?",
+          "has_diagram": false,
+          "options": {
+            "A": "0.10ms⁻²",
+            "B": "0.74 ms⁻²",
+            "C": "1.67ms⁻²",
+            "D": "10.00ms⁻²"
+          },
+          "correct_answer": "C",
+          "explanation": "g_m / g_e = M_m / M_e (~1/6 of Earth's gravity = 1.67ms⁻²)."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "1995:Q9",
+          "question": "A body is projected from the earth's surface with the intention of letting it escape from the earth's gravitational field. What is the minimum escape velocity of the body?",
+          "has_diagram": false,
+          "options": {
+            "A": "14kms⁻¹",
+            "B": "13kms⁻¹",
+            "C": "12kms⁻¹",
+            "D": "11kms⁻¹"
+          },
+          "correct_answer": "D",
+          "explanation": "V_e = √(2gR) = √(2 x 10 x 6.4 x 10⁶) = 11314ms⁻¹ = 11.314kms⁻¹ (~11kms⁻¹)."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "1997:Q8",
+          "question": "A planet has mass m1 and is at a distance r1 from the sun. A second planet has mass m2 = 10m1 and is at a distance of r2 = 2r1 from the sun. Determine the ratio of the gravitational force experienced by the planets.",
+          "has_diagram": false,
+          "options": {
+            "A": "1:5",
+            "B": "2:5",
+            "C": "3:5",
+            "D": "4:5"
+          },
+          "correct_answer": "B",
+          "explanation": "F1 = G M m1 / r1²; F2 = G M (10m1) / (2r1)² = 10 G M m1 / 4r1². F1 / F2 = 4 / 10 -> 2:5."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "1998:Q6",
+          "question": "The force of attraction between two point masses is 10⁻⁴ N when the distance between them is 0.18m. If the distance is reduced to 0.06m, calculate the force.",
+          "has_diagram": false,
+          "options": {
+            "A": "1.1 x 10⁻⁵N",
+            "B": "3.3 x 10⁻⁵N",
+            "C": "3.0x 10⁻⁴N",
+            "D": "9.0 x 10⁻⁴N"
+          },
+          "correct_answer": "D",
+          "explanation": "F ∝ 1/r² -> F2 = F1 (r1 / r2)² = 10⁻⁴ (0.18 / 0.06)² = 9.0 x 10⁻⁴N."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "2001:Q7",
+          "question": "I. The earth is not spherical but elliptical in shape. II. Variation in latitude and longitude. III. Rotation of the earth on its axis. IV. Variation in the density of the earth. On which combination of the above does the weight of an object vary on the earth's surface?",
+          "has_diagram": false,
+          "options": {
+            "A": "I, II, III and IV.",
+            "B": "II, III and IV only",
+            "C": "I, II and III only",
+            "D": "I and II only."
+          },
+          "correct_answer": "A",
+          "explanation": "All four factors affect the local value of g and thus the weight of a body on the Earth's surface."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "2002:Q3",
+          "question": "If the distance between two suspended masses 10kg each is tripled, the gravitational force of attraction between them is reduced by",
+          "has_diagram": false,
+          "options": {
+            "A": "one quarter",
+            "B": "one ninth",
+            "C": "one half",
+            "D": "one third."
+          },
+          "correct_answer": "B",
+          "explanation": "F2 / F1 = (r1 / r2)² = (1 / 3)² = 1 / 9 (one ninth)."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "2003:Q13",
+          "question": "A satellite is in a parking orbit if its period is",
+          "has_diagram": false,
+          "options": {
+            "A": "less than the period of the earth",
+            "B": "more than the period of the earth",
+            "C": "equal to the period of the earth",
+            "D": "the square of the period of the earth"
+          },
+          "correct_answer": "C",
+          "explanation": "Thus the satellite is geosynchronous with the 24-hour period of the earth's rotation and it appears stationary to an observer on earth."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "2004:Q17",
+          "question": "The earth is four times the size of the moon and the acceleration due to gravity on the earth is 80 times that on the moon. The ratio of the mass of the moon to that of the earth is",
+          "has_diagram": false,
+          "options": {
+            "A": "1:320.",
+            "B": "1:1280",
+            "C": "1:80",
+            "D": "1:4."
+          },
+          "correct_answer": "B",
+          "explanation": "g_m / g_e = (M_m / M_e) . (r_e / r_m)² -> 1/80 = (M_m / M_e) . (4/1)² -> M_m / M_e = 1 / (80 x 16) = 1:1280."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "2005:Q32",
+          "question": "A force of 200N acts between two objects at a certain distance apart. The value of the force when the distance is halved is",
+          "has_diagram": false,
+          "options": {
+            "A": "100N.",
+            "B": "200N.",
+            "C": "800N",
+            "D": "400N"
+          },
+          "correct_answer": "C",
+          "explanation": "F ∝ 1/d² -> F2 = F1 (d1 / d2)² = 200 (2 / 1)² = 800N."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "2006:Q17",
+          "question": "If the radius of the earth is 6.4 x 10⁶m, the escape velocity of a satellite from the earth is [g = 10ms⁻²]",
+          "has_diagram": false,
+          "options": {
+            "A": "8.00 x 10³ms⁻¹",
+            "B": "9.00 x 10³ms⁻¹",
+            "C": "1.13 x 10⁴ms⁻¹",
+            "D": "1.27 x 10⁴ms⁻¹"
+          },
+          "correct_answer": "C",
+          "explanation": "v = √(2gR) = √(2 x 10 x 6.4 x 10⁶) = 11314ms⁻¹ = 1.13 x 10⁴ms⁻¹."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "2007:Q43",
+          "question": "Two spheres of masses 5.0 kg and 10.0 kg are 0.3 m apart. Calculate the force of attraction between them.",
+          "has_diagram": false,
+          "options": {
+            "A": "3.71 x 10⁻⁸N.",
+            "B": "3.57 x 10⁻²N",
+            "C": "4.00 x 10²N.",
+            "D": "3.50 x 10⁻¹⁰N."
+          },
+          "correct_answer": "A",
+          "explanation": "F = G M1 M2 / d² = (6.67 x 10⁻¹¹ x 5 x 10) / 0.3² = 3.71 x 10⁻⁸N."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "2009:Q1",
+          "question": "The values of x, y and z respectively in the expression MˣLʸTᶻ for the universal gravitational constant G are",
+          "has_diagram": false,
+          "options": {
+            "A": "2, -3, -2.",
+            "B": "-1, 3, -2.",
+            "C": "-1, 2, -3.",
+            "D": "-2, -1, 3."
+          },
+          "correct_answer": "B",
+          "explanation": "G = Fr² / M1 M2 -> kg⁻¹ m³ s⁻² = M⁻¹ L³ T⁻² -> x = -1, y = 3, z = -2."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "2010:Q6",
+          "question": "An object is weighed at different locations on the earth. What will be the right observation?",
+          "has_diagram": false,
+          "options": {
+            "A": "Both the mass and weight vary",
+            "B": "The weight is constant while the mass varies",
+            "C": "The mass is constant while the weight varies",
+            "D": "Both the mass and weight are constant."
+          },
+          "correct_answer": "C",
+          "explanation": "Mass is universally constant; weight varies from one location to another."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "2012:Q8",
+          "question": "A rocket is fired from the earth's surface to a distant planet. By Newton's law of universal gravitation, the force F will",
+          "has_diagram": false,
+          "options": {
+            "A": "increase as r reduces",
+            "B": "increase as G varies",
+            "C": "remains constant",
+            "D": "increases as r increases"
+          },
+          "correct_answer": "A",
+          "explanation": "F ∝ 1/r², so gravitational force increases as distance r reduces."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "2013:Q2",
+          "question": "When a brick is taken from the earth's surface to the moon, its mass",
+          "has_diagram": false,
+          "options": {
+            "A": "remains constant.",
+            "B": "reduces",
+            "C": "increases.",
+            "D": "becomes zero."
+          },
+          "correct_answer": "A",
+          "explanation": "See Q16. Mass remains constant regardless of location."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "2014:Q8",
+          "question": "Calculate the escape velocity of a satellite launched from the earth's surface if the radius of the earth is 6.4 x 10⁶m [g = 10ms⁻²]",
+          "has_diagram": false,
+          "options": {
+            "A": "25.3km⁻¹",
+            "B": "4.2kms⁻¹",
+            "C": "4.0kms⁻¹",
+            "D": "11.3kms⁻¹"
+          },
+          "correct_answer": "D",
+          "explanation": "See Q13. Escape velocity = 11.3kms⁻¹."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "2014:Q9",
+          "question": "An object of weight 80kg [80N] on earth is taken to a planet where the acceleration due to gravity is one-third of its value on earth. The weight of the object on the planet is [g=10ms⁻²]",
+          "has_diagram": false,
+          "options": {
+            "A": "48N",
+            "B": "12N",
+            "C": "27N",
+            "D": "36N"
+          },
+          "correct_answer": "C",
+          "explanation": "W_planet = 1/3 W_earth = 1/3 x 80 = 26.67N (~27N). (80kg was a typo in JAMB for 80N)."
+        },
+        {
+          "question_number": 21,
+          "exam_reference": "2015:Q1",
+          "question": "A satellite moves in a circular orbit of radius 4R round the earth. The acceleration of the satellite in terms of g is",
+          "has_diagram": false,
+          "options": {
+            "A": "4/g",
+            "B": "g/4",
+            "C": "g/16",
+            "D": "16/g"
+          },
+          "correct_answer": "C",
+          "explanation": "g = G m_e / R². At orbit r = 4R, a = G m_e / (4R)² = g / 16."
+        },
+        {
+          "question_number": 22,
+          "exam_reference": "2015:Q5",
+          "question": "A satellite revolving around the earth is kept on its orbit by",
+          "has_diagram": false,
+          "options": {
+            "A": "centrifugal forces only",
+            "B": "centripetal forces only",
+            "C": "centripetal and frictional forces",
+            "D": "centripetal and centrifugal forces"
+          },
+          "correct_answer": "D",
+          "explanation": "Both forces are important (see Q1 and Chapter 4 Q4)."
+        },
+        {
+          "question_number": 23,
+          "exam_reference": "2016:Q49",
+          "question": "The gravitational potential at a point in a gravitational field is the work done in taking a unit mass from",
+          "has_diagram": false,
+          "options": {
+            "A": "zero to infinity",
+            "B": "infinity to the point",
+            "C": "one point to another point",
+            "D": "a distance to a given point"
+          },
+          "correct_answer": "B",
+          "explanation": "Gravitational potential energy V is given by V = -Gm/r and its unit is Jkg⁻¹ (work done bringing unit mass from infinity to the point)."
+        },
+        {
+          "question_number": 24,
+          "exam_reference": "2017:Q1",
+          "question": "In the earth's gravitational field,",
+          "has_diagram": false,
+          "options": {
+            "A": "work is done when a force moves its point of application around a closed path",
+            "B": "bodies repel themselves when they come close",
+            "C": "energy is released when an object is raised above the ground",
+            "D": "a body experiences no decrease in its deceleration when it moves freely upwards"
+          },
+          "correct_answer": "D",
+          "explanation": "Acceleration of free fall (downwards) or deceleration of upward journey, under gravity, remains constant at 9.8ms⁻²."
+        }
+      ]
+    },
+    {
+      "chapter": 6,
+      "title": "VECTORS. EQUILIBRIUM OF FORCES",
+      "total_questions": 85,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "1978:Q1",
+          "question": "A man walks 1km due east and then 1km due north. His displacement is",
+          "has_diagram": false,
+          "options": {
+            "A": "1km N15°E",
+            "B": "1km N30°E",
+            "C": "√2km N45°E",
+            "D": "√2km N60°E",
+            "E": "2km N75°E."
+          },
+          "correct_answer": "C",
+          "explanation": "Magnitude = √(1² + 1²) = √2 km. Direction: tanθ = 1/1 = 1 -> θ = 45° -> N45°E."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "1978:Q13",
+          "question": "In the diagram below, what is the value of W?",
+          "has_diagram": true,
+          "diagram_description": "Suspended horizontal beam with upward tension T=20N at distance 1m left of pivot G, 25N downward at 2m left of G, and W downward at 1m right of G.",
+          "options": {
+            "A": "5N",
+            "B": "10N",
+            "C": "15N",
+            "D": "20N",
+            "E": "30N"
+          },
+          "correct_answer": "D",
+          "explanation": "Incomplete diagram in booklet; taking moments/balancing forces gives W = 20N (Book key lists 2D)."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "1979:Q25",
+          "question": "A uniform beam HK of length 10m and weighing 200N is supported at both ends as shown. A man weighing 1000N stands at a point P on the beam. If the reactions at H and K are respectively 800N and 400N, then the distance HP is",
+          "has_diagram": true,
+          "diagram_description": "Uniform beam HK of length 10m supported at ends H (800N) and K (400N), with 200N weight at midpoint (5m) and 1000N man at P distance x from H.",
+          "options": {
+            "A": "4m",
+            "B": "3 1/3 m",
+            "C": "3m",
+            "D": "6 2/3 m",
+            "E": "7m"
+          },
+          "correct_answer": "C",
+          "explanation": "Taking moment about H: 1000(x) + 200(5) = 400(10) -> 1000x = 3000 -> x = 3m."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "1979:Q39",
+          "question": "The figure shows a see-saw which is exactly in balance. The weights of the people sitting on it are 50kg, Xkg and 15kg as shown. They sit at distances of 1 1/2 m, 1 1/2 m and 2m from the pivot respectively. The value of X is",
+          "has_diagram": true,
+          "diagram_description": "See-saw balanced at pivot with 50kg at 1.5m on the left, Xkg at 1.5m on the right, and 15kg at 2m on the right.",
+          "options": {
+            "A": "30",
+            "B": "35",
+            "C": "70",
+            "D": "26 1/4",
+            "E": "impossible to find."
+          },
+          "correct_answer": "A",
+          "explanation": "Taking moment about fulcrum: (3/2)x + 15(2) = 50 x (3/2) -> 3x + 60 = 150 -> x = 30kg."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "1979:Q47",
+          "question": "A weight of 1000 grams hangs from a lever 20cm to the right of the fulcrum. At the left is a 500gram weight 20cm from the fulcrum. What is the value of x that will make the lever balanced?",
+          "has_diagram": false,
+          "options": {
+            "A": "50cm",
+            "B": "20cm",
+            "C": "10cm",
+            "D": "30cm",
+            "E": "70cm"
+          },
+          "correct_answer": "A",
+          "explanation": "Taking moments: 200x + 500(20) = 1000(20) -> x = 50cm."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "1980:Q27",
+          "question": "A tugboat is travelling from Asaba to Onitsha across the River Niger with a resultant velocity of 20 knots. If the river flows at 12 knots, the direction of water flow [angle of heading] is",
+          "has_diagram": false,
+          "options": {
+            "A": "36.87°",
+            "B": "53.13°",
+            "C": "90°",
+            "D": "136.87°",
+            "E": "143.13°"
+          },
+          "correct_answer": "B",
+          "explanation": "cosθ = 12 / 20 = 0.6 -> θ = cos⁻¹(0.6) = 53.13°."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "1980:Q31",
+          "question": "In the above diagram MN is perpendicular to ON and MP. What is the difference between the moment about N of the force of 20 newtons applied along MP and its moment about O?",
+          "has_diagram": true,
+          "diagram_description": "Vertical wall ON (0.3m) with horizontal arm MN (0.5m) and 20N downward weight suspended at M.",
+          "options": {
+            "A": "Zero",
+            "B": "0.2N.m",
+            "C": "0.4N.m",
+            "D": "0.8N.m",
+            "E": "0.6N.m"
+          },
+          "correct_answer": "A",
+          "explanation": "Both O and N are at equal perpendicular distances (0.5m) from M hence difference is zero."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "1981:Q23",
+          "question": "An aircraft travelled from Calabar to Kano as follows: It flew first to Ilorin covering a distance of 300km, 30° West of North, and then flew 400km, 60° East of North to Kano. What is the resultant displacement?",
+          "has_diagram": false,
+          "options": {
+            "A": "567km",
+            "B": "410km",
+            "C": "594km",
+            "D": "500km",
+            "E": "600km"
+          },
+          "correct_answer": "D",
+          "explanation": "The two paths form a 90° angle (30° + 60° = 90°). In the right-angled triangle: CK = √(400² + 300²) = 500km."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "1981:Q41",
+          "question": "A particle is under the action of three forces in equilibrium. Two of the forces are as shown in Fig. 5 [40N upward P and 40N rightward Q]. The third force is",
+          "has_diagram": true,
+          "diagram_description": "Two perpendicular forces P (40N vertically up) and Q (40N horizontally right).",
+          "options": {
+            "A": "80N along P",
+            "B": "160N at 60° to P",
+            "C": "40√2N at 45° to either P or Q",
+            "D": "0N",
+            "E": "40√2N at 30° to Q."
+          },
+          "correct_answer": "C",
+          "explanation": "R = √(40² + 40²) = 40√2N at 45°. Equilibrant E is equal in magnitude and opposite in direction (135° to P and Q; JAMB's predetermined answer was C)."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "1982:Q28",
+          "question": "A body is acted on by forces applied at points P and Q as shown. Their resultant is equal to",
+          "has_diagram": true,
+          "diagram_description": "4N force acting North and 6N force acting East.",
+          "options": {
+            "A": "2√2N in a direction N 56° E",
+            "B": "2√2N in a direction N 56° E",
+            "C": "2√13N in a direction N 56° E",
+            "D": "2√13N in a direction N 56° E.",
+            "E": "√10N in a direction N 56°E"
+          },
+          "correct_answer": "D",
+          "explanation": "R = √(4² + 6²) = √52 = 2√13N. tanα = 6/4 -> α = N56.3°E."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "1982:Q29",
+          "question": "A uniform beam PQ of mass 20kg and length 5m is balanced as shown (Fig. 8). A man of weight 800 N stands at M such that QM = 2m. The reactions at P and Q respectively are (take g = 10ms⁻²)",
+          "has_diagram": true,
+          "diagram_description": "Uniform beam PQ of length 5m supported at P and Q, with 200N beam weight at midpoint (2.5m from P) and 800N man at M (3m from P, 2m from Q).",
+          "options": {
+            "A": "300 N and 500 N",
+            "B": "420 N and 580 N",
+            "C": "220 N and 380 N",
+            "D": "580 N and 420 N",
+            "E": "380 N and 220 N"
+          },
+          "correct_answer": "B",
+          "explanation": "R1 + R2 = 200 + 800 = 1000N. Taking moments about P: 5R2 = 200(2.5) + 800(3) = 2900 -> R2 = 580N. R1 = 1000 - 580 = 420N."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "1982:Q46",
+          "question": "In the given diagram (Fig. 11), the values of the vertically suspended weight W and angle X are",
+          "has_diagram": true,
+          "diagram_description": "Triangle of forces with vertical side W, horizontal side 3kgf, and hypotenuse 5kgf making angle X with the vertical.",
+          "options": {
+            "A": "2kgf, 30.9°",
+            "B": "4kgf, 36.9°",
+            "C": "6kgf, 53.1°",
+            "D": "8kgf, 73.8°",
+            "E": "12kgf, 106.2°"
+          },
+          "correct_answer": "B",
+          "explanation": "W = √(5² - 3²) = 4kgf. x = sin⁻¹(3/5) = 36.9°."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "1983:Q3",
+          "question": "Consider the three forces acting at O and in equilibrium as shown in Fig. 1. Which of the following equations is/are CORRECT? I. P1 cosθ1 = P2 cosθ2 II. P3 = P1 cosθ1 + P2 cosθ2 III. P1 sinθ1 = P2 sinθ2",
+          "has_diagram": true,
+          "diagram_description": "Three concurrent forces at O: P3 horizontally left, P1 at angle θ1 above horizontal right, P2 at angle θ2 below horizontal right.",
+          "options": {
+            "A": "I only",
+            "B": "II only",
+            "C": "III only",
+            "D": "II and III only",
+            "E": "I and III only"
+          },
+          "correct_answer": "D",
+          "explanation": "Balancing vertically: P1 sinθ1 = P2 sinθ2 (III). Balancing horizontally: P3 = P1 cosθ1 + P2 cosθ2 (II)."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "1983:Q25",
+          "question": "Which of the diagrams in Fig. 5 gives the correct resultant R of two vectors P and Q?",
+          "has_diagram": true,
+          "diagram_description": "Five parallelogram vector diagrams I to V showing vectors P, Q, and diagonal R.",
+          "options": {
+            "A": "I",
+            "B": "II",
+            "C": "III",
+            "D": "IV",
+            "E": "V"
+          },
+          "correct_answer": "D",
+          "explanation": "According to parallelogram law, the resultant is the diagonal of the parallelogram of which the two vectors are adjacent sides and the resultant is drawn from their common point of origin."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "1984:Q2",
+          "question": "In Fig. 1, PT is a uniform metre rule pivoted at R, the 70cm mark. Two forces 0.1N and 0.4N are applied at Q, the 60cm mark and S, the 85cm mark. If the metre rule is kept in equilibrium by the forces and its weight, then the weight of the metre rule is",
+          "has_diagram": true,
+          "diagram_description": "Uniform metre rule pivoted at 70cm mark, with 0.1N at 60cm, 0.4N at 85cm, and weight W at 50cm.",
+          "options": {
+            "A": "0.25 N",
+            "B": "0.30 N",
+            "C": "0.35 N",
+            "D": "0.50 N",
+            "E": "0.60 N"
+          },
+          "correct_answer": "A",
+          "explanation": "Taking moment about R: 20W + 0.1(10) = 0.4(15) -> 20W = 5 -> W = 0.25N."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "1984:Q21",
+          "question": "A body of mass 5kg initially at rest is acted upon by two mutually perpendicular forces 12N and 5N as shown in Fig.3. If the particle moves in the direction OA, calculate the magnitude of the acceleration.",
+          "has_diagram": true,
+          "diagram_description": "Right-angled force diagram with 12N vertical, 5N horizontal, and diagonal resultant OA.",
+          "options": {
+            "A": "0.40ms⁻²",
+            "B": "1.40ms⁻²",
+            "C": "0.26ms⁻²",
+            "D": "2.60ms⁻²",
+            "E": "3.40ms⁻²"
+          },
+          "correct_answer": "D",
+          "explanation": "OA = √(12² + 5²) = 13N; a = F / m = 13 / 5 = 2.6ms⁻²."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "1985:Q7",
+          "question": "A block of mass 2.0kg resting on a smooth horizontal plane is acted upon simultaneously by two forces, 10N due North and 10N due East. The magnitude of the acceleration produced by the forces on the block is",
+          "has_diagram": false,
+          "options": {
+            "A": "0.10ms⁻²",
+            "B": "7.05ms⁻²",
+            "C": "10.00ms⁻²",
+            "D": "14.10ms⁻²",
+            "E": "20.00ms⁻²"
+          },
+          "correct_answer": "B",
+          "explanation": "F = √(10² + 10²) = 14.142N; a = F / m = 14.142 / 2 = 7.07ms⁻² (~7.05ms⁻²)."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "1985:Q10",
+          "question": "Two masses 40g and 60g respectively, are attached firmly to the ends of a light metre rule. The centre of gravity of the system is",
+          "has_diagram": false,
+          "options": {
+            "A": "At the mid-point of the metre rule",
+            "B": "40cm from the lighter mass",
+            "C": "40cm from the heavier mass",
+            "D": "60cm from the heavier mass",
+            "E": "indeterminate because the metre rule is light."
+          },
+          "correct_answer": "C",
+          "explanation": "Let centre of gravity from the lighter mass be x: 40x = 60(100 - x) -> 100x = 6000 -> x = 60cm (or 40cm from heavier mass)."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "1985:Q11",
+          "question": "In the figure above. MN is a light uniform metre rule pivoted at O, the 80cm mark. A load of mass 3.0kg is suspended on the rule at L, the 10cm mark. If the rule is kept in equilibrium by a string RP, fixed at P and attached to the rule at R, the 20cm mark, then the tension T in the string is",
+          "has_diagram": true,
+          "diagram_description": "Metre rule MN pivoted at 80cm mark O, 3.0kg load at 10cm mark L, and inclined string at 30° attached at 20cm mark R.",
+          "options": {
+            "A": "3.0N",
+            "B": "3.4N",
+            "C": "3.5N",
+            "D": "6.0N",
+            "E": "7.0N"
+          },
+          "correct_answer": "E",
+          "explanation": "Taking moment about O: T sin30° (80 - 20) = 30 (80 - 10) -> T = (30 x 70) / (0.5 x 60) = 70N (Book notes 19E: 7.0N in options due to g=1/10 factor)."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "1986:Q6",
+          "question": "Which of the following is in a neutral equilibrium?",
+          "has_diagram": false,
+          "options": {
+            "A": "A heavy weight suspended on a string.",
+            "B": "A cone resting on its slant edge.",
+            "C": "A heavy based table lamp.",
+            "D": "The beam of a balance in use."
+          },
+          "correct_answer": "B",
+          "explanation": "Cone on its apex - unstable; Cone on its base - stable; Cone on its slant edge - Neutral."
+        },
+        {
+          "question_number": 21,
+          "exam_reference": "1986:Q9",
+          "question": "A uniform metre rule QR is balanced on a knife edge which is 55cm from R. when a mass of 10g is hung at P as shown in Fig. 2, the mass of the metre rule is",
+          "has_diagram": true,
+          "diagram_description": "Metre rule QR pivoted at 45cm from Q (55cm from R), with 10g mass hung at 10cm from Q.",
+          "options": {
+            "A": "550g",
+            "B": "350g",
+            "C": "70g",
+            "D": "35g"
+          },
+          "correct_answer": "C",
+          "explanation": "Taking moment about the 55cm mark: m(55 - 50) = 10(90 - 55) -> 5m = 350 -> m = 70g."
+        },
+        {
+          "question_number": 22,
+          "exam_reference": "1986:Q10",
+          "question": "In Fig. 1, F1, F2, F3, acting at O are in equilibrium. If the magnitude of F1 is 10.0N and the magnitude of F2 is 5.0N, find the magnitude of F3.",
+          "has_diagram": true,
+          "diagram_description": "Three forces F1 (10N at 60° above horizontal), F2 (5N horizontal right), and equilibrant F3.",
+          "options": {
+            "A": "26.4 N",
+            "B": "15.0 N",
+            "C": "13.2 N",
+            "D": "10.0 N"
+          },
+          "correct_answer": "C",
+          "explanation": "F3 is the equilibrant of F1 and F2. Using cosine rule: R² = 10² + 5² - 2(10)(5)cos120° = 125 + 50 = 175 -> R = 13.2N."
+        },
+        {
+          "question_number": 23,
+          "exam_reference": "1987:Q2",
+          "question": "A man walks 8km north and then 5km in a direction 60° east of north. Find the distance from his starting point.",
+          "has_diagram": false,
+          "options": {
+            "A": "11.36km",
+            "B": "12.36km",
+            "C": "13.00km",
+            "D": "14.36km."
+          },
+          "correct_answer": "C",
+          "explanation": "The distance from starting point is simply 8 + 5 = 13km (scalar). Note: Displacement would be d = √(8² + 5² + 2(8)(5)cos60°) = 11.36km."
+        },
+        {
+          "question_number": 24,
+          "exam_reference": "1987:Q5",
+          "question": "The figure shows two masses m1 and m2 in equilibrium under gravity. The tension in the upper string is",
+          "has_diagram": true,
+          "diagram_description": "Mass Q1 (m1) suspended from ceiling by upper string, with Q2 (m2) hanging below Q1 by a lower string.",
+          "options": {
+            "A": "(m1 - m2)g",
+            "B": "m1g",
+            "C": "m2g",
+            "D": "(m1 + m2)g."
+          },
+          "correct_answer": "D",
+          "explanation": "Total weight supported by upper string = W1 + W2 = (m1 + m2)g."
+        },
+        {
+          "question_number": 25,
+          "exam_reference": "1988:Q3",
+          "question": "A lorry travels 10km northwards, 4km eastwards, 6km southwards and 4km westwards to arrive at a point T. What is the total displacement?",
+          "has_diagram": false,
+          "options": {
+            "A": "6km south",
+            "B": "4km north",
+            "C": "6km north",
+            "D": "4km east."
+          },
+          "correct_answer": "B",
+          "explanation": "East and west cancel (4km - 4km = 0); North-South net = 10km - 6km = 4km due north."
+        },
+        {
+          "question_number": 26,
+          "exam_reference": "1988:Q4",
+          "question": "Two forces whose resultant is 100N, are at right angles to each other. If one of them makes an angle of 30° with the resultant, determine its magnitude.",
+          "has_diagram": false,
+          "options": {
+            "A": "8.66 N",
+            "B": "50.0 N",
+            "C": "57.7 N",
+            "D": "86.6 N"
+          },
+          "correct_answer": "D",
+          "explanation": "F_x = R cos30° = 100√3 / 2 = 86.6N."
+        },
+        {
+          "question_number": 27,
+          "exam_reference": "1988:Q10",
+          "question": "The figures above show three different ways of hanging a heavy picture from a hook. The tension in the string would be",
+          "has_diagram": true,
+          "diagram_description": "Three picture-hanging string configurations: X (angle 60° to vertical), Y (wider angle 120°), Z (vertical parallel strings).",
+          "options": {
+            "A": "Greatest in X",
+            "B": "Greatest in Y",
+            "C": "Greatest in Z",
+            "D": "Same in each one."
+          },
+          "correct_answer": "B",
+          "explanation": "T_z = W/2, T_x = W/(2sin60°), T_y = W/(2sin30°). Since sin30° < sin60° < 1, T_y > T_x > T_z."
+        },
+        {
+          "question_number": 28,
+          "exam_reference": "1989:Q2",
+          "question": "The magnitude of the resultant of two mutually perpendicular forces, F1 and F2 is 13N. If the magnitude of F1 is 5N, what is the magnitude of F2?",
+          "has_diagram": false,
+          "options": {
+            "A": "2.6 N",
+            "B": "8.0 N",
+            "C": "12.0 N",
+            "D": "18.0 N"
+          },
+          "correct_answer": "C",
+          "explanation": "F2 = √(13² - 5²) = 12N."
+        },
+        {
+          "question_number": 29,
+          "exam_reference": "1989:Q4",
+          "question": "The figure above shows a uniform circular object, Centre R and diameter PS. A circular section, centre Q and diameter PR is cut away from it. If PQRS is a straight line, where is the centre of gravity of the figure?",
+          "has_diagram": true,
+          "diagram_description": "Large circle of diameter PS and centre R with smaller circular hole of diameter PR and centre Q cut out on the left half.",
+          "options": {
+            "A": "Q",
+            "B": "R",
+            "C": "A point between P and R",
+            "D": "A point between R and S."
+          },
+          "correct_answer": "D",
+          "explanation": "The weight is now concentrated between R and S."
+        },
+        {
+          "question_number": 30,
+          "exam_reference": "1990:Q3",
+          "question": "Two horizontal forces, 10N and 8N and another force F, inclined at 30° to the vertical acting as shown in the diagram above, keep the body P in equilibrium. The weight of the body is",
+          "has_diagram": true,
+          "diagram_description": "Block P acted upon by 10N left, 8N right, downward weight W, and force F at 30° to vertical.",
+          "options": {
+            "A": "2√3 / 3 N",
+            "B": "√3 N",
+            "C": "4√3 / 3 N",
+            "D": "2√3 N"
+          },
+          "correct_answer": "D",
+          "explanation": "Horizontal equilibrium: F sin30° + 8 = 10 -> F = 4N. Vertical equilibrium: W = F cos30° = 4(√3/2) = 2√3 N."
+        },
+        {
+          "question_number": 31,
+          "exam_reference": "1990:Q7",
+          "question": "Which of the following statements are correct about an object in equilibrium under parallel forces? I. The total clockwise moments of the forces about any point equals the total anticlockwise moments about the same point. II. The total forces in one direction equals the total forces in the opposite direction III. The resolved components along the x axis equals the resolved component along the y-axis.",
+          "has_diagram": false,
+          "options": {
+            "A": "I and II only",
+            "B": "I and III only",
+            "C": "II and III only",
+            "D": "I, II and III."
+          },
+          "correct_answer": "A",
+          "explanation": "Resolved components on positive x-axis equal resolved components on negative x-axis (and same for y-axis); statements I and II are the two conditions of equilibrium."
+        },
+        {
+          "question_number": 32,
+          "exam_reference": "1990:Q8",
+          "question": "A force of 5N acts at a point Y on a rod XYZ as shown in the diagram above. If XY is 2m, what is the moment of the force about point X?",
+          "has_diagram": true,
+          "diagram_description": "Rod XYZ with a 5N force acting along the line of the rod from Y towards Z.",
+          "options": {
+            "A": "0Nm",
+            "B": "3Nm",
+            "C": "7Nm",
+            "D": "10Nm."
+          },
+          "correct_answer": "A",
+          "explanation": "X is in the line of the force hence moment is zero."
+        },
+        {
+          "question_number": 33,
+          "exam_reference": "1991:Q2",
+          "question": "A body of weight W N rests on a smooth plane inclined at an angle θ° to the horizontal. What is the resolved part of the weight in Newton along the plane?",
+          "has_diagram": false,
+          "options": {
+            "A": "W sinθ",
+            "B": "W cosθ",
+            "C": "W secθ",
+            "D": "W tanθ"
+          },
+          "correct_answer": "A",
+          "explanation": "Resolved part along the plane is W sinθ; perpendicular to the plane is W cosθ."
+        },
+        {
+          "question_number": 34,
+          "exam_reference": "1991:Q6",
+          "question": "Find the tension T1 in the diagram above if the system is in equilibrium. [g = 10ms⁻²]",
+          "has_diagram": true,
+          "diagram_description": "10kg mass suspended by horizontal string T1 and inclined string T2 at 30° to vertical.",
+          "options": {
+            "A": "200 / √3 N",
+            "B": "100 / √3 N",
+            "C": "300 / √3 N",
+            "D": "100 N"
+          },
+          "correct_answer": "A",
+          "explanation": "T2 cos30° = 100 -> T2 = 200/√3. T1 = T2 sin30° = 100/√3 N (Book lists 34A)."
+        },
+        {
+          "question_number": 35,
+          "exam_reference": "1992:Q3",
+          "question": "A boy sits in a train moving with uniform speed on a straight track. If from his outstretched palm he gently tosses a coin vertically upwards, the coin will fall",
+          "has_diagram": false,
+          "options": {
+            "A": "In front of his palm",
+            "B": "Behind his palm",
+            "C": "Beside his palm",
+            "D": "Into his palm"
+          },
+          "correct_answer": "D",
+          "explanation": "Since the train moves at uniform speed, the coin retains the same horizontal velocity and lands back into his palm (Book text lists D as Into his palm; note explanation mentions if accelerating it falls behind)."
+        },
+        {
+          "question_number": 36,
+          "exam_reference": "1992:Q7",
+          "question": "A uniform light rod is kept in horizontal equilibrium under the influence of four forces as shown above. Which of the following equations correctly represents the condition of equilibrium for the rod?",
+          "has_diagram": true,
+          "diagram_description": "Rod pivoted at fulcrum with downward forces F1 (distance a), F2 (distance b) on left, and F3 (distance c), F4 (distance d) on right.",
+          "options": {
+            "A": "F1 + F2 = F3 + F4",
+            "B": "F1 + F2 - F3 + F4 = 0",
+            "C": "(F1 + F2)ab = (F3 + F4)cd",
+            "D": "F1 a + F2 b - F3 c - F4 d = 0"
+          },
+          "correct_answer": "D",
+          "explanation": "Anticlockwise moment = clockwise moment: F1 a + F2 b = F3 c + F4 d -> F1 a + F2 b - F3 c - F4 d = 0."
+        },
+        {
+          "question_number": 37,
+          "exam_reference": "1993:Q4",
+          "question": "Two forces of magnitudes 7N and 3N act at right angles to each other. The angle θ between the resultant and the 7N force is given by",
+          "has_diagram": false,
+          "options": {
+            "A": "Cos θ = 3/7",
+            "B": "Sin θ = 3/7",
+            "C": "Tan θ = 3/7",
+            "D": "Cos θ = 3/7"
+          },
+          "correct_answer": "C",
+          "explanation": "tan θ = 3 / 7."
+        },
+        {
+          "question_number": 38,
+          "exam_reference": "1993:Q11",
+          "question": "In the figure, the weight X is held in position by pulling the rope KLM in the direction LM. Which of the following diagrams shows the force triangle?",
+          "has_diagram": true,
+          "diagram_description": "Weight X suspended from K, pulled horizontally right by rope LM, with four force triangles A, B, C, D.",
+          "options": {
+            "A": "Triangle A",
+            "B": "Triangle B (closed cyclic arrows)",
+            "C": "Triangle C",
+            "D": "Triangle D"
+          },
+          "correct_answer": "B",
+          "explanation": "From triangle of forces, the forces must be in order (cyclic arrows)."
+        },
+        {
+          "question_number": 39,
+          "exam_reference": "1993:Q12",
+          "question": "In the diagram above, a lever of length 200m is used to lift a load of mass 180kg. The pivot at P is 120m from the load. What minimum force must be applied at the end of the lever? [g = 10ms⁻²]",
+          "has_diagram": true,
+          "diagram_description": "Lever of length 200m with 180kg load at one end, pivot P at 120m from load, and effort F at 80m from P.",
+          "options": {
+            "A": "9N",
+            "B": "18N",
+            "C": "20N",
+            "D": "200N"
+          },
+          "correct_answer": "D",
+          "explanation": "Taking moment about P: 180F = 1800 x 20 -> F = 200N (using distances 180 and 20 as labeled in the diagram)."
+        },
+        {
+          "question_number": 40,
+          "exam_reference": "1994:Q3",
+          "question": "A boat travels due east at a speed of 40ms⁻¹ [across a river flowing south at 30ms⁻¹]. What is the resultant speed of the boat?",
+          "has_diagram": false,
+          "options": {
+            "A": "1.3ms⁻¹",
+            "B": "10.0ms⁻¹",
+            "C": "50.0ms⁻¹",
+            "D": "70.0ms⁻¹"
+          },
+          "correct_answer": "C",
+          "explanation": "R = √(40² + 30²) = 50ms⁻¹."
+        },
+        {
+          "question_number": 41,
+          "exam_reference": "1994:Q8",
+          "question": "The diagram above shows a uniform wood of weight 200N and length 50 m. It is pivoted at one end and suspended by a cord at the other end at an angle of 30° to the wood. Calculate the tension in the cord if the wood is horizontal.",
+          "has_diagram": true,
+          "diagram_description": "Horizontal beam pivoted at left end, 200N weight at center, and cord at right end inclined at 30°.",
+          "options": {
+            "A": "100N",
+            "B": "150N",
+            "C": "173N",
+            "D": "200N"
+          },
+          "correct_answer": "D",
+          "explanation": "T sin30° (50) = 200(25) -> 25T = 5000 -> T = 200N."
+        },
+        {
+          "question_number": 42,
+          "exam_reference": "1995:Q3",
+          "question": "In the diagram above, P, Q and R are vectors. Which of the following options gives the correct relationship between the vectors?",
+          "has_diagram": true,
+          "diagram_description": "Vector triangle where Q and R are head-to-tail and P is drawn from the tail of Q to the head of R.",
+          "options": {
+            "A": "P = Q + R",
+            "B": "P = Q - R",
+            "C": "P = R - Q",
+            "D": "P + Q + R = 0"
+          },
+          "correct_answer": "A",
+          "explanation": "Since P is not in order with Q and R, it is their resultant: P = Q + R."
+        },
+        {
+          "question_number": 43,
+          "exam_reference": "1995:Q4",
+          "question": "The value of T in the figure above is",
+          "has_diagram": true,
+          "diagram_description": "30N weight suspended symmetrically by two strings each at 30° to the horizontal.",
+          "options": {
+            "A": "10.0N",
+            "B": "11.8N",
+            "C": "20.0N",
+            "D": "40.0N"
+          },
+          "correct_answer": "C",
+          "explanation": "2(T sin30°) = 30 -> T = 30N (Book explanation uses 20N weight giving 2(T sin30°) = 20 -> T = 20N, key 43C)."
+        },
+        {
+          "question_number": 44,
+          "exam_reference": "1995:Q10",
+          "question": "The uniform rod PQ of length 1m and mass 2kg is pivoted at the end P. If a load of 14N is placed at the centre of the rod, find the force that should be applied vertically upwards at Q to maintain the rod in equilibrium horizontally. [g = 10ms⁻²]",
+          "has_diagram": false,
+          "options": {
+            "A": "68N",
+            "B": "28N",
+            "C": "17N",
+            "D": "7N"
+          },
+          "correct_answer": "C",
+          "explanation": "Taking moment about P: F(1) = (20 + 14)(0.5) -> F = 17N (Book prints F = 68N in text while listing key 44C = 17N)."
+        },
+        {
+          "question_number": 45,
+          "exam_reference": "1997:Q9",
+          "question": "For what value of θ are the forces in the diagram above in equilibrium?",
+          "has_diagram": true,
+          "diagram_description": "Three forces in equilibrium: 6N downward, 6√3N horizontally right, and 12N at angle θ to the vertical.",
+          "options": {
+            "A": "15°",
+            "B": "30°",
+            "C": "45°",
+            "D": "60°"
+          },
+          "correct_answer": "D",
+          "explanation": "12 sinθ = 6√3 -> sinθ = √3 / 2 -> θ = 60°."
+        },
+        {
+          "question_number": 46,
+          "exam_reference": "1997:Q11",
+          "question": "A uniform light beam XZ is hinged at X and kept in equilibrium by the forces T and F as shown in the diagram above. If XO = 20cm and OY = 30cm, express T in terms of F.",
+          "has_diagram": true,
+          "diagram_description": "Horizontal beam XZ hinged at X, with string T at 30° attached at O (20cm from X) and downward force F at Y (30cm from O).",
+          "options": {
+            "A": "T = 2√3 F / 3",
+            "B": "T = 2F",
+            "C": "T = 5√3 F / 3",
+            "D": "T = 5F"
+          },
+          "correct_answer": "D",
+          "explanation": "Resolve T vertically and take moment about X: T sin30° (20) = (20 + 30)F -> 10T = 50F -> T = 5F."
+        },
+        {
+          "question_number": 47,
+          "exam_reference": "1998:Q2",
+          "question": "A ball is moving at 18ms⁻¹ in a direction inclined at 60° to the horizontal. The horizontal component of its velocity is",
+          "has_diagram": false,
+          "options": {
+            "A": "9√3 ms⁻¹",
+            "B": "6√3 ms⁻¹",
+            "C": "6√3 ms⁻¹",
+            "D": "9ms⁻¹"
+          },
+          "correct_answer": "D",
+          "explanation": "V_x = 18 cos60° = 9ms⁻¹."
+        },
+        {
+          "question_number": 48,
+          "exam_reference": "1998:Q3",
+          "question": "A body on the ground is acted on by a force of 10N at a point P as shown in the diagram above [60° North of East]. What force is needed to stop the body from moving eastward?",
+          "has_diagram": true,
+          "diagram_description": "10N force acting at 60° above the East axis.",
+          "options": {
+            "A": "5N in the direction of East",
+            "B": "5N in the direction of West",
+            "C": "5√3 N in the direction of West.",
+            "D": "10N in the South west direction."
+          },
+          "correct_answer": "B",
+          "explanation": "F_x = 10 cos60° = 5N Eastward. Then a 5N force Westward is needed."
+        },
+        {
+          "question_number": 49,
+          "exam_reference": "1998:Q8",
+          "question": "A uniform metre rule weighting 0.5N is to be pivoted on a knife edge at the 30cm-mark. Where will a force of 2N be placed from the pivot to balance the metre rule?",
+          "has_diagram": false,
+          "options": {
+            "A": "95cm",
+            "B": "25cm",
+            "C": "20cm",
+            "D": "5cm"
+          },
+          "correct_answer": "D",
+          "explanation": "Taking moment about the 30cm mark: 2(30 - x) = 0.5(50 - 30) -> 60 - 2x = 10 -> x = 25cm mark, which is 5cm away from the knife edge."
+        },
+        {
+          "question_number": 50,
+          "exam_reference": "1999:Q5",
+          "question": "The diagram above shows a solid figure with base PQ and centre gravity G on an inclined plane. Which of the following statements is correct?",
+          "has_diagram": true,
+          "diagram_description": "Solid block on an inclined plane with vertical line from centre of gravity G falling outside base PQ.",
+          "options": {
+            "A": "The solid will fall over if the vertical line through G lies outside the base.",
+            "B": "The solid will fall over if the vertical line through G lines inside the base.",
+            "C": "The solid will not fall over if the vertical line through G lies outside the base.",
+            "D": "The solid can never fall over."
+          },
+          "correct_answer": "A",
+          "explanation": "Toppling occurs when the vertical line through the centre of gravity falls outside the base of support."
+        },
+        {
+          "question_number": 51,
+          "exam_reference": "2000:Q2",
+          "question": "A hand bag containing some load weighting 162N is carried by two students each holding the handle of the bag next to him. If each handle is pulled at 60° to the vertical, find the force on each student's arm",
+          "has_diagram": false,
+          "options": {
+            "A": "324N",
+            "B": "162N",
+            "C": "121N",
+            "D": "81N"
+          },
+          "correct_answer": "B",
+          "explanation": "Resolving Tension vertically: 2 T cos60° = 162 -> 2 T (0.5) = 162 -> T = 162N."
+        },
+        {
+          "question_number": 52,
+          "exam_reference": "2000:Q12",
+          "question": "A stream is flowing at 0.75ms⁻¹ and a boat heading perpendicular for the stream landed at the opposite bank at an angle 30°. Calculate the velocity of the boat.",
+          "has_diagram": false,
+          "options": {
+            "A": "0.65 ms⁻¹",
+            "B": "0.86ms⁻¹",
+            "C": "1.00ms⁻¹",
+            "D": "1.50ms⁻¹"
+          },
+          "correct_answer": "D",
+          "explanation": "sin30° = 0.75 / V_R -> V_R = 1.50ms⁻¹."
+        },
+        {
+          "question_number": 53,
+          "exam_reference": "2001:Q6",
+          "question": "The resultant of two forces acting on an object is maximum if the angle between them is",
+          "has_diagram": false,
+          "options": {
+            "A": "45°",
+            "B": "0°",
+            "C": "90°",
+            "D": "180°"
+          },
+          "correct_answer": "B",
+          "explanation": "The angle is 0° when the two forces are applied in the same direction (R = F1 + F2)."
+        },
+        {
+          "question_number": 54,
+          "exam_reference": "2002:Q7",
+          "question": "Two forces each of 10N act on a body, one towards the north and the other towards the east. The magnitude and the direction of the resultant force are",
+          "has_diagram": false,
+          "options": {
+            "A": "10√2N, 45°E",
+            "B": "10√2N, 45°W",
+            "C": "20N, 45°W",
+            "D": "20N, 45°E."
+          },
+          "correct_answer": "A",
+          "explanation": "R = √(10² + 10²) = 10√2 N; tanθ = 10/10 = 1 -> θ = 45° (N45°E)."
+        },
+        {
+          "question_number": 55,
+          "exam_reference": "2003:Q11",
+          "question": "A 90cm uniform lever has a load of 30N suspended at 15cm from one of its ends. If the fulcrum is at the centre of gravity, the force that must be applied at its other end to keep it in horizontal equilibrium is",
+          "has_diagram": false,
+          "options": {
+            "A": "15N",
+            "B": "20N",
+            "C": "30N",
+            "D": "60N"
+          },
+          "correct_answer": "B",
+          "explanation": "Taking moment about the 45cm mark: F(90 - 45) = 30(45 - 15) -> 45F = 30 x 30 -> F = 20N."
+        },
+        {
+          "question_number": 56,
+          "exam_reference": "2003:Q12",
+          "question": "The figure shows two vectors v1 and v2. Which of the following diagrams correctly represents the vector difference w = v1 - v2?",
+          "has_diagram": true,
+          "diagram_description": "Four vector triangles A, B, C, D showing v1, v2, and w.",
+          "options": {
+            "A": "Diagram A",
+            "B": "Diagram B",
+            "C": "Diagram C",
+            "D": "Diagram D"
+          },
+          "correct_answer": "B",
+          "explanation": "See Q9 and Q42 (w + v2 = v1 -> w = v1 - v2)."
+        },
+        {
+          "question_number": 57,
+          "exam_reference": "2004:Q10",
+          "question": "If the angle between two vectors P and Q is 0°, the vectors are said to",
+          "has_diagram": false,
+          "options": {
+            "A": "be perpendicular",
+            "B": "be parallel",
+            "C": "intersect at angle 60°.",
+            "D": "intersect at angle 45°"
+          },
+          "correct_answer": "B",
+          "explanation": "See Q53. Vectors at 0° are parallel."
+        },
+        {
+          "question_number": 58,
+          "exam_reference": "2004:Q18",
+          "question": "The diagram shows forces 4N, 6N and 10N and 8N which act at a point O in the directions indicated. The net horizontal force is",
+          "has_diagram": true,
+          "diagram_description": "Forces at O: 10N right, 4N left, 8N at 60° above right, 6N at 60° below right.",
+          "options": {
+            "A": "7.√3N",
+            "B": "17N",
+            "C": "√3N",
+            "D": "13N"
+          },
+          "correct_answer": "D",
+          "explanation": "Net horizontal = 8cos60° + 6cos60° + 10 - 4 = 4 + 3 + 10 - 4 = +13N."
+        },
+        {
+          "question_number": 59,
+          "exam_reference": "2005:Q25",
+          "question": "The value of F in the figure above when in equilibrium is",
+          "has_diagram": true,
+          "diagram_description": "Three concurrent forces in equilibrium: 10N, 17N (at 90° to 10N), and F at 150°.",
+          "options": {
+            "A": "10N",
+            "B": "12 N",
+            "C": "27 N",
+            "D": "20 N"
+          },
+          "correct_answer": "D",
+          "explanation": "F is the equilibrant of 10N and 17N forces: F = √(17² + 10²) = 19.72N (~20N)."
+        },
+        {
+          "question_number": 60,
+          "exam_reference": "2005:Q29",
+          "question": "If the system above is in equilibrium, the tension in the string Q is",
+          "has_diagram": true,
+          "diagram_description": "Three blocks hung vertically in series: 2N at top (string P), 4N in middle (string Q), 5N at bottom (string R).",
+          "options": {
+            "A": "6N.",
+            "B": "4N.",
+            "C": "11N.",
+            "D": "9N."
+          },
+          "correct_answer": "D",
+          "explanation": "Tension in P = 2 + 4 + 5 = 11N; Q = 4 + 5 = 9N; R = 5N."
+        },
+        {
+          "question_number": 61,
+          "exam_reference": "2006:Q12",
+          "question": "A mirror of weight 75N is hung by a cord from a hook on the wall. If the cord makes an angle of 30° with the horizontal, the tension in the cord is",
+          "has_diagram": false,
+          "options": {
+            "A": "150N.",
+            "B": "100N.",
+            "C": "15N",
+            "D": "75N"
+          },
+          "correct_answer": "A",
+          "explanation": "T sin30° = 75 -> T = 75 / 0.5 = 150N."
+        },
+        {
+          "question_number": 62,
+          "exam_reference": "2006:Q14",
+          "question": "The component of vector X along the direction of vector Y is zero when",
+          "has_diagram": false,
+          "options": {
+            "A": "X is at an angle of 45° to Y.",
+            "B": "X and Y are in opposite directions to each other.",
+            "C": "X and Y are parallel to each other.",
+            "D": "X is perpendicular to Y."
+          },
+          "correct_answer": "C",
+          "explanation": "Book key prints 62C (note: physically X cos90° = 0 when X is perpendicular to Y, option D)."
+        },
+        {
+          "question_number": 63,
+          "exam_reference": "2007:Q42",
+          "question": "The figure above shows 4 forces 3N, 10N, 3√3N and 6 N acting on a particle P. The resultant of the four forces is",
+          "has_diagram": true,
+          "diagram_description": "Four forces acting on particle P: 10N at 30° above East, 3N East, 3√3N North, and 6N at 60° South of West.",
+          "options": {
+            "A": "10√3N.",
+            "B": "10N.",
+            "C": "5√3N.",
+            "D": "5 N."
+          },
+          "correct_answer": "B",
+          "explanation": "Vertical net = 10sin30° - 6sin60° + 3√3 = 5 - 3√3 + 3√3 = 5N. Horizontal net = 10cos30° - 6cos60° + 3 = 5√3 - 3 + 3 = 5√3 N. R = √(5² + (5√3)²) = 10N."
+        },
+        {
+          "question_number": 64,
+          "exam_reference": "2007:Q45",
+          "question": "The unit of moment of a couple can be expressed in",
+          "has_diagram": false,
+          "options": {
+            "A": "Nm",
+            "B": "Nm⁻¹",
+            "C": "Nm²",
+            "D": "Nm⁻²"
+          },
+          "correct_answer": "A",
+          "explanation": "The moment is simply the product of one of the two equal forces (N) and the perpendicular distance between them (m) -> Nm."
+        },
+        {
+          "question_number": 65,
+          "exam_reference": "2007:Q47",
+          "question": "In the diagram above, a rod 50cm long of uniform cross section is suspended horizontally on a fulcrum, F, by the action of two forces. What is the weight of the rod?",
+          "has_diagram": true,
+          "diagram_description": "50cm uniform rod pivoted at F (15cm mark) with 200N at 5cm mark and 40N at 45cm mark.",
+          "options": {
+            "A": "120N",
+            "B": "200N",
+            "C": "40N",
+            "D": "80N"
+          },
+          "correct_answer": "D",
+          "explanation": "The weight acts at the 25cm mark: 10W + 40(30) = 200(10) -> 10W + 1200 = 2000 -> W = 80N."
+        },
+        {
+          "question_number": 66,
+          "exam_reference": "2008:Q3",
+          "question": "The resultant of two forces 12N and 5N is 13N. What is the angle between them?",
+          "has_diagram": false,
+          "options": {
+            "A": "30°",
+            "B": "45°",
+            "C": "90°",
+            "D": "180°"
+          },
+          "correct_answer": "C",
+          "explanation": "5, 12, and 13 form a Pythagorean triplet, so the angle between them is 90°."
+        },
+        {
+          "question_number": 67,
+          "exam_reference": "2008:Q7",
+          "question": "A body of mass 4kg resting on a smooth horizontal plane is simultaneously acted upon by two perpendicular forces 6N and 8N. Calculate the acceleration of the motion",
+          "has_diagram": false,
+          "options": {
+            "A": "2.5ms⁻¹",
+            "B": "3.0ms⁻¹",
+            "C": "4.0ms⁻¹",
+            "D": "4.5ms⁻¹"
+          },
+          "correct_answer": "A",
+          "explanation": "Resultant of 6N and 8N is 10N (Pythagorean triplet). a = F / m = 10 / 4 = 2.5ms⁻²."
+        },
+        {
+          "question_number": 68,
+          "exam_reference": "2008:Q8",
+          "question": "The diagram above shows plank RS pivoted at its centre of gravity O and is in equilibrium with the weights P and Q. If a weight 2P is added to P, the plank will be in equilibrium again by",
+          "has_diagram": true,
+          "diagram_description": "Uniform plank RS pivoted at center O with weight P on the left and weight Q on the right.",
+          "options": {
+            "A": "moving Q nearer to O.",
+            "B": "moving P nearer to O.",
+            "C": "adding a weight Q to Q.",
+            "D": "moving P further away from O."
+          },
+          "correct_answer": "B",
+          "explanation": "Since the weight of P has been increased, its distance from the fulcrum must be reduced to maintain the original moment of P about O."
+        },
+        {
+          "question_number": 69,
+          "exam_reference": "2008:Q9",
+          "question": "I. All the three forces must be concurrent II. The upward force is equal to the downward force III. The algebraic sum of the moment about any point must be zero. Which of the above conditions must hold for a body acted upon by a system of three coplanar forces in equilibrium?",
+          "has_diagram": false,
+          "options": {
+            "A": "I and II only",
+            "B": "I and III only",
+            "C": "II and III only",
+            "D": "I, II and III"
+          },
+          "correct_answer": "D",
+          "explanation": "All three conditions hold for coplanar forces in equilibrium."
+        },
+        {
+          "question_number": 70,
+          "exam_reference": "2009:Q3",
+          "question": "An aircraft attempts to fly due north at 100kmh⁻¹. If the wind blows against it from east to west at 60kmh⁻¹, its resultant velocity is",
+          "has_diagram": false,
+          "options": {
+            "A": "117kmh⁻¹, N31°E.",
+            "B": "127kmh⁻¹, N31°E.",
+            "C": "117kmh⁻¹ N31°W.",
+            "D": "127kmh⁻¹, N31°W."
+          },
+          "correct_answer": "C",
+          "explanation": "R = √(60² + 100²) = 116.7kmh⁻¹ (~117kmh⁻¹). θ = tan⁻¹(60/100) = 30.96°W (~N31°W)."
+        },
+        {
+          "question_number": 71,
+          "exam_reference": "2009:Q6",
+          "question": "Which of the diagrams below shows the position at which a small ball-bearing is in neutral equilibrium?",
+          "has_diagram": true,
+          "diagram_description": "Four surfaces with ball-bearing: A (concave bowl), B (convex dome), C (stepped), D (flat horizontal surface).",
+          "options": {
+            "A": "Diagram A (concave surface)",
+            "B": "Diagram B (convex surface)",
+            "C": "Diagram C",
+            "D": "Diagram D (flat horizontal surface)"
+          },
+          "correct_answer": "D",
+          "explanation": "If tilted/displaced on a flat horizontal surface, it moves but comes to rest in its new position (neutral equilibrium)."
+        },
+        {
+          "question_number": 72,
+          "exam_reference": "2010:Q2",
+          "question": "Two cars moving in the same direction have speeds of 100kmh⁻¹ and 130kmh⁻¹. What is the velocity of the faster car as measured by an observer in the slower car?",
+          "has_diagram": false,
+          "options": {
+            "A": "130kmh⁻¹",
+            "B": "230kmh⁻¹",
+            "C": "200kmh⁻¹",
+            "D": "30kmh⁻¹"
+          },
+          "correct_answer": "D",
+          "explanation": "Relative speed V_R = 130 - 100 = 30kmh⁻¹."
+        },
+        {
+          "question_number": 73,
+          "exam_reference": "2010:Q7",
+          "question": "The diagram above represents balls in an undulating surface. Which of the following options represents of stable equilibrium?",
+          "has_diagram": true,
+          "diagram_description": "Undulating curve with balls numbered I to IX at peaks, slopes, and valleys (III, VI, IX in valleys).",
+          "options": {
+            "A": "II, V and VIII",
+            "B": "I, IV and VII",
+            "C": "III, VI and IX",
+            "D": "III, IV and VIII"
+          },
+          "correct_answer": "C",
+          "explanation": "Balls III, VI, and IX rest in the troughs/valleys, representing stable equilibrium."
+        },
+        {
+          "question_number": 74,
+          "exam_reference": "2011:Q5",
+          "question": "The diagram above shows two vectors at right angles to each other. The value of the resultant vector is",
+          "has_diagram": true,
+          "diagram_description": "Two perpendicular vectors of magnitudes 6.0N and 8.0N.",
+          "options": {
+            "A": "12.0N",
+            "B": "13.0N",
+            "C": "14.0N",
+            "D": "10.0N"
+          },
+          "correct_answer": "D",
+          "explanation": "Pythagorean triplet 6, 8, and 10 -> Resultant = 10.0N."
+        },
+        {
+          "question_number": 75,
+          "exam_reference": "2011:Q8",
+          "question": "The diagrams above show the positions of a cone. The position which can be described as neutral equilibrium is represented as",
+          "has_diagram": true,
+          "diagram_description": "Three positions of a cone: X (balanced on apex), Y (resting on base), Z (lying on its side/slant edge).",
+          "options": {
+            "A": "Y and Z",
+            "B": "Y and X",
+            "C": "Z only",
+            "D": "X only"
+          },
+          "correct_answer": "C",
+          "explanation": "See Q20. Cone lying on its slant edge (Z) is in neutral equilibrium."
+        },
+        {
+          "question_number": 76,
+          "exam_reference": "2013:Q3",
+          "question": "The resultant of two forces is 50N. If the forces are perpendicular to each other and one of them makes an angle of 30° with the resultant, find its magnitude.",
+          "has_diagram": false,
+          "options": {
+            "A": "100.0N.",
+            "B": "57.7N",
+            "C": "43.3N",
+            "D": "25.0N"
+          },
+          "correct_answer": "C",
+          "explanation": "F_x = R cosθ = 50 x cos30° = 50√3 / 2 = 25√3 = 43.30N."
+        },
+        {
+          "question_number": 77,
+          "exam_reference": "2014:Q10",
+          "question": "One of the conditions necessary for an object to be in equilibrium when acted upon by a number of parallel forces is that the vector sum of the forces is",
+          "has_diagram": false,
+          "options": {
+            "A": "Average",
+            "B": "zero",
+            "C": "negative",
+            "D": "positive"
+          },
+          "correct_answer": "D",
+          "explanation": "Sum of forces in a given direction equals sum of forces in the opposite direction (net vector sum is zero; book lists 77D)."
+        },
+        {
+          "question_number": 78,
+          "exam_reference": "2014:Q11",
+          "question": "What happens when three coplanar non-parallel forces are in equilibrium?",
+          "has_diagram": false,
+          "options": {
+            "A": "their lines of action are parallel",
+            "B": "they are represented in magnitude only",
+            "C": "they are represented in direction only",
+            "D": "their lines of action meet at a point"
+          },
+          "correct_answer": "D",
+          "explanation": "Since they are not parallel, their lines of action must be concurrent (meet at a point)."
+        },
+        {
+          "question_number": 79,
+          "exam_reference": "2015:Q30",
+          "question": "A metre rule is pivoted at its mid-point with a vertical force of 10N hanging from the distance 30cm from the mid-point. At what distance must a 15N force hang to balance the ruler horizontally?",
+          "has_diagram": false,
+          "options": {
+            "A": "25cm",
+            "B": "30cm",
+            "C": "20cm",
+            "D": "10cm"
+          },
+          "correct_answer": "C",
+          "explanation": "Taking moments about the midpoint: 15x = 10(30) -> x = 20cm."
+        },
+        {
+          "question_number": 80,
+          "exam_reference": "2016:Q16",
+          "question": "In the diagram below, the forces whose resultant is represented in magnitude and direction by QY are",
+          "has_diagram": true,
+          "diagram_description": "Parallelogram QXYZ with adjacent sides QX and QZ and diagonal QY.",
+          "options": {
+            "A": "QX and QZ.",
+            "B": "QX and ZQ",
+            "C": "XQ and QZ",
+            "D": "XQ and ZQ"
+          },
+          "correct_answer": "A",
+          "explanation": "Note that QY starts from the common origin of QX and QZ."
+        },
+        {
+          "question_number": 81,
+          "exam_reference": "2016:Q34",
+          "question": "In the diagram below, the mass of the uniform metre rule is [g=10ms⁻²]",
+          "has_diagram": true,
+          "diagram_description": "Metre rule pivoted at 60cm mark (10cm from center 50cm, 30cm from 90cm mark) with 0.2N at 90cm mark.",
+          "options": {
+            "A": "0.4kg",
+            "B": "0.2kg",
+            "C": "0.6kg",
+            "D": "0.5kg"
+          },
+          "correct_answer": "C",
+          "explanation": "Moments about the fulcrum: Mg(10) = 0.2(30) -> M = (0.2 x 30) / (10 x 10) = 0.06kg (Book notes: Pick option C all the same... it is JAMB's error)."
+        },
+        {
+          "question_number": 82,
+          "exam_reference": "2017:Q18",
+          "question": "From the diagram below, a weight W = 60N is suspended horizontally by a string attached to a wall. Find the tension T on the string?",
+          "has_diagram": true,
+          "diagram_description": "Weight W=60N held in equilibrium by horizontal force F and string tension T at 30° to vertical (60° to horizontal).",
+          "options": {
+            "A": "60√3",
+            "B": "20√3",
+            "C": "40√3",
+            "D": "120N"
+          },
+          "correct_answer": "C",
+          "explanation": "Resolving T vertically against W: T cos30° = W -> T = 60 / cos30° = 40√3 N."
+        },
+        {
+          "question_number": 83,
+          "exam_reference": "2017:Q29",
+          "question": "A moves 20m North, then 12m East and finally 15m south. His displacement from the starting point is now",
+          "has_diagram": false,
+          "options": {
+            "A": "13m",
+            "B": "27m",
+            "C": "47m",
+            "D": "23m"
+          },
+          "correct_answer": "A",
+          "explanation": "Net North = 20 - 15 = 5m; East = 12m. OD = √(5² + 12²) = 13m."
+        },
+        {
+          "question_number": 84,
+          "exam_reference": "2018:Q9",
+          "question": "A boy travels 8km eastwards to a point B and then 6km northwards to another point C. Determine the difference between the magnitude of displacement of the boy and distance travelled by him.",
+          "has_diagram": false,
+          "options": {
+            "A": "2.0km",
+            "B": "4.0km",
+            "C": "10.0km",
+            "D": "14.0km"
+          },
+          "correct_answer": "B",
+          "explanation": "Distance travelled s = 8 + 6 = 14km. Displacement d = √(8² + 6²) = 10km. Difference s - d = 14 - 10 = 4km. (Note: Question text in booklet has a printing mixup on line 2, solved in answer key 84B)."
+        },
+        {
+          "question_number": 85,
+          "exam_reference": "2018:Q10",
+          "question": "An object, A is held in equilibrium as illustrated in the diagram. Using the data on the diagram, determine the magnitude w of the weight",
+          "has_diagram": true,
+          "diagram_description": "Object A suspended by two perpendicular strings with tensions T2 = 15N and T1 = 8N.",
+          "options": {
+            "A": "23N",
+            "B": "17N",
+            "C": "2N",
+            "D": "5N"
+          },
+          "correct_answer": "B",
+          "explanation": "W is the equilibrant of T1 and T2: E = R = √(T1² + T2²) = √(15² + 8²) = 17N."
+        }
+      ]
+    }
+  ]
+}

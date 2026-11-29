@@ -1,0 +1,11 @@
+**/.git
+**/.github
+**/bin
+**/obj
+**/logs
+**/.vs
+**/.idea
+**/*.user
+**/appsettings.Development.json
+docs
+README.md

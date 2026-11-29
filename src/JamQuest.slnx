@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="JamQuest.API/JamQuest.API.csproj" />
+  <Project Path="JamQuest.Application/JamQuest.Application.csproj" />
+  <Project Path="JamQuest.Domain/JamQuest.Domain.csproj" />
+  <Project Path="JamQuest.Infrastructure/JamQuest.Infrastructure.csproj" />
+  <Project Path="JamQuest.Tests/JamQuest.Tests.csproj" />
+</Solution>

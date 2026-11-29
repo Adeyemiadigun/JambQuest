@@ -1,0 +1,39 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: jamquest-db
+    environment:
+      POSTGRES_USER: jamquest
+      POSTGRES_PASSWORD: jamquest
+      POSTGRES_DB: jamquest
+    ports:
+      - "5432:5432"
+    volumes:
+      - jamquest_postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U jamquest -d jamquest"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: jamquest-api
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+      ASPNETCORE_HTTP_PORTS: 8080
+      ConnectionStrings__Default: "Host=postgres;Port=5432;Database=jamquest;Username=jamquest;Password=jamquest"
+      Jwt__Key: "${JWT_KEY:-dev-secret-key-change-me-in-production-123456}"
+      Jwt__Issuer: jamquest
+      Jwt__Audience: jamquest-app
+      Nvidia__ApiKey: "${NVIDIA_API_KEY:-}"
+    ports:
+      - "5173:8080"
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+volumes:
+  jamquest_postgres_data:

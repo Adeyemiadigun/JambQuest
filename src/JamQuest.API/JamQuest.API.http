@@ -1,0 +1,11 @@
+@JamQuest.API_HostAddress = http://localhost:5173
+
+GET {{JamQuest.API_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{JamQuest.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

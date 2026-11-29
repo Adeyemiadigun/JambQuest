@@ -1,0 +1,50 @@
+namespace JamQuest.Application.Features.Analytics.Commands;
+
+public record ComputeTopicTrendsCommand(int SubjectId) : IRequest<int>;
+
+public class ComputeTopicTrendsCommandHandler : IRequestHandler<ComputeTopicTrendsCommand, int>
+{
+    private readonly IQuestionRepository _questionRepository;
+    private readonly ITopicTrendRepository _trendRepository;
+
+    public ComputeTopicTrendsCommandHandler(IQuestionRepository questionRepository, ITopicTrendRepository trendRepository)
+    {
+        _questionRepository = questionRepository;
+        _trendRepository = trendRepository;
+    }
+
+    public async Task<int> Handle(ComputeTopicTrendsCommand command, CancellationToken ct)
+    {
+        var questions = await _questionRepository.GetBySubjectIdAsync(command.SubjectId, ct);
+        var datedQuestions = questions.Where(q => q.Year.HasValue).ToList();
+
+        if (datedQuestions.Count == 0)
+            throw new BusinessRuleViolationException(
+                "NoDatedQuestions",
+                "No questions with a year reference were found for this subject.");
+
+        var totalYears = datedQuestions.Select(q => q.Year!.Value).Distinct().Count();
+
+        var trends = datedQuestions
+            .GroupBy(q => new
+            {
+                q.Subtopic.TopicId,
+                q.SubtopicId,
+                Year = q.Year!.Value
+            })
+            .Select(g => new TopicTrend(
+                command.SubjectId,
+                g.Key.TopicId,
+                g.Key.SubtopicId,
+                g.Key.Year,
+                g.Count(),
+                Math.Round((double)g.Count() / totalYears * 100, 2)))
+            .ToList();
+
+        await _trendRepository.DeleteBySubjectIdAsync(command.SubjectId, ct);
+        await _trendRepository.AddRangeAsync(trends, ct);
+        await _trendRepository.SaveChangesAsync(ct);
+
+        return trends.Count;
+    }
+}
