@@ -25,16 +25,22 @@ public class RegisterUserCommandHandler : IRequestHandler<RegisterUserCommand, A
 
     public async Task<AuthResponse> Handle(RegisterUserCommand command, CancellationToken ct)
     {
-        var existing = await _userRepository.GetByEmailAsync(command.Email, ct);
+        var normalizedEmail = command.Email.Trim().ToLowerInvariant();
+        var existing = await _userRepository.GetByEmailAsync(normalizedEmail, ct);
         if (existing is not null)
-            throw new BusinessRuleViolationException("EmailAlreadyRegistered", $"The email {command.Email} is already registered.");
+            throw new ConflictException("An account with this email already exists.");
 
-        var user = new User(command.Email, _passwordHasher.Hash(command.Password));
-        await _userRepository.AddAsync(user, ct);
+        return await _unitOfWork.ExecuteInTransactionAsync(async token =>
+        {
+            var user = new User(normalizedEmail, _passwordHasher.Hash(command.Password));
+            await _userRepository.AddAsync(user, token);
+            // Flush first so PostgreSQL assigns User.Id before generating the JWT and RefreshToken FK.
+            await _unitOfWork.SaveChangesAsync(token);
 
-        var response = await _authService.GenerateTokensAsync(user, ct);
-        await _unitOfWork.CommitAsync(ct);
+            var response = await _authService.GenerateTokensAsync(user, token);
+            await _unitOfWork.SaveChangesAsync(token);
 
-        return response;
+            return response;
+        }, ct);
     }
 }

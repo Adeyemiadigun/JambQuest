@@ -1,4 +1,9 @@
 using JamQuest.Domain.Services;
+using JamQuest.Infrastructure.Options;
+using Microsoft.Extensions.Logging;
+using Microsoft.Extensions.Options;
+using System.Net;
+using System.Net.Http.Headers;
 using System.Text;
 using System.Text.Json;
 
@@ -6,24 +11,32 @@ namespace JamQuest.Infrastructure.Services;
 
 public class NvidiaEmbeddingService : IAiEmbeddingService
 {
+    private const int MaxRetries = 3;
     private readonly HttpClient _httpClient;
     private readonly string _apiKey;
     private readonly string _model;
     private readonly string _baseUrl;
+    private readonly ILogger<NvidiaEmbeddingService> _logger;
 
-    public NvidiaEmbeddingService(HttpClient httpClient, IConfiguration config)
+    public NvidiaEmbeddingService(
+        HttpClient httpClient,
+        IOptions<NvidiaOptions> options,
+        ILogger<NvidiaEmbeddingService> logger)
     {
         _httpClient = httpClient;
-        _apiKey = config["Nvidia:ApiKey"]
-            ?? Environment.GetEnvironmentVariable("NVIDIA_API_KEY")
-            ?? string.Empty;
-        _model = config["Nvidia:EmbeddingModel"] ?? "nvidia/nv-embedqa-e5-v5";
-        _baseUrl = config["Nvidia:BaseUrl"] ?? "https://integrate.api.nvidia.com/v1";
+        _logger = logger;
+
+        var config = options.Value;
+        _apiKey = !string.IsNullOrWhiteSpace(config.ApiKey)
+            ? config.ApiKey.Trim()
+            : Environment.GetEnvironmentVariable("NVIDIA_API_KEY")?.Trim() ?? string.Empty;
+        _model = string.IsNullOrWhiteSpace(config.EmbeddingModel) ? "nvidia/nv-embedqa-e5-v5" : config.EmbeddingModel.Trim();
+        _baseUrl = (string.IsNullOrWhiteSpace(config.BaseUrl) ? "https://integrate.api.nvidia.com/v1" : config.BaseUrl).TrimEnd('/');
     }
 
     public async Task<float[]> GenerateEmbeddingAsync(string text, CancellationToken ct = default)
     {
-        var results = await GenerateEmbeddingsBatchAsync(new[] { (0, text) }, ct);
+        var results = await GenerateEmbeddingsBatchAsync([(0, text)], ct);
         return results[0];
     }
 
@@ -33,14 +46,13 @@ public class NvidiaEmbeddingService : IAiEmbeddingService
     {
         var result = new Dictionary<int, float[]>();
 
-        // Process in batches of 10 to avoid large request payloads
         var batch = items.ToList();
         for (int i = 0; i < batch.Count; i += 10)
         {
             var batchItems = batch.Skip(i).Take(10).ToList();
             var embeddings = await CallEmbeddingsApiAsync(batchItems, ct);
-            foreach (var emb in embeddings)
-                result[emb.Item1] = emb.Item2;
+            foreach (var (id, embedding) in embeddings)
+                result[id] = embedding;
         }
 
         return result;
@@ -71,44 +83,82 @@ public class NvidiaEmbeddingService : IAiEmbeddingService
         CancellationToken ct)
     {
         if (string.IsNullOrWhiteSpace(_apiKey))
-            throw new InvalidOperationException(
-                "NVIDIA API key is not configured. Set Nvidia:ApiKey or the NVIDIA_API_KEY environment variable.");
+            throw new InvalidOperationException("NVIDIA API key is not configured. Set Nvidia:ApiKey or NVIDIA_API_KEY.");
 
-        var request = new
+        var payload = new
         {
             input = items.Select(x => x.text).ToList(),
             model = _model,
             input_type = "passage"
         };
 
-        var json = System.Text.Json.JsonSerializer.Serialize(request);
-        var content = new StringContent(json, Encoding.UTF8);
-        content.Headers.ContentType = new System.Net.Http.Headers.MediaTypeHeaderValue("application/json");
+        var json = JsonSerializer.Serialize(payload);
+        var endpoint = $"{_baseUrl}/embeddings";
 
-        _httpClient.DefaultRequestHeaders.Authorization =
-            new System.Net.Http.Headers.AuthenticationHeaderValue("Bearer", _apiKey);
-
-        var response = await _httpClient.PostAsync($"{_baseUrl}/embeddings", content, ct);
-        response.EnsureSuccessStatusCode();
-
-        var responseJson = await response.Content.ReadAsStringAsync(ct);
-        var doc = JsonDocument.Parse(responseJson);
-
-        var results = new List<(int id, float[] embedding)>();
-        var dataArray = doc.RootElement.GetProperty("data");
-
-        for (int i = 0; i < dataArray.GetArrayLength(); i++)
+        for (var attempt = 1; ; attempt++)
         {
-            var item = dataArray[i];
-            var index = item.GetProperty("index").GetInt32();
-            var embedding = item.GetProperty("embedding")
-                .EnumerateArray()
-                .Select(x => x.GetSingle())
-                .ToArray();
+            using var request = new HttpRequestMessage(HttpMethod.Post, endpoint);
+            request.Headers.Authorization = new AuthenticationHeaderValue("Bearer", _apiKey);
+            request.Content = new StringContent(json, Encoding.UTF8, "application/json");
 
-            results.Add((items[index].id, embedding));
+            try
+            {
+                using var response = await _httpClient.SendAsync(request, ct);
+
+                if (IsTransientStatus(response.StatusCode) && attempt <= MaxRetries)
+                {
+                    var delay = GetRetryDelay(response, attempt);
+                    _logger.LogWarning(
+                        "NVIDIA embeddings request returned {StatusCode} on attempt {Attempt}/{MaxAttempts}. Retrying in {DelayMs}ms.",
+                        (int)response.StatusCode, attempt, MaxRetries, delay.TotalMilliseconds);
+                    await Task.Delay(delay, ct);
+                    continue;
+                }
+
+                response.EnsureSuccessStatusCode();
+
+                var responseJson = await response.Content.ReadAsStringAsync(ct);
+                using var doc = JsonDocument.Parse(responseJson);
+
+                var results = new List<(int id, float[] embedding)>(items.Count);
+                var dataArray = doc.RootElement.GetProperty("data");
+
+                for (int i = 0; i < dataArray.GetArrayLength(); i++)
+                {
+                    var item = dataArray[i];
+                    var index = item.GetProperty("index").GetInt32();
+                    var embedding = item.GetProperty("embedding")
+                        .EnumerateArray()
+                        .Select(x => x.GetSingle())
+                        .ToArray();
+
+                    results.Add((items[index].id, embedding));
+                }
+
+                return results;
+            }
+            catch (HttpRequestException ex) when (attempt <= MaxRetries)
+            {
+                var delay = TimeSpan.FromMilliseconds(250 * Math.Pow(2, attempt));
+                _logger.LogWarning(
+                    ex,
+                    "Transient network error calling NVIDIA embeddings on attempt {Attempt}/{MaxAttempts}. Retrying in {DelayMs}ms.",
+                    attempt, MaxRetries, delay.TotalMilliseconds);
+                await Task.Delay(delay, ct);
+            }
         }
+    }
 
-        return results;
+    private static bool IsTransientStatus(HttpStatusCode statusCode) =>
+        statusCode == HttpStatusCode.TooManyRequests ||
+        statusCode == HttpStatusCode.RequestTimeout ||
+        (int)statusCode >= 500;
+
+    private static TimeSpan GetRetryDelay(HttpResponseMessage response, int attempt)
+    {
+        if (response.Headers.RetryAfter?.Delta is TimeSpan delta && delta > TimeSpan.Zero && delta <= TimeSpan.FromSeconds(30))
+            return delta;
+
+        return TimeSpan.FromMilliseconds(250 * Math.Pow(2, attempt));
     }
 }

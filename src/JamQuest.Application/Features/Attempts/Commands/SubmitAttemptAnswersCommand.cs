@@ -30,33 +30,56 @@ public class SubmitAttemptAnswersCommandHandler : IRequestHandler<SubmitAttemptA
     {
         var attempt = await _attemptRepository.GetByIdAsync(command.AttemptId, ct);
         if (attempt is null) throw new EntityNotFoundException("Attempt", command.AttemptId);
-        if (attempt.UserId != command.UserId) throw new UnauthorizedAccessException("You do not own this attempt.");
+        if (attempt.UserId != command.UserId) throw new ForbiddenException("You do not own this attempt.");
         if (attempt.IsCompleted) throw new BusinessRuleViolationException("AttemptAlreadyCompleted", "This attempt has already been submitted.");
 
+        if (command.Answers is null || command.Answers.Count == 0)
+            throw new BusinessRuleViolationException("EmptyAnswers", "At least one answer must be submitted.");
+
         var questionIds = command.Answers.Select(a => a.QuestionId).ToHashSet();
-        var questions = (await _questionRepository.GetBySubjectIdAsync(attempt.SubjectId, ct))
-            .Where(q => questionIds.Contains(q.Id))
-            .ToList();
+        if (questionIds.Count != command.Answers.Count)
+            throw new BusinessRuleViolationException("DuplicateAnswers", "Each question may only be answered once per attempt.");
+
+        if (command.Answers.Count > attempt.TotalQuestions)
+            throw new BusinessRuleViolationException("TooManyAnswers", "Submitted answers exceed the total questions for this attempt.");
+
+        var questions = await _questionRepository.GetByIdsForAttemptAsync(
+            attempt.SubjectId,
+            attempt.SubtopicId,
+            questionIds,
+            ct);
+
+        var questionsById = questions.ToDictionary(q => q.Id);
+        if (questionsById.Count != questionIds.Count)
+            throw new BusinessRuleViolationException("InvalidQuestion", "One or more submitted questions do not belong to this attempt.");
 
         var correctOptions = questions
             .SelectMany(q => q.Options.Where(o => o.IsCorrect))
             .ToDictionary(o => o.QuestionId, o => o.Id);
 
         int score = 0;
-        var results = new List<QuestionResult>();
+        var results = new List<QuestionResult>(command.Answers.Count);
         var subtopicScores = new Dictionary<int, (int correct, int total, string name)>();
 
         foreach (var answer in command.Answers)
         {
-            var q = questions.FirstOrDefault(q => q.Id == answer.QuestionId);
-            if (q is null) continue;
+            var q = questionsById[answer.QuestionId];
 
-            var isCorrect = answer.SelectedOptionId is int sel && sel == correctOptions.GetValueOrDefault(q.Id);
+            if (answer.SelectedOptionId is int selectedId && !q.Options.Any(o => o.Id == selectedId))
+            {
+                throw new BusinessRuleViolationException(
+                    "InvalidOption",
+                    $"Selected option {selectedId} does not belong to question {q.Id}.");
+            }
+
+            var correctOptionId = correctOptions.GetValueOrDefault(q.Id);
+            var isCorrect = answer.SelectedOptionId is int sel && sel == correctOptionId;
             if (isCorrect) score++;
 
             var key = q.SubtopicId;
+            var subtopicName = q.Subtopic?.Name ?? "Unknown";
             if (!subtopicScores.ContainsKey(key))
-                subtopicScores[key] = (0, 0, q.Subtopic.Name);
+                subtopicScores[key] = (0, 0, subtopicName);
             var (c, t, name) = subtopicScores[key];
             subtopicScores[key] = (c + (isCorrect ? 1 : 0), t + 1, name);
 
@@ -68,14 +91,15 @@ public class SubmitAttemptAnswersCommandHandler : IRequestHandler<SubmitAttemptA
                 q.Id,
                 q.QuestionText,
                 answer.SelectedOptionId,
-                correctOptions.GetValueOrDefault(q.Id),
+                correctOptionId,
                 isCorrect,
                 q.Explanation,
-                q.Subtopic.Name
+                subtopicName
             ));
         }
 
-        attempt.Complete(score, (int)(DateTime.UtcNow - attempt.StartedAt).TotalSeconds);
+        var timeSpentSeconds = Math.Max(0, (int)(DateTime.UtcNow - attempt.StartedAt).TotalSeconds);
+        attempt.Complete(score, timeSpentSeconds);
 
         double percentage = attempt.Percentage;
         bool passed = attempt.IsPassed;
@@ -84,17 +108,18 @@ public class SubmitAttemptAnswersCommandHandler : IRequestHandler<SubmitAttemptA
         foreach (var (subId, (correct, total, name)) in subtopicScores)
         {
             var subPct = total > 0 ? Math.Round((double)correct / total * 100, 1) : 0;
+            var roundedPct = (int)Math.Round(subPct, MidpointRounding.AwayFromZero);
             var mastery = await _masteryRepository.GetByUserAndSubtopicAsync(command.UserId, subId, ct);
 
             if (mastery is null)
             {
                 var newMastery = new SubtopicMastery(command.UserId, subId);
-                newMastery.UpdateMastery((int)subPct);
+                newMastery.UpdateMastery(roundedPct);
                 await _masteryRepository.AddAsync(newMastery, ct);
             }
             else
             {
-                mastery.UpdateMastery((int)subPct);
+                mastery.UpdateMastery(roundedPct);
             }
 
             if (subPct < 60)

@@ -25,6 +25,7 @@ public class RefreshToken
 
     public User User { get; private set; } = null!;
 
+    public bool IsRevoked => RevokedAt is not null;
     public bool IsActive => RevokedAt is null && ExpiresAt > DateTime.UtcNow;
 
     public void Revoke(string? replacementTokenHash = null)

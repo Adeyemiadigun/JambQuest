@@ -25,16 +25,18 @@ public class GetDashboardQueryHandler : IRequestHandler<GetDashboardQuery, Dashb
         var masteries = await _masteryRepository.GetByUserIdAsync(query.UserId, ct);
 
         var avg = attempts.Count > 0
-            ? Math.Round(attempts.Average(a => (double)a.Score / a.TotalQuestions * 100), 1)
+            ? Math.Round(attempts.Average(a => a.Percentage), 1)
             : 0;
 
         var weakTopics = masteries
-            .Where(m => m.BestScore < 60)
+            .Where(m => !m.IsMastered)
             .Select(m => m.Subtopic.Name)
             .ToList();
 
+        var today = DateOnly.FromDateTime(DateTime.UtcNow);
+
         return new DashboardDto(
-            streak?.CurrentStreak ?? 0,
+            streak?.GetEffectiveCurrentStreak(today) ?? 0,
             streak?.LongestStreak ?? 0,
             attempts.Count,
             avg,

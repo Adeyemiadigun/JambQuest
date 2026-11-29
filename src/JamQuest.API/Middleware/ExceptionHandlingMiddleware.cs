@@ -1,5 +1,8 @@
+using System.Text.Json;
 using JamQuest.Domain.Exceptions;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
+using Npgsql;
 
 namespace JamQuest.API.Middleware;
 
@@ -20,6 +23,12 @@ public class ExceptionHandlingMiddleware
         {
             await _next(context);
         }
+        catch (OperationCanceledException) when (context.RequestAborted.IsCancellationRequested)
+        {
+            _logger.LogInformation("Request aborted by client: {Method} {Path}", context.Request.Method, context.Request.Path);
+            if (!context.Response.HasStarted)
+                context.Response.StatusCode = StatusCodes.Status499ClientClosedRequest;
+        }
         catch (Exception ex)
         {
             await HandleExceptionAsync(context, ex);
@@ -28,12 +37,81 @@ public class ExceptionHandlingMiddleware
 
     private async Task HandleExceptionAsync(HttpContext context, Exception ex)
     {
-        var statusCode = ex switch
+        if (context.Response.HasStarted)
         {
-            EntityNotFoundException => StatusCodes.Status404NotFound,
-            BusinessRuleViolationException => StatusCodes.Status400BadRequest,
-            UnauthorizedAccessException => StatusCodes.Status401Unauthorized,
-            _ => StatusCodes.Status500InternalServerError
+            _logger.LogWarning(ex, "Response already started; unable to write ProblemDetails for {Method} {Path}",
+                context.Request.Method, context.Request.Path);
+            return;
+        }
+
+        if (ex is DomainValidationException validationEx)
+        {
+            _logger.LogWarning("Validation failed for {Method} {Path}: {ErrorCount} field(s)",
+                context.Request.Method, context.Request.Path, validationEx.Errors.Count);
+
+            var validationProblem = new ValidationProblemDetails(
+                validationEx.Errors.ToDictionary(kvp => kvp.Key, kvp => kvp.Value))
+            {
+                Type = "https://jamquest.app/problems/validation-error",
+                Title = "One or more validation errors occurred.",
+                Status = StatusCodes.Status400BadRequest,
+                Instance = context.Request.Path
+            };
+            validationProblem.Extensions["traceId"] = context.TraceIdentifier;
+
+            context.Response.StatusCode = StatusCodes.Status400BadRequest;
+            context.Response.ContentType = "application/problem+json";
+            await context.Response.WriteAsJsonAsync(validationProblem);
+            return;
+        }
+
+        var (statusCode, type, title, detail) = ex switch
+        {
+            EntityNotFoundException => (
+                StatusCodes.Status404NotFound,
+                "https://jamquest.app/problems/not-found",
+                "Not found",
+                ex.Message),
+            BusinessRuleViolationException => (
+                StatusCodes.Status400BadRequest,
+                "https://jamquest.app/problems/business-rule-violation",
+                "Bad request",
+                ex.Message),
+            JsonException => (
+                StatusCodes.Status400BadRequest,
+                "https://jamquest.app/problems/invalid-json",
+                "Invalid JSON payload",
+                "The JSON payload is malformed or does not match the expected schema."),
+            UnauthorizedAccessException => (
+                StatusCodes.Status401Unauthorized,
+                "https://jamquest.app/problems/unauthorized",
+                "Unauthorized",
+                ex.Message),
+            ForbiddenException => (
+                StatusCodes.Status403Forbidden,
+                "https://jamquest.app/problems/forbidden",
+                "Forbidden",
+                ex.Message),
+            ConflictException => (
+                StatusCodes.Status409Conflict,
+                "https://jamquest.app/problems/conflict",
+                "Conflict",
+                ex.Message),
+            DbUpdateConcurrencyException => (
+                StatusCodes.Status409Conflict,
+                "https://jamquest.app/problems/concurrency-conflict",
+                "Concurrency conflict",
+                "The resource was modified concurrently. Please retry your request."),
+            DbUpdateException dbEx when dbEx.InnerException is PostgresException { SqlState: PostgresErrorCodes.UniqueViolation } => (
+                StatusCodes.Status409Conflict,
+                "https://jamquest.app/problems/unique-conflict",
+                "Conflict",
+                "A conflicting record already exists."),
+            _ => (
+                StatusCodes.Status500InternalServerError,
+                "https://jamquest.app/problems/internal-error",
+                "An unexpected error occurred",
+                "An unexpected error occurred. Please try again later.")
         };
 
         if (statusCode >= 500)
@@ -43,17 +121,13 @@ public class ExceptionHandlingMiddleware
 
         var problem = new ProblemDetails
         {
+            Type = type,
             Status = statusCode,
-            Title = statusCode switch
-            {
-                StatusCodes.Status400BadRequest => "Bad request",
-                StatusCodes.Status401Unauthorized => "Unauthorized",
-                StatusCodes.Status404NotFound => "Not found",
-                _ => "An unexpected error occurred"
-            },
-            Detail = statusCode >= 500 ? "An unexpected error occurred. Please try again later." : ex.Message,
+            Title = title,
+            Detail = detail,
             Instance = context.Request.Path
         };
+        problem.Extensions["traceId"] = context.TraceIdentifier;
 
         context.Response.StatusCode = statusCode;
         context.Response.ContentType = "application/problem+json";

@@ -1,16 +1,38 @@
 namespace JamQuest.Domain.Entities;
 
+public static class QuestionReportReasons
+{
+    public const string WrongAnswer = "wrong_answer";
+    public const string WrongOption = "wrong_option";
+    public const string Typo = "typo";
+    public const string Other = "other";
+
+    public static readonly IReadOnlySet<string> All =
+        new HashSet<string>(StringComparer.OrdinalIgnoreCase) { WrongAnswer, WrongOption, Typo, Other };
+
+    public static string Normalize(string reason)
+    {
+        if (string.IsNullOrWhiteSpace(reason))
+            throw new ArgumentException("Reason is required.", nameof(reason));
+
+        var normalized = reason.Trim().ToLowerInvariant();
+        if (All.Contains(normalized)) return normalized;
+
+        throw new ArgumentException(
+            $"Unsupported report reason '{reason}'. Allowed values: {WrongAnswer}, {WrongOption}, {Typo}, {Other}.",
+            nameof(reason));
+    }
+}
+
 public class QuestionReport
 {
     private QuestionReport() { } // EF Core
 
     public QuestionReport(int questionId, int? userId, string reason, string? description)
     {
-        if (string.IsNullOrWhiteSpace(reason)) throw new ArgumentException("Reason is required.", nameof(reason));
-
         QuestionId = questionId;
         UserId = userId;
-        Reason = reason.Trim(); // wrong_answer | wrong_option | typo | other
+        Reason = QuestionReportReasons.Normalize(reason);
         Description = description?.Trim();
         Status = "open"; // open | reviewed | dismissed
         CreatedAt = DateTime.UtcNow;

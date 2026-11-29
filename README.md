@@ -42,10 +42,10 @@ Set the connection string via environment variables or a local ignored config fi
 ### 1. Configure the API
 
 ```bash
-cp src/JamQuest.API/appsettings.Development.json.example src/JamQuest.API/appsettings.json
+cp src/JamQuest.API/appsettings.Development.json.example src/JamQuest.API/appsettings.Development.json
 ```
 
-Edit the connection string and `Jwt:Key`. The JWT key must be at least 32 bytes. Only the `.example` file is committed; `appsettings.json` and `appsettings.Development.json` are ignored. For environment-specific overrides, copy the same example to `appsettings.Development.json`.
+Edit `ConnectionStrings:DefaultConnection` and `Jwt:Key` (at least 32 UTF-8 bytes). `appsettings.json` contains no real secrets; `appsettings.Development.json` is gitignored for local overrides. In production, provide `ConnectionStrings__DefaultConnection`, `Jwt__Key`, and `Cors__AllowedOrigins__0` via environment variables.
 
 ### 2. Start local Postgres
 
@@ -66,7 +66,8 @@ dotnet run --project src/JamQuest.API
 ```
 
 Swagger UI: `http://localhost:5173/swagger`  
-Health check: `http://localhost:5173/health`
+Liveness check: `http://localhost:5173/health/live`  
+Readiness check (PostgreSQL): `http://localhost:5173/health/ready`
 
 To build and run the API in Docker as well:
 

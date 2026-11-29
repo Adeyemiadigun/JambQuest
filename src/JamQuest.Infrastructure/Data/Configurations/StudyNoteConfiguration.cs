@@ -20,5 +20,7 @@ public class StudyNoteConfiguration : IEntityTypeConfiguration<StudyNote>
         builder.Property(s => s.IsAiGenerated).IsRequired();
         builder.Property(s => s.CreatedAt).IsRequired();
         builder.Property(s => s.UpdatedAt).IsRequired();
+
+        builder.HasIndex(s => s.SubtopicId).IsUnique();
     }
 }

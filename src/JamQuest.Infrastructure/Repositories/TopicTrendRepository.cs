@@ -11,6 +11,7 @@ internal sealed class TopicTrendRepository : Repository<TopicTrend>, ITopicTrend
 
     public Task<List<TopicTrend>> GetBySubjectIdAsync(int subjectId, CancellationToken ct = default) =>
         Db.TopicTrends
+            .AsNoTracking()
             .Include(t => t.Topic)
             .Include(t => t.Subtopic)
             .Where(t => t.SubjectId == subjectId)
@@ -18,11 +19,14 @@ internal sealed class TopicTrendRepository : Repository<TopicTrend>, ITopicTrend
 
     public Task<List<TopicTrend>> GetBySubtopicIdAsync(int subtopicId, CancellationToken ct = default) =>
         Db.TopicTrends
+            .AsNoTracking()
             .Include(t => t.Topic)
             .Include(t => t.Subtopic)
             .Where(t => t.SubtopicId == subtopicId)
             .ToListAsync(ct);
 
     public Task DeleteBySubjectIdAsync(int subjectId, CancellationToken ct = default) =>
-        Db.TopicTrends.Where(t => t.SubjectId == subjectId).ExecuteDeleteAsync(ct);
+        Db.TopicTrends
+            .Where(t => t.SubjectId == subjectId)
+            .ExecuteDeleteAsync(ct);
 }

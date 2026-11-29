@@ -13,6 +13,9 @@ public sealed class UnitOfWork : IUnitOfWork
 
     public UnitOfWork(AppDbContext db) => _db = db;
 
+    public Task<int> SaveChangesAsync(CancellationToken ct = default) =>
+        _db.SaveChangesAsync(ct);
+
     public async Task<int> CommitAsync(CancellationToken ct = default)
     {
         var affected = await _db.SaveChangesAsync(ct);
@@ -31,6 +34,27 @@ public sealed class UnitOfWork : IUnitOfWork
         _activeTransaction = await _db.Database.BeginTransactionAsync(ct);
         _activeTransactionWrapper = new Transaction(_activeTransaction, ClearActiveTransaction);
         return _activeTransactionWrapper;
+    }
+
+    public Task ExecuteInTransactionAsync(Func<CancellationToken, Task> operation, CancellationToken ct = default) =>
+        ExecuteInTransactionAsync(async token =>
+        {
+            await operation(token);
+            return true;
+        }, ct);
+
+    public Task<TResult> ExecuteInTransactionAsync<TResult>(
+        Func<CancellationToken, Task<TResult>> operation,
+        CancellationToken ct = default)
+    {
+        var strategy = _db.Database.CreateExecutionStrategy();
+        return strategy.ExecuteAsync(async () =>
+        {
+            await using var transaction = await BeginTransactionAsync(ct);
+            var result = await operation(ct);
+            await transaction.CommitAsync(ct);
+            return result;
+        });
     }
 
     private void ClearActiveTransaction()

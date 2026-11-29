@@ -13,7 +13,7 @@ public class UserStreakConfiguration : IEntityTypeConfiguration<UserStreak>
         builder.Property(s => s.Id).ValueGeneratedOnAdd();
         builder.Property(s => s.CurrentStreak).IsRequired();
         builder.Property(s => s.LongestStreak).IsRequired();
-        builder.Property(s => s.LastActivityDate).IsRequired();
+        builder.Property(s => s.LastActivityDate);
         builder.Property(s => s.UpdatedAt).IsRequired();
     }
 }

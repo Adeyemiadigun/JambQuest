@@ -15,5 +15,7 @@ public class QuestionReportConfiguration : IEntityTypeConfiguration<QuestionRepo
         builder.Property(qr => qr.Description).HasMaxLength(1000);
         builder.Property(qr => qr.Status).IsRequired().HasMaxLength(20);
         builder.Property(qr => qr.CreatedAt).IsRequired();
+
+        builder.HasIndex(qr => qr.Status);
     }
 }

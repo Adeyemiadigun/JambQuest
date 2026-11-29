@@ -21,12 +21,15 @@ public class ValidationBehavior<TRequest, TResponse> : IPipelineBehavior<TReques
                 .Where(f => f is not null)
                 .ToList();
 
-            if (failures.Any())
+            if (failures.Count > 0)
             {
-                throw new BusinessRuleViolationException(
-                    "ValidationFailed",
-                    string.Join("; ", failures.Select(f => $"{f.PropertyName}: {f.ErrorMessage}"))
-                );
+                var errors = failures
+                    .GroupBy(f => string.IsNullOrWhiteSpace(f.PropertyName) ? "request" : f.PropertyName)
+                    .ToDictionary(
+                        g => g.Key,
+                        g => g.Select(f => f.ErrorMessage).Distinct().ToArray());
+
+                throw new DomainValidationException(errors);
             }
         }
 

@@ -30,6 +30,12 @@ public class ComputeTopicTrendsCommandHandler : IRequestHandler<ComputeTopicTren
 
         var totalYears = datedQuestions.Select(q => q.Year!.Value).Distinct().Count();
 
+        var yearsAppearedBySubtopic = datedQuestions
+            .GroupBy(q => (q.Subtopic.TopicId, q.SubtopicId))
+            .ToDictionary(
+                g => g.Key,
+                g => g.Select(q => q.Year!.Value).Distinct().Count());
+
         var trends = datedQuestions
             .GroupBy(q => new
             {
@@ -37,20 +43,27 @@ public class ComputeTopicTrendsCommandHandler : IRequestHandler<ComputeTopicTren
                 q.SubtopicId,
                 Year = q.Year!.Value
             })
-            .Select(g => new TopicTrend(
-                command.SubjectId,
-                g.Key.TopicId,
-                g.Key.SubtopicId,
-                g.Key.Year,
-                g.Count(),
-                Math.Round((double)g.Count() / totalYears * 100, 2)))
+            .Select(g =>
+            {
+                var yearsAppeared = yearsAppearedBySubtopic[(g.Key.TopicId, g.Key.SubtopicId)];
+                var recurrenceRate = Math.Round((double)yearsAppeared / totalYears * 100, 2);
+
+                return new TopicTrend(
+                    command.SubjectId,
+                    g.Key.TopicId,
+                    g.Key.SubtopicId,
+                    g.Key.Year,
+                    g.Count(),
+                    recurrenceRate);
+            })
             .ToList();
 
-        await using var transaction = await _unitOfWork.BeginTransactionAsync(ct);
-
-        await _trendRepository.DeleteBySubjectIdAsync(command.SubjectId, ct);
-        await _trendRepository.AddRangeAsync(trends, ct);
-        await _unitOfWork.CommitAsync(ct);
+        await _unitOfWork.ExecuteInTransactionAsync(async token =>
+        {
+            await _trendRepository.DeleteBySubjectIdAsync(command.SubjectId, token);
+            await _trendRepository.AddRangeAsync(trends, token);
+            await _unitOfWork.SaveChangesAsync(token);
+        }, ct);
 
         return trends.Count;
     }

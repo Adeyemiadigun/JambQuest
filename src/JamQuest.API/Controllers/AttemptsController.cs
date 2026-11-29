@@ -17,20 +17,37 @@ public class AttemptsController : JamQuestControllerBase
     public AttemptsController(ISender sender) => _sender = sender;
 
     [HttpPost("start")]
-    public async Task<IActionResult> Start([FromBody] StartAttemptRequest request, CancellationToken ct) =>
-        Ok(await _sender.Send(new StartAttemptCommand(CurrentUserId, request.SubjectId, request.SubtopicId, request.TimeLimitMinutes), ct));
+    [ProducesResponseType(typeof(StartAttemptResponse), StatusCodes.Status201Created)]
+    [ProducesResponseType(typeof(ValidationProblemDetails), StatusCodes.Status400BadRequest)]
+    [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status404NotFound)]
+    public async Task<IActionResult> Start([FromBody] StartAttemptRequest request, CancellationToken ct)
+    {
+        var response = await _sender.Send(
+            new StartAttemptCommand(CurrentUserId, request.SubjectId, request.SubtopicId, request.TimeLimitMinutes),
+            ct);
+
+        return CreatedAtAction(nameof(Get), new { attemptId = response.AttemptId }, response);
+    }
 
     [HttpPost("{attemptId:int}/submit")]
+    [ProducesResponseType(typeof(SubmitAttemptResponse), StatusCodes.Status200OK)]
+    [ProducesResponseType(typeof(ValidationProblemDetails), StatusCodes.Status400BadRequest)]
+    [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status403Forbidden)]
+    [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status404NotFound)]
+    [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status409Conflict)]
     public async Task<IActionResult> Submit(
         [FromRoute] int attemptId,
-        [FromBody] List<SubmitAnswer> answers,
+        [FromBody] List<SubmitAnswer>? answers,
         CancellationToken ct) =>
         Ok(await _sender.Send(new SubmitAttemptAnswersCommand(
             CurrentUserId,
             attemptId,
-            answers.Select(a => new SubmitAnswerDto(a.QuestionId, a.SelectedOptionId)).ToList()), ct));
+            (answers ?? []).Select(a => new SubmitAnswerDto(a.QuestionId, a.SelectedOptionId)).ToList()), ct));
 
     [HttpGet("{attemptId:int}")]
+    [ProducesResponseType(typeof(AttemptDetail), StatusCodes.Status200OK)]
+    [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status403Forbidden)]
+    [ProducesResponseType(StatusCodes.Status404NotFound)]
     public async Task<IActionResult> Get([FromRoute] int attemptId, CancellationToken ct)
     {
         var attempt = await _sender.Send(new GetAttemptDetailQuery(CurrentUserId, attemptId), ct);
@@ -38,6 +55,7 @@ public class AttemptsController : JamQuestControllerBase
     }
 
     [HttpGet("dashboard")]
+    [ProducesResponseType(typeof(DashboardDto), StatusCodes.Status200OK)]
     public async Task<IActionResult> Dashboard(CancellationToken ct) =>
         Ok(await _sender.Send(new GetDashboardQuery(CurrentUserId), ct));
 }

@@ -93,8 +93,8 @@ public class PostgresIntegrationTests(PostgresFixture fixture)
         var delivered = await new GetQuestionsForSubtopicQueryHandler(questionRepository)
             .Handle(new GetQuestionsForSubtopicQuery(firstSubtopicId), CancellationToken.None);
 
-        delivered.Should().NotBeEmpty();
-        delivered.Should().OnlyContain(q => q.Explanation == null);
+        delivered.Items.Should().NotBeEmpty();
+        delivered.Items.Should().OnlyContain(q => q.Explanation == null);
         typeof(QuestionOptionDto).GetProperties().Should().NotContain(p => p.Name == "IsCorrect");
 
         var trendCount = await new ComputeTopicTrendsCommandHandler(questionRepository, trendRepository, unitOfWork)
@@ -103,6 +103,7 @@ public class PostgresIntegrationTests(PostgresFixture fixture)
         trendCount.Should().BeGreaterThan(0);
         var trends = await db.TopicTrends.AsNoTracking().Where(t => t.SubjectId == subject.Id).ToListAsync();
         trends.Sum(t => t.QuestionCount).Should().Be(questions.Count(q => q.Year.HasValue));
+        trends.Should().OnlyContain(t => t.RecurrenceRate > 0 && t.RecurrenceRate <= 100);
 
         var duplicateImportCount = await importHandler.Handle(new ImportQuestionBankCommand(bank), CancellationToken.None);
         duplicateImportCount.Should().Be(0);

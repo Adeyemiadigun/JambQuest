@@ -20,75 +20,105 @@ public class ImportQuestionBankCommandHandler : IRequestHandler<ImportQuestionBa
 
     public async Task<int> Handle(ImportQuestionBankCommand command, CancellationToken ct)
     {
-        if (command.BankDto.Chapters is null || command.BankDto.Chapters.Count == 0)
+        if (command.BankDto is null || command.BankDto.Chapters is null || command.BankDto.Chapters.Count == 0)
             throw new BusinessRuleViolationException("EmptyQuestionBank", "The question bank contains no chapters.");
 
         var subjectCode = ResolveSubjectCode(command.BankDto.Book);
-        var subject = await _subjectRepository.GetByCodeAsync(subjectCode, ct);
 
-        if (subject is null)
+        return await _unitOfWork.ExecuteInTransactionAsync(async token =>
         {
-            subject = new Subject(ResolveSubjectName(subjectCode), subjectCode, 1);
-            await _subjectRepository.AddAsync(subject, ct);
-        }
+            var subject = await _subjectRepository.GetByCodeAsync(subjectCode, token);
 
-        int importedCount = 0;
-
-        foreach (var chapterDto in command.BankDto.Chapters)
-        {
-            var topicName = chapterDto.Title.Trim();
-            var topic = subject.Topics.FirstOrDefault(t => t.Name.Equals(topicName, StringComparison.OrdinalIgnoreCase));
-            if (topic is null)
+            if (subject is null)
             {
-                topic = new Topic(subject.Id, topicName, subject.Topics.Count + 1);
-                subject.Topics.Add(topic);
+                var nextSubjectOrder = await _subjectRepository.GetNextOrderIndexAsync(token);
+                subject = new Subject(ResolveSubjectName(subjectCode), subjectCode, nextSubjectOrder);
+                await _subjectRepository.AddAsync(subject, token);
             }
 
-            var subtopicName = topicName;
-            var subtopic = topic.Subtopics.FirstOrDefault(st => st.Name.Equals(subtopicName, StringComparison.OrdinalIgnoreCase));
-            var subtopicIsNew = subtopic is null;
-            if (subtopic is null)
+            int importedCount = 0;
+
+            foreach (var chapterDto in command.BankDto.Chapters)
             {
-                subtopic = new Subtopic(topic.Id, subtopicName, topic.Subtopics.Count + 1);
-                topic.Subtopics.Add(subtopic);
+                if (string.IsNullOrWhiteSpace(chapterDto.Title))
+                    throw new BusinessRuleViolationException("InvalidChapter", $"Chapter {chapterDto.Chapter} is missing a title.");
+
+                var topicName = chapterDto.Title.Trim();
+                var topic = subject.Topics.FirstOrDefault(t => t.Name.Equals(topicName, StringComparison.OrdinalIgnoreCase));
+                if (topic is null)
+                {
+                    var nextTopicOrder = subject.Topics.Select(t => t.OrderIndex).DefaultIfEmpty(0).Max() + 1;
+                    topic = new Topic(subject.Id, topicName, nextTopicOrder);
+                    subject.Topics.Add(topic);
+                }
+
+                var subtopicName = topicName;
+                var subtopic = topic.Subtopics.FirstOrDefault(st => st.Name.Equals(subtopicName, StringComparison.OrdinalIgnoreCase));
+                var subtopicIsNew = subtopic is null;
+                if (subtopic is null)
+                {
+                    var nextSubtopicOrder = topic.Subtopics.Select(st => st.OrderIndex).DefaultIfEmpty(0).Max() + 1;
+                    subtopic = new Subtopic(topic.Id, subtopicName, nextSubtopicOrder);
+                    topic.Subtopics.Add(subtopic);
+                }
+
+                var existingTexts = subtopicIsNew
+                    ? new HashSet<string>(StringComparer.OrdinalIgnoreCase)
+                    : (await _questionRepository.GetBySubtopicIdAsync(subtopic.Id, token))
+                        .Select(q => q.QuestionText)
+                        .ToHashSet(StringComparer.OrdinalIgnoreCase);
+
+                foreach (var qDto in chapterDto.Questions ?? [])
+                {
+                    if (string.IsNullOrWhiteSpace(qDto.Question))
+                        throw new BusinessRuleViolationException("InvalidQuestion", $"Chapter '{topicName}' question #{qDto.QuestionNumber} has empty text.");
+
+                    var questionText = qDto.Question.Trim();
+                    if (existingTexts.Contains(questionText)) continue;
+
+                    if (qDto.Options is null || qDto.Options.Count < 2)
+                        throw new BusinessRuleViolationException("InvalidOptions", $"Chapter '{topicName}' question #{qDto.QuestionNumber} must have at least two options.");
+
+                    var normalizedCorrectAnswer = qDto.CorrectAnswer?.Trim().ToUpperInvariant() ?? string.Empty;
+
+                    try
+                    {
+                        var options = qDto.Options
+                            .Select(kvp => new QuestionOption(
+                                kvp.Key,
+                                kvp.Value,
+                                kvp.Key.Trim().Equals(normalizedCorrectAnswer, StringComparison.OrdinalIgnoreCase)))
+                            .ToList();
+
+                        var question = new Question(
+                            subtopic.Id,
+                            questionText,
+                            qDto.Explanation,
+                            null,
+                            QuestionDifficulty.Medium,
+                            ExtractYear(qDto.ExamReference),
+                            command.BankDto.Book,
+                            qDto.ExamReference ?? string.Empty,
+                            qDto.HasDiagram,
+                            qDto.DiagramDescription,
+                            options);
+
+                        subtopic.Questions.Add(question);
+                        existingTexts.Add(questionText);
+                        importedCount++;
+                    }
+                    catch (Exception ex) when (ex is ArgumentException or InvalidOperationException)
+                    {
+                        throw new BusinessRuleViolationException(
+                            "InvalidQuestionData",
+                            $"Chapter '{topicName}' question #{qDto.QuestionNumber}: {ex.Message}");
+                    }
+                }
             }
 
-            var existingTexts = subtopicIsNew
-                ? new HashSet<string>(StringComparer.OrdinalIgnoreCase)
-                : (await _questionRepository.GetBySubtopicIdAsync(subtopic.Id, ct))
-                    .Select(q => q.QuestionText)
-                    .ToHashSet(StringComparer.OrdinalIgnoreCase);
-
-            foreach (var qDto in chapterDto.Questions)
-            {
-                var questionText = qDto.Question.Trim();
-                if (existingTexts.Contains(questionText)) continue;
-
-                var options = qDto.Options
-                    .Select(kvp => new QuestionOption(kvp.Key, kvp.Value, kvp.Key == qDto.CorrectAnswer))
-                    .ToList();
-
-                var question = new Question(
-                    subtopic.Id,
-                    questionText,
-                    qDto.Explanation,
-                    null,
-                    "medium",
-                    ExtractYear(qDto.ExamReference),
-                    command.BankDto.Book,
-                    qDto.ExamReference,
-                    qDto.HasDiagram,
-                    qDto.DiagramDescription,
-                    options);
-
-                subtopic.Questions.Add(question);
-                existingTexts.Add(questionText);
-                importedCount++;
-            }
-        }
-
-        await _unitOfWork.CommitAsync(ct);
-        return importedCount;
+            await _unitOfWork.SaveChangesAsync(token);
+            return importedCount;
+        }, ct);
     }
 
     private static string ResolveSubjectCode(string? book)
@@ -98,6 +128,7 @@ public class ImportQuestionBankCommandHandler : IRequestHandler<ImportQuestionBa
         if (value.Contains("Chemistry", StringComparison.OrdinalIgnoreCase)) return "CHM";
         if (value.Contains("Biology", StringComparison.OrdinalIgnoreCase)) return "BIO";
         if (value.Contains("English", StringComparison.OrdinalIgnoreCase)) return "ENG";
+        if (value.Contains("Mathematics", StringComparison.OrdinalIgnoreCase) || value.Contains("Maths", StringComparison.OrdinalIgnoreCase)) return "MTH";
 
         throw new BusinessRuleViolationException("UnknownSubject", "Could not determine the subject from the question bank book name.");
     }
@@ -108,6 +139,7 @@ public class ImportQuestionBankCommandHandler : IRequestHandler<ImportQuestionBa
         "CHM" => "Chemistry",
         "BIO" => "Biology",
         "ENG" => "English Language",
+        "MTH" => "Mathematics",
         _ => code
     };
 

@@ -16,7 +16,7 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
     // If you encounter a merge conflict in the line below, it means you need to
     // discard one of the migration branches and recreate its migrations on top of
     // the other branch. See https://aka.ms/efcore-docs-migrations-conflicts for more info.
-    public override string LastMigrationId => "20261129104241_FixSubjectIndexes";
+    public override string LastMigrationId => "20261129112630_HardenSchemaAndConstraints";
 
     protected override void BuildModel(ModelBuilder modelBuilder)
     {
@@ -62,6 +62,12 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
                 b.Property<int>("UserId")
                     .HasColumnType("integer");
 
+                b.Property<uint>("xmin")
+                    .IsConcurrencyToken()
+                    .ValueGeneratedOnAddOrUpdate()
+                    .HasColumnType("xid")
+                    .HasColumnName("xmin");
+
                 b.HasKey("Id");
 
                 b.HasIndex("SubjectId");
@@ -69,6 +75,8 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
                 b.HasIndex("SubtopicId");
 
                 b.HasIndex("UserId");
+
+                b.HasIndex("UserId", "CompletedAt", "StartedAt");
 
                 b.ToTable("Attempts");
             });
@@ -98,11 +106,12 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
 
                 b.HasKey("Id");
 
-                b.HasIndex("AttemptId");
-
                 b.HasIndex("QuestionId");
 
                 b.HasIndex("SelectedOptionId");
+
+                b.HasIndex("AttemptId", "QuestionId")
+                    .IsUnique();
 
                 b.ToTable("AttemptAnswers");
             });
@@ -160,7 +169,7 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
 
                 b.HasKey("Id");
 
-                b.HasIndex("SubtopicId");
+                b.HasIndex("SubtopicId", "Year");
 
                 b.ToTable("Questions");
             });
@@ -198,10 +207,15 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
                     .HasMaxLength(200)
                     .HasColumnType("character varying(200)");
 
+                b.Property<int>("SubjectId")
+                    .HasColumnType("integer");
+
                 b.Property<int>("TotalOccurrences")
                     .HasColumnType("integer");
 
                 b.HasKey("Id");
+
+                b.HasIndex("SubjectId");
 
                 b.ToTable("QuestionModels");
             });
@@ -232,7 +246,8 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
 
                 b.HasIndex("QuestionId");
 
-                b.HasIndex("QuestionModelId");
+                b.HasIndex("QuestionModelId", "QuestionId")
+                    .IsUnique();
 
                 b.ToTable("QuestionModelInstances");
             });
@@ -304,6 +319,8 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
 
                 b.HasIndex("QuestionId");
 
+                b.HasIndex("Status");
+
                 b.HasIndex("UserId");
 
                 b.ToTable("QuestionReports");
@@ -338,12 +355,18 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
                 b.Property<int>("UserId")
                     .HasColumnType("integer");
 
+                b.Property<uint>("xmin")
+                    .IsConcurrencyToken()
+                    .ValueGeneratedOnAddOrUpdate()
+                    .HasColumnType("xid")
+                    .HasColumnName("xmin");
+
                 b.HasKey("Id");
 
                 b.HasIndex("TokenHash")
                     .IsUnique();
 
-                b.HasIndex("UserId");
+                b.HasIndex("UserId", "RevokedAt", "ExpiresAt");
 
                 b.ToTable("RefreshTokens");
             });
@@ -386,7 +409,8 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
 
                 b.HasIndex("SubtopicId");
 
-                b.HasIndex("UserId");
+                b.HasIndex("UserId", "SubtopicId")
+                    .IsUnique();
 
                 b.ToTable("StudentTopicInsights");
             });
@@ -439,7 +463,8 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
 
                 b.HasKey("Id");
 
-                b.HasIndex("SubtopicId");
+                b.HasIndex("SubtopicId")
+                    .IsUnique();
 
                 b.ToTable("StudyNotes");
             });
@@ -603,11 +628,12 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
 
                 b.HasKey("Id");
 
-                b.HasIndex("SubjectId");
-
                 b.HasIndex("SubtopicId");
 
                 b.HasIndex("TopicId");
+
+                b.HasIndex("SubjectId", "TopicId", "SubtopicId", "ExamYear")
+                    .IsUnique();
 
                 b.ToTable("TopicTrends");
             });
@@ -662,7 +688,7 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
                 b.Property<int>("CurrentStreak")
                     .HasColumnType("integer");
 
-                b.Property<DateOnly>("LastActivityDate")
+                b.Property<DateOnly?>("LastActivityDate")
                     .HasColumnType("date");
 
                 b.Property<int>("LongestStreak")
@@ -687,12 +713,13 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
                 b.HasOne("JamQuest.Domain.Entities.Subject", "Subject")
                     .WithMany()
                     .HasForeignKey("SubjectId")
-                    .OnDelete(DeleteBehavior.Cascade)
+                    .OnDelete(DeleteBehavior.Restrict)
                     .IsRequired();
 
                 b.HasOne("JamQuest.Domain.Entities.Subtopic", "Subtopic")
                     .WithMany()
-                    .HasForeignKey("SubtopicId");
+                    .HasForeignKey("SubtopicId")
+                    .OnDelete(DeleteBehavior.SetNull);
 
                 b.HasOne("JamQuest.Domain.Entities.User", "User")
                     .WithMany("Attempts")
@@ -723,7 +750,8 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
 
                 b.HasOne("JamQuest.Domain.Entities.QuestionOption", "SelectedOption")
                     .WithMany()
-                    .HasForeignKey("SelectedOptionId");
+                    .HasForeignKey("SelectedOptionId")
+                    .OnDelete(DeleteBehavior.SetNull);
 
                 b.Navigation("Attempt");
 
@@ -741,6 +769,17 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
                     .IsRequired();
 
                 b.Navigation("Subtopic");
+            });
+
+        modelBuilder.Entity("JamQuest.Domain.Entities.QuestionModel", b =>
+            {
+                b.HasOne("JamQuest.Domain.Entities.Subject", "Subject")
+                    .WithMany()
+                    .HasForeignKey("SubjectId")
+                    .OnDelete(DeleteBehavior.Cascade)
+                    .IsRequired();
+
+                b.Navigation("Subject");
             });
 
         modelBuilder.Entity("JamQuest.Domain.Entities.QuestionModelInstance", b =>

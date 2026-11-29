@@ -1,0 +1,125 @@
+using System.Text.Json;
+using FluentAssertions;
+using JamQuest.API.Middleware;
+using JamQuest.Application.Behaviors;
+using JamQuest.Application.Features.Analytics.Queries;
+using JamQuest.Application.Features.Analytics.Validators;
+using JamQuest.Application.Features.Attempts.Commands;
+using JamQuest.Application.Features.Attempts.Validators;
+using JamQuest.Application.Features.Auth.Commands;
+using JamQuest.Application.Features.Auth.Validators;
+using JamQuest.Application.Features.Reports.Commands;
+using JamQuest.Application.Features.Reports.Validators;
+using JamQuest.Domain.Exceptions;
+using Microsoft.AspNetCore.Http;
+using Microsoft.AspNetCore.Mvc;
+using Microsoft.Extensions.Logging.Abstractions;
+
+namespace JamQuest.Tests;
+
+public class ValidatorAndMiddlewareTests
+{
+    [Fact]
+    public async Task RegisterValidator_RejectsWeakOrOverlongPasswordsAndInvalidEmails()
+    {
+        var validator = new RegisterUserCommandValidator();
+
+        var shortPass = await validator.ValidateAsync(new RegisterUserCommand("bad-email", "123456"));
+        shortPass.IsValid.Should().BeFalse();
+        shortPass.Errors.Should().Contain(e => e.PropertyName == "Email");
+        shortPass.Errors.Should().Contain(e => e.PropertyName == "Password");
+
+        var overlongPass = await validator.ValidateAsync(new RegisterUserCommand("a@b.com", new string('a', 73)));
+        overlongPass.IsValid.Should().BeFalse();
+    }
+
+    [Fact]
+    public async Task SubmitAnswersValidator_RejectsEmptyOrDuplicateQuestionIds()
+    {
+        var validator = new SubmitAttemptAnswersCommandValidator();
+
+        var empty = await validator.ValidateAsync(new SubmitAttemptAnswersCommand(1, 5, []));
+        empty.IsValid.Should().BeFalse();
+
+        var duplicate = await validator.ValidateAsync(new SubmitAttemptAnswersCommand(1, 5, [new(10, 1), new(10, 2)]));
+        duplicate.IsValid.Should().BeFalse();
+    }
+
+    [Fact]
+    public async Task ReportAndAnalyticsValidators_EnforceAllowedReasonsAndBounds()
+    {
+        var reportValidator = new ReportQuestionCommandValidator();
+        (await reportValidator.ValidateAsync(new ReportQuestionCommand(1, 10, "invalid", null))).IsValid.Should().BeFalse();
+        (await reportValidator.ValidateAsync(new ReportQuestionCommand(1, 10, "wrong_answer", "Typo in option B"))).IsValid.Should().BeTrue();
+
+        var hotValidator = new GetHotTopicsQueryValidator();
+        (await hotValidator.ValidateAsync(new GetHotTopicsQuery(1, 0))).IsValid.Should().BeFalse();
+        (await hotValidator.ValidateAsync(new GetHotTopicsQuery(1, 100))).IsValid.Should().BeFalse();
+        (await hotValidator.ValidateAsync(new GetHotTopicsQuery(1, 10))).IsValid.Should().BeTrue();
+    }
+
+    [Fact]
+    public async Task ValidationBehavior_ThrowsDomainValidationExceptionWithPerFieldErrors()
+    {
+        var behavior = new ValidationBehavior<RegisterUserCommand, object>([new RegisterUserCommandValidator()]);
+
+        var action = async () => await behavior.Handle(
+            new RegisterUserCommand("invalid", "short"),
+            _ => Task.FromResult<object>(new()),
+            CancellationToken.None);
+
+        var ex = (await action.Should().ThrowAsync<DomainValidationException>()).Which;
+        ex.Errors.Should().ContainKey("Email").And.ContainKey("Password");
+    }
+
+    [Fact]
+    public async Task ExceptionHandlingMiddleware_MapsValidationForbiddenConflictAndUnknownToProblemDetails()
+    {
+        // Validation -> 400 ValidationProblemDetails
+        var (status400, body400) = await InvokeMiddlewareAsync(new DomainValidationException(
+            new Dictionary<string, string[]> { ["Email"] = ["Invalid email format."] }));
+        status400.Should().Be(StatusCodes.Status400BadRequest);
+        body400.Should().Contain("validation-error").And.Contain("Invalid email format.").And.Contain("traceId");
+
+        // Forbidden -> 403
+        var (status403, body403) = await InvokeMiddlewareAsync(new ForbiddenException("Access denied."));
+        status403.Should().Be(StatusCodes.Status403Forbidden);
+        body403.Should().Contain("forbidden");
+
+        // Conflict -> 409
+        var (status409, body409) = await InvokeMiddlewareAsync(new ConflictException("Already exists."));
+        status409.Should().Be(StatusCodes.Status409Conflict);
+        body409.Should().Contain("conflict");
+
+        // JsonException -> 400
+        var (statusJson, _) = await InvokeMiddlewareAsync(new JsonException("Unexpected token"));
+        statusJson.Should().Be(StatusCodes.Status400BadRequest);
+
+        // Unhandled -> 500 without leaking internal exception message
+        var (status500, body500) = await InvokeMiddlewareAsync(new InvalidOperationException("SECRET_DB_INTERNAL"));
+        status500.Should().Be(StatusCodes.Status500InternalServerError);
+        body500.Should().NotContain("SECRET_DB_INTERNAL");
+    }
+
+    private static async Task<(int StatusCode, string Body)> InvokeMiddlewareAsync(Exception exceptionToThrow)
+    {
+        var context = new DefaultHttpContext
+        {
+            TraceIdentifier = "test-trace-123"
+        };
+        context.Request.Path = "/api/v1/test";
+        context.Response.Body = new MemoryStream();
+
+        var middleware = new ExceptionHandlingMiddleware(
+            _ => throw exceptionToThrow,
+            NullLogger<ExceptionHandlingMiddleware>.Instance);
+
+        await middleware.InvokeAsync(context);
+
+        context.Response.Body.Seek(0, SeekOrigin.Begin);
+        using var reader = new StreamReader(context.Response.Body);
+        var body = await reader.ReadToEndAsync();
+
+        return (context.Response.StatusCode, body);
+    }
+}

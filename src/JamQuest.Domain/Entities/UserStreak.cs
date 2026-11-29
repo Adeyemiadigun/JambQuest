@@ -9,7 +9,7 @@ public class UserStreak
         UserId = userId;
         CurrentStreak = 0;
         LongestStreak = 0;
-        LastActivityDate = DateOnly.FromDateTime(DateTime.UtcNow);
+        LastActivityDate = null;
         UpdatedAt = DateTime.UtcNow;
     }
 
@@ -17,14 +17,15 @@ public class UserStreak
     public int UserId { get; private set; }
     public int CurrentStreak { get; private set; }
     public int LongestStreak { get; private set; }
-    public DateOnly LastActivityDate { get; private set; }
+    public DateOnly? LastActivityDate { get; private set; }
     public DateTime UpdatedAt { get; private set; }
 
     public User User { get; private set; } = null!;
 
     public void RecordActivity(DateOnly activityDate)
     {
-        if (LastActivityDate == activityDate) return; // Already active today
+        if (LastActivityDate is not null && activityDate <= LastActivityDate.Value)
+            return; // Already active today or out-of-order historical date
 
         var yesterday = activityDate.AddDays(-1);
 
@@ -34,7 +35,7 @@ public class UserStreak
         }
         else
         {
-            CurrentStreak = 1; // Streak broken, reset
+            CurrentStreak = 1; // First activity or streak reset
         }
 
         if (CurrentStreak > LongestStreak)
@@ -44,5 +45,11 @@ public class UserStreak
 
         LastActivityDate = activityDate;
         UpdatedAt = DateTime.UtcNow;
+    }
+
+    public int GetEffectiveCurrentStreak(DateOnly today)
+    {
+        if (LastActivityDate is null) return 0;
+        return LastActivityDate.Value < today.AddDays(-1) ? 0 : CurrentStreak;
     }
 }

@@ -14,5 +14,12 @@ public class AttemptAnswerConfiguration : IEntityTypeConfiguration<AttemptAnswer
         builder.Property(aa => aa.SelectedOptionId);
         builder.Property(aa => aa.IsCorrect).IsRequired();
         builder.Property(aa => aa.TimeTakenSeconds).IsRequired();
+
+        builder.HasOne(aa => aa.SelectedOption)
+            .WithMany()
+            .HasForeignKey(aa => aa.SelectedOptionId)
+            .OnDelete(DeleteBehavior.SetNull);
+
+        builder.HasIndex(aa => new { aa.AttemptId, aa.QuestionId }).IsUnique();
     }
 }

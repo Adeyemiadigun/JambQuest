@@ -1,3 +1,5 @@
+using System.Diagnostics;
+
 namespace JamQuest.Application.Behaviors;
 
 public class PerformanceBehavior<TRequest, TResponse> : IPipelineBehavior<TRequest, TResponse>
@@ -9,21 +11,26 @@ public class PerformanceBehavior<TRequest, TResponse> : IPipelineBehavior<TReque
     public PerformanceBehavior(ILogger<PerformanceBehavior<TRequest, TResponse>> logger, IConfiguration configuration)
     {
         _logger = logger;
-        _thresholdMilliseconds = int.Parse(configuration["PerformanceMonitoringThresholdMs"] ?? "500");
+        _thresholdMilliseconds = int.TryParse(configuration["PerformanceMonitoringThresholdMs"], out var parsed) && parsed > 0
+            ? parsed
+            : 500;
     }
 
     public async Task<TResponse> Handle(TRequest request, RequestHandlerDelegate<TResponse> next, CancellationToken ct)
     {
         var requestName = typeof(TRequest).Name;
-        var startTime = DateTime.UtcNow;
+        var startTimestamp = Stopwatch.GetTimestamp();
 
         var response = await next();
 
-        var elapsed = (DateTime.UtcNow - startTime).TotalMilliseconds;
-        if (elapsed > _thresholdMilliseconds)
+        var elapsedMs = Stopwatch.GetElapsedTime(startTimestamp).TotalMilliseconds;
+        if (elapsedMs > _thresholdMilliseconds)
         {
-            _logger.LogWarning("Performance: {RequestName} took {ElapsedMs}ms (threshold: {ThresholdMs}ms)",
-                requestName, elapsed, _thresholdMilliseconds);
+            _logger.LogWarning(
+                "Performance: {RequestName} took {ElapsedMs:F1}ms (threshold: {ThresholdMs}ms)",
+                requestName,
+                elapsedMs,
+                _thresholdMilliseconds);
         }
 
         return response;

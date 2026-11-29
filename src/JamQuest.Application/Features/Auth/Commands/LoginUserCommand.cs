@@ -6,6 +6,9 @@ public record LoginUserCommand(string Email, string Password) : IRequest<AuthRes
 
 public class LoginUserCommandHandler : IRequestHandler<LoginUserCommand, AuthResponse>
 {
+    // Precomputed valid BCrypt hash (work factor 12) used to equalize timing when an email is not found.
+    private const string DummyPasswordHash = "$2a$12$CwTycUXWue0Thq9StjUM0uJ8z3r6kV6gJ.5wR7wI4Y5vT1a5L2q2C";
+
     private readonly IUserRepository _userRepository;
     private readonly IAuthService _authService;
     private readonly IPasswordHasher _passwordHasher;
@@ -25,11 +28,16 @@ public class LoginUserCommandHandler : IRequestHandler<LoginUserCommand, AuthRes
 
     public async Task<AuthResponse> Handle(LoginUserCommand command, CancellationToken ct)
     {
-        var user = await _userRepository.GetByEmailAsync(command.Email, ct);
-        if (user is null)
-            throw new UnauthorizedAccessException("Invalid email or password.");
+        var normalizedEmail = command.Email.Trim().ToLowerInvariant();
+        var user = await _userRepository.GetByEmailAsync(normalizedEmail, ct);
 
-        if (!_passwordHasher.Verify(command.Password, user.PasswordHash))
+        if (user is null)
+        {
+            _passwordHasher.Verify(command.Password, DummyPasswordHash);
+            throw new UnauthorizedAccessException("Invalid email or password.");
+        }
+
+        if (!user.IsActive || !_passwordHasher.Verify(command.Password, user.PasswordHash))
             throw new UnauthorizedAccessException("Invalid email or password.");
 
         var response = await _authService.GenerateTokensAsync(user, ct);

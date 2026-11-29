@@ -1,3 +1,4 @@
+using JamQuest.Application.DTOs;
 using JamQuest.Application.Features.Questions.Queries;
 using MediatR;
 using Microsoft.AspNetCore.Authorization;
@@ -15,6 +16,12 @@ public class QuestionsController : ControllerBase
     public QuestionsController(ISender sender) => _sender = sender;
 
     [HttpGet("subtopic/{subtopicId:int}")]
-    public async Task<IActionResult> GetForSubtopic([FromRoute] int subtopicId, CancellationToken ct) =>
-        Ok(await _sender.Send(new GetQuestionsForSubtopicQuery(subtopicId), ct));
+    [ProducesResponseType(typeof(PagedResult<QuestionDto>), StatusCodes.Status200OK)]
+    [ProducesResponseType(typeof(ValidationProblemDetails), StatusCodes.Status400BadRequest)]
+    public async Task<IActionResult> GetForSubtopic(
+        [FromRoute] int subtopicId,
+        [FromQuery] int page = 1,
+        [FromQuery] int pageSize = 50,
+        CancellationToken ct = default) =>
+        Ok(await _sender.Send(new GetQuestionsForSubtopicQuery(subtopicId, page, pageSize), ct));
 }

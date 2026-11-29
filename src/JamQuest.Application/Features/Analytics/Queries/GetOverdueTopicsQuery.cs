@@ -5,7 +5,6 @@ public record GetOverdueTopicsQuery(int SubjectId, int Limit = 10) : IRequest<Li
 public class GetOverdueTopicsQueryHandler : IRequestHandler<GetOverdueTopicsQuery, List<OverdueTopicDto>>
 {
     private readonly ITopicTrendRepository _trendRepository;
-    private readonly int _currentYear = DateTime.UtcNow.Year;
 
     public GetOverdueTopicsQueryHandler(ITopicTrendRepository trendRepository)
     {
@@ -15,11 +14,10 @@ public class GetOverdueTopicsQueryHandler : IRequestHandler<GetOverdueTopicsQuer
     public async Task<List<OverdueTopicDto>> Handle(GetOverdueTopicsQuery query, CancellationToken ct)
     {
         var trends = await _trendRepository.GetBySubjectIdAsync(query.SubjectId, ct);
-        var allYears = trends.Select(t => t.ExamYear).Distinct().OrderBy(y => y).ToList();
-        var maxYear = allYears.LastOrDefault();
+        var maxYear = trends.Select(t => t.ExamYear).DefaultIfEmpty(0).Max();
 
         return trends
-            .GroupBy(t => new { SubtopicId = t.SubtopicId, SubtopicName = t.Subtopic?.Name })
+            .GroupBy(t => new { t.SubtopicId, SubtopicName = t.Subtopic?.Name })
             .Select(g => new OverdueTopicDto(
                 g.Key.SubtopicId ?? 0,
                 g.Key.SubtopicName ?? "Unknown",

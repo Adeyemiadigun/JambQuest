@@ -11,4 +11,15 @@ internal sealed class RefreshTokenRepository : Repository<RefreshToken>, IRefres
 
     public Task<RefreshToken?> GetByTokenHashAsync(string tokenHash, CancellationToken ct = default) =>
         Db.RefreshTokens.FirstOrDefaultAsync(t => t.TokenHash == tokenHash, ct);
+
+    public async Task RevokeAllActiveForUserAsync(int userId, CancellationToken ct = default)
+    {
+        var now = DateTime.UtcNow;
+        var activeTokens = await Db.RefreshTokens
+            .Where(t => t.UserId == userId && t.RevokedAt == null && t.ExpiresAt > now)
+            .ToListAsync(ct);
+
+        foreach (var token in activeTokens)
+            token.Revoke();
+    }
 }

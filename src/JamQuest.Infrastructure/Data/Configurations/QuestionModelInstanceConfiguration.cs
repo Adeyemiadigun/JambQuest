@@ -13,5 +13,7 @@ public class QuestionModelInstanceConfiguration : IEntityTypeConfiguration<Quest
         builder.Property(qmi => qmi.Id).ValueGeneratedOnAdd();
         builder.Property(qmi => qmi.ExamYear).IsRequired();
         builder.Property(qmi => qmi.VariationType).IsRequired().HasMaxLength(20);
+
+        builder.HasIndex(qmi => new { qmi.QuestionModelId, qmi.QuestionId }).IsUnique();
     }
 }

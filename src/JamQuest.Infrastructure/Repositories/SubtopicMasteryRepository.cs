@@ -16,6 +16,7 @@ internal sealed class SubtopicMasteryRepository : Repository<SubtopicMastery>, I
 
     public Task<List<SubtopicMastery>> GetByUserIdAsync(int userId, CancellationToken ct = default) =>
         Db.SubtopicMasteries
+            .AsNoTracking()
             .Include(m => m.Subtopic)
             .Where(m => m.UserId == userId)
             .ToListAsync(ct);

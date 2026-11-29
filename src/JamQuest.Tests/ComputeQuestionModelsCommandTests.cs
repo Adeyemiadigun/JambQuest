@@ -10,7 +10,7 @@ namespace JamQuest.Tests;
 public class ComputeQuestionModelsCommandTests
 {
     [Fact]
-    public async Task Compute_ClustersSimilarQuestionsAcrossYears()
+    public async Task Compute_ClustersSimilarQuestionsAcrossYears_ScopedToSubject()
     {
         var topic = new Topic(1, "Motion", 1);
         EntityTestHelpers.SetId(topic, 3);
@@ -46,23 +46,19 @@ public class ComputeQuestionModelsCommandTests
         List<QuestionModel>? addedModels = null;
         var modelRepository = new Mock<IQuestionModelRepository>();
         modelRepository
-            .Setup(r => r.DeleteAllAsync(It.IsAny<CancellationToken>()))
+            .Setup(r => r.DeleteBySubjectIdAsync(1, It.IsAny<CancellationToken>()))
             .Returns(Task.CompletedTask);
         modelRepository
             .Setup(r => r.AddRangeAsync(It.IsAny<IEnumerable<QuestionModel>>(), It.IsAny<CancellationToken>()))
             .Callback<IEnumerable<QuestionModel>, CancellationToken>((models, _) => addedModels = models.ToList())
             .Returns(Task.CompletedTask);
-        var transaction = new Mock<ITransaction>();
-        transaction
-            .Setup(t => t.DisposeAsync())
-            .Returns(default(ValueTask));
 
         var unitOfWork = new Mock<IUnitOfWork>();
         unitOfWork
-            .Setup(u => u.BeginTransactionAsync(It.IsAny<CancellationToken>()))
-            .ReturnsAsync(transaction.Object);
+            .Setup(u => u.ExecuteInTransactionAsync(It.IsAny<Func<CancellationToken, Task>>(), It.IsAny<CancellationToken>()))
+            .Returns<Func<CancellationToken, Task>, CancellationToken>((op, ct) => op(ct));
         unitOfWork
-            .Setup(u => u.CommitAsync(It.IsAny<CancellationToken>()))
+            .Setup(u => u.SaveChangesAsync(It.IsAny<CancellationToken>()))
             .ReturnsAsync(1);
 
         var handler = new ComputeQuestionModelsCommandHandler(
@@ -78,6 +74,7 @@ public class ComputeQuestionModelsCommandTests
         addedModels!.Should().ContainSingle();
 
         var model = addedModels[0];
+        model.SubjectId.Should().Be(1);
         model.TotalOccurrences.Should().Be(2);
         model.FirstYearSeen.Should().Be(2000);
         model.LastYearSeen.Should().Be(2004);
@@ -87,9 +84,9 @@ public class ComputeQuestionModelsCommandTests
         model.Instances.Single(instance => instance.QuestionId == first.Id).VariationType.Should().Be("exact");
         model.Instances.Single(instance => instance.QuestionId == second.Id).VariationType.Should().Be("numbers");
 
-        modelRepository.Verify(r => r.DeleteAllAsync(It.IsAny<CancellationToken>()), Times.Once);
-        unitOfWork.Verify(u => u.BeginTransactionAsync(It.IsAny<CancellationToken>()), Times.Once);
-        unitOfWork.Verify(u => u.CommitAsync(It.IsAny<CancellationToken>()), Times.Once);
+        modelRepository.Verify(r => r.DeleteBySubjectIdAsync(1, It.IsAny<CancellationToken>()), Times.Once);
+        unitOfWork.Verify(u => u.ExecuteInTransactionAsync(It.IsAny<Func<CancellationToken, Task>>(), It.IsAny<CancellationToken>()), Times.Once);
+        unitOfWork.Verify(u => u.SaveChangesAsync(It.IsAny<CancellationToken>()), Times.Once);
     }
 
     private static Question BuildQuestion(int id, Subtopic subtopic, string text, int year)

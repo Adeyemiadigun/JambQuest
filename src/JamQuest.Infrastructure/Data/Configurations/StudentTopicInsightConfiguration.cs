@@ -17,5 +17,7 @@ public class StudentTopicInsightConfiguration : IEntityTypeConfiguration<Student
         builder.Property(sti => sti.PredictedLikelihoodNextExam).IsRequired();
         builder.Property(sti => sti.RecommendedFocus).HasMaxLength(500);
         builder.Property(sti => sti.UpdatedAt).IsRequired();
+
+        builder.HasIndex(sti => new { sti.UserId, sti.SubtopicId }).IsUnique();
     }
 }

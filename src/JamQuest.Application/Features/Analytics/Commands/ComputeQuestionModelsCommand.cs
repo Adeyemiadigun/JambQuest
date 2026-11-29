@@ -61,7 +61,7 @@ public class ComputeQuestionModelsCommandHandler : IRequestHandler<ComputeQuesti
                 $"Recurring question pattern in {topicName}; seen in {years.Count} exam years ({string.Join(", ", years)}).",
                 1000);
 
-            var model = new QuestionModel(modelName, description, years[0], years[^1], averageGap, difficultyProfile);
+            var model = new QuestionModel(command.SubjectId, modelName, description, years[0], years[^1], averageGap, difficultyProfile);
             model.UpdateStats(clusterQuestions.Count, years[0], years[^1], averageGap, difficultyProfile);
 
             foreach (var question in clusterQuestions)
@@ -76,13 +76,13 @@ public class ComputeQuestionModelsCommandHandler : IRequestHandler<ComputeQuesti
             models.Add(model);
         }
 
-        await using var transaction = await _unitOfWork.BeginTransactionAsync(ct);
-
-        await _modelRepository.DeleteAllAsync(ct);
-        if (models.Count > 0)
-            await _modelRepository.AddRangeAsync(models, ct);
-
-        await _unitOfWork.CommitAsync(ct);
+        await _unitOfWork.ExecuteInTransactionAsync(async token =>
+        {
+            await _modelRepository.DeleteBySubjectIdAsync(command.SubjectId, token);
+            if (models.Count > 0)
+                await _modelRepository.AddRangeAsync(models, token);
+            await _unitOfWork.SaveChangesAsync(token);
+        }, ct);
 
         return models.Count;
     }

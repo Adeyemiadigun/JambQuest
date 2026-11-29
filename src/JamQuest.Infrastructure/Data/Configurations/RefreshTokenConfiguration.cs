@@ -17,9 +17,14 @@ public class RefreshTokenConfiguration : IEntityTypeConfiguration<RefreshToken>
         builder.Property(t => t.RevokedAt);
         builder.Property(t => t.ReplacedByTokenHash).HasMaxLength(64);
 
+        // Optimistic concurrency token to prevent parallel refresh token rotation races.
+        builder.Property<uint>("xmin").IsRowVersion();
+
         builder.HasOne(t => t.User)
             .WithMany(u => u.RefreshTokens)
             .HasForeignKey(t => t.UserId)
             .OnDelete(DeleteBehavior.Cascade);
+
+        builder.HasIndex(t => new { t.UserId, t.RevokedAt, t.ExpiresAt });
     }
 }

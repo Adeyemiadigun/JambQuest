@@ -11,25 +11,6 @@ public class GetSyllabusQueryHandler : IRequestHandler<GetSyllabusQuery, List<Su
         _subjectRepository = subjectRepository;
     }
 
-    public async Task<List<SubjectDto>> Handle(GetSyllabusQuery query, CancellationToken ct)
-    {
-        var subjects = await _subjectRepository.GetAllActiveAsync(ct);
-        return subjects.Select(s => new SubjectDto(
-            s.Id,
-            s.Name,
-            s.Code,
-            s.OrderIndex,
-            s.Topics.OrderBy(t => t.OrderIndex).Select(t => new TopicDto(
-                t.Id,
-                t.Name,
-                t.OrderIndex,
-                t.Subtopics.OrderBy(st => st.OrderIndex).Select(st => new SubtopicDto(
-                    st.Id,
-                    st.Name,
-                    st.OrderIndex,
-                    st.Questions.Count
-                )).ToList()
-            )).ToList()
-        )).ToList();
-    }
+    public Task<List<SubjectDto>> Handle(GetSyllabusQuery query, CancellationToken ct) =>
+        _subjectRepository.GetActiveSyllabusAsync(ct);
 }

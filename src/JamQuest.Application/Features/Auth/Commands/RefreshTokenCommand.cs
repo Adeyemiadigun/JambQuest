@@ -14,7 +14,7 @@ public class RefreshTokenCommandHandler : IRequestHandler<RefreshTokenCommand, A
         _authService.RefreshAccessTokenAsync(command.RefreshToken, ct);
 }
 
-public record RevokeRefreshTokenCommand(string RefreshToken) : IRequest;
+public record RevokeRefreshTokenCommand(int UserId, string RefreshToken) : IRequest;
 
 public class RevokeRefreshTokenCommandHandler : IRequestHandler<RevokeRefreshTokenCommand>
 {
@@ -23,5 +23,5 @@ public class RevokeRefreshTokenCommandHandler : IRequestHandler<RevokeRefreshTok
     public RevokeRefreshTokenCommandHandler(IAuthService authService) => _authService = authService;
 
     public async Task Handle(RevokeRefreshTokenCommand command, CancellationToken ct) =>
-        await _authService.RevokeRefreshTokenAsync(command.RefreshToken, ct);
+        await _authService.RevokeRefreshTokenAsync(command.UserId, command.RefreshToken, ct);
 }

@@ -6,7 +6,8 @@
 **/.vs
 **/.idea
 **/*.user
-**/appsettings.json
 **/appsettings.Development.json
+src/JamQuest.Tests
+src/JamQuest.API/SeedData
 docs
 README.md

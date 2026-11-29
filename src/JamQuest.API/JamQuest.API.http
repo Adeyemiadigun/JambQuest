@@ -1,11 +1,32 @@
-@JamQuest.API_HostAddress = http://localhost:5173
+@JamQuest_HostAddress = http://localhost:5155
 
-GET {{JamQuest.API_HostAddress}}/openapi/v1.json
+### Liveness health check
+GET {{JamQuest_HostAddress}}/health/live
 Accept: application/json
 
-###
-
-GET {{JamQuest.API_HostAddress}}/weatherforecast/
+### Readiness health check (verifies PostgreSQL)
+GET {{JamQuest_HostAddress}}/health/ready
 Accept: application/json
 
-###
+### Register student
+POST {{JamQuest_HostAddress}}/api/v1/auth/register
+Content-Type: application/json
+
+{
+  "email": "student@jamquest.app",
+  "password": "StrongPassword123!"
+}
+
+### Login
+POST {{JamQuest_HostAddress}}/api/v1/auth/login
+Content-Type: application/json
+
+{
+  "email": "student@jamquest.app",
+  "password": "StrongPassword123!"
+}
+
+### Get syllabus (requires Bearer token)
+GET {{JamQuest_HostAddress}}/api/v1/syllabus
+Authorization: Bearer {{token}}
+Accept: application/json

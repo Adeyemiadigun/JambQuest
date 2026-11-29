@@ -22,6 +22,9 @@ public class QuestionConfiguration : IEntityTypeConfiguration<Question>
         builder.Property(q => q.DiagramDescription).HasMaxLength(500);
         builder.Property(q => q.CreatedAt).IsRequired();
 
+        builder.Navigation(q => q.Options)
+            .UsePropertyAccessMode(PropertyAccessMode.Field);
+
         builder.HasMany(q => q.Options)
             .WithOne(o => o.Question)
             .HasForeignKey(o => o.QuestionId)
@@ -36,5 +39,7 @@ public class QuestionConfiguration : IEntityTypeConfiguration<Question>
             .WithOne(r => r.Question)
             .HasForeignKey(r => r.QuestionId)
             .OnDelete(DeleteBehavior.Cascade);
+
+        builder.HasIndex(q => new { q.SubtopicId, q.Year });
     }
 }

@@ -2,6 +2,7 @@ using JamQuest.Application.Features.Auth.Interfaces;
 using JamQuest.Application.Interfaces;
 using JamQuest.Domain.Services;
 using JamQuest.Infrastructure.Data;
+using JamQuest.Infrastructure.Options;
 using JamQuest.Infrastructure.Repositories;
 using JamQuest.Infrastructure.Services;
 using Microsoft.EntityFrameworkCore;
@@ -14,11 +15,33 @@ public static class DependencyInjection
 {
     public static IServiceCollection AddInfrastructure(this IServiceCollection services, IConfiguration configuration)
     {
-        var connectionString = configuration.GetConnectionString("Default")
-            ?? "Host=localhost;Port=5432;Database=jamquest;Username=jamquest;Password=jamquest";
+        var connectionString = configuration.GetConnectionString("DefaultConnection");
+        if (string.IsNullOrWhiteSpace(connectionString))
+            connectionString = configuration.GetConnectionString("Default");
+
+        if (string.IsNullOrWhiteSpace(connectionString))
+        {
+            throw new InvalidOperationException(
+                "Database connection string is not configured. Set ConnectionStrings:DefaultConnection (or ConnectionStrings:Default).");
+        }
+
+        services.AddOptions<JwtOptions>()
+            .Bind(configuration.GetSection(JwtOptions.SectionName))
+            .ValidateDataAnnotations()
+            .ValidateOnStart();
+
+        services.AddOptions<NvidiaOptions>()
+            .Bind(configuration.GetSection(NvidiaOptions.SectionName));
 
         services.AddDbContext<AppDbContext>(options =>
-            options.UseNpgsql(connectionString, npgsql => npgsql.MigrationsAssembly(typeof(AppDbContext).Assembly.FullName)));
+            options.UseNpgsql(connectionString, npgsql =>
+            {
+                npgsql.MigrationsAssembly(typeof(AppDbContext).Assembly.FullName);
+                npgsql.EnableRetryOnFailure(
+                    maxRetryCount: 3,
+                    maxRetryDelay: TimeSpan.FromSeconds(5),
+                    errorCodesToAdd: null);
+            }));
 
         services.AddScoped<IUserRepository, UserRepository>();
         services.AddScoped<IRefreshTokenRepository, RefreshTokenRepository>();
@@ -36,7 +59,10 @@ public static class DependencyInjection
 
         services.AddScoped<IPasswordHasher, PasswordHasher>();
         services.AddScoped<IAuthService, JwtService>();
-        services.AddHttpClient<IAiEmbeddingService, NvidiaEmbeddingService>();
+        services.AddHttpClient<IAiEmbeddingService, NvidiaEmbeddingService>(client =>
+        {
+            client.Timeout = TimeSpan.FromSeconds(60);
+        });
 
         return services;
     }

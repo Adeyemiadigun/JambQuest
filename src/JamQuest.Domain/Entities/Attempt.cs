@@ -44,6 +44,7 @@ public class Attempt
     {
         if (IsCompleted) throw new InvalidOperationException("Attempt is already completed.");
         if (score < 0 || score > TotalQuestions) throw new ArgumentOutOfRangeException(nameof(score), "Score must be between 0 and total questions.");
+        if (timeSpentSeconds < 0) throw new ArgumentOutOfRangeException(nameof(timeSpentSeconds), "Time spent cannot be negative.");
 
         Score = score;
         TimeSpentSeconds = timeSpentSeconds;

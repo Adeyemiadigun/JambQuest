@@ -15,5 +15,31 @@ public class EntityNotFoundException : DomainException
 public class BusinessRuleViolationException : DomainException
 {
     public BusinessRuleViolationException(string rule, string detail)
-        : base($"Business rule violated: {rule}. {detail}") { }
+        : base($"Business rule violated: {rule}. {detail}")
+    {
+        Rule = rule;
+    }
+
+    public string Rule { get; }
+}
+
+public class ForbiddenException : DomainException
+{
+    public ForbiddenException(string message) : base(message) { }
+}
+
+public class ConflictException : DomainException
+{
+    public ConflictException(string message) : base(message) { }
+}
+
+public class DomainValidationException : DomainException
+{
+    public DomainValidationException(IReadOnlyDictionary<string, string[]> errors)
+        : base("One or more validation errors occurred.")
+    {
+        Errors = errors;
+    }
+
+    public IReadOnlyDictionary<string, string[]> Errors { get; }
 }

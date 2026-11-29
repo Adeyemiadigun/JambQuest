@@ -21,6 +21,32 @@ public class DomainRuleTests
     }
 
     [Fact]
+    public void Question_WithFewerThanTwoOptions_IsRejected()
+    {
+        var options = new List<QuestionOption> { new("A", "Only one", true) };
+
+        var action = () => new Question(1, "Pick one", null, null, "medium", 2000, "JAMB", "2000:Q1", false, null, options);
+
+        action.Should().Throw<ArgumentException>()
+            .WithMessage("*at least two options*");
+    }
+
+    [Fact]
+    public void Question_WithDuplicateOptionLetters_IsRejected()
+    {
+        var options = new List<QuestionOption>
+        {
+            new("A", "First", true),
+            new("a", "Duplicate", false)
+        };
+
+        var action = () => new Question(1, "Pick one", null, null, "medium", 2000, "JAMB", "2000:Q1", false, null, options);
+
+        action.Should().Throw<InvalidOperationException>()
+            .WithMessage("*letters must be unique*");
+    }
+
+    [Fact]
     public void Attempt_CannotBeCompletedTwice()
     {
         var attempt = new Attempt(1, 1, 1, 10, 30);
@@ -42,6 +68,16 @@ public class DomainRuleTests
     }
 
     [Fact]
+    public void Attempt_RejectsNegativeTimeSpent()
+    {
+        var attempt = new Attempt(1, 1, 1, 10, 30);
+
+        var action = () => attempt.Complete(5, -1);
+
+        action.Should().Throw<ArgumentOutOfRangeException>();
+    }
+
+    [Fact]
     public void RefreshToken_RevocationIsIdempotentAndMarksTokenInactive()
     {
         var token = new RefreshToken(1, "hash", DateTime.UtcNow.AddDays(7));
@@ -50,18 +86,80 @@ public class DomainRuleTests
         var revokedAt = token.RevokedAt;
         token.Revoke("another");
 
+        token.IsRevoked.Should().BeTrue();
         token.IsActive.Should().BeFalse();
         token.RevokedAt.Should().Be(revokedAt);
         token.ReplacedByTokenHash.Should().Be("replacement");
     }
 
     [Fact]
-    public void User_CanBePromotedToAdmin()
+    public void User_CanBePromotedToAdmin_AndRejectsUnknownRoles()
     {
         var user = new User("student@example.com", "hash");
 
         user.SetRole("Admin");
+        user.Role.Should().Be(UserRoles.Admin);
 
-        user.Role.Should().Be("Admin");
+        var invalid = () => user.SetRole("SuperRoot");
+        invalid.Should().Throw<ArgumentException>();
+    }
+
+    [Fact]
+    public void UserStreak_DayOneActivity_SetsCurrentAndLongestStreakToOne()
+    {
+        var today = new DateOnly(2026, 11, 29);
+        var streak = new UserStreak(1);
+
+        streak.RecordActivity(today);
+
+        streak.CurrentStreak.Should().Be(1);
+        streak.LongestStreak.Should().Be(1);
+        streak.LastActivityDate.Should().Be(today);
+        streak.GetEffectiveCurrentStreak(today).Should().Be(1);
+    }
+
+    [Fact]
+    public void UserStreak_ConsecutiveDaysIncrement_GapResets_PastDateIgnored_AndStaleReturnsZero()
+    {
+        var day1 = new DateOnly(2026, 11, 25);
+        var day2 = new DateOnly(2026, 11, 26);
+        var day5 = new DateOnly(2026, 11, 29);
+        var streak = new UserStreak(1);
+
+        streak.RecordActivity(day1);
+        streak.RecordActivity(day2);
+        streak.RecordActivity(day2); // Same day idempotent
+        streak.RecordActivity(day1); // Past date ignored
+
+        streak.CurrentStreak.Should().Be(2);
+        streak.LongestStreak.Should().Be(2);
+        streak.GetEffectiveCurrentStreak(day5).Should().Be(0); // Stale after 3-day gap
+
+        streak.RecordActivity(day5);
+        streak.CurrentStreak.Should().Be(1);
+        streak.LongestStreak.Should().Be(2);
+    }
+
+    [Fact]
+    public void SubtopicMastery_MastersAtSixtyPercentThreshold()
+    {
+        var mastery = new SubtopicMastery(1, 5);
+
+        mastery.UpdateMastery(59);
+        mastery.IsMastered.Should().BeFalse();
+        mastery.MasteredAt.Should().BeNull();
+
+        mastery.UpdateMastery(60);
+        mastery.IsMastered.Should().BeTrue();
+        mastery.MasteredAt.Should().NotBeNull();
+        mastery.Attempts.Should().Be(2);
+    }
+
+    [Fact]
+    public void QuestionReport_RejectsUnsupportedReason()
+    {
+        var action = () => new QuestionReport(1, 1, "arbitrary_reason", null);
+
+        action.Should().Throw<ArgumentException>();
     }
 }

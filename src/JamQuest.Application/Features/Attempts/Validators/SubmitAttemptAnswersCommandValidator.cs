@@ -6,10 +6,24 @@ public class SubmitAttemptAnswersCommandValidator : AbstractValidator<SubmitAtte
 {
     public SubmitAttemptAnswersCommandValidator()
     {
-        RuleFor(x => x.AttemptId).GreaterThan(0).WithMessage("Valid attempt is required.");
-        RuleForEach(x => x.Answers).ChildRules(answers =>
+        RuleFor(x => x.AttemptId)
+            .GreaterThan(0).WithMessage("Valid attempt is required.");
+
+        RuleFor(x => x.Answers)
+            .NotNull().WithMessage("Answers are required.")
+            .NotEmpty().WithMessage("At least one answer must be submitted.")
+            .Must(answers => answers is null || answers.Select(a => a.QuestionId).Distinct().Count() == answers.Count)
+            .WithMessage("Each question may only be answered once per attempt.");
+
+        RuleForEach(x => x.Answers).ChildRules(answer =>
         {
-            answers.RuleFor(a => a.QuestionId).GreaterThan(0).WithMessage("Valid question is required.");
+            answer.RuleFor(a => a.QuestionId)
+                .GreaterThan(0).WithMessage("Valid question is required.");
+
+            answer.RuleFor(a => a.SelectedOptionId)
+                .GreaterThan(0)
+                .When(a => a.SelectedOptionId.HasValue)
+                .WithMessage("Valid selected option is required.");
         });
     }
 }

@@ -1,8 +1,8 @@
 using FluentAssertions;
-using JamQuest.Application.DTOs;
 using JamQuest.Application.Features.Attempts.Commands;
 using JamQuest.Application.Interfaces;
 using JamQuest.Domain.Entities;
+using JamQuest.Domain.Exceptions;
 using Moq;
 
 namespace JamQuest.Tests;
@@ -10,7 +10,7 @@ namespace JamQuest.Tests;
 public class SubmitAttemptAnswersCommandTests
 {
     [Fact]
-    public async Task Submit_PersistsAnswersAndScoresThem()
+    public async Task Submit_PersistsAnswersScoresThemAndStartsDayOneStreak()
     {
         const int userId = 1;
         const int subjectId = 2;
@@ -30,9 +30,10 @@ public class SubmitAttemptAnswersCommandTests
         attemptRepository
             .Setup(r => r.GetByIdAsync(attemptId, It.IsAny<CancellationToken>()))
             .ReturnsAsync(attempt);
+
         var questionRepository = new Mock<IQuestionRepository>();
         questionRepository
-            .Setup(r => r.GetBySubjectIdAsync(subjectId, It.IsAny<CancellationToken>()))
+            .Setup(r => r.GetByIdsForAttemptAsync(subjectId, subtopicId, It.IsAny<IReadOnlyCollection<int>>(), It.IsAny<CancellationToken>()))
             .ReturnsAsync(new List<Question> { questionOne, questionTwo });
 
         var masteryRepository = new Mock<ISubtopicMasteryRepository>();
@@ -42,13 +43,17 @@ public class SubmitAttemptAnswersCommandTests
         masteryRepository
             .Setup(r => r.AddAsync(It.IsAny<SubtopicMastery>(), It.IsAny<CancellationToken>()))
             .Returns(Task.CompletedTask);
+
+        UserStreak? createdStreak = null;
         var streakRepository = new Mock<IUserStreakRepository>();
         streakRepository
             .Setup(r => r.GetByUserIdAsync(userId, It.IsAny<CancellationToken>()))
             .ReturnsAsync((UserStreak?)null);
         streakRepository
             .Setup(r => r.AddAsync(It.IsAny<UserStreak>(), It.IsAny<CancellationToken>()))
+            .Callback<UserStreak, CancellationToken>((s, _) => createdStreak = s)
             .Returns(Task.CompletedTask);
+
         var unitOfWork = new Mock<IUnitOfWork>();
         unitOfWork
             .Setup(u => u.CommitAsync(It.IsAny<CancellationToken>()))
@@ -84,9 +89,93 @@ public class SubmitAttemptAnswersCommandTests
         attempt.Answers.Single(a => a.QuestionId == questionOne.Id).IsCorrect.Should().BeTrue();
         attempt.Answers.Single(a => a.QuestionId == questionTwo.Id).IsCorrect.Should().BeFalse();
 
+        createdStreak.Should().NotBeNull();
+        createdStreak!.CurrentStreak.Should().Be(1);
+        createdStreak.LongestStreak.Should().Be(1);
+
         unitOfWork.Verify(u => u.CommitAsync(It.IsAny<CancellationToken>()), Times.Once);
         masteryRepository.Verify(r => r.AddAsync(It.IsAny<SubtopicMastery>(), It.IsAny<CancellationToken>()), Times.Once);
         streakRepository.Verify(r => r.AddAsync(It.IsAny<UserStreak>(), It.IsAny<CancellationToken>()), Times.Once);
+    }
+
+    [Fact]
+    public async Task Submit_WithDuplicateQuestionIds_IsRejected()
+    {
+        var attempt = new Attempt(1, 2, 7, 2, 30);
+        EntityTestHelpers.SetId(attempt, 5);
+
+        var attemptRepository = new Mock<IAttemptRepository>();
+        attemptRepository.Setup(r => r.GetByIdAsync(5, It.IsAny<CancellationToken>())).ReturnsAsync(attempt);
+
+        var handler = new SubmitAttemptAnswersCommandHandler(
+            attemptRepository.Object,
+            Mock.Of<IQuestionRepository>(),
+            Mock.Of<ISubtopicMasteryRepository>(),
+            Mock.Of<IUserStreakRepository>(),
+            Mock.Of<IUnitOfWork>());
+
+        var command = new SubmitAttemptAnswersCommand(1, 5, [new(11, 101), new(11, 101)]);
+
+        var action = async () => await handler.Handle(command, CancellationToken.None);
+
+        await action.Should().ThrowAsync<BusinessRuleViolationException>()
+            .Where(ex => ex.Rule == "DuplicateAnswers");
+    }
+
+    [Fact]
+    public async Task Submit_WithOptionNotBelongingToQuestion_IsRejected()
+    {
+        var subtopic = new Subtopic(1, "Motion", 1);
+        EntityTestHelpers.SetId(subtopic, 7);
+        var question = BuildQuestion(11, subtopic, "Q1", "A", "B");
+
+        var attempt = new Attempt(1, 2, 7, 1, 30);
+        EntityTestHelpers.SetId(attempt, 5);
+
+        var attemptRepository = new Mock<IAttemptRepository>();
+        attemptRepository.Setup(r => r.GetByIdAsync(5, It.IsAny<CancellationToken>())).ReturnsAsync(attempt);
+
+        var questionRepository = new Mock<IQuestionRepository>();
+        questionRepository
+            .Setup(r => r.GetByIdsForAttemptAsync(2, 7, It.IsAny<IReadOnlyCollection<int>>(), It.IsAny<CancellationToken>()))
+            .ReturnsAsync([question]);
+
+        var handler = new SubmitAttemptAnswersCommandHandler(
+            attemptRepository.Object,
+            questionRepository.Object,
+            Mock.Of<ISubtopicMasteryRepository>(),
+            Mock.Of<IUserStreakRepository>(),
+            Mock.Of<IUnitOfWork>());
+
+        var command = new SubmitAttemptAnswersCommand(1, 5, [new(11, 9999)]);
+
+        var action = async () => await handler.Handle(command, CancellationToken.None);
+
+        await action.Should().ThrowAsync<BusinessRuleViolationException>()
+            .Where(ex => ex.Rule == "InvalidOption");
+    }
+
+    [Fact]
+    public async Task Submit_ByAnotherUser_ThrowsForbidden()
+    {
+        var attempt = new Attempt(99, 2, 7, 1, 30);
+        EntityTestHelpers.SetId(attempt, 5);
+
+        var attemptRepository = new Mock<IAttemptRepository>();
+        attemptRepository.Setup(r => r.GetByIdAsync(5, It.IsAny<CancellationToken>())).ReturnsAsync(attempt);
+
+        var handler = new SubmitAttemptAnswersCommandHandler(
+            attemptRepository.Object,
+            Mock.Of<IQuestionRepository>(),
+            Mock.Of<ISubtopicMasteryRepository>(),
+            Mock.Of<IUserStreakRepository>(),
+            Mock.Of<IUnitOfWork>());
+
+        var command = new SubmitAttemptAnswersCommand(1, 5, [new(11, 101)]);
+
+        var action = async () => await handler.Handle(command, CancellationToken.None);
+
+        await action.Should().ThrowAsync<ForbiddenException>();
     }
 
     private static Question BuildQuestion(int questionId, Subtopic subtopic, string text, string correctLetter, string wrongLetter)

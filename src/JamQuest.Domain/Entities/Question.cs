@@ -1,5 +1,23 @@
 namespace JamQuest.Domain.Entities;
 
+public static class QuestionDifficulty
+{
+    public const string Easy = "easy";
+    public const string Medium = "medium";
+    public const string Hard = "hard";
+
+    public static string Normalize(string difficulty)
+    {
+        if (string.IsNullOrWhiteSpace(difficulty))
+            throw new ArgumentException("Difficulty is required.", nameof(difficulty));
+
+        var normalized = difficulty.Trim().ToLowerInvariant();
+        if (normalized is Easy or Medium or Hard) return normalized;
+
+        throw new ArgumentException($"Unsupported difficulty '{difficulty}'. Allowed values: easy, medium, hard.", nameof(difficulty));
+    }
+}
+
 public class Question
 {
     private Question() { } // EF Core
@@ -18,7 +36,11 @@ public class Question
         ICollection<QuestionOption> options)
     {
         if (string.IsNullOrWhiteSpace(questionText)) throw new ArgumentException("Question text is required.", nameof(questionText));
-        if (options == null || !options.Any()) throw new ArgumentException("A question must have at least one option.", nameof(options));
+        if (options is null || options.Count < 2) throw new ArgumentException("A question must have at least two options.", nameof(options));
+
+        var distinctLetters = options.Select(o => o.OptionLetter).Distinct(StringComparer.OrdinalIgnoreCase).Count();
+        if (distinctLetters != options.Count)
+            throw new InvalidOperationException("Question option letters must be unique.");
 
         var correctCount = options.Count(o => o.IsCorrect);
         if (correctCount != 1) throw new InvalidOperationException("A question must have exactly one correct option.");
@@ -27,7 +49,7 @@ public class Question
         QuestionText = questionText.Trim();
         Explanation = explanation?.Trim();
         ImageUrl = imageUrl?.Trim();
-        Difficulty = difficulty;
+        Difficulty = QuestionDifficulty.Normalize(difficulty);
         Year = year;
         Source = source?.Trim();
         ExamReference = examReference?.Trim() ?? string.Empty;
@@ -74,7 +96,7 @@ public class Question
         QuestionText = string.IsNullOrWhiteSpace(questionText) ? throw new ArgumentException("Question text is required.", nameof(questionText)) : questionText.Trim();
         Explanation = explanation?.Trim();
         ImageUrl = imageUrl?.Trim();
-        Difficulty = difficulty;
+        Difficulty = QuestionDifficulty.Normalize(difficulty);
         Year = year;
         Source = source?.Trim();
         ExamReference = examReference?.Trim() ?? string.Empty;

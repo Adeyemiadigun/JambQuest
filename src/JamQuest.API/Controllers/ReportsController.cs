@@ -1,3 +1,4 @@
+using JamQuest.Application.DTOs;
 using JamQuest.Application.Features.Reports.Commands;
 using MediatR;
 using Microsoft.AspNetCore.Authorization;
@@ -15,13 +16,15 @@ public class ReportsController : JamQuestControllerBase
     public ReportsController(ISender sender) => _sender = sender;
 
     [HttpPost("questions/{questionId:int}")]
+    [ProducesResponseType(StatusCodes.Status204NoContent)]
+    [ProducesResponseType(typeof(ValidationProblemDetails), StatusCodes.Status400BadRequest)]
+    [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status404NotFound)]
     public async Task<IActionResult> Report(
         [FromRoute] int questionId,
-        [FromQuery] string reason,
-        [FromQuery] string? description,
+        [FromBody] ReportQuestionRequest request,
         CancellationToken ct)
     {
-        await _sender.Send(new ReportQuestionCommand(CurrentUserId, questionId, reason, description), ct);
+        await _sender.Send(new ReportQuestionCommand(CurrentUserId, questionId, request.Reason, request.Description), ct);
         return NoContent();
     }
 }

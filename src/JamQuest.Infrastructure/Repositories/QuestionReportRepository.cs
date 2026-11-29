@@ -11,6 +11,9 @@ internal sealed class QuestionReportRepository : Repository<QuestionReport>, IQu
 
     public Task<List<QuestionReport>> GetOpenReportsAsync(CancellationToken ct = default) =>
         Db.QuestionReports
+            .AsNoTracking()
+            .Include(r => r.Question)
             .Where(r => r.Status == "open")
+            .OrderByDescending(r => r.CreatedAt)
             .ToListAsync(ct);
 }

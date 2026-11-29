@@ -11,6 +11,7 @@ public class QuestionModelConfiguration : IEntityTypeConfiguration<QuestionModel
         builder.ToTable("QuestionModels");
         builder.HasKey(qm => qm.Id);
         builder.Property(qm => qm.Id).ValueGeneratedOnAdd();
+        builder.Property(qm => qm.SubjectId).IsRequired();
         builder.Property(qm => qm.ModelName).IsRequired().HasMaxLength(200);
         builder.Property(qm => qm.Description).HasMaxLength(1000);
         builder.Property(qm => qm.TotalOccurrences).IsRequired();
@@ -20,9 +21,16 @@ public class QuestionModelConfiguration : IEntityTypeConfiguration<QuestionModel
         builder.Property(qm => qm.DifficultyProfile).HasMaxLength(1000);
         builder.Property(qm => qm.CreatedAt).IsRequired();
 
+        builder.HasOne(qm => qm.Subject)
+            .WithMany()
+            .HasForeignKey(qm => qm.SubjectId)
+            .OnDelete(DeleteBehavior.Cascade);
+
         builder.HasMany(qm => qm.Instances)
             .WithOne(qmi => qmi.Model)
             .HasForeignKey(qmi => qmi.QuestionModelId)
             .OnDelete(DeleteBehavior.Cascade);
+
+        builder.HasIndex(qm => qm.SubjectId);
     }
 }
