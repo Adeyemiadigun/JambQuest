@@ -81,13 +81,12 @@ public class PostgresIntegrationTests(PostgresFixture fixture)
 
         var bankPartTwo = LoadPhysicsBank("jamb_physics_part_2_chapters_7_to_12.json");
         var importedPartTwoCount = await importHandler.Handle(new ImportQuestionBankCommand(bankPartTwo), CancellationToken.None);
-        // Chapter 9 repeats one question; the importer skips that duplicate.
-        importedPartTwoCount.Should().Be(265);
+        // Repeated JAMB stems are preserved; only the same exam reference + text is skipped.
+        importedPartTwoCount.Should().Be(266);
 
         var bankPartThree = LoadPhysicsBank("jamb_physics_part_3_chapters_13_to_17.json");
         var importedPartThreeCount = await importHandler.Handle(new ImportQuestionBankCommand(bankPartThree), CancellationToken.None);
-        // Four repeated texts fall inside the same chapters; the importer skips those.
-        importedPartThreeCount.Should().Be(272);
+        importedPartThreeCount.Should().Be(276);
 
         var subject = await db.Subjects
             .AsNoTracking()
@@ -95,7 +94,7 @@ public class PostgresIntegrationTests(PostgresFixture fixture)
         subject.Name.Should().Be("Physics");
 
         var questions = await questionRepository.GetBySubjectIdAsync(subject.Id);
-        questions.Should().HaveCount(829);
+        questions.Should().HaveCount(834);
         questions.Should().OnlyContain(q => q.Options.Count(o => o.IsCorrect) == 1);
         questions.Should().OnlyContain(q => q.Explanation != null);
 

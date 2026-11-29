@@ -62,10 +62,10 @@ public class ImportQuestionBankCommandHandler : IRequestHandler<ImportQuestionBa
                     topic.Subtopics.Add(subtopic);
                 }
 
-                var existingTexts = subtopicIsNew
+                var existingQuestions = subtopicIsNew
                     ? new HashSet<string>(StringComparer.OrdinalIgnoreCase)
                     : (await _questionRepository.GetBySubtopicIdAsync(subtopic.Id, token))
-                        .Select(q => q.QuestionText)
+                        .Select(q => BuildQuestionIdentity(q.ExamReference, q.QuestionText))
                         .ToHashSet(StringComparer.OrdinalIgnoreCase);
 
                 foreach (var qDto in chapterDto.Questions ?? [])
@@ -74,7 +74,9 @@ public class ImportQuestionBankCommandHandler : IRequestHandler<ImportQuestionBa
                         throw new BusinessRuleViolationException("InvalidQuestion", $"Chapter '{topicName}' question #{qDto.QuestionNumber} has empty text.");
 
                     var questionText = qDto.Question.Trim();
-                    if (existingTexts.Contains(questionText)) continue;
+                    var examReference = qDto.ExamReference?.Trim() ?? string.Empty;
+                    var questionIdentity = BuildQuestionIdentity(examReference, questionText);
+                    if (existingQuestions.Contains(questionIdentity)) continue;
 
                     if (qDto.Options is null || qDto.Options.Count < 2)
                         throw new BusinessRuleViolationException("InvalidOptions", $"Chapter '{topicName}' question #{qDto.QuestionNumber} must have at least two options.");
@@ -96,15 +98,15 @@ public class ImportQuestionBankCommandHandler : IRequestHandler<ImportQuestionBa
                             qDto.Explanation,
                             null,
                             QuestionDifficulty.Medium,
-                            ExtractYear(qDto.ExamReference),
+                            ExtractYear(examReference),
                             command.BankDto.Book,
-                            qDto.ExamReference ?? string.Empty,
+                            examReference,
                             qDto.HasDiagram,
                             qDto.DiagramDescription,
                             options);
 
                         subtopic.Questions.Add(question);
-                        existingTexts.Add(questionText);
+                        existingQuestions.Add(questionIdentity);
                         importedCount++;
                     }
                     catch (Exception ex) when (ex is ArgumentException or InvalidOperationException)
@@ -149,4 +151,7 @@ public class ImportQuestionBankCommandHandler : IRequestHandler<ImportQuestionBa
         var yearPart = examReference.Split(':')[0].Trim();
         return int.TryParse(yearPart, out var year) ? year : null;
     }
+
+    private static string BuildQuestionIdentity(string examReference, string questionText) =>
+        $"{examReference.Trim()}\u001f{questionText.Trim()}";
 }

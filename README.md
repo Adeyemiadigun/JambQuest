@@ -95,6 +95,8 @@ curl -X POST http://localhost:5173/api/v1/admin/question-bank/upload \
 
 Replace the `file` path with the part 2 or part 3 seed file to import chapters 7–12 or 13–17.
 
+Repeated JAMB stems are kept as separate questions. Re-uploading the same file is idempotent: a question is only skipped when its exam reference and text already exist in that chapter.
+
 Answer keys and explanations are never returned with question delivery. They are only returned after an attempt is submitted.
 
 ## Analytics

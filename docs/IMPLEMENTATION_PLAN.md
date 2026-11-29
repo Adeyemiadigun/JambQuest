@@ -63,7 +63,7 @@
 | Unit of Work + repository refactor | Complete | Repositories stage changes; one commit per use case; internal generic base only in Infrastructure |
 | SQL analytics | Complete | Trend compute, hot topics, and overdue topics implemented |
 | Semantic repetition models | Complete (code) | Server-side NVIDIA batch embeddings + clustering + precomputed read endpoint; live NVIDIA call unverified without key |
-| Full test suite green | Partial | 42 tests pass and 1 Docker-gated integration test skips locally |
+| Full test suite green | Partial | 43 tests pass and 1 Docker-gated integration test skips locally |
 | Docker deployable | Code Complete | Dockerfile + Compose API service added; clean build unverified because Docker daemon unavailable |
 
 > Track only milestones above — not every task or file change.
