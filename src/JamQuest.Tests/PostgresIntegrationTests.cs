@@ -79,13 +79,18 @@ public class PostgresIntegrationTests(PostgresFixture fixture)
         var importedCount = await importHandler.Handle(new ImportQuestionBankCommand(bank), CancellationToken.None);
         importedCount.Should().Be(292);
 
+        var bankPartTwo = LoadPhysicsBank("jamb_physics_part_2_chapters_7_to_12.json");
+        var importedPartTwoCount = await importHandler.Handle(new ImportQuestionBankCommand(bankPartTwo), CancellationToken.None);
+        // Chapter 9 repeats one question; the importer skips that duplicate.
+        importedPartTwoCount.Should().Be(265);
+
         var subject = await db.Subjects
             .AsNoTracking()
             .SingleAsync(s => s.Code == "PHY");
         subject.Name.Should().Be("Physics");
 
         var questions = await questionRepository.GetBySubjectIdAsync(subject.Id);
-        questions.Should().HaveCount(292);
+        questions.Should().HaveCount(557);
         questions.Should().OnlyContain(q => q.Options.Count(o => o.IsCorrect) == 1);
         questions.Should().OnlyContain(q => q.Explanation != null);
 
@@ -107,11 +112,14 @@ public class PostgresIntegrationTests(PostgresFixture fixture)
 
         var duplicateImportCount = await importHandler.Handle(new ImportQuestionBankCommand(bank), CancellationToken.None);
         duplicateImportCount.Should().Be(0);
+
+        var duplicatePartTwoImportCount = await importHandler.Handle(new ImportQuestionBankCommand(bankPartTwo), CancellationToken.None);
+        duplicatePartTwoImportCount.Should().Be(0);
     }
 
-    private static QuestionBankImportDto LoadPhysicsBank()
+    private static QuestionBankImportDto LoadPhysicsBank(string fileName = "jamb_physics_part_1_chapters_1_to_6.json")
     {
-        var path = Path.Combine(AppContext.BaseDirectory, "SeedData", "jamb_physics_part_1_chapters_1_to_6.json");
+        var path = Path.Combine(AppContext.BaseDirectory, "SeedData", fileName);
         var json = File.ReadAllText(path);
         var options = new JsonSerializerOptions { PropertyNameCaseInsensitive = true };
 

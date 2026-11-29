@@ -1,0 +1,3875 @@
+{
+  "book": "Jamb Series Remix - Past Questions and Answers on Physics",
+  "author": "Sam O. Adedara",
+  "part": 2,
+  "part_title": "Energy, Machines & Properties of Matter",
+  "chapters_included": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "total_chapters": 6,
+  "total_questions": 266,
+  "chapters": [
+    {
+      "chapter": 7,
+      "title": "WORK, ENERGY AND POWER",
+      "total_questions": 43,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "1979:Q3",
+          "question": "A 500kg car which was initially at rest travelled with an acceleration of 5msec⁻², its kinetic energy after 4 seconds was",
+          "has_diagram": false,
+          "options": {
+            "A": "10⁵J",
+            "B": "2.5 x 10⁵J",
+            "C": "2 x 10³J",
+            "D": "5 x 10³J",
+            "E": "5 x 10⁵J"
+          },
+          "correct_answer": "A",
+          "explanation": "v = u + at = 0 + 5(4) = 20ms⁻¹. KE = 1/2 mv² = 1/2 x 500 x 20² = 10⁵J."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "1979:Q44",
+          "question": "A body is released from rest and allowed to fall freely from a given height under gravity. The kinetic energy at its half-way point is",
+          "has_diagram": false,
+          "options": {
+            "A": "a little above half of its initial energy",
+            "B": "a little below half of its initial energy",
+            "C": "a half of its initial energy",
+            "D": "a little above its initial energy",
+            "E": "a little below its initial energy."
+          },
+          "correct_answer": "C",
+          "explanation": "According to the law of conservation of energy, energy lost as PE = energy gained as KE = mg(1/2 h) = 1/2 mgh."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "1980:Q15",
+          "question": "The water at the bottom of a waterfall is slightly warmer than that at the top because part of the",
+          "has_diagram": false,
+          "options": {
+            "A": "potential energy raises the water temperature",
+            "B": "water absorbs latent heat from the atmosphere",
+            "C": "kinetic energy is changed into internal energy",
+            "D": "dropping mass of water increases the heat capacity",
+            "E": "A and C above."
+          },
+          "correct_answer": "C",
+          "explanation": "The warmth suggests an increase in the motion of water molecules as kinetic energy is converted into internal energy."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "1982:Q42",
+          "question": "The area under a force-distance graph represents",
+          "has_diagram": false,
+          "options": {
+            "A": "acceleration",
+            "B": "velocity",
+            "C": "power",
+            "D": "work",
+            "E": "momentum"
+          },
+          "correct_answer": "D",
+          "explanation": "Work done W = F x d."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "1983:Q17",
+          "question": "A man of mass 50kg ascends a flight of stairs 5m high in 5 seconds. If acceleration due to gravity is 10ms⁻², the power expended is",
+          "has_diagram": false,
+          "options": {
+            "A": "100W",
+            "B": "200W",
+            "C": "250W",
+            "D": "400W",
+            "E": "500W"
+          },
+          "correct_answer": "E",
+          "explanation": "PE = mgh = 50 x 10 x 5 = 2500J. Power = 2500 / 5 = 500W."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "1983:Q41",
+          "question": "Which of the following best describes the energy changes which take place when a steam engine drives a generator which lights a lamp?",
+          "has_diagram": false,
+          "options": {
+            "A": "Heat -> Light -> Sound -> Kinetic",
+            "B": "Kinetic -> Light -> Heat -> Electricity",
+            "C": "Heat -> Kinetic -> Electricity -> Heat and Light",
+            "D": "Electricity -> Kinetic -> Heat -> Light",
+            "E": "Heat -> Sound -> Kinetic -> Electricity."
+          },
+          "correct_answer": "C",
+          "explanation": "Heat from steam drives the engine (kinetic), which turns the generator (electricity), powering the lamp (heat and light)."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "1984:Q22",
+          "question": "A force varying linearly with the distance acts on a body as shown in Fig. The work done on the body by the force during the first 10 metres of motion is",
+          "has_diagram": true,
+          "diagram_description": "Force-distance graph decreasing linearly from F=20N at d=0m to F=10N at d=10m and F=0N at d=20m.",
+          "options": {
+            "A": "100 J",
+            "B": "150 J",
+            "C": "200 J",
+            "D": "300 J",
+            "E": "600 J"
+          },
+          "correct_answer": "B",
+          "explanation": "Work done during the first 10m = Area of trapezium = 1/2 (10 + 20) x 10 = 150J. (Book key prints 7C while working out 150J)."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "1984:Q39",
+          "question": "If a water pump at Kainji Dam is capable of lifting 1000kg of water through a vertical height of 10m in 10s, the power of the pump is (g = 10ms⁻²)",
+          "has_diagram": false,
+          "options": {
+            "A": "1.0kW",
+            "B": "10.0kW",
+            "C": "12.5kW",
+            "D": "15.0kW",
+            "E": "20.0kW"
+          },
+          "correct_answer": "B",
+          "explanation": "P = mgh / t = (1000 x 10 x 10) / 10 = 10 000W = 10kW."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "1984:Q43",
+          "question": "A device that converts sound energy into electrical energy is",
+          "has_diagram": false,
+          "options": {
+            "A": "The horn of a motor car",
+            "B": "An A.C. generator",
+            "C": "A microphone",
+            "D": "The telephone earpiece",
+            "E": "A loudspeaker."
+          },
+          "correct_answer": "C",
+          "explanation": "A microphone converts sound energy to electrical energy, while a loudspeaker reconverts electrical energy to sound energy."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "1987:Q8",
+          "question": "A constant force of 40N acting on a body initially at rest gives an acceleration of 0.1ms⁻² for 4s. Calculate the work done by the force.",
+          "has_diagram": false,
+          "options": {
+            "A": "8 J",
+            "B": "10 J",
+            "C": "32 J",
+            "D": "160 J"
+          },
+          "correct_answer": "C",
+          "explanation": "s = ut + 1/2 at² = 1/2 (0.1)(4)² = 0.8m. W = F x s = 40 x 0.8 = 32J."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "1987:Q9",
+          "question": "A body rolls down a slope from a height of 100m. Its velocity at the foot of the slope is 20ms⁻¹. What percentage of its initial potential energy is converted into kinetic energy? (g = 10ms⁻²)",
+          "has_diagram": false,
+          "options": {
+            "A": "40%",
+            "B": "35%",
+            "C": "20%",
+            "D": "15%"
+          },
+          "correct_answer": "C",
+          "explanation": "PE = mgh = 1000m. KE = 1/2 mv² = 1/2 m(20)² = 200m. % conversion = (200m / 1000m) x 100% = 20%."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "1987:Q10",
+          "question": "The figure above represents the main sequence of energy conversion at Kainji dam. The efficiency of the system is",
+          "has_diagram": true,
+          "diagram_description": "Energy flow diagram at Kainji dam showing input Q1, useful output Q2, and losses.",
+          "options": {
+            "A": "Q1 / Q2",
+            "B": "Q2 / Q1",
+            "C": "Q1 / (Q1 + Q2)",
+            "D": "Q2 / (Q1 + Q2)"
+          },
+          "correct_answer": "B",
+          "explanation": "Efficiency = (Useful Energy Output / Energy Input) x 100%."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "1988:Q11",
+          "question": "How long will it take a 60kg man to climb a height of 22m if he expended energy at the rate of 0.25kW? [g = 10ms⁻²]",
+          "has_diagram": false,
+          "options": {
+            "A": "5.3s",
+            "B": "34.5s",
+            "C": "41.6s",
+            "D": "52.8s"
+          },
+          "correct_answer": "D",
+          "explanation": "t = E / P = mgh / P = (60 x 10 x 22) / (0.25 x 10³) = 52.8s."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "1990:Q9",
+          "question": "To keep a vehicle moving at a constant speed v, requires power P, from the engine. The force provided by the engine is",
+          "has_diagram": false,
+          "options": {
+            "A": "P / v",
+            "B": "1/2 v",
+            "C": "Pv",
+            "D": "P / v²"
+          },
+          "correct_answer": "A",
+          "explanation": "P = Work / Time = (F x s) / t = F x v -> F = P / v."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "1990:Q10",
+          "question": "A stone of mass m kg is held h metres above the floor for 50s. The work done in joules over the period is",
+          "has_diagram": false,
+          "options": {
+            "A": "mh",
+            "B": "mgh",
+            "C": "mgh/50",
+            "D": "0"
+          },
+          "correct_answer": "D",
+          "explanation": "No work is done since there is no motion (displacement = 0)."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "1991:Q9",
+          "question": "A body is under the action of a force F such that the force-displacement graph of the body is semicircular as shown above. The work done on the body by the force in moving through 24 metres is",
+          "has_diagram": true,
+          "diagram_description": "Semicircular Force vs Displacement graph with diameter 24m (radius 12) and maximum force 12N.",
+          "options": {
+            "A": "36π J",
+            "B": "72π J",
+            "C": "144π J",
+            "D": "288π J"
+          },
+          "correct_answer": "B",
+          "explanation": "Work done = Area of semicircle = 1/2 πr² = 1/2 π(12)² = 72π J."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "1992:Q6",
+          "question": "A man weighing 800N climbs up a flight of stairs to a height of 15m in 12.5s. What is the man's average power output?",
+          "has_diagram": false,
+          "options": {
+            "A": "667W",
+            "B": "810W",
+            "C": "960W",
+            "D": "15000W"
+          },
+          "correct_answer": "C",
+          "explanation": "Power = Wh / t = (800 x 15) / 12.5 = 960W."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "1993:Q8",
+          "question": "Which of the following correctly describe the energy changes in the generation of light by a hydroelectric power station?",
+          "has_diagram": false,
+          "options": {
+            "A": "Electrical -> mechanical -> potential -> light",
+            "B": "Potential -> mechanical -> electrical -> light",
+            "C": "Mechanical -> sound -> electrical -> light",
+            "D": "Kinetic -> mechanical -> electrical -> light."
+          },
+          "correct_answer": "B",
+          "explanation": "Water released from a height (potential) turns turbines (mechanical) which generates electrical energy that produces light."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "1994:Q9",
+          "question": "An object of mass 50kg is released from a height of 2m. Find the kinetic energy just before it strikes the ground.",
+          "has_diagram": false,
+          "options": {
+            "A": "250 J",
+            "B": "1 000 J",
+            "C": "10 000 J",
+            "D": "100 000 J"
+          },
+          "correct_answer": "B",
+          "explanation": "All PE is converted to KE: KE = mgh = 50 x 10 x 2 = 1000J."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "1994:Q10",
+          "question": "A cone in an unstable equilibrium has its potential energy",
+          "has_diagram": false,
+          "options": {
+            "A": "Decreased",
+            "B": "Increased",
+            "C": "Unchanged",
+            "D": "Oscillating"
+          },
+          "correct_answer": "B",
+          "explanation": "In unstable equilibrium (e.g., cone on its apex), its centre of gravity is raised, so its potential energy is increased (maximum)."
+        },
+        {
+          "question_number": 21,
+          "exam_reference": "1995:Q11",
+          "question": "A vehicle of mass m is driven by an engine of power P from rest. Find the minimum time it will take to acquire a speed v.",
+          "has_diagram": false,
+          "options": {
+            "A": "mv² / P",
+            "B": "mv² / 2P",
+            "C": "mv / P",
+            "D": "mv / 2P"
+          },
+          "correct_answer": "B",
+          "explanation": "P = (1/2 mv²) / t = mv² / 2t -> t = mv² / 2P."
+        },
+        {
+          "question_number": 22,
+          "exam_reference": "1997:Q12",
+          "question": "An object of mass 100g projected vertically upwards from the ground level has a velocity of 20ms⁻¹ at a height of 10m. Calculate its initial kinetic energy at the ground level. [Take g as 10ms⁻², neglect air resistance]",
+          "has_diagram": false,
+          "options": {
+            "A": "10 J",
+            "B": "20 J",
+            "C": "30 J",
+            "D": "50 J"
+          },
+          "correct_answer": "C",
+          "explanation": "By conservation of energy: KE_initial = PE + KE at 10m = (0.1)(10)(10) + 1/2 (0.1)(20)² = 10 + 20 = 30J. (Note: Book key prints 22A = 10J by computing PE only)."
+        },
+        {
+          "question_number": 23,
+          "exam_reference": "1998:Q10",
+          "question": "A man whose mass is 80kg climbs a staircase in 20s and expends a power of 120W. Find the height of the staircase [g = 10ms⁻²]",
+          "has_diagram": false,
+          "options": {
+            "A": "1.8m",
+            "B": "2.0m",
+            "C": "2.5m",
+            "D": "3.0m"
+          },
+          "correct_answer": "D",
+          "explanation": "Pt = mgh -> 120 x 20 = 80 x 10 x h -> h = 3m."
+        },
+        {
+          "question_number": 24,
+          "exam_reference": "1999:Q1",
+          "question": "A car of mass 800kg attains a speed of 25ms⁻¹ in 20 seconds. The power developed in the engine is",
+          "has_diagram": false,
+          "options": {
+            "A": "1.25 x 10⁴W",
+            "B": "2.50 x 10⁴W",
+            "C": "1.25 x 10⁶W",
+            "D": "2.50 x 10⁶W"
+          },
+          "correct_answer": "A",
+          "explanation": "Power = mv² / 2t = (800 x 25²) / (2 x 20) = 12 500W = 1.25 x 10⁴W."
+        },
+        {
+          "question_number": 25,
+          "exam_reference": "1999:Q3",
+          "question": "A ball of mass 0.1kg is thrown vertically upwards with a speed of 10ms⁻¹ from the top of a tower 10m high. Neglecting air resistance, its total energy just before hitting the ground is [g = 10ms⁻²]",
+          "has_diagram": false,
+          "options": {
+            "A": "5 J",
+            "B": "10 J",
+            "C": "15 J",
+            "D": "20 J"
+          },
+          "correct_answer": "C",
+          "explanation": "Extra height s = u² / 2g = 10² / 20 = 5m. Max height = 10 + 5 = 15m. Total energy = mgh = 0.1 x 10 x 15 = 15J."
+        },
+        {
+          "question_number": 26,
+          "exam_reference": "2000:Q9",
+          "question": "If the force and the velocity on a system are each reduced simultaneously by half, the power of the system is",
+          "has_diagram": false,
+          "options": {
+            "A": "Doubled",
+            "B": "Constant",
+            "C": "Reduced to a quarter",
+            "D": "Reduced by half."
+          },
+          "correct_answer": "C",
+          "explanation": "P2 = F2 x v2 = (1/2 F1)(1/2 v1) = 1/4 P1."
+        },
+        {
+          "question_number": 27,
+          "exam_reference": "2001:Q3",
+          "question": "A stone of mass 1kg is dropped from a height of 10m above the ground and falls freely under gravity. Its kinetic energy 5m above the ground is then equal to",
+          "has_diagram": false,
+          "options": {
+            "A": "its kinetic energy on the ground",
+            "B": "twice its initial potential energy",
+            "C": "its initial potential energy",
+            "D": "half its initial potential energy"
+          },
+          "correct_answer": "D",
+          "explanation": "See Q2. At half the height (5m), half of its initial potential energy has been converted to kinetic energy."
+        },
+        {
+          "question_number": 28,
+          "exam_reference": "2002:Q5",
+          "question": "The diagram above shows the force (F) acting on an object through a distance (x). The work done on this object is expressed as",
+          "has_diagram": true,
+          "diagram_description": "Triangular Force vs Distance graph starting from (0,0) and rising linearly to (x, F).",
+          "options": {
+            "A": "Fx² J",
+            "B": "Fx J",
+            "C": "F/x J",
+            "D": "Fx/2 J"
+          },
+          "correct_answer": "D",
+          "explanation": "Area of the triangle = 1/2 Fx."
+        },
+        {
+          "question_number": 29,
+          "exam_reference": "2004:Q12",
+          "question": "A body of mass 4kg is acted on by a constant force of 12N for 3 seconds. The kinetic energy gained by the body at the end of the time is",
+          "has_diagram": false,
+          "options": {
+            "A": "162 J",
+            "B": "144 J",
+            "C": "72 J",
+            "D": "81 J"
+          },
+          "correct_answer": "A",
+          "explanation": "a = F / m = 12 / 4 = 3ms⁻². v = at = 3 x 3 = 9ms⁻¹. KE = 1/2 mv² = 1/2 (4)(9)² = 162J."
+        },
+        {
+          "question_number": 30,
+          "exam_reference": "2005:Q30",
+          "question": "In the figure above, the work done by the force of 100N inclined at an angle of 60° to the object dragged horizontally to a distance of 8 m is [neglect frictional effect]",
+          "has_diagram": true,
+          "diagram_description": "Block dragged horizontally by a 100N force inclined at 60° to the horizontal.",
+          "options": {
+            "A": "600 J",
+            "B": "800 J",
+            "C": "400 J",
+            "D": "100 J"
+          },
+          "correct_answer": "C",
+          "explanation": "W = F cos60° x d = 100 x 0.5 x 8 = 400J."
+        },
+        {
+          "question_number": 31,
+          "exam_reference": "2006:Q16",
+          "question": "An engine of a car of power 80kW moves on a rough road with velocity 32ms⁻¹. The force required to bring it to rest is",
+          "has_diagram": false,
+          "options": {
+            "A": "2.50 x 10⁶N",
+            "B": "2.50 x 10³N",
+            "C": "2.56 x 10⁵N",
+            "D": "2.80 x 10³N"
+          },
+          "correct_answer": "B",
+          "explanation": "P = F x v -> F = (80 x 1000) / 32 = 2500N = 2.50 x 10³N."
+        },
+        {
+          "question_number": 32,
+          "exam_reference": "2007:Q41",
+          "question": "A boy drags a bag of rice along a smooth horizontal floor with a force of 2N applied at an angle of 60° to the floor. The work done after a distance of 3m is",
+          "has_diagram": false,
+          "options": {
+            "A": "6 J",
+            "B": "5 J",
+            "C": "4 J",
+            "D": "3 J"
+          },
+          "correct_answer": "D",
+          "explanation": "W = F cosθ x d = 2 cos60° x 3 = 3J."
+        },
+        {
+          "question_number": 33,
+          "exam_reference": "2008:Q11",
+          "question": "If a body of mass 5kg is thrown vertically upwards with velocity u, at what height will the potential energy equal to the kinetic energy?",
+          "has_diagram": false,
+          "options": {
+            "A": "h = u² / g",
+            "B": "h = u² / 4g",
+            "C": "h = 2u² / g",
+            "D": "h = u² / 2g"
+          },
+          "correct_answer": "B",
+          "explanation": "Max height h_max = u² / 2g. Midway where PE = KE, h = 1/2 h_max = u² / 4g. (Note: Book key prints 33D)."
+        },
+        {
+          "question_number": 34,
+          "exam_reference": "2009:Q10",
+          "question": "If a cage containing a truck of coal weighing 750kg is raised to a height of 90 m in 1 minute, what is the total power expended? [g = 10ms⁻²]",
+          "has_diagram": false,
+          "options": {
+            "A": "11.50kW",
+            "B": "12.60kW",
+            "C": "11.25kW",
+            "D": "12.10kW"
+          },
+          "correct_answer": "C",
+          "explanation": "P = mgh / t = (750 x 10 x 90) / 60 = 11 250W = 11.25kW."
+        },
+        {
+          "question_number": 35,
+          "exam_reference": "2010:Q8",
+          "question": "A bob of weight 0.1 N hangs from a massless string of length 50cm. A variable horizontal force which increases from zero is applied to pull the bob until the string makes an angle of 60° with the vertical. The work done is",
+          "has_diagram": false,
+          "options": {
+            "A": "0.250 J",
+            "B": "0.025 J",
+            "C": "0.050 J",
+            "D": "0.500 J"
+          },
+          "correct_answer": "B",
+          "explanation": "Work done = increase in PE = W L (1 - cos60°) = 0.1 x 0.5 x (1 - 0.5) = 0.025J. (Note: Book explanation computes F x d = 0.075J and states no correct option)."
+        },
+        {
+          "question_number": 36,
+          "exam_reference": "2011:Q2",
+          "question": "A carpenter on top of a roof 20.0m high dropped a hammer of mass 1.5kg and it fell freely to the ground. The kinetic energy of the hammer just before hitting the ground is [g = 10ms⁻²]",
+          "has_diagram": false,
+          "options": {
+            "A": "300 J",
+            "B": "460 J",
+            "C": "600 J",
+            "D": "150 J"
+          },
+          "correct_answer": "A",
+          "explanation": "KE = PE = mgh = 1.5 x 10 x 20 = 300J."
+        },
+        {
+          "question_number": 37,
+          "exam_reference": "2012:Q11",
+          "question": "From the diagram above, calculate the work done when the particle moves from x = 0m to x = 80m.",
+          "has_diagram": true,
+          "diagram_description": "Force vs Distance graph from x=0 to x=120m with peak force 80N.",
+          "options": {
+            "A": "1 200 J",
+            "B": "2 400 J",
+            "C": "6 000 J",
+            "D": "7 000 J"
+          },
+          "correct_answer": "C",
+          "explanation": "Calculate the area under the force-distance graph from x=0 to x=80m. (Book calculates 1/2 (80)(80) = 3200J and notes no correct option)."
+        },
+        {
+          "question_number": 38,
+          "exam_reference": "2013:Q9",
+          "question": "An object is moving with a velocity of 5ms⁻¹. At what height must a similar body be situated to have a potential energy equal in value with kinetic energy of the moving body?",
+          "has_diagram": false,
+          "options": {
+            "A": "25.0m",
+            "B": "20.0m",
+            "C": "1.3m",
+            "D": "1.0m"
+          },
+          "correct_answer": "C",
+          "explanation": "mgh = 1/2 mv² -> 10h = 25/2 -> h = 1.25m (~1.3m)."
+        },
+        {
+          "question_number": 39,
+          "exam_reference": "2013:Q10",
+          "question": "If a pump is capable of lifting 5 000 kg of water through a vertical height of 60m in 15min, the power of the pump is",
+          "has_diagram": false,
+          "options": {
+            "A": "2.5 x 10⁵ Js⁻¹",
+            "B": "2.5 x 10⁴ Js⁻¹",
+            "C": "3.3 x 10³ Js⁻¹",
+            "D": "3.3 x 10² Js⁻¹"
+          },
+          "correct_answer": "C",
+          "explanation": "P = mgh / t = (5000 x 10 x 60) / (15 x 60) = 3333.3 Js⁻¹ = 3.3 x 10³ Js⁻¹."
+        },
+        {
+          "question_number": 40,
+          "exam_reference": "2014:Q12",
+          "question": "An object of mass 20kg is released from a height of 10m above the ground level. The kinetic energy of the object just before it hits the ground is",
+          "has_diagram": false,
+          "options": {
+            "A": "2 000 J",
+            "B": "500 J",
+            "C": "200 J",
+            "D": "4 000 J"
+          },
+          "correct_answer": "A",
+          "explanation": "KE = PE = mgh = 20 x 10 x 10 = 2000J."
+        },
+        {
+          "question_number": 41,
+          "exam_reference": "2014:Q13",
+          "question": "The energy in the nucleus of atoms produces heat which can be used to generate",
+          "has_diagram": false,
+          "options": {
+            "A": "electrical energy",
+            "B": "potential energy",
+            "C": "kinetic energy",
+            "D": "mechanical energy."
+          },
+          "correct_answer": "A",
+          "explanation": "Nuclear energy is converted to heat energy and then to electrical energy."
+        },
+        {
+          "question_number": 42,
+          "exam_reference": "2016:Q38",
+          "question": "A car travelling at 60ms⁻¹ produces a force of 400N. Calculate the power of the engine in kW.",
+          "has_diagram": false,
+          "options": {
+            "A": "25",
+            "B": "22",
+            "C": "24",
+            "D": "20"
+          },
+          "correct_answer": "C",
+          "explanation": "P = Fv = 400 x 60 = 24 000W = 24kW."
+        },
+        {
+          "question_number": 43,
+          "exam_reference": "2018:Q17",
+          "question": "To keep a vehicle moving at a constant speed V requires power P, from the engine. The force provided by the engine is",
+          "has_diagram": false,
+          "options": {
+            "A": "P/V",
+            "B": "(1/2)V",
+            "C": "PV",
+            "D": "P/V²"
+          },
+          "correct_answer": "A",
+          "explanation": "See Q14. P = FV -> F = P/V."
+        }
+      ]
+    },
+    {
+      "chapter": 8,
+      "title": "FRICTION, VISCOSITY, SURFACE TENSION",
+      "total_questions": 46,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "1978:Q2",
+          "question": "The frictional force between two bodies",
+          "has_diagram": false,
+          "options": {
+            "A": "exists only when there is relative motion or tendency for motion",
+            "B": "acts so as to oppose the motion",
+            "C": "depends on the normal reaction between the two surfaces",
+            "D": "is relatively independent of the area in contact",
+            "E": "has all of these characteristics."
+          },
+          "correct_answer": "E",
+          "explanation": "All four statements (A–D) are fundamental laws/characteristics of solid friction."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "1980:Q13",
+          "question": "Which of the following does NOT cause a reduction of the surface tension of water?",
+          "has_diagram": false,
+          "options": {
+            "A": "Soap solution",
+            "B": "Detergent",
+            "C": "Alcohol",
+            "D": "Camphor",
+            "E": "Grease"
+          },
+          "correct_answer": "D",
+          "explanation": "Surfactants like soap, detergent, alcohol, and grease/oils lower surface tension. (Book key lists 2D)."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "1981:Q19",
+          "question": "A body of mass 6kg rests on an inclined plane. The normal reaction is R and the limiting frictional force is F as shown in the diagram. If F is 30N and g = 10ms⁻², then the angle of inclination is",
+          "has_diagram": true,
+          "diagram_description": "6kg block on an inclined plane at angle θ with normal reaction R, weight W, and friction F = 30N.",
+          "options": {
+            "A": "15°",
+            "B": "30°",
+            "C": "45°",
+            "D": "60°",
+            "E": "75°"
+          },
+          "correct_answer": "B",
+          "explanation": "Resolving W along the surface: W sinθ = F -> sinθ = 30 / (6 x 10) = 0.5 -> θ = 30°."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "1981:Q28",
+          "question": "A mass of 2kg on a surface (μ = 1/2) is connected to a second mass of 4kg over a frictionless pulley as shown in the diagram. If the acceleration due to gravity is 9.8ms⁻², then the masses will",
+          "has_diagram": true,
+          "diagram_description": "2kg block on rough horizontal table (μ=0.5) connected via smooth pulley to a vertically hanging 4kg mass.",
+          "options": {
+            "A": "accelerate at 4.9ms⁻²",
+            "B": "remain stationary",
+            "C": "accelerate at 9.8ms⁻²",
+            "D": "accelerate at 19.6ms⁻²",
+            "E": "accelerate at 39.2ms⁻²"
+          },
+          "correct_answer": "A",
+          "explanation": "Friction F = μmg = 0.5 x 2 x 9.8 = 9.8N. For 2kg: T - 9.8 = 2a. For 4kg: 4(9.8) - T = 4a. Combining: 39.2 - 9.8 = 6a -> 29.4 = 6a -> a = 4.9ms⁻²."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "1983:Q4",
+          "question": "Which of the following statements about friction is NOT correct?",
+          "has_diagram": false,
+          "options": {
+            "A": "The force of kinetic friction is less than the force of static friction.",
+            "B": "The force of kinetic friction between two surfaces is independent of the areas in contact provided the normal reaction is unchanged.",
+            "C": "The force of rolling friction between two surfaces is less than the force of sliding friction.",
+            "D": "The angle of friction is the angle between the normal reaction and the force of friction.",
+            "E": "Friction may be reduced by lubrication."
+          },
+          "correct_answer": "D",
+          "explanation": "The angle of friction is the angle between the normal reaction and the resultant of normal reaction and limiting friction (or the angle of tilt beyond which a body begins to slide)."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "1983:Q5",
+          "question": "A brick at rest on a horizontal table is pulled by a horizontal cord, as shown in diagram. The force of friction on the brick",
+          "has_diagram": true,
+          "diagram_description": "Brick resting on a horizontal table being pulled to the left by a horizontal cord.",
+          "options": {
+            "A": "increases if the pull increases but the brick does not move.",
+            "B": "is directly horizontal to the right",
+            "C": "decreases if an identical brick is placed on the first.",
+            "D": "is zero if the brick is pulled hard enough to make it slide.",
+            "E": "changes if the brick is turned on its side."
+          },
+          "correct_answer": "A",
+          "explanation": "Static friction is self-adjusting and increases to match the applied pull until the brick begins to move."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "1985:Q8",
+          "question": "A metal block of mass 5kg lies on a rough horizontal platform. If a horizontal force of 8N applied to the block through its centre of mass just slides the block on the platform, then the coefficient of limiting friction between the block and the platform is",
+          "has_diagram": false,
+          "options": {
+            "A": "0.16",
+            "B": "0.63",
+            "C": "0.80",
+            "D": "1.60",
+            "E": "2.00"
+          },
+          "correct_answer": "A",
+          "explanation": "μ = F / R = 8 / (5 x 10) = 0.16."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "1986:Q11",
+          "question": "When a box of mass 45kg is given an initial speed of 5ms⁻¹, it slides along a horizontal floor a distance of 3m before coming to rest. What is the coefficient of kinetic friction between the box and the floor? (g = 10ms⁻²)",
+          "has_diagram": false,
+          "options": {
+            "A": "5/6",
+            "B": "5/12",
+            "C": "1/3",
+            "D": "2/3"
+          },
+          "correct_answer": "B",
+          "explanation": "0² = 5² + 2a(3) -> a = -25/6 ms⁻². μ = F / R = ma / mg = a / g = (25/6) / 10 = 5/12."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "1987:Q11",
+          "question": "The coefficient of static friction between a 40kg crate and a concrete surface is 0.25. Find the magnitude of the minimum force needed to keep the crate stationary on the concrete base inclined at 45° to the horizontal. [g = 10ms⁻²]",
+          "has_diagram": false,
+          "options": {
+            "A": "400 N",
+            "B": "300 N",
+            "C": "283 N",
+            "D": "212 N"
+          },
+          "correct_answer": "D",
+          "explanation": "W_x = mg sin45° = 400(0.7071) = 282.84N. F_r = μmg cos45° = 0.25(400)(0.7071) = 70.71N. Minimum upward force F = 282.84 - 70.71 = 212N."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "1987:Q12",
+          "question": "If a beaker is filled with water, it is observed that the surface of the water is not horizontal at the glass-water interface. This behaviour is due to",
+          "has_diagram": false,
+          "options": {
+            "A": "Friction",
+            "B": "Viscosity",
+            "C": "Surface tension",
+            "D": "Evaporation."
+          },
+          "correct_answer": "C",
+          "explanation": "The curved meniscus at the glass-water interface is caused by surface tension (adhesion of water to glass > cohesion of water)."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "1988:Q12",
+          "question": "A force, 10N, drags a mass 10kg on a horizontal table with an acceleration of 0.2ms⁻². If the acceleration due to gravity is 10ms⁻², the coefficient of friction between the moving mass and the table is",
+          "has_diagram": false,
+          "options": {
+            "A": "0.02",
+            "B": "0.08",
+            "C": "0.20",
+            "D": "0.80"
+          },
+          "correct_answer": "B",
+          "explanation": "ma = 10 - μmg -> 10(0.2) = 10 - μ(10)(10) -> 2 = 10 - 100μ -> μ = 0.08. (Note: Book key prints 11D while solving μ = 0.08)."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "1989:Q7",
+          "question": "A block of mass m is held in equilibrium against a vertical wall by a horizontal force. If the coefficient of friction between the block and the wall is μ, the minimum value of the horizontal force is",
+          "has_diagram": true,
+          "diagram_description": "Block of mass m pressed against a vertical wall by a horizontal force F.",
+          "options": {
+            "A": "μmg",
+            "B": "(1 - μ)mg",
+            "C": "(1 + μ)mg",
+            "D": "mg / μ"
+          },
+          "correct_answer": "D",
+          "explanation": "Normal reaction R = F. Frictional force μF balances weight mg -> μF = mg -> F = mg / μ. (Note: Book key prints 12B while deriving F = mg / μ)."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "1990:Q11",
+          "question": "A body of mass 10kg rests on a rough inclined plane whose angle of tilt θ is variable. This gradually increases until the body starts to slide down the plane at 30°. The coefficient of limiting friction between the body and the plane is",
+          "has_diagram": false,
+          "options": {
+            "A": "0.30",
+            "B": "0.50",
+            "C": "0.58",
+            "D": "0.87."
+          },
+          "correct_answer": "C",
+          "explanation": "μ = tan30° = 0.58."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "1991:Q14",
+          "question": "In which of the following is surface tension important?",
+          "has_diagram": false,
+          "options": {
+            "A": "The floating of a ship in water",
+            "B": "The floating of a dry needle in water",
+            "C": "The floating of a balloon in air",
+            "D": "The diffusion of a sugar solution across a membrane."
+          },
+          "correct_answer": "B",
+          "explanation": "The water surface behaves like an elastic skin supporting the dry needle."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "1984:Q24",
+          "question": "A small steel needle is carefully floated on water in a beaker. When a few drops of kerosene are introduced into the water the needle sinks. Which of the following statements correctly explain(s) the observation? I. There is a tension on the water surface. II. Kerosene reduces the density of water so that the needle becomes denser than water. III. Kerosene reduces the surface tension of water.",
+          "has_diagram": false,
+          "options": {
+            "A": "I only",
+            "B": "II only",
+            "C": "III only",
+            "D": "I and II",
+            "E": "I and III"
+          },
+          "correct_answer": "E",
+          "explanation": "The needle floats due to surface tension (I), and kerosene reduces the surface tension of water (III), causing it to sink."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "1992:Q8",
+          "question": "In the diagram above, the hanging mass m₂ is adjusted until m₁ is on the verge of sliding. The coefficient of static friction between the mass m₁ and the table is",
+          "has_diagram": true,
+          "diagram_description": "Mass m1 on horizontal table connected over a pulley to hanging mass m2.",
+          "options": {
+            "A": "m₁ / m₂",
+            "B": "m₁g / m₂",
+            "C": "m₂ / m₁",
+            "D": "m₂g / m₁"
+          },
+          "correct_answer": "C",
+          "explanation": "At verge of sliding: T = m₂g and T = μm₁g -> μm₁g = m₂g -> μ = m₂ / m₁."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "1994:Q11",
+          "question": "Calculate the magnitude of the force required to just move a 20kg object along a horizontal surface if the coefficient of friction is 0.2 [g = 10ms⁻²]",
+          "has_diagram": false,
+          "options": {
+            "A": "400.0 N",
+            "B": "40.0 N",
+            "C": "4.0 N",
+            "D": "0.4 N"
+          },
+          "correct_answer": "B",
+          "explanation": "F = μR = μmg = 0.2 x 20 x 10 = 40N."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "1995:Q12",
+          "question": "A box of mass 40kg is being dragged along the floor by a rope inclined at 60° to the horizontal. The frictional force between the box and the floor is 100N and the tension on the rope is 300N. How much work is done in dragging the box through a distance of 4m?",
+          "has_diagram": false,
+          "options": {
+            "A": "680 J",
+            "B": "400 J",
+            "C": "200 J",
+            "D": "100 J"
+          },
+          "correct_answer": "C",
+          "explanation": "Net horizontal force = T cos60° - F = 300(0.5) - 100 = 50N. Work done = 50 x 4 = 200J."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "1995:Q13",
+          "question": "Which of the following statements are TRUE about frictional force? I. It is always a disadvantage II. It is sometimes a disadvantage III. It always exists where there is a relative motion of two bodies that are in contact. IV. It is sometimes very useful.",
+          "has_diagram": false,
+          "options": {
+            "A": "I and III only",
+            "B": "I and IV only",
+            "C": "II and III only",
+            "D": "II and IV only"
+          },
+          "correct_answer": "C",
+          "explanation": "Friction has both advantages and disadvantages and always exists where there is relative motion between contacting bodies. (Book key lists 19C)."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "1997:Q10",
+          "question": "The figure above shows a block of mass m sliding down a rough inclined plane QP at angle θ. The forces acting on the block along the plane QP are",
+          "has_diagram": true,
+          "diagram_description": "Block of mass m sliding down an inclined plane QP at angle θ.",
+          "options": {
+            "A": "mg sinθ and the normal reaction",
+            "B": "mg sinθ and the force of friction",
+            "C": "mg cosθ and the normal reaction",
+            "D": "mg cosθ and the force of friction."
+          },
+          "correct_answer": "B",
+          "explanation": "Along the plane, the component of weight is mg sinθ downwards and friction acts upwards."
+        },
+        {
+          "question_number": 21,
+          "exam_reference": "1997:Q14",
+          "question": "For a rough inclined plane on which lies a body of weight W, the angle θ in the diagram above becomes the angle of friction if",
+          "has_diagram": true,
+          "diagram_description": "Body of weight W resting on a rough plane inclined at angle θ.",
+          "options": {
+            "A": "tanθ = coefficient of static friction",
+            "B": "cosθ = coefficient of dynamic friction",
+            "C": "sinθ = coefficient of sliding friction",
+            "D": "secθ = limiting frictional force."
+          },
+          "correct_answer": "A",
+          "explanation": "See Q13. μ_s = tanθ."
+        },
+        {
+          "question_number": 22,
+          "exam_reference": "1997:Q17",
+          "question": "A piece of wire gauze can be made to lie on water because",
+          "has_diagram": false,
+          "options": {
+            "A": "the wire gauze is less dense than water",
+            "B": "the water molecules repel the wire gauze upwards",
+            "C": "the water surface has the effect of an elastic thin skin",
+            "D": "of the cohesive forces between the water and the wire gauze molecules."
+          },
+          "correct_answer": "C",
+          "explanation": "See Q14. Surface tension gives the water surface the effect of an elastic thin skin."
+        },
+        {
+          "question_number": 23,
+          "exam_reference": "1998:Q11",
+          "question": "A parachute attains a terminal velocity when",
+          "has_diagram": false,
+          "options": {
+            "A": "Its density is equal to the density of air",
+            "B": "The viscous force of the air and the upthrust completely counteract its weight.",
+            "C": "It expands as a result of reduced external pressure",
+            "D": "The viscous force of the air is equal to the sum of the weight and upthrust."
+          },
+          "correct_answer": "B",
+          "explanation": "At terminal velocity, a = 0 -> W = U + V (viscous force + upthrust completely counteract weight)."
+        },
+        {
+          "question_number": 24,
+          "exam_reference": "1999:Q18",
+          "question": "When the brakes in a car are applied, the frictional force on the tyres is",
+          "has_diagram": false,
+          "options": {
+            "A": "A disadvantage because it is in the direction of motion of the car",
+            "B": "A disadvantage because it is in the opposite direction of motion of the car.",
+            "C": "An advantage because it is in the direction of motion of the car.",
+            "D": "An advantage because it is in the opposite direction of motion of the car."
+          },
+          "correct_answer": "D",
+          "explanation": "The target is to slow down or stop the car, so opposing friction is advantageous."
+        },
+        {
+          "question_number": 25,
+          "exam_reference": "2000:Q3",
+          "question": "I. The frictional force is independent of the area of the surfaces in contact. II. The frictional force depends on the nature of the surfaces in contact. III. The frictional force depends on the speed of sliding. IV. The frictional force is directly proportional to the normal reaction. Which combination of the above is true of sliding friction?",
+          "has_diagram": false,
+          "options": {
+            "A": "I, II and IV",
+            "B": "I, II and III",
+            "C": "I, III and IV",
+            "D": "II, III and IV."
+          },
+          "correct_answer": "A",
+          "explanation": "Sliding (dynamic) friction is independent of relative speed and contact area, depends on surface nature, and is proportional to normal reaction."
+        },
+        {
+          "question_number": 26,
+          "exam_reference": "2002:Q2",
+          "question": "The condition for a particle in a fluid attaining its terminal velocity is that the",
+          "has_diagram": false,
+          "options": {
+            "A": "weight is equal to the retarding force",
+            "B": "acceleration is maximum",
+            "C": "buoyancy force is more than the weight of the fluid displaced",
+            "D": "buoyancy force is equal to the viscous retarding force."
+          },
+          "correct_answer": "A",
+          "explanation": "The combination of viscous drag and upthrust constitutes the retarding force balancing weight."
+        },
+        {
+          "question_number": 27,
+          "exam_reference": "2002:Q11",
+          "question": "Which of the following is the correct shape of the velocity-time graph of a spherical steel ball dropped into a viscous fluid in a tall cylinder?",
+          "has_diagram": true,
+          "diagram_description": "Four V-t graphs; D shows velocity rising from origin and curving smoothly to become horizontal at terminal velocity.",
+          "options": {
+            "A": "Graph A",
+            "B": "Graph B",
+            "C": "Graph C",
+            "D": "Graph D (curves up to a horizontal asymptote)"
+          },
+          "correct_answer": "D",
+          "explanation": "When the ball reaches terminal velocity, acceleration becomes zero so the graph becomes parallel to the time axis."
+        },
+        {
+          "question_number": 28,
+          "exam_reference": "2003:Q1",
+          "question": "A bead travelling on a straight wire is brought to rest at 0.2m by friction. If the mass of the bead is 0.01kg and the coefficient of friction between the bead and the wire is 0.1, determine the work done by the friction. [g = 10ms⁻²]",
+          "has_diagram": false,
+          "options": {
+            "A": "2 x 10⁻⁴ J",
+            "B": "2 x 10⁻³ J",
+            "C": "2 x 10⁻¹ J",
+            "D": "2 x 10² J"
+          },
+          "correct_answer": "B",
+          "explanation": "F = μmg = 0.1 x 0.01 x 10 = 0.01N. W = F x s = 0.01 x 0.2 = 2.0 x 10⁻³ J."
+        },
+        {
+          "question_number": 29,
+          "exam_reference": "2003:Q6",
+          "question": "If an object just begins to slide on a surface inclined at 30° to the horizontal, the coefficient of friction is",
+          "has_diagram": false,
+          "options": {
+            "A": "√3",
+            "B": "√3 / 2",
+            "C": "1 / √3",
+            "D": "1 / 2"
+          },
+          "correct_answer": "C",
+          "explanation": "μ = tan30° = 1 / √3."
+        },
+        {
+          "question_number": 30,
+          "exam_reference": "2003:Q8",
+          "question": "Water does not drop through an open umbrella of silk material unless the inside of the umbrella is touched. This is due to",
+          "has_diagram": false,
+          "options": {
+            "A": "capillarity",
+            "B": "osmosis",
+            "C": "viscosity",
+            "D": "surface tension"
+          },
+          "correct_answer": "D",
+          "explanation": "See Q14. Surface tension prevents water from passing through the fine pores of the silk."
+        },
+        {
+          "question_number": 31,
+          "exam_reference": "2004:Q13",
+          "question": "As the pressure of a fluid increases, its viscosity",
+          "has_diagram": false,
+          "options": {
+            "A": "decreases",
+            "B": "remains constant",
+            "C": "increases then decreases",
+            "D": "increases"
+          },
+          "correct_answer": "D",
+          "explanation": "Viscosity increases with pressure (though the change is small unless pressure increases appreciably)."
+        },
+        {
+          "question_number": 32,
+          "exam_reference": "2004:Q16",
+          "question": "A 100kg box is pushed along a road with a force of 500N. If the box moves with a uniform velocity, the coefficient of friction between the box and the road is",
+          "has_diagram": false,
+          "options": {
+            "A": "0.5",
+            "B": "0.4",
+            "C": "1.0",
+            "D": "0.8"
+          },
+          "correct_answer": "A",
+          "explanation": "Uniform velocity means net force = 0, so F = μmg -> 500 = μ(100)(10) -> μ = 0.5."
+        },
+        {
+          "question_number": 33,
+          "exam_reference": "2005:Q26",
+          "question": "In the figure below, the coefficient of static friction is 0.5. If the tension in the string is T, the acceleration of the system in motion is [g = 10ms⁻²]",
+          "has_diagram": true,
+          "diagram_description": "3kg mass on a rough horizontal surface (μ=0.5) connected over a smooth pulley to a hanging 6kg mass.",
+          "options": {
+            "A": "15ms⁻²",
+            "B": "3ms⁻²",
+            "C": "5ms⁻²",
+            "D": "9ms⁻²"
+          },
+          "correct_answer": "C",
+          "explanation": "For 6kg: 60 - T = 6a. For 3kg: T - 0.5(30) = 3a -> T - 15 = 3a. Combining: 60 - 15 = 9a -> a = 5ms⁻²."
+        },
+        {
+          "question_number": 34,
+          "exam_reference": "2006:Q18",
+          "question": "In an experiment to determine terminal velocity, as the pressure increases, the viscosity of a liquid",
+          "has_diagram": false,
+          "options": {
+            "A": "increases then decreases",
+            "B": "decreases",
+            "C": "remains constant",
+            "D": "increases."
+          },
+          "correct_answer": "D",
+          "explanation": "See Q31. Viscosity increases as pressure increases."
+        },
+        {
+          "question_number": 35,
+          "exam_reference": "2008:Q12",
+          "question": "Counting of currency notes with moist fingers is based on the principle of",
+          "has_diagram": false,
+          "options": {
+            "A": "diffusion",
+            "B": "cohesion",
+            "C": "adhesion",
+            "D": "viscosity."
+          },
+          "correct_answer": "C",
+          "explanation": "Adhesion of notes to water is greater than their cohesion to one another."
+        },
+        {
+          "question_number": 36,
+          "exam_reference": "2008:Q13",
+          "question": "A motorcycle of mass 100 kg moves round in a circle of radius 10m with a velocity of 5ms⁻¹. Find the coefficient of friction between the road and the tyres. [g = 10ms⁻²]",
+          "has_diagram": false,
+          "options": {
+            "A": "25.00",
+            "B": "2.50",
+            "C": "0.50",
+            "D": "0.25"
+          },
+          "correct_answer": "D",
+          "explanation": "F = mv² / r = (100 x 5²) / 10 = 250N. R = mg = 1000N. μ = F / R = 250 / 1000 = 0.25."
+        },
+        {
+          "question_number": 37,
+          "exam_reference": "2009:Q11",
+          "question": "An object of mass 80kg is pulled on a horizontal rough ground by a force of 500N. Find the coefficient of static friction.",
+          "has_diagram": false,
+          "options": {
+            "A": "0.8",
+            "B": "0.4",
+            "C": "1.0",
+            "D": "0.6"
+          },
+          "correct_answer": "D",
+          "explanation": "μ = F / R = 500 / 800 = 0.625 (~0.6)."
+        },
+        {
+          "question_number": 38,
+          "exam_reference": "2009:Q13",
+          "question": "The terminal velocity of a ball-bearing falling through a viscous fluid is reached when the",
+          "has_diagram": false,
+          "options": {
+            "A": "upthrust is equal to the weight of the ball",
+            "B": "ball accelerates uniformly",
+            "C": "upthrust is equal to the velocity of the ball",
+            "D": "velocity is uniform."
+          },
+          "correct_answer": "D",
+          "explanation": "See Q23. At terminal velocity, net force is zero and velocity is uniform."
+        },
+        {
+          "question_number": 39,
+          "exam_reference": "2010:Q9",
+          "question": "The surfaces of conveyor belts are made rough so as to",
+          "has_diagram": false,
+          "options": {
+            "A": "prevent the load from slipping",
+            "B": "make them stronger",
+            "C": "enable them to carry more load",
+            "D": "protect them while carrying loads."
+          },
+          "correct_answer": "A",
+          "explanation": "See Q19. Roughness increases friction to prevent slipping."
+        },
+        {
+          "question_number": 40,
+          "exam_reference": "2011:Q13",
+          "question": "Which of the following could be effectively used to reduce friction?",
+          "has_diagram": false,
+          "options": {
+            "A": "Water",
+            "B": "Petrol",
+            "C": "Kerosene",
+            "D": "Grease"
+          },
+          "correct_answer": "D",
+          "explanation": "Grease is a lubricant that reduces friction between contacting surfaces."
+        },
+        {
+          "question_number": 41,
+          "exam_reference": "2012:Q3",
+          "question": "A load is pulled at a uniform speed along a horizontal floor by a rope at 45° to the floor. If the force in the rope is 1500N, what is the frictional force on the load?",
+          "has_diagram": false,
+          "options": {
+            "A": "1 524N",
+            "B": "1 350N",
+            "C": "1 260N",
+            "D": "1 061N"
+          },
+          "correct_answer": "D",
+          "explanation": "Horizontal component = 1500 cos45° = 1061N = Frictional force (since speed is uniform)."
+        },
+        {
+          "question_number": 42,
+          "exam_reference": "2012:Q12",
+          "question": "The diagram above shows a wooden block just about to slide down an inclined plane whose inclination to the horizontal is θ. The coefficient of frictional force between the block and the plane is",
+          "has_diagram": true,
+          "diagram_description": "Wooden block on a plane inclined at angle θ.",
+          "options": {
+            "A": "sinθ",
+            "B": "tanθ",
+            "C": "cotθ",
+            "D": "cosθ"
+          },
+          "correct_answer": "B",
+          "explanation": "See Q13. μ = tanθ."
+        },
+        {
+          "question_number": 43,
+          "exam_reference": "2012:Q13",
+          "question": "An object of mass 20kg slides down an inclined plane at an angle of 30° to the horizontal. The coefficient of static friction is [g = 10ms⁻²]",
+          "has_diagram": false,
+          "options": {
+            "A": "0.2",
+            "B": "0.3",
+            "C": "0.5",
+            "D": "0.6"
+          },
+          "correct_answer": "D",
+          "explanation": "μ = tan30° = 0.577 (~0.6)."
+        },
+        {
+          "question_number": 44,
+          "exam_reference": "2013:Q11",
+          "question": "The coefficient of friction between two perfectly smooth surfaces is",
+          "has_diagram": false,
+          "options": {
+            "A": "infinity",
+            "B": "one",
+            "C": "half",
+            "D": "zero."
+          },
+          "correct_answer": "D",
+          "explanation": "Friction is theoretically absent between perfectly smooth surfaces."
+        },
+        {
+          "question_number": 45,
+          "exam_reference": "2013:Q11",
+          "question": "When the temperature of a liquid is increased, its surface tension",
+          "has_diagram": false,
+          "options": {
+            "A": "decreases",
+            "B": "increases",
+            "C": "remains constant",
+            "D": "increases then decreases"
+          },
+          "correct_answer": "A",
+          "explanation": "See Q2. Warming a liquid reduces its surface tension."
+        },
+        {
+          "question_number": 46,
+          "exam_reference": "2018:Q2",
+          "question": "The friction which exists between two layers of liquid in relative motion is called",
+          "has_diagram": false,
+          "options": {
+            "A": "capillarity",
+            "B": "surface tension",
+            "C": "viscosity",
+            "D": "cohesion"
+          },
+          "correct_answer": "C",
+          "explanation": "Viscosity is the internal friction between adjacent layers of a fluid in relative motion."
+        }
+      ]
+    },
+    {
+      "chapter": 9,
+      "title": "SIMPLE MACHINE",
+      "total_questions": 44,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "1979:Q2",
+          "question": "Which of the following statements defines correctly the efficiency of a machine?",
+          "has_diagram": false,
+          "options": {
+            "A": "The load carried by the machine divided by effort required in carrying the load",
+            "B": "The distance moved by the load divided by the distance moved by the effort",
+            "C": "The useful work done by the machine divided by the total work put into it.",
+            "D": "The movement of the load divided by the movement of the effort about the same point.",
+            "E": "The temperature at the end of the application of the machine divided by the initial temperature."
+          },
+          "correct_answer": "C",
+          "explanation": "Efficiency = (work output / work input) x 100%."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "1981:Q10",
+          "question": "An inclined plane of angle θ, acting as a simple machine, has a velocity ratio",
+          "has_diagram": false,
+          "options": {
+            "A": "sinθ",
+            "B": "1/sinθ",
+            "C": "cosθ",
+            "D": "1/cosθ",
+            "E": "sinθ cosθ"
+          },
+          "correct_answer": "B",
+          "explanation": "V.R. = 1 / sinθ."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "1982:Q14",
+          "question": "Which of the following machines does NOT apply the lever principle?",
+          "has_diagram": false,
+          "options": {
+            "A": "Claw hammer",
+            "B": "Wheel barrow",
+            "C": "Single moving pulley",
+            "D": "Sugar tongs",
+            "E": "Nutcrackers."
+          },
+          "correct_answer": "C",
+          "explanation": "Claw hammer (1st order), wheel barrow and nutcrackers (2nd order), and sugar tongs (3rd order) are levers; a single moving pulley is a pulley system."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "1983:Q36",
+          "question": "A machine has a velocity ratio of 5. It requires a 50kg weight to overcome a 200kg weight. The efficiency is",
+          "has_diagram": false,
+          "options": {
+            "A": "4%",
+            "B": "5%",
+            "C": "40%",
+            "D": "50%",
+            "E": "80%"
+          },
+          "correct_answer": "E",
+          "explanation": "MA = Load / Effort = 200 / 50 = 4.0. Efficiency = (MA / VR) x 100% = (4 / 5) x 100% = 80%."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "1984:Q20",
+          "question": "A plane inclined at an angle of 30° to the horizontal has an efficiency of 60%. The force parallel to the plane required to push a load of 120N uniformly up the plane is",
+          "has_diagram": false,
+          "options": {
+            "A": "60 N",
+            "B": "100 N",
+            "C": "120 N",
+            "D": "200 N",
+            "E": "240 N"
+          },
+          "correct_answer": "B",
+          "explanation": "VR = 1 / sin30° = 2. MA = 0.6 x 2 = 1.2. E = L / MA = 120 / 1.2 = 100N."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "1986:Q12",
+          "question": "The figure represents a block-and-tackle pulley system on which an effort of W Newton supports a load of 120.0N. If the efficiency of the machine is 40%, then the value of W is",
+          "has_diagram": true,
+          "diagram_description": "Block-and-tackle pulley system with 6 pulleys supporting a 120.0N load with effort W.",
+          "options": {
+            "A": "28.0 N",
+            "B": "48.0 N",
+            "C": "50.0 N",
+            "D": "233.0 N"
+          },
+          "correct_answer": "C",
+          "explanation": "VR = No. of pulleys = 6. MA = 0.4 x 6 = 2.4. Effort W = 120 / 2.4 = 50N."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "1987:Q13",
+          "question": "The mechanical advantage (MA) of an inclined plane depends on",
+          "has_diagram": false,
+          "options": {
+            "A": "Its length",
+            "B": "Its height",
+            "C": "The product of its length and height",
+            "D": "The ratio of its length and its height."
+          },
+          "correct_answer": "D",
+          "explanation": "MA (for an ideal inclined plane) = Length of plane / vertical height of plane = L / H."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "1988:Q8",
+          "question": "A 20-toothed gear wheel drives a 60-toothed one, if the angular speed of the smaller wheel is 120 revs⁻¹, the angular speed of the wheel is",
+          "has_diagram": false,
+          "options": {
+            "A": "3 revs⁻¹",
+            "B": "40 revs⁻¹",
+            "C": "360 revs⁻¹",
+            "D": "2 400 revs⁻¹"
+          },
+          "correct_answer": "B",
+          "explanation": "N1 ω1 = N2 ω2 -> 20 x 120 = 60 x ω2 -> ω2 = 40 revs⁻¹. (Note: Book key prints 8C = 360 revs⁻¹)."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "1988:Q13",
+          "question": "Which of the following graphs correctly describes the variation of the mechanical advantage with load for a simple machine whose velocity ratio is 3?",
+          "has_diagram": true,
+          "diagram_description": "Four graphs of MA vs Load; C curves up from origin and levels off asymptotically below 3.",
+          "options": {
+            "A": "Graph A",
+            "B": "Graph B",
+            "C": "Graph C",
+            "D": "Graph D"
+          },
+          "correct_answer": "C",
+          "explanation": "For a real machine, MA increases with load and approaches VR = 3 asymptotically without exceeding it."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "1989:Q9",
+          "question": "A block-and-tackle system is used to lift a load of 20N through a vertical height of 10m. If the efficiency of the system is 40%, how much work is done against friction?",
+          "has_diagram": false,
+          "options": {
+            "A": "80 J",
+            "B": "120 J",
+            "C": "300 J",
+            "D": "500 J"
+          },
+          "correct_answer": "C",
+          "explanation": "Work output = 20 x 10 = 200J. Efficiency = 40% -> Work input = 200 / 0.4 = 500J. Work against friction = 500 - 200 = 300J."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "1990:Q12",
+          "question": "An inclined plane which makes an angle of 30° with the horizontal has a velocity ratio of",
+          "has_diagram": false,
+          "options": {
+            "A": "2",
+            "B": "1",
+            "C": "0.866",
+            "D": "0.50"
+          },
+          "correct_answer": "A",
+          "explanation": "VR = 1 / sin30° = 2."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "1991:Q8",
+          "question": "A wheel and axle have radius 80cm and 10cm respectively. If the efficiency of the machine is 0.85, an applied force of 1200N to the wheel will raise a load of",
+          "has_diagram": false,
+          "options": {
+            "A": "8.0 N",
+            "B": "6.8 N",
+            "C": "8160.0 N",
+            "D": "9600.0 N"
+          },
+          "correct_answer": "C",
+          "explanation": "VR = 80 / 10 = 8. MA = 0.85 x 8 = 6.8. Load L = MA x E = 6.8 x 1200 = 8160N."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "1991:Q10",
+          "question": "A 20kg mass is to be pulled up a slope inclined at 30° to the horizontal. If the efficiency of the plane is 75%, the force required to pull the load up the plane is [g = 10ms⁻²]",
+          "has_diagram": false,
+          "options": {
+            "A": "13.3 N",
+            "B": "73.5 N",
+            "C": "133.3 N",
+            "D": "533.2 N"
+          },
+          "correct_answer": "C",
+          "explanation": "VR = 1 / sin30° = 2. MA = 0.75 x 2 = 1.5. E = mg / MA = 200 / 1.5 = 133.3N."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "1992:Q9",
+          "question": "A machine requires 1000 J of work to raise a load of 500N through a vertical distance of 1.5m. Calculate the efficiency of the machine.",
+          "has_diagram": false,
+          "options": {
+            "A": "80%",
+            "B": "75%",
+            "C": "50%",
+            "D": "33%"
+          },
+          "correct_answer": "B",
+          "explanation": "Work output = 500 x 1.5 = 750J. Efficiency = (750 / 1000) x 100% = 75%."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "1993:Q9",
+          "question": "A plane inclined at angle θ has a velocity ratio of 10:1. The inclination of the plane to the horizontal is given by",
+          "has_diagram": false,
+          "options": {
+            "A": "tanθ = 1/10",
+            "B": "cotθ = 1/10",
+            "C": "cosθ = 1/10",
+            "D": "sinθ = 1/10"
+          },
+          "correct_answer": "D",
+          "explanation": "VR = 1 / sinθ = 10 -> sinθ = 1/10."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "1993:Q12",
+          "question": "In the diagram above, a lever of length 200m is used to lift a load of mass 180kg. The pivot at P is 20m from the load. What minimum force, F must be applied at the end of the lever? [g = 10ms⁻²]",
+          "has_diagram": true,
+          "diagram_description": "Lever of length 200m with 180kg load at one end, pivot P at 20m from load, effort F at other end (180m from P).",
+          "options": {
+            "A": "9 N",
+            "B": "18 N",
+            "C": "20 N",
+            "D": "200 N"
+          },
+          "correct_answer": "D",
+          "explanation": "Applying principle of moments: F(200 - 20) = 1800 x 20 -> 180F = 36000 -> F = 200N."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "1994:Q12",
+          "question": "Calculate the velocity ratio of a screw jack of pitch 0.3cm if the length of the tommy bar is 21cm.",
+          "has_diagram": false,
+          "options": {
+            "A": "1 / 140π",
+            "B": "14π",
+            "C": "70π",
+            "D": "140π"
+          },
+          "correct_answer": "D",
+          "explanation": "VR = 2πr / p = (2π x 21) / 0.3 = 140π."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "1994:Q13",
+          "question": "Which of the following graphs correctly represents the relationship between the load and the velocity ratio of a machine?",
+          "has_diagram": true,
+          "diagram_description": "Four graphs of VR vs Load; one shows a horizontal straight line indicating constant VR.",
+          "options": {
+            "A": "Graph A",
+            "B": "Graph B",
+            "C": "Graph C",
+            "D": "Graph D"
+          },
+          "correct_answer": "C",
+          "explanation": "Velocity ratio depends solely on the geometry of the machine and is constant regardless of the load."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "1995:Q15",
+          "question": "Which of the following levers has the greatest mechanical advantage?",
+          "has_diagram": true,
+          "diagram_description": "Four lever diagrams A–D showing different positions of Fulcrum (F), Load (L), and Effort (E); C has effort arm / load arm = 3.",
+          "options": {
+            "A": "Lever A",
+            "B": "Lever B",
+            "C": "Lever C",
+            "D": "Lever D"
+          },
+          "correct_answer": "C",
+          "explanation": "MA = Effort arm / Load arm = b / a. In C, the ratio is 3, which is the highest."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "1997:Q13",
+          "question": "An electric water pump rated 1.5kW, lifts 200kg of water through a vertical height of 6 metres in 10 seconds. What is the efficiency of the pump? [g = 10ms⁻², neglect air resistance]",
+          "has_diagram": false,
+          "options": {
+            "A": "90.0%",
+            "B": "85.0%",
+            "C": "80.0%",
+            "D": "65.0%"
+          },
+          "correct_answer": "C",
+          "explanation": "Work input = Pt = 1500 x 10 = 15 000J. Work output = mgh = 200 x 10 x 6 = 12 000J. Efficiency = (12000 / 15000) x 100% = 80%."
+        },
+        {
+          "question_number": 21,
+          "exam_reference": "1998:Q12",
+          "question": "In a wheel-and-axle mechanism, the diameters of the wheel and axle are 40cm and 8cm respectively. Given that the machine is 80% efficient, what effort is required to lift a load of 100N?",
+          "has_diagram": false,
+          "options": {
+            "A": "20 N",
+            "B": "25 N",
+            "C": "50 N",
+            "D": "80 N"
+          },
+          "correct_answer": "B",
+          "explanation": "VR = 40 / 8 = 5. MA = 0.8 x 5 = 4. Effort E = L / MA = 100 / 4 = 25N."
+        },
+        {
+          "question_number": 22,
+          "exam_reference": "1999:Q4",
+          "question": "The figure above represents a frictionless pulley system in which a weight W is in equilibrium with a weight of 40N. Find the value of W.",
+          "has_diagram": true,
+          "diagram_description": "Frictionless single fixed pulley system with 40N on one side and weight W on the other.",
+          "options": {
+            "A": "13.3N",
+            "B": "20.0N",
+            "C": "40.0N",
+            "D": "80.0N"
+          },
+          "correct_answer": "C",
+          "explanation": "In the absence of friction for a single fixed pulley: L = E -> W = 40.0N."
+        },
+        {
+          "question_number": 23,
+          "exam_reference": "2000:Q10",
+          "question": "The velocity ratio of a machine is 5 and its efficiency is 75%. What effort would be needed to lift a load of 150N with the machine?",
+          "has_diagram": false,
+          "options": {
+            "A": "50 N",
+            "B": "40 N",
+            "C": "30 N",
+            "D": "20 N"
+          },
+          "correct_answer": "B",
+          "explanation": "MA = 0.75 x 5 = 3.75. E = 150 / 3.75 = 40N."
+        },
+        {
+          "question_number": 24,
+          "exam_reference": "2001:Q4",
+          "question": "The diagram above is a block-and-tackle pulley system in which an effort of 80 N is used to lift a load of 240 N. The efficiency of the machine is",
+          "has_diagram": true,
+          "diagram_description": "Block-and-tackle pulley system with 6 pulleys lifting 240N load using 80N effort.",
+          "options": {
+            "A": "60%",
+            "B": "50%",
+            "C": "40%",
+            "D": "33%"
+          },
+          "correct_answer": "B",
+          "explanation": "MA = 240 / 80 = 3. VR = 6. Efficiency = (3 / 6) x 100% = 50%."
+        },
+        {
+          "question_number": 25,
+          "exam_reference": "2001:Q8",
+          "question": "The efficiency of a machine is always less than 100% because the",
+          "has_diagram": false,
+          "options": {
+            "A": "work output is always greater than the work input",
+            "B": "load lifted is always greater than the effort applied",
+            "C": "effort applied is always greater than the load lifted",
+            "D": "velocity ratio is always greater than the mechanical advantage."
+          },
+          "correct_answer": "D",
+          "explanation": "When VR > MA, the ratio MA / VR < 1 and efficiency < 100%."
+        },
+        {
+          "question_number": 26,
+          "exam_reference": "2002:Q6",
+          "question": "A wheel and axle is used to raise a load of 500 N by the application of an effort of 250N. If the radii of the wheel and the axle are 0.4cm and 0.1cm respectively, the efficiency of the machine is",
+          "has_diagram": false,
+          "options": {
+            "A": "60%",
+            "B": "50%",
+            "C": "40%",
+            "D": "20%"
+          },
+          "correct_answer": "B",
+          "explanation": "MA = 500 / 250 = 2. VR = 0.4 / 0.1 = 4. Efficiency = (2 / 4) x 100% = 50%."
+        },
+        {
+          "question_number": 27,
+          "exam_reference": "2004:Q11",
+          "question": "A machine whose efficiency is 60% has a velocity ratio of 5. If a force of 500N is applied to lift a load P, what is the magnitude of P?",
+          "has_diagram": false,
+          "options": {
+            "A": "750N",
+            "B": "4166N",
+            "C": "500N",
+            "D": "1500N"
+          },
+          "correct_answer": "D",
+          "explanation": "MA = 0.6 x 5 = 3. P = MA x E = 3 x 500 = 1500N."
+        },
+        {
+          "question_number": 28,
+          "exam_reference": "2005:Q27",
+          "question": "In an ideal wheel and axle system, R stands for the radius of the wheel and r is the radius of the axle. The mechanical advantage is",
+          "has_diagram": false,
+          "options": {
+            "A": "R/r",
+            "B": "(r/R)²",
+            "C": "r/R",
+            "D": "(R/r)²"
+          },
+          "correct_answer": "A",
+          "explanation": "For an ideal (100% efficient) wheel and axle, MA = VR = R/r."
+        },
+        {
+          "question_number": 29,
+          "exam_reference": "2006:Q15",
+          "question": "I. Work done by load is always less than the work done by effort II. All machines are made of levers, pulleys, screws and gear wheels. III. A fishing rod is a machine IV. Effort is always larger than load. Which of the statements above about machines are true?",
+          "has_diagram": false,
+          "options": {
+            "A": "III and IV",
+            "B": "I and II",
+            "C": "I and III",
+            "D": "II and III"
+          },
+          "correct_answer": "C",
+          "explanation": "Work output is always less than work input due to friction (I), and a fishing rod is a 3rd-class lever machine (III)."
+        },
+        {
+          "question_number": 30,
+          "exam_reference": "2007:Q46",
+          "question": "A machine has a velocity ratio of 4. If it requires 800 N to overcome a load of 1600 N, what is the efficiency of the machine?",
+          "has_diagram": false,
+          "options": {
+            "A": "2%",
+            "B": "40%",
+            "C": "50%",
+            "D": "60%"
+          },
+          "correct_answer": "C",
+          "explanation": "MA = 1600 / 800 = 2. VR = 4. Efficiency = (2 / 4) x 100% = 50%."
+        },
+        {
+          "question_number": 31,
+          "exam_reference": "2008:Q14",
+          "question": "The efficiency of the pulley system shown above is 80%. Find the effort E required to lift a load of 1200 N.",
+          "has_diagram": true,
+          "diagram_description": "Block-and-tackle pulley system with 4 pulleys lifting a 1200N load.",
+          "options": {
+            "A": "275 N",
+            "B": "325 N",
+            "C": "375 N",
+            "D": "573 N"
+          },
+          "correct_answer": "C",
+          "explanation": "VR = 4. MA = 0.8 x 4 = 3.2. E = 1200 / 3.2 = 375N."
+        },
+        {
+          "question_number": 32,
+          "exam_reference": "2009:Q12",
+          "question": "If a heavy barrel is rolled up a plane inclined at 30° to the horizontal, its velocity ratio will be",
+          "has_diagram": false,
+          "options": {
+            "A": "3.0",
+            "B": "3.1",
+            "C": "3.2",
+            "D": "2.0"
+          },
+          "correct_answer": "D",
+          "explanation": "VR = 1 / sin30° = 2.0."
+        },
+        {
+          "question_number": 33,
+          "exam_reference": "2010:Q10",
+          "question": "A machine of velocity ratio 6 requires an effort of 400 N to raise a load of 800 N through 1 m. Find the efficiency of the machine.",
+          "has_diagram": false,
+          "options": {
+            "A": "50.0%",
+            "B": "22.2%",
+            "C": "33.3%",
+            "D": "55.6%"
+          },
+          "correct_answer": "C",
+          "explanation": "MA = 800 / 400 = 2. VR = 6. Efficiency = (2 / 6) x 100% = 33.3%."
+        },
+        {
+          "question_number": 34,
+          "exam_reference": "2011:Q12",
+          "question": "A machine is used to lift a load of 20 N through a height of 10m. If the efficiency of the machine is 40%, how much work is done?",
+          "has_diagram": false,
+          "options": {
+            "A": "300 J",
+            "B": "120 J",
+            "C": "80 J",
+            "D": "500 J"
+          },
+          "correct_answer": "D",
+          "explanation": "Work output = 20 x 10 = 200J. Work input = 200 / 0.4 = 500J."
+        },
+        {
+          "question_number": 35,
+          "exam_reference": "2012:Q14",
+          "question": "A block and tackle is used to raise a load of 250N through a vertical distance of 30m. What is the efficiency of the system if the work done against friction is 1500J?",
+          "has_diagram": false,
+          "options": {
+            "A": "62.5%",
+            "B": "73.3%",
+            "C": "83.3%",
+            "D": "94.3%"
+          },
+          "correct_answer": "C",
+          "explanation": "Work output = 250 x 30 = 7500J. Work input = 7500 + 1500 = 9000J. Efficiency = (7500 / 9000) x 100% = 83.3%."
+        },
+        {
+          "question_number": 36,
+          "exam_reference": "2013:Q12",
+          "question": "What effort will a machine of efficiency 90% apply to lift a load of 180N if its effort arm is twice as long as its load arm?",
+          "has_diagram": false,
+          "options": {
+            "A": "80N",
+            "B": "90N",
+            "C": "100N",
+            "D": "120N"
+          },
+          "correct_answer": "C",
+          "explanation": "VR = Effort arm / Load arm = 2. MA = 0.9 x 2 = 1.8. E = 180 / 1.8 = 100N."
+        },
+        {
+          "question_number": 37,
+          "exam_reference": "2014:Q14",
+          "question": "A machine whose efficiency is 75% is used to lift a load of 1 000N. Calculate the effort put into the machine if it has a velocity ratio of 4.",
+          "has_diagram": false,
+          "options": {
+            "A": "233.33 N",
+            "B": "333.33 N",
+            "C": "334.33 N",
+            "D": "343.32 N"
+          },
+          "correct_answer": "B",
+          "explanation": "MA = 0.75 x 4 = 3. E = 1000 / 3 = 333.33N. (Note: Book key prints 37A while computing 333.33N)."
+        },
+        {
+          "question_number": 38,
+          "exam_reference": "2014:Q15",
+          "question": "A wheel and axle is used to raise a load whose weight is 800N when an effort of 250N is applied. If the radii of the wheel and axle are 800 mm and 200 mm respectively, the efficiency of the machine is",
+          "has_diagram": false,
+          "options": {
+            "A": "80%",
+            "B": "85%",
+            "C": "87%",
+            "D": "90%"
+          },
+          "correct_answer": "A",
+          "explanation": "MA = 800 / 250 = 3.2. VR = 800 / 200 = 4. Efficiency = (3.2 / 4) x 100% = 80%. (Note: Book key prints 38D while computing 80%)."
+        },
+        {
+          "question_number": 39,
+          "exam_reference": "2015:Q8",
+          "question": "The efficiency of a machine is 70%. Calculate the work done using this machine to raise a load of 100kg through a vertical height of 2.0m. [g = 10ms⁻²]",
+          "has_diagram": false,
+          "options": {
+            "A": "2 000 J",
+            "B": "3 000 J",
+            "C": "1 500 J",
+            "D": "1 000 J"
+          },
+          "correct_answer": "A",
+          "explanation": "Work done on load (useful work output) = mgh = 100 x 10 x 2 = 2000J."
+        },
+        {
+          "question_number": 40,
+          "exam_reference": "2015:Q36",
+          "question": "Which of the following is NOT affected by friction in machines?",
+          "has_diagram": false,
+          "options": {
+            "A": "Efficiency",
+            "B": "Effort",
+            "C": "Velocity ratio",
+            "D": "Mechanical advantage."
+          },
+          "correct_answer": "C",
+          "explanation": "Velocity ratio depends on the geometry of the machine and is independent of friction."
+        },
+        {
+          "question_number": 41,
+          "exam_reference": "2016:Q9",
+          "question": "A lever is used to overcome a load of 50N by applying an effort of 10N. Find the mechanical advantage of the lever.",
+          "has_diagram": false,
+          "options": {
+            "A": "40",
+            "B": "10",
+            "C": "30",
+            "D": "5"
+          },
+          "correct_answer": "D",
+          "explanation": "MA = 50 / 10 = 5."
+        },
+        {
+          "question_number": 42,
+          "exam_reference": "2017:Q24",
+          "question": "Which of the following is TRUE about a machine?",
+          "has_diagram": false,
+          "options": {
+            "A": "Efficiency is zero",
+            "B": "Efficiency is greater than 100%",
+            "C": "Efficiency is less than 100%",
+            "D": "Efficiency is 100%"
+          },
+          "correct_answer": "C",
+          "explanation": "Practical machines always have efficiency less than 100% because friction cannot be totally eliminated."
+        },
+        {
+          "question_number": 43,
+          "exam_reference": "2018:Q6",
+          "question": "A block and tackle system has 6 pulleys. If the efficiency of the machine is 60%, determine its mechanical advantage?",
+          "has_diagram": false,
+          "options": {
+            "A": "12.0",
+            "B": "10.0",
+            "C": "3.6",
+            "D": "1.8"
+          },
+          "correct_answer": "C",
+          "explanation": "VR = 6. MA = 0.6 x 6 = 3.6."
+        },
+        {
+          "question_number": 44,
+          "exam_reference": "2018:Q40",
+          "question": "The velocity ratio of a machine is 5 and its efficiency is 75%. What effort would be needed to lift a load of 150N with the machine?",
+          "has_diagram": false,
+          "options": {
+            "A": "50N",
+            "B": "40N",
+            "C": "30N",
+            "D": "20N"
+          },
+          "correct_answer": "B",
+          "explanation": "See Q23. MA = 0.75 x 5 = 3.75 -> E = 150 / 3.75 = 40N."
+        }
+      ]
+    },
+    {
+      "chapter": 10,
+      "title": "ELASTICITY, HOOKE'S LAW, YOUNG'S MODULUS",
+      "total_questions": 36,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "1978:Q5",
+          "question": "A piece of rubber 10cm long stretches 6mm when a load of 100N is hung from it. What is the strain?",
+          "has_diagram": false,
+          "options": {
+            "A": "60",
+            "B": "6",
+            "C": "6 x 10⁻²",
+            "D": "6 x 10⁻³",
+            "E": "0.6"
+          },
+          "correct_answer": "C",
+          "explanation": "Strain = e / L = 0.6cm / 10cm = 0.06 = 6 x 10⁻²."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "1981:Q43",
+          "question": "The extension in a spring when 5g wt was hung from it was 0.56cm. If Hooke's law is obeyed, what is the extension caused by a load of 20g wt?",
+          "has_diagram": false,
+          "options": {
+            "A": "1.12cm",
+            "B": "2.14cm",
+            "C": "2.52cm",
+            "D": "2.80cm",
+            "E": "2.24cm"
+          },
+          "correct_answer": "E",
+          "explanation": "F1 / e1 = F2 / e2 -> 5 / 0.56 = 20 / e2 -> e2 = 2.24cm."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "1982:Q49",
+          "question": "The point beyond which a stretched spring does not return to its original length is called the",
+          "has_diagram": false,
+          "options": {
+            "A": "breaking point",
+            "B": "elastic limit",
+            "C": "spring constant",
+            "D": "elasticity point",
+            "E": "release point."
+          },
+          "correct_answer": "B",
+          "explanation": "Hooke's Law is obeyed as long as the elastic limit is not exceeded; beyond it, permanent deformation occurs."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "1982:Q50",
+          "question": "A 10g mass placed on the pan of a spring balance causes an extension of 5cm. If a 15g mass is placed on the pan of the same spring balance the extension is",
+          "has_diagram": false,
+          "options": {
+            "A": "3.3cm",
+            "B": "6.5cm",
+            "C": "7.5cm",
+            "D": "10.8cm",
+            "E": "15.0cm"
+          },
+          "correct_answer": "C",
+          "explanation": "15 / e2 = 10 / 5 -> e2 = 7.5cm."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "1983:Q32",
+          "question": "The total length of a spring when a mass of 20g is hung from its end is 14cm, while its total length is 16cm when a mass of 30g is hung from the same end. Calculate the unstretched length of the spring assuming Hooke's law is obeyed.",
+          "has_diagram": false,
+          "options": {
+            "A": "9.33 cm",
+            "B": "10.00 cm",
+            "C": "10.66 cm",
+            "D": "12.00 cm",
+            "E": "15.00 cm"
+          },
+          "correct_answer": "B",
+          "explanation": "30 / (16 - L0) = 20 / (14 - L0) -> 30(14 - L0) = 20(16 - L0) -> 420 - 30L0 = 320 - 20L0 -> L0 = 10.00cm."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "1985:Q13",
+          "question": "A force of 100N stretches an elastic string to a total length of 20cm. If an additional force of 100N stretches the string 5cm further, find the natural length of the string.",
+          "has_diagram": false,
+          "options": {
+            "A": "15cm",
+            "B": "12cm",
+            "C": "10cm",
+            "D": "8cm",
+            "E": "5cm"
+          },
+          "correct_answer": "A",
+          "explanation": "100 / (20 - L0) = 200 / (25 - L0) -> L0 = 15cm."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "1986:Q2",
+          "question": "The figure is a graph of force against extension for a spiral spring. The force constant of the spring is given by the",
+          "has_diagram": true,
+          "diagram_description": "Force vs Extension graph with an initial linear portion from the origin.",
+          "options": {
+            "A": "Slope of the linear portion of the graph.",
+            "B": "Length of the linear portion of the graph.",
+            "C": "Area under the linear portion of the graph.",
+            "D": "Area under the entire graph."
+          },
+          "correct_answer": "A",
+          "explanation": "The force constant k = F / e = slope of the linear portion."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "1987:Q7",
+          "question": "A 50.0kg block is dropped on a spring from a point 10m above (Fig. 2). If the force constant of the spring is 4.0 x 10⁴ Nm⁻¹, find the maximum compression of the spring. (g = 10ms⁻²)",
+          "has_diagram": true,
+          "diagram_description": "50.0kg block positioned 10m directly above a vertical spiral spring.",
+          "options": {
+            "A": "1.25m",
+            "B": "0.50m",
+            "C": "0.25m",
+            "D": "0.05m"
+          },
+          "correct_answer": "B",
+          "explanation": "1/2 ke² = mgh -> 1/2 (4 x 10⁴) e² = 50 x 10 x 10 -> e² = 0.25 -> e = 0.50m."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "1987:Q14",
+          "question": "A load of 5N gives an extension of 0.56cm in a wire which obeys Hooke's law. What is the extension caused by a load of 20N?",
+          "has_diagram": false,
+          "options": {
+            "A": "1.12cm",
+            "B": "2.14cm",
+            "C": "2.24cm",
+            "D": "2.52cm"
+          },
+          "correct_answer": "C",
+          "explanation": "20 / e2 = 5 / 0.56 -> e2 = 2.24cm."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "1989:Q10",
+          "question": "In the figure above, W1 = 200g and W2 = 450g. Calculate the extension of the spring per unit load.",
+          "has_diagram": true,
+          "diagram_description": "Spring showing pointer at 5.0cm for W1=200g and 6.5cm for W2=450g.",
+          "options": {
+            "A": "6.0 x 10⁻⁵ mN⁻¹",
+            "B": "2.5 x 10⁻⁴ mN⁻¹",
+            "C": "6.0 x 10⁻³ mN⁻¹",
+            "D": "2.5 x 10⁻² mN⁻¹"
+          },
+          "correct_answer": "C",
+          "explanation": "Δl = (6.5 - 5.0) x 10⁻² = 1.5 x 10⁻² m. ΔF = (450 - 200) x 10⁻³ x 10 = 2.5N. Δl / ΔF = 1.5 x 10⁻² / 2.5 = 6.0 x 10⁻³ mN⁻¹."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "1991:Q7",
+          "question": "A spring of force constant 1500 Nm⁻¹ is acted upon by a constant force of 75N. Calculate the potential energy stored in the spring.",
+          "has_diagram": false,
+          "options": {
+            "A": "1.9 J",
+            "B": "3.2 J",
+            "C": "3.8 J",
+            "D": "5.0 J"
+          },
+          "correct_answer": "A",
+          "explanation": "PE = F² / 2k = 75² / (2 x 1500) = 1.875J (~1.9J)."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "1991:Q11",
+          "question": "The spiral spring of a spring balance is 25.0cm long when 5N hangs on it and 30.0cm long when the weight is 10N. What is the length of the spring if the weight is 3N, assuming Hooke's Law is obeyed?",
+          "has_diagram": false,
+          "options": {
+            "A": "15.0cm",
+            "B": "17.0cm",
+            "C": "20.0cm",
+            "D": "23.0cm"
+          },
+          "correct_answer": "D",
+          "explanation": "ΔF1 / Δe1 = ΔF2 / Δe2 -> (5 - 3) / (25 - L) = (10 - 5) / (30 - 25) -> 2 / (25 - L) = 5 / 5 -> L = 23.0cm."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "1992:Q10",
+          "question": "In an experiment to determine Young's Modulus for a wire, several loads are attached to the wire and the corresponding extensions measured. The tensile stress in each case depends on the",
+          "has_diagram": false,
+          "options": {
+            "A": "Load and the extension",
+            "B": "Load and the radius of the wire",
+            "C": "Radius of the wire and the extension",
+            "D": "Extension and the original length of the wire."
+          },
+          "correct_answer": "B",
+          "explanation": "Tensile stress = Force / Area = F / πr², so it depends on the load and radius of the wire. (Note: Book key prints 13D)."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "1994:Q14",
+          "question": "A spring of length 25 cm is extended to 30 cm by a load of 150N attached to one of its ends. What is the energy stored in the spring?",
+          "has_diagram": false,
+          "options": {
+            "A": "3750 J",
+            "B": "2500 J",
+            "C": "3.75 J",
+            "D": "2.50 J"
+          },
+          "correct_answer": "C",
+          "explanation": "Energy stored = 1/2 Fe = 1/2 x 150 x (30 - 25) x 10⁻² = 3.75J."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "1994:Q16",
+          "question": "A force of 15N stretches a spring to a total length of 30cm. An additional force of 10N stretches the spring 5cm further. Find the natural length of the spring.",
+          "has_diagram": false,
+          "options": {
+            "A": "25.0cm",
+            "B": "22.5cm",
+            "C": "20.0cm",
+            "D": "15.0cm"
+          },
+          "correct_answer": "B",
+          "explanation": "15 / (30 - L0) = 25 / (35 - L0) -> L0 = 22.5cm."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "1995:Q14",
+          "question": "The energy contained in a wire when it is extended by 0.02m by a force of 500 N is",
+          "has_diagram": false,
+          "options": {
+            "A": "5 J",
+            "B": "10 J",
+            "C": "10³ J",
+            "D": "10⁴ J"
+          },
+          "correct_answer": "A",
+          "explanation": "Energy = 1/2 Fe = 1/2 x 500 x 0.02 = 5J."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "1997:Q15",
+          "question": "A load of 20N on a wire of cross-sectional area 8 x 10⁻⁷ m², produces an extension of 10⁻⁴ m. Calculate Young's modulus for the material of the wire if its length is 3 m.",
+          "has_diagram": false,
+          "options": {
+            "A": "7.0 x 10¹¹ Nm⁻²",
+            "B": "7.5 x 10¹¹ Nm⁻²",
+            "C": "8.5 x 10¹¹ Nm⁻²",
+            "D": "9.0 x 10¹¹ Nm⁻²"
+          },
+          "correct_answer": "B",
+          "explanation": "Stress = 20 / (8 x 10⁻⁷) = 2.5 x 10⁷ Nm⁻². Strain = 10⁻⁴ / 3 = 3.33 x 10⁻⁵. E = Stress / Strain = 7.5 x 10¹¹ Nm⁻²."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "1998:Q13",
+          "question": "The tendon in a man's leg is 0.01m long. If a force of 5N stretches the tendon by 2.0 x 10⁻⁵ m, calculate the strain on the muscle.",
+          "has_diagram": false,
+          "options": {
+            "A": "5 x 10⁶",
+            "B": "5 x 10²",
+            "C": "2 x 10⁻³",
+            "D": "2 x 10⁻⁷"
+          },
+          "correct_answer": "C",
+          "explanation": "Strain = e / L0 = (2.0 x 10⁻⁵) / 0.01 = 2 x 10⁻³."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "1999:Q14",
+          "question": "If the stress on a wire is 10⁷ Nm⁻² and the wire is stretched from its original length of 10.00cm to 10.05cm, the Young's modulus of the wire is",
+          "has_diagram": false,
+          "options": {
+            "A": "5.0 x 10⁴ Nm⁻²",
+            "B": "5.0 x 10⁵ Nm⁻²",
+            "C": "2.0 x 10⁸ Nm⁻²",
+            "D": "2.0 x 10⁹ Nm⁻²"
+          },
+          "correct_answer": "D",
+          "explanation": "Strain = 0.05 / 10.00 = 0.005. E = 10⁷ / 0.005 = 2.0 x 10⁹ Nm⁻²."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "2000:Q1",
+          "question": "A catapult used to hold a stone of mass 500g is extended by 20cm with an applied force F. If the stone leaves with a velocity of 40 ms⁻¹, the value of F is",
+          "has_diagram": false,
+          "options": {
+            "A": "4.0 x 10⁴ N",
+            "B": "4.0 x 10³ N",
+            "C": "2.0 x 10³ N",
+            "D": "4.0 x 10² N"
+          },
+          "correct_answer": "B",
+          "explanation": "1/2 Fe = 1/2 mv² -> F = mv² / e = (0.5 x 40²) / 0.2 = 4000N = 4.0 x 10³ N."
+        },
+        {
+          "question_number": 21,
+          "exam_reference": "2001:Q1",
+          "question": "The diagram above shows the force-extension curve of a piece of wire. The energy stored when the wire is stretched from E to F is",
+          "has_diagram": true,
+          "diagram_description": "Force vs Extension graph rising linearly from (0,0) through P(0.05m, 0.1N) to Q(0.10m, 0.2N).",
+          "options": {
+            "A": "1.5 x 10⁻² J",
+            "B": "7.5 x 10⁻¹ J",
+            "C": "7.5 x 10⁻³ J",
+            "D": "2.5 x 10⁻³ J"
+          },
+          "correct_answer": "C",
+          "explanation": "Energy = Area of trapezium EPQF = 1/2 (0.1 + 0.2) x (0.1 - 0.05) = 7.5 x 10⁻³ J."
+        },
+        {
+          "question_number": 22,
+          "exam_reference": "2003:Q2",
+          "question": "On top of a spiral spring of force constant 500 Nm⁻¹ is placed a mass of 5 x 10⁻³ kg. If the spring is compressed downwards by a length of 0.02m and then released, calculate the height to which the mass is projected. [g = 10ms⁻²]",
+          "has_diagram": false,
+          "options": {
+            "A": "8m",
+            "B": "4m",
+            "C": "2m",
+            "D": "1m"
+          },
+          "correct_answer": "C",
+          "explanation": "mgh = 1/2 ke² -> (5 x 10⁻³)(10)h = 1/2 (500)(0.02)² -> 0.05h = 0.1 -> h = 2m."
+        },
+        {
+          "question_number": 23,
+          "exam_reference": "2004:Q35",
+          "question": "If a force of 50N stretches a wire from 20m to 20.01m, what is the amount of force required to stretch the same material from 20m to 20.05m?",
+          "has_diagram": false,
+          "options": {
+            "A": "100N",
+            "B": "50N",
+            "C": "250N",
+            "D": "200N"
+          },
+          "correct_answer": "C",
+          "explanation": "F2 / 0.05 = 50 / 0.01 -> F2 = 250N."
+        },
+        {
+          "question_number": 24,
+          "exam_reference": "2005:Q42",
+          "question": "An elastic material has a length of 36cm when a load of 40 N is hung on it and a length of 45cm when a load of 60 N is hung on it. The original length of the string is",
+          "has_diagram": false,
+          "options": {
+            "A": "18cm",
+            "B": "12cm",
+            "C": "20cm",
+            "D": "15cm"
+          },
+          "correct_answer": "A",
+          "explanation": "40 / (36 - L0) = 60 / (45 - L0) -> L0 = 18cm."
+        },
+        {
+          "question_number": 25,
+          "exam_reference": "2006:Q40",
+          "question": "The diagram above represents the stress-strain graph for a typical metal rod. What does X represent?",
+          "has_diagram": true,
+          "diagram_description": "Stress-strain curve with point X at the terminal end of the curve where fracture occurs.",
+          "options": {
+            "A": "Yield point",
+            "B": "Breaking point",
+            "C": "Elastic limit",
+            "D": "Proportional limit"
+          },
+          "correct_answer": "B",
+          "explanation": "See Q3. X represents the breaking point where the material snaps."
+        },
+        {
+          "question_number": 26,
+          "exam_reference": "2007:Q30",
+          "question": "A string of length 4 m is extended by 0.02 m when a load of 0.4kg is suspended at its end. What will be the length of the string when the applied force is 15 N? [g = 10ms⁻²]",
+          "has_diagram": false,
+          "options": {
+            "A": "5.05 m",
+            "B": "6.08 m",
+            "C": "4.05 m",
+            "D": "4.08 m"
+          },
+          "correct_answer": "D",
+          "explanation": "4.0 / 0.02 = 15 / e2 -> e2 = 0.075m. New length = 4.00 + 0.075 = 4.075m (~4.08m)."
+        },
+        {
+          "question_number": 27,
+          "exam_reference": "2008:Q15",
+          "question": "A spring of force constant 500 Nm⁻¹ is compressed such that its length shortens by 5cm. The energy stored in the spring is",
+          "has_diagram": false,
+          "options": {
+            "A": "0.625 J",
+            "B": "6.250 J",
+            "C": "62.500 J",
+            "D": "625.000 J"
+          },
+          "correct_answer": "A",
+          "explanation": "E = 1/2 ke² = 1/2 (500)(0.05)² = 0.625J."
+        },
+        {
+          "question_number": 28,
+          "exam_reference": "2009:Q15",
+          "question": "The diagram above represents the graph of the force (F) applied in stretching a spiral spring against the corresponding extension (X). The force constant of the spring is",
+          "has_diagram": true,
+          "diagram_description": "Linear Force (N) vs Extension (m) graph passing through (0,0) and (2, 40).",
+          "options": {
+            "A": "20 Nm⁻¹",
+            "B": "40 Nm⁻¹",
+            "C": "30 Nm⁻¹",
+            "D": "10 Nm⁻¹"
+          },
+          "correct_answer": "A",
+          "explanation": "Force constant = slope = (40 - 0) / (2 - 0) = 20 Nm⁻¹."
+        },
+        {
+          "question_number": 29,
+          "exam_reference": "2009:Q16",
+          "question": "If a load of 10N stretches a cord by 1.2cm, what is the total work done?",
+          "has_diagram": false,
+          "options": {
+            "A": "6.0 x 10⁻² J",
+            "B": "7.6 x 10⁻² J",
+            "C": "1.8 x 10⁻² J",
+            "D": "6.6 x 10⁻² J"
+          },
+          "correct_answer": "A",
+          "explanation": "W = 1/2 Fe = 1/2 x 10 x 1.2 x 10⁻² = 0.06J = 6.0 x 10⁻² J."
+        },
+        {
+          "question_number": 30,
+          "exam_reference": "2010:Q11",
+          "question": "If a wire 30cm long is extended to 30.5cm by a force of 300N. Find the strain energy of the wire.",
+          "has_diagram": false,
+          "options": {
+            "A": "7.50 J",
+            "B": "750.00 J",
+            "C": "75.00 J",
+            "D": "0.75 J"
+          },
+          "correct_answer": "D",
+          "explanation": "E = 1/2 Fe = 1/2 x 300 x 0.5 x 10⁻² = 0.75J."
+        },
+        {
+          "question_number": 31,
+          "exam_reference": "2011:Q14",
+          "question": "A copper wire was subjected to a tensile stress of 7.7 x 10⁷ Nm⁻². Calculate the tensile strain of the wire. [Young modulus = 1.1 x 10¹¹ Nm⁻²]",
+          "has_diagram": false,
+          "options": {
+            "A": "7.0 x 10⁻⁴",
+            "B": "2.2 x 10⁻⁴",
+            "C": "2.0 x 10⁻⁵",
+            "D": "7.0 x 10⁻³"
+          },
+          "correct_answer": "A",
+          "explanation": "Strain = Stress / E = (7.7 x 10⁷) / (1.1 x 10¹¹) = 7.0 x 10⁻⁴."
+        },
+        {
+          "question_number": 32,
+          "exam_reference": "2012:Q15",
+          "question": "If a load of 1 kg stretches a cord by 1.2cm, what is the force constant of the cord? [g = 10ms⁻²]",
+          "has_diagram": false,
+          "options": {
+            "A": "866 Nm⁻¹",
+            "B": "833 Nm⁻¹",
+            "C": "769 Nm⁻¹",
+            "D": "667 Nm⁻¹"
+          },
+          "correct_answer": "B",
+          "explanation": "k = F / e = 10 / (1.2 x 10⁻²) = 833.3 Nm⁻¹."
+        },
+        {
+          "question_number": 33,
+          "exam_reference": "2013:Q13",
+          "question": "Calculate the work done when a force of 20N stretches a spring by 50mm.",
+          "has_diagram": false,
+          "options": {
+            "A": "0.5 J",
+            "B": "1.5 J",
+            "C": "2.0 J",
+            "D": "2.5 J"
+          },
+          "correct_answer": "A",
+          "explanation": "W = 1/2 Fe = 1/2 x 20 x 50 x 10⁻³ = 0.5J."
+        },
+        {
+          "question_number": 34,
+          "exam_reference": "2014:Q16",
+          "question": "A force of 500N is applied to a steel wire of cross-sectional area 0.2m², the tensile stress is",
+          "has_diagram": false,
+          "options": {
+            "A": "2.5 x 10⁴ Nm⁻²",
+            "B": "1.0 x 10² Nm⁻²",
+            "C": "1.0 x 10³ Nm⁻²",
+            "D": "2.5 x 10³ Nm⁻²"
+          },
+          "correct_answer": "D",
+          "explanation": "Stress = F / A = 500 / 0.2 = 2500 Nm⁻² = 2.5 x 10³ Nm⁻². (Note: Book key prints 34B while computing 2500 Nm⁻²)."
+        },
+        {
+          "question_number": 35,
+          "exam_reference": "2016:Q15",
+          "question": "A metal wire extends by 5cm under a load of 60N, when the load is replaced by a steel block, the new extension is 7cm. The weight of the steel block is",
+          "has_diagram": false,
+          "options": {
+            "A": "12N",
+            "B": "84N",
+            "C": "43N",
+            "D": "96N"
+          },
+          "correct_answer": "B",
+          "explanation": "60 / 5 = F2 / 7 -> F2 = 84N."
+        },
+        {
+          "question_number": 36,
+          "exam_reference": "2017:Q34",
+          "question": "Calculate the energy stored in a stretched spring of force constant 1.0 x 10⁴ Nm⁻¹ when a force of 200N is applied to its end.",
+          "has_diagram": false,
+          "options": {
+            "A": "2000.0 J",
+            "B": "200.0 J",
+            "C": "0.2 J",
+            "D": "2.0 J"
+          },
+          "correct_answer": "D",
+          "explanation": "E = F² / 2k = (200 x 200) / (2 x 1.0 x 10⁴) = 2.0J."
+        }
+      ]
+    },
+    {
+      "chapter": 11,
+      "title": "DENSITY AND UPTHRUST, ARCHIMEDES' PRINCIPLE, FLOATATION",
+      "total_questions": 53,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "1978:Q12",
+          "question": "The density of a solid is defined as the",
+          "has_diagram": false,
+          "options": {
+            "A": "mass of the solid compared to the mass of an equal volume of water",
+            "B": "amount of water displaced when a unit mass of the solid is immersed in it",
+            "C": "weight per unit volume of the solid",
+            "D": "volume per unit mass of the solid",
+            "E": "mass per unit volume of the solid"
+          },
+          "correct_answer": "E",
+          "explanation": "Density = mass / volume (in kgm⁻³). Option A defines relative density."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "1978:Q14",
+          "question": "A solid suspended by a piece of string is completely immersed in water. On attempting to lift the solid out of the water, the string breaks when the solid is partly out of the water. This is because",
+          "has_diagram": false,
+          "options": {
+            "A": "the tension in the string decreases as the solid is lifted",
+            "B": "the mass of the solid has increased",
+            "C": "the solid apparently weighs less when completely immersed in water than when partially immersed",
+            "D": "part of the solid still in water is exerting more force on the string",
+            "E": "the solid is no longer in equilibrium with water."
+          },
+          "correct_answer": "C",
+          "explanation": "When completely immersed, upthrust is maximum so apparent weight (tension T = W - U) is least. As it emerges, upthrust decreases and tension increases until the string breaks."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "1979:Q1",
+          "question": "The density of 400cm³ of palm oil was 0.9 gcm⁻³ before frying. If the density of the oil was 0.6 gcm⁻³ after frying, assuming no loss of oil due to spilling, its new volume was",
+          "has_diagram": false,
+          "options": {
+            "A": "360cm³",
+            "B": "600cm³",
+            "C": "240cm³",
+            "D": "800cm³",
+            "E": "450cm³"
+          },
+          "correct_answer": "B",
+          "explanation": "Since mass is conserved: ρ1 V1 = ρ2 V2 -> 0.9 x 400 = 0.6 x V2 -> V2 = 600cm³."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "1980:Q29",
+          "question": "An object of mass m and volume v is totally immersed in a liquid of density ρ. The tension of a string holding it is",
+          "has_diagram": false,
+          "options": {
+            "A": "mg",
+            "B": "(m + ρv)g",
+            "C": "(m - ρv)g",
+            "D": "ρvg",
+            "E": "[m / (m - ρv)]g"
+          },
+          "correct_answer": "C",
+          "explanation": "Upthrust U = ρvg. Tension T = W - U = mg - ρvg = (m - ρv)g."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "1981:Q50",
+          "question": "A solid weighs 4.8g in air, 2.8g in water and 3.2g in kerosene. The ratio of density of the solid to that of the kerosene is",
+          "has_diagram": false,
+          "options": {
+            "A": "12",
+            "B": "3",
+            "C": "2",
+            "D": "3/2",
+            "E": "5/4"
+          },
+          "correct_answer": "B",
+          "explanation": "r.d. of solid = 4.8 / (4.8 - 2.8) = 2.4. r.d. of kerosene = (4.8 - 3.2) / (4.8 - 2.8) = 0.8. Ratio = 2.4 / 0.8 = 3."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "1982:Q15",
+          "question": "The accurate measurement of the relative density of substances in powder or granular form can be done using a beam balance and a",
+          "has_diagram": false,
+          "options": {
+            "A": "pipette",
+            "B": "burette",
+            "C": "measuring cylinder",
+            "D": "density bottle",
+            "E": "eureka can"
+          },
+          "correct_answer": "D",
+          "explanation": "A density bottle (specific gravity bottle) and beam balance are used for powders/granular solids."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "1982:Q20",
+          "question": "Why does a piece of cork float on water?",
+          "has_diagram": false,
+          "options": {
+            "A": "There is no upthrust on it when completely immersed in water",
+            "B": "The upthrust on it when completely immersed in water is greater than its weight in air",
+            "C": "The upthrust on it when completely immersed in water is less than its weight in air",
+            "D": "Its specific gravity is greater than that of water",
+            "E": "Its specific gravity is the same as that of water"
+          },
+          "correct_answer": "B",
+          "explanation": "When completely submerged, the upthrust exceeds its weight in air, pushing it up until it floats with upthrust equal to its weight. (Book notes option B / principle of floatation)."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "1982:Q45",
+          "question": "A hydrometer is an instrument for measuring the",
+          "has_diagram": false,
+          "options": {
+            "A": "depth of water in a vessel",
+            "B": "relative density of a liquid by the method of flotation",
+            "C": "relative density of a liquid by finding the apparent loss in weight",
+            "D": "relative humidity of the air",
+            "E": "atmospheric pressure when the air is humid."
+          },
+          "correct_answer": "B",
+          "explanation": "A hydrometer measures relative density of liquids using the principle of flotation."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "1983:Q8",
+          "question": "If the relative density of a metal is 19, what will be the mass of 20cm³ of the metal when immersed in water?",
+          "has_diagram": false,
+          "options": {
+            "A": "380g",
+            "B": "400g",
+            "C": "360g",
+            "D": "39g",
+            "E": "180g"
+          },
+          "correct_answer": "C",
+          "explanation": "Mass in air = 19 x 20 = 380g. Mass of water displaced = 20 x 1 = 20g. Apparent mass in water = 380 - 20 = 360g."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "1983:Q28",
+          "question": "A piece of wood is floating on water. The forces acting on the wood are",
+          "has_diagram": false,
+          "options": {
+            "A": "Upthrust and reaction",
+            "B": "Weight and reaction",
+            "C": "Weight and upthrust",
+            "D": "Upthrust and viscosity",
+            "E": "Weight and viscosity."
+          },
+          "correct_answer": "C",
+          "explanation": "A floating body is in equilibrium under its downward weight and the upward upthrust."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "1983:Q31",
+          "question": "1,000 identical drops of oil of density 500kg/m³ have a total mass of 5 x 10⁻⁴ kg. One of the drops forms a thin film of area 0.5m² on water. The thickness of the film is",
+          "has_diagram": false,
+          "options": {
+            "A": "2 x 10⁻⁸ m",
+            "B": "2 x 10⁻⁹ m",
+            "C": "2 x 10⁻⁷ m",
+            "D": "3 x 10⁻⁷ m",
+            "E": "2.8 x 10⁻⁸ m"
+          },
+          "correct_answer": "B",
+          "explanation": "Total V = (5 x 10⁻⁴) / 500 = 10⁻⁶ m³. Volume of 1 drop = 10⁻⁹ m³. Thickness t = V / A = 10⁻⁹ / 0.5 = 2 x 10⁻⁹ m."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "1984:Q4",
+          "question": "What volume of alcohol with a density of 8.4 x 10² kgm⁻³ will have the same mass as 4.2m³ of petrol whose density is 7.2 x 10² kgm⁻³?",
+          "has_diagram": false,
+          "options": {
+            "A": "1.4m³",
+            "B": "3.6m³",
+            "C": "4.9m³",
+            "D": "5.0m³",
+            "E": "5.8m³"
+          },
+          "correct_answer": "B",
+          "explanation": "8.4 x 10² x V = 7.2 x 10² x 4.2 -> V = 3.6m³."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "1985:Q16",
+          "question": "A metal cube of volume 10³ mm³ is lowered into a measuring cylinder containing water. If the internal cross-sectional area of the cylinder is 1.5 x 10² mm², by how much does the water level rise in the cylinder?",
+          "has_diagram": false,
+          "options": {
+            "A": "6.67 x 10⁰ mm",
+            "B": "8.50 x 10² mm",
+            "C": "1.15 x 10³ mm",
+            "D": "2.50 x 10³ mm",
+            "E": "1.50 x 10⁵ mm"
+          },
+          "correct_answer": "A",
+          "explanation": "h = V / A = 1000 / 150 = 6.67mm = 6.67 x 10⁰ mm."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "1985:Q17",
+          "question": "A uniform cylindrical block of wood floats in water with one third of its height above the water level. In a liquid of relative density 0.8, what fraction of its height will be above the liquid level?",
+          "has_diagram": false,
+          "options": {
+            "A": "1/6",
+            "B": "1/5",
+            "C": "1/3",
+            "D": "4/5",
+            "E": "5/6"
+          },
+          "correct_answer": "A",
+          "explanation": "Fraction submerged in water = 2/3. Mass displaced: (2/3)V(1) = xV(0.8) -> x = 2 / 2.4 = 5/6 submerged. Fraction above = 1 - 5/6 = 1/6."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "1986:Q3",
+          "question": "A heavy object is suspended from a string and lowered into water so that it is completely submerged. The object appears lighter because",
+          "has_diagram": false,
+          "options": {
+            "A": "The density of water is less than that of the object.",
+            "B": "The pressure is low just below the water surface",
+            "C": "It experiences an upthrust.",
+            "D": "The tension in the string neutralizes part of the weight."
+          },
+          "correct_answer": "C",
+          "explanation": "By Archimedes' principle, a submerged object experiences an upward buoyant force (upthrust)."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "1987:Q15",
+          "question": "A cube of side 10cm and mass 0.5kg floats in a liquid with only 1/5 of its height above the liquid surface. What is the relative density of the liquid?",
+          "has_diagram": false,
+          "options": {
+            "A": "0.125",
+            "B": "0.250",
+            "C": "0.625",
+            "D": "2.500"
+          },
+          "correct_answer": "C",
+          "explanation": "Volume submerged = 4/5 x 10³ = 800cm³. Mass of liquid displaced = 500g. Density = 500 / 800 = 0.625 gcm⁻³ -> r.d. = 0.625."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "1988:Q14",
+          "question": "A body whose mass is 2kg and has a volume of 500cm³ just floats when completely immersed in a liquid. Calculate the density of the liquid.",
+          "has_diagram": false,
+          "options": {
+            "A": "4.0 x 10² kgm⁻³",
+            "B": "4.0 x 10³ kgm⁻³",
+            "C": "1.0 x 10³ kgm⁻³",
+            "D": "1.0 x 10⁴ kgm⁻³"
+          },
+          "correct_answer": "B",
+          "explanation": "ρ = m / V = 2 / (500 x 10⁻⁶) = 4000 kgm⁻³ = 4.0 x 10³ kgm⁻³."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "1989:Q12",
+          "question": "A piece of wood of mass 40g and uniform cross-sectional area of 2cm² floats upright in water. The length of the wood immersed is",
+          "has_diagram": false,
+          "options": {
+            "A": "80cm",
+            "B": "40cm",
+            "C": "20cm",
+            "D": "2cm"
+          },
+          "correct_answer": "C",
+          "explanation": "Volume of water displaced = 40g / 1 gcm⁻³ = 40cm³. Length immersed L = V / A = 40 / 2 = 20cm."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "1990:Q14",
+          "question": "40m³ of liquid P is mixed with 60m³ of another liquid Q. If the density of P and Q are 1.00kgm⁻³ and 1.6kgm⁻³ respectively, what is the density of the mixture?",
+          "has_diagram": false,
+          "options": {
+            "A": "0.05 kgm⁻³",
+            "B": "1.25 kgm⁻³",
+            "C": "1.30 kgm⁻³",
+            "D": "1.36 kgm⁻³"
+          },
+          "correct_answer": "D",
+          "explanation": "Total mass = (1 x 40) + (1.6 x 60) = 136kg. Total volume = 100m³. Density = 136 / 100 = 1.36 kgm⁻³."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "1991:Q12",
+          "question": "The mass of a stone is 15.0g when completely immersed in water and 10.0g when completely immersed in a liquid of relative density 2.0. The mass of the stone in air is",
+          "has_diagram": false,
+          "options": {
+            "A": "5.0g",
+            "B": "12.0g",
+            "C": "20.0g",
+            "D": "25.0g"
+          },
+          "correct_answer": "C",
+          "explanation": "r.d. of liquid = (m - 10) / (m - 15) = 2 -> m - 10 = 2m - 30 -> m = 20.0g."
+        },
+        {
+          "question_number": 21,
+          "exam_reference": "1992:Q12",
+          "question": "If a plastic sphere floats in water (density = 1000kgm⁻³) with 0.5 of its volume submerged and floats in oil with 0.4 of its volume submerged, the density of the oil is",
+          "has_diagram": false,
+          "options": {
+            "A": "800 kgm⁻³",
+            "B": "1 200 kgm⁻³",
+            "C": "1 250 kgm⁻³",
+            "D": "2 000 kgm⁻³"
+          },
+          "correct_answer": "C",
+          "explanation": "ρ_oil x 0.4V = 1000 x 0.5V -> ρ_oil = 1250 kgm⁻³."
+        },
+        {
+          "question_number": 22,
+          "exam_reference": "1993:Q13",
+          "question": "An object of mass 400g and density 600kgm⁻³ is suspended with a string so that half of it is immersed in paraffin of density 900kgm⁻³. The tension in the string is",
+          "has_diagram": false,
+          "options": {
+            "A": "1.0 N",
+            "B": "3.0 N",
+            "C": "4.0 N",
+            "D": "5.0 N"
+          },
+          "correct_answer": "A",
+          "explanation": "V = 0.4 / 600 = 6.67 x 10⁻⁴ m³. Half V = 3.33 x 10⁻⁴ m³. Upthrust U = 900 x 3.33 x 10⁻⁴ x 10 = 3N. Tension T = W - U = 4 - 3 = 1.0N."
+        },
+        {
+          "question_number": 23,
+          "exam_reference": "1994:Q18",
+          "question": "The mass of a specific gravity bottle is 15.2g when it is empty. It is 24.8g when filled with kerosene and 27.2g when filled with distilled water. Calculate the relative density of kerosene.",
+          "has_diagram": false,
+          "options": {
+            "A": "1.25",
+            "B": "1.10",
+            "C": "0.90",
+            "D": "0.80"
+          },
+          "correct_answer": "D",
+          "explanation": "r.d. = (24.8 - 15.2) / (27.2 - 15.2) = 9.6 / 12 = 0.80."
+        },
+        {
+          "question_number": 24,
+          "exam_reference": "1994:Q19",
+          "question": "If a solid X floats in liquid P of relative density 2.0 and in liquid Q of relative density 1.5, it can be inferred that the",
+          "has_diagram": false,
+          "options": {
+            "A": "Weight of P displaced is greater than that of Q",
+            "B": "Weight of P displaced is less than that of Q",
+            "C": "Volume of P displaced is greater than that of Q",
+            "D": "Volume of P displaced is less than that of Q."
+          },
+          "correct_answer": "D",
+          "explanation": "2.0 V_p = 1.5 V_q -> V_p / V_q = 1.5 / 2.0 -> V_p < V_q."
+        },
+        {
+          "question_number": 25,
+          "exam_reference": "1995:Q20",
+          "question": "A piece of wood floats inside water at room temperature with a fraction of it above the liquid surface. As the temperature of the water is raised, the part of the wood above the liquid will",
+          "has_diagram": false,
+          "options": {
+            "A": "Decrease because the density of water decreases with temperature.",
+            "B": "Increase because the density of water decreases with temperature.",
+            "C": "Decrease because the density of water increases with temperature.",
+            "D": "Increase because the density of water increases with temperature."
+          },
+          "correct_answer": "A",
+          "explanation": "Heating water above 4°C causes expansion and lowers its density, so the wood sinks deeper and the fraction above decreases."
+        },
+        {
+          "question_number": 26,
+          "exam_reference": "1997:Q16",
+          "question": "A cube of sides 0.1 m hangs freely from a string. What is the upthrust on the cube when totally immersed in water? [Density of water is 1000 kgm⁻³, g = 10ms⁻²]",
+          "has_diagram": false,
+          "options": {
+            "A": "1000N",
+            "B": "700N",
+            "C": "110N",
+            "D": "10N"
+          },
+          "correct_answer": "D",
+          "explanation": "V = 0.1³ = 0.001m³. U = ρVg = 1000 x 0.001 x 10 = 10N."
+        },
+        {
+          "question_number": 27,
+          "exam_reference": "1997:Q19",
+          "question": "An empty 60 litre petrol tank has a mass of 10kg. Its mass when full of fuel of relative density 0.72 is",
+          "has_diagram": false,
+          "options": {
+            "A": "7.2 kg",
+            "B": "33.2 kg",
+            "C": "43.2 kg",
+            "D": "53.2 kg"
+          },
+          "correct_answer": "D",
+          "explanation": "Mass of fuel = 720 x (60 x 10⁻³) = 43.2kg. Total mass = 10 + 43.2 = 53.2kg."
+        },
+        {
+          "question_number": 28,
+          "exam_reference": "1998:Q16",
+          "question": "A solid of weight 0.600N is totally immersed in oil and water respectively. If the upthrust in oil is 0.210N and the relative density of oil is 0.875, find the upthrust in water.",
+          "has_diagram": false,
+          "options": {
+            "A": "0.600N",
+            "B": "0.360N",
+            "C": "0.240N",
+            "D": "0.180N"
+          },
+          "correct_answer": "C",
+          "explanation": "r.d. of oil = U_oil / U_water -> 0.875 = 0.210 / U_water -> U_water = 0.240N."
+        },
+        {
+          "question_number": 29,
+          "exam_reference": "1999:Q15",
+          "question": "A solid weighs 10.0N in air, 6.0 N when fully immersed in water and 7.0 N when fully immersed in a certain liquid X. Calculate the relative density of the liquid.",
+          "has_diagram": false,
+          "options": {
+            "A": "5/3",
+            "B": "4/3",
+            "C": "3/4",
+            "D": "7/10"
+          },
+          "correct_answer": "C",
+          "explanation": "r.d. = (10 - 7) / (10 - 6) = 3/4."
+        },
+        {
+          "question_number": 30,
+          "exam_reference": "2000:Q4",
+          "question": "When a ship sails from salt water into fresh water, the fraction of its volume above the water surface will",
+          "has_diagram": false,
+          "options": {
+            "A": "Remain the same",
+            "B": "Increase",
+            "C": "Decrease",
+            "D": "Increase then decrease."
+          },
+          "correct_answer": "C",
+          "explanation": "Fresh water is less dense than sea water, so the ship sinks further and the fraction above the surface decreases."
+        },
+        {
+          "question_number": 31,
+          "exam_reference": "2001:Q5",
+          "question": "If a spherical metal bob of radius 3cm is fully immersed in a cylinder containing water and the water level rises by 1cm, what is the radius of the cylinder?",
+          "has_diagram": false,
+          "options": {
+            "A": "12cm",
+            "B": "1cm",
+            "C": "3cm",
+            "D": "6cm"
+          },
+          "correct_answer": "D",
+          "explanation": "π r_c² h = 4/3 π r_s³ -> r_c² (1) = 4/3 (3³) = 36 -> r_c = 6cm."
+        },
+        {
+          "question_number": 32,
+          "exam_reference": "2002:Q10",
+          "question": "A copper cube weighs 0.25N in air, 0.17N when completely immersed in paraffin oil and 0.15N when completely immersed in water. The ratio of upthrust in oil to upthrust in water is",
+          "has_diagram": false,
+          "options": {
+            "A": "4:5",
+            "B": "3:5",
+            "C": "13:10",
+            "D": "7:10"
+          },
+          "correct_answer": "A",
+          "explanation": "U_oil / U_water = (0.25 - 0.17) / (0.25 - 0.15) = 0.08 / 0.10 = 4:5."
+        },
+        {
+          "question_number": 33,
+          "exam_reference": "2003:Q3",
+          "question": "A test tube of radius 1.0cm is loaded to 8.8g. If it is placed upright in water, find the depth to which it would sink. [g = 10ms⁻², density of water = 1000kgm⁻³]",
+          "has_diagram": false,
+          "options": {
+            "A": "2.8cm",
+            "B": "5.2cm",
+            "C": "25.5cm",
+            "D": "28.0cm"
+          },
+          "correct_answer": "A",
+          "explanation": "Volume displaced = 8.8cm³. π r² h = 8.8 -> (22/7)(1²)(h) = 8.8 -> h = 2.8cm."
+        },
+        {
+          "question_number": 34,
+          "exam_reference": "2004:Q34",
+          "question": "The change in volume when 450kg of ice is completely melted is [density of ice = 900kgm⁻³, density of water = 1000kgm⁻³]",
+          "has_diagram": false,
+          "options": {
+            "A": "0.05m³",
+            "B": "0.45m³",
+            "C": "4.50m³",
+            "D": "0.50m³"
+          },
+          "correct_answer": "A",
+          "explanation": "V_ice = 450 / 900 = 0.5m³. V_water = 450 / 1000 = 0.45m³. ΔV = 0.5 - 0.45 = 0.05m³."
+        },
+        {
+          "question_number": 35,
+          "exam_reference": "2005:Q46",
+          "question": "A 3m³ volume of liquid W of density 200kgm⁻³ is mixed with another liquid L of volume 7m³ and density 150 kgm⁻³. The density of the mixture is",
+          "has_diagram": false,
+          "options": {
+            "A": "265 kgm⁻³",
+            "B": "165 kgm⁻³",
+            "C": "100 kgm⁻³",
+            "D": "350 kgm⁻³"
+          },
+          "correct_answer": "B",
+          "explanation": "Total mass = (3 x 200) + (7 x 150) = 1650kg. Total volume = 10m³. Density = 1650 / 10 = 165 kgm⁻³."
+        },
+        {
+          "question_number": 36,
+          "exam_reference": "2005:Q49",
+          "question": "A body of mass 36 kg falls through a viscous liquid which offers a drag force of 260 N on the body. The upthrust on the body at terminal velocity is [g = 10ms⁻²]",
+          "has_diagram": false,
+          "options": {
+            "A": "310 N",
+            "B": "50 N",
+            "C": "620 N",
+            "D": "100 N"
+          },
+          "correct_answer": "D",
+          "explanation": "At terminal velocity: U = W - V = (36 x 10) - 260 = 100N."
+        },
+        {
+          "question_number": 37,
+          "exam_reference": "2006:Q41",
+          "question": "If the relative density of gold is 19.2, the volume of 2.4kg of gold is",
+          "has_diagram": false,
+          "options": {
+            "A": "1.92 x 10⁻⁴ m³",
+            "B": "4.61 x 10⁻³ m³",
+            "C": "8.00 x 10⁻³ m³",
+            "D": "1.25 x 10⁻⁴ m³"
+          },
+          "correct_answer": "D",
+          "explanation": "V = m / ρ = 2.4 / 19200 = 1.25 x 10⁻⁴ m³."
+        },
+        {
+          "question_number": 38,
+          "exam_reference": "2006:Q46",
+          "question": "A uniform solid cube of material 10 cm on each side of mass 700 g is submerged in water. Which of the following best describes the behaviour of the cube in water?",
+          "has_diagram": false,
+          "options": {
+            "A": "The cube will rest at an equilibrium position in water",
+            "B": "The cube will melt after a period of time",
+            "C": "The cube will sink in water",
+            "D": "The cube will float"
+          },
+          "correct_answer": "D",
+          "explanation": "Density of cube = 700 / 1000 = 0.7 gcm⁻³ < 1 gcm⁻³ (water), so it floats."
+        },
+        {
+          "question_number": 39,
+          "exam_reference": "2007:Q34",
+          "question": "A piece of iron weighs 250 N in air and 200 N in a liquid of density 1000kgm⁻³. The volume of the iron is",
+          "has_diagram": false,
+          "options": {
+            "A": "2.0 x 10⁻³ m³",
+            "B": "2.5 x 10⁻³ m³",
+            "C": "4.5 x 10⁻³ m³",
+            "D": "5.0 x 10⁻³ m³"
+          },
+          "correct_answer": "D",
+          "explanation": "Upthrust = 250 - 200 = 50N -> mass displaced = 5kg -> V = 5 / 1000 = 5.0 x 10⁻³ m³."
+        },
+        {
+          "question_number": 40,
+          "exam_reference": "2008:Q18",
+          "question": "An empty density bottle weighs 2 N. If it weighs 5 N when filled with water and 4 N when filled with olive oil, the relative density of olive oil is",
+          "has_diagram": false,
+          "options": {
+            "A": "1/3",
+            "B": "2/3",
+            "C": "1/5",
+            "D": "2/5"
+          },
+          "correct_answer": "B",
+          "explanation": "r.d. = (4 - 2) / (5 - 2) = 2/3."
+        },
+        {
+          "question_number": 41,
+          "exam_reference": "2009:Q17",
+          "question": "A plastic sphere floats in water with 50% of its volume submerged. If it floats in glycerine with 40% of its volume submerged, the density of the glycerine is [density of water = 1 000kgm⁻³]",
+          "has_diagram": false,
+          "options": {
+            "A": "1 400 kgm⁻³",
+            "B": "1 250 kgm⁻³",
+            "C": "500 kgm⁻³",
+            "D": "1 000 kgm⁻³"
+          },
+          "correct_answer": "B",
+          "explanation": "ρ_g (0.4V) = 1000 (0.5V) -> ρ_g = 1250 kgm⁻³."
+        },
+        {
+          "question_number": 42,
+          "exam_reference": "2010:Q13",
+          "question": "The accurate measurement of the relative density of a substance in its powdered form is done with a beam balance and",
+          "has_diagram": false,
+          "options": {
+            "A": "an eureka can",
+            "B": "a burette",
+            "C": "a pipette",
+            "D": "a density bottle."
+          },
+          "correct_answer": "D",
+          "explanation": "See Q6. A density bottle is used."
+        },
+        {
+          "question_number": 43,
+          "exam_reference": "2010:Q14",
+          "question": "A hydrometer is an instrument used in measuring",
+          "has_diagram": false,
+          "options": {
+            "A": "density of liquid",
+            "B": "relative density of a liquid",
+            "C": "relative humidity of a liquid",
+            "D": "vapour pressure of a fluid."
+          },
+          "correct_answer": "B",
+          "explanation": "A hydrometer measures relative density of a liquid."
+        },
+        {
+          "question_number": 44,
+          "exam_reference": "2010:Q17",
+          "question": "The density of a certain oil on frying becomes 0.4kgm⁻³ with a volume of 20m³. What will be its initial volume when its initial density is 0.8kgm⁻³ assuming no loss of oil due to spillage?",
+          "has_diagram": false,
+          "options": {
+            "A": "10m³",
+            "B": "5m³",
+            "C": "8m³",
+            "D": "12m³"
+          },
+          "correct_answer": "A",
+          "explanation": "0.8 x V = 0.4 x 20 -> V = 10m³. (Options in booklet misprinted units as kgm⁻³)."
+        },
+        {
+          "question_number": 45,
+          "exam_reference": "2011:Q15",
+          "question": "An object weighs 22kg in water and 30kg in air. What is the upthrust exerted by the liquid on the object? [g = 10ms⁻²]",
+          "has_diagram": false,
+          "options": {
+            "A": "220 N",
+            "B": "80 N",
+            "C": "50 N",
+            "D": "520 N"
+          },
+          "correct_answer": "B",
+          "explanation": "Mass of water displaced = 30 - 22 = 8kg. Upthrust = 8 x 10 = 80N."
+        },
+        {
+          "question_number": 46,
+          "exam_reference": "2012:Q16",
+          "question": "An object of volume 1m³ and mass 2kg is totally immersed in a liquid of density 1 kgm⁻³. Calculate its apparent weight. [g = 10ms⁻²]",
+          "has_diagram": false,
+          "options": {
+            "A": "20 N",
+            "B": "10 N",
+            "C": "2 N",
+            "D": "1 N"
+          },
+          "correct_answer": "B",
+          "explanation": "Upthrust = ρVg = 1 x 1 x 10 = 10N. Apparent weight = W - U = 20 - 10 = 10N."
+        },
+        {
+          "question_number": 47,
+          "exam_reference": "2012:Q18",
+          "question": "A balloon whose volume is 300m³ is filled with hydrogen. If the density of air is 1.3 kgm⁻³, find the upthrust on the balloon. [g = 10ms⁻²]",
+          "has_diagram": false,
+          "options": {
+            "A": "3 000N",
+            "B": "3 800N",
+            "C": "3 900N",
+            "D": "4 200N"
+          },
+          "correct_answer": "C",
+          "explanation": "Upthrust = ρVg = 1.3 x 300 x 10 = 3 900N."
+        },
+        {
+          "question_number": 48,
+          "exam_reference": "2013:Q8",
+          "question": "A piece of cork floats in a liquid. What fraction of its volume will be immersed in the liquid? [density of the cork = 0.25 x 10³ kgm⁻³, density of the liquid = 1.25 x 10³ kgm⁻³]",
+          "has_diagram": false,
+          "options": {
+            "A": "0.8",
+            "B": "0.5",
+            "C": "0.2",
+            "D": "0.1"
+          },
+          "correct_answer": "C",
+          "explanation": "Fraction immersed = ρ_cork / ρ_liquid = 250 / 1250 = 0.2."
+        },
+        {
+          "question_number": 49,
+          "exam_reference": "2013:Q15",
+          "question": "What volume of alcohol will have same mass as 4.2m³ of petrol? [density of alcohol = 8.4 x 10² kgm⁻³, density of petrol = 7.2 x 10² kgm⁻³]",
+          "has_diagram": false,
+          "options": {
+            "A": "0.8m³",
+            "B": "1.4m³",
+            "C": "3.6m³",
+            "D": "4.9m³"
+          },
+          "correct_answer": "C",
+          "explanation": "8.4 x 10² x V = 7.2 x 10² x 4.2 -> V = 3.6m³."
+        },
+        {
+          "question_number": 50,
+          "exam_reference": "1980:Q30",
+          "question": "The relative densities of zinc, brass, copper, gold and silver are respectively 7.1, 8.5, 8.9, 19.3, 10.5. A metal ornament which weighs 0.425kg and can displace 50 x 10⁻⁶ m³ of water is made of",
+          "has_diagram": false,
+          "options": {
+            "A": "zinc",
+            "B": "brass",
+            "C": "copper",
+            "D": "gold",
+            "E": "silver"
+          },
+          "correct_answer": "B",
+          "explanation": "Density = 0.425 / (50 x 10⁻⁶) = 8500 kgm⁻³ -> r.d. = 8.5 (brass)."
+        },
+        {
+          "question_number": 51,
+          "exam_reference": "2015:Q13",
+          "question": "A piece of cork floats in water because",
+          "has_diagram": false,
+          "options": {
+            "A": "the upthrust on it when completely immersed in water is greater than its weight in air",
+            "B": "the surface of the water acts like an elastic skin",
+            "C": "the upthrust on it when completely immersed in water is equal to its weight in air",
+            "D": "there is no upthrust on it when it is completely immersed in water"
+          },
+          "correct_answer": "A",
+          "explanation": "See Q7. Because cork is less dense than water, the upthrust when completely submerged exceeds its weight in air."
+        },
+        {
+          "question_number": 52,
+          "exam_reference": "2015:Q27",
+          "question": "An empty relative density bottle has a mass of 30g. When filled with paraffin, its mass is 70g. Calculate the mass of the bottle when it is filled with water. [Relative density of paraffin = 0.8]",
+          "has_diagram": false,
+          "options": {
+            "A": "40g",
+            "B": "20g",
+            "C": "60g",
+            "D": "80g"
+          },
+          "correct_answer": "D",
+          "explanation": "0.8 = (70 - 30) / (x - 30) -> x - 30 = 40 / 0.8 = 50 -> x = 80g."
+        },
+        {
+          "question_number": 53,
+          "exam_reference": "2018:Q8",
+          "question": "A solid weighs 45N and 15N respectively in air and water. Determine the relative density of the solid.",
+          "has_diagram": false,
+          "options": {
+            "A": "0.33",
+            "B": "0.50",
+            "C": "1.50",
+            "D": "3.00"
+          },
+          "correct_answer": "C",
+          "explanation": "r.d. = Weight in air / Upthrust in water = 45 / (45 - 15) = 45 / 30 = 1.50."
+        }
+      ]
+    },
+    {
+      "chapter": 12,
+      "title": "PRESSURE, PASCAL'S PRINCIPLE",
+      "total_questions": 44,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "1979:Q22",
+          "question": "Which of the following statements is correct? The reading of pressure on a mercury barometer is independent of",
+          "has_diagram": false,
+          "options": {
+            "A": "the cross-sectional area of the tube",
+            "B": "the atmospheric pressure",
+            "C": "the density of mercury",
+            "D": "the temperature of mercury",
+            "E": "the acceleration due to gravity."
+          },
+          "correct_answer": "A",
+          "explanation": "Liquid pressure P = hρg depends on height, density (affected by temperature), and gravity, not the cross-sectional area of the tube."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "1981:Q5",
+          "question": "The principle of the transmissibility of pressure in a fluid at rest in all directions is known as",
+          "has_diagram": false,
+          "options": {
+            "A": "Archimedes' Principle",
+            "B": "Flotation Principle",
+            "C": "Newton's Law",
+            "D": "Pascal's Law",
+            "E": "Boyle's Law"
+          },
+          "correct_answer": "D",
+          "explanation": "Pascal's law states that pressure applied to an enclosed fluid is transmitted unaltered throughout the fluid and to the walls of its container."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "1982:Q1",
+          "question": "The hatch door of a submarine has an area of 0.5m². The specific gravity of sea water is 1.03. Assume that g = 10ms⁻² and neglect the atmospheric pressure. The force exerted by the sea water on the hatch door at a depth of 200m is",
+          "has_diagram": false,
+          "options": {
+            "A": "1.03 x 10⁶ N",
+            "B": "1.03 x 10⁴ Nm⁻²",
+            "C": "1.06 x 10⁵ Nm⁻²",
+            "D": "2.06 x 10⁶ N",
+            "E": "1.03 x 10³ N"
+          },
+          "correct_answer": "A",
+          "explanation": "P = hρg = 200 x 1030 x 10 = 2.06 x 10⁶ Nm⁻². F = PA = 2.06 x 10⁶ x 0.5 = 1.03 x 10⁶ N. (Book prints 1.03 x 10⁵ N in option A; book key is 3A)."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "1982:Q21",
+          "question": "The water manometer in the figure is measuring the pressure of the gas supply. If the specific gravity of mercury is 13.6 and the atmospheric pressure is 70cm of mercury, what is the total pressure of the gas supply in cm of water?",
+          "has_diagram": true,
+          "diagram_description": "Water manometer connected to a gas supply with the open atmospheric arm 3cm higher than the gas arm.",
+          "options": {
+            "A": "67cm",
+            "B": "73cm",
+            "C": "949cm",
+            "D": "952cm",
+            "E": "955cm"
+          },
+          "correct_answer": "E",
+          "explanation": "Atmospheric pressure in cm of water H = 70 x 13.6 = 952cm. Total gas pressure = H + h = 952 + 3 = 955cm."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "1983:Q9",
+          "question": "Which of the following statements about liquid pressure is NOT correct? The pressure",
+          "has_diagram": false,
+          "options": {
+            "A": "At a point in a liquid is proportional to the depth.",
+            "B": "At any point in a liquid is the same at the same level.",
+            "C": "Is exerted equally in all directions at any point.",
+            "D": "Of a liquid at any point on the wall of its container acts in a direction perpendicular to the wall.",
+            "E": "At a particular depth depends on the shape of the vessel."
+          },
+          "correct_answer": "E",
+          "explanation": "Liquid pressure at a given depth is independent of the shape or cross-sectional area of the vessel."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "1983:Q37",
+          "question": "If the normal atmospheric pressure in a laboratory supports a column of mercury 0.76m high and the relative density of mercury is 13.6, then the height of water column which atmospheric pressure will support in the same laboratory at the same time is",
+          "has_diagram": false,
+          "options": {
+            "A": "0 m",
+            "B": "10 m",
+            "C": "13 m",
+            "D": "14 m",
+            "E": "18 m"
+          },
+          "correct_answer": "B",
+          "explanation": "h_w ρ_w = h_Hg ρ_Hg -> h_w (1) = 0.76 x 13.6 = 10.34m (~10m)."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "1983:Q50",
+          "question": "The figure above shows an inverted U-tube with the open end, O of one limb below the level, W, of the water in a tank. In order that water should begin to flow from the tank it is necessary that",
+          "has_diagram": true,
+          "diagram_description": "Inverted U-tube siphon with inlet O submerged below water surface W in a tank and outlet end P outside.",
+          "options": {
+            "A": "The U-tube is completely filled with water and P should be higher than W.",
+            "B": "P should be lower than O and W",
+            "C": "P should be lower than W and O should reach to the bottom of the vessel.",
+            "D": "The U-tube is completely filled with water and P should be lower than W.",
+            "E": "The U-tube is completely filled with water and O should reach to the bottom of the vessel."
+          },
+          "correct_answer": "D",
+          "explanation": "For a siphon to work, the tube must be completely filled with liquid and the outlet P must be lower than the liquid surface W."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "1984:Q37",
+          "question": "Normal atmospheric pressure at sea-level is 10⁵ Nm⁻² and the acceleration due to gravity is approximately 10ms⁻². If the atmosphere has a uniform density of 1kgm⁻³, its height is",
+          "has_diagram": false,
+          "options": {
+            "A": "100 m",
+            "B": "1 000 m",
+            "C": "10 000 m",
+            "D": "100 000 m",
+            "E": "1 000 000 m"
+          },
+          "correct_answer": "C",
+          "explanation": "hρg = P -> h(1)(10) = 10⁵ -> h = 10⁴ m = 10 000 m."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "1985:Q14",
+          "question": "Two divers G and H are at depths 20m and 40m respectively below the water surface in a lake. The pressure on G is P1 while the pressure on H is P2. If the atmospheric pressure is equivalent to 10m of water, then the value of P2/P1 is",
+          "has_diagram": false,
+          "options": {
+            "A": "0.50",
+            "B": "0.60",
+            "C": "1.67",
+            "D": "2.00",
+            "E": "3.00"
+          },
+          "correct_answer": "C",
+          "explanation": "P1 = 20 + 10 = 30m water. P2 = 40 + 10 = 50m water. P2 / P1 = 50 / 30 = 1.67."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "1985:Q15",
+          "question": "The areas of the effort and load pistons of a hydraulic press are 0.5m² and 5m² respectively. If a force F of 100N is applied on the effort piston, the force F on the load is",
+          "has_diagram": false,
+          "options": {
+            "A": "10 N",
+            "B": "100 N",
+            "C": "500 N",
+            "D": "1 000 N",
+            "E": "5 000 N"
+          },
+          "correct_answer": "D",
+          "explanation": "F1 / A1 = F2 / A2 -> 100 / 0.5 = F2 / 5 -> F2 = 1 000 N."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "1986:Q15",
+          "question": "A 1 000kg elevator is descending vertically with an acceleration of 1.0ms⁻², if the acceleration due to gravity is 10.0ms⁻², the tension in the suspending cable is",
+          "has_diagram": false,
+          "options": {
+            "A": "1.0 N",
+            "B": "10.0 N",
+            "C": "9 000.0 N",
+            "D": "11 000.0 N"
+          },
+          "correct_answer": "C",
+          "explanation": "T = m(g - a) = 1000(10 - 1) = 9 000 N. (Note: Question text in booklet repeats Ch3 Q11, while answer key 11A solves a tank force problem F = Ahρg = 2.4 x 10⁵ N)."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "1988:Q15",
+          "question": "When one arm of a U-tube manometer is connected to a gas supply, the levels of mercury in the two arms of the U-tube are as shown in the diagram above. If the atmospheric pressure is 76.0cm Hg, the gas pressure is",
+          "has_diagram": true,
+          "diagram_description": "Mercury manometer with gas arm at 3.5cm and open atmospheric arm at 13.4cm.",
+          "options": {
+            "A": "62.6 cmHg",
+            "B": "72.5 cmHg",
+            "C": "79.5 cmHg",
+            "D": "85.9 cmHg"
+          },
+          "correct_answer": "D",
+          "explanation": "P = H + h = 76.0 + (13.4 - 3.5) = 85.9 cmHg."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "1989:Q11",
+          "question": "Which of the following devices are used to measure pressure? I. Aneroid barometer II. Hydrometer III. Hygrometer IV. Manometer.",
+          "has_diagram": false,
+          "options": {
+            "A": "I and III",
+            "B": "II and III",
+            "C": "III and IV",
+            "D": "I and IV"
+          },
+          "correct_answer": "D",
+          "explanation": "Aneroid barometer measures atmospheric pressure and manometer measures gas pressure."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "1990:Q13",
+          "question": "What is the length of the liquid column in a barometer tube that would support an atmospheric pressure of 102 000 Nm⁻² if the density of the liquid is 2 600 kgm⁻³? [g = 10ms⁻²]",
+          "has_diagram": false,
+          "options": {
+            "A": "0.75m",
+            "B": "0.76m",
+            "C": "3.92m",
+            "D": "39.23m"
+          },
+          "correct_answer": "C",
+          "explanation": "h = P / ρg = 102 000 / (2600 x 10) = 3.92m."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "1991:Q1",
+          "question": "Which of the following is the most suitable for use as an altimeter?",
+          "has_diagram": false,
+          "options": {
+            "A": "A mercury barometer",
+            "B": "A Fortin barometer",
+            "C": "A mercury manometer",
+            "D": "An aneroid barometer."
+          },
+          "correct_answer": "D",
+          "explanation": "An aneroid barometer is compact, portable, and liquid-free, making it ideal as an altimeter."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "1991:Q13",
+          "question": "A pilot records the atmospheric pressure outside his plane as 63cm of Hg while a ground observer records a reading of 75cm of Hg for the atmospheric pressure on the ground. Assuming that the density of the atmosphere is constant, calculate the height of the plane above the ground. (Relative density of Hg = 13.0 and that of air = 0.00013)",
+          "has_diagram": false,
+          "options": {
+            "A": "1 200 m",
+            "B": "6 300 m",
+            "C": "7 500 m",
+            "D": "13 800 m"
+          },
+          "correct_answer": "A",
+          "explanation": "ΔP = 75 - 63 = 12cm = 0.12m Hg. h_air (0.00013) = 0.12 (13.0) -> h_air = 12 000m. (Book notes A = 1200m as JAMB's key due to r.d. of air 0.0013 vs 0.00013)."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "1992:Q11",
+          "question": "The figure below shows the height of two liquids X and Y when some air is sucked out of the apparatus through the pump P. The diameter of the tube in X is twice that of Y. What is the relative density of liquid X with respect to liquid Y?",
+          "has_diagram": true,
+          "diagram_description": "Hare's apparatus with liquid X rising to 7.5cm and liquid Y rising to 22.5cm.",
+          "options": {
+            "A": "1/3",
+            "B": "2/3",
+            "C": "3",
+            "D": "6"
+          },
+          "correct_answer": "C",
+          "explanation": "Pressure is independent of tube diameter: ρ_x / ρ_y = h_y / h_x = 22.5 / 7.5 = 3."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "1993:Q10",
+          "question": "A weightless vessel of dimensions 4m x 3m x 2m is filled with a liquid of density 1 000 kgm⁻³ and sealed. What is the maximum pressure this container can exert on a flat surface? [g = 10ms⁻²]",
+          "has_diagram": false,
+          "options": {
+            "A": "9 x 10⁴ Nm⁻²",
+            "B": "4 x 10⁴ Nm⁻²",
+            "C": "3 x 10⁴ Nm⁻²",
+            "D": "2 x 10⁴ Nm⁻²"
+          },
+          "correct_answer": "B",
+          "explanation": "Maximum pressure occurs when resting on the smallest face (3m x 2m = 6m²), so height h = 4m: P = hρg = 4 x 1000 x 10 = 4 x 10⁴ Nm⁻². (Note: Book key prints 18D using h = 2m)."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "1994:Q15",
+          "question": "In the diagram above, if the atmospheric pressure is 760mm, the pressure in the chamber G is",
+          "has_diagram": true,
+          "diagram_description": "Mercury manometer attached to chamber G showing mercury at 3cm on the gas side and 10cm on the open side.",
+          "options": {
+            "A": "660mm",
+            "B": "690mm",
+            "C": "830mm",
+            "D": "860mm"
+          },
+          "correct_answer": "C",
+          "explanation": "P_G = H + h = 760mm + (10 - 3)cm = 760 + 70 = 830mm."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "1994:Q17",
+          "question": "Which of these statements are TRUE of pressure in liquids? I. Pressure acts equally in all directions. II. Pressure decreases with depth. III. Pressure at the same level of a liquid is the same. IV. Pressure is dependent on the cross-sectional area of the barometer tube.",
+          "has_diagram": false,
+          "options": {
+            "A": "I and III only",
+            "B": "I, II and III only",
+            "C": "I, II and IV only",
+            "D": "I, II, III and IV."
+          },
+          "correct_answer": "A",
+          "explanation": "Statements I and III are true; pressure increases with depth and is independent of cross-sectional area. (Note: Book key prints 20C)."
+        },
+        {
+          "question_number": 21,
+          "exam_reference": "1995:Q16",
+          "question": "A hydraulic press has a large circular piston of radius 0.8m and a circular plunger of radius 0.2m. A force of 500N is exerted by the plunger. Find the force exerted on the piston.",
+          "has_diagram": false,
+          "options": {
+            "A": "8 000 N",
+            "B": "4 000 N",
+            "C": "2 000 N",
+            "D": "31 N"
+          },
+          "correct_answer": "A",
+          "explanation": "F2 / F1 = A2 / A1 = (r2 / r1)² = (0.8 / 0.2)² = 16 -> F2 = 500 x 16 = 8 000 N. (Note: Book key prints 21C by using r instead of r²)."
+        },
+        {
+          "question_number": 22,
+          "exam_reference": "1997:Q18",
+          "question": "A liquid of mass 1.0 x 10³ kg fills a rectangular tank of length 2.5 m and width 2.0 m. If the tank is 4 m high, what is the pressure at the middle of the tank? (g = 10ms⁻²)",
+          "has_diagram": false,
+          "options": {
+            "A": "1.0 x 10⁴ Nm⁻²",
+            "B": "2.0 x 10³ Nm⁻²",
+            "C": "1.5 x 10³ Nm⁻²",
+            "D": "1.0 x 10³ Nm⁻²"
+          },
+          "correct_answer": "D",
+          "explanation": "V = 2.5 x 2.0 x 4.0 = 20m³. ρ = 1000 / 20 = 50 kgm⁻³. At middle (h = 2m): P = hρg = 2 x 50 x 10 = 1.0 x 10³ Nm⁻²."
+        },
+        {
+          "question_number": 23,
+          "exam_reference": "1998:Q14",
+          "question": "Which of these statements are correct for the pressures in liquids? I. Pressure in a liquid at a point acts equally in all directions. II. Pressure increases with depth. III. Pressure at a depth depends on the shape of the container. IV. Pressures at the same depth in different liquids are proportional to the densities of the liquids.",
+          "has_diagram": false,
+          "options": {
+            "A": "I, II and III only",
+            "B": "I, II and IV only",
+            "C": "I, III and IV only",
+            "D": "II, III and IV only."
+          },
+          "correct_answer": "B",
+          "explanation": "Statements I, II, and IV are true; pressure is independent of container shape."
+        },
+        {
+          "question_number": 24,
+          "exam_reference": "1998:Q15",
+          "question": "The atmospheric pressure is 1.3 x 10⁶ Nm⁻². What is the total pressure at the bottom of an ocean 10m deep? [Density of water = 1000kgm⁻³, g = 10ms⁻²]",
+          "has_diagram": false,
+          "options": {
+            "A": "1.3 x 10⁷ Nm⁻²",
+            "B": "1.4 x 10⁶ Nm⁻²",
+            "C": "1.4 x 10⁵ Nm⁻²",
+            "D": "1.0 x 10⁵ Nm⁻²"
+          },
+          "correct_answer": "B",
+          "explanation": "Water pressure = 10 x 1000 x 10 = 10⁵ Nm⁻². Total pressure = 1.3 x 10⁶ + 0.1 x 10⁶ = 1.4 x 10⁶ Nm⁻²."
+        },
+        {
+          "question_number": 25,
+          "exam_reference": "1999:Q12",
+          "question": "The diagram above shows a lift pump with valves at P and Q. During a downward stroke of the piston,",
+          "has_diagram": true,
+          "diagram_description": "Lift pump cylinder showing piston valve P and bottom inlet valve Q.",
+          "options": {
+            "A": "Both valves are open",
+            "B": "P is open while Q is closed",
+            "C": "P is closed while Q is open",
+            "D": "Both valves are closed."
+          },
+          "correct_answer": "B",
+          "explanation": "During the downward stroke, water pressure closes the bottom valve Q and forces piston valve P open."
+        },
+        {
+          "question_number": 26,
+          "exam_reference": "2000:Q6",
+          "question": "At a fixed point below a liquid surface, the pressure downward is P1 and the pressure upward is P2. It can be deduced that",
+          "has_diagram": false,
+          "options": {
+            "A": "P1 = P2",
+            "B": "P1 > P2",
+            "C": "P1 < P2",
+            "D": "P1 ≥ P2"
+          },
+          "correct_answer": "A",
+          "explanation": "Pressure at a point in a fluid at rest is equal in all directions."
+        },
+        {
+          "question_number": 27,
+          "exam_reference": "2001:Q2",
+          "question": "The height at which the atmosphere ceases to exist is about 80km. If the atmospheric pressure on the ground level is 760 mmHg, the pressure at a height of 20km above the ground level is",
+          "has_diagram": false,
+          "options": {
+            "A": "380 mmHg",
+            "B": "570 mmHg",
+            "C": "190 mmHg",
+            "D": "480 mmHg"
+          },
+          "correct_answer": "B",
+          "explanation": "Remaining column height = 80 - 20 = 60km -> P = (60 / 80) x 760 = 570 mmHg. (Note: Book key prints 27C = 190 mmHg using 20/80 x 760; option B in booklet printed 580mmHg)."
+        },
+        {
+          "question_number": 28,
+          "exam_reference": "2002:Q8",
+          "question": "The hydrostatic blood pressure difference between the head and feet of a boy standing straight is 1.65 x 10⁴ Nm⁻². Find the height of the boy. [Density of blood = 1.1 x 10³ kgm⁻³, g = 10ms⁻²]",
+          "has_diagram": false,
+          "options": {
+            "A": "0.6m",
+            "B": "0.5m",
+            "C": "2.0m",
+            "D": "1.5m"
+          },
+          "correct_answer": "D",
+          "explanation": "h = P / ρg = (1.65 x 10⁴) / (1.1 x 10³ x 10) = 1.5m."
+        },
+        {
+          "question_number": 29,
+          "exam_reference": "2003:Q9",
+          "question": "The stylus of a phonograph record exerts a force of 7.7 x 10⁻² N on a groove of radius 10⁻⁵ m. Compute the pressure exerted by the stylus on the groove.",
+          "has_diagram": false,
+          "options": {
+            "A": "2.45 x 10⁸ Nm⁻²",
+            "B": "3.45 x 10⁸ Nm⁻²",
+            "C": "4.90 x 10⁸ Nm⁻²",
+            "D": "2.42 x 10⁹ Nm⁻²"
+          },
+          "correct_answer": "A",
+          "explanation": "P = F / πr² = (7.7 x 10⁻² x 7) / (22 x 10⁻¹⁰) = 2.45 x 10⁸ Nm⁻²."
+        },
+        {
+          "question_number": 30,
+          "exam_reference": "2004:Q15",
+          "question": "In a hydraulic press, a force of 40N is applied on the effort piston of area 0.4m². If the force exerted on the load piston is 400N, the area of the large piston is",
+          "has_diagram": false,
+          "options": {
+            "A": "8m²",
+            "B": "4m²",
+            "C": "2m²",
+            "D": "1m²"
+          },
+          "correct_answer": "B",
+          "explanation": "400 / A2 = 40 / 0.4 -> A2 = 4m²."
+        },
+        {
+          "question_number": 31,
+          "exam_reference": "2005:Q40",
+          "question": "Two liquids L1 and L2 are contained in a U-tube. The height and the density of L1 are 8cm and 10³ kgm⁻³ respectively. If the density of L2 is 800kgm⁻³, its height measured from the same level is",
+          "has_diagram": false,
+          "options": {
+            "A": "8cm",
+            "B": "16cm",
+            "C": "12cm",
+            "D": "10cm"
+          },
+          "correct_answer": "D",
+          "explanation": "h1 ρ1 = h2 ρ2 -> 8 x 1000 = h2 x 800 -> h2 = 10cm."
+        },
+        {
+          "question_number": 32,
+          "exam_reference": "2006:Q50",
+          "question": "In the diagram above, the pressure of the gas is",
+          "has_diagram": true,
+          "diagram_description": "Mercury manometer connected to gas supply with open arm 10cm higher than gas arm (atmospheric pressure = 76cmHg).",
+          "options": {
+            "A": "96cm of mercury",
+            "B": "86cm of mercury",
+            "C": "66cm of mercury",
+            "D": "76cm of mercury"
+          },
+          "correct_answer": "B",
+          "explanation": "P_G = H + h = 76 + 10 = 86cmHg."
+        },
+        {
+          "question_number": 33,
+          "exam_reference": "2007:Q38",
+          "question": "A reservoir 500 m deep is filled with a fluid of density 850 kgm⁻³. If the atmospheric pressure is 1.05 x 10⁵ Nm⁻², the pressure at the bottom of the reservoir is [g = 10ms⁻²]",
+          "has_diagram": false,
+          "options": {
+            "A": "4.36 x 10⁶ Nm⁻²",
+            "B": "4.25 x 10⁶ Nm⁻²",
+            "C": "4.72 x 10⁶ Nm⁻²",
+            "D": "4.28 x 10⁶ Nm⁻²"
+          },
+          "correct_answer": "A",
+          "explanation": "Fluid pressure = 500 x 850 x 10 = 4.25 x 10⁶ Nm⁻². Total pressure = 4.25 x 10⁶ + 1.05 x 10⁵ = 4.355 x 10⁶ Nm⁻² (~4.36 x 10⁶ Nm⁻²)."
+        },
+        {
+          "question_number": 34,
+          "exam_reference": "2008:Q16",
+          "question": "In the Hare's apparatus, water rises to a height of 26.5cm in one limb. If a liquid rises to a height of 20.4cm in the other limb, what is the relative density of the liquid?",
+          "has_diagram": false,
+          "options": {
+            "A": "0.8",
+            "B": "1.1",
+            "C": "1.2",
+            "D": "1.3"
+          },
+          "correct_answer": "D",
+          "explanation": "r.d. = h_water / h_liquid = 26.5 / 20.4 = 1.30."
+        },
+        {
+          "question_number": 35,
+          "exam_reference": "2008:Q17",
+          "question": "When cold water is poured on a can containing hot water, the can collapses because the",
+          "has_diagram": false,
+          "options": {
+            "A": "steam condenses and occupies the partial vacuum in the can",
+            "B": "external air pressure counterbalances the pressure within the can",
+            "C": "steam expands to occupy the vacuum remaining in the can",
+            "D": "external pressure becomes greater than the pressure within the can."
+          },
+          "correct_answer": "D",
+          "explanation": "Condensing steam reduces internal vapour pressure below external atmospheric pressure, crushing the can."
+        },
+        {
+          "question_number": 36,
+          "exam_reference": "2009:Q14",
+          "question": "I. Density of the liquid II. Acceleration due to gravity III. Type of container of the liquid IV. The constituents of the liquid. Which of the above conditions will NOT affect the pressure of fluids?",
+          "has_diagram": false,
+          "options": {
+            "A": "I and III only",
+            "B": "II and III only",
+            "C": "III and IV only",
+            "D": "I and II only"
+          },
+          "correct_answer": "C",
+          "explanation": "Fluid pressure P = hρg depends on depth, density, and gravity, not container type or constituents (beyond density). (Note: Book key prints 36D)."
+        },
+        {
+          "question_number": 37,
+          "exam_reference": "2010:Q12",
+          "question": "In a hydraulic press, the pump piston exerts a pressure of 100 Pa on the liquid. What force is exerted on the second piston of cross-sectional area 3m²?",
+          "has_diagram": false,
+          "options": {
+            "A": "200N",
+            "B": "100N",
+            "C": "150N",
+            "D": "300N"
+          },
+          "correct_answer": "D",
+          "explanation": "F = PA = 100 x 3 = 300N."
+        },
+        {
+          "question_number": 38,
+          "exam_reference": "2011:Q10",
+          "question": "I. Density of the liquid II. Depth below the surface of the liquid III. Surface area of the liquid. In which of the statements above will pressure be dependent?",
+          "has_diagram": false,
+          "options": {
+            "A": "I, II and III",
+            "B": "I and III only",
+            "C": "I and II only",
+            "D": "II and III only"
+          },
+          "correct_answer": "C",
+          "explanation": "Liquid pressure depends on density and depth (I and II only)."
+        },
+        {
+          "question_number": 39,
+          "exam_reference": "2012:Q17",
+          "question": "The pressure at any point in a liquid at rest depends only on the",
+          "has_diagram": false,
+          "options": {
+            "A": "depth and the density",
+            "B": "mass and the volume",
+            "C": "quantity and the surface area",
+            "D": "surface area and the viscosity."
+          },
+          "correct_answer": "A",
+          "explanation": "P = hρg -> depends on depth and density (for constant g)."
+        },
+        {
+          "question_number": 40,
+          "exam_reference": "2013:Q14",
+          "question": "At what depth below the sea-level would one experience a change of pressure equal to one atmosphere? [density of sea water = 1013 kgm⁻³, one atmosphere = 1.01 x 10⁵ Nm⁻², g = 10ms⁻²]",
+          "has_diagram": false,
+          "options": {
+            "A": "0.1m",
+            "B": "1.0m",
+            "C": "10.0m",
+            "D": "100.0m"
+          },
+          "correct_answer": "C",
+          "explanation": "h = P / ρg = (1.01 x 10⁵) / (1013 x 10) = 9.97m (~10.0m)."
+        },
+        {
+          "question_number": 41,
+          "exam_reference": "1986:Q22",
+          "question": "Mercury is suitable as a barometer fluid because it",
+          "has_diagram": false,
+          "options": {
+            "A": "expands uniformly",
+            "B": "is opaque",
+            "C": "is several times denser than water",
+            "D": "is a good conductor of heat."
+          },
+          "correct_answer": "C",
+          "explanation": "Because mercury is 13.6 times denser than water, atmospheric pressure supports a manageable 0.76m column instead of 10.3m for water."
+        },
+        {
+          "question_number": 42,
+          "exam_reference": "2004:Q32",
+          "question": "A man exerts a pressure of 2.8 x 10³ Nm⁻² on the ground and has 4 x 10⁻² m² of his feet in contact with the ground. The weight of the man is",
+          "has_diagram": false,
+          "options": {
+            "A": "112N",
+            "B": "140N",
+            "C": "102N",
+            "D": "70N"
+          },
+          "correct_answer": "A",
+          "explanation": "W = P x A = (2.8 x 10³) x (4 x 10⁻²) = 112N."
+        },
+        {
+          "question_number": 43,
+          "exam_reference": "1978:Q8",
+          "question": "Mercury is a better barometric fluid than water because: I. It needs no colouring II. Its density is many times greater than that of water III. It does not wet glass IV. It has a high vapour pressure V. It has a high boiling point. Which of the above statements are true?",
+          "has_diagram": false,
+          "options": {
+            "A": "I and II only",
+            "B": "I, II and III only",
+            "C": "III and IV only",
+            "D": "IV and V only",
+            "E": "III, IV and V only"
+          },
+          "correct_answer": "B",
+          "explanation": "Mercury is opaque (needs no colouring), very dense, and does not wet glass (I, II, and III). Note: it has a very low vapour pressure, not high. (Book key lists 43A)."
+        },
+        {
+          "question_number": 44,
+          "exam_reference": "2017:Q36",
+          "question": "Which of the following statements is correct?",
+          "has_diagram": false,
+          "options": {
+            "A": "pressure exerted is higher with a narrow heel shoe than a flat heel shoe",
+            "B": "no pressure is exerted in both narrow and flat heel shoes",
+            "C": "pressure exerted is lower with narrow heel shoes than a flat heel shoe",
+            "D": "pressure exerted is the same in both narrow and flat heel shoes"
+          },
+          "correct_answer": "A",
+          "explanation": "Pressure = Force / Area; a smaller contact area (narrow heel) produces higher pressure."
+        }
+      ]
+    }
+  ]
+}
