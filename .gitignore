@@ -32,6 +32,7 @@ out/
 *.code-workspace
 
 ## Local secrets & config
+appsettings.json
 appsettings.Development.json
 appsettings.*.local.json
 usersecrets/

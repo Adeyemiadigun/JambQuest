@@ -30,7 +30,7 @@ JamQuest/
 │       ├── DTOs/            # request/response contracts
 │       ├── Migrations/
 │       ├── Program.cs
-│       ├── appsettings.json
+│       ├── appsettings.Development.json.example
 │       └── JamQuest.Api.csproj
 ├── frontend/                # React 19 + Vite + Tailwind v4 + Framer Motion
 │   ├── src/

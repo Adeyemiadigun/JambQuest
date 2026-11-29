@@ -30,7 +30,7 @@ Repositories stage EF Core changes only; command handlers call `IUnitOfWork.Comm
 Production: **Supabase Postgres**  
 Local development: Docker Postgres (`docker-compose.yml`)
 
-Set the connection string in `src/JamQuest.API/appsettings.Development.json` or via environment variables. Never commit real secrets.
+Set the connection string via environment variables or a local ignored config file. Never commit real secrets.
 
 ## Getting Started
 
@@ -42,10 +42,10 @@ Set the connection string in `src/JamQuest.API/appsettings.Development.json` or 
 ### 1. Configure the API
 
 ```bash
-cp src/JamQuest.API/appsettings.Development.json.example src/JamQuest.API/appsettings.Development.json
+cp src/JamQuest.API/appsettings.Development.json.example src/JamQuest.API/appsettings.json
 ```
 
-Edit the connection string and `Jwt:Key`. The JWT key must be at least 32 bytes.
+Edit the connection string and `Jwt:Key`. The JWT key must be at least 32 bytes. Only the `.example` file is committed; `appsettings.json` and `appsettings.Development.json` are ignored. For environment-specific overrides, copy the same example to `appsettings.Development.json`.
 
 ### 2. Start local Postgres
 
