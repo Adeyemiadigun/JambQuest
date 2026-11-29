@@ -59,11 +59,11 @@
 | Application layer + CQRS | Complete | Handlers, validators, pipeline behaviors, and mocked handler tests in place |
 | Infrastructure + Postgres migrations | Complete (code) | Initial and index-correction migrations generated; fresh-DB apply not yet verified |
 | API controllers + auth | Complete | JWT bearer, Admin policy, Swagger bearer support, CORS, ProblemDetails |
-| Question bank JSON importer | Complete (payload path) | Physics parts 1 and 2 seeds validated: 292 + 266 questions; DB import not yet executed locally |
+| Question bank JSON importer | Complete (payload path) | Physics parts 1–3 seeds validated: 292 + 266 + 276 questions; DB import not yet executed locally |
 | Unit of Work + repository refactor | Complete | Repositories stage changes; one commit per use case; internal generic base only in Infrastructure |
 | SQL analytics | Complete | Trend compute, hot topics, and overdue topics implemented |
 | Semantic repetition models | Complete (code) | Server-side NVIDIA batch embeddings + clustering + precomputed read endpoint; live NVIDIA call unverified without key |
-| Full test suite green | Partial | 41 tests pass and 1 Docker-gated integration test skips locally |
+| Full test suite green | Partial | 42 tests pass and 1 Docker-gated integration test skips locally |
 | Docker deployable | Code Complete | Dockerfile + Compose API service added; clean build unverified because Docker daemon unavailable |
 
 > Track only milestones above — not every task or file change.

@@ -1,0 +1,3998 @@
+{
+  "book": "Jamb Series Remix - Past Questions and Answers on Physics",
+  "author": "Sam O. Adedara",
+  "part": 3,
+  "part_title": "Thermal Physics & Gas Laws",
+  "chapters_included": [
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
+  "total_chapters": 5,
+  "total_questions": 276,
+  "chapters": [
+    {
+      "chapter": 13,
+      "title": "TEMPERATURE AND HEAT, THERMAL EXPANSION",
+      "total_questions": 71,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "1978:Q17",
+          "question": "A temperature of 20°C is the same as",
+          "has_diagram": false,
+          "options": {
+            "A": "36°F",
+            "B": "68°F",
+            "C": "11.1°F",
+            "D": "43.1°F",
+            "E": "25°F"
+          },
+          "correct_answer": "B",
+          "explanation": "F = (9/5)C + 32 = (9/5)(20) + 32 = 36 + 32 = 68°F."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "1978:Q22",
+          "question": "A steel plug has a diameter of 5cm at 30°C. At what temperature will it fit exactly into a hole of constant diameter 4.997cm? (coefficient of linear expansion of steel is 11 x 10⁻⁶ °C⁻¹)",
+          "has_diagram": false,
+          "options": {
+            "A": "27.3°C",
+            "B": "-27.3°C",
+            "C": "-2.7°C",
+            "D": "7.32°C",
+            "E": "2.7°C"
+          },
+          "correct_answer": "B",
+          "explanation": "ΔL = L1 α Δθ -> 4.997 - 5 = 5(11 x 10⁻⁶)Δθ -> Δθ = -0.003 / (5.5 x 10⁻⁵) = -54.55°C -> θ2 = 30 - 54.55 = -24.55°C. (Book notes no option is exact; -27.3°C is closest)."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "1979:Q9",
+          "question": "In what range of temperature is the expansion of water anomalous?",
+          "has_diagram": false,
+          "options": {
+            "A": "+208°C to +212°C",
+            "B": "-80°C to -76°C",
+            "C": "-4°C to 0°C",
+            "D": "+96°C to +100°C",
+            "E": "0°C to +4°C"
+          },
+          "correct_answer": "E",
+          "explanation": "Water contracts as it is heated from 0°C to 4°C, reaching its maximum density at 4°C, before expanding normally above 4°C."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "1979:Q14",
+          "question": "The heights of the mercury thread in a mercury-in-glass thermometer when in melting ice and then in steam are 3cm and 18cm respectively. At a temperature of 60°C the height would be",
+          "has_diagram": false,
+          "options": {
+            "A": "7.5cm",
+            "B": "9cm",
+            "C": "10.8cm",
+            "D": "12cm",
+            "E": "12.6cm"
+          },
+          "correct_answer": "D",
+          "explanation": "(x - 3) / (18 - 3) = 60 / 100 -> x - 3 = 9 -> x = 12cm."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "1979:Q34",
+          "question": "Consider a thick glass tumbler and a thin glass tumbler which are made of the same kind of glass. Some hot liquid is poured into them. Which of the following statements is correct?",
+          "has_diagram": false,
+          "options": {
+            "A": "The thick tumbler is less likely to crack because it is stronger",
+            "B": "The thick tumbler is less likely to crack because it insulates the heat better, glass being a poor conductor of heat.",
+            "C": "Both tumblers are equally likely to crack because they are made of the same kind of glass.",
+            "D": "The thick tumbler is more likely to crack because uneven expansion persists for a longer time within the thicker glass",
+            "E": "The thick tumbler is more likely to crack because it is heavier"
+          },
+          "correct_answer": "D",
+          "explanation": "Glass is a poor conductor of heat, so uneven expansion persists longer across a thick glass wall, creating stress that cracks it."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "1980:Q7",
+          "question": "In the study of Physics, temperature and heat are often confused with each other. Which of the following statements correctly defines these two elements?",
+          "has_diagram": false,
+          "options": {
+            "A": "Temperature is a measure of the average kinetic energy of the molecules of a substance",
+            "B": "Heat is a measure of the total kinetic energy of the molecules in a system",
+            "C": "Different materials require different amounts of heat to cause a given change in temperature",
+            "D": "all of the above",
+            "E": "A and B only"
+          },
+          "correct_answer": "D",
+          "explanation": "Temperature measures average molecular kinetic energy, heat relates to total internal/kinetic energy, and different materials have different heat capacities. (Book key lists 6D; notes C is a statement of fact)."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "1980:Q44",
+          "question": "The ratio of the linear expansivity of copper to that of iron is approximately 1.5. A specimen of iron and a specimen of copper expand by the same amount per unit rise in temperature. The ratio of their lengths is",
+          "has_diagram": false,
+          "options": {
+            "A": "3",
+            "B": "1.5",
+            "C": "1.32",
+            "D": "1",
+            "E": "0.67"
+          },
+          "correct_answer": "B",
+          "explanation": "L_i α_i = L_c α_c -> L_i / L_c = α_c / α_i = 1.5 (and L_c / L_i = 0.67; book key lists 7E = 0.67)."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "1981:Q1",
+          "question": "The ice and steam points of a mercury-in-glass thermometer of centigrade scale and of uniform bore correspond respectively to 3cm and 19cm lengths of the mercury thread. When the length is 12cm, the temperature is",
+          "has_diagram": false,
+          "options": {
+            "A": "32°C",
+            "B": "48°C",
+            "C": "56°C",
+            "D": "65°C",
+            "E": "75°C"
+          },
+          "correct_answer": "C",
+          "explanation": "θ / 100 = (12 - 3) / (19 - 3) = 9 / 16 -> θ = 56.25°C (~56°C)."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "1981:Q42",
+          "question": "A liquid-in-glass thermometer should quickly register temperature changes. This is achieved by choosing a liquid that",
+          "has_diagram": false,
+          "options": {
+            "A": "is opaque",
+            "B": "has high density",
+            "C": "has regular expansion",
+            "D": "has a high thermal conductivity",
+            "E": "can wet glass"
+          },
+          "correct_answer": "D",
+          "explanation": "High thermal conductivity allows heat to pass through the liquid quickly, giving a short response time."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "1982:Q16",
+          "question": "Which of the following statements is NOT true? Thermostats are used to control the temperature of",
+          "has_diagram": false,
+          "options": {
+            "A": "pressure cookers",
+            "B": "laundry irons",
+            "C": "hot water storage tanks",
+            "D": "aquaria for tropical fish",
+            "E": "heated apartments."
+          },
+          "correct_answer": "A",
+          "explanation": "Pressure cookers work by increasing pressure to raise the boiling point of water, not via a thermostat."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "1982:Q22",
+          "question": "A rod of length 10cm is heated through 100°C and its final length is 10.26cm. What is the co-efficient of linear expansion of the rod?",
+          "has_diagram": false,
+          "options": {
+            "A": "0.026 per degree centigrade",
+            "B": "0.00026 per degree centigrade",
+            "C": "0.26 per degree centigrade",
+            "D": "1.0026 per degree centigrade",
+            "E": "0.0026 per degree centigrade"
+          },
+          "correct_answer": "B",
+          "explanation": "α = ΔL / (L1 Δθ) = (10.26 - 10.00) / (10 x 100) = 0.00026 °C⁻¹."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "1983:Q22",
+          "question": "The linear expansivity of brass is 2 x 10⁻⁵ °C⁻¹. If the volume of a piece of brass is 10cm³ at 0°C, what will be its volume at 100°C?",
+          "has_diagram": false,
+          "options": {
+            "A": "10.02cm³",
+            "B": "10.04cm³",
+            "C": "10.06cm³",
+            "D": "10.20cm³",
+            "E": "102.00cm³"
+          },
+          "correct_answer": "C",
+          "explanation": "γ = 3α = 6 x 10⁻⁵ °C⁻¹. V2 = V1(1 + γΔθ) = 10(1 + 6 x 10⁻⁵ x 100) = 10.06cm³."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "1983:Q35",
+          "question": "A short response time is obtained in a liquid-in-glass thermometer when the",
+          "has_diagram": false,
+          "options": {
+            "A": "bulb is large and thick-walled.",
+            "B": "stem is long and thin.",
+            "C": "bulb is small and thick-walled.",
+            "D": "bulb is of high density and the bore is large.",
+            "E": "bulb is thin-walled and the liquid is a good conductor of heat."
+          },
+          "correct_answer": "E",
+          "explanation": "Heat passes quickly through a thin-walled bulb into a liquid with high thermal conductivity."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "1983:Q42",
+          "question": "Which of the following statements clearly describes the behaviour of the fire alarm shown in the figure below given that the linear expansivities of copper and steel are 2.0 x 10⁻⁵/°C and 1.2 x 10⁻⁵/°C respectively? I. The bimetallic strip will not be able to close the circuit when there is fire II. The bimetallic strip will close the circuit when there is fire III. If the copper and steel are interchanged, the circuit will close when there is fire.",
+          "has_diagram": true,
+          "diagram_description": "Fire alarm circuit with bimetallic strip (copper on bottom facing contact, steel on top) connected to an electric bell.",
+          "options": {
+            "A": "I only",
+            "B": "II only",
+            "C": "III only",
+            "D": "I and III",
+            "E": "II and III"
+          },
+          "correct_answer": "D",
+          "explanation": "Copper expands more than steel, so the strip bends away from the contact; interchanging copper and steel makes it bend toward and close the circuit."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "1984:Q18",
+          "question": "The lower and upper fixed points marked on a mercury-in-glass thermometer are 210mm apart. The end of the mercury column in the tube is 49mm above the lower fixed point in a room. What is the temperature of the room in degrees Celsius?",
+          "has_diagram": false,
+          "options": {
+            "A": "55.3°C",
+            "B": "23.3°C",
+            "C": "49.0°C",
+            "D": "16.1°C",
+            "E": "76.7°C"
+          },
+          "correct_answer": "B",
+          "explanation": "θ = (49 / 210) x 100 = 23.3°C."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "1984:Q29",
+          "question": "Which of the following properties of matter CANNOT be utilized for temperature measurement? The",
+          "has_diagram": false,
+          "options": {
+            "A": "Length of a liquid column",
+            "B": "Volume of a gas at constant pressure",
+            "C": "Pressure of a gas at constant volume",
+            "D": "Resistance of a metallic wire",
+            "E": "Current produced in a photoelectric effect."
+          },
+          "correct_answer": "E",
+          "explanation": "Photoelectric current depends on light intensity, not temperature."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "1985:Q18",
+          "question": "A thin aluminium plate has a surface area of 1.500m² at 20°C. What will be its surface area when it is cooled to -20°C? (Take the linear expansivity of aluminium to be 2.5 x 10⁻⁵ K⁻¹)",
+          "has_diagram": false,
+          "options": {
+            "A": "1.503m²",
+            "B": "1.500m²",
+            "C": "1.498m²",
+            "D": "1.497m²",
+            "E": "1.490m²"
+          },
+          "correct_answer": "D",
+          "explanation": "β = 2α = 5.0 x 10⁻⁵ K⁻¹. Δθ = -20 - 20 = -40K. A2 = 1.5 + 1.5(5.0 x 10⁻⁵)(-40) = 1.5 - 0.003 = 1.497m². (Note: Book key prints 17A = 1.503m² by using +40K)."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "1985:Q22",
+          "question": "Water shows anomalous behaviour",
+          "has_diagram": false,
+          "options": {
+            "A": "Below 0°C",
+            "B": "Between 0°C and 4°C",
+            "C": "At exactly 4°C",
+            "D": "Between 4°C and 100°C",
+            "E": "Above 100°C"
+          },
+          "correct_answer": "B",
+          "explanation": "See Q3. Water contracts on heating between 0°C and 4°C."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "1986:Q18",
+          "question": "The expansion of solids can be considered a disadvantage in the",
+          "has_diagram": false,
+          "options": {
+            "A": "Balance wheel of a watch",
+            "B": "Fitting of wheels on rims",
+            "C": "Fire alarm",
+            "D": "Thermostat."
+          },
+          "correct_answer": "A",
+          "explanation": "In hot weather, expansion of the balance wheel increases its diameter and causes the watch to lose time."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "1987:Q16",
+          "question": "The distance between the fixed points of a centigrade thermometer is 20cm. What is the temperature when the mercury level is 4.5cm above the lower mark?",
+          "has_diagram": false,
+          "options": {
+            "A": "22.5°C",
+            "B": "29.0°C",
+            "C": "90.0°C",
+            "D": "100.0°C"
+          },
+          "correct_answer": "A",
+          "explanation": "θ = (4.5 / 20) x 100 = 22.5°C."
+        },
+        {
+          "question_number": 21,
+          "exam_reference": "1987:Q17",
+          "question": "A metallic strip of iron and brass was heated. Which of the following diagrams accurately illustrates the shape of the strip after heating?",
+          "has_diagram": true,
+          "diagram_description": "Four curved bimetallic strips of brass and iron; B shows brass on the outer (convex) side and iron on the inner (concave) side.",
+          "options": {
+            "A": "Diagram A",
+            "B": "Diagram B (Brass on outer convex side)",
+            "C": "Diagram C",
+            "D": "Diagram D"
+          },
+          "correct_answer": "B",
+          "explanation": "Brass has a higher linear expansivity than iron, so upon heating it expands more and forms the outer convex side."
+        },
+        {
+          "question_number": 22,
+          "exam_reference": "1987:Q18",
+          "question": "The length of a side of a metallic cube at 20°C is 5.0cm. Given that the linear expansivity of the metal is 4.0 x 10⁻⁵ K⁻¹, find the volume of the cube at 120°C.",
+          "has_diagram": false,
+          "options": {
+            "A": "126.50cm³",
+            "B": "126.25cm³",
+            "C": "126.00cm³",
+            "D": "125.00cm³"
+          },
+          "correct_answer": "A",
+          "explanation": "V1 = 5³ = 125cm³. γ = 3α = 1.2 x 10⁻⁴ K⁻¹. V2 = 125 + 125(1.2 x 10⁻⁴)(100) = 126.50cm³."
+        },
+        {
+          "question_number": 23,
+          "exam_reference": "1989:Q13",
+          "question": "The pressure on the gas of a constant volume gas thermometer at the ice point is 325mm of mercury and at the steam point 875mm of mercury. Find the temperature when the pressure of the gas is 190mm of mercury.",
+          "has_diagram": false,
+          "options": {
+            "A": "30K",
+            "B": "243K",
+            "C": "300K",
+            "D": "303K"
+          },
+          "correct_answer": "B",
+          "explanation": "θ = [(190 - 325) / (875 - 325)] x 100 = (-135 / 550) x 100 = -24.5°C -> T = -24.5 + 273 = 248.5K. (Book notes 243K is the closest option)."
+        },
+        {
+          "question_number": 24,
+          "exam_reference": "1990:Q15",
+          "question": "The resistance of a platinum wire at the ice and steam points are 0.75 ohm and 1.05 ohm respectively. Determine the temperature at which the resistance of the wire is 0.90 ohm.",
+          "has_diagram": false,
+          "options": {
+            "A": "43.0°C",
+            "B": "50.0°C",
+            "C": "69.9°C",
+            "D": "87.0°C"
+          },
+          "correct_answer": "B",
+          "explanation": "θ = [(0.90 - 0.75) / (1.05 - 0.75)] x 100 = (0.15 / 0.30) x 100 = 50.0°C."
+        },
+        {
+          "question_number": 25,
+          "exam_reference": "1990:Q16",
+          "question": "A bar of initial length L0 is heated through a temperature change Δt to a new length L. The linear expansivity, α, of the bar is",
+          "has_diagram": false,
+          "options": {
+            "A": "(L - L0) / (L Δt)",
+            "B": "(L - L0) / (L0 Δt)",
+            "C": "L0(1 + Δt)",
+            "D": "(L - L0) / [L0(1 + Δt)]"
+          },
+          "correct_answer": "B",
+          "explanation": "Linear expansivity = change in length / (original length x temperature change) = (L - L0) / (L0 Δt)."
+        },
+        {
+          "question_number": 26,
+          "exam_reference": "1991:Q15",
+          "question": "A thermometer with an arbitrary scale, S, of equal divisions registers -30°S at the ice point and +90°S at the steam point. Calculate the Celsius temperature corresponding to 60°S.",
+          "has_diagram": false,
+          "options": {
+            "A": "25.0°C",
+            "B": "50.0°C",
+            "C": "66.7°C",
+            "D": "75.0°C"
+          },
+          "correct_answer": "D",
+          "explanation": "θ / 100 = [60 - (-30)] / [90 - (-30)] = 90 / 120 -> θ = 75.0°C."
+        },
+        {
+          "question_number": 27,
+          "exam_reference": "1991:Q16",
+          "question": "A brass rod is 2m long at a certain temperature. What is the length for a temperature rise of 100K, if the expansivity of brass is 18 x 10⁻⁶ K⁻¹?",
+          "has_diagram": false,
+          "options": {
+            "A": "2.0036m",
+            "B": "2.0018m",
+            "C": "2.1800m",
+            "D": "2.0360m"
+          },
+          "correct_answer": "A",
+          "explanation": "L2 = 2 + 2(18 x 10⁻⁶)(100) = 2.0036m."
+        },
+        {
+          "question_number": 28,
+          "exam_reference": "1992:Q13",
+          "question": "A platinum resistance thermometer wire has a resistance of 5 ohms at 0°C and 5.5 ohms at 100°C. Calculate the temperature of the wire when the resistance is 5.2 ohms.",
+          "has_diagram": false,
+          "options": {
+            "A": "80°C",
+            "B": "60°C",
+            "C": "40°C",
+            "D": "100°C"
+          },
+          "correct_answer": "C",
+          "explanation": "θ = [(5.2 - 5) / (5.5 - 5)] x 100 = (0.2 / 0.5) x 100 = 40°C."
+        },
+        {
+          "question_number": 29,
+          "exam_reference": "1992:Q14",
+          "question": "A bridge made of steel is 600m long. What is the daily variation in its length if the night-time and day-time temperatures are 10°C and 35°C respectively? The linear expansivity of steel is 0.000012 °C⁻¹.",
+          "has_diagram": false,
+          "options": {
+            "A": "0.18cm",
+            "B": "1.80cm",
+            "C": "18.00cm",
+            "D": "1800cm"
+          },
+          "correct_answer": "C",
+          "explanation": "ΔL = 600 x 0.000012 x (35 - 10) = 0.18m = 18.00cm."
+        },
+        {
+          "question_number": 30,
+          "exam_reference": "1992:Q15",
+          "question": "One of the most important applications of a bimetallic strip is found in the construction of",
+          "has_diagram": false,
+          "options": {
+            "A": "A thermostat",
+            "B": "An altimeter",
+            "C": "A thermocouple",
+            "D": "A hygrometer"
+          },
+          "correct_answer": "A",
+          "explanation": "Bimetallic strips are used in thermostats (e.g., in electric laundry irons)."
+        },
+        {
+          "question_number": 31,
+          "exam_reference": "1993:Q14",
+          "question": "The thermometric property of the thermocouple is that its",
+          "has_diagram": false,
+          "options": {
+            "A": "e.m.f. changes with temperature",
+            "B": "Resistance changes with temperature",
+            "C": "Volume changes with temperature",
+            "D": "Pressure changes with resistance."
+          },
+          "correct_answer": "A",
+          "explanation": "A thermocouple measures temperature via the change in e.m.f. (p.d.) between two metallic junctions."
+        },
+        {
+          "question_number": 32,
+          "exam_reference": "1993:Q15",
+          "question": "A metal rod 800mm long is heated from 10°C to 95°C. If it expands by 1.36mm, the linear expansivity of the metal is",
+          "has_diagram": false,
+          "options": {
+            "A": "2.0 x 10⁻² K⁻¹",
+            "B": "2.0 x 10⁻³ K⁻¹",
+            "C": "5.0 x 10⁻³ K⁻¹",
+            "D": "2.0 x 10⁻⁵ K⁻¹"
+          },
+          "correct_answer": "D",
+          "explanation": "α = 1.36 / (800 x 85) = 2.0 x 10⁻⁵ K⁻¹."
+        },
+        {
+          "question_number": 33,
+          "exam_reference": "1994:Q20",
+          "question": "The melting point of naphthalene is 78°C. What is this temperature in Kelvin?",
+          "has_diagram": false,
+          "options": {
+            "A": "100 K",
+            "B": "351 K",
+            "C": "378 K",
+            "D": "444 K"
+          },
+          "correct_answer": "B",
+          "explanation": "T = 78 + 273 = 351 K."
+        },
+        {
+          "question_number": 34,
+          "exam_reference": "1995:Q18",
+          "question": "Temperature is a measure of the",
+          "has_diagram": false,
+          "options": {
+            "A": "Quantity of heat transferred into the molecules of an object",
+            "B": "Mean kinetic energy of the molecules of the object",
+            "C": "Kinetic energy of any individual molecule of the substance",
+            "D": "Amount of work done by the molecules of the object."
+          },
+          "correct_answer": "B",
+          "explanation": "See Q6. Temperature is proportional to the mean (average) kinetic energy of the molecules."
+        },
+        {
+          "question_number": 35,
+          "exam_reference": "1995:Q19",
+          "question": "A rectangular metal block of volume 10⁻⁶ m³ at 273K is heated to 573K. If its coefficient of linear expansion is 1.2 x 10⁻⁵ K⁻¹, the percentage change of its volume is",
+          "has_diagram": false,
+          "options": {
+            "A": "1.5%",
+            "B": "1.1%",
+            "C": "0.4%",
+            "D": "0.1%"
+          },
+          "correct_answer": "B",
+          "explanation": "%ΔV = 3α Δθ x 100% = 3(1.2 x 10⁻⁵)(300) x 100% = 1.08% (~1.1%)."
+        },
+        {
+          "question_number": 36,
+          "exam_reference": "1995:Q23",
+          "question": "A temperature scale has a lower fixed point of 40mm and an upper fixed point of 200mm. What is the reading on this scale when a thermometer reads 60°C?",
+          "has_diagram": false,
+          "options": {
+            "A": "33.3mm",
+            "B": "36.0mm",
+            "C": "96.0mm",
+            "D": "136.0mm"
+          },
+          "correct_answer": "D",
+          "explanation": "(x - 40) / (200 - 40) = 60 / 100 -> x = 96 + 40 = 136.0mm."
+        },
+        {
+          "question_number": 37,
+          "exam_reference": "1997:Q20",
+          "question": "The length of mercury thread when it is at 0°C, 100°C and at an unknown temperature θ is 25mm, 225mm and 175mm respectively. The value of θ is",
+          "has_diagram": false,
+          "options": {
+            "A": "85.0°C",
+            "B": "80.0°C",
+            "C": "75.0°C",
+            "D": "70.0°C"
+          },
+          "correct_answer": "C",
+          "explanation": "θ = [(175 - 25) / (225 - 25)] x 100 = (150 / 200) x 100 = 75.0°C."
+        },
+        {
+          "question_number": 38,
+          "exam_reference": "1998:Q17",
+          "question": "A platinum resistance thermometer records 3.0Ω at 0°C and 8.0Ω at 100°C. If it records 6.0Ω in a certain environment, the temperature of the medium is",
+          "has_diagram": false,
+          "options": {
+            "A": "80°C",
+            "B": "60°C",
+            "C": "50°C",
+            "D": "30°C"
+          },
+          "correct_answer": "B",
+          "explanation": "θ = [(6.0 - 3.0) / (8.0 - 3.0)] x 100 = (3 / 5) x 100 = 60°C."
+        },
+        {
+          "question_number": 39,
+          "exam_reference": "1998:Q18",
+          "question": "The linear expansivity of brass is 2 x 10⁻⁵ °C⁻¹. If the volume of a piece of brass is 15.00cm³ at 0°C, what is the volume at 100°C?",
+          "has_diagram": false,
+          "options": {
+            "A": "16.03cm³",
+            "B": "16.00cm³",
+            "C": "15.09cm³",
+            "D": "15.03cm³"
+          },
+          "correct_answer": "C",
+          "explanation": "V2 = 15 + 15(3 x 2 x 10⁻⁵)(100) = 15 + 0.09 = 15.09cm³."
+        },
+        {
+          "question_number": 40,
+          "exam_reference": "1999:Q26",
+          "question": "The temperature gradient across a copper rod of thickness 0.02m, maintained at two temperature junctions of 20°C and 80°C respectively is",
+          "has_diagram": false,
+          "options": {
+            "A": "3.0 x 10² Km⁻¹",
+            "B": "3.0 x 10³ Km⁻¹",
+            "C": "5.0 x 10³ Km⁻¹",
+            "D": "3.0 x 10⁴ Km⁻¹"
+          },
+          "correct_answer": "B",
+          "explanation": "Temperature gradient = Δθ / L = (80 - 20) / 0.02 = 3000 Km⁻¹ = 3.0 x 10³ Km⁻¹. (Booklet misprinted B as 3.0 x 10⁴ Km⁻¹)."
+        },
+        {
+          "question_number": 41,
+          "exam_reference": "2000:Q21",
+          "question": "The diagram below shows a maximum and minimum thermometer divided into three portions P, Q and R. Which of the following is true about the respective contents of P, Q and R?",
+          "has_diagram": true,
+          "diagram_description": "Six's maximum and minimum U-tube thermometer labeled P (left bulb/arm), Q (bottom bend), and R (right arm/bulb).",
+          "options": {
+            "A": "Alcohol, mercury and alcohol",
+            "B": "Air, alcohol and mercury",
+            "C": "Mercury, alcohol and mercury",
+            "D": "Air, mercury and alcohol."
+          },
+          "correct_answer": "A",
+          "explanation": "In Six's thermometer, P and R contain alcohol while Q (the U-bend) contains mercury."
+        },
+        {
+          "question_number": 42,
+          "exam_reference": "2000:Q25",
+          "question": "A quantity of water at 0°C is heated to about 30°C. At each degree rise in temperature, its density will",
+          "has_diagram": false,
+          "options": {
+            "A": "rise steadily",
+            "B": "rise then fall",
+            "C": "fall steadily",
+            "D": "fall then rise"
+          },
+          "correct_answer": "B",
+          "explanation": "Water contracts from 0°C to 4°C (density rises to a maximum at 4°C) and then expands from 4°C to 30°C (density falls)."
+        },
+        {
+          "question_number": 43,
+          "exam_reference": "2000:Q26",
+          "question": "A thin wire with heavy weights attached to both ends is hung over a block of ice resting on two supports. If the wire cuts through the ice block while the block remains solid behind the wire, the process is called",
+          "has_diagram": false,
+          "options": {
+            "A": "fusion",
+            "B": "sublimation",
+            "C": "condensation",
+            "D": "regelation"
+          },
+          "correct_answer": "D",
+          "explanation": "Regelation occurs because increased pressure lowers the melting point of ice beneath the wire, and it refreezes once the wire passes."
+        },
+        {
+          "question_number": 44,
+          "exam_reference": "2002:Q21",
+          "question": "Water is a poor thermometric liquid because it",
+          "has_diagram": false,
+          "options": {
+            "A": "has low vapour pressure",
+            "B": "is opaque",
+            "C": "is a poor conductor",
+            "D": "wets glass."
+          },
+          "correct_answer": "D",
+          "explanation": "Water wets glass and is a poor conductor of heat (also expands anomalously). (Book key lists 44C)."
+        },
+        {
+          "question_number": 45,
+          "exam_reference": "2003:Q17",
+          "question": "Thermal equilibrium between two objects exists when",
+          "has_diagram": false,
+          "options": {
+            "A": "the temperatures of both objects are equal",
+            "B": "the quantity of heat in both objects are the same",
+            "C": "the heat capacities of both objects are the same",
+            "D": "one object loses heat continuously to the other."
+          },
+          "correct_answer": "A",
+          "explanation": "Thermal equilibrium occurs when both bodies are at the same temperature and there is no net heat flow."
+        },
+        {
+          "question_number": 46,
+          "exam_reference": "2003:Q20",
+          "question": "On a fairly cool rainy day when the temperature is 20°C, the length of a steel railroad track is 20m. What will be its length on a hot dry day when the temperature is 40°C? [coefficient of linear expansion of steel = 11 x 10⁻⁶ K⁻¹]",
+          "has_diagram": false,
+          "options": {
+            "A": "20.013m",
+            "B": "20.009m",
+            "C": "20.004m",
+            "D": "20.002m"
+          },
+          "correct_answer": "C",
+          "explanation": "L2 = 20 + 20(11 x 10⁻⁶)(40 - 20) = 20.0044m (~20.004m)."
+        },
+        {
+          "question_number": 47,
+          "exam_reference": "2004:Q33",
+          "question": "When left in a freezer, a bottle full of water cracks on freezing into ice because of the",
+          "has_diagram": false,
+          "options": {
+            "A": "decrease in the volume of water",
+            "B": "contraction of the bottle",
+            "C": "expansion of the bottle",
+            "D": "increase in the volume of water"
+          },
+          "correct_answer": "D",
+          "explanation": "Water expands upon freezing into ice (anomalous expansion)."
+        },
+        {
+          "question_number": 48,
+          "exam_reference": "2004:Q38",
+          "question": "Metal rods of length 20m each are laid end to end on a bridge at 25°C. What gap will be provided between consecutive rails for the bridge to withstand 75°C? [α = 2 x 10⁻⁵ K⁻¹]",
+          "has_diagram": false,
+          "options": {
+            "A": "0.22m",
+            "B": "0.25m",
+            "C": "0.02m",
+            "D": "0.20m"
+          },
+          "correct_answer": "C",
+          "explanation": "ΔL = 20 x 2 x 10⁻⁵ x (75 - 25) = 0.02m."
+        },
+        {
+          "question_number": 49,
+          "exam_reference": "2005:Q43",
+          "question": "I. Reproducibility II. Sensitivity III. High thermal capacity IV. High accuracy. The qualities of a good thermometer include",
+          "has_diagram": false,
+          "options": {
+            "A": "I, III and IV only",
+            "B": "I, II and IV only",
+            "C": "II, III and IV only",
+            "D": "I, II and III only."
+          },
+          "correct_answer": "B",
+          "explanation": "A good thermometer should have low thermal capacity, plus reproducibility, sensitivity, and high accuracy (I, II, IV)."
+        },
+        {
+          "question_number": 50,
+          "exam_reference": "2005:Q48",
+          "question": "When very hot water is poured into two identical thin and thick glass tumblers in equal volumes, the thick one cracks because",
+          "has_diagram": false,
+          "options": {
+            "A": "of the even expansion of glass",
+            "B": "glass is a good conductor of heat",
+            "C": "of the uneven expansion of glass",
+            "D": "glass is a crystal."
+          },
+          "correct_answer": "C",
+          "explanation": "See Q5. Uneven thermal expansion across the thick glass causes cracking."
+        },
+        {
+          "question_number": 51,
+          "exam_reference": "2006:Q44",
+          "question": "What is likely to happen if the glass of a thermometer expands more upon heating than the liquid inside?",
+          "has_diagram": false,
+          "options": {
+            "A": "The glass will shrink",
+            "B": "The liquid will go down in the stem",
+            "C": "The liquid will rise up in the stem",
+            "D": "The glass will break"
+          },
+          "correct_answer": "B",
+          "explanation": "If the bulb expands more than the liquid, the liquid level drops down in the stem to fill the extra bulb volume."
+        },
+        {
+          "question_number": 52,
+          "exam_reference": "2006:Q48",
+          "question": "The thermometric property of a constant volume gas thermometer is",
+          "has_diagram": false,
+          "options": {
+            "A": "change in pressure",
+            "B": "change in length",
+            "C": "differential expansion",
+            "D": "change in volume."
+          },
+          "correct_answer": "A",
+          "explanation": "At constant volume, gas pressure varies linearly with temperature."
+        },
+        {
+          "question_number": 53,
+          "exam_reference": "2007:Q28",
+          "question": "The ratio of the coefficient of linear expansion of two metals is 3:4. If, when heated through the same temperature change, the ratio of the increase in lengths of the two metals is 1:2, the ratio of the original lengths is",
+          "has_diagram": false,
+          "options": {
+            "A": "2/3",
+            "B": "8/3",
+            "C": "3/8",
+            "D": "3/2"
+          },
+          "correct_answer": "A",
+          "explanation": "L1 / L2 = (e1 / e2) x (α2 / α1) = (1/2) x (4/3) = 4/6 = 2/3. (Note: Question text in booklet misprinted 3:5 instead of 3:4)."
+        },
+        {
+          "question_number": 54,
+          "exam_reference": "2007:Q31",
+          "question": "I. Use a liquid with a high melting point. II. Use a liquid of high volume expansivity. III. Use a capillary tube of large diameter. Which of the above best describes how the sensitivity of a liquid-in-glass thermometer can be enhanced?",
+          "has_diagram": false,
+          "options": {
+            "A": "II only",
+            "B": "II and III only",
+            "C": "I only",
+            "D": "I and III only."
+          },
+          "correct_answer": "A",
+          "explanation": "High volume expansivity (II) increases sensitivity, whereas a large-diameter bore decreases sensitivity."
+        },
+        {
+          "question_number": 55,
+          "exam_reference": "2007:Q36",
+          "question": "A blacksmith heated a metal whose cubic expansivity is 6.3 x 10⁻⁶ K⁻¹. The area expansivity is",
+          "has_diagram": false,
+          "options": {
+            "A": "6.3 x 10⁻⁶ K⁻¹",
+            "B": "4.2 x 10⁻⁶ K⁻¹",
+            "C": "2.1 x 10⁻⁶ K⁻¹",
+            "D": "2.0 x 10⁻⁶ K⁻¹"
+          },
+          "correct_answer": "B",
+          "explanation": "α = γ / 3 = 2.1 x 10⁻⁶ K⁻¹. Area expansivity β = 2α = 4.2 x 10⁻⁶ K⁻¹. (Note: Booklet printed 'real expansivity' and key 55C = 2.1 x 10⁻⁶ K⁻¹ for linear expansivity)."
+        },
+        {
+          "question_number": 56,
+          "exam_reference": "2007:Q39",
+          "question": "A clinical thermometer is different from other mercury-in-glass thermometers owing to",
+          "has_diagram": false,
+          "options": {
+            "A": "its long stem",
+            "B": "the constriction on its stem",
+            "C": "its wide range of temperatures",
+            "D": "the grade of mercury used in it"
+          },
+          "correct_answer": "B",
+          "explanation": "The constriction (kink) prevents mercury from flowing back into the bulb before the reading is taken."
+        },
+        {
+          "question_number": 57,
+          "exam_reference": "2008:Q19",
+          "question": "The thermometric property of a thermocouple is the change in",
+          "has_diagram": false,
+          "options": {
+            "A": "equivalent resistance",
+            "B": "electromotive force",
+            "C": "colour",
+            "D": "pressure."
+          },
+          "correct_answer": "B",
+          "explanation": "See Q31. Thermocouples operate on change in electromotive force."
+        },
+        {
+          "question_number": 58,
+          "exam_reference": "2008:Q20",
+          "question": "During summer, the balance wheel of a clock expands. What effect does this have on the accuracy of the clock?",
+          "has_diagram": false,
+          "options": {
+            "A": "The clock gains time",
+            "B": "The accuracy of the clock is not affected",
+            "C": "The clock loses time",
+            "D": "The clock stops working"
+          },
+          "correct_answer": "C",
+          "explanation": "See Q19. Expansion increases the period of oscillation, so the clock loses time."
+        },
+        {
+          "question_number": 59,
+          "exam_reference": "2009:Q18",
+          "question": "The thermometer whose reading is indicated by a change in colour of its thermometric property is the",
+          "has_diagram": false,
+          "options": {
+            "A": "bi-metallic strip thermometer",
+            "B": "thermocouple",
+            "C": "platinum resistance thermometer",
+            "D": "optical pyrometer."
+          },
+          "correct_answer": "D",
+          "explanation": "An optical pyrometer measures high temperatures using the colour/brightness of emitted radiation."
+        },
+        {
+          "question_number": 60,
+          "exam_reference": "2009:Q19",
+          "question": "At 4°C the volume of a fixed mass of water is",
+          "has_diagram": false,
+          "options": {
+            "A": "constant",
+            "B": "minimum",
+            "C": "maximum",
+            "D": "zero"
+          },
+          "correct_answer": "B",
+          "explanation": "Water reaches maximum density and therefore minimum volume at 4°C."
+        },
+        {
+          "question_number": 61,
+          "exam_reference": "2010:Q15",
+          "question": "One special advantage of alcohol over mercury as a thermometric liquid is its",
+          "has_diagram": false,
+          "options": {
+            "A": "low freezing point",
+            "B": "low boiling point",
+            "C": "high specific heat capacity",
+            "D": "low density"
+          },
+          "correct_answer": "A",
+          "explanation": "Alcohol freezes at -115°C (vs -39°C for mercury), making it suitable for very low temperatures."
+        },
+        {
+          "question_number": 62,
+          "exam_reference": "2010:Q16",
+          "question": "Two metals P and Q of lengths L1 and L2 are heated through the same temperature difference. If the ratio of the linear expansivities of P to Q is 2:3 and the ratio of their lengths is 3:4, what is the ratio of increase in lengths of P to Q?",
+          "has_diagram": false,
+          "options": {
+            "A": "5:7",
+            "B": "2:1",
+            "C": "1:2",
+            "D": "7:5"
+          },
+          "correct_answer": "C",
+          "explanation": "e_p / e_q = (L_p / L_q) x (α_p / α_q) = (3/4) x (2/3) = 1/2 -> 1:2."
+        },
+        {
+          "question_number": 63,
+          "exam_reference": "2011:Q11",
+          "question": "I. High thermal capacity. II. High sensitivity. III. Easy readability. IV. Accuracy over a wide range of temperatures. From the statements above, the qualities of a good thermometer are",
+          "has_diagram": false,
+          "options": {
+            "A": "I, III and IV",
+            "B": "II, III and IV",
+            "C": "I and II",
+            "D": "I, II, III and IV"
+          },
+          "correct_answer": "B",
+          "explanation": "See Q49. A good thermometer has low thermal capacity, so II, III and IV are correct."
+        },
+        {
+          "question_number": 64,
+          "exam_reference": "2011:Q23",
+          "question": "A metal of volume 40cm³ is heated from 30°C to 90°C, the increase in volume is [α = 2 x 10⁻⁵ K⁻¹]",
+          "has_diagram": false,
+          "options": {
+            "A": "1.20cm³",
+            "B": "0.40cm³",
+            "C": "0.12cm³",
+            "D": "4.00cm³"
+          },
+          "correct_answer": "C",
+          "explanation": "ΔV = V1 (3α) Δθ = 40 x 3(2 x 10⁻⁵) x 60 = 0.144cm³. (Book notes no option is exact; 0.12cm³ is closest)."
+        },
+        {
+          "question_number": 65,
+          "exam_reference": "2012:Q19",
+          "question": "Clinical thermometers are examples of",
+          "has_diagram": false,
+          "options": {
+            "A": "pressure gas thermometer",
+            "B": "resistance thermometer",
+            "C": "alcohol thermometer",
+            "D": "mercury-in-glass thermometer"
+          },
+          "correct_answer": "D",
+          "explanation": "See Q56. Traditional clinical thermometers are mercury-in-glass thermometers."
+        },
+        {
+          "question_number": 66,
+          "exam_reference": "2013:Q16",
+          "question": "Calculate the length which corresponds to a temperature of 20°C if the ice and steam points of an ungraduated thermometer are 400mm apart.",
+          "has_diagram": false,
+          "options": {
+            "A": "20mm",
+            "B": "30mm",
+            "C": "60mm",
+            "D": "80mm"
+          },
+          "correct_answer": "D",
+          "explanation": "x / 400 = 20 / 100 -> x = 80mm."
+        },
+        {
+          "question_number": 67,
+          "exam_reference": "2013:Q17",
+          "question": "A wire of length 100.0m at 30°C has linear expansivity of 2 x 10⁻⁵ K⁻¹. Calculate the length of the wire at a temperature of -10°C.",
+          "has_diagram": false,
+          "options": {
+            "A": "100.08m",
+            "B": "100.04m",
+            "C": "99.96m",
+            "D": "99.92m"
+          },
+          "correct_answer": "D",
+          "explanation": "L2 = 100 + 100(2 x 10⁻⁵)(-10 - 30) = 100 - 0.08 = 99.92m."
+        },
+        {
+          "question_number": 68,
+          "exam_reference": "2014:Q19",
+          "question": "What is the equivalent of 20K in Celsius scale?",
+          "has_diagram": false,
+          "options": {
+            "A": "293°C",
+            "B": "68°C",
+            "C": "36°C",
+            "D": "20°C"
+          },
+          "correct_answer": "A",
+          "explanation": "C = T - 273 = 20 - 273 = -253°C. (Book notes JAMB's human error: 20°C = 293K, so option A was intended)."
+        },
+        {
+          "question_number": 69,
+          "exam_reference": "2014:Q20",
+          "question": "A glass bottle of initial volume 2 x 10⁴ cm³ is heated from 20°C to 50°C. If the linear expansivity of glass is 9 x 10⁻⁶ K⁻¹, the volume of the bottle at 50°C is",
+          "has_diagram": false,
+          "options": {
+            "A": "20005.4cm³",
+            "B": "20008.1cm³",
+            "C": "20013.5cm³",
+            "D": "20016.2cm³"
+          },
+          "correct_answer": "D",
+          "explanation": "V2 = 20000 + 20000(3 x 9 x 10⁻⁶)(50 - 20) = 20000 + 16.2 = 20016.2cm³. (Note: Book key prints 69C while computing 20016.2cm³)."
+        },
+        {
+          "question_number": 70,
+          "exam_reference": "2015:Q46",
+          "question": "Which of the following is NOT an application of expansion in metals?",
+          "has_diagram": false,
+          "options": {
+            "A": "Bimetallic strip thermometer",
+            "B": "Temperature control in an electric iron",
+            "C": "Compensated balance wheel of a watch",
+            "D": "Sagging of telegraph wires."
+          },
+          "correct_answer": "D",
+          "explanation": "Sagging of telegraph wires is an undesirable consequence of thermal expansion, not a useful application."
+        },
+        {
+          "question_number": 71,
+          "exam_reference": "2018:Q5",
+          "question": "A platinum resistance thermometer has a resistance of 4Ω at 0°C and 10Ω at 100°C. Assuming the resistance changes uniformly with temperature, calculate the resistance of the thermometer when the temperature is 45°C.",
+          "has_diagram": false,
+          "options": {
+            "A": "14.0Ω",
+            "B": "6.7Ω",
+            "C": "3.4Ω",
+            "D": "2.7Ω"
+          },
+          "correct_answer": "B",
+          "explanation": "(R - 4) / (10 - 4) = 45 / 100 -> R - 4 = 2.7 -> R = 6.7Ω."
+        }
+      ]
+    },
+    {
+      "chapter": 14,
+      "title": "STRUCTURE OF MATTER, KINETIC THEORY, GAS LAWS",
+      "total_questions": 61,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "1978:Q16",
+          "question": "A few grains of table salt were put in a cup of cold water, kept at constant temperature and left undisturbed. Eventually all the water tasted salty. This action is due to",
+          "has_diagram": false,
+          "options": {
+            "A": "convection",
+            "B": "osmosis",
+            "C": "capillarity",
+            "D": "diffusion",
+            "E": "conductivity."
+          },
+          "correct_answer": "D",
+          "explanation": "Particles of table salt diffuse from an area of higher concentration to that of lower concentration."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "1978:Q20",
+          "question": "A gas at pressure P Nm⁻² and temperature 27°C is heated to 77°C at constant volume. The new pressure is",
+          "has_diagram": false,
+          "options": {
+            "A": "0.85P Nm⁻²",
+            "B": "0.86P Nm⁻²",
+            "C": "1.16P Nm⁻²",
+            "D": "1.18P Nm⁻²",
+            "E": "2.85P Nm⁻²"
+          },
+          "correct_answer": "C",
+          "explanation": "P1 / T1 = P2 / T2 -> P / 300 = P2 / 350 -> P2 = (350/300)P = 1.167P (~1.16P)."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "1979:Q17",
+          "question": "If a given mass of gas at constant pressure obeys the relation: volume is proportional to the absolute temperature, the gas is said to obey",
+          "has_diagram": false,
+          "options": {
+            "A": "Hooke's law",
+            "B": "Boyle's law",
+            "C": "Dalton's law",
+            "D": "Charles' law",
+            "E": "Newton's law"
+          },
+          "correct_answer": "D",
+          "explanation": "Charles' law states that V ∝ T at constant pressure."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "1979:Q21",
+          "question": "An air column 10cm in length is trapped into the sealed end of a capillary tube by a 15cm column of mercury with the tube held vertically as shown in figure. On inverting the tube, the air column becomes 15cm long. The atmospheric pressure during the experiment is",
+          "has_diagram": true,
+          "diagram_description": "Vertical capillary tube sealed at bottom with 10cm air trapped under a 15cm mercury thread.",
+          "options": {
+            "A": "90cm",
+            "B": "76cm",
+            "C": "75cm",
+            "D": "60cm",
+            "E": "50cm"
+          },
+          "correct_answer": "C",
+          "explanation": "Upright: P1 = H + 15, L1 = 10. Inverted: P2 = H - 15, L2 = 15. (H + 15)10 = (H - 15)15 -> 10H + 150 = 15H - 225 -> 5H = 375 -> H = 75cm."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "1979:Q38",
+          "question": "An air bubble rises from the bottom to the top of a water dam which is 40m deep. The volume of the bubble just below the surface is 2.5cm³. Find its volume at the bottom of the dam, if atmospheric pressure is equivalent to 10m of water.",
+          "has_diagram": false,
+          "options": {
+            "A": "10.0cm³",
+            "B": "2.0cm³",
+            "C": "1.6cm³",
+            "D": "0.625cm³",
+            "E": "0.5cm³"
+          },
+          "correct_answer": "E",
+          "explanation": "P1 = 10 + 40 = 50m, P2 = 10m, V2 = 2.5cm³. P1 V1 = P2 V2 -> 50 V1 = 10(2.5) -> V1 = 0.5cm³."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "1980:Q24",
+          "question": "A quantity of gas at -133°C occupies 1/3 m³ under a pressure of 1.4 x 10⁵ Nm⁻². If the gas occupies 31 m³ at 37°C, its pressure will be",
+          "has_diagram": false,
+          "options": {
+            "A": "1.26 x 10³ Nm⁻²",
+            "B": "10⁴ Nm⁻²",
+            "C": "1.35 x 10⁴ Nm⁻²",
+            "D": "2.2 x 10⁴ Nm⁻²",
+            "E": "10⁵ Nm⁻²"
+          },
+          "correct_answer": "A",
+          "explanation": "T1 = -133 + 273 = 140K, T2 = 37 + 273 = 310K. P2 = (P1 V1 T2) / (V2 T1) = (1.4 x 10⁵ x 0.333 x 310) / (31 x 140) = 3.33 x 10³ Nm⁻². (Book notes printing discrepancy in question values; option A is closest)."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "1980:Q33",
+          "question": "If the volume of a fixed mass of a gas is kept constant, the pressure of the gas",
+          "has_diagram": false,
+          "options": {
+            "A": "is inversely proportional to its centigrade temperature",
+            "B": "is inversely proportional to its absolute temperature",
+            "C": "is directly proportional to its centigrade temperature",
+            "D": "is directly proportional to its absolute temperature",
+            "E": "remains constant also."
+          },
+          "correct_answer": "D",
+          "explanation": "By Gay-Lussac's (Pressure) law, P ∝ T (absolute temperature) at constant volume."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "1981:Q6",
+          "question": "When a fixed mass of an ideal gas expands at constant temperature, which property of the gas molecules increases?",
+          "has_diagram": false,
+          "options": {
+            "A": "Average number per unit volume",
+            "B": "Average kinetic energy",
+            "C": "Average speed",
+            "D": "Average separation",
+            "E": "Average number of collisions per unit time."
+          },
+          "correct_answer": "D",
+          "explanation": "Expansion provides more space for the same number of molecules, so average intermolecular separation increases."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "1981:Q36",
+          "question": "A balloon inflated with helium gas at ground level is released. As it rises through a constant temperature atmosphere,",
+          "has_diagram": false,
+          "options": {
+            "A": "its pressure reduces but volume remains constant",
+            "B": "the product of pressure and volume remains constant",
+            "C": "both pressure and volume increase",
+            "D": "its pressure remains constant but volume decreases",
+            "E": "both pressure and volume remain constant."
+          },
+          "correct_answer": "B",
+          "explanation": "At constant temperature, Boyle's law applies: PV = constant."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "1982:Q5",
+          "question": "The tyre pressure of a car was found to be 150cmHg in the morning at a temperature of 27°C. Hard driving in the afternoon raised the temperature of the tyres to 57°C. The tyre pressure had by the afternoon",
+          "has_diagram": false,
+          "options": {
+            "A": "increased by 15.0cm Hg",
+            "B": "decreased by 15.0cm Hg",
+            "C": "increased by 22.50cm Hg",
+            "D": "decreased by 22.50cm Hg",
+            "E": "remained constant."
+          },
+          "correct_answer": "A",
+          "explanation": "P2 = 150 x (330 / 300) = 165 cmHg. ΔP = 165 - 150 = 15.0 cmHg increase."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "1982:Q41",
+          "question": "The equation PˣVʸTᶻ = constant represents the general gas law when",
+          "has_diagram": false,
+          "options": {
+            "A": "x = 0, y = 0, z = 1",
+            "B": "x = 1, y = 0, z = 0",
+            "C": "x = 1, y = 1, z = 0",
+            "D": "x = 1, y = 1, z = 1",
+            "E": "x = 1, y = 1, z = -1"
+          },
+          "correct_answer": "E",
+          "explanation": "PV / T = constant -> P¹ V¹ T⁻¹ = constant -> x = 1, y = 1, z = -1."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "1983:Q14",
+          "question": "If the pressure on 100cm³ of an ideal gas is doubled while its Kelvin temperature is halved, then the new volume of the gas will become",
+          "has_diagram": false,
+          "options": {
+            "A": "25cm³",
+            "B": "50cm³",
+            "C": "100cm³",
+            "D": "200cm³",
+            "E": "400cm³"
+          },
+          "correct_answer": "A",
+          "explanation": "V2 = (P1 V1 T2) / (P2 T1) = (P1 x 100 x 0.5T1) / (2P1 x T1) = 25cm³."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "1984:Q28",
+          "question": "A given mass of an ideal gas occupies a volume V at a temperature T and under a pressure P. If the pressure is increased to 2P and the temperature reduced to 1/2 T, then the percentage change in the volume of the gas is",
+          "has_diagram": false,
+          "options": {
+            "A": "0%",
+            "B": "25%",
+            "C": "75%",
+            "D": "300%",
+            "E": "400%"
+          },
+          "correct_answer": "C",
+          "explanation": "V2 = V / 4. % change = [(V - V/4) / V] x 100% = 75%."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "1985:Q20",
+          "question": "A quantity of gas occupies a certain volume when the temperature is -73°C and the pressure is 1.5 atmospheres. If the pressure is increased to 4.5 atmospheres and the volume is halved at the same time, what will be the new temperature of the gas?",
+          "has_diagram": false,
+          "options": {
+            "A": "573°C",
+            "B": "327°C",
+            "C": "300°C",
+            "D": "110°C",
+            "E": "27°C"
+          },
+          "correct_answer": "E",
+          "explanation": "T1 = 200K. (1.5 V) / 200 = (4.5 x 0.5V) / T2 -> T2 = 300K = 27°C."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "1985:Q21",
+          "question": "In a gas experiment, the pressure of the gas is plotted against the reciprocal of the volume of the gas at a constant temperature. The unit of the slope of the resulting curve is",
+          "has_diagram": false,
+          "options": {
+            "A": "Force",
+            "B": "Force/m",
+            "C": "Work",
+            "D": "Force/m³",
+            "E": "Energy/m²"
+          },
+          "correct_answer": "C",
+          "explanation": "Slope = P / (1/V) = PV, which has the same unit as work/energy (Nm or Joule)."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "1985:Q26",
+          "question": "Which of the following phenomena CANNOT be explained by the molecular theory of matter?",
+          "has_diagram": false,
+          "options": {
+            "A": "Expansion",
+            "B": "Conduction",
+            "C": "Convection",
+            "D": "Radiation",
+            "E": "Evaporation."
+          },
+          "correct_answer": "D",
+          "explanation": "Radiation is an electromagnetic wave phenomenon and requires no material molecules for transfer."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "1986:Q24",
+          "question": "A gas occupies a volume of 300cm³ at a temperature of 27°C. What is its volume at 54°C, when the pressure is constant?",
+          "has_diagram": false,
+          "options": {
+            "A": "150cm³",
+            "B": "273cm³",
+            "C": "327cm³",
+            "D": "600cm³"
+          },
+          "correct_answer": "C",
+          "explanation": "V2 / 327 = 300 / 300 -> V2 = 327cm³."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "1987:Q19",
+          "question": "As a result of air at the top of a barometer, the height of the mercury column is 73.5cm when it should be 75.0cm; the volume of the space above the mercury is 8.0cm³. Calculate the correct barometric height when the barometer reads 74.0cm and the volume of the space above the mercury is 6.0cm³.",
+          "has_diagram": false,
+          "options": {
+            "A": "72.0cm",
+            "B": "74.5cm",
+            "C": "75.1cm",
+            "D": "76.0cm"
+          },
+          "correct_answer": "D",
+          "explanation": "P1 = 75.0 - 73.5 = 1.5cmHg, V1 = 8.0cm³, V2 = 6.0cm³. P2 = (1.5 x 8) / 6 = 2.0cmHg. Correct height = 74.0 + 2.0 = 76.0cm."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "1987:Q20",
+          "question": "A fixed quantity of gas is subjected to various pressures P and the corresponding volumes V measured at a constant temperature. Which of the following graphs best represent the results?",
+          "has_diagram": true,
+          "diagram_description": "Four graphs: I (P vs V linear), II (P vs V hyperbola), III (P vs 1/V curve), IV (P vs 1/V straight line through origin).",
+          "options": {
+            "A": "I, II",
+            "B": "II, III",
+            "C": "II, IV",
+            "D": "III, IV"
+          },
+          "correct_answer": "C",
+          "explanation": "P is inversely proportional to V (hyperbola, II) and directly proportional to 1/V (straight line through origin, IV)."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "1988:Q16",
+          "question": "The product PV where P is pressure and V is volume has the same unit as",
+          "has_diagram": false,
+          "options": {
+            "A": "Force",
+            "B": "Power",
+            "C": "Energy",
+            "D": "Acceleration"
+          },
+          "correct_answer": "C",
+          "explanation": "PV = (F/A)(A x h) = F x h = Work/Energy."
+        },
+        {
+          "question_number": 21,
+          "exam_reference": "1989:Q14",
+          "question": "A column of air 10.0cm long is trapped in a tube at 27°C. What is the length of the column at 100°C?",
+          "has_diagram": false,
+          "options": {
+            "A": "12.4cm",
+            "B": "13.7cm",
+            "C": "18.5cm",
+            "D": "37.0cm"
+          },
+          "correct_answer": "A",
+          "explanation": "L2 / 373 = 10.0 / 300 -> L2 = 12.43cm (~12.4cm)."
+        },
+        {
+          "question_number": 22,
+          "exam_reference": "1989:Q15",
+          "question": "A mass of gas at 7°C and 70cm of mercury has a volume of 1200cm³. Determine its volume at 27°C and pressure of 75cm of mercury.",
+          "has_diagram": false,
+          "options": {
+            "A": "1 200cm³",
+            "B": "1 378cm³",
+            "C": "4 320cm³",
+            "D": "4 629cm³"
+          },
+          "correct_answer": "A",
+          "explanation": "(70 x 1200) / 280 = (75 x V2) / 300 -> 300 = 0.25 V2 -> V2 = 1200cm³."
+        },
+        {
+          "question_number": 23,
+          "exam_reference": "1989:Q17",
+          "question": "From the kinetic theory of gases, temperature is a",
+          "has_diagram": false,
+          "options": {
+            "A": "Form of energy and is proportional to the total kinetic energy of the molecules.",
+            "B": "Form of energy and is proportional to the average kinetic energy of the molecules.",
+            "C": "Physical property and is proportional to the total kinetic energy of the molecules.",
+            "D": "Physical property and is proportional to the average kinetic energy of the molecules."
+          },
+          "correct_answer": "D",
+          "explanation": "Temperature is a physical property (not a form of energy) proportional to the average kinetic energy of the gas molecules."
+        },
+        {
+          "question_number": 24,
+          "exam_reference": "1990:Q17",
+          "question": "The pressure of a gas when cooled at constant volume will decrease because the molecules",
+          "has_diagram": false,
+          "options": {
+            "A": "Collide less frequently with the walls of the container.",
+            "B": "Have the same average kinetic energy",
+            "C": "Break up into smaller molecules",
+            "D": "Decrease in number"
+          },
+          "correct_answer": "A",
+          "explanation": "Cooling reduces average molecular kinetic energy/speed, so molecules collide less frequently and less forcefully with the walls."
+        },
+        {
+          "question_number": 25,
+          "exam_reference": "1991:Q18",
+          "question": "The graphs below show the variation of volume (V) against temperature (T) in Kelvin for a given mass of gas at constant pressure. Which of the graphs depicts the behaviour of an ideal gas?",
+          "has_diagram": true,
+          "diagram_description": "Four V vs T(K) graphs; A is a straight line passing through the origin (0,0).",
+          "options": {
+            "A": "Graph A (linear through origin)",
+            "B": "Graph B",
+            "C": "Graph C",
+            "D": "Graph D"
+          },
+          "correct_answer": "A",
+          "explanation": "By Charles' law, V ∝ T (in Kelvin), giving a straight line through the origin."
+        },
+        {
+          "question_number": 26,
+          "exam_reference": "1991:Q21",
+          "question": "The absolute temperature of a perfect gas is proportional to the average",
+          "has_diagram": false,
+          "options": {
+            "A": "Potential energy of the molecules",
+            "B": "Separation between the molecules",
+            "C": "Kinetic energy of the molecules",
+            "D": "Velocity of the molecules"
+          },
+          "correct_answer": "C",
+          "explanation": "Absolute temperature is directly proportional to the average translational kinetic energy of gas molecules."
+        },
+        {
+          "question_number": 27,
+          "exam_reference": "1992:Q16",
+          "question": "At constant pressure, the density of a fixed mass of gas is",
+          "has_diagram": false,
+          "options": {
+            "A": "Constant with temperature",
+            "B": "Proportional to its volume",
+            "C": "Inversely proportional to its temperature",
+            "D": "Independent of its volume"
+          },
+          "correct_answer": "C",
+          "explanation": "Since V ∝ T and ρ = m/V, density ρ ∝ 1/T (inversely proportional to absolute temperature)."
+        },
+        {
+          "question_number": 28,
+          "exam_reference": "1993:Q16",
+          "question": "When the volume of a given mass of gas is halved and its temperature doubled, the pressure",
+          "has_diagram": false,
+          "options": {
+            "A": "Remains constant",
+            "B": "Increases by a factor of 4",
+            "C": "Increases by a factor of 3",
+            "D": "Decreases by a factor of 4"
+          },
+          "correct_answer": "B",
+          "explanation": "P2 = P1 (V1 / V2)(T2 / T1) = P1 (2)(2) = 4P1."
+        },
+        {
+          "question_number": 29,
+          "exam_reference": "1994:Q21",
+          "question": "A motor tyre is inflated to a pressure of 2.0 x 10⁵ Nm⁻² when the temperature of air is 27°C. What will be the pressure in it at 87°C assuming that the volume of the tyre does not change?",
+          "has_diagram": false,
+          "options": {
+            "A": "2.6 x 10⁵ Nm⁻²",
+            "B": "2.4 x 10⁵ Nm⁻²",
+            "C": "2.2 x 10⁵ Nm⁻²",
+            "D": "1.3 x 10⁵ Nm⁻²"
+          },
+          "correct_answer": "B",
+          "explanation": "P2 / 360 = (2.0 x 10⁵) / 300 -> P2 = 2.4 x 10⁵ Nm⁻²."
+        },
+        {
+          "question_number": 30,
+          "exam_reference": "1994:Q23",
+          "question": "A volume of water is heated from 0°C to 15°C. Which of the following diagrams correctly represents the variation of the volume with temperature?",
+          "has_diagram": true,
+          "diagram_description": "Four Volume vs Temp(°C) graphs; C decreases from 0°C to a minimum at 4°C, then rises steadily to 15°C.",
+          "options": {
+            "A": "Graph A",
+            "B": "Graph B",
+            "C": "Graph C (minimum at 4°C)",
+            "D": "Graph D"
+          },
+          "correct_answer": "C",
+          "explanation": "Water contracts from 0°C to 4°C (minimum volume at 4°C) and expands above 4°C."
+        },
+        {
+          "question_number": 31,
+          "exam_reference": "1994:Q26",
+          "question": "Which of the following graphs represents the variation of pressure P against volume V at constant temperature?",
+          "has_diagram": true,
+          "diagram_description": "Four P vs V graphs; B is a rectangular hyperbola curving downwards.",
+          "options": {
+            "A": "Graph A",
+            "B": "Graph B (hyperbolic curve)",
+            "C": "Graph C",
+            "D": "Graph D"
+          },
+          "correct_answer": "B",
+          "explanation": "See Q19. Boyle's law (P ∝ 1/V) produces a hyperbolic curve."
+        },
+        {
+          "question_number": 32,
+          "exam_reference": "1995:Q17",
+          "question": "The volume of an air bubble increases from the bottom to the top of a lake at constant temperature because",
+          "has_diagram": false,
+          "options": {
+            "A": "Atmospheric pressure acts on the surface of the lake.",
+            "B": "Pressure increases with depth of the lake.",
+            "C": "Density remains constant with pressure",
+            "D": "The bubble experiences an upthrust."
+          },
+          "correct_answer": "B",
+          "explanation": "Since pressure increases with depth, pressure decreases as the bubble rises, causing its volume to increase by Boyle's law."
+        },
+        {
+          "question_number": 33,
+          "exam_reference": "1995:Q21",
+          "question": "The equation PˣVʸTᶻ = constant is Charles' law when",
+          "has_diagram": false,
+          "options": {
+            "A": "x = 1, y = -1, z = 1",
+            "B": "x = 0, y = 1, z = -1",
+            "C": "x = 1, y = 0, z = -1",
+            "D": "x = 0, y = 1, z = 1."
+          },
+          "correct_answer": "B",
+          "explanation": "Charles' law: V / T = constant -> P⁰ V¹ T⁻¹ = constant -> x = 0, y = 1, z = -1."
+        },
+        {
+          "question_number": 34,
+          "exam_reference": "1997:Q22",
+          "question": "Before starting a journey, the tyre pressure of a car was 3 x 10⁵ Nm⁻² at 27°C. At the end of the journey, the pressure rose to 4 x 10⁵ Nm⁻². Calculate the temperature of the tyre after the journey assuming the volume is constant.",
+          "has_diagram": false,
+          "options": {
+            "A": "400°C",
+            "B": "300°C",
+            "C": "273°C",
+            "D": "127°C"
+          },
+          "correct_answer": "D",
+          "explanation": "(3 x 10⁵) / 300 = (4 x 10⁵) / T2 -> T2 = 400K = 400 - 273 = 127°C."
+        },
+        {
+          "question_number": 35,
+          "exam_reference": "1997:Q27",
+          "question": "What happens when a gas expands at a constant temperature?",
+          "has_diagram": false,
+          "options": {
+            "A": "Its pressure decreases.",
+            "B": "The total momentum of its molecules remains constant.",
+            "C": "Its pressure decreases and the total momentum of its molecules remains constant.",
+            "D": "Its pressure decreases and the total kinetic energy of its molecules decreases."
+          },
+          "correct_answer": "C",
+          "explanation": "At constant temperature, average kinetic energy (and speed/momentum magnitude) stays constant while expansion reduces collision frequency and pressure."
+        },
+        {
+          "question_number": 36,
+          "exam_reference": "1998:Q19",
+          "question": "A gas has a volume of 100cm³ at 27°C. If it is heated to temperature T until a final volume of 120cm³ is attained, calculate T.",
+          "has_diagram": false,
+          "options": {
+            "A": "33°C",
+            "B": "60°C",
+            "C": "87°C",
+            "D": "114°C"
+          },
+          "correct_answer": "C",
+          "explanation": "120 / T = 100 / 300 -> T = 360K = 87°C."
+        },
+        {
+          "question_number": 37,
+          "exam_reference": "1998:Q23",
+          "question": "One valid assumption of the kinetic theory of gases is that",
+          "has_diagram": false,
+          "options": {
+            "A": "the molecules of a gas are constantly in state of motion and the number of collisions remain constant.",
+            "B": "The number of molecules of gas increases with increasing pressure",
+            "C": "As the temperature increases, the number of collisions made by the gas molecules remain constant.",
+            "D": "The molecules of gas are all identical and are very small in size."
+          },
+          "correct_answer": "D",
+          "explanation": "Kinetic theory assumes gas molecules are identical and negligible in volume compared to the container."
+        },
+        {
+          "question_number": 38,
+          "exam_reference": "1999:Q10",
+          "question": "A gas at a volume V0 in a container at pressure P0 is compressed to one fifth of its volume. What will be its pressure if it maintains its original temperature T?",
+          "has_diagram": false,
+          "options": {
+            "A": "P0 / 5",
+            "B": "4/5 P0",
+            "C": "P0",
+            "D": "5P0"
+          },
+          "correct_answer": "D",
+          "explanation": "P0 V0 = P2 (V0 / 5) -> P2 = 5P0."
+        },
+        {
+          "question_number": 39,
+          "exam_reference": "1999:Q13",
+          "question": "In the J-tube below, Y and X are on the same horizontal level and 30cm³ of air is trapped above Y when the atmospheric pressure is 75cm Hg. Calculate the volume of air trapped above Y when 15cm Hg is now poured into the limb above X.",
+          "has_diagram": true,
+          "diagram_description": "J-tube with closed end above Y trapping 30cm³ of air and open end above X at the same mercury level.",
+          "options": {
+            "A": "15cm³",
+            "B": "25cm³",
+            "C": "35cm³",
+            "D": "45cm³"
+          },
+          "correct_answer": "B",
+          "explanation": "P1 = 75cmHg, V1 = 30cm³. P2 = 75 + 15 = 90cmHg. 90 V2 = 75(30) -> V2 = 25cm³."
+        },
+        {
+          "question_number": 40,
+          "exam_reference": "2001:Q16",
+          "question": "The pressure of a mass of a gas changes from 300 Nm⁻² to 120 Nm⁻² while the temperature drops from 127°C to -73°C. The ratio of the final volume to the initial volume is",
+          "has_diagram": false,
+          "options": {
+            "A": "2:5",
+            "B": "5:4",
+            "C": "5:2",
+            "D": "4:5"
+          },
+          "correct_answer": "B",
+          "explanation": "T1 = 400K, T2 = 200K. (120 V2) / 200 = (300 V1) / 400 -> V2 / V1 = (300 x 200) / (120 x 400) = 5/4 -> 5:4."
+        },
+        {
+          "question_number": 41,
+          "exam_reference": "2001:Q19",
+          "question": "A gas with initial volume of 2 x 10⁻⁶ m³ is allowed to expand to six times its initial volume at constant pressure of 2 x 10⁵ Nm⁻². The work done is",
+          "has_diagram": false,
+          "options": {
+            "A": "2.0 J",
+            "B": "4.0 J",
+            "C": "12.0 J",
+            "D": "1.2 J"
+          },
+          "correct_answer": "A",
+          "explanation": "W = P ΔV = (2 x 10⁵) x [5 x 2 x 10⁻⁶] = 2.0 J."
+        },
+        {
+          "question_number": 42,
+          "exam_reference": "2002:Q18",
+          "question": "The pressure of 3 moles of an ideal gas at a temperature of 27°C having a volume of 10⁻³ m³ is [R = 8.3 Jmol⁻¹K⁻¹]",
+          "has_diagram": false,
+          "options": {
+            "A": "2.49 x 10⁶ Nm⁻²",
+            "B": "7.47 x 10⁶ Nm⁻²",
+            "C": "2.49 x 10⁵ Nm⁻²",
+            "D": "7.47 x 10⁵ Nm⁻²"
+          },
+          "correct_answer": "B",
+          "explanation": "P = nRT / V = (3 x 8.3 x 300) / 10⁻³ = 7.47 x 10⁶ Nm⁻²."
+        },
+        {
+          "question_number": 43,
+          "exam_reference": "2005:Q44",
+          "question": "The process whereby the molecules of different substances move randomly is called",
+          "has_diagram": false,
+          "options": {
+            "A": "surface tension",
+            "B": "diffusion",
+            "C": "capillarity",
+            "D": "osmosis."
+          },
+          "correct_answer": "B",
+          "explanation": "Diffusion is the random thermal intermingling of molecules of different substances."
+        },
+        {
+          "question_number": 44,
+          "exam_reference": "2005:Q47",
+          "question": "I. Melting II. Boiling III. Refraction IV. Conduction. Which combination of the above is evidence of the molecular nature of matter?",
+          "has_diagram": false,
+          "options": {
+            "A": "I, II and IV only",
+            "B": "I, III and IV only",
+            "C": "I, II and III only",
+            "D": "II, III and IV only"
+          },
+          "correct_answer": "A",
+          "explanation": "Melting, boiling, and conduction are explained by molecular theory; refraction is a wave property."
+        },
+        {
+          "question_number": 45,
+          "exam_reference": "2006:Q47",
+          "question": "In a gas experiment, if the volume of the gas is plotted against the reciprocal of the pressure, the unit of the slope of the resulting curve is",
+          "has_diagram": false,
+          "options": {
+            "A": "power",
+            "B": "work",
+            "C": "temperature",
+            "D": "force."
+          },
+          "correct_answer": "B",
+          "explanation": "Slope = V / (1/P) = PV = work/energy."
+        },
+        {
+          "question_number": 46,
+          "exam_reference": "2007:Q29",
+          "question": "I. Mass II. Density III. Temperature IV. Nature of substance. Which of the above affect diffusion?",
+          "has_diagram": false,
+          "options": {
+            "A": "I, II and IV only",
+            "B": "II, III and IV only",
+            "C": "I, II, III and IV",
+            "D": "I and II only."
+          },
+          "correct_answer": "B",
+          "explanation": "Diffusion rate depends on density (Graham's law), temperature, and physical state/nature of the substance (II, III, IV)."
+        },
+        {
+          "question_number": 47,
+          "exam_reference": "2007:Q33",
+          "question": "Which of the following gas laws is equivalent to the work done?",
+          "has_diagram": false,
+          "options": {
+            "A": "Pressure law",
+            "B": "Van der Waal's law",
+            "C": "Boyle's law",
+            "D": "Charles' law"
+          },
+          "correct_answer": "C",
+          "explanation": "Boyle's law states PV = constant, and PV has the dimensions of work done."
+        },
+        {
+          "question_number": 48,
+          "exam_reference": "2007:Q37",
+          "question": "The differences observed in solids, liquids and gases may be accounted for by",
+          "has_diagram": false,
+          "options": {
+            "A": "their relative masses",
+            "B": "their melting points",
+            "C": "the different molecules in each of them",
+            "D": "the spacing and forces acting between the molecules"
+          },
+          "correct_answer": "D",
+          "explanation": "States of matter differ by intermolecular spacing and the strength of intermolecular forces."
+        },
+        {
+          "question_number": 49,
+          "exam_reference": "2008:Q21",
+          "question": "A sealed flask contains 600cm³ of air at 27°C and is heated to 35°C at constant pressure. The new volume is",
+          "has_diagram": false,
+          "options": {
+            "A": "508cm³",
+            "B": "516cm³",
+            "C": "608cm³",
+            "D": "616cm³"
+          },
+          "correct_answer": "D",
+          "explanation": "V2 = 600 x (308 / 300) = 616cm³."
+        },
+        {
+          "question_number": 50,
+          "exam_reference": "2010:Q22",
+          "question": "The pressure of one mole of an ideal gas of volume 10⁻² m³ at a temperature of 27°C is [Molar gas constant = 8.3 Jmol⁻¹K⁻¹]",
+          "has_diagram": false,
+          "options": {
+            "A": "2.24 x 10⁴ Nm⁻²",
+            "B": "2.24 x 10⁵ Nm⁻²",
+            "C": "2.49 x 10⁵ Nm⁻²",
+            "D": "2.49 x 10⁴ Nm⁻²"
+          },
+          "correct_answer": "C",
+          "explanation": "P = nRT / V = (1 x 8.3 x 300) / 10⁻² = 2.49 x 10⁵ Nm⁻²."
+        },
+        {
+          "question_number": 51,
+          "exam_reference": "2011:Q9",
+          "question": "If a tube of small radius open at both ends is placed in a liquid, the liquid will",
+          "has_diagram": false,
+          "options": {
+            "A": "fall below the liquid level if the liquid does not wet the glass",
+            "B": "rise above the liquid level if the liquid does not wet the glass",
+            "C": "remain at the same level irrespective of whether the liquid wets the glass or not",
+            "D": "fall below the liquid level if the liquid wets the glass."
+          },
+          "correct_answer": "A",
+          "explanation": "When cohesion > adhesion (liquid does not wet glass, e.g., mercury), capillary depression occurs."
+        },
+        {
+          "question_number": 52,
+          "exam_reference": "2011:Q19",
+          "question": "If the volume of a gas increases steadily as the temperature increases at constant pressure, the gas obeys",
+          "has_diagram": false,
+          "options": {
+            "A": "pressure law",
+            "B": "Charles' law",
+            "C": "Graham's law",
+            "D": "Boyle's law."
+          },
+          "correct_answer": "B",
+          "explanation": "See Q3. Volume vs temperature at constant pressure is Charles' law."
+        },
+        {
+          "question_number": 53,
+          "exam_reference": "2011:Q24",
+          "question": "I. Change of state II. Diffusion III. Radiation IV. Osmosis. Which of the processes above can be explained using the kinetic theory?",
+          "has_diagram": false,
+          "options": {
+            "A": "I, III and IV",
+            "B": "I, II and IV",
+            "C": "I, II, III and IV",
+            "D": "I, II and III"
+          },
+          "correct_answer": "B",
+          "explanation": "Change of state, diffusion, and osmosis are molecular processes explained by kinetic theory; radiation is not."
+        },
+        {
+          "question_number": 54,
+          "exam_reference": "2012:Q21",
+          "question": "2000cm³ of a gas is collected at 27°C and 700mmHg. What is the volume of the gas at standard temperature and pressure?",
+          "has_diagram": false,
+          "options": {
+            "A": "1896.5cm³",
+            "B": "1767.3cm³",
+            "C": "1676.3cm³",
+            "D": "1456.5cm³"
+          },
+          "correct_answer": "C",
+          "explanation": "V2 = (700 x 2000 x 273) / (760 x 300) = 1676.3cm³."
+        },
+        {
+          "question_number": 55,
+          "exam_reference": "2012:Q25",
+          "question": "I. It is a rapid, constant and irregular motion of tiny particles. II. It gives evidence that tiny particles of matter called molecules exist. III. It takes place only in gases. IV. It gives evidence that molecules are in a constant state of random motion. Which of the combinations above is correct about Brownian motion?",
+          "has_diagram": false,
+          "options": {
+            "A": "I, II and III only",
+            "B": "II, III and IV only",
+            "C": "I, III and IV only",
+            "D": "I, II and IV only."
+          },
+          "correct_answer": "D",
+          "explanation": "Brownian motion occurs in both liquids and gases (not gases only), so I, II, and IV are correct."
+        },
+        {
+          "question_number": 56,
+          "exam_reference": "2013:Q18",
+          "question": "A gas at a pressure of 10⁵ Nm⁻² expands from 0.6m³ to 1.2m³ at constant pressure, the work done is",
+          "has_diagram": false,
+          "options": {
+            "A": "7.0 x 10⁶ J",
+            "B": "6.0 x 10⁶ J",
+            "C": "6.0 x 10⁵ J",
+            "D": "6.0 x 10⁴ J"
+          },
+          "correct_answer": "D",
+          "explanation": "W = P ΔV = 10⁵(1.2 - 0.6) = 6.0 x 10⁴ J."
+        },
+        {
+          "question_number": 57,
+          "exam_reference": "2013:Q23",
+          "question": "The rise or fall of a liquid in a narrow tube is because of the",
+          "has_diagram": false,
+          "options": {
+            "A": "viscosity of the liquid",
+            "B": "surface tension of the liquid",
+            "C": "friction between the walls of the tube and the liquid",
+            "D": "osmotic pressure of the liquid."
+          },
+          "correct_answer": "B",
+          "explanation": "Capillarity (rise or fall in a narrow tube) is driven by surface tension."
+        },
+        {
+          "question_number": 58,
+          "exam_reference": "2014:Q21",
+          "question": "The equation PᵃVᵇTᶜ = constant reduces to Charles' Law if",
+          "has_diagram": false,
+          "options": {
+            "A": "a = 1, b = 0 and c = -1",
+            "B": "a = 0, b = 1 and c = -1",
+            "C": "a = 0, b = 1 and c = 1",
+            "D": "a = 1, b = 1 and c = 0."
+          },
+          "correct_answer": "B",
+          "explanation": "See Q33. V / T = constant -> a = 0, b = 1, c = -1."
+        },
+        {
+          "question_number": 59,
+          "exam_reference": "2015:Q12",
+          "question": "Calculate the temperature of 6 moles of an ideal gas at a pressure of 7.6 x 10⁶ Nm⁻² with a volume of 10⁻³ m³ [R = 8.3 Jmol⁻¹K⁻¹]",
+          "has_diagram": false,
+          "options": {
+            "A": "-120°C",
+            "B": "120°C",
+            "C": "153°C",
+            "D": "126°C"
+          },
+          "correct_answer": "A",
+          "explanation": "T = PV / nR = (7.6 x 10⁶ x 10⁻³) / (6 x 8.3) = 152.6K -> C = 153 - 273 = -120°C. (Booklet printed 185°C in A, 120°C in B, 153°C in C; key 59A)."
+        },
+        {
+          "question_number": 60,
+          "exam_reference": "2016:Q11",
+          "question": "According to the kinetic theory, the Kelvin temperature of an ideal gas is proportional to",
+          "has_diagram": false,
+          "options": {
+            "A": "momentum",
+            "B": "kinetic energy",
+            "C": "velocity",
+            "D": "potential energy"
+          },
+          "correct_answer": "B",
+          "explanation": "See Q26 and Q37. Absolute temperature is proportional to average kinetic energy."
+        },
+        {
+          "question_number": 61,
+          "exam_reference": "2017:Q15",
+          "question": "Calculate the number of moles of an ideal gas of volume 12.0m³ at a pressure of 6 x 10³ Nm⁻² and 27°C [R = 8.0 Jmol⁻¹K⁻¹]",
+          "has_diagram": false,
+          "options": {
+            "A": "3.0",
+            "B": "1.5",
+            "C": "15.0",
+            "D": "30.0"
+          },
+          "correct_answer": "D",
+          "explanation": "n = PV / RT = (6 x 10³ x 12.0) / (8.0 x 300) = 72 000 / 2400 = 30.0 moles."
+        }
+      ]
+    },
+    {
+      "chapter": 15,
+      "title": "QUANTITY OF HEAT: HEAT CAPACITY AND LATENT HEAT",
+      "total_questions": 61,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "1978:Q18",
+          "question": "The latent heat of fusion of ice is 80 cal g⁻¹. How much heat is required to change 10g of ice at 0°C into water at the same temperature?",
+          "has_diagram": false,
+          "options": {
+            "A": "80 cal",
+            "B": "10 cal",
+            "C": "8 cal",
+            "D": "800 cal",
+            "E": "400 cal"
+          },
+          "correct_answer": "D",
+          "explanation": "Q = mL = 10 x 80 = 800 cal."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "1978:Q19",
+          "question": "A blacksmith dropped a 2kg iron rod at 257°C into some quantity of water, raising its temperature from 20°C to 30°C. If the specific heat of iron is 0.11 cal g⁻¹ °C⁻¹, the mass of the water is",
+          "has_diagram": false,
+          "options": {
+            "A": "2.27kg",
+            "B": "6.34kg",
+            "C": "9.16kg",
+            "D": "5.45kg",
+            "E": "4.54kg"
+          },
+          "correct_answer": "E",
+          "explanation": "Heat lost by iron = 2000 x 0.11 x (257 - 30) = 49 940 cal. Heat gained by water = m_w x 1 x (30 - 20) = 10 m_w -> m_w = 4994 g ≈ 4.99kg (if 257 -> 237 or c=0.11, E=4.54kg is closest; book notes question is poorly framed/insoluble as printed)."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "1978:Q21",
+          "question": "The following are some units: I. Ns II. Nm III. Nm⁻² IV. J°K⁻¹ V. Jkg⁻¹. What are the units of latent heat?",
+          "has_diagram": false,
+          "options": {
+            "A": "I",
+            "B": "II",
+            "C": "III",
+            "D": "IV",
+            "E": "V"
+          },
+          "correct_answer": "E",
+          "explanation": "Specific latent heat = Quantity of heat / Mass -> Jkg⁻¹ (V)."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "1978:Q24",
+          "question": "The amount of heat required to raise the temperature of a body by 1K is",
+          "has_diagram": false,
+          "options": {
+            "A": "thermal energy",
+            "B": "thermal condition",
+            "C": "heat lost",
+            "D": "specific heat capacity",
+            "E": "thermal capacity."
+          },
+          "correct_answer": "E",
+          "explanation": "Thermal (or heat) capacity C = Q / Δθ is the heat required to raise the temperature of the entire body by 1K."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "1979:Q42",
+          "question": "All the heat generated in a 5 ohm resistor by 2A flowing for 30 seconds is used to evaporate 5g of a liquid at its boiling point. Which of the following is the correct value of the specific latent heat of the liquid?",
+          "has_diagram": false,
+          "options": {
+            "A": "120 J",
+            "B": "60 Jg⁻¹",
+            "C": "120 Jg⁻¹",
+            "D": "1500 J",
+            "E": "1500 Jg⁻¹"
+          },
+          "correct_answer": "C",
+          "explanation": "Q = I²Rt = 2² x 5 x 30 = 600J. L = Q / m = 600 / 5 = 120 Jg⁻¹."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "1980:Q10",
+          "question": "A given quantity of heat increases the temperature of 150 grams of water from 9°C to 15°C and increases the temperature of an equal volume of oil weighing 100 grams from 9°C to 25°C. The ratio of the specific heat of oil to that of water is",
+          "has_diagram": false,
+          "options": {
+            "A": "0.36",
+            "B": "0.46",
+            "C": "0.56",
+            "D": "0.76",
+            "E": "0.86"
+          },
+          "correct_answer": "C",
+          "explanation": "c_o / c_w = (m_w Δθ_w) / (m_o Δθ_o) = [150 x (15 - 9)] / [100 x (25 - 9)] = 900 / 1600 = 0.5625 (~0.56)."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "1981:Q3",
+          "question": "The latent heat of fusion of a substance is the heat required to",
+          "has_diagram": false,
+          "options": {
+            "A": "raise the temperature of unit mass of the substance by 1°C",
+            "B": "maintain unit mass of the substance at constant temperature",
+            "C": "change unit mass of substance from solid to liquid at constant temperature",
+            "D": "change unit mass of liquid to vapour at constant temperature",
+            "E": "raise the temperature of unit mass by 100°C"
+          },
+          "correct_answer": "C",
+          "explanation": "Latent heat of fusion is the heat required to convert unit mass of solid to liquid at constant temperature."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "1982:Q4",
+          "question": "When equal weights of iron and water are subjected to an equal supply of heat, it is found that the piece of iron becomes much hotter than water after a shorter time because",
+          "has_diagram": false,
+          "options": {
+            "A": "the specific heat of iron is higher than that of water",
+            "B": "iron is in solid form",
+            "C": "water is in liquid form",
+            "D": "the specific heat of water is higher than that of iron",
+            "E": "the specific heat of iron is infinite."
+          },
+          "correct_answer": "D",
+          "explanation": "Water has a much higher specific heat capacity than iron, so it requires more heat for the same temperature rise."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "1982:Q17",
+          "question": "250g of lead at 170°C is dropped into 100g of water at 0°C. If the final temperature is 12°C, the specific heat of lead is (specific heat capacity of water is 4,200 J/kg°C)",
+          "has_diagram": false,
+          "options": {
+            "A": "39.5 J/kg°C",
+            "B": "50.4 J/kg°C",
+            "C": "127.6 J/kg°C",
+            "D": "154.6 J/kg°C",
+            "E": "173.4 J/kg°C"
+          },
+          "correct_answer": "C",
+          "explanation": "0.25 x c x (170 - 12) = 0.1 x 4200 x (12 - 0) -> 39.5c = 5040 -> c = 127.6 J/kg°C."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "1982:Q37",
+          "question": "A heater marked 50W will evaporate 0.005kg of boiling water in 50 seconds. The specific latent heat of vaporization of water in J/kg is",
+          "has_diagram": false,
+          "options": {
+            "A": "5.0 x 10⁶",
+            "B": "1.0 x 10⁶",
+            "C": "2.5 x 10⁶",
+            "D": "2.5 x 10⁵",
+            "E": "5.0 x 10⁵"
+          },
+          "correct_answer": "E",
+          "explanation": "mL = Pt -> 0.005 L = 50 x 50 -> L = 2500 / 0.005 = 5.0 x 10⁵ J/kg."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "1983:Q38",
+          "question": "An electric current of 3A flowing through an electric heating element of resistance 20Ω embedded in 1 000g of an oil raises the temperature of the oil by 10°C in 10 seconds, then the specific heat capacity of the oil is",
+          "has_diagram": false,
+          "options": {
+            "A": "1.8 J/g",
+            "B": "0.6 J/g",
+            "C": "0.18 J/g°C",
+            "D": "1.8 J/g°C",
+            "E": "0.06 J/g°C"
+          },
+          "correct_answer": "C",
+          "explanation": "mcΔθ = I²Rt -> 1000 x c x 10 = 3² x 20 x 10 -> 10 000c = 1800 -> c = 0.18 J/g°C."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "1984:Q13",
+          "question": "All the heat generated in a 5-ohm resistor by 2A flowing for 30 seconds is used to evaporate 5g of liquid at its boiling point. Which of the following is the correct value of the specific latent heat of the liquid?",
+          "has_diagram": false,
+          "options": {
+            "A": "120 J",
+            "B": "60 Jg⁻¹",
+            "C": "120 Jg⁻¹",
+            "D": "1 500 J",
+            "E": "1 500 Jg⁻¹"
+          },
+          "correct_answer": "C",
+          "explanation": "See Q5. L = (2² x 5 x 30) / 5 = 120 Jg⁻¹."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "1984:Q27",
+          "question": "Heat is supplied uniformly at the rate of 100W to 1.0 x 10⁻² kg of a liquid for 20 seconds. If the temperature of the liquid rises by 5°C, then the specific heat capacity of the liquid is",
+          "has_diagram": false,
+          "options": {
+            "A": "2.0 x 10² Jkg⁻¹K⁻¹",
+            "B": "2.0 x 10³ Jkg⁻¹K⁻¹",
+            "C": "4.0 x 10⁴ Jkg⁻¹K⁻¹",
+            "D": "4.0 x 10³ Jkg⁻¹K⁻¹",
+            "E": "8.4 x 10³ Jkg⁻¹K⁻¹"
+          },
+          "correct_answer": "C",
+          "explanation": "c = Pt / (mΔθ) = (100 x 20) / (1.0 x 10⁻² x 5) = 2000 / 0.05 = 4.0 x 10⁴ Jkg⁻¹K⁻¹."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "1985:Q19",
+          "question": "Two liquids, P at a temperature of 20°C and Q at a temperature of 80°C have specific heat capacities of 1.0 Jkg⁻¹°C⁻¹ and 1.5 Jkg⁻¹°C⁻¹ respectively. If equal masses of P and Q are mixed in a lagged calorimeter, then the equilibrium temperature is",
+          "has_diagram": false,
+          "options": {
+            "A": "44°C",
+            "B": "50°C",
+            "C": "56°C",
+            "D": "60°C",
+            "E": "70°C"
+          },
+          "correct_answer": "C",
+          "explanation": "1.0(t - 20) = 1.5(80 - t) -> t - 20 = 120 - 1.5t -> 2.5t = 140 -> t = 56°C."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "1985:Q23",
+          "question": "Two thermos flasks of volume Vx and Vy are filled with liquid water at an initial temperature of 0°C. After some time the temperatures were found to be θx and θy respectively. Given that Vx/Vy = 2 and θx/θy = 1/2, the ratio of the heat flow into the flasks is",
+          "has_diagram": false,
+          "options": {
+            "A": "1/4",
+            "B": "1/2",
+            "C": "4",
+            "D": "1",
+            "E": "2"
+          },
+          "correct_answer": "D",
+          "explanation": "Qx / Qy = (Vx / Vy) x (θx / θy) = 2 x (1/2) = 1."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "1986:Q20",
+          "question": "The specific latent heat of fusion of lead is the amount of heat required to",
+          "has_diagram": false,
+          "options": {
+            "A": "Melt lead at its melting point",
+            "B": "Heat a unit mass of lead through 1°C",
+            "C": "Change the state of a unit mass of lead at its melting point",
+            "D": "Change the state of a unit mass of lead at its boiling point."
+          },
+          "correct_answer": "C",
+          "explanation": "See Q7. Specific latent heat of fusion changes the state of unit mass from solid to liquid at its melting point."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "1986:Q25",
+          "question": "When two objects P and Q are supplied with the same quantity of heat, the temperature change in P is observed to be twice that of Q. The mass of P is half that of Q. The ratio of the specific heat capacity of P to Q is",
+          "has_diagram": false,
+          "options": {
+            "A": "1:4",
+            "B": "4:1",
+            "C": "1:1",
+            "D": "2:1"
+          },
+          "correct_answer": "C",
+          "explanation": "m_p c_p Δθ_p = m_q c_q Δθ_q -> (0.5 m_q) c_p (2 Δθ_q) = m_q c_q Δθ_q -> c_p / c_q = 1:1."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "1987:Q21",
+          "question": "Hot water is added to three times its mass of water at 10°C and the resulting temperature is 20°C. What is the initial temperature of the hot water?",
+          "has_diagram": false,
+          "options": {
+            "A": "100°C",
+            "B": "80°C",
+            "C": "50°C",
+            "D": "40°C"
+          },
+          "correct_answer": "C",
+          "explanation": "m(x - 20) = 3m(20 - 10) -> x - 20 = 30 -> x = 50°C."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "1987:Q22",
+          "question": "22,000J of heat is required to raise the temperature of 1.5kg of paraffin from 20°C to 30°C. Calculate the specific heat capacity of paraffin.",
+          "has_diagram": false,
+          "options": {
+            "A": "1 466 Jkg⁻¹°C⁻¹",
+            "B": "2 933 Jkg⁻¹°C⁻¹",
+            "C": "4 400 Jkg⁻¹°C⁻¹",
+            "D": "5 866 Jkg⁻¹°C⁻¹"
+          },
+          "correct_answer": "A",
+          "explanation": "c = 22 000 / (1.5 x 10) = 1466.7 Jkg⁻¹°C⁻¹."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "1987:Q23",
+          "question": "Calculate the amount of heat required to convert 2kg of ice at -2°C to water at 0°C. (Specific heat capacity of ice = 2 090 Jkg⁻¹°C⁻¹, specific latent heat of fusion = 333 kJkg⁻¹)",
+          "has_diagram": false,
+          "options": {
+            "A": "666 J",
+            "B": "8 360 J",
+            "C": "666 000 J",
+            "D": "674 360 J"
+          },
+          "correct_answer": "D",
+          "explanation": "Q = mcΔθ + mL = 2(2090)(2) + 2(333 000) = 8 360 + 666 000 = 674 360 J."
+        },
+        {
+          "question_number": 21,
+          "exam_reference": "1988:Q17",
+          "question": "The amount of heat needed to raise the temperature of 10kg of copper by 1K is its",
+          "has_diagram": false,
+          "options": {
+            "A": "Specific heat capacity",
+            "B": "Heat capacity",
+            "C": "Latent heat",
+            "D": "Internal energy."
+          },
+          "correct_answer": "B",
+          "explanation": "Heat required to raise the temperature of the entire 10kg mass by 1K is its heat capacity."
+        },
+        {
+          "question_number": 22,
+          "exam_reference": "1988:Q18",
+          "question": "A tap supplies water at 25°C while another supplies water at 75°C. If a man wishes to bathe with water at 40°C, the ratio of the mass of cold water to the mass of hot water required is",
+          "has_diagram": false,
+          "options": {
+            "A": "1:3",
+            "B": "15:8",
+            "C": "7:3",
+            "D": "3:1"
+          },
+          "correct_answer": "C",
+          "explanation": "m1(40 - 25) = m2(75 - 40) -> 15 m1 = 35 m2 -> m1 / m2 = 35 / 15 = 7:3."
+        },
+        {
+          "question_number": 23,
+          "exam_reference": "1989:Q16",
+          "question": "An electric heater is used to melt a block of ice, mass 1.5kg. If the heater is powered by a 12V battery and a current of 20A flows through the coil, calculate the time taken to melt the block of ice at 0°C. (Specific latent heat of fusion of ice = 336 x 10³ Jkg⁻¹)",
+          "has_diagram": false,
+          "options": {
+            "A": "76.0 min",
+            "B": "35.0 min",
+            "C": "21.0 min",
+            "D": "2.9 min"
+          },
+          "correct_answer": "B",
+          "explanation": "IVt = mL -> 12 x 20 x t = 1.5 x 336 000 -> t = 2100 s = 35.0 min."
+        },
+        {
+          "question_number": 24,
+          "exam_reference": "1990:Q18",
+          "question": "1kg of copper is transferred quickly from boiling water to a block of ice. Calculate the mass of ice melted, neglecting heat loss. [Specific heat capacity of copper = 400 Jkg⁻¹K⁻¹ and latent heat of fusion of ice = 333 x 10³ Jkg⁻¹]",
+          "has_diagram": false,
+          "options": {
+            "A": "60g",
+            "B": "67g",
+            "C": "120g",
+            "D": "133g"
+          },
+          "correct_answer": "C",
+          "explanation": "m_i L = m_c c_c Δθ -> m_i (333 000) = 1(400)(100) -> m_i = 0.120 kg = 120g."
+        },
+        {
+          "question_number": 25,
+          "exam_reference": "1991:Q17",
+          "question": "What is the difference in the amount of heat given out by 4kg of steam and 4kg of water when both are cooled from 100°C to 80°C? [The specific latent heat of steam is 2 260 000 Jkg⁻¹, specific heat capacity of water is 4200 Jkg⁻¹K⁻¹]",
+          "has_diagram": false,
+          "options": {
+            "A": "4 200 J",
+            "B": "2 260 000 J",
+            "C": "9 040 000 J",
+            "D": "9 380 000 J"
+          },
+          "correct_answer": "C",
+          "explanation": "The difference is simply the latent heat of condensation of 4kg of steam: mL = 4 x 2 260 000 = 9 040 000 J."
+        },
+        {
+          "question_number": 26,
+          "exam_reference": "1991:Q18",
+          "question": "How long does it take a 750-W heater to raise the temperature of 1kg of water from 20°C to 50°C? [Specific heat capacity of water = 4 200 Jkg⁻¹K⁻¹]",
+          "has_diagram": false,
+          "options": {
+            "A": "84s",
+            "B": "112s",
+            "C": "168s",
+            "D": "280s"
+          },
+          "correct_answer": "C",
+          "explanation": "Pt = mcΔθ -> 750t = 1 x 4200 x 30 -> t = 168s."
+        },
+        {
+          "question_number": 27,
+          "exam_reference": "1992:Q17",
+          "question": "How much heat is absorbed when a block of copper of mass 0.05kg and specific heat capacity 390 Jkg⁻¹K⁻¹ is heated from 20°C to 70°C?",
+          "has_diagram": false,
+          "options": {
+            "A": "3.98 x 10¹ J",
+            "B": "9.75 x 10² J",
+            "C": "3.98 x 10³ J",
+            "D": "9.75 x 10³ J"
+          },
+          "correct_answer": "B",
+          "explanation": "Q = mcΔθ = 0.05 x 390 x (70 - 20) = 975 J = 9.75 x 10² J."
+        },
+        {
+          "question_number": 28,
+          "exam_reference": "1993:Q17",
+          "question": "200g of water at 90°C is mixed with 100g of water at 30°C. What is the final temperature?",
+          "has_diagram": false,
+          "options": {
+            "A": "50°C",
+            "B": "60°C",
+            "C": "70°C",
+            "D": "80°C"
+          },
+          "correct_answer": "C",
+          "explanation": "200(90 - θ) = 100(θ - 30) -> 180 - 2θ = θ - 30 -> 3θ = 210 -> θ = 70°C."
+        },
+        {
+          "question_number": 29,
+          "exam_reference": "1993:Q19",
+          "question": "The melting point of a solid is given at 80°C. If 10⁵ J of heat energy is required at this temperature to melt 10g of the solid, the specific latent heat of fusion of the solid is",
+          "has_diagram": false,
+          "options": {
+            "A": "1.00 x 10³ Jkg⁻¹",
+            "B": "1.25 x 10⁵ Jkg⁻¹",
+            "C": "1.00 x 10⁷ Jkg⁻¹",
+            "D": "8.00 x 10⁸ Jkg⁻¹"
+          },
+          "correct_answer": "C",
+          "explanation": "L = Q / m = 10⁵ / 0.01 = 1.00 x 10⁷ Jkg⁻¹."
+        },
+        {
+          "question_number": 30,
+          "exam_reference": "1994:Q22",
+          "question": "When 100g of liquid L1 at 78°C was mixed with Xg of liquid L2 at 50°C, the final temperature was 66°C. Given that the specific heat capacity of L2 is half that of L1, find X.",
+          "has_diagram": false,
+          "options": {
+            "A": "50g",
+            "B": "100g",
+            "C": "150g",
+            "D": "200g"
+          },
+          "correct_answer": "C",
+          "explanation": "100(2)(78 - 66) = X(1)(66 - 50) -> 2400 = 16X -> X = 150g."
+        },
+        {
+          "question_number": 31,
+          "exam_reference": "1994:Q24",
+          "question": "Heat is supplied to a test tube containing 100g of ice at its melting point. The ice melts completely in 1 min. What is the power rating of the source of heat? (Latent heat of fusion of ice = 336 Jg⁻¹)",
+          "has_diagram": false,
+          "options": {
+            "A": "336W",
+            "B": "450W",
+            "C": "560W",
+            "D": "600W"
+          },
+          "correct_answer": "C",
+          "explanation": "P = mL / t = (100 x 336) / 60 = 560W."
+        },
+        {
+          "question_number": 32,
+          "exam_reference": "1995:Q22",
+          "question": "An electric kettle with negligible heat capacity is rated at 2 000W. If 2.0kg of water is put in it, how long will it take the temperature of water to rise from 20°C to 100°C? [specific heat capacity of water = 4200 Jkg⁻¹K⁻¹]",
+          "has_diagram": false,
+          "options": {
+            "A": "420s",
+            "B": "336s",
+            "C": "168s",
+            "D": "84s"
+          },
+          "correct_answer": "B",
+          "explanation": "t = (2.0 x 4200 x 80) / 2000 = 336s."
+        },
+        {
+          "question_number": 33,
+          "exam_reference": "1995:Q24",
+          "question": "A quantity of ice at -10°C is heated until the temperature of the heating vessel is 90°C. Which of the following constants is NOT required to calculate the total heat absorbed?",
+          "has_diagram": false,
+          "options": {
+            "A": "Specific heat capacity of ice",
+            "B": "Specific heat capacity of water",
+            "C": "Specific latent heat of fusion",
+            "D": "Specific latent heat of vaporization."
+          },
+          "correct_answer": "D",
+          "explanation": "Since the final temperature is 90°C (below boiling point 100°C), no vaporization occurs."
+        },
+        {
+          "question_number": 34,
+          "exam_reference": "1997:Q21",
+          "question": "Equal masses of copper and rubber are raised to the same temperature. After some time, the copper was observed to be at a lower temperature because",
+          "has_diagram": false,
+          "options": {
+            "A": "the specific heat capacity of copper is lower than that of rubber",
+            "B": "copper expands more than rubber",
+            "C": "the specific heat capacity of rubber is lower than that of copper",
+            "D": "rubber expands more than copper"
+          },
+          "correct_answer": "A",
+          "explanation": "Copper has a lower specific heat capacity than rubber, so it stores less heat and cools down faster."
+        },
+        {
+          "question_number": 35,
+          "exam_reference": "1997:Q23",
+          "question": "A mass of a liquid at 30°C is mixed with a mass of the same liquid at 70°C and the temperature of the mixture is 45°C. Find the ratio of the mass of the cold liquid to the mass of the other liquid.",
+          "has_diagram": false,
+          "options": {
+            "A": "3:5",
+            "B": "5:3",
+            "C": "3:7",
+            "D": "7:3"
+          },
+          "correct_answer": "B",
+          "explanation": "m_c(45 - 30) = m_h(70 - 45) -> 15 m_c = 25 m_h -> m_c / m_h = 25 / 15 = 5:3."
+        },
+        {
+          "question_number": 36,
+          "exam_reference": "1997:Q24",
+          "question": "A heating coil rated at 1000W is used to boil off 0.5 kg of boiling water. The time taken to boil off the water is [Specific latent heat of vaporization of water = 2.3 x 10⁶ Jkg⁻¹]",
+          "has_diagram": false,
+          "options": {
+            "A": "1.15 x 10⁹ s",
+            "B": "1.15 x 10⁷ s",
+            "C": "1.15 x 10⁵ s",
+            "D": "1.15 x 10³ s"
+          },
+          "correct_answer": "D",
+          "explanation": "t = mL / P = (0.5 x 2.3 x 10⁶) / 1000 = 1150 s = 1.15 x 10³ s."
+        },
+        {
+          "question_number": 37,
+          "exam_reference": "1997:Q25",
+          "question": "What happens when a certain quantity of pure ice is completely changed to water at 0°C?",
+          "has_diagram": false,
+          "options": {
+            "A": "Latent heat is absorbed, the mass remains constant and the volume decreases.",
+            "B": "Latent heat is given out, the mass remains constant and the volume decreases.",
+            "C": "Latent heat is given out, the mass increases and the volume remains constant.",
+            "D": "Latent heat is absorbed, the mass decreases and the volume increases."
+          },
+          "correct_answer": "A",
+          "explanation": "Ice absorbs latent heat to melt, mass is conserved, and ice contracts on melting (volume decreases)."
+        },
+        {
+          "question_number": 38,
+          "exam_reference": "1998:Q20",
+          "question": "A 500W heater is used to heat 0.6kg of water from 25°C to 100°C in t1 seconds. If another 1000W heater is used to heat 0.2kg of water from 10°C to 100°C in t2 seconds, find t1/t2.",
+          "has_diagram": false,
+          "options": {
+            "A": "50",
+            "B": "5",
+            "C": "5/4",
+            "D": "1/5"
+          },
+          "correct_answer": "B",
+          "explanation": "500 t1 = 0.6 c (75) = 45c -> t1 = 0.09c. 1000 t2 = 0.2 c (90) = 18c -> t2 = 0.018c. t1 / t2 = 0.09 / 0.018 = 5."
+        },
+        {
+          "question_number": 39,
+          "exam_reference": "1998:Q21",
+          "question": "How many grams of water at 17°C must be added to 42g of ice at 0°C to melt the ice completely? [Specific latent heat of fusion of ice = 3.4 x 10⁵ Jkg⁻¹, Specific heat capacity of water = 4 200 Jkg⁻¹K⁻¹]",
+          "has_diagram": false,
+          "options": {
+            "A": "200g",
+            "B": "300g",
+            "C": "320g",
+            "D": "400g"
+          },
+          "correct_answer": "A",
+          "explanation": "m_w (4200)(17) = 42 (3.4 x 10⁵) -> m_w = (42 x 340 000) / (4200 x 17) = 200g."
+        },
+        {
+          "question_number": 40,
+          "exam_reference": "1999:Q11",
+          "question": "A piece of substance of specific heat capacity 450 Jkg⁻¹K⁻¹ falls through a vertical distance of 20m from rest. Calculate the rise in temperature of the substance on hitting the ground when all its energies are converted into heat.",
+          "has_diagram": false,
+          "options": {
+            "A": "2/9 °C",
+            "B": "4/9 °C",
+            "C": "9/4 °C",
+            "D": "9/2 °C"
+          },
+          "correct_answer": "B",
+          "explanation": "mgh = mcΔθ -> Δθ = gh / c = (10 x 20) / 450 = 4/9 °C."
+        },
+        {
+          "question_number": 41,
+          "exam_reference": "1999:Q24",
+          "question": "Calculate the mass of ice that would melt when 2kg of copper is quickly transferred from boiling water to a block of ice without heat loss. [Specific heat capacity of copper = 400 Jkg⁻¹K⁻¹; Latent heat of fusion of ice = 3.3 x 10⁵ Jkg⁻¹]",
+          "has_diagram": false,
+          "options": {
+            "A": "8/33 kg",
+            "B": "33/80 kg",
+            "C": "80/33 kg",
+            "D": "33/8 kg"
+          },
+          "correct_answer": "A",
+          "explanation": "m (3.3 x 10⁵) = 2 x 400 x 100 -> m = 80 000 / 330 000 = 8/33 kg."
+        },
+        {
+          "question_number": 42,
+          "exam_reference": "2003:Q25",
+          "question": "A 2 000W electric heater is used to heat a metal object of mass 5kg initially at 10°C. If a temperature rise of 30°C is obtained after 10min, the heat capacity of the material is",
+          "has_diagram": false,
+          "options": {
+            "A": "6.0 x 10⁴ J°C⁻¹",
+            "B": "4.0 x 10⁴ J°C⁻¹",
+            "C": "1.2 x 10⁴ J°C⁻¹",
+            "D": "8.0 x 10³ J°C⁻¹"
+          },
+          "correct_answer": "B",
+          "explanation": "Heat capacity C = Pt / Δθ = (2000 x 600) / 30 = 4.0 x 10⁴ J°C⁻¹. (Note: Book key prints 42D = 8000 Jkg⁻¹°C⁻¹ which is specific heat capacity c)."
+        },
+        {
+          "question_number": 43,
+          "exam_reference": "2004:Q39",
+          "question": "A 50W electric heater is used to heat a metal block of mass 5kg. If in 10 minutes a temperature rise of 12°C is achieved, the specific heat capacity of the metal is",
+          "has_diagram": false,
+          "options": {
+            "A": "500 Jkg⁻¹K⁻¹",
+            "B": "130 Jkg⁻¹K⁻¹",
+            "C": "390 Jkg⁻¹K⁻¹",
+            "D": "400 Jkg⁻¹K⁻¹"
+          },
+          "correct_answer": "A",
+          "explanation": "c = Pt / (mΔθ) = (50 x 600) / (5 x 12) = 500 Jkg⁻¹K⁻¹."
+        },
+        {
+          "question_number": 44,
+          "exam_reference": "2005:Q45",
+          "question": "10⁶ J of heat is required to boil off completely 2kg of a certain liquid. Neglecting heat lost to the surroundings, the latent heat of vaporization of the liquid is",
+          "has_diagram": false,
+          "options": {
+            "A": "5.0 x 10⁵ Jkg⁻¹",
+            "B": "2.0 x 10⁵ Jkg⁻¹",
+            "C": "5.0 x 10⁶ Jkg⁻¹",
+            "D": "2.0 x 10⁶ Jkg⁻¹"
+          },
+          "correct_answer": "A",
+          "explanation": "L = Q / m = 10⁶ / 2 = 5.0 x 10⁵ Jkg⁻¹."
+        },
+        {
+          "question_number": 45,
+          "exam_reference": "2006:Q43",
+          "question": "An immersion heater rated 2.0A, 240V is used to boil water from temperature 52°C to 100°C. If the mass of the water is 2.5kg, determine the time taken to boil the water.",
+          "has_diagram": false,
+          "options": {
+            "A": "1.05 x 10⁵ s",
+            "B": "1.05 x 10⁴ s",
+            "C": "1.05 x 10³ s",
+            "D": "1.05 x 10² s"
+          },
+          "correct_answer": "C",
+          "explanation": "IVt = mcΔθ -> 2 x 240 x t = 2.5 x 4200 x (100 - 52) -> 480t = 504 000 -> t = 1050 s = 1.05 x 10³ s."
+        },
+        {
+          "question_number": 46,
+          "exam_reference": "2006:Q45",
+          "question": "A drop of petrol makes a finger colder than a drop of water would because",
+          "has_diagram": false,
+          "options": {
+            "A": "petrol takes its latent heat of fusion from the finger",
+            "B": "petrol takes its latent heat of vaporization from the finger",
+            "C": "water has higher surface tension",
+            "D": "water is more viscous than petrol."
+          },
+          "correct_answer": "B",
+          "explanation": "Petrol is more volatile and evaporates rapidly, absorbing latent heat of vaporization from the skin."
+        },
+        {
+          "question_number": 47,
+          "exam_reference": "2007:Q40",
+          "question": "2kg of water is heated with a heating coil which draws 3.5 A from a 200V mains for 2 minutes. What is the increase in temperature of the water? [Specific heat capacity of water = 4 200 Jkg⁻¹K⁻¹]",
+          "has_diagram": false,
+          "options": {
+            "A": "25°C",
+            "B": "15°C",
+            "C": "10°C",
+            "D": "30°C"
+          },
+          "correct_answer": "C",
+          "explanation": "Δθ = IVt / mc = (3.5 x 200 x 120) / (2 x 4200) = 84 000 / 8400 = 10°C."
+        },
+        {
+          "question_number": 48,
+          "exam_reference": "2008:Q22",
+          "question": "A block of aluminium is heated electrically by a 25 W heater. If the temperature rises by 10°C in 5 minutes, the heat capacity of the aluminium is",
+          "has_diagram": false,
+          "options": {
+            "A": "850 JK⁻¹",
+            "B": "750 JK⁻¹",
+            "C": "650 JK⁻¹",
+            "D": "500 JK⁻¹"
+          },
+          "correct_answer": "B",
+          "explanation": "C = Pt / Δθ = (25 x 300) / 10 = 750 JK⁻¹."
+        },
+        {
+          "question_number": 49,
+          "exam_reference": "2009:Q21",
+          "question": "An electric heater 220V, 1000W is immersed into a bucket full of water. Calculate the mass of water if the temperature changes from 30°C to 100°C and the current flows for 300 seconds. [specific heat capacity of water = 4200 Jkg⁻¹K⁻¹]",
+          "has_diagram": false,
+          "options": {
+            "A": "428 kg",
+            "B": "42.86 kg",
+            "C": "1.02 kg",
+            "D": "7.14 kg"
+          },
+          "correct_answer": "C",
+          "explanation": "m = Pt / (cΔθ) = (1000 x 300) / (4200 x 70) = 1.02 kg."
+        },
+        {
+          "question_number": 50,
+          "exam_reference": "2009:Q23",
+          "question": "A heating coil rated 1000 W is used to boil off completely 2kg of boiling water. The time required to boil off the water is [specific latent heat of vaporization of water = 2.3 x 10⁶ Jkg⁻¹]",
+          "has_diagram": false,
+          "options": {
+            "A": "1.15 x 10⁴ s",
+            "B": "1.15 x 10³ s",
+            "C": "4.6 x 10⁴ s",
+            "D": "4.6 x 10³ s"
+          },
+          "correct_answer": "D",
+          "explanation": "t = (2 x 2.3 x 10⁶) / 1000 = 4.6 x 10³ s."
+        },
+        {
+          "question_number": 51,
+          "exam_reference": "2011:Q16",
+          "question": "A block of aluminium is heated electrically by a 30W heater. If the temperature rises by 10°C in 5 minutes, the heat capacity of the aluminium is",
+          "has_diagram": false,
+          "options": {
+            "A": "100 JK⁻¹",
+            "B": "200 JK⁻¹",
+            "C": "900 JK⁻¹",
+            "D": "90 JK⁻¹"
+          },
+          "correct_answer": "C",
+          "explanation": "C = (30 x 300) / 10 = 900 JK⁻¹."
+        },
+        {
+          "question_number": 52,
+          "exam_reference": "2012:Q22",
+          "question": "Calculate the temperature change when 500 J of heat is supplied to 100g of water. [specific heat capacity of water = 4 200 Jkg⁻¹K⁻¹]",
+          "has_diagram": false,
+          "options": {
+            "A": "12.1°C",
+            "B": "2.1°C",
+            "C": "1.2°C",
+            "D": "0.1°C"
+          },
+          "correct_answer": "C",
+          "explanation": "Δθ = 500 / (0.1 x 4200) = 1.19°C (~1.2°C)."
+        },
+        {
+          "question_number": 53,
+          "exam_reference": "2012:Q24",
+          "question": "The quantity of heat energy required to melt completely 1kg of ice at -30°C is [latent heat of fusion = 3.5 x 10⁵ Jkg⁻¹, specific heat capacity of ice = 2.1 x 10³ Jkg⁻¹K⁻¹]",
+          "has_diagram": false,
+          "options": {
+            "A": "4.13 x 10⁶ J",
+            "B": "4.13 x 10⁵ J",
+            "C": "3.56 x 10⁴ J",
+            "D": "3.56 x 10² J"
+          },
+          "correct_answer": "B",
+          "explanation": "Q = 1(2.1 x 10³)(30) + 1(3.5 x 10⁵) = 63 000 + 350 000 = 4.13 x 10⁵ J."
+        },
+        {
+          "question_number": 54,
+          "exam_reference": "2013:Q19",
+          "question": "Two liquids X and Y having the same mass are supplied with the same quantity of heat. If the temperature rise in X is twice that of Y, the ratio of specific heat capacity of X to that of Y is",
+          "has_diagram": false,
+          "options": {
+            "A": "2:1",
+            "B": "1:2",
+            "C": "4:1",
+            "D": "1:4"
+          },
+          "correct_answer": "B",
+          "explanation": "m c_x (2Δθ) = m c_y (Δθ) -> c_x / c_y = 1:2."
+        },
+        {
+          "question_number": 55,
+          "exam_reference": "2014:Q22",
+          "question": "The quantity of heat needed to raise the temperature of a body by 1K is the body's",
+          "has_diagram": false,
+          "options": {
+            "A": "internal energy",
+            "B": "specific heat",
+            "C": "latent heat of fusion",
+            "D": "heat capacity."
+          },
+          "correct_answer": "D",
+          "explanation": "See Q4. Heat capacity is the heat needed to raise the temperature of the entire body by 1K."
+        },
+        {
+          "question_number": 56,
+          "exam_reference": "2015:Q14",
+          "question": "A block of aluminium of mass m is heated electrically by a 25W heater. If the temperature rises by 10°C in 5 minutes, calculate the heat capacity of the aluminium.",
+          "has_diagram": false,
+          "options": {
+            "A": "750 JK⁻¹",
+            "B": "1 250 JK⁻¹",
+            "C": "125 JK⁻¹",
+            "D": "50 JK⁻¹"
+          },
+          "correct_answer": "A",
+          "explanation": "See Q48. C = (25 x 300) / 10 = 750 JK⁻¹."
+        },
+        {
+          "question_number": 57,
+          "exam_reference": "2016:Q8",
+          "question": "Calculate the energy required to raise the temperature of a liquid of mass 15kg from 50°C to 100°C [specific heat capacity of the liquid = 960 Jkg⁻¹K⁻¹]",
+          "has_diagram": false,
+          "options": {
+            "A": "720 000 J",
+            "B": "360 000 J",
+            "C": "144 000 J",
+            "D": "72 000 J"
+          },
+          "correct_answer": "A",
+          "explanation": "Q = mcΔθ = 15 x 960 x (100 - 50) = 720 000 J."
+        },
+        {
+          "question_number": 58,
+          "exam_reference": "2017:Q3",
+          "question": "The quantity of heat required to raise the temperature of unit mass of a substance through unit temperature is",
+          "has_diagram": false,
+          "options": {
+            "A": "specific heat capacity",
+            "B": "specific heat of fusion",
+            "C": "specific heat of fission",
+            "D": "specific heat of sublimation"
+          },
+          "correct_answer": "A",
+          "explanation": "See Q4. This is the definition of specific heat capacity."
+        },
+        {
+          "question_number": 59,
+          "exam_reference": "2018:Q11",
+          "question": "Water of mass 120g at 50°C is added to 200g of water at 0°C and the mixture is well stirred. Calculate the temperature of the mixture. [Neglect heat losses to the surroundings]",
+          "has_diagram": false,
+          "options": {
+            "A": "60°C",
+            "B": "40°C",
+            "C": "25°C",
+            "D": "10°C"
+          },
+          "correct_answer": "C",
+          "explanation": "120(50 - t) = 200(t - 0) -> 6000 = 320t -> t = 18.75°C. (Book notes no correct option; 25°C is closest)."
+        },
+        {
+          "question_number": 60,
+          "exam_reference": "2018:Q37",
+          "question": "A 500W heater is used to heat 0.6kg of water from 25°C to 100°C in t1 seconds. If another 1000W heater is used to heat 0.2kg of water from 10°C to 100°C in t2 seconds, find t1/t2.",
+          "has_diagram": false,
+          "options": {
+            "A": "50",
+            "B": "5",
+            "C": "4/5",
+            "D": "1/5"
+          },
+          "correct_answer": "B",
+          "explanation": "See Q38. t1 / t2 = 0.090 / 0.018 = 5."
+        },
+        {
+          "question_number": 61,
+          "exam_reference": "2018:Q39",
+          "question": "Calculate the mass of ice that would melt when 2kg of copper is quickly transferred from boiling water to a block of ice without heat loss. [Specific heat capacity of copper = 400 Jkg⁻¹K⁻¹, latent heat of fusion of ice = 3.3 x 10⁵ Jkg⁻¹]",
+          "has_diagram": false,
+          "options": {
+            "A": "8/33 kg",
+            "B": "33/80 kg",
+            "C": "80/33 kg",
+            "D": "33/8 kg"
+          },
+          "correct_answer": "A",
+          "explanation": "See Q41. m = (2 x 400 x 100) / (3.3 x 10⁵) = 8/33 kg."
+        }
+      ]
+    },
+    {
+      "chapter": 16,
+      "title": "CHANGE OF STATE, VAPOURS",
+      "total_questions": 50,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "1978:Q15",
+          "question": "The statements below were made by some students describing what happened during the determination of the melting point of solids: 1. The temperature of the solid was constant until melting started. 2. The temperature of the solid rose until melting started. 3. During melting, the temperature was rising. 4. During melting, the temperature was constant. 5. The temperature continued to rise after all solid had melted. 6. The temperature stopped rising after all the solid had melted. Which of the following gives correct statements in the right order?",
+          "has_diagram": false,
+          "options": {
+            "A": "2, 4 and 5",
+            "B": "2, 3 and 6",
+            "C": "1, 3 and 6",
+            "D": "1, 3 and 5",
+            "E": "1, 4 and 5"
+          },
+          "correct_answer": "A",
+          "explanation": "On heating a pure solid, temperature rises until melting starts (2), remains constant during melting (4), and rises again once all the solid has melted (5)."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "1979:Q5",
+          "question": "The temperature at which the water vapour present in the air saturates the air and begins to condense is known as",
+          "has_diagram": false,
+          "options": {
+            "A": "boiling point",
+            "B": "melting point",
+            "C": "triple point",
+            "D": "dew point",
+            "E": "critical temperature."
+          },
+          "correct_answer": "D",
+          "explanation": "Dew point is the temperature at which the water vapour in air is just sufficient to saturate it and begins to condense."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "1979:Q10",
+          "question": "When the vapour of a substance is in equilibrium with its own liquid, it is said to be",
+          "has_diagram": false,
+          "options": {
+            "A": "gaseous",
+            "B": "unsaturated",
+            "C": "liquefied",
+            "D": "diffused",
+            "E": "saturated"
+          },
+          "correct_answer": "E",
+          "explanation": "A vapour in dynamic equilibrium with its own liquid is a saturated vapour."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "1980:Q16",
+          "question": "A pressure cooker saves both time and fuel in cooking because inside the cooker, the",
+          "has_diagram": false,
+          "options": {
+            "A": "boiling point of water is raised",
+            "B": "pressure is constant",
+            "C": "heat is completely trapped",
+            "D": "temperature is evenly distributed",
+            "E": "volume of steam varies"
+          },
+          "correct_answer": "A",
+          "explanation": "Increased pressure inside the cooker raises the boiling point of water above 100°C, cooking food faster."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "1980:Q32",
+          "question": "Heat is supplied to a block of ice at 0°C until half of it has melted. Which of the following statements is true?",
+          "has_diagram": false,
+          "options": {
+            "A": "The temperature rises and the ice expands",
+            "B": "The temperature remains constant and the volume of ice decreases",
+            "C": "The ice gives out heat as it melts",
+            "D": "The mass remains constant and the temperature increases",
+            "E": "The mass decreases because some heat is lost to the atmosphere."
+          },
+          "correct_answer": "B",
+          "explanation": "During melting, temperature stays constant at 0°C and ice contracts (volume decreases) as it turns into water."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "1981:Q2",
+          "question": "A vapour is said to be saturated when",
+          "has_diagram": false,
+          "options": {
+            "A": "more molecules return to the liquid than leave it",
+            "B": "a dynamic equilibrium exists between the liquid molecules and the vapour molecules at a given temperature",
+            "C": "the vapour pressure is atmospheric",
+            "D": "the temperature of the vapour varies",
+            "E": "all molecules are moving with the same speed."
+          },
+          "correct_answer": "B",
+          "explanation": "Saturation occurs when the rate of evaporation equals the rate of condensation (dynamic equilibrium)."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "1981:Q16",
+          "question": "Heat was supplied to a block of ice at 0°C until half of it melted. Which of the following statements is true?",
+          "has_diagram": false,
+          "options": {
+            "A": "The temperature rises and the ice expands",
+            "B": "The temperature remains constant and the volume of the ice decreases.",
+            "C": "The ice gives out heat as it melts and the temperature decreases",
+            "D": "The mass remains constant and the temperature increases",
+            "E": "The temperature decreases because some heat is lost."
+          },
+          "correct_answer": "B",
+          "explanation": "See Q5. Temperature remains constant at 0°C while volume decreases."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "1981:Q37",
+          "question": "Change of state is accompanied by change of",
+          "has_diagram": false,
+          "options": {
+            "A": "temperature",
+            "B": "volume",
+            "C": "heat content",
+            "D": "temperature and volume",
+            "E": "volume and heat content"
+          },
+          "correct_answer": "E",
+          "explanation": "During a change of state, temperature stays constant while latent heat changes the heat content and volume changes."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "1983:Q44",
+          "question": "Which of the following may be used to determine relative humidity in a physics laboratory? I. Manometer II. Wet-and-dry bulb hygrometer III. Hair hygrometer IV. A hydrometer",
+          "has_diagram": false,
+          "options": {
+            "A": "I only",
+            "B": "II and III only",
+            "C": "II only",
+            "D": "III only",
+            "E": "II, III and IV only"
+          },
+          "correct_answer": "B",
+          "explanation": "Hygrometers (wet-and-dry bulb and hair hygrometer) measure relative humidity."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "1984:Q17",
+          "question": "Dew point is the temperature at which water vapour in the atmosphere",
+          "has_diagram": false,
+          "options": {
+            "A": "Turns into steam",
+            "B": "Solidifies into ice pellets",
+            "C": "First condenses into liquid form",
+            "D": "Is just sufficient to cause cooling",
+            "E": "Has a relative humidity of fifty percent."
+          },
+          "correct_answer": "C",
+          "explanation": "See Q2. At dew point, atmospheric water vapour saturates the air and first begins to condense into liquid. (Book key lists 10D)."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "1984:Q19",
+          "question": "If a solid changes directly into a gas when heat is applied the process is called",
+          "has_diagram": false,
+          "options": {
+            "A": "Vaporization",
+            "B": "Evaporation",
+            "C": "Sublimation",
+            "D": "Ionization",
+            "E": "Conversion."
+          },
+          "correct_answer": "C",
+          "explanation": "Sublimation is the direct transition from solid to gas without passing through the liquid phase."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "1985:Q25",
+          "question": "Which of the following statements is NOT correct?",
+          "has_diagram": false,
+          "options": {
+            "A": "Boiling occurs when the saturated vapour pressure of the liquid involved equals the external pressure.",
+            "B": "Both the boiling point and the saturated vapour pressure of a given liquid depend on the external pressure.",
+            "C": "The saturated vapour pressure rises with increase in temperature.",
+            "D": "The saturated vapour pressure is independent of the volume available for the vapour.",
+            "E": "It is possible to boil water at a lower temperature than 100°C at high altitude."
+          },
+          "correct_answer": "B",
+          "explanation": "Saturated vapour pressure depends only on temperature and the nature of the liquid, not on external pressure. (Note: Book key prints 12A while explaining why B is false)."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "1986:Q19",
+          "question": "In an experiment in which molten naphthalene is allowed to cool, the cooling curve in figure 5 was obtained. The temperature 80°C is known as the",
+          "has_diagram": true,
+          "diagram_description": "Cooling curve of naphthalene showing temperature dropping from 100°C to a flat plateau at 80°C before dropping further to 60°C.",
+          "options": {
+            "A": "Cooling temperature",
+            "B": "Boiling point",
+            "C": "Melting point",
+            "D": "Vaporization point"
+          },
+          "correct_answer": "C",
+          "explanation": "The constant-temperature plateau at 80°C is the freezing/melting point of naphthalene."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "1986:Q21",
+          "question": "Which of the following is common to evaporation and boiling? They",
+          "has_diagram": false,
+          "options": {
+            "A": "Take place at any temperature",
+            "B": "Are surface phenomena",
+            "C": "Involve change of state",
+            "D": "Take place at a definite pressure."
+          },
+          "correct_answer": "C",
+          "explanation": "Both evaporation and boiling involve a change of state from liquid to vapour."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "1988:Q19",
+          "question": "Which of the following graphs clearly illustrates the temperature change which takes place as a piece of ice at -10°C is heated slowly?",
+          "has_diagram": true,
+          "diagram_description": "Four heating curves of temperature vs time; A rises from -10°C to 0°C, plateaus at 0°C, rises to 100°C, and plateaus at 100°C.",
+          "options": {
+            "A": "Graph A (plateaus at 0°C and 100°C)",
+            "B": "Graph B",
+            "C": "Graph C",
+            "D": "Graph D"
+          },
+          "correct_answer": "A",
+          "explanation": "Temperature rises from -10°C to 0°C, stays constant at 0°C during melting, rises to 100°C, and stays constant at 100°C during boiling."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "1989:Q18",
+          "question": "Which of the following correctly represents the variation of the saturated vapour pressure of water with temperature?",
+          "has_diagram": true,
+          "diagram_description": "Four SVP vs Temp(°C) graphs; A is an upward-curving exponential-like curve.",
+          "options": {
+            "A": "Graph A (upward curving non-linear increase)",
+            "B": "Graph B",
+            "C": "Graph C",
+            "D": "Graph D"
+          },
+          "correct_answer": "A",
+          "explanation": "SVP increases non-linearly (exponentially) with temperature and does not obey ideal gas laws."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "1990:Q19",
+          "question": "Which of the following conditions will make water boil at a temperature of 100°C when the atmospheric pressure is 750mm Hg?",
+          "has_diagram": false,
+          "options": {
+            "A": "Increase the external pressure",
+            "B": "Reduce the external pressure",
+            "C": "Heat more rapidly at the same pressure",
+            "D": "Reduce the external pressure by a quarter."
+          },
+          "correct_answer": "A",
+          "explanation": "At 750mmHg (< 760mmHg), water boils below 100°C; increasing external pressure to 760mmHg raises the boiling point back to 100°C."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "1991:Q20",
+          "question": "The saturated vapour pressure of a liquid increases as the",
+          "has_diagram": false,
+          "options": {
+            "A": "Volume of the liquid increases",
+            "B": "Volume of the liquid decreases",
+            "C": "Temperature of the liquid increases",
+            "D": "Temperature of the liquid decreases"
+          },
+          "correct_answer": "C",
+          "explanation": "SVP increases as the temperature of the liquid increases."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "1992:Q18",
+          "question": "A block of ice floats on water inside a container. If the block of ice gets completely melted, the level of water in the container will",
+          "has_diagram": false,
+          "options": {
+            "A": "Increase",
+            "B": "Remain the same",
+            "C": "Decrease",
+            "D": "First decrease and then increase"
+          },
+          "correct_answer": "B",
+          "explanation": "A floating ice block displaces a weight of water equal to its own weight, so when it melts into water of that exact volume, the water level remains the same. (Book key lists 19C)."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "1993:Q18",
+          "question": "A block of ice at 0°C is put in an open vessel and heated uniformly until half the water boils off. Which of the following graphs best illustrates the change in temperature during the process?",
+          "has_diagram": true,
+          "diagram_description": "Four Temp vs time graphs; B starts with a horizontal plateau at 0°C, rises linearly to 100°C, and plateaus at 100°C.",
+          "options": {
+            "A": "Graph A",
+            "B": "Graph B (plateau at 0°C, rise, plateau at 100°C)",
+            "C": "Graph C",
+            "D": "Graph D"
+          },
+          "correct_answer": "B",
+          "explanation": "See Q15. Starts melting at 0°C (flat), heats to 100°C (sloping up), then boils at 100°C (flat)."
+        },
+        {
+          "question_number": 21,
+          "exam_reference": "1994:Q25",
+          "question": "If a room is saturated with water vapour, the temperature of the room must be",
+          "has_diagram": false,
+          "options": {
+            "A": "at 0°C",
+            "B": "above the dew point",
+            "C": "at 100°C",
+            "D": "below or at the dew point"
+          },
+          "correct_answer": "D",
+          "explanation": "Air is saturated when its temperature is at or below the dew point."
+        },
+        {
+          "question_number": 22,
+          "exam_reference": "1995:Q25",
+          "question": "Which of the following statements give the TRUE differences between evaporation and boiling? I. Evaporation occurs at all temperatures while boiling occurs at a fixed temperature for a given pressure. II. Evaporation is a surface phenomenon while boiling is an interior phenomenon. III. Evaporation is affected by surface area while boiling is not.",
+          "has_diagram": false,
+          "options": {
+            "A": "I and II only",
+            "B": "I and III only",
+            "C": "II and III only",
+            "D": "I, II and III."
+          },
+          "correct_answer": "B",
+          "explanation": "Boiling occurs throughout the entire bulk of the liquid (including the surface), not strictly the interior; I and III are strictly true."
+        },
+        {
+          "question_number": 23,
+          "exam_reference": "1997:Q26",
+          "question": "The correct cooling curve for a molten substance such as naphthalene is represented by",
+          "has_diagram": true,
+          "diagram_description": "Four Temp vs time cooling curves; D drops, plateaus horizontally during solidification, then drops again.",
+          "options": {
+            "A": "Graph A",
+            "B": "Graph B",
+            "C": "Graph C",
+            "D": "Graph D (falls, horizontal plateau, falls)"
+          },
+          "correct_answer": "D",
+          "explanation": "See Q13. A pure molten substance cools, remains at constant freezing temperature while solidifying, then cools further."
+        },
+        {
+          "question_number": 24,
+          "exam_reference": "1998:Q22",
+          "question": "A vapour is said to be saturated when",
+          "has_diagram": false,
+          "options": {
+            "A": "More molecules return to the liquid than the amount that left it.",
+            "B": "A dynamic equilibrium exists between the molecules of the liquid and the vapour molecules at a given temperature.",
+            "C": "The vapour pressure is equal to the atmospheric pressure",
+            "D": "All molecules are moving with the same speed in all directions at a given temperature."
+          },
+          "correct_answer": "B",
+          "explanation": "See Q6. Dynamic equilibrium between liquid and vapour molecules defines saturation."
+        },
+        {
+          "question_number": 25,
+          "exam_reference": "1999:Q16",
+          "question": "I. A liquid boils when its saturated vapour pressure is equal to the external pressure. II. Dissolved substances in pure water lead to increase in the boiling point. III. When the external pressure is increased, the boiling point increases. IV. Dissolved substances in pure water decrease the boiling point. Which combination of the above are peculiarities of the boiling point of a liquid?",
+          "has_diagram": false,
+          "options": {
+            "A": "I, II and III",
+            "B": "I, II, III and IV",
+            "C": "I, II and IV",
+            "D": "II, III and IV."
+          },
+          "correct_answer": "A",
+          "explanation": "Statements I, II, and III are true; impurities elevate boiling point and lower melting point."
+        },
+        {
+          "question_number": 26,
+          "exam_reference": "2000:Q15",
+          "question": "The readings above are for three consecutive days from a wet and dry bulb hygrometer (Day 1: Dry 30°C, Wet 22°C; Day 2: Dry 29°C, Wet 22°C; Day 3: Dry 25°C, Wet 21°C). It can be concluded that the relative humidity for the three days",
+          "has_diagram": false,
+          "options": {
+            "A": "Increased steadily",
+            "B": "Remained unchanged",
+            "C": "Was least on day 1",
+            "D": "Decreased steadily"
+          },
+          "correct_answer": "C",
+          "explanation": "Temperature differences (Dry - Wet): Day 1 = 8°C (least RH), Day 2 = 7°C, Day 3 = 4°C (highest RH). (Book key lists 26A while noting the drop 8->7->4 is not uniform/steady)."
+        },
+        {
+          "question_number": 27,
+          "exam_reference": "2000:Q26",
+          "question": "A thin wire with heavy weights attached to both ends is hung over a block of ice resting on two supports. If the wire cuts through the ice block while the block remains solid behind the wire, the process is called",
+          "has_diagram": false,
+          "options": {
+            "A": "Fusion",
+            "B": "Sublimation",
+            "C": "Condensation",
+            "D": "Regelation."
+          },
+          "correct_answer": "D",
+          "explanation": "Regelation demonstrates that increased pressure lowers the melting point of ice."
+        },
+        {
+          "question_number": 28,
+          "exam_reference": "2002:Q20",
+          "question": "Blowing air over a liquid aids evaporation by",
+          "has_diagram": false,
+          "options": {
+            "A": "increasing its temperature",
+            "B": "increasing its surface area",
+            "C": "decreasing its density",
+            "D": "decreasing its vapour pressure"
+          },
+          "correct_answer": "D",
+          "explanation": "Moving air sweeps away accumulated vapour molecules above the liquid, decreasing local vapour pressure and allowing more molecules to escape."
+        },
+        {
+          "question_number": 29,
+          "exam_reference": "2003:Q14",
+          "question": "The table above shows the saturated vapour pressure against temperature in a certain town (at 20°C, SVP = 17.50 mmHg). If the vapour pressure in this town at 20°C is 10mmHg, what is the relative humidity?",
+          "has_diagram": false,
+          "options": {
+            "A": "170.0%",
+            "B": "57.0%",
+            "C": "17.5%",
+            "D": "10.0%"
+          },
+          "correct_answer": "B",
+          "explanation": "RH = (10 / 17.50) x 100% = 57.1% (~57.0%)."
+        },
+        {
+          "question_number": 30,
+          "exam_reference": "2003:Q22",
+          "question": "The phenomenon whereby the water droplets in the atmosphere combine with dust particles in the air to reduce visibility is",
+          "has_diagram": false,
+          "options": {
+            "A": "cloud",
+            "B": "mist",
+            "C": "hail",
+            "D": "fog."
+          },
+          "correct_answer": "D",
+          "explanation": "Fog is dense mist combined with dust/smoke particles near the ground that severely reduces visibility. (Book key lists 30B)."
+        },
+        {
+          "question_number": 31,
+          "exam_reference": "2005:Q41",
+          "question": "When the temperature difference between the wet and dry bulbs of a hygrometer is high, this indicates that",
+          "has_diagram": false,
+          "options": {
+            "A": "it is about to rain",
+            "B": "there is plenty of sunshine",
+            "C": "the relative humidity is low",
+            "D": "the relative humidity is high."
+          },
+          "correct_answer": "C",
+          "explanation": "High temperature difference means rapid evaporation from the wet bulb, indicating dry air (low relative humidity)."
+        },
+        {
+          "question_number": 32,
+          "exam_reference": "2005:Q50",
+          "question": "The process whereby a liquid turns spontaneously into vapour is called",
+          "has_diagram": false,
+          "options": {
+            "A": "evaporation",
+            "B": "regelation",
+            "C": "boiling",
+            "D": "sublimation."
+          },
+          "correct_answer": "A",
+          "explanation": "Evaporation occurs spontaneously at any temperature below the boiling point."
+        },
+        {
+          "question_number": 33,
+          "exam_reference": "2006:Q49",
+          "question": "At low humidity in an environment, the human skin is usually",
+          "has_diagram": false,
+          "options": {
+            "A": "dry and smooth",
+            "B": "damp and smooth",
+            "C": "damp and rough",
+            "D": "dry and rough."
+          },
+          "correct_answer": "D",
+          "explanation": "Low humidity accelerates moisture evaporation from the skin, leaving it dry and rough."
+        },
+        {
+          "question_number": 34,
+          "exam_reference": "2007:Q35",
+          "question": "I. Increase the melting point of the liquid. II. Increase the boiling point of the liquid. III. Decrease the melting point of the liquid. IV. Decrease the boiling point of the liquid. Which of the statements above about the effects of increase in pressure in a liquid are correct?",
+          "has_diagram": false,
+          "options": {
+            "A": "II and III only",
+            "B": "I and II only",
+            "C": "III and IV only",
+            "D": "I and III only."
+          },
+          "correct_answer": "A",
+          "explanation": "Increasing pressure raises the boiling point (II) and lowers the melting point of water/ice (III)."
+        },
+        {
+          "question_number": 35,
+          "exam_reference": "2008:Q23",
+          "question": "The diagram above is the heating curve for a solid. QR is the",
+          "has_diagram": true,
+          "diagram_description": "Heating curve PQRS with rising segment PQ, first horizontal plateau QR, rising segment RS.",
+          "options": {
+            "A": "melting region",
+            "B": "boiling region",
+            "C": "sublimation region",
+            "D": "evaporating process."
+          },
+          "correct_answer": "A",
+          "explanation": "The first constant-temperature plateau QR on a solid's heating curve is the melting region."
+        },
+        {
+          "question_number": 36,
+          "exam_reference": "2008:Q24",
+          "question": "If the partial pressure of water vapour at 27°C is 18mm Hg and the saturated vapour pressure of the atmosphere at the same temperature is 24 mm Hg, the relative humidity at this temperature is",
+          "has_diagram": false,
+          "options": {
+            "A": "25%",
+            "B": "33%",
+            "C": "75%",
+            "D": "82%"
+          },
+          "correct_answer": "C",
+          "explanation": "RH = (18 / 24) x 100% = 75%."
+        },
+        {
+          "question_number": 37,
+          "exam_reference": "2010:Q19",
+          "question": "If a container is filled with ice to the brim, what happens to the level of water when the ice completely melts?",
+          "has_diagram": false,
+          "options": {
+            "A": "The water in the glass overflows",
+            "B": "The level of water drops",
+            "C": "The level of water remains unchanged",
+            "D": "The level of water goes up."
+          },
+          "correct_answer": "B",
+          "explanation": "Since ice contracts on melting (water is denser than ice), a container filled solely with ice to the brim will have a lower water level once melted."
+        },
+        {
+          "question_number": 38,
+          "exam_reference": "2010:Q20",
+          "question": "The small droplet of water that forms on the grass in the early hours of the morning is",
+          "has_diagram": false,
+          "options": {
+            "A": "dew",
+            "B": "mist",
+            "C": "fog",
+            "D": "hail."
+          },
+          "correct_answer": "A",
+          "explanation": "Dew forms when water vapour condenses on cool grass surfaces overnight."
+        },
+        {
+          "question_number": 39,
+          "exam_reference": "2010:Q21",
+          "question": "A vapour is said to be saturated when",
+          "has_diagram": false,
+          "options": {
+            "A": "a dynamic equilibrium exists such that more molecules return to the liquid than are leaving it.",
+            "B": "the vapour pressure is atmospheric",
+            "C": "the temperature of the vapour varies",
+            "D": "a dynamic equilibrium exists between liquid and vapour molecules."
+          },
+          "correct_answer": "D",
+          "explanation": "See Q6. Dynamic equilibrium exists between liquid and vapour."
+        },
+        {
+          "question_number": 40,
+          "exam_reference": "2011:Q18",
+          "question": "The phenomenon that shows that increase in pressure lowers the melting point can be observed in",
+          "has_diagram": false,
+          "options": {
+            "A": "coagulation",
+            "B": "regelation",
+            "C": "sublimation",
+            "D": "condensation"
+          },
+          "correct_answer": "B",
+          "explanation": "See Q27. Regelation demonstrates pressure lowering the melting point of ice."
+        },
+        {
+          "question_number": 41,
+          "exam_reference": "2011:Q20",
+          "question": "Steam burn is more severe than that of boiling water because",
+          "has_diagram": false,
+          "options": {
+            "A": "water boils at a higher temperature",
+            "B": "steam burn is dependent on relative humidity",
+            "C": "steam burn is independent of relative humidity",
+            "D": "steam possesses greater heat energy per unit mass."
+          },
+          "correct_answer": "D",
+          "explanation": "Steam at 100°C contains extra latent heat of vaporization compared to boiling water at 100°C."
+        },
+        {
+          "question_number": 42,
+          "exam_reference": "2012:Q23",
+          "question": "Which of the following is NOT a factor that can increase the rate of evaporation of water in a lake?",
+          "has_diagram": false,
+          "options": {
+            "A": "Increase in the pressure of the atmosphere",
+            "B": "Rise in temperature",
+            "C": "Increase in the average speed of the molecules of water",
+            "D": "Increase in the kinetic energy of the molecules of water."
+          },
+          "correct_answer": "A",
+          "explanation": "Increasing atmospheric pressure impedes (does not increase) evaporation."
+        },
+        {
+          "question_number": 43,
+          "exam_reference": "2013:Q20",
+          "question": "Two liquids X and Y having the same mass are supplied with the same quantity of heat. If the temperature rise in X is twice that of Y, the ratio of specific heat capacity of X to that of Y is",
+          "has_diagram": false,
+          "options": {
+            "A": "2:1",
+            "B": "1:2",
+            "C": "4:1",
+            "D": "1:4"
+          },
+          "correct_answer": "B",
+          "explanation": "m c_x (2Δθ) = m c_y (Δθ) -> c_x / c_y = 1:2. (Repeated from Ch 15 Q54)."
+        },
+        {
+          "question_number": 44,
+          "exam_reference": "2013:Q21",
+          "question": "Foods cook quicker in salt water than in pure water because of the effect of",
+          "has_diagram": false,
+          "options": {
+            "A": "dissolved substances on the boiling point.",
+            "B": "atmospheric pressure on the boiling point.",
+            "C": "food nutrients on the thermal energy.",
+            "D": "salts on the thermal conductivity of water."
+          },
+          "correct_answer": "A",
+          "explanation": "Dissolved salt elevates the boiling point of water, allowing food to cook at a higher temperature."
+        },
+        {
+          "question_number": 45,
+          "exam_reference": "2013:Q22",
+          "question": "Steam from boiling water causes more damage on the skin than does boiling water because",
+          "has_diagram": false,
+          "options": {
+            "A": "water has a high specific heat",
+            "B": "steam has latent heat of fusion",
+            "C": "the steam is at a higher temperature than the water",
+            "D": "steam brings heat more easily by convection"
+          },
+          "correct_answer": "C",
+          "explanation": "Steam releases its latent heat of vaporization upon condensing and can also be superheated above 100°C. (Book key lists C)."
+        },
+        {
+          "question_number": 46,
+          "exam_reference": "2014:Q18",
+          "question": "The small droplets of water that form on the grass in early hours of the morning is",
+          "has_diagram": false,
+          "options": {
+            "A": "hail",
+            "B": "mist",
+            "C": "dew",
+            "D": "fog."
+          },
+          "correct_answer": "C",
+          "explanation": "See Q38. Dew forms as droplets on grass."
+        },
+        {
+          "question_number": 47,
+          "exam_reference": "2014:Q23",
+          "question": "The melting point of a substance is equivalent to its",
+          "has_diagram": false,
+          "options": {
+            "A": "solidification temperature",
+            "B": "liquefaction temperature",
+            "C": "solidification pressure",
+            "D": "vapour pressure"
+          },
+          "correct_answer": "A",
+          "explanation": "For a pure substance, melting point equals freezing/solidification temperature."
+        },
+        {
+          "question_number": 48,
+          "exam_reference": "2014:Q24",
+          "question": "The temperature at which the water vapour present in air is just sufficient to saturate the air is",
+          "has_diagram": false,
+          "options": {
+            "A": "ice point",
+            "B": "saturation point",
+            "C": "dew point",
+            "D": "boiling point"
+          },
+          "correct_answer": "C",
+          "explanation": "See Q2. This is the definition of dew point."
+        },
+        {
+          "question_number": 49,
+          "exam_reference": "2015:Q47",
+          "question": "Vapour is said to be saturated on top of an enclosed liquid if",
+          "has_diagram": false,
+          "options": {
+            "A": "the rate of condensation is equal to that of vaporization",
+            "B": "there is neither condensation nor vaporization of the liquid",
+            "C": "the rate of condensation is less than that of vaporization",
+            "D": "the rate of condensation is greater than that of vaporization"
+          },
+          "correct_answer": "A",
+          "explanation": "Saturation is achieved at dynamic equilibrium when condensation rate equals vaporization rate."
+        },
+        {
+          "question_number": 50,
+          "exam_reference": "2016:Q45",
+          "question": "A vapour is said to be saturated when",
+          "has_diagram": false,
+          "options": {
+            "A": "more molecules return to the liquid than leave it",
+            "B": "molecules leaving the liquid for the vapour are equal in number to those leaving the vapour for the liquid",
+            "C": "higher number of molecules return to the vapour than the molecules leaving it for the liquid",
+            "D": "the vapour pressure is equal to the atmospheric pressure"
+          },
+          "correct_answer": "B",
+          "explanation": "See Q49. Equal numbers of molecules enter and leave the liquid per unit time."
+        }
+      ]
+    },
+    {
+      "chapter": 17,
+      "title": "HEAT TRANSFER",
+      "total_questions": 33,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "1978:Q23",
+          "question": "The heat from the sun reaches the earth by the process of",
+          "has_diagram": false,
+          "options": {
+            "A": "insulation",
+            "B": "precipitation",
+            "C": "conduction",
+            "D": "convection",
+            "E": "radiation"
+          },
+          "correct_answer": "E",
+          "explanation": "Heat travels across the vacuum of space by electromagnetic radiation."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "1979:Q4",
+          "question": "Two closed vessels contain equal volumes of boiling water and are identical except that one is blackened on the outside while the other is polished. Which of the following is correct?",
+          "has_diagram": false,
+          "options": {
+            "A": "The polished vessel will cool faster because a polished surface is a good radiator",
+            "B": "The polished vessel will cool faster because it will absorb less heat from the room",
+            "C": "The black vessel will cool faster because it is a better conductor of heat",
+            "D": "The polished vessel will cool faster because it reflects heat better",
+            "E": "The black vessel will cool faster because a black surface radiates heat faster than a polished one."
+          },
+          "correct_answer": "E",
+          "explanation": "A black surface is a much better radiator (emitter) of heat than a polished surface."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "1979:Q50",
+          "question": "Which of the following statements is correct? Silvered walls of a vacuum flask are used to prevent",
+          "has_diagram": false,
+          "options": {
+            "A": "heat loss due to conduction",
+            "B": "vacuum loss",
+            "C": "heat entry into the inner flask due to convection",
+            "D": "heat loss due to radiation",
+            "E": "heat loss due to convection"
+          },
+          "correct_answer": "D",
+          "explanation": "Silvered (polished) surfaces are poor emitters and good reflectors of radiant heat, minimizing heat loss by radiation."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "1981:Q11",
+          "question": "Heat may be transferred by conduction, convection and radiation. By which of these methods does heat travel through vacuum?",
+          "has_diagram": false,
+          "options": {
+            "A": "Conduction only",
+            "B": "Convection only",
+            "C": "Radiation only",
+            "D": "All three methods",
+            "E": "None of these methods"
+          },
+          "correct_answer": "C",
+          "explanation": "Only radiation can propagate through a vacuum; conduction and convection require a material medium."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "1981:Q20",
+          "question": "Two copper calorimeters O and P have identical dimensions but the outside of O is painted black while that of P is polished. The two are fitted with lids after equal volumes of boiling water have been added to them. They are then placed separately on a large metal table at a lower temperature. Several minutes later the temperature of",
+          "has_diagram": false,
+          "options": {
+            "A": "both will be equal but lower",
+            "B": "P will be higher than that of O",
+            "C": "O will be higher than that of P",
+            "D": "O will be unchanged",
+            "E": "P will be unchanged."
+          },
+          "correct_answer": "B",
+          "explanation": "Blackened calorimeter O radiates heat faster and cools more quickly than polished calorimeter P, so P remains at a higher temperature."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "1982:Q43",
+          "question": "A hot metal ball is suspended in the open air. As it cools it loses heat by",
+          "has_diagram": false,
+          "options": {
+            "A": "conduction only",
+            "B": "convection only",
+            "C": "radiation only",
+            "D": "conduction and convection",
+            "E": "convection and radiation"
+          },
+          "correct_answer": "C",
+          "explanation": "Book key lists 6C (radiation only; note in open air both convection and radiation occur)."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "1986:Q1",
+          "question": "The mode of heat transfer which does not require a material medium is",
+          "has_diagram": false,
+          "options": {
+            "A": "Conduction",
+            "B": "Radiation",
+            "C": "Convection",
+            "D": "Propagation"
+          },
+          "correct_answer": "B",
+          "explanation": "See Q1. Radiation requires no material medium."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "1987:Q24",
+          "question": "In which of the following are the substances arranged in descending order of their thermal conductivities?",
+          "has_diagram": false,
+          "options": {
+            "A": "Copper, steel, glass",
+            "B": "Steel, copper, glass",
+            "C": "Steel, glass, copper",
+            "D": "Copper, glass, steel."
+          },
+          "correct_answer": "A",
+          "explanation": "Copper is the best thermal conductor among the three, followed by steel, then glass (an insulator)."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "1987:Q25",
+          "question": "The vacuum in the Thermos flask helps to reduce heat transfer by",
+          "has_diagram": false,
+          "options": {
+            "A": "Convection and radiation",
+            "B": "Convection and conduction",
+            "C": "Conduction and radiation",
+            "D": "Radiation only."
+          },
+          "correct_answer": "B",
+          "explanation": "Conduction and convection cannot occur across a vacuum."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "1987:Q26",
+          "question": "Which of the following phenomena explains the fact that a house whose roof is coated with white paint will be cooler in the hot season than one coated with black paint?",
+          "has_diagram": false,
+          "options": {
+            "A": "Conduction",
+            "B": "Convection",
+            "C": "Refraction",
+            "D": "Reflection."
+          },
+          "correct_answer": "D",
+          "explanation": "A white surface reflects most of the incident radiant heat rather than absorbing it."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "1988:Q20",
+          "question": "When heat is applied to one end of a metal rod, the molecules at the other end soon begin to vibrate with greater amplitude than before because heat has been transferred by",
+          "has_diagram": false,
+          "options": {
+            "A": "Radiation",
+            "B": "Convection",
+            "C": "Conduction",
+            "D": "Evaporation."
+          },
+          "correct_answer": "C",
+          "explanation": "Conduction transfers heat through solids via molecular vibrations and free electrons."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "1990:Q20",
+          "question": "Which of the following statements are correct? I. Land and sea breezes are natural convection currents. II. Convection may occur in liquids or gases but not in solids. III. The vacuum in a thermos flask prevents heat loss due to convection only.",
+          "has_diagram": false,
+          "options": {
+            "A": "I and II only",
+            "B": "II and III only",
+            "C": "I and III only",
+            "D": "I, II and III."
+          },
+          "correct_answer": "A",
+          "explanation": "I and II are true; the vacuum prevents both conduction and convection (so III is false)."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "1991:Q22",
+          "question": "A room is heated by means of a charcoal fire. An occupant of the room standing away from the fire is warmed mainly by",
+          "has_diagram": false,
+          "options": {
+            "A": "Convection",
+            "B": "Radiation",
+            "C": "Conduction",
+            "D": "Reflection"
+          },
+          "correct_answer": "B",
+          "explanation": "An occupant standing to the side/away from a fire receives warmth mainly by infrared radiation."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "1992:Q19",
+          "question": "The space between the double glass walls of a thermos flask is evacuated and the two surfaces facing the evacuated space are silvered. The residual source of heat loss takes place by",
+          "has_diagram": false,
+          "options": {
+            "A": "Convection",
+            "B": "Radiation from the surfaces",
+            "C": "Conduction through the stopper and the glass",
+            "D": "Conduction across the walls."
+          },
+          "correct_answer": "C",
+          "explanation": "Residual heat loss occurs mainly by conduction through the cork stopper and the glass neck."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "1994:Q27",
+          "question": "Two similar kettles containing equal masses of boiling water are placed on a table. If the surface of one is highly polished and the surface of the other is covered with soot, which of the following observations is correct?",
+          "has_diagram": false,
+          "options": {
+            "A": "The two kettles will cool down at the same rate",
+            "B": "The polished kettle cools down more quickly by conduction",
+            "C": "The kettle covered with soot cools down more quickly because it is a good radiator of heat",
+            "D": "The kettle covered with soot cools down more quickly by the process of heat convection"
+          },
+          "correct_answer": "C",
+          "explanation": "See Q2. A dull black (soot-covered) surface is a good radiator of heat."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "1995:Q26",
+          "question": "A well-lagged bar of length 100cm has its ends maintained at 100°C and 40°C respectively. What is the temperature at a point 60cm from the hotter end?",
+          "has_diagram": false,
+          "options": {
+            "A": "58°C",
+            "B": "62°C",
+            "C": "64°C",
+            "D": "76°C"
+          },
+          "correct_answer": "C",
+          "explanation": "Uniform temperature gradient: (100 - x) / 60 = (100 - 40) / 100 -> 100 - x = 36 -> x = 64°C."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "2000:Q22",
+          "question": "The main reason for making the cover of a vacuum flask airtight is to prevent heat loss by",
+          "has_diagram": false,
+          "options": {
+            "A": "Conduction",
+            "B": "Evaporation",
+            "C": "Radiation",
+            "D": "Convection"
+          },
+          "correct_answer": "D",
+          "explanation": "An airtight cover prevents air convection currents (and evaporation) from carrying heat out of the flask."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "2002:Q23",
+          "question": "The radiator of a motor car is cooled by",
+          "has_diagram": false,
+          "options": {
+            "A": "radiation and conduction",
+            "B": "convection",
+            "C": "conduction",
+            "D": "radiation"
+          },
+          "correct_answer": "B",
+          "explanation": "A fan draws air across the radiator fins to cool the water primarily by convection."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "2002:Q25",
+          "question": "The time rate of loss of heat by a body is proportional to the",
+          "has_diagram": false,
+          "options": {
+            "A": "temperature of its surroundings",
+            "B": "temperature of the body",
+            "C": "difference in temperature between the body and its surroundings",
+            "D": "ratio of the temperature of the body to that of its surroundings."
+          },
+          "correct_answer": "C",
+          "explanation": "By Newton's law of cooling, rate of heat loss is proportional to the excess temperature (difference between body and surroundings)."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "2003:Q26",
+          "question": "If 1.2 x 10⁶ J of heat energy is given off in 1 sec. from a vessel maintained at a temperature gradient of 30 Km⁻¹, the surface area of the vessel is [thermal conductivity of the vessel = 400 Wm⁻¹K⁻¹]",
+          "has_diagram": false,
+          "options": {
+            "A": "1.0 x 10² m²",
+            "B": "9.0 x 10² m²",
+            "C": "1.0 x 10³ m²",
+            "D": "9.0 x 10⁴ m²"
+          },
+          "correct_answer": "A",
+          "explanation": "Q/t = k A (dT/dx) -> 1.2 x 10⁶ = 400 x A x 30 -> A = 100 m² = 1.0 x 10² m²."
+        },
+        {
+          "question_number": 21,
+          "exam_reference": "2004:Q36",
+          "question": "Teapots are often silver-coated to prevent heat loss by",
+          "has_diagram": false,
+          "options": {
+            "A": "convection and conduction",
+            "B": "radiation only",
+            "C": "conduction only",
+            "D": "convection only."
+          },
+          "correct_answer": "B",
+          "explanation": "Polished silver surfaces radiate heat poorly."
+        },
+        {
+          "question_number": 22,
+          "exam_reference": "2006:Q42",
+          "question": "The thermos flask is designed to",
+          "has_diagram": false,
+          "options": {
+            "A": "prevent heat gain by conduction, convection and radiation",
+            "B": "prevent heat loss by conduction, convection and radiation",
+            "C": "prevent heat loss or gain by conduction, convection and radiation",
+            "D": "store hot tea or water."
+          },
+          "correct_answer": "C",
+          "explanation": "It minimizes both heat loss and heat gain by all three modes, keeping hot liquids hot and cold liquids cold."
+        },
+        {
+          "question_number": 23,
+          "exam_reference": "2007:Q32",
+          "question": "The blade of a hoe feels colder to touch in the morning than the wooden handle because the",
+          "has_diagram": false,
+          "options": {
+            "A": "handle contains stored energy in form of heat",
+            "B": "blade is placed at a lower temperature than the handle",
+            "C": "handle is a better conductor of heat than the blade",
+            "D": "blade is a better conductor of heat than the handle."
+          },
+          "correct_answer": "D",
+          "explanation": "The metal blade conducts heat rapidly away from your hand, making it feel colder even at the same temperature."
+        },
+        {
+          "question_number": 24,
+          "exam_reference": "2008:Q25",
+          "question": "In a good thermos flask, the main cause of heat loss is",
+          "has_diagram": false,
+          "options": {
+            "A": "conduction through the cork",
+            "B": "the plastic base of the thermos flask",
+            "C": "the silvered walls and shiny metals",
+            "D": "the outer cover or jacket."
+          },
+          "correct_answer": "A",
+          "explanation": "See Q14. Minimal residual heat loss occurs mainly by conduction through the cork stopper."
+        },
+        {
+          "question_number": 25,
+          "exam_reference": "2009:Q25",
+          "question": "A man standing 2 m from a charcoal fire is warmed mainly by",
+          "has_diagram": false,
+          "options": {
+            "A": "convection",
+            "B": "radiation",
+            "C": "refraction",
+            "D": "conduction."
+          },
+          "correct_answer": "B",
+          "explanation": "See Q13. Radiant heat travels directly to the man."
+        },
+        {
+          "question_number": 26,
+          "exam_reference": "2010:Q18",
+          "question": "Heat is radiated by all hot objects in the form of",
+          "has_diagram": false,
+          "options": {
+            "A": "light energy",
+            "B": "solar energy",
+            "C": "infrared rays",
+            "D": "x-rays"
+          },
+          "correct_answer": "C",
+          "explanation": "Thermal radiation from hot objects is emitted predominantly as infrared electromagnetic waves."
+        },
+        {
+          "question_number": 27,
+          "exam_reference": "2010:Q23",
+          "question": "Which of the following has no effect on radiation?",
+          "has_diagram": false,
+          "options": {
+            "A": "density",
+            "B": "temperature",
+            "C": "surface area",
+            "D": "nature of the surface."
+          },
+          "correct_answer": "A",
+          "explanation": "Rate of thermal radiation depends on temperature, surface area, and nature of the surface, not density."
+        },
+        {
+          "question_number": 28,
+          "exam_reference": "2011:Q17",
+          "question": "A perfect emitter or absorber of radiant energy is a",
+          "has_diagram": false,
+          "options": {
+            "A": "white body",
+            "B": "red body",
+            "C": "conductor",
+            "D": "black body."
+          },
+          "correct_answer": "D",
+          "explanation": "A black body is an ideal absorber and emitter of thermal radiation."
+        },
+        {
+          "question_number": 29,
+          "exam_reference": "2011:Q22",
+          "question": "The ground is always cold at night because the",
+          "has_diagram": false,
+          "options": {
+            "A": "sun no longer shines at night",
+            "B": "atmosphere reflects the sun's energy at night",
+            "C": "atmosphere absorbs the sun's energy at night",
+            "D": "earth radiates heat to the atmosphere at night."
+          },
+          "correct_answer": "D",
+          "explanation": "At night, the earth radiates away the heat absorbed during the day."
+        },
+        {
+          "question_number": 30,
+          "exam_reference": "2013:Q24",
+          "question": "The mechanism of heat transfer from one point to another through the vibration of the molecules of the medium is",
+          "has_diagram": false,
+          "options": {
+            "A": "convection",
+            "B": "conduction",
+            "C": "radiation",
+            "D": "diffusion"
+          },
+          "correct_answer": "B",
+          "explanation": "Conduction transfers heat through solids by lattice/molecular vibrations. (Note: Book key prints 30D while explaining conduction)."
+        },
+        {
+          "question_number": 31,
+          "exam_reference": "2014:Q25",
+          "question": "Heat transfer by convection in a liquid is due to the",
+          "has_diagram": false,
+          "options": {
+            "A": "increased vibration of the molecules of the liquid about their mean position.",
+            "B": "variation of density of the liquid.",
+            "C": "expansion of the liquid as it is heated.",
+            "D": "latent heat of vaporization of the liquid."
+          },
+          "correct_answer": "B",
+          "explanation": "Heated liquid expands and becomes less dense, rising while denser cooler liquid sinks—creating convection currents. (Book key lists 31C)."
+        },
+        {
+          "question_number": 32,
+          "exam_reference": "2017:Q13",
+          "question": "Ice wrapped in gauze placed at the bottom of a tube filled with water remains unmelted when heat is applied to the top of the tube. This experiment shows that",
+          "has_diagram": false,
+          "options": {
+            "A": "ice cannot sink in water",
+            "B": "water is a bad conductor of heat",
+            "C": "water is a good medium to show convection",
+            "D": "ice is a solid that conducts heat"
+          },
+          "correct_answer": "B",
+          "explanation": "Because warm water stays at the top (no downward convection) and ice does not melt, it demonstrates that water is a poor conductor of heat."
+        },
+        {
+          "question_number": 33,
+          "exam_reference": "2018:Q27",
+          "question": "A room is heated by means of a charcoal fire; an occupant of the room standing away from the fire is warmed mainly by",
+          "has_diagram": false,
+          "options": {
+            "A": "convection",
+            "B": "radiation",
+            "C": "conduction",
+            "D": "reflection"
+          },
+          "correct_answer": "B",
+          "explanation": "See Q13. Warmed mainly by radiation."
+        }
+      ]
+    }
+  ]
+}

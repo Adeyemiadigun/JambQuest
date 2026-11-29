@@ -79,10 +79,11 @@ The API container is published at `http://localhost:5173` and waits for Postgres
 
 ## Question Bank Import
 
-Two owned Physics banks are available:
+Three owned Physics banks are available:
 
 - `src/JamQuest.API/SeedData/jamb_physics_part_1_chapters_1_to_6.json` — 292 questions, chapters 1–6
 - `src/JamQuest.API/SeedData/jamb_physics_part_2_chapters_7_to_12.json` — 266 questions, chapters 7–12
+- `src/JamQuest.API/SeedData/jamb_physics_part_3_chapters_13_to_17.json` — 276 questions, chapters 13–17
 
 Import requires an authenticated user with `Role = "Admin"`. For the first admin, register normally, then set that user's `Role` to `Admin` in Postgres.
 
@@ -92,7 +93,7 @@ curl -X POST http://localhost:5173/api/v1/admin/question-bank/upload \
   -F "file=@src/JamQuest.API/SeedData/jamb_physics_part_1_chapters_1_to_6.json"
 ```
 
-Replace the `file` path with the part 2 seed file to import chapters 7–12.
+Replace the `file` path with the part 2 or part 3 seed file to import chapters 7–12 or 13–17.
 
 Answer keys and explanations are never returned with question delivery. They are only returned after an attempt is submitted.
 

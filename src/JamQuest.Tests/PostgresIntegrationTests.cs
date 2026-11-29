@@ -84,13 +84,18 @@ public class PostgresIntegrationTests(PostgresFixture fixture)
         // Chapter 9 repeats one question; the importer skips that duplicate.
         importedPartTwoCount.Should().Be(265);
 
+        var bankPartThree = LoadPhysicsBank("jamb_physics_part_3_chapters_13_to_17.json");
+        var importedPartThreeCount = await importHandler.Handle(new ImportQuestionBankCommand(bankPartThree), CancellationToken.None);
+        // Four repeated texts fall inside the same chapters; the importer skips those.
+        importedPartThreeCount.Should().Be(272);
+
         var subject = await db.Subjects
             .AsNoTracking()
             .SingleAsync(s => s.Code == "PHY");
         subject.Name.Should().Be("Physics");
 
         var questions = await questionRepository.GetBySubjectIdAsync(subject.Id);
-        questions.Should().HaveCount(557);
+        questions.Should().HaveCount(829);
         questions.Should().OnlyContain(q => q.Options.Count(o => o.IsCorrect) == 1);
         questions.Should().OnlyContain(q => q.Explanation != null);
 
@@ -115,6 +120,9 @@ public class PostgresIntegrationTests(PostgresFixture fixture)
 
         var duplicatePartTwoImportCount = await importHandler.Handle(new ImportQuestionBankCommand(bankPartTwo), CancellationToken.None);
         duplicatePartTwoImportCount.Should().Be(0);
+
+        var duplicatePartThreeImportCount = await importHandler.Handle(new ImportQuestionBankCommand(bankPartThree), CancellationToken.None);
+        duplicatePartThreeImportCount.Should().Be(0);
     }
 
     private static QuestionBankImportDto LoadPhysicsBank(string fileName = "jamb_physics_part_1_chapters_1_to_6.json")
