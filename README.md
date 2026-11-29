@@ -45,7 +45,7 @@ Set the connection string via environment variables or a local ignored config fi
 cp src/JamQuest.API/appsettings.Development.json.example src/JamQuest.API/appsettings.Development.json
 ```
 
-Edit `ConnectionStrings:DefaultConnection` and `Jwt:Key` (at least 32 UTF-8 bytes). `appsettings.json` contains no real secrets; `appsettings.Development.json` is gitignored for local overrides. In production, provide `ConnectionStrings__DefaultConnection`, `Jwt__Key`, and `Cors__AllowedOrigins__0` via environment variables.
+Edit `ConnectionStrings:DefaultConnection` and `Jwt:Key` (at least 32 UTF-8 bytes). Optionally set `SeedAdmin:Email` and `SeedAdmin:Password`; leave both empty to skip admin creation. `appsettings.json` contains no real secrets; `appsettings.Development.json` is gitignored for local overrides. In production, provide `ConnectionStrings__DefaultConnection`, `Jwt__Key`, `Cors__AllowedOrigins__0`, and the `SeedAdmin__*` values via environment variables.
 
 ### 2. Start local Postgres
 
@@ -54,6 +54,8 @@ docker compose up -d postgres
 ```
 
 ### 3. Apply migrations
+
+The API applies pending EF Core migrations automatically at startup before running the optional admin seeder. The manual command is still available when you want to migrate without starting the API:
 
 ```bash
 dotnet ef database update --project src/JamQuest.Infrastructure --startup-project src/JamQuest.API
@@ -68,6 +70,17 @@ dotnet run --project src/JamQuest.API
 Swagger UI: `http://localhost:5173/swagger`  
 Liveness check: `http://localhost:5173/health/live`  
 Readiness check (PostgreSQL): `http://localhost:5173/health/ready`
+
+### Bootstrap an admin
+
+Set both `SeedAdmin:Email` and `SeedAdmin:Password` in the ignored local config, or via environment variables:
+
+```powershell
+$env:SeedAdmin__Email = "admin@example.com"
+$env:SeedAdmin__Password = "local-password-at-least-8-chars"
+```
+
+Startup creates one `Admin` user when that email does not exist. If the email already exists, the seeder does nothing and never changes the existing role or password. Leaving both values empty skips seeding. Supplying only one value, an invalid email, or a password shorter than 8 characters fails startup. Passwords and password hashes are never logged.
 
 To build and run the API in Docker as well:
 
@@ -85,7 +98,7 @@ Three owned Physics banks are available:
 - `src/JamQuest.API/SeedData/jamb_physics_part_2_chapters_7_to_12.json` — 266 questions, chapters 7–12
 - `src/JamQuest.API/SeedData/jamb_physics_part_3_chapters_13_to_17.json` — 276 questions, chapters 13–17
 
-Import requires an authenticated user with `Role = "Admin"`. For the first admin, register normally, then set that user's `Role` to `Admin` in Postgres.
+Import requires an authenticated user with `Role = "Admin"`. Configure `SeedAdmin:Email` and `SeedAdmin:Password` before starting the API to create the first admin automatically. If that email already exists, the seeder leaves it unchanged; promote an existing account manually in Postgres if needed.
 
 ```bash
 curl -X POST http://localhost:5173/api/v1/admin/question-bank/upload \

@@ -6,10 +6,15 @@ using JamQuest.Application.DTOs;
 using JamQuest.Application.Features.Analytics.Commands;
 using JamQuest.Application.Features.QuestionBank.Commands;
 using JamQuest.Application.Features.Questions.Queries;
+using JamQuest.Domain.Entities;
 using JamQuest.Infrastructure;
 using JamQuest.Infrastructure.Data;
+using JamQuest.Infrastructure.Options;
 using JamQuest.Infrastructure.Repositories;
+using JamQuest.Infrastructure.Services;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.Extensions.Logging.Abstractions;
+using Microsoft.Extensions.Options;
 
 namespace JamQuest.Tests;
 
@@ -122,6 +127,37 @@ public class PostgresIntegrationTests(PostgresFixture fixture)
 
         var duplicatePartThreeImportCount = await importHandler.Handle(new ImportQuestionBankCommand(bankPartThree), CancellationToken.None);
         duplicatePartThreeImportCount.Should().Be(0);
+    }
+
+    [DockerFact]
+    public async Task FreshDatabase_InitializeAsyncCreatesAdminOnlyOnce()
+    {
+        await using var db = fixture.CreateDbContext();
+        var seeder = new AdminSeeder(
+            Options.Create(new SeedAdminOptions
+            {
+                Email = "Seed.Admin@Example.com",
+                Password = "SeededAdmin123!"
+            }),
+            new UserRepository(db),
+            new PasswordHasher(),
+            new UnitOfWork(db),
+            NullLogger<AdminSeeder>.Instance);
+
+        var initializer = new DatabaseInitializer(db, seeder);
+
+        await initializer.InitializeAsync();
+
+        var seeded = await db.Users
+            .AsNoTracking()
+            .SingleAsync(u => u.Email == "seed.admin@example.com");
+        seeded.Role.Should().Be(UserRoles.Admin);
+        seeded.PasswordHash.Should().NotBeNullOrWhiteSpace();
+
+        await initializer.InitializeAsync();
+
+        var matchingUsers = await db.Users.CountAsync(u => u.Email == "seed.admin@example.com");
+        matchingUsers.Should().Be(1);
     }
 
     private static QuestionBankImportDto LoadPhysicsBank(string fileName = "jamb_physics_part_1_chapters_1_to_6.json")

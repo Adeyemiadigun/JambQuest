@@ -50,6 +50,20 @@ public class SeedAdminOptionsValidatorTests
     }
 
     [Fact]
+    public void Validate_WhenEmailHasSurroundingWhitespace_ReturnsSuccess()
+    {
+        var options = new SeedAdminOptions
+        {
+            Email = "  admin@example.com  ",
+            Password = "StrongPassword123!"
+        };
+
+        var result = _validator.Validate("SeedAdmin", options);
+
+        result.Succeeded.Should().BeTrue();
+    }
+
+    [Fact]
     public void Validate_WhenPasswordIsShorterThanEightCharacters_ReturnsFailure()
     {
         var options = new SeedAdminOptions { Email = "admin@example.com", Password = "short" };

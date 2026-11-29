@@ -18,6 +18,10 @@
     "AccessTokenExpiryMinutes": 15,
     "RefreshTokenExpiryDays": 7
   },
+  "SeedAdmin": {
+    "Email": "",
+    "Password": ""
+  },
   "Nvidia": {
     "EmbeddingModel": "nvidia/nv-embedqa-e5-v5",
     "BaseUrl": "https://integrate.api.nvidia.com/v1"

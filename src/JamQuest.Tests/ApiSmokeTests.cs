@@ -17,7 +17,9 @@ public sealed class JamQuestApiFactory : WebApplicationFactory<Program>
             config.AddInMemoryCollection(new Dictionary<string, string?>
             {
                 ["ConnectionStrings:DefaultConnection"] = "Host=localhost;Port=5432;Database=jamquest;Username=jamquest;Password=jamquest",
-                ["Jwt:Key"] = "smoke-test-jwt-signing-key-at-least-32-bytes-long"
+                ["Jwt:Key"] = "smoke-test-jwt-signing-key-at-least-32-bytes-long",
+                ["SeedAdmin:Email"] = "",
+                ["SeedAdmin:Password"] = ""
             });
         });
         return base.CreateHost(builder);
