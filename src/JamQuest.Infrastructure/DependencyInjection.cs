@@ -32,6 +32,7 @@ public static class DependencyInjection
         services.AddScoped<ITopicTrendRepository, TopicTrendRepository>();
         services.AddScoped<IQuestionModelRepository, QuestionModelRepository>();
         services.AddScoped<IStudentTopicInsightRepository, StudentTopicInsightRepository>();
+        services.AddScoped<IUnitOfWork, UnitOfWork>();
 
         services.AddScoped<IPasswordHasher, PasswordHasher>();
         services.AddScoped<IAuthService, JwtService>();
