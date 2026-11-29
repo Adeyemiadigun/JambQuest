@@ -60,6 +60,70 @@ public class QuestionBankImportTests
         subtopic.Questions.Should().HaveCount(4);
     }
 
+    [Fact]
+    public async Task Import_IncludesBonusSectionAsSeparateTopic()
+    {
+        var subject = new Subject("Physics", "PHY", 1);
+
+        var subjectRepository = new Mock<ISubjectRepository>();
+        subjectRepository
+            .Setup(r => r.GetByCodeAsync("PHY", It.IsAny<CancellationToken>()))
+            .ReturnsAsync(subject);
+
+        var questionRepository = new Mock<IQuestionRepository>();
+        questionRepository
+            .Setup(r => r.GetBySubtopicIdAsync(It.IsAny<int>(), It.IsAny<CancellationToken>()))
+            .ReturnsAsync([]);
+
+        var unitOfWork = new Mock<IUnitOfWork>();
+        unitOfWork
+            .Setup(u => u.ExecuteInTransactionAsync(
+                It.IsAny<Func<CancellationToken, Task<int>>>(),
+                It.IsAny<CancellationToken>()))
+            .Returns<Func<CancellationToken, Task<int>>, CancellationToken>((operation, token) => operation(token));
+        unitOfWork
+            .Setup(u => u.SaveChangesAsync(It.IsAny<CancellationToken>()))
+            .ReturnsAsync(1);
+
+        var bank = BuildBankWithBonus(
+            new QuestionBankChapterDto(
+                16,
+                "CHANGE OF STATE, VAPOURS",
+                [BuildQuestion(6, "1981:Q2", "A vapour is said to be saturated when")]),
+            new QuestionBankChapterDto(
+                0,
+                "2019 POST UTME STRUCTURED QUESTIONS",
+                [BuildQuestion(1, "2019_POST_UTME:Q1", "Which of the following is NOT a vector quantity?")]));
+
+        var handler = new ImportQuestionBankCommandHandler(
+            subjectRepository.Object,
+            questionRepository.Object,
+            unitOfWork.Object);
+
+        var imported = await handler.Handle(new ImportQuestionBankCommand(bank), CancellationToken.None);
+
+        imported.Should().Be(2);
+        subject.Topics.Should().HaveCount(2);
+        subject.Topics.Select(topic => topic.Name)
+            .Should()
+            .Contain("2019 POST UTME STRUCTURED QUESTIONS");
+
+        var bonusTopic = subject.Topics.Single(topic => topic.Name == "2019 POST UTME STRUCTURED QUESTIONS");
+        bonusTopic.Subtopics.Should().HaveCount(1);
+        var bonusQuestion = bonusTopic.Subtopics.Single().Questions.Single();
+        bonusQuestion.Year.Should().Be(2019);
+    }
+
+    private static QuestionBankImportDto BuildBankWithBonus(
+        QuestionBankChapterDto chapter,
+        QuestionBankChapterDto bonus) => new(
+        Book: "Jamb Series Remix - Past Questions and Answers on Physics",
+        Author: "Sam O. Adedara",
+        Part: 6,
+        PartTitle: "Modern Physics & Electronics (with 2019 Post-UTME Bonus)",
+        Chapters: [chapter],
+        BonusSection: bonus);
+
     private static QuestionBankImportDto BuildBank(params QuestionBankQuestionDto[] questions) => new(
         Book: "Jamb Series Remix - Past Questions and Answers on Physics",
         Author: "Sam O. Adedara",

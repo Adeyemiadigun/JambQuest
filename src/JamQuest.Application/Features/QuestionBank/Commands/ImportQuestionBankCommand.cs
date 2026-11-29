@@ -20,7 +20,17 @@ public class ImportQuestionBankCommandHandler : IRequestHandler<ImportQuestionBa
 
     public async Task<int> Handle(ImportQuestionBankCommand command, CancellationToken ct)
     {
-        if (command.BankDto is null || command.BankDto.Chapters is null || command.BankDto.Chapters.Count == 0)
+        if (command.BankDto is null)
+            throw new BusinessRuleViolationException("EmptyQuestionBank", "The question bank contains no chapters.");
+
+        var chapters = (command.BankDto.Chapters ?? []).ToList();
+        if (command.BankDto.BonusSection is not null)
+        {
+            var nextChapterNumber = chapters.Select(chapter => chapter.Chapter).DefaultIfEmpty(0).Max() + 1;
+            chapters.Add(command.BankDto.BonusSection with { Chapter = nextChapterNumber });
+        }
+
+        if (chapters.Count == 0)
             throw new BusinessRuleViolationException("EmptyQuestionBank", "The question bank contains no chapters.");
 
         var subjectCode = ResolveSubjectCode(command.BankDto.Book);
@@ -38,7 +48,7 @@ public class ImportQuestionBankCommandHandler : IRequestHandler<ImportQuestionBa
 
             int importedCount = 0;
 
-            foreach (var chapterDto in command.BankDto.Chapters)
+            foreach (var chapterDto in chapters)
             {
                 if (string.IsNullOrWhiteSpace(chapterDto.Title))
                     throw new BusinessRuleViolationException("InvalidChapter", $"Chapter {chapterDto.Chapter} is missing a title.");
@@ -149,7 +159,8 @@ public class ImportQuestionBankCommandHandler : IRequestHandler<ImportQuestionBa
     {
         if (string.IsNullOrWhiteSpace(examReference)) return null;
         var yearPart = examReference.Split(':')[0].Trim();
-        return int.TryParse(yearPart, out var year) ? year : null;
+        var leadingDigits = new string(yearPart.TakeWhile(char.IsDigit).ToArray());
+        return int.TryParse(leadingDigits, out var year) ? year : null;
     }
 
     private static string BuildQuestionIdentity(string examReference, string questionText) =>

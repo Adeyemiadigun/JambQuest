@@ -71,4 +71,72 @@ public class PhysicsQuestionBankTests
         questions.Should().OnlyContain(question => !string.IsNullOrWhiteSpace(question.ExamReference));
         questions.Should().OnlyContain(question => !string.IsNullOrWhiteSpace(question.Explanation));
     }
+
+    [Fact]
+    public void PhysicsPartFourSeedFile_HasAllQuestionsAndValidAnswerKeys()
+    {
+        var bank = LoadBank("jamb_physics_part_4_chapters_18_to_24.json");
+
+        bank.Should().NotBeNull();
+        bank!.Part.Should().Be(4);
+        bank.Chapters.Should().HaveCount(7);
+        bank.Chapters.Select(chapter => chapter.Chapter).Should().Equal(18, 19, 20, 21, 22, 23, 24);
+
+        var questions = bank.Chapters.SelectMany(chapter => chapter.Questions).ToList();
+        questions.Should().HaveCount(405);
+        AssertValidQuestions(questions);
+    }
+
+    [Fact]
+    public void PhysicsPartFiveSeedFile_HasAllQuestionsAndValidAnswerKeys()
+    {
+        var bank = LoadBank("jamb_physics_part_5_chapters_25_to_29.json");
+
+        bank.Should().NotBeNull();
+        bank!.Part.Should().Be(5);
+        bank.Chapters.Should().HaveCount(5);
+        bank.Chapters.Select(chapter => chapter.Chapter).Should().Equal(25, 26, 27, 28, 29);
+
+        var questions = bank.Chapters.SelectMany(chapter => chapter.Questions).ToList();
+        questions.Should().HaveCount(397);
+        AssertValidQuestions(questions);
+    }
+
+    [Fact]
+    public void PhysicsPartSixSeedFile_PreservesChapterAndBonusQuestions()
+    {
+        var bank = LoadBank("jamb_physics_part_6_chapters_30_to_32.json");
+
+        bank.Should().NotBeNull();
+        bank!.Part.Should().Be(6);
+        bank.Chapters.Should().HaveCount(3);
+        bank.Chapters.Select(chapter => chapter.Chapter).Should().Equal(30, 31, 32);
+
+        var chapterQuestions = bank.Chapters.SelectMany(chapter => chapter.Questions).ToList();
+        chapterQuestions.Should().HaveCount(200);
+
+        bank.BonusSection.Should().NotBeNull();
+        bank.BonusSection!.Title.Should().Be("2019 POST UTME STRUCTURED QUESTIONS");
+        bank.BonusSection.Questions.Should().HaveCount(40);
+
+        var allQuestions = chapterQuestions.Concat(bank.BonusSection.Questions).ToList();
+        allQuestions.Should().HaveCount(240);
+        AssertValidQuestions(allQuestions);
+    }
+
+    private static QuestionBankImportDto? LoadBank(string fileName)
+    {
+        var path = Path.Combine(AppContext.BaseDirectory, "SeedData", fileName);
+        var options = new JsonSerializerOptions { PropertyNameCaseInsensitive = true };
+        return JsonSerializer.Deserialize<QuestionBankImportDto>(File.ReadAllText(path), options);
+    }
+
+    private static void AssertValidQuestions(IEnumerable<QuestionBankQuestionDto> questions)
+    {
+        questions.Should().OnlyContain(question => question.Options.ContainsKey(question.CorrectAnswer));
+        questions.Should().OnlyContain(question => question.Options.Count >= 4);
+        questions.Should().OnlyContain(question => !string.IsNullOrWhiteSpace(question.Question));
+        questions.Should().OnlyContain(question => !string.IsNullOrWhiteSpace(question.ExamReference));
+        questions.Should().OnlyContain(question => !string.IsNullOrWhiteSpace(question.Explanation));
+    }
 }

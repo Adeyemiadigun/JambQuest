@@ -7,7 +7,8 @@ public record QuestionBankImportDto(
     string Author,
     int Part,
     [property: JsonPropertyName("part_title")] string PartTitle,
-    List<QuestionBankChapterDto> Chapters
+    List<QuestionBankChapterDto> Chapters,
+    [property: JsonPropertyName("bonus_section")] QuestionBankChapterDto? BonusSection = null
 );
 
 public record QuestionBankChapterDto(

@@ -93,13 +93,25 @@ public class PostgresIntegrationTests(PostgresFixture fixture)
         var importedPartThreeCount = await importHandler.Handle(new ImportQuestionBankCommand(bankPartThree), CancellationToken.None);
         importedPartThreeCount.Should().Be(276);
 
+        var bankPartFour = LoadPhysicsBank("jamb_physics_part_4_chapters_18_to_24.json");
+        var importedPartFourCount = await importHandler.Handle(new ImportQuestionBankCommand(bankPartFour), CancellationToken.None);
+        importedPartFourCount.Should().Be(405);
+
+        var bankPartFive = LoadPhysicsBank("jamb_physics_part_5_chapters_25_to_29.json");
+        var importedPartFiveCount = await importHandler.Handle(new ImportQuestionBankCommand(bankPartFive), CancellationToken.None);
+        importedPartFiveCount.Should().Be(397);
+
+        var bankPartSix = LoadPhysicsBank("jamb_physics_part_6_chapters_30_to_32.json");
+        var importedPartSixCount = await importHandler.Handle(new ImportQuestionBankCommand(bankPartSix), CancellationToken.None);
+        importedPartSixCount.Should().Be(240);
+
         var subject = await db.Subjects
             .AsNoTracking()
             .SingleAsync(s => s.Code == "PHY");
         subject.Name.Should().Be("Physics");
 
         var questions = await questionRepository.GetBySubjectIdAsync(subject.Id);
-        questions.Should().HaveCount(834);
+        questions.Should().HaveCount(1876);
         questions.Should().OnlyContain(q => q.Options.Count(o => o.IsCorrect) == 1);
         questions.Should().OnlyContain(q => q.Explanation != null);
 
@@ -127,6 +139,15 @@ public class PostgresIntegrationTests(PostgresFixture fixture)
 
         var duplicatePartThreeImportCount = await importHandler.Handle(new ImportQuestionBankCommand(bankPartThree), CancellationToken.None);
         duplicatePartThreeImportCount.Should().Be(0);
+
+        var duplicatePartFourImportCount = await importHandler.Handle(new ImportQuestionBankCommand(bankPartFour), CancellationToken.None);
+        duplicatePartFourImportCount.Should().Be(0);
+
+        var duplicatePartFiveImportCount = await importHandler.Handle(new ImportQuestionBankCommand(bankPartFive), CancellationToken.None);
+        duplicatePartFiveImportCount.Should().Be(0);
+
+        var duplicatePartSixImportCount = await importHandler.Handle(new ImportQuestionBankCommand(bankPartSix), CancellationToken.None);
+        duplicatePartSixImportCount.Should().Be(0);
     }
 
     [DockerFact]

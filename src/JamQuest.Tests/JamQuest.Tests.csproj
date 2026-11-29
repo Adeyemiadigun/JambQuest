@@ -32,6 +32,9 @@
     <None Include="..\JamQuest.API\SeedData\jamb_physics_part_1_chapters_1_to_6.json" Link="SeedData\jamb_physics_part_1_chapters_1_to_6.json" CopyToOutputDirectory="PreserveNewest" />
     <None Include="..\JamQuest.API\SeedData\jamb_physics_part_2_chapters_7_to_12.json" Link="SeedData\jamb_physics_part_2_chapters_7_to_12.json" CopyToOutputDirectory="PreserveNewest" />
     <None Include="..\JamQuest.API\SeedData\jamb_physics_part_3_chapters_13_to_17.json" Link="SeedData\jamb_physics_part_3_chapters_13_to_17.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\JamQuest.API\SeedData\jamb_physics_part_4_chapters_18_to_24.json" Link="SeedData\jamb_physics_part_4_chapters_18_to_24.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\JamQuest.API\SeedData\jamb_physics_part_5_chapters_25_to_29.json" Link="SeedData\jamb_physics_part_5_chapters_25_to_29.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\JamQuest.API\SeedData\jamb_physics_part_6_chapters_30_to_32.json" Link="SeedData\jamb_physics_part_6_chapters_30_to_32.json" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
 
 </Project>

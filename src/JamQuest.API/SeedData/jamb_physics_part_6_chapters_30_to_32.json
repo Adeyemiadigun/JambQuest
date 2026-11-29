@@ -1,0 +1,3445 @@
+{
+  "book": "Jamb Series Remix - Past Questions and Answers on Physics",
+  "author": "Sam O. Adedara",
+  "part": 6,
+  "part_title": "Modern Physics & Electronics (with 2019 Post-UTME Bonus)",
+  "chapters_included": [
+    30,
+    31,
+    32
+  ],
+  "total_chapters": 3,
+  "total_chapter_questions": 200,
+  "total_bonus_questions": 40,
+  "total_questions": 240,
+  "chapters": [
+    {
+      "chapter": 30,
+      "title": "ATOMIC PHYSICS AND RADIOACTIVITIES",
+      "total_questions": 129,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "1978:Q50",
+          "question": "The net charge on the atom is zero because",
+          "has_diagram": false,
+          "options": {
+            "A": "the electrons and the protons that are charged are in the nucleus",
+            "B": "the total charge on the electrons is equal to the total charge on the neutrons",
+            "C": "the neutrons form a shield around the charged protons",
+            "D": "the number of electrons in an atom is half the number of protons",
+            "E": "A and B above"
+          },
+          "correct_answer": "E",
+          "explanation": "An atom is electrically neutral because the number of negatively charged electrons equals the number of positively charged protons (which reside in the nucleus, while electrons orbit outside). Book explicitly notes no option is strictly right as printed."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "1979:Q28",
+          "question": "Which of the following is the correct definition of 'half-life'?",
+          "has_diagram": false,
+          "options": {
+            "A": "The average life-time of a radioactive material",
+            "B": "The time it takes a radioactive material to decay to half of its original quantity.",
+            "C": "Half the period a radioactive material decays completely",
+            "D": "Half of the decay constant",
+            "E": "The decay constant times life-time."
+          },
+          "correct_answer": "B",
+          "explanation": "Half-life is the time taken for half of the radioactive nuclei in a sample to disintegrate."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "1979:Q31",
+          "question": "Which of the following statements about radioactivity are true? (i) Alpha particle is positively charged (ii) Beta particle is negatively charged (iii) Gamma ray is neutral (iv) Beta particle has the same mass as helium atom (v) Gamma ray is charged.",
+          "has_diagram": false,
+          "options": {
+            "A": "i, ii, iii, iv only",
+            "B": "iv and v only",
+            "C": "i, ii and iii only",
+            "D": "i, ii and v only",
+            "E": "All"
+          },
+          "correct_answer": "C",
+          "explanation": "Alpha particles (+2e), beta particles (-e, electrons), and gamma rays (neutral EM radiation) make (i), (ii), and (iii) true."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "1979:Q46",
+          "question": "It is known that a neutron exists in a light atomic nucleus. Which of the following also exists in the nucleus?",
+          "has_diagram": false,
+          "options": {
+            "A": "an electron",
+            "B": "a β-particle",
+            "C": "an α-particle",
+            "D": "a proton",
+            "E": "an atom."
+          },
+          "correct_answer": "D",
+          "explanation": "The atomic nucleus consists of protons and neutrons (nucleons)."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "1980:Q3",
+          "question": "Which of the following statements are true in the structure of atoms?",
+          "has_diagram": false,
+          "options": {
+            "A": "The atoms of the different elements differ only in the number of protons and electrons",
+            "B": "The number of protons equals the number of electrons",
+            "C": "Atoms are constructed according to the plan of our solar system",
+            "D": "All of the above",
+            "E": "A and C only"
+          },
+          "correct_answer": "D",
+          "explanation": "In a neutral atom, protons equal electrons, elements are distinguished by atomic number, and Rutherford's planetary model likens electrons orbiting the nucleus to planets around the sun."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "1980:Q4",
+          "question": "Which of the following are true of atoms [according to Dalton's atomic theory]?",
+          "has_diagram": false,
+          "options": {
+            "A": "Atoms are indestructible",
+            "B": "All atoms of a pure substance, or element, are identical",
+            "C": "Atoms of different substances have different weights",
+            "D": "All of the above",
+            "E": "A and B only"
+          },
+          "correct_answer": "D",
+          "explanation": "A, B, and C are classical postulates of Dalton's atomic theory (later modified by radioactivity and isotopes)."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "1980:Q20",
+          "question": "Which of the following on the use of X-rays is incorrect? X-rays are used",
+          "has_diagram": false,
+          "options": {
+            "A": "in hospitals to obtain photographs of tissues and bones in the body",
+            "B": "for the treatment of malignant growths like cancer cells",
+            "C": "in detecting fingerprints",
+            "D": "to reveal hidden flaws in metal castings and welded joints",
+            "E": "to detect alterations which have been made to works of art."
+          },
+          "correct_answer": "C",
+          "explanation": "X-rays are not used for detecting fingerprints."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "1980:Q41",
+          "question": "Which of the following radiations cannot be deflected by a magnetic field?",
+          "has_diagram": false,
+          "options": {
+            "A": "α",
+            "B": "β",
+            "C": "γ",
+            "D": "β and γ",
+            "E": "None of them"
+          },
+          "correct_answer": "C",
+          "explanation": "Gamma (γ) rays are uncharged electromagnetic waves and are not deflected by electric or magnetic fields."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "1980:Q42",
+          "question": "Which of the following elements is the best absorber of X-rays?",
+          "has_diagram": false,
+          "options": {
+            "A": "Hydrogen",
+            "B": "Oxygen",
+            "C": "Calcium",
+            "D": "Copper",
+            "E": "Lead"
+          },
+          "correct_answer": "E",
+          "explanation": "Lead has high atomic number and density, making it the best shield/absorber against X-rays."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "1980:Q49",
+          "question": "The activity of a radioactive substance depends on",
+          "has_diagram": false,
+          "options": {
+            "A": "temperature and purity",
+            "B": "temperature and age",
+            "C": "purity and age",
+            "D": "age, purity and temperature",
+            "E": "none of the above"
+          },
+          "correct_answer": "C",
+          "explanation": "Radioactive activity is unaffected by temperature or pressure, but depends on purity (concentration of active isotope) and age (number of remaining undecayed nuclei)."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "1980:Q50",
+          "question": "Natural radioactivity consists of the emission of",
+          "has_diagram": false,
+          "options": {
+            "A": "α-particles and β-rays",
+            "B": "α-particles and X-rays",
+            "C": "γ-rays and X-rays",
+            "D": "α-particles, β-rays and γ-rays",
+            "E": "α-particles, β-rays, γ-rays and X-rays"
+          },
+          "correct_answer": "D",
+          "explanation": "Natural radioactivity spontaneously emits alpha, beta, and gamma radiations from unstable nuclei."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "1981:Q29",
+          "question": "Which type of radiation does NOT originate within the nucleus?",
+          "has_diagram": false,
+          "options": {
+            "A": "Alpha",
+            "B": "Beta",
+            "C": "Gamma",
+            "D": "Neutron",
+            "E": "X-rays."
+          },
+          "correct_answer": "E",
+          "explanation": "X-rays originate from electron transitions in the inner shells or deceleration of fast electrons, not from the nucleus."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "1981:Q39",
+          "question": "The mass of a proton is approximately equal to that of",
+          "has_diagram": false,
+          "options": {
+            "A": "an α-particle",
+            "B": "a β-particle",
+            "C": "a γ-ray",
+            "D": "an electron",
+            "E": "a neutron"
+          },
+          "correct_answer": "E",
+          "explanation": "Both proton (~1.0078 amu) and neutron (~1.0087 amu) have a mass of approximately 1 amu."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "1982:Q33",
+          "question": "Which of the following statements is NOT true of γ-rays?",
+          "has_diagram": false,
+          "options": {
+            "A": "γ-rays do belong to the electromagnetic spectrum",
+            "B": "γ-rays do not carry an electric charge",
+            "C": "γ-rays obey the inverse cube law in air",
+            "D": "The thickness of aluminium which stops β-particles has a negligible effect on γ-radiation",
+            "E": "The difference between γ-rays and X-rays is that γ-rays originate from energy changes in the nuclei of atoms, while X-rays come from energy changes associated with the electron structure of atoms."
+          },
+          "correct_answer": "C",
+          "explanation": "Gamma rays obey the inverse-square law (1/r²), not the inverse-cube law. (Note: Book key prints 14D)."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "1982:Q40",
+          "question": "In a radioactive series: ²³⁵₉₂L -> ²³⁵₉₃M -> ²³⁵₉₄N -> ²³¹₉₂Q, the particles emitted are respectively",
+          "has_diagram": false,
+          "options": {
+            "A": "β, β, α particles",
+            "B": "α, γ, β particles",
+            "C": "γ, α, β particles",
+            "D": "α, α, β particles",
+            "E": "β, α, β particles"
+          },
+          "correct_answer": "A",
+          "explanation": "L->M (Z+1, A same: β), M->N (Z+1, A same: β), N->Q (Z-2, A-4: α) -> β, β, α."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "1983:Q34",
+          "question": "Which of the following statements is CORRECT? I. The mass number is equal to the total number of protons and electrons in an atom II. The atomic number is equal to the number of protons in an atom III. The number of electrons in an atom is equal to the total number of protons and neutrons in the nucleus.",
+          "has_diagram": false,
+          "options": {
+            "A": "I only",
+            "B": "II only",
+            "C": "III only",
+            "D": "I and II only",
+            "E": "II and III only."
+          },
+          "correct_answer": "B",
+          "explanation": "Atomic number Z equals the number of protons (II); mass number is protons + neutrons."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "1984:Q25",
+          "question": "Which of the following statements describes an atom accurately? I. Atoms of all elements are identical II. An atom contains a nucleus and a number of electrons. III. Due to the electrons in the atom, an atom is negatively charged. IV. Electrons in the atom move in circular orbits round the nucleus.",
+          "has_diagram": false,
+          "options": {
+            "A": "I and II",
+            "B": "II and III",
+            "C": "III and IV",
+            "D": "II and IV",
+            "E": "I, II and III"
+          },
+          "correct_answer": "D",
+          "explanation": "An atom consists of a central nucleus and orbiting electrons (II and IV) and is electrically neutral."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "1984:Q42",
+          "question": "Cathode rays are",
+          "has_diagram": false,
+          "options": {
+            "A": "High-energy electromagnetic waves",
+            "B": "Protons",
+            "C": "Streams of electrons",
+            "D": "Neutrons",
+            "E": "Radio waves"
+          },
+          "correct_answer": "C",
+          "explanation": "Cathode rays are streams of fast-moving electrons."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "1984:Q44",
+          "question": "Which of the following: I. β-particles II. Protons III. Neutrons IV. α-particles may be found in light nuclei?",
+          "has_diagram": false,
+          "options": {
+            "A": "I and II",
+            "B": "I and III",
+            "C": "II and IV",
+            "D": "II and III",
+            "E": "I, II and III."
+          },
+          "correct_answer": "D",
+          "explanation": "Light nuclei contain protons (II) and neutrons (III)."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "1984:Q48",
+          "question": "Which of the following statements is (are) NOT true about the emission of photoelectrons from metallic surfaces? I. All metallic surfaces emit the same number of photoelectrons in a given light. II. Most metallic surfaces emit photoelectrons in visible and infrared light. III. A metallic surface emits photoelectrons only if the frequency of the incident light is higher than its own characteristic threshold frequency.",
+          "has_diagram": false,
+          "options": {
+            "A": "I only",
+            "B": "II only",
+            "C": "I and II",
+            "D": "II and III",
+            "E": "III only"
+          },
+          "correct_answer": "C",
+          "explanation": "Different metals have different work functions/threshold frequencies (I is false) and most metals require UV rather than infrared light (II is false). Only III is true."
+        },
+        {
+          "question_number": 21,
+          "exam_reference": "1985:Q49",
+          "question": "Which of the following features is NOT a characteristic of natural radioactivity?",
+          "has_diagram": false,
+          "options": {
+            "A": "Radioactivity is a nuclear phenomenon.",
+            "B": "Radioactivity is exhibited only by elements of mass number greater than 206.",
+            "C": "The radioactivity of an element is affected by electric and magnetic fields in the surroundings.",
+            "D": "The radioactive element is transformed into a new element."
+          },
+          "correct_answer": "C",
+          "explanation": "External electric and magnetic fields deflect the emitted α/β radiations, but do not affect the nuclear decay rate/radioactivity itself."
+        },
+        {
+          "question_number": 22,
+          "exam_reference": "1985:Q50",
+          "question": "What is the number of neutrons in the Uranium isotope ²³⁸₉₂U?",
+          "has_diagram": false,
+          "options": {
+            "A": "92",
+            "B": "146",
+            "C": "238",
+            "D": "330",
+            "E": "119"
+          },
+          "correct_answer": "B",
+          "explanation": "Neutrons = A - Z = 238 - 92 = 146."
+        },
+        {
+          "question_number": 23,
+          "exam_reference": "1986:Q50",
+          "question": "Which of the following is most strongly deflected by a magnetic field?",
+          "has_diagram": false,
+          "options": {
+            "A": "gamma rays",
+            "B": "alpha particles",
+            "C": "beta-particles",
+            "D": "X-rays."
+          },
+          "correct_answer": "C",
+          "explanation": "Beta particles (electrons) have a very small mass-to-charge ratio, so they are deflected much more strongly than heavy alpha particles."
+        },
+        {
+          "question_number": 24,
+          "exam_reference": "1987:Q47",
+          "question": "What type of reaction is represented by the following scheme? ²₁X + ²₁Y -> ³₂Z + ¹₀n + energy",
+          "has_diagram": false,
+          "options": {
+            "A": "Fusion reaction",
+            "B": "Fission reaction",
+            "C": "Chain reaction",
+            "D": "Radioactive decay."
+          },
+          "correct_answer": "A",
+          "explanation": "Two light nuclei combine to form a heavier nucleus with release of energy: nuclear fusion."
+        },
+        {
+          "question_number": 25,
+          "exam_reference": "1987:Q48",
+          "question": "Which of the following statements is TRUE of the photoelectric effect?",
+          "has_diagram": false,
+          "options": {
+            "A": "It cannot occur in liquids",
+            "B": "The energy of the emitted electron is independent of the work function of the surface",
+            "C": "The energy of the emitted electron depends on the wavelength of the incident light",
+            "D": "The greater the intensity of the incident light, the greater the energy of the emitted electron."
+          },
+          "correct_answer": "C",
+          "explanation": "KE_max = hc/λ - W₀, so emitted electron energy depends on the wavelength (frequency) of the incident light."
+        },
+        {
+          "question_number": 26,
+          "exam_reference": "1987:Q49",
+          "question": "Isotopes are nuclei which have",
+          "has_diagram": false,
+          "options": {
+            "A": "The same number of neutrons and electrons",
+            "B": "Equal number of electrons and protons",
+            "C": "The same atomic number but different number of neutrons",
+            "D": "The same number of total particles"
+          },
+          "correct_answer": "C",
+          "explanation": "Isotopes have the same number of protons (atomic number) but different numbers of neutrons."
+        },
+        {
+          "question_number": 27,
+          "exam_reference": "1987:Q50",
+          "question": "A radioactive sample initially contains N atoms. After three half-lives the number of atoms that have disintegrated is",
+          "has_diagram": false,
+          "options": {
+            "A": "N/8",
+            "B": "3N/8",
+            "C": "5N/8",
+            "D": "7N/8"
+          },
+          "correct_answer": "D",
+          "explanation": "Remaining fraction = (1/2)³ = 1/8. Disintegrated = N - N/8 = 7N/8."
+        },
+        {
+          "question_number": 28,
+          "exam_reference": "1988:Q48",
+          "question": "In a certain fusion reaction, a deuteron (²₁H) interacts with a triton (³₁H) and produces an α-particle (⁴₂He) and a second product. The second product is",
+          "has_diagram": false,
+          "options": {
+            "A": "A proton",
+            "B": "An electron",
+            "C": "A neutron",
+            "D": "A gamma ray."
+          },
+          "correct_answer": "C",
+          "explanation": "²₁H + ³₁H -> ⁴₂He + ¹₀n (a neutron)."
+        },
+        {
+          "question_number": 29,
+          "exam_reference": "1988:Q49",
+          "question": "Which of the following symbolic representations is correct for an atom X with 22 electrons and 43 neutrons?",
+          "has_diagram": false,
+          "options": {
+            "A": "⁴³₂₂X",
+            "B": "²²₄₃X",
+            "C": "⁶⁵₄₃X",
+            "D": "⁶⁵₂₂X"
+          },
+          "correct_answer": "D",
+          "explanation": "Z = 22 (electrons = protons), A = 22 + 43 = 65 -> ⁶⁵₂₂X."
+        },
+        {
+          "question_number": 30,
+          "exam_reference": "1988:Q50",
+          "question": "A particle is injected perpendicularly into an electric field. It travels along a curved path [towards the positive plate] as depicted in the figure above. The particle is",
+          "has_diagram": true,
+          "diagram_description": "Particle entering uniform electric field between parallel plates and curving towards the positive plate.",
+          "options": {
+            "A": "A gamma ray",
+            "B": "An electron",
+            "C": "A neutron",
+            "D": "A proton."
+          },
+          "correct_answer": "B",
+          "explanation": "Deflection towards the positive plate indicates a negatively charged particle (an electron)."
+        },
+        {
+          "question_number": 31,
+          "exam_reference": "1989:Q46",
+          "question": "A radioactive substance has a half-life of 2 years. If the initial mass is 40g, which of the following rows correctly gives the mass of substance left at 2 years, 4 years, and 6 years?",
+          "has_diagram": false,
+          "options": {
+            "A": "20g (2 yrs), 10g (4 yrs), 5g (6 yrs)",
+            "B": "20g (2 yrs), 20g (3 yrs), 10g (4 yrs), 0g (6 yrs)",
+            "C": "30g (2 yrs), 20g (3 yrs), 15g (4 yrs)",
+            "D": "20g (2 yrs), 10g (4 yrs), 0g (6 yrs)"
+          },
+          "correct_answer": "A",
+          "explanation": "40g -> 20g (2 yrs) -> 10g (4 yrs) -> 5g (6 yrs); it never drops to exactly 0g."
+        },
+        {
+          "question_number": 32,
+          "exam_reference": "1989:Q47",
+          "question": "When a radiation strikes a metal surface, electrons may be ejected from the metal. The maximum kinetic energy which may be acquired by an ejected electron depends on the",
+          "has_diagram": false,
+          "options": {
+            "A": "Intensity of the radiation",
+            "B": "Source of the radiation",
+            "C": "Wavelength of the radiation",
+            "D": "Detection device for the electron."
+          },
+          "correct_answer": "C",
+          "explanation": "KE_max = hc/λ - W₀ depends on the wavelength/frequency of the incident radiation."
+        },
+        {
+          "question_number": 33,
+          "exam_reference": "1989:Q48",
+          "question": "Which of the following is TRUE of the particles emitted in radioactive disintegration?",
+          "has_diagram": false,
+          "options": {
+            "A": "The alpha particle is the helium nucleus",
+            "B": "The alpha particle is lighter than the beta particle",
+            "C": "The alpha particle is deflected more than the beta particle in a magnetic field",
+            "D": "The beta particle is deflected more than the alpha particle in a magnetic field."
+          },
+          "correct_answer": "A",
+          "explanation": "Both A (alpha particle is a helium nucleus ⁴₂He) and D (beta particles deflect more strongly than alpha particles) are true statements."
+        },
+        {
+          "question_number": 34,
+          "exam_reference": "1989:Q49",
+          "question": "Eight alpha decays and six beta decays are necessary before an atom of ²³⁸₉₂U achieves stability. The final product in the chain has an atomic number of",
+          "has_diagram": false,
+          "options": {
+            "A": "70",
+            "B": "78",
+            "C": "82",
+            "D": "90"
+          },
+          "correct_answer": "C",
+          "explanation": "Z_final = 92 - 8(2) + 6(1) = 92 - 16 + 6 = 82."
+        },
+        {
+          "question_number": 35,
+          "exam_reference": "1989:Q50",
+          "question": "A beam of radiation is passed between a pair of charged plates indicated in the diagram above. Beam P is undeflected while Q is deflected to the left [towards positive plate]. P and Q respectively could be: I. γ-rays and β-rays II. x-rays and β-rays III. γ-rays and α-rays IV. x-rays and α-rays.",
+          "has_diagram": true,
+          "diagram_description": "Radiation passing between positive (left) and negative (right) plates; P goes straight, Q deflects left.",
+          "options": {
+            "A": "I only",
+            "B": "III only",
+            "C": "I and II",
+            "D": "III and IV."
+          },
+          "correct_answer": "C",
+          "explanation": "Undeflected P is neutral (γ-rays or X-rays); Q deflected towards the positive plate is negatively charged (β-rays) -> I and II."
+        },
+        {
+          "question_number": 36,
+          "exam_reference": "1990:Q46",
+          "question": "The number of neutrons contained in the nucleus of ²³⁸₉₂U is",
+          "has_diagram": false,
+          "options": {
+            "A": "92",
+            "B": "146",
+            "C": "238",
+            "D": "330"
+          },
+          "correct_answer": "B",
+          "explanation": "238 - 92 = 146."
+        },
+        {
+          "question_number": 37,
+          "exam_reference": "1990:Q48",
+          "question": "A substance has a half-life of 3 min. After 6 min, the count rate was observed to be 400. What was its count rate at zero time?",
+          "has_diagram": false,
+          "options": {
+            "A": "200",
+            "B": "1 200",
+            "C": "1 600",
+            "D": "2 400"
+          },
+          "correct_answer": "C",
+          "explanation": "6 min = 2 half-lives -> N₀ / 4 = 400 -> N₀ = 1 600."
+        },
+        {
+          "question_number": 38,
+          "exam_reference": "1990:Q50",
+          "question": "The photocell works on the principle of the",
+          "has_diagram": false,
+          "options": {
+            "A": "Voltaic cell",
+            "B": "Emission of electrons by incident radiation",
+            "C": "Emission of protons by incident electrons",
+            "D": "Photographic plate"
+          },
+          "correct_answer": "B",
+          "explanation": "A photocell operates on the photoelectric effect (emission of electrons by incident light/radiation)."
+        },
+        {
+          "question_number": 39,
+          "exam_reference": "1991:Q45",
+          "question": "Which of the following statements are TRUE of isotopes? I. Isotopes of an element have the same chemical properties because they have the same number of electrons. II. Isotopes of elements are normally separated using physical properties. III. Isotopes of an element have the same number of protons in the nuclei.",
+          "has_diagram": false,
+          "options": {
+            "A": "I and II only",
+            "B": "I and III only",
+            "C": "II and III only",
+            "D": "I, II and III."
+          },
+          "correct_answer": "D",
+          "explanation": "All three statements I, II, and III are true of isotopes."
+        },
+        {
+          "question_number": 40,
+          "exam_reference": "1991:Q46",
+          "question": "When an atom loses or gains a charge, it becomes",
+          "has_diagram": false,
+          "options": {
+            "A": "An electron",
+            "B": "An ion",
+            "C": "A neutron",
+            "D": "A proton."
+          },
+          "correct_answer": "B",
+          "explanation": "Losing or gaining electrons turns a neutral atom into a positive or negative ion."
+        },
+        {
+          "question_number": 41,
+          "exam_reference": "1991:Q47",
+          "question": "4g of a radioactive material of half-life 10 days is spilled on a laboratory floor. How long would it take to disintegrate 3.5g of the material?",
+          "has_diagram": false,
+          "options": {
+            "A": "14 days",
+            "B": "8 3/4 days",
+            "C": "30 days",
+            "D": "80 days."
+          },
+          "correct_answer": "C",
+          "explanation": "Remaining mass = 4 - 3.5 = 0.5g -> 0.5/4 = 1/8 = (1/2)³ -> 3 half-lives -> T = 3 x 10 = 30 days."
+        },
+        {
+          "question_number": 42,
+          "exam_reference": "1991:Q48",
+          "question": "In a nuclear fusion process, four protons each of mass M_p were fused to produce a nucleus X of mass M_x. Which of the following equations is CORRECT?",
+          "has_diagram": false,
+          "options": {
+            "A": "4M_p > M_x",
+            "B": "4M_p = M_x",
+            "C": "4M_p < M_x",
+            "D": "M_p = M_x"
+          },
+          "correct_answer": "A",
+          "explanation": "Because energy is released via mass defect (Δm = 4M_p - M_x > 0), 4M_p > M_x."
+        },
+        {
+          "question_number": 43,
+          "exam_reference": "1991:Q49",
+          "question": "Which of the following are TRUE for α-decay? I. Mass number decreases by four II. Atomic number decreases by two III. Mass number does not change.",
+          "has_diagram": false,
+          "options": {
+            "A": "I and II only",
+            "B": "II and III only",
+            "C": "I and III only",
+            "D": "I, II and III."
+          },
+          "correct_answer": "A",
+          "explanation": "Emitting an alpha particle (⁴₂He) reduces mass number by 4 and atomic number by 2 (I and II)."
+        },
+        {
+          "question_number": 44,
+          "exam_reference": "1991:Q50",
+          "question": "Which of the following phenomena is called photoelectric effect?",
+          "has_diagram": false,
+          "options": {
+            "A": "High energy electrons impinge on a metallic anode which then emits photons",
+            "B": "A high energy photon emits photons as it is slowed down",
+            "C": "A metal absorbs quanta of light and then emits electrons",
+            "D": "Two electrons are created from a quantum of light."
+          },
+          "correct_answer": "C",
+          "explanation": "Photoelectric effect is the emission of electrons from a metal surface when it absorbs photons (quanta of light) of sufficient frequency."
+        },
+        {
+          "question_number": 45,
+          "exam_reference": "1992:Q47",
+          "question": "Which of the following graphs correctly illustrates the number of remaining atoms during a radioactive decay?",
+          "has_diagram": true,
+          "diagram_description": "Four N vs t graphs; B is an exponential decay curve starting at N₀ on the y-axis and approaching the t-axis asymptotically.",
+          "options": {
+            "A": "Graph A",
+            "B": "Graph B (exponential decay curve)",
+            "C": "Graph C",
+            "D": "Graph D"
+          },
+          "correct_answer": "B",
+          "explanation": "N = N₀ e^(-λt) starts at N₀ at t = 0 and decays exponentially without touching the time axis."
+        },
+        {
+          "question_number": 46,
+          "exam_reference": "1992:Q48",
+          "question": "The threshold frequency for photoelectric effect depends on the",
+          "has_diagram": false,
+          "options": {
+            "A": "Intensity of incident light",
+            "B": "Frequency of incident light",
+            "C": "Material of the photocathode",
+            "D": "Potential difference between the cathode and the anode"
+          },
+          "correct_answer": "C",
+          "explanation": "Threshold frequency f₀ = W₀ / h is a characteristic property of the photocathode metal."
+        },
+        {
+          "question_number": 47,
+          "exam_reference": "1992:Q49",
+          "question": "After three half-lives, the fraction of a radioactive material that has decayed is",
+          "has_diagram": false,
+          "options": {
+            "A": "1/8",
+            "B": "1/3",
+            "C": "2/3",
+            "D": "7/8"
+          },
+          "correct_answer": "D",
+          "explanation": "Fraction left = (1/2)³ = 1/8 -> Fraction decayed = 1 - 1/8 = 7/8."
+        },
+        {
+          "question_number": 48,
+          "exam_reference": "1992:Q50",
+          "question": "²⁷₁₃Al + ¹₀n -> ²⁴₁₁Na + X. In the nuclear reaction above, the product denoted by X is",
+          "has_diagram": false,
+          "options": {
+            "A": "A proton",
+            "B": "A gamma ray",
+            "C": "A helium atom",
+            "D": "An alpha particle."
+          },
+          "correct_answer": "D",
+          "explanation": "Mass: 27 + 1 - 24 = 4; Atomic no: 13 + 0 - 11 = 2 -> ⁴₂He (an alpha particle)."
+        },
+        {
+          "question_number": 49,
+          "exam_reference": "1993:Q47",
+          "question": "Natural radioactivity is the random spontaneous disintegration of the nuclei of heavy isotopes of certain elements with the emission of",
+          "has_diagram": false,
+          "options": {
+            "A": "α, β and X-rays",
+            "B": "α, β and γ-rays",
+            "C": "X, α and γ-rays",
+            "D": "β, γ and X-rays."
+          },
+          "correct_answer": "B",
+          "explanation": "See Q11. Natural radioactivity emits α, β, and γ-rays."
+        },
+        {
+          "question_number": 50,
+          "exam_reference": "1993:Q48",
+          "question": "Which of the following are produced after a nuclear fusion process? I. One heavy nucleus II. Neutrons III. Protons IV. Energy",
+          "has_diagram": false,
+          "options": {
+            "A": "I and II",
+            "B": "I and IV",
+            "C": "II and III",
+            "D": "II and IV."
+          },
+          "correct_answer": "B",
+          "explanation": "Nuclear fusion combines light nuclei into a heavier nucleus (I) and releases enormous energy (IV)."
+        },
+        {
+          "question_number": 51,
+          "exam_reference": "1993:Q49",
+          "question": "An element X of atomic number 88 and mass number 226 decays to form an element Z by emitting two beta particles and an alpha particle. Z is represented by",
+          "has_diagram": false,
+          "options": {
+            "A": "²²²₈₆Z",
+            "B": "²²²₈₈Z",
+            "C": "²²⁶₈₈Z",
+            "D": "²²⁶₈₆Z"
+          },
+          "correct_answer": "B",
+          "explanation": "A = 226 - 4 = 222; Z = 88 - 2 + 2(1) = 88 -> ²²²₈₈Z."
+        },
+        {
+          "question_number": 52,
+          "exam_reference": "1993:Q50",
+          "question": "The kinetic energy of a photoelectron liberated from a metallic surface depends on the",
+          "has_diagram": false,
+          "options": {
+            "A": "Intensity of the incident radiation",
+            "B": "Time duration of the incident radiation",
+            "C": "Temperature of the incident radiation",
+            "D": "Frequency of the incident radiation"
+          },
+          "correct_answer": "D",
+          "explanation": "KE_max = hf - W₀ depends on the frequency of the incident radiation."
+        },
+        {
+          "question_number": 53,
+          "exam_reference": "1994:Q48",
+          "question": "A certain radioisotope of ²³⁵₉₂U emits four alpha particles and three beta particles. The mass number and the atomic number of the resulting element respectively are",
+          "has_diagram": false,
+          "options": {
+            "A": "219 and 87",
+            "B": "84 and 223",
+            "C": "223 and 87",
+            "D": "219 and 81"
+          },
+          "correct_answer": "A",
+          "explanation": "A = 235 - 4(4) = 219; Z = 92 - 4(2) + 3(1) = 87."
+        },
+        {
+          "question_number": 54,
+          "exam_reference": "1994:Q50",
+          "question": "If light with photon energy 2eV is incident suitably on the surface of a metal with work function 3eV, then",
+          "has_diagram": false,
+          "options": {
+            "A": "No electron will be emitted",
+            "B": "The few electrons emitted will have a maximum kinetic energy of 1eV",
+            "C": "The few electrons emitted will have a maximum kinetic energy of 3eV",
+            "D": "Many electrons will be emitted."
+          },
+          "correct_answer": "A",
+          "explanation": "Since photon energy (2eV) < work function (3eV), no photoelectrons are emitted."
+        },
+        {
+          "question_number": 55,
+          "exam_reference": "1995:Q49",
+          "question": "The half-life of a radioactive element is 9 days. What fraction of atoms has decayed in 36 days?",
+          "has_diagram": false,
+          "options": {
+            "A": "1/16",
+            "B": "1/4",
+            "C": "1/2",
+            "D": "15/16"
+          },
+          "correct_answer": "D",
+          "explanation": "n = 36 / 9 = 4 half-lives. Remaining = (1/2)⁴ = 1/16. Decayed = 1 - 1/16 = 15/16."
+        },
+        {
+          "question_number": 56,
+          "exam_reference": "1995:Q50",
+          "question": "A light of energy 5eV falls on a metal and the electrons with a maximum kinetic energy of 2eV are ejected. The work function of the metal is",
+          "has_diagram": false,
+          "options": {
+            "A": "0.4eV",
+            "B": "2.5eV",
+            "C": "3.0eV",
+            "D": "7.0eV"
+          },
+          "correct_answer": "C",
+          "explanation": "W₀ = E - KE_max = 5 - 2 = 3.0eV."
+        },
+        {
+          "question_number": 57,
+          "exam_reference": "1997:Q49",
+          "question": "One of the features of the fission process is that",
+          "has_diagram": false,
+          "options": {
+            "A": "Its products are not radioactive",
+            "B": "It leads to chain reaction",
+            "C": "Neutrons are not released",
+            "D": "The sum of the masses of the reactants equals the sum of the masses of the products."
+          },
+          "correct_answer": "B",
+          "explanation": "Fission releases multiple neutrons that can trigger further fissions, sustaining a chain reaction."
+        },
+        {
+          "question_number": 58,
+          "exam_reference": "1997:Q50",
+          "question": "The graphite rods surrounding the uranium fuel rods in a nuclear reactor are used to",
+          "has_diagram": false,
+          "options": {
+            "A": "Absorb the neutrons and hence halt the nuclear process",
+            "B": "Create the neutrons and hence start up the nuclear process",
+            "C": "Slow down the neutrons and hence control/sustain the nuclear process",
+            "D": "Speed up the neutrons and hence speed up the nuclear process."
+          },
+          "correct_answer": "C",
+          "explanation": "Graphite acts as a neutron moderator to slow down fast neutrons."
+        },
+        {
+          "question_number": 59,
+          "exam_reference": "1998:Q48",
+          "question": "A radioactive substance has a half-life of 80 days. If the initial number of atoms in the sample is 6.0 x 10¹⁰, how many atoms would remain at the end of 320 days?",
+          "has_diagram": false,
+          "options": {
+            "A": "3.75 x 10⁹",
+            "B": "7.50 x 10⁹",
+            "C": "3.00 x 10¹⁰",
+            "D": "5.63 x 10¹⁰"
+          },
+          "correct_answer": "A",
+          "explanation": "n = 320 / 80 = 4 half-lives. Remaining = (6.0 x 10¹⁰) / 16 = 3.75 x 10⁹."
+        },
+        {
+          "question_number": 60,
+          "exam_reference": "1998:Q49",
+          "question": "In a nuclear fusion experiment, the loss of mass amounts to 1.0 x 10⁻⁶ kg. The amount of energy obtained from the fusion is [Speed of light = 3.0 x 10⁸ ms⁻¹]",
+          "has_diagram": false,
+          "options": {
+            "A": "3.0 x 10⁻⁴ J",
+            "B": "3.0 x 10² J",
+            "C": "9.0 x 10⁴ J",
+            "D": "9.0 x 10¹⁰ J"
+          },
+          "correct_answer": "D",
+          "explanation": "E = Δmc² = 1.0 x 10⁻⁶ x (3.0 x 10⁸)² = 9.0 x 10¹⁰ J."
+        },
+        {
+          "question_number": 61,
+          "exam_reference": "1998:Q50",
+          "question": "In photoelectric effect, electrons will leave the metal surface when illuminated by light of appropriate frequency if the photon energy is",
+          "has_diagram": false,
+          "options": {
+            "A": "Greater than the work function",
+            "B": "Less than the work function",
+            "C": "Equal to the work function",
+            "D": "Equal to the maximum kinetic energy of the electrons."
+          },
+          "correct_answer": "A",
+          "explanation": "Photon energy must exceed (or at least equal) the work function to liberate electrons with kinetic energy."
+        },
+        {
+          "question_number": 62,
+          "exam_reference": "1999:Q43",
+          "question": "If Δx is the uncertainty in the measurement of the position of a particle along the x-axis and Δp_x is the uncertainty in the measurement of the linear momentum along the x-axis, then the uncertainty principle relation is given as",
+          "has_diagram": false,
+          "options": {
+            "A": "Δx Δp_x ≥ h",
+            "B": "Δx Δp_x = 0",
+            "C": "Δx Δp_x < h",
+            "D": "Δx Δp_x = ∞"
+          },
+          "correct_answer": "A",
+          "explanation": "Heisenberg's uncertainty principle (order-of-magnitude form): Δx Δp_x ≥ h."
+        },
+        {
+          "question_number": 63,
+          "exam_reference": "1999:Q44",
+          "question": "²³₁₁Na + ¹₁H -> ᵖ_qX + ⁴₂He. What are the values of p and q respectively in the equation above?",
+          "has_diagram": false,
+          "options": {
+            "A": "10 and 20",
+            "B": "12 and 24",
+            "C": "20 and 10",
+            "D": "24 and 12."
+          },
+          "correct_answer": "C",
+          "explanation": "p = 23 + 1 - 4 = 20; q = 11 + 1 - 2 = 10 -> 20 and 10."
+        },
+        {
+          "question_number": 64,
+          "exam_reference": "1999:Q47",
+          "question": "What is the speed of a particle of mass 10⁻²⁷ kg whose wavelength is 10⁻⁸ m? (h = 6.63 x 10⁻³⁴ Js)",
+          "has_diagram": false,
+          "options": {
+            "A": "6.63 ms⁻¹",
+            "B": "66.30 ms⁻¹",
+            "C": "663.00 ms⁻¹",
+            "D": "6630.00 ms⁻¹"
+          },
+          "correct_answer": "B",
+          "explanation": "v = h / (mλ) = (6.63 x 10⁻³⁴) / (10⁻²⁷ x 10⁻⁸) = 66.30 ms⁻¹."
+        },
+        {
+          "question_number": 65,
+          "exam_reference": "1999:Q49",
+          "question": "Gamma rays are produced when",
+          "has_diagram": false,
+          "options": {
+            "A": "High velocity electrons are abruptly stopped in metals",
+            "B": "Energy changes occur within the nucleus of atoms",
+            "C": "Energy changes occur within the electronic structure of atoms",
+            "D": "Electrons are deflected in very strong magnetic fields."
+          },
+          "correct_answer": "B",
+          "explanation": "Gamma rays originate from energy transitions inside atomic nuclei."
+        },
+        {
+          "question_number": 66,
+          "exam_reference": "1999:Q50",
+          "question": "In the Rutherford scattering experiment, a beam of alpha particles was fired at a thin gold film with some of the particles being considerably deflected. This shows that",
+          "has_diagram": false,
+          "options": {
+            "A": "A gold nucleus contains protons, neutrons and electrons uniformly distributed in a tiny volume.",
+            "B": "The gold nucleus is positively charged and is concentrated in a tiny volume",
+            "C": "The gold nucleus emitted alpha particles",
+            "D": "The gold nucleus is concentrated in a tiny volume and contains alpha particles."
+          },
+          "correct_answer": "B",
+          "explanation": "Large-angle deflection of positively charged alpha particles shows that positive charge and mass are concentrated in a tiny, dense nuclear core."
+        },
+        {
+          "question_number": 67,
+          "exam_reference": "2000:Q28",
+          "question": "An electron of charge 1.6 x 10⁻¹⁹ C and mass 9.1 x 10⁻³¹ kg is accelerated between two metal plates with a velocity of 4 x 10⁷ ms⁻¹. The potential difference between the plates is",
+          "has_diagram": false,
+          "options": {
+            "A": "4.55 x 10² V",
+            "B": "9.10 x 10³ V",
+            "C": "4.55 x 10⁴ V",
+            "D": "4.55 x 10³ V"
+          },
+          "correct_answer": "D",
+          "explanation": "V = (1/2 mv²) / q = [0.5 x 9.1 x 10⁻³¹ x (4 x 10⁷)²] / (1.6 x 10⁻¹⁹) = 4.55 x 10³ V."
+        },
+        {
+          "question_number": 68,
+          "exam_reference": "2000:Q37",
+          "question": "If the fraction of the atoms of a radioactive material left after 120 years is 1/64, what is the half-life of the material?",
+          "has_diagram": false,
+          "options": {
+            "A": "2 years",
+            "B": "10 years",
+            "C": "20 years",
+            "D": "24 years"
+          },
+          "correct_answer": "C",
+          "explanation": "1/64 = (1/2)⁶ -> n = 6 half-lives. Half-life = 120 / 6 = 20 years."
+        },
+        {
+          "question_number": 69,
+          "exam_reference": "2000:Q38",
+          "question": "A certain radioactive source emits radiations that were found to be deflected by both magnetic and electric fields. The radiations are",
+          "has_diagram": false,
+          "options": {
+            "A": "x-rays",
+            "B": "beta rays",
+            "C": "gamma rays",
+            "D": "ultra-violet rays"
+          },
+          "correct_answer": "B",
+          "explanation": "Only charged particles (beta rays) are deflected by electric and magnetic fields; the others are uncharged EM waves."
+        },
+        {
+          "question_number": 70,
+          "exam_reference": "2000:Q41",
+          "question": "Light of energy 5eV falls on a metal of work function 3eV and electrons are liberated. The stopping potential is",
+          "has_diagram": false,
+          "options": {
+            "A": "15.0V",
+            "B": "8.0V",
+            "C": "2.0V",
+            "D": "1.7V"
+          },
+          "correct_answer": "C",
+          "explanation": "eV_s = KE_max = 5eV - 3eV = 2eV -> V_s = 2.0V."
+        },
+        {
+          "question_number": 71,
+          "exam_reference": "2000:Q42",
+          "question": "In a thermonuclear reaction, the total initial mass is 5.02 x 10⁻²⁷ kg and total final mass is 5.01 x 10⁻²⁷ kg. The energy released in the process is [c = 3.0 x 10⁸ ms⁻¹]",
+          "has_diagram": false,
+          "options": {
+            "A": "9.0 x 10⁻¹⁰ J",
+            "B": "9.0 x 10⁻¹¹ J",
+            "C": "9.0 x 10⁻¹² J",
+            "D": "9.0 x 10⁻¹³ J"
+          },
+          "correct_answer": "D",
+          "explanation": "Δm = 0.01 x 10⁻²⁷ = 10⁻²⁹ kg. E = Δmc² = 10⁻²⁹ x 9 x 10¹⁶ = 9.0 x 10⁻¹³ J."
+        },
+        {
+          "question_number": 72,
+          "exam_reference": "2000:Q44",
+          "question": "In an X-ray tube, if the maximum frequency of emitted X-rays is 1.6 x 10¹⁶ Hz, the accelerating potential is [e = 1.6 x 10⁻¹⁹ C, h = 6.63 x 10⁻³⁴ Js]",
+          "has_diagram": false,
+          "options": {
+            "A": "6.6V",
+            "B": "66.3V",
+            "C": "663.0V",
+            "D": "6630.0V"
+          },
+          "correct_answer": "B",
+          "explanation": "eV = hf -> V = (6.63 x 10⁻³⁴ x 1.6 x 10¹⁶) / (1.6 x 10⁻¹⁹) = 66.3V."
+        },
+        {
+          "question_number": 73,
+          "exam_reference": "2001:Q39",
+          "question": "The radiation emitted when ⁴⁰₁₉K* decays to ⁴⁰₁₉K is",
+          "has_diagram": false,
+          "options": {
+            "A": "gamma",
+            "B": "beta",
+            "C": "electron",
+            "D": "alpha"
+          },
+          "correct_answer": "A",
+          "explanation": "Neither mass number nor atomic number changes, so gamma radiation is emitted."
+        },
+        {
+          "question_number": 74,
+          "exam_reference": "2001:Q42",
+          "question": "Which of the following metals will provide the greatest shield against ionizing radiation?",
+          "has_diagram": false,
+          "options": {
+            "A": "Iron",
+            "B": "Manganese",
+            "C": "Aluminium",
+            "D": "Lead"
+          },
+          "correct_answer": "D",
+          "explanation": "See Q9. Lead is the most effective radiation shield among these metals."
+        },
+        {
+          "question_number": 75,
+          "exam_reference": "2001:Q44",
+          "question": "The process of energy production in the sun is",
+          "has_diagram": false,
+          "options": {
+            "A": "nuclear fission",
+            "B": "nuclear fusion",
+            "C": "electron collision",
+            "D": "radioactive decay"
+          },
+          "correct_answer": "B",
+          "explanation": "The sun produces energy by thermonuclear fusion of hydrogen nuclei into helium."
+        },
+        {
+          "question_number": 76,
+          "exam_reference": "2002:Q41",
+          "question": "The particle that is responsible for nuclear fission in a nuclear reactor is",
+          "has_diagram": false,
+          "options": {
+            "A": "electron",
+            "B": "photon",
+            "C": "neutron",
+            "D": "proton"
+          },
+          "correct_answer": "C",
+          "explanation": "Slow (thermal) neutrons bombard heavy nuclei such as ²³⁵U to initiate nuclear fission."
+        },
+        {
+          "question_number": 77,
+          "exam_reference": "2002:Q43",
+          "question": "The energy associated with the photon of a radio transmission at 3 x 10⁵ Hz is [h = 6.63 x 10⁻³⁴ Js]",
+          "has_diagram": false,
+          "options": {
+            "A": "1.30 x 10⁻²⁹ J",
+            "B": "2.00 x 10⁻²⁹ J",
+            "C": "1.30 x 10⁻²⁸ J",
+            "D": "2.00 x 10⁻²⁸ J"
+          },
+          "correct_answer": "D",
+          "explanation": "E = hf = 6.63 x 10⁻³⁴ x 3 x 10⁵ = 1.989 x 10⁻²⁸ J (~2.00 x 10⁻²⁸ J)."
+        },
+        {
+          "question_number": 78,
+          "exam_reference": "2002:Q45",
+          "question": "The percentage of the original nuclei of a sample of a radioactive substance left after 5 half-lives is",
+          "has_diagram": false,
+          "options": {
+            "A": "1%",
+            "B": "8%",
+            "C": "5%",
+            "D": "3%"
+          },
+          "correct_answer": "D",
+          "explanation": "(1/2)⁵ x 100% = (1/32) x 100% = 3.125% (~3%)."
+        },
+        {
+          "question_number": 79,
+          "exam_reference": "2002:Q49",
+          "question": "²³₁₁Na + X -> ²⁰₉F + ⁴₂He. What is the particle X in the reaction above?",
+          "has_diagram": false,
+          "options": {
+            "A": "Beta",
+            "B": "Gamma",
+            "C": "Alpha",
+            "D": "Neutron"
+          },
+          "correct_answer": "D",
+          "explanation": "Mass: 20 + 4 - 23 = 1; Atomic no: 9 + 2 - 11 = 0 -> ¹₀n (neutron)."
+        },
+        {
+          "question_number": 80,
+          "exam_reference": "2003:Q33",
+          "question": "An electron of charge 1.6 x 10⁻¹⁹ C is accelerated between two metal plates. If the kinetic energy of the electron is 4.8 x 10⁻¹⁷ J, the potential difference between the plates is",
+          "has_diagram": false,
+          "options": {
+            "A": "30V",
+            "B": "40V",
+            "C": "300V",
+            "D": "400V"
+          },
+          "correct_answer": "C",
+          "explanation": "V = KE / q = (4.8 x 10⁻¹⁷) / (1.6 x 10⁻¹⁹) = 300V."
+        },
+        {
+          "question_number": 81,
+          "exam_reference": "2003:Q40",
+          "question": "The count rate of a radioactive material is 800 count/min. If the half-life of the material is 4 days, what would the count rate be 16 days later?",
+          "has_diagram": false,
+          "options": {
+            "A": "200 count/min",
+            "B": "100 count/min",
+            "C": "50 count/min",
+            "D": "25 count/min"
+          },
+          "correct_answer": "C",
+          "explanation": "n = 16 / 4 = 4 half-lives. Count rate = 800 / 2⁴ = 800 / 16 = 50 count/min."
+        },
+        {
+          "question_number": 82,
+          "exam_reference": "2003:Q42",
+          "question": "If the uncertainty in the measurement of the position of a particle is 5 x 10⁻¹⁰ m, the uncertainty in the momentum of the particle is [h = 6.6 x 10⁻³⁴ Js]",
+          "has_diagram": false,
+          "options": {
+            "A": "1.32 x 10⁻⁴⁴ Ns",
+            "B": "3.30 x 10⁻⁴⁴ Ns",
+            "C": "1.32 x 10⁻²⁴ Ns",
+            "D": "3.30 x 10⁻²⁴ Ns"
+          },
+          "correct_answer": "C",
+          "explanation": "Δp ≥ h / Δx = (6.6 x 10⁻³⁴) / (5 x 10⁻¹⁰) = 1.32 x 10⁻²⁴ Ns."
+        },
+        {
+          "question_number": 83,
+          "exam_reference": "2003:Q44",
+          "question": "The maximum kinetic energy of the photoelectrons emitted from a metal surface is 0.34eV. If the work function of the metal surface is 1.83eV, find the stopping potential.",
+          "has_diagram": false,
+          "options": {
+            "A": "2.17V",
+            "B": "1.49V",
+            "C": "1.09V",
+            "D": "0.34V"
+          },
+          "correct_answer": "D",
+          "explanation": "eV_s = KE_max = 0.34eV -> V_s = 0.34V."
+        },
+        {
+          "question_number": 84,
+          "exam_reference": "2003:Q46",
+          "question": "In a fission process, the decrease in mass is 0.01%. How much energy could be obtained from the fission of 1.0g of the material? [c = 3.0 x 10⁸ ms⁻¹]",
+          "has_diagram": false,
+          "options": {
+            "A": "9.0 x 10⁹ J",
+            "B": "9.0 x 10¹⁰ J",
+            "C": "6.3 x 10¹¹ J",
+            "D": "9.0 x 10¹¹ J"
+          },
+          "correct_answer": "A",
+          "explanation": "Δm = 0.01% of 10⁻³ kg = 10⁻⁷ kg. E = 10⁻⁷ x (3 x 10⁸)² = 9.0 x 10⁹ J."
+        },
+        {
+          "question_number": 85,
+          "exam_reference": "2003:Q48",
+          "question": "An electron makes a transition from a certain energy level E_k to the ground state E_0. If the frequency of emission is 8.0 x 10¹⁴ Hz, the energy emitted is [h = 6.6 x 10⁻³⁴ Js]",
+          "has_diagram": false,
+          "options": {
+            "A": "8.25 x 10⁻¹⁹ J",
+            "B": "5.28 x 10⁻¹⁹ J",
+            "C": "5.28 x 10¹⁹ J",
+            "D": "8.25 x 10¹⁹ J"
+          },
+          "correct_answer": "B",
+          "explanation": "ΔE = hf = 6.6 x 10⁻³⁴ x 8.0 x 10¹⁴ = 5.28 x 10⁻¹⁹ J."
+        },
+        {
+          "question_number": 86,
+          "exam_reference": "2003:Q50",
+          "question": "When a nucleus is formed by bringing protons and neutrons together, the actual mass of the formed nucleus is less than the sum of the masses of the constituent protons and neutrons. The energy equivalent of this mass difference is the",
+          "has_diagram": false,
+          "options": {
+            "A": "lost energy",
+            "B": "work function",
+            "C": "binding energy",
+            "D": "stability energy"
+          },
+          "correct_answer": "C",
+          "explanation": "The energy equivalent of the mass defect is the nuclear binding energy."
+        },
+        {
+          "question_number": 87,
+          "exam_reference": "2004:Q19",
+          "question": "A radioisotope has a decay constant of 10⁻⁷ s⁻¹. The average life of the radioisotope is",
+          "has_diagram": false,
+          "options": {
+            "A": "6.93 x 10⁶ s",
+            "B": "1.00 x 10⁻⁷ s",
+            "C": "1.00 x 10⁷ s",
+            "D": "6.93 x 10⁷ s"
+          },
+          "correct_answer": "C",
+          "explanation": "Mean (average) life τ = 1 / λ = 1 / 10⁻⁷ = 1.00 x 10⁷ s. (Note: Half-life is 0.693/λ = 6.93 x 10⁶ s)."
+        },
+        {
+          "question_number": 88,
+          "exam_reference": "2004:Q21",
+          "question": "The binding energy [mass defect] of helium ⁴₂He is [atomic mass of proton = 1.00783 u, atomic mass of neutron = 1.00867 u, mass of ⁴₂He = 4.000 u]",
+          "has_diagram": false,
+          "options": {
+            "A": "2.017 u",
+            "B": "0.033 u",
+            "C": "4.033 u",
+            "D": "0.330 u"
+          },
+          "correct_answer": "B",
+          "explanation": "Δm = [2(1.00783) + 2(1.00867)] - 4.000 = 4.033 - 4.000 = 0.033 u."
+        },
+        {
+          "question_number": 89,
+          "exam_reference": "2004:Q23",
+          "question": "The particle and wave nature of matter are demonstrated in the equation",
+          "has_diagram": false,
+          "options": {
+            "A": "λ = h / p",
+            "B": "λ = c / f",
+            "C": "λ = 2d sinθ",
+            "D": "λ = hc / E"
+          },
+          "correct_answer": "A",
+          "explanation": "De Broglie's equation λ = h / p = h / (mv) links wavelength (wave property) with momentum (particle property)."
+        },
+        {
+          "question_number": 90,
+          "exam_reference": "2004:Q28",
+          "question": "X-rays can be used in the study of crystal structures because they",
+          "has_diagram": false,
+          "options": {
+            "A": "have an extremely short wavelength",
+            "B": "have a very long-reaching wavelength",
+            "C": "are very fast",
+            "D": "are invisible"
+          },
+          "correct_answer": "A",
+          "explanation": "X-ray wavelengths are comparable to interatomic spacings in crystals, enabling X-ray diffraction."
+        },
+        {
+          "question_number": 91,
+          "exam_reference": "2004:Q44",
+          "question": "The difference between X-rays and gamma rays is that",
+          "has_diagram": false,
+          "options": {
+            "A": "X-rays arise from energy changes in the electronic structure of atoms while gamma rays come from the nucleus",
+            "B": "X-rays are electromagnetic radiations",
+            "C": "X-rays have higher frequencies than gamma rays",
+            "D": "X-rays are more penetrating than gamma rays."
+          },
+          "correct_answer": "A",
+          "explanation": "Both are EM waves; their fundamental distinction is their origin (electronic vs nuclear)."
+        },
+        {
+          "question_number": 92,
+          "exam_reference": "2005:Q5",
+          "question": "The ray which causes gas molecules to glow is known as",
+          "has_diagram": false,
+          "options": {
+            "A": "molecular ray",
+            "B": "gamma ray",
+            "C": "anode ray",
+            "D": "cathode ray."
+          },
+          "correct_answer": "D",
+          "explanation": "Cathode rays excite gas atoms in a discharge tube, causing characteristic glow."
+        },
+        {
+          "question_number": 93,
+          "exam_reference": "2005:Q7",
+          "question": "²³⁵₉₂U + ¹₀n -> ¹⁴⁴₅₆Ba + ⁹⁰₃₆Kr + 2X. In the reaction above, X is",
+          "has_diagram": false,
+          "options": {
+            "A": "neutron",
+            "B": "electron",
+            "C": "neutrino",
+            "D": "proton."
+          },
+          "correct_answer": "A",
+          "explanation": "Mass: 236 - (144 + 90) = 2 -> 2(¹₀n); Atomic no: 92 - (56 + 36) = 0 -> X is a neutron."
+        },
+        {
+          "question_number": 94,
+          "exam_reference": "2005:Q9",
+          "question": "The time it will take a certain radioactive material with a half-life of 50 days to reduce to 1/32 of its original number is",
+          "has_diagram": false,
+          "options": {
+            "A": "300 days",
+            "B": "150 days",
+            "C": "200 days",
+            "D": "250 days."
+          },
+          "correct_answer": "D",
+          "explanation": "1/32 = (1/2)⁵ -> n = 5 half-lives -> T = 5 x 50 = 250 days."
+        },
+        {
+          "question_number": 95,
+          "exam_reference": "2005:Q12",
+          "question": "The amount of energy released when 0.5kg of uranium is burnt [converted to energy] completely is [c = 3 x 10⁸ ms⁻¹]",
+          "has_diagram": false,
+          "options": {
+            "A": "4.5 x 10¹⁶ J",
+            "B": "1.5 x 10¹⁶ J",
+            "C": "1.5 x 10⁸ J",
+            "D": "4.5 x 10⁸ J"
+          },
+          "correct_answer": "A",
+          "explanation": "E = mc² = 0.5 x (3 x 10⁸)² = 4.5 x 10¹⁶ J."
+        },
+        {
+          "question_number": 96,
+          "exam_reference": "2005:Q14",
+          "question": "In photoelectric effect, which of the following graphs correctly represents the graph of stopping potential V₀ against frequency f of incident light?",
+          "has_diagram": true,
+          "diagram_description": "Four V₀ vs f graphs; D is a straight line with positive slope cutting the f-axis at positive threshold frequency f₀.",
+          "options": {
+            "A": "Graph A",
+            "B": "Graph B",
+            "C": "Graph C",
+            "D": "Graph D (straight line with positive f-intercept f₀)"
+          },
+          "correct_answer": "D",
+          "explanation": "eV₀ = h(f - f₀) gives a straight line cutting the frequency axis at the threshold frequency f₀."
+        },
+        {
+          "question_number": 97,
+          "exam_reference": "2006:Q2",
+          "question": "One of the properties of gamma rays is that they are",
+          "has_diagram": false,
+          "options": {
+            "A": "negatively charged",
+            "B": "massive",
+            "C": "neutral",
+            "D": "positively charged."
+          },
+          "correct_answer": "C",
+          "explanation": "Gamma rays are uncharged (neutral) electromagnetic radiation."
+        },
+        {
+          "question_number": 98,
+          "exam_reference": "2006:Q4",
+          "question": "A radioactive element has a half-life of 4 days. The fraction that has decayed in 16 days is",
+          "has_diagram": false,
+          "options": {
+            "A": "3/4",
+            "B": "1/16",
+            "C": "15/16",
+            "D": "1/4"
+          },
+          "correct_answer": "C",
+          "explanation": "n = 16 / 4 = 4 half-lives. Decayed = 1 - 1/16 = 15/16."
+        },
+        {
+          "question_number": 99,
+          "exam_reference": "2006:Q8",
+          "question": "The energy associated with the emitted photon when a mercury atom changes from one state to another is 3.3 eV. Calculate the frequency of the photon. [e = 1.6 x 10⁻¹⁹ C; h = 6.6 x 10⁻³⁴ Js]",
+          "has_diagram": false,
+          "options": {
+            "A": "8.0 x 10¹⁴ Hz",
+            "B": "3.1 x 10⁵² Hz",
+            "C": "1.3 x 10⁻¹⁵ Hz",
+            "D": "3.2 x 10⁻⁵³ Hz"
+          },
+          "correct_answer": "A",
+          "explanation": "f = (3.3 x 1.6 x 10⁻¹⁹) / (6.6 x 10⁻³⁴) = 8.0 x 10¹⁴ Hz."
+        },
+        {
+          "question_number": 100,
+          "exam_reference": "2007:Q9",
+          "question": "The energy E of a photon and its wavelength λ are related by Eλ = X. The numerical value of X is [h = 6.63 x 10⁻³⁴ Js, c = 3 x 10⁸ ms⁻¹]",
+          "has_diagram": false,
+          "options": {
+            "A": "1.99 x 10⁻²⁷",
+            "B": "6.60 x 10⁻²⁶",
+            "C": "1.99 x 10⁻²⁵",
+            "D": "6.60 x 10⁻²⁸"
+          },
+          "correct_answer": "C",
+          "explanation": "X = hc = 6.63 x 10⁻³⁴ x 3 x 10⁸ = 1.99 x 10⁻²⁵ Jm."
+        },
+        {
+          "question_number": 101,
+          "exam_reference": "2007:Q10",
+          "question": "A radioactive substance has a half-life of 20 days. What fraction of the original radioactive nuclei will remain after 80 days?",
+          "has_diagram": false,
+          "options": {
+            "A": "1/16",
+            "B": "1/8",
+            "C": "1/4",
+            "D": "1/32"
+          },
+          "correct_answer": "A",
+          "explanation": "n = 80 / 20 = 4 half-lives -> fraction remaining = (1/2)⁴ = 1/16."
+        },
+        {
+          "question_number": 102,
+          "exam_reference": "2007:Q12",
+          "question": "A photon of wavelength 6.0 x 10⁻⁷ m behaves like a particle of a certain mass. The value of that mass is [h = 6.63 x 10⁻³⁴ Js, c = 3 x 10⁸ ms⁻¹]",
+          "has_diagram": false,
+          "options": {
+            "A": "1.1 x 10⁻³⁵ kg",
+            "B": "2.2 x 10⁻²⁷ kg",
+            "C": "3.7 x 10⁻³⁶ kg",
+            "D": "2.2 x 10⁻³⁵ kg"
+          },
+          "correct_answer": "C",
+          "explanation": "m = h / (λc) = (6.63 x 10⁻³⁴) / (6.0 x 10⁻⁷ x 3 x 10⁸) = 3.68 x 10⁻³⁶ kg (~3.5–3.7 x 10⁻³⁶ kg)."
+        },
+        {
+          "question_number": 103,
+          "exam_reference": "2007:Q13",
+          "question": "During the nuclear reactions described by ²³⁵₉₂W -> ²³⁵₉₃X -> ²³¹₉₁Y, the particles emitted are respectively",
+          "has_diagram": false,
+          "options": {
+            "A": "β and β",
+            "B": "β and α",
+            "C": "α and β",
+            "D": "α and α"
+          },
+          "correct_answer": "B",
+          "explanation": "First step (Z+1, A constant): β-particle; Second step (Z-2, A-4): α-particle -> β and α."
+        },
+        {
+          "question_number": 104,
+          "exam_reference": "2008:Q45",
+          "question": "If electrons are accelerated from rest through a potential difference of 10kV, what is the wavelength of the associated electron? [m_e = 9.1 x 10⁻³¹ kg, e = 1.6 x 10⁻¹⁹ C, h = 6.6 x 10⁻³⁴ Js]",
+          "has_diagram": false,
+          "options": {
+            "A": "1.22 x 10⁻¹¹ m",
+            "B": "3.87 x 10⁻¹⁰ m",
+            "C": "2.27 x 10⁻¹¹ m",
+            "D": "2.27 x 10⁻¹⁴ m"
+          },
+          "correct_answer": "A",
+          "explanation": "λ = h / √(2meV) = 6.6 x 10⁻³⁴ / √(2 x 9.1 x 10⁻³¹ x 1.6 x 10⁻¹⁹ x 10⁴) = 1.22 x 10⁻¹¹ m."
+        },
+        {
+          "question_number": 105,
+          "exam_reference": "2008:Q46",
+          "question": "¹⁴₇N + ⁴₂He -> ¹⁷₈O + X. In the equation above, the particle X is",
+          "has_diagram": false,
+          "options": {
+            "A": "a proton",
+            "B": "a neutron",
+            "C": "an α-particle",
+            "D": "a β-particle"
+          },
+          "correct_answer": "A",
+          "explanation": "Mass: 14 + 4 - 17 = 1; Atomic no: 7 + 2 - 8 = 1 -> ¹₁p (a proton)."
+        },
+        {
+          "question_number": 106,
+          "exam_reference": "2008:Q47",
+          "question": "Caesium has a work function of 3 x 10⁻¹⁹ J. The maximum energy of liberated electrons when it is illuminated by light of frequency 6.7 x 10¹⁴ Hz is [h = 6.6 x 10⁻³⁴ Js]",
+          "has_diagram": false,
+          "options": {
+            "A": "1.42 x 10⁻¹⁹ J",
+            "B": "3.00 x 10⁻¹⁹ J",
+            "C": "4.42 x 10⁻¹⁹ J",
+            "D": "7.42 x 10⁻¹⁹ J"
+          },
+          "correct_answer": "A",
+          "explanation": "KE_max = hf - W₀ = (6.6 x 10⁻³⁴ x 6.7 x 10¹⁴) - 3 x 10⁻¹⁹ = 4.422 x 10⁻¹⁹ - 3 x 10⁻¹⁹ = 1.42 x 10⁻¹⁹ J."
+        },
+        {
+          "question_number": 107,
+          "exam_reference": "2009:Q45",
+          "question": "Cancerous cells can be destroyed by",
+          "has_diagram": false,
+          "options": {
+            "A": "ultraviolet rays",
+            "B": "alpha particles",
+            "C": "X-rays",
+            "D": "infrared rays."
+          },
+          "correct_answer": "C",
+          "explanation": "High-energy X-rays (and gamma rays) are used in radiotherapy to destroy malignant/cancerous cells."
+        },
+        {
+          "question_number": 108,
+          "exam_reference": "2009:Q46",
+          "question": "If the decay constant of a radioactive substance is 0.231 s⁻¹, the half-life is",
+          "has_diagram": false,
+          "options": {
+            "A": "3.00s",
+            "B": "0.12s",
+            "C": "0.33s",
+            "D": "1.50s"
+          },
+          "correct_answer": "A",
+          "explanation": "t_1/2 = 0.693 / 0.231 = 3.00s."
+        },
+        {
+          "question_number": 109,
+          "exam_reference": "2009:Q47",
+          "question": "A piece of radioactive material contains 10²⁰ atoms. If the half-life of the material is 20 seconds, the number of disintegrations in the first second is",
+          "has_diagram": false,
+          "options": {
+            "A": "3.47 x 10¹⁸",
+            "B": "6.93 x 10²⁰",
+            "C": "3.47 x 10²⁰",
+            "D": "6.93 x 10¹⁸"
+          },
+          "correct_answer": "A",
+          "explanation": "λ = 0.693 / 20 = 0.03465 s⁻¹. Activity dN/dt = λN = 0.03465 x 10²⁰ = 3.47 x 10¹⁸."
+        },
+        {
+          "question_number": 110,
+          "exam_reference": "2009:Q48",
+          "question": "Thermionic emission is the process whereby",
+          "has_diagram": false,
+          "options": {
+            "A": "β-rays are produced",
+            "B": "holes are produced",
+            "C": "X-rays are produced",
+            "D": "electrons leave a hot filament/element."
+          },
+          "correct_answer": "D",
+          "explanation": "Thermionic emission is the release of electrons from a heated metal surface/filament."
+        },
+        {
+          "question_number": 111,
+          "exam_reference": "2010:Q46",
+          "question": "The radioisotope ²³⁵₉₂U decays by emitting two alpha particles, three beta particles and a gamma ray. What are the mass and atomic numbers of the resulting daughter element?",
+          "has_diagram": false,
+          "options": {
+            "A": "91 and 227",
+            "B": "92 and 238",
+            "C": "227 and 91",
+            "D": "215 and 88"
+          },
+          "correct_answer": "C",
+          "explanation": "A = 235 - 2(4) = 227; Z = 92 - 2(2) + 3(1) = 91 -> 227 and 91. (Note: Book key prints 111A which reverses the order)."
+        },
+        {
+          "question_number": 112,
+          "exam_reference": "2010:Q47",
+          "question": "The ground state energy for a hydrogen atom is -5.44 x 10⁻¹⁹ J. If an electron drops from zero energy to ground state, calculate the frequency of the emitted radiation. [h = 6.6 x 10⁻³⁴ Js]",
+          "has_diagram": false,
+          "options": {
+            "A": "2.0 x 10¹⁵ Hz",
+            "B": "2.0 x 10¹⁶ Hz",
+            "C": "5.0 x 10¹⁵ Hz",
+            "D": "5.0 x 10¹⁴ Hz"
+          },
+          "correct_answer": "A",
+          "explanation": "f = ΔE / h = (5.44 x 10⁻¹⁹) / (6.6 x 10⁻³⁴) = 8.24 x 10¹⁴ Hz. (Book explicitly notes no option is right)."
+        },
+        {
+          "question_number": 113,
+          "exam_reference": "2011:Q41",
+          "question": "A radioactive isotope has a decay constant of 10⁻⁵ s⁻¹. Calculate its half-life.",
+          "has_diagram": false,
+          "options": {
+            "A": "6.93 x 10⁴ s",
+            "B": "6.93 x 10⁻⁶ s",
+            "C": "6.93 x 10⁵ s",
+            "D": "6.93 x 10⁶ s"
+          },
+          "correct_answer": "A",
+          "explanation": "t_1/2 = 0.693 / 10⁻⁵ = 6.93 x 10⁴ s."
+        },
+        {
+          "question_number": 114,
+          "exam_reference": "2011:Q43",
+          "question": "If the threshold frequency for tungsten is 1.3 x 10¹⁵ Hz, what is the work function? [h = 6.6 x 10⁻³⁴ Js]",
+          "has_diagram": false,
+          "options": {
+            "A": "8.58 x 10⁻¹⁸ J",
+            "B": "8.85 x 10⁻¹⁸ J",
+            "C": "8.58 x 10⁻¹⁹ J",
+            "D": "8.58 x 10⁻¹⁵ J"
+          },
+          "correct_answer": "C",
+          "explanation": "W₀ = hf₀ = 6.6 x 10⁻³⁴ x 1.3 x 10¹⁵ = 8.58 x 10⁻¹⁹ J."
+        },
+        {
+          "question_number": 115,
+          "exam_reference": "2012:Q45",
+          "question": "The process of detecting a pin mistakenly swallowed by a child is X-ray",
+          "has_diagram": false,
+          "options": {
+            "A": "diagnosis",
+            "B": "therapy",
+            "C": "crystallography",
+            "D": "mammography"
+          },
+          "correct_answer": "A",
+          "explanation": "Locating swallowed objects or fractures uses X-ray medical diagnosis. (Note: Book key prints 115C)."
+        },
+        {
+          "question_number": 116,
+          "exam_reference": "2012:Q46",
+          "question": "Which of the following particles/radiations CANNOT be deflected by both electric and magnetic fields?",
+          "has_diagram": false,
+          "options": {
+            "A": "Gamma rays",
+            "B": "Alpha particles",
+            "C": "Wave particles",
+            "D": "Beta particles."
+          },
+          "correct_answer": "A",
+          "explanation": "Gamma rays are uncharged and cannot be deflected by electric or magnetic fields."
+        },
+        {
+          "question_number": 117,
+          "exam_reference": "2012:Q47",
+          "question": "A piece of radioactive material contains 1 000 atoms. If its half-life is 20 seconds, the time taken for 125 atoms to remain is",
+          "has_diagram": false,
+          "options": {
+            "A": "20 seconds",
+            "B": "40 seconds",
+            "C": "60 seconds",
+            "D": "80 seconds."
+          },
+          "correct_answer": "C",
+          "explanation": "125 / 1000 = 1/8 = (1/2)³ -> n = 3 half-lives -> T = 3 x 20 = 60 seconds."
+        },
+        {
+          "question_number": 118,
+          "exam_reference": "2013:Q46",
+          "question": "Calculate the energy of the third level of an atom if the ground state energy is -24.8eV.",
+          "has_diagram": false,
+          "options": {
+            "A": "-9.20eV",
+            "B": "-8.20eV",
+            "C": "-2.75eV",
+            "D": "-1.75eV"
+          },
+          "correct_answer": "C",
+          "explanation": "E_n = E₁ / n² -> E₃ = -24.8 / 3² = -24.8 / 9 = -2.75eV."
+        },
+        {
+          "question_number": 119,
+          "exam_reference": "2013:Q47",
+          "question": "In photo-emission, the number of photoelectrons ejected per second depends on the",
+          "has_diagram": false,
+          "options": {
+            "A": "frequency of the beam",
+            "B": "work function of the metal",
+            "C": "threshold frequency of the metal",
+            "D": "intensity of the beam."
+          },
+          "correct_answer": "D",
+          "explanation": "Above the threshold frequency, the rate of photoelectron emission (photocurrent) is directly proportional to the intensity of the incident beam. (Note: Book key prints 119C)."
+        },
+        {
+          "question_number": 120,
+          "exam_reference": "2013:Q48",
+          "question": "The particle nature of light is demonstrated by the",
+          "has_diagram": false,
+          "options": {
+            "A": "photoelectric effect",
+            "B": "speed of light",
+            "C": "colours of light",
+            "D": "diffraction of light."
+          },
+          "correct_answer": "A",
+          "explanation": "The photoelectric effect demonstrates the quantum (photon/particle) nature of light."
+        },
+        {
+          "question_number": 121,
+          "exam_reference": "2014:Q44",
+          "question": "What type of reaction is represented by the equation ²₁X + ²₁X -> ³₂Y + ¹₀n + energy?",
+          "has_diagram": false,
+          "options": {
+            "A": "Fusion",
+            "B": "Fission",
+            "C": "Chain",
+            "D": "Ionization."
+          },
+          "correct_answer": "A",
+          "explanation": "Two light nuclei fuse to form a heavier nucleus with energy release: nuclear fusion."
+        },
+        {
+          "question_number": 122,
+          "exam_reference": "2014:Q45",
+          "question": "When an atom undergoes a beta decay, the atomic number of the nucleus",
+          "has_diagram": false,
+          "options": {
+            "A": "decreases by one",
+            "B": "increases by one",
+            "C": "becomes zero",
+            "D": "remains unchanged."
+          },
+          "correct_answer": "B",
+          "explanation": "In β⁻ decay, a neutron converts into a proton and an electron, increasing atomic number Z by 1."
+        },
+        {
+          "question_number": 123,
+          "exam_reference": "2014:Q46",
+          "question": "Calculate the mass of the copper deposited during electrolysis when a current of 4A passes through a copper salt for 2 hours. [e.c.e. of copper z = 3.3 x 10⁻⁷ kgC⁻¹]",
+          "has_diagram": false,
+          "options": {
+            "A": "9.5 x 10⁻⁷ kg",
+            "B": "9.5 x 10⁻³ kg",
+            "C": "2.9 x 10⁻⁴ kg",
+            "D": "2.9 x 10⁻⁵ kg"
+          },
+          "correct_answer": "B",
+          "explanation": "m = ZIt = 3.3 x 10⁻⁷ x 4 x 7200 = 9.5 x 10⁻³ kg. (Repeated from Ch 29 Q36)."
+        },
+        {
+          "question_number": 124,
+          "exam_reference": "2014:Q47",
+          "question": "Which gas produces a pink coloured light in a discharge tube?",
+          "has_diagram": false,
+          "options": {
+            "A": "Argon",
+            "B": "Air",
+            "C": "Neon",
+            "D": "Mercury."
+          },
+          "correct_answer": "B",
+          "explanation": "Air (nitrogen) produces a pink/reddish-violet glow in a discharge tube (Neon gives bright orange-red)."
+        },
+        {
+          "question_number": 125,
+          "exam_reference": "2014:Q48",
+          "question": "When ²¹⁰₈₂Pb decays to ²⁰⁶₈₀Hg [booklet printed ²⁰⁶₈₀Pb], it emits",
+          "has_diagram": false,
+          "options": {
+            "A": "an alpha particle",
+            "B": "one beta particle",
+            "C": "one alpha and one beta particle",
+            "D": "two alpha and two beta particles."
+          },
+          "correct_answer": "A",
+          "explanation": "Mass number decreases by 4 and atomic number decreases by 2: an alpha particle (⁴₂He)."
+        },
+        {
+          "question_number": 126,
+          "exam_reference": "2015:Q9",
+          "question": "Which of the following statements is NOT true about atoms?",
+          "has_diagram": false,
+          "options": {
+            "A": "An atom is made up of a nucleus and a number of electrons",
+            "B": "The mass of an atom is concentrated in the nucleus",
+            "C": "Atoms of different elements have different atomic weights",
+            "D": "Atoms of all elements are identical."
+          },
+          "correct_answer": "D",
+          "explanation": "Atoms of different elements have distinct atomic numbers and masses; they are not identical."
+        },
+        {
+          "question_number": 127,
+          "exam_reference": "2015:Q21",
+          "question": "What is the energy with which an incident light of wavelength 10⁻⁷ m falls on a metal and electrons are emitted? [c = 3.0 x 10⁸ ms⁻¹, h = 6.63 x 10⁻³⁴ Js]",
+          "has_diagram": false,
+          "options": {
+            "A": "1.99 x 10⁻¹⁸ J",
+            "B": "1.99 x 10⁻¹⁶ J",
+            "C": "1.99 x 10⁻¹⁹ J",
+            "D": "1.99 x 10⁻²⁰ J"
+          },
+          "correct_answer": "A",
+          "explanation": "E = hc / λ = (6.63 x 10⁻³⁴ x 3.0 x 10⁸) / 10⁻⁷ = 1.99 x 10⁻¹⁸ J."
+        },
+        {
+          "question_number": 128,
+          "exam_reference": "2018:Q18",
+          "question": "The photocell works on the principle of the",
+          "has_diagram": false,
+          "options": {
+            "A": "voltaic cell",
+            "B": "emission of electrons by incident radiation",
+            "C": "emission of protons by incident electrons",
+            "D": "photographic plate"
+          },
+          "correct_answer": "B",
+          "explanation": "See Q38. A photocell operates via photoelectricity (emission of electrons by incident radiation)."
+        },
+        {
+          "question_number": 129,
+          "exam_reference": "2018:Q7",
+          "question": "The energy needed to separate the nucleons against the forces which hold them together is",
+          "has_diagram": false,
+          "options": {
+            "A": "nuclear energy",
+            "B": "mechanical energy",
+            "C": "ionization energy",
+            "D": "binding energy"
+          },
+          "correct_answer": "D",
+          "explanation": "Binding energy is the energy required to completely separate a nucleus into its individual protons and neutrons."
+        }
+      ]
+    },
+    {
+      "chapter": 31,
+      "title": "INTRODUCTORY ELECTRONICS",
+      "total_questions": 40,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "1979:Q48",
+          "question": "Radio carrier waves are generated by causing electrons to oscillate rapidly in",
+          "has_diagram": false,
+          "options": {
+            "A": "a microphone",
+            "B": "a television camera",
+            "C": "an antenna",
+            "D": "coaxial cables",
+            "E": "a transmitter."
+          },
+          "correct_answer": "E",
+          "explanation": "A radio transmitter generates high-frequency carrier oscillations (which are radiated via an antenna)."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "1990:Q49",
+          "question": "Which of the following graphs represents a voltage-current characteristic curve for a diode?",
+          "has_diagram": true,
+          "diagram_description": "Four I-V curves; B shows non-ohmic exponential forward conduction and near-zero reverse current.",
+          "options": {
+            "A": "Graph A",
+            "B": "Graph B (non-linear diode curve)",
+            "C": "Graph C",
+            "D": "Graph D"
+          },
+          "correct_answer": "B",
+          "explanation": "A p-n junction diode is a non-ohmic conductor that conducts strongly only in forward bias."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "1999:Q45",
+          "question": "A semi-conductor diode is used in rectifying alternating current into direct current mainly because it",
+          "has_diagram": false,
+          "options": {
+            "A": "allows current to flow in either direction",
+            "B": "is non-linear",
+            "C": "offers a high input resistance",
+            "D": "allows current to flow only in one direction."
+          },
+          "correct_answer": "D",
+          "explanation": "A diode conducts in forward bias and blocks reverse bias, allowing current to flow in one direction only."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "1999:Q46",
+          "question": "In semi-conductors, the carriers of current at room temperature are",
+          "has_diagram": false,
+          "options": {
+            "A": "electrons only",
+            "B": "electrons and holes",
+            "C": "holes only",
+            "D": "electrons and ions."
+          },
+          "correct_answer": "B",
+          "explanation": "Conduction in semiconductors is carried by both free electrons and positive holes."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "2000:Q39",
+          "question": "In a pure semiconductor, the number of electrons in the conduction band is",
+          "has_diagram": false,
+          "options": {
+            "A": "equal to the number of holes in the valence band",
+            "B": "greater than the number of holes in the valence band",
+            "C": "less than the number of holes in the valence band",
+            "D": "twice the number of holes in the valence band."
+          },
+          "correct_answer": "A",
+          "explanation": "In an intrinsic (pure) semiconductor, every electron excited to the conduction band leaves behind one hole in the valence band."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "2001:Q47",
+          "question": "A transistor functions mainly as a",
+          "has_diagram": false,
+          "options": {
+            "A": "switch and an amplifier",
+            "B": "rectifier and an amplifier",
+            "C": "charge storer and amplifier",
+            "D": "charge storer and a switch."
+          },
+          "correct_answer": "A",
+          "explanation": "A transistor's two primary applications are electronic switching and signal amplification. (Note: Book key prints 6C)."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "2002:Q39",
+          "question": "A transistor is used in the amplification of signals because it",
+          "has_diagram": false,
+          "options": {
+            "A": "allows doping",
+            "B": "contains electron and hole carriers",
+            "C": "consumes a lot of power",
+            "D": "controls the flow of current."
+          },
+          "correct_answer": "D",
+          "explanation": "A small change in base current controls a much larger collector-emitter current, enabling signal amplification. (Note: Book key prints 7B)."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "2002:Q48",
+          "question": "Pure silicon can be converted to a p-type material by adding a controlled amount of",
+          "has_diagram": false,
+          "options": {
+            "A": "pentavalent atoms",
+            "B": "hexavalent atoms",
+            "C": "tetravalent atoms",
+            "D": "trivalent atoms"
+          },
+          "correct_answer": "D",
+          "explanation": "Doping tetravalent silicon with trivalent (Group III) atoms like boron or indium creates excess positive holes (p-type)."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "2003:Q47",
+          "question": "In a semiconductor junction diode, as the depletion or barrier layer is forward-biased, the layer",
+          "has_diagram": false,
+          "options": {
+            "A": "widens",
+            "B": "narrows",
+            "C": "remains constant",
+            "D": "widens then narrows"
+          },
+          "correct_answer": "B",
+          "explanation": "Forward bias opposes the built-in barrier potential, narrowing the depletion layer."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "2003:Q49",
+          "question": "The major difference between a pure semiconductor and a pure metal is that",
+          "has_diagram": false,
+          "options": {
+            "A": "metals are harder than semiconductors",
+            "B": "while the resistance of metals decreases with temperature, the reverse is the case for semiconductors",
+            "C": "the resistance of metals increases with temperature, while for semiconductors, it is the reverse",
+            "D": "metals have forbidden gaps while semiconductors have not."
+          },
+          "correct_answer": "C",
+          "explanation": "Metals have a positive temperature coefficient of resistance; semiconductors have a negative temperature coefficient."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "2004:Q24",
+          "question": "For semiconductors to have negative temperature coefficient of resistance implies that",
+          "has_diagram": false,
+          "options": {
+            "A": "they have electrons and holes at high temperatures",
+            "B": "their resistance is constantly changing with temperature",
+            "C": "their resistance increases with temperature",
+            "D": "their resistance decreases with temperature."
+          },
+          "correct_answer": "D",
+          "explanation": "Negative temperature coefficient means resistance decreases as temperature increases."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "2004:Q26",
+          "question": "In a reverse biased junction diode, current flows in by",
+          "has_diagram": false,
+          "options": {
+            "A": "electrons alone",
+            "B": "majority carriers",
+            "C": "minority carriers",
+            "D": "positive holes alone."
+          },
+          "correct_answer": "C",
+          "explanation": "Reverse bias blocks majority carriers, allowing only a tiny leakage current due to minority carriers. (Note: Book key prints 12B)."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "2005:Q2",
+          "question": "Which of the following materials is a conductor?",
+          "has_diagram": false,
+          "options": {
+            "A": "Plastic",
+            "B": "Sodium",
+            "C": "Wax",
+            "D": "Glass."
+          },
+          "correct_answer": "B",
+          "explanation": "Sodium is a pure alkali metal and conducts electricity."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "2005:Q4",
+          "question": "When impurities are added to semi-conductors, the conductivity of the semi-conductor",
+          "has_diagram": false,
+          "options": {
+            "A": "remains constant",
+            "B": "increases then decreases",
+            "C": "increases",
+            "D": "decreases."
+          },
+          "correct_answer": "C",
+          "explanation": "Doping adds free charge carriers (electrons or holes), drastically increasing conductivity."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "2005:Q8",
+          "question": "A silicon material is doped with an element of a certain group and an n-type semi-conductor is formed. The most likely group of the element is",
+          "has_diagram": false,
+          "options": {
+            "A": "II",
+            "B": "I",
+            "C": "V",
+            "D": "III"
+          },
+          "correct_answer": "C",
+          "explanation": "Pentavalent (Group V) donor elements such as phosphorus, arsenic, or antimony form n-type semiconductors."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "2005:Q11",
+          "question": "In the circuit diagram of a transistor above, the terminals P, Q and R represent",
+          "has_diagram": true,
+          "diagram_description": "PNP transistor symbol with arrow on terminal P (emitter), central terminal Q (base), and terminal R (collector).",
+          "options": {
+            "A": "Collector, Emitter and Base",
+            "B": "Emitter, Base and Collector",
+            "C": "Base, Emitter and Collector",
+            "D": "Base, Collector and Emitter."
+          },
+          "correct_answer": "B",
+          "explanation": "The arrowed terminal is the Emitter (P), the center bar is the Base (Q), and the remaining terminal is the Collector (R)."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "2006:Q3",
+          "question": "The theory of electronic conduction in solids, which satisfactorily explains the properties of conductors, insulators and semiconductors, is",
+          "has_diagram": false,
+          "options": {
+            "A": "particle theory",
+            "B": "band theory",
+            "C": "group theory",
+            "D": "string theory"
+          },
+          "correct_answer": "B",
+          "explanation": "Band theory explains conductors, semiconductors, and insulators via valence bands, conduction bands, and forbidden energy gaps."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "2006:Q5",
+          "question": "A certain manufacturer wishes to make an n-type semi-conductor. Which materials would he select for doping?",
+          "has_diagram": false,
+          "options": {
+            "A": "Arsenic and antimony",
+            "B": "Aluminium and indium",
+            "C": "Boron and antimony",
+            "D": "Helium and boron"
+          },
+          "correct_answer": "A",
+          "explanation": "Arsenic and antimony are pentavalent (Group V) elements that donate extra electrons."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "2006:Q6",
+          "question": "Which of the following represents correctly an n-p-n transistor?",
+          "has_diagram": true,
+          "diagram_description": "Four transistor circuit symbols A–D; A has the emitter arrow pointing outward away from the base.",
+          "options": {
+            "A": "Symbol A (emitter arrow pointing outward)",
+            "B": "Symbol B",
+            "C": "Symbol C",
+            "D": "Symbol D"
+          },
+          "correct_answer": "A",
+          "explanation": "Mnemonic: NPN = Not Pointing iN (emitter arrow points outward)."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "2006:Q9",
+          "question": "A p-n junction diode is used as",
+          "has_diagram": false,
+          "options": {
+            "A": "a rectifier in a d.c. circuit",
+            "B": "an amplifier in an a.c. circuit",
+            "C": "a rectifier in an a.c. circuit",
+            "D": "an amplifier in a d.c. circuit."
+          },
+          "correct_answer": "C",
+          "explanation": "A p-n junction diode rectifies a.c. into d.c."
+        },
+        {
+          "question_number": 21,
+          "exam_reference": "2006:Q10",
+          "question": "The battery connection that permits current to flow across a p-n junction is called",
+          "has_diagram": false,
+          "options": {
+            "A": "amplification",
+            "B": "rectification",
+            "C": "forward biased",
+            "D": "reverse biased."
+          },
+          "correct_answer": "C",
+          "explanation": "Forward biasing connects p-type to positive and n-type to negative, allowing current to flow easily."
+        },
+        {
+          "question_number": 22,
+          "exam_reference": "2007:Q11",
+          "question": "Silicon doped with aluminium and germanium doped with arsenic become",
+          "has_diagram": false,
+          "options": {
+            "A": "n-type semiconductors",
+            "B": "p-type semiconductors",
+            "C": "n- and p-types respectively",
+            "D": "p- and n-types respectively."
+          },
+          "correct_answer": "D",
+          "explanation": "Aluminium is trivalent (p-type); arsenic is pentavalent (n-type)."
+        },
+        {
+          "question_number": 23,
+          "exam_reference": "2007:Q14",
+          "question": "The bond that forms a semiconductor [crystal] is",
+          "has_diagram": false,
+          "options": {
+            "A": "ionic",
+            "B": "metallic",
+            "C": "covalent",
+            "D": "electrovalent."
+          },
+          "correct_answer": "C",
+          "explanation": "Silicon and germanium atoms share four valence electrons via covalent bonds. (Note: Book key prints 23B here, but 32C for the same concept)."
+        },
+        {
+          "question_number": 24,
+          "exam_reference": "2008:Q48",
+          "question": "Zener diode is used for",
+          "has_diagram": false,
+          "options": {
+            "A": "current amplification",
+            "B": "power amplification",
+            "C": "voltage regulation",
+            "D": "energy conversion."
+          },
+          "correct_answer": "C",
+          "explanation": "A Zener diode operates in reverse breakdown to stabilize/regulate voltage."
+        },
+        {
+          "question_number": 25,
+          "exam_reference": "2008:Q49",
+          "question": "When a pure semiconductor is heated, its resistance",
+          "has_diagram": false,
+          "options": {
+            "A": "increases",
+            "B": "decreases",
+            "C": "remains the same",
+            "D": "increases and decreases."
+          },
+          "correct_answer": "B",
+          "explanation": "Heating breaks covalent bonds, generating more electron-hole pairs and decreasing resistance."
+        },
+        {
+          "question_number": 26,
+          "exam_reference": "2008:Q50",
+          "question": "I. For current amplification II. For voltage stabilization III. For power amplification IV. As a switch. Which of the above are the uses of a transistor?",
+          "has_diagram": false,
+          "options": {
+            "A": "I, II, III and IV",
+            "B": "I, III and IV only",
+            "C": "I, II and III only",
+            "D": "I, II and IV only"
+          },
+          "correct_answer": "B",
+          "explanation": "Transistors are used for current amplification, power amplification, and switching (I, III, IV); voltage stabilization is primarily a Zener diode role. (Book key lists 26D)."
+        },
+        {
+          "question_number": 27,
+          "exam_reference": "2009:Q49",
+          "question": "Which of the following can conduct electricity owing to the presence of free mobile electrons?",
+          "has_diagram": false,
+          "options": {
+            "A": "Germanium",
+            "B": "Silicon",
+            "C": "Grapefruit",
+            "D": "Copper"
+          },
+          "correct_answer": "D",
+          "explanation": "Copper is a metal conducting solely via free mobile electrons."
+        },
+        {
+          "question_number": 28,
+          "exam_reference": "2009:Q50",
+          "question": "When a pentavalent impurity is added to a pure semiconductor, it becomes",
+          "has_diagram": false,
+          "options": {
+            "A": "a p-type semiconductor",
+            "B": "an n-type semiconductor",
+            "C": "an insulator",
+            "D": "an intrinsic semiconductor"
+          },
+          "correct_answer": "B",
+          "explanation": "Pentavalent atoms donate extra free electrons, producing an n-type semiconductor."
+        },
+        {
+          "question_number": 29,
+          "exam_reference": "2010:Q48",
+          "question": "Transistors are used for the",
+          "has_diagram": false,
+          "options": {
+            "A": "conversion of a.c. to d.c.",
+            "B": "conversion of d.c. to a.c.",
+            "C": "amplification of signals",
+            "D": "rectification of signals"
+          },
+          "correct_answer": "C",
+          "explanation": "Transistors amplify electrical signals."
+        },
+        {
+          "question_number": 30,
+          "exam_reference": "2010:Q49",
+          "question": "A typical transistor [output] characteristic is represented as one of the following",
+          "has_diagram": true,
+          "diagram_description": "Four I-V characteristic graphs; D shows non-ohmic saturation curves for a transistor.",
+          "options": {
+            "A": "Graph A",
+            "B": "Graph B",
+            "C": "Graph C",
+            "D": "Graph D"
+          },
+          "correct_answer": "D",
+          "explanation": "Transistors are non-ohmic devices whose collector current rises and levels off (saturates) with collector-emitter voltage."
+        },
+        {
+          "question_number": 31,
+          "exam_reference": "2010:Q50",
+          "question": "Which of the following is a pure semiconductor?",
+          "has_diagram": false,
+          "options": {
+            "A": "Silicon",
+            "B": "Phosphorus",
+            "C": "Transistor",
+            "D": "Carbon"
+          },
+          "correct_answer": "A",
+          "explanation": "Silicon (Group IV) is a pure (intrinsic) semiconductor."
+        },
+        {
+          "question_number": 32,
+          "exam_reference": "2011:Q48",
+          "question": "The bond between silicon and germanium [atoms in semiconductors] is",
+          "has_diagram": false,
+          "options": {
+            "A": "dative",
+            "B": "electrovalent",
+            "C": "covalent",
+            "D": "ionic."
+          },
+          "correct_answer": "C",
+          "explanation": "Both silicon and germanium form covalent bonds by sharing valence electrons."
+        },
+        {
+          "question_number": 33,
+          "exam_reference": "2011:Q49",
+          "question": "Which of the following materials has an increase in resistance with temperature?",
+          "has_diagram": false,
+          "options": {
+            "A": "Wood",
+            "B": "Electrolyte",
+            "C": "Water",
+            "D": "Metals."
+          },
+          "correct_answer": "D",
+          "explanation": "Metals have a positive temperature coefficient of resistance."
+        },
+        {
+          "question_number": 34,
+          "exam_reference": "2011:Q50",
+          "question": "The electrical properties of germanium can be altered drastically by the addition of impurities. This process is referred to as",
+          "has_diagram": false,
+          "options": {
+            "A": "amplification",
+            "B": "doping",
+            "C": "saturation",
+            "D": "bonding."
+          },
+          "correct_answer": "B",
+          "explanation": "Adding controlled impurities to a pure semiconductor is called doping."
+        },
+        {
+          "question_number": 35,
+          "exam_reference": "2012:Q48",
+          "question": "The p-n junction diodes can act as rectifiers because they",
+          "has_diagram": false,
+          "options": {
+            "A": "conduct current when forward-biased",
+            "B": "conduct current when reverse-biased",
+            "C": "block current when forward-biased",
+            "D": "conduct current in both directions."
+          },
+          "correct_answer": "A",
+          "explanation": "Diodes conduct when forward-biased and block current when reverse-biased."
+        },
+        {
+          "question_number": 36,
+          "exam_reference": "2012:Q49",
+          "question": "If a reverse-biased voltage is applied across a p-n junction, the depletion layer width is",
+          "has_diagram": false,
+          "options": {
+            "A": "increased",
+            "B": "decreased",
+            "C": "constant",
+            "D": "halved."
+          },
+          "correct_answer": "A",
+          "explanation": "Reverse bias pulls majority carriers away from the junction, widening (increasing) the depletion layer. (Note: Book key prints 36B while Q9 note states it widens)."
+        },
+        {
+          "question_number": 37,
+          "exam_reference": "2012:Q50",
+          "question": "I. Small size II. Low power requirement III. Not easily damaged by high temperature IV. Highly durable. Which of the above are the advantages of semiconductors?",
+          "has_diagram": false,
+          "options": {
+            "A": "I, II and III only",
+            "B": "II, III and IV only",
+            "C": "I, II and IV only",
+            "D": "I, II, III and IV."
+          },
+          "correct_answer": "C",
+          "explanation": "Semiconductors are small, require low power, and are durable (I, II, IV), though they are sensitive to high temperatures. (Book key lists 37D)."
+        },
+        {
+          "question_number": 38,
+          "exam_reference": "2014:Q49",
+          "question": "In a common emitter configuration, the output voltage is through the",
+          "has_diagram": false,
+          "options": {
+            "A": "base",
+            "B": "collector",
+            "C": "emitter",
+            "D": "resistor."
+          },
+          "correct_answer": "B",
+          "explanation": "In a common-emitter amplifier, input is applied to the base and output is taken from the collector. (Note: Book key prints 38A while stating Output voltage -> Collector)."
+        },
+        {
+          "question_number": 39,
+          "exam_reference": "2015:Q19",
+          "question": "What are the charge carriers in semiconductors?",
+          "has_diagram": false,
+          "options": {
+            "A": "Electrons and holes",
+            "B": "Holes only",
+            "C": "Ions and electrons",
+            "D": "Ions and holes"
+          },
+          "correct_answer": "A",
+          "explanation": "See Q4. Charge carriers in semiconductors are electrons and holes."
+        },
+        {
+          "question_number": 40,
+          "exam_reference": "2015:Q38",
+          "question": "Which of the following is a semiconductor material?",
+          "has_diagram": false,
+          "options": {
+            "A": "Copper",
+            "B": "Silicon",
+            "C": "Steel",
+            "D": "Iron"
+          },
+          "correct_answer": "B",
+          "explanation": "Silicon is a classic semiconductor; copper, steel, and iron are metallic conductors."
+        }
+      ]
+    },
+    {
+      "chapter": 32,
+      "title": "SIMPLE A.C. CIRCUIT",
+      "total_questions": 31,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "1992:Q45",
+          "question": "In alternating current theory, the units of impedance, r.m.s. voltage and resonance frequency are respectively equal to",
+          "has_diagram": false,
+          "options": {
+            "A": "volt, ampere and hertz",
+            "B": "ohm, volt and hertz",
+            "C": "watt, ohm and radian",
+            "D": "ohm, hertz and joule"
+          },
+          "correct_answer": "B",
+          "explanation": "Impedance is in ohms (Ω), r.m.s. voltage in volts (V), and resonance frequency in hertz (Hz)."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "1992:Q46",
+          "question": "In A.C. circuit theory, the root mean square (r.m.s.) current, I_rms, and the peak (maximum) current I₀ are related by",
+          "has_diagram": false,
+          "options": {
+            "A": "I₀ = I_rms √2",
+            "B": "I_rms = I₀ √2",
+            "C": "I_rms = 1 / (I₀ √2)",
+            "D": "I₀ = 1 / (I_rms √2)"
+          },
+          "correct_answer": "A",
+          "explanation": "I_rms = I₀ / √2 -> I₀ = I_rms √2. (Note: Book key prints 2B while deriving I_rms = I₀ / √2)."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "1993:Q45",
+          "question": "Determine the inductive reactance when a 30.0mH inductor with a negligible resistance is connected to a 1.30 x 10³ Hz oscillator.",
+          "has_diagram": false,
+          "options": {
+            "A": "39.0Ω",
+            "B": "122.5Ω",
+            "C": "245.0Ω",
+            "D": "3900.0Ω"
+          },
+          "correct_answer": "C",
+          "explanation": "X_L = 2πfL = 2 x 3.142 x 1300 x 0.030 = 245.0Ω."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "1994:Q49",
+          "question": "In the curve above, PQRST represents an alternating voltage of frequency 50Hz. The time interval between points P and Q [quarter cycle] on the graph is",
+          "has_diagram": true,
+          "diagram_description": "Full sinusoidal wave cycle P-Q-R-S-T where P is origin, Q is first peak (1/4 T), R is zero crossing (1/2 T), T is full period.",
+          "options": {
+            "A": "25s",
+            "B": "1/50 s",
+            "C": "1/100 s",
+            "D": "1/200 s"
+          },
+          "correct_answer": "C",
+          "explanation": "T = 1/50 = 0.02s. P to R is 1/2 cycle = 0.01s = 1/100 s; P to Q is 1/4 cycle = 0.005s = 1/200 s. (Book key lists 4D for 1/4 cycle while noting PR = 1/2 cycle)."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "1995:Q48",
+          "question": "An alternating source is connected in series to a capacitor of capacitive reactance 10³ √3 Ω and a resistor of resistance 10³ Ω. The impedance of the circuit is",
+          "has_diagram": false,
+          "options": {
+            "A": "2000√3 Ω",
+            "B": "2000Ω",
+            "C": "1000√3 Ω",
+            "D": "1000Ω"
+          },
+          "correct_answer": "B",
+          "explanation": "Z = √(R² + X_c²) = √[(10³)² + (10³ √3)²] = √(4 x 10⁶) = 2000Ω."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "1997:Q46",
+          "question": "The power dissipated in an a.c. circuit with an r.m.s. current of 5A, r.m.s. voltage of 10V and a phase angle of 60° is",
+          "has_diagram": false,
+          "options": {
+            "A": "25W",
+            "B": "50W",
+            "C": "120W",
+            "D": "125W"
+          },
+          "correct_answer": "A",
+          "explanation": "P = IV cosφ = 5 x 10 x cos60° = 25W."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "1997:Q47",
+          "question": "The voltage of the domestic electric supply is represented by the equation V = 311 sin 314.2t. Determine the frequency of the a.c. supply. [π = 3.142]",
+          "has_diagram": false,
+          "options": {
+            "A": "50.0Hz",
+            "B": "100.0Hz",
+            "C": "311.0Hz",
+            "D": "314.2Hz"
+          },
+          "correct_answer": "A",
+          "explanation": "2πf = 314.2 -> f = 314.2 / (2 x 3.142) = 50.0Hz."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "1998:Q45",
+          "question": "In the a.c. circuit diagram above [L = 8 x 10⁻³ H, C = 5 x 10⁻⁶ F], the resonance frequency is",
+          "has_diagram": true,
+          "diagram_description": "Series RLC circuit with L = 8mH and C = 5μF.",
+          "options": {
+            "A": "5000 Hz",
+            "B": "2500 Hz",
+            "C": "5000/π Hz",
+            "D": "2500/π Hz"
+          },
+          "correct_answer": "D",
+          "explanation": "f₀ = 1 / (2π √(LC)) = 1 / [2π √(8 x 10⁻³ x 5 x 10⁻⁶)] = 1 / [2π √(4 x 10⁻⁸)] = 1 / (4π x 10⁻⁴) = 2500/π Hz."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "1999:Q35",
+          "question": "In the series a.c. circuit shown above, the p.d. across the inductor is 8V r.m.s. and that across the resistor is 6V r.m.s. The effective voltage is",
+          "has_diagram": true,
+          "diagram_description": "Series RL circuit with V_L = 8V and V_R = 6V.",
+          "options": {
+            "A": "2V",
+            "B": "10V",
+            "C": "14V",
+            "D": "48V"
+          },
+          "correct_answer": "B",
+          "explanation": "V = √(V_R² + V_L²) = √(6² + 8²) = 10V."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "1999:Q39",
+          "question": "At what frequency would a 10H inductor have a reactance of 2000Ω?",
+          "has_diagram": false,
+          "options": {
+            "A": "π/200 Hz",
+            "B": "π/100 Hz",
+            "C": "100/π Hz",
+            "D": "100π Hz"
+          },
+          "correct_answer": "C",
+          "explanation": "2000 = 2πf(10) -> f = 2000 / 20π = 100/π Hz."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "1999:Q48",
+          "question": "In a series R-L-C circuit at resonance, the voltages across the resistor and the inductor are 30V and 40V respectively. What is the voltage across the capacitor?",
+          "has_diagram": false,
+          "options": {
+            "A": "30V",
+            "B": "40V",
+            "C": "50V",
+            "D": "70V"
+          },
+          "correct_answer": "B",
+          "explanation": "At resonance X_L = X_C, so V_C = V_L = 40V."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "2000:Q36",
+          "question": "A 2H inductor has negligible resistance and is connected to a 50/π Hz a.c. supply. The reactance of the inductor is",
+          "has_diagram": false,
+          "options": {
+            "A": "200Ω",
+            "B": "50Ω",
+            "C": "100/π Ω",
+            "D": "25/π Ω"
+          },
+          "correct_answer": "A",
+          "explanation": "X_L = 2πfL = 2π (50/π)(2) = 200Ω."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "2001:Q40",
+          "question": "The current through a resistor in an a.c. circuit is given as 2 sin ωt. Determine the d.c. equivalent of the current.",
+          "has_diagram": false,
+          "options": {
+            "A": "1/√2 A",
+            "B": "2√2 A",
+            "C": "2A",
+            "D": "√2 A"
+          },
+          "correct_answer": "D",
+          "explanation": "I₀ = 2A -> I_rms = 2 / √2 = √2 A."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "2002:Q46",
+          "question": "Which of the following graphs shows the correct vector diagram for the [series RL] circuit above?",
+          "has_diagram": true,
+          "diagram_description": "Four phasor diagrams for RL circuit; B has V_R horizontal and V_L pointing vertically upwards (+90° lead).",
+          "options": {
+            "A": "Diagram A",
+            "B": "Diagram B (V_R horizontal, V_L vertical upward)",
+            "C": "Diagram C",
+            "D": "Diagram D"
+          },
+          "correct_answer": "B",
+          "explanation": "In a series RL circuit, V_R is in phase with I (horizontal) and V_L leads by 90° (vertically upward)."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "2003:Q45",
+          "question": "When an alternating current given by I = 10 sin(120π)t passes through a 12Ω resistor, the power dissipated in the resistor is",
+          "has_diagram": false,
+          "options": {
+            "A": "1200W",
+            "B": "600W",
+            "C": "120W",
+            "D": "30W"
+          },
+          "correct_answer": "B",
+          "explanation": "I_rms = 10 / √2 = 5√2 A. P = I_rms² R = 50 x 12 = 600W."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "2004:Q22",
+          "question": "In a tuned radio receiver R, L, C series circuit for resonance, the inductive and capacitive reactances X_L and X_C respectively are related as",
+          "has_diagram": false,
+          "options": {
+            "A": "X_L = 1/X_C",
+            "B": "X_L = X_C",
+            "C": "X_L = 1/2 X_C",
+            "D": "X_L = 2X_C"
+          },
+          "correct_answer": "B",
+          "explanation": "At resonance, inductive reactance equals capacitive reactance (X_L = X_C)."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "2004:Q27",
+          "question": "The energy stored in an inductor of inductance 5mH when a current of 6A flows through it is",
+          "has_diagram": false,
+          "options": {
+            "A": "1.8 x 10⁻² J",
+            "B": "9.0 x 10⁻³ J",
+            "C": "1.4 x 10⁻² J",
+            "D": "9.0 x 10⁻² J"
+          },
+          "correct_answer": "D",
+          "explanation": "E = 1/2 LI² = 1/2 (5 x 10⁻³)(6²) = 9.0 x 10⁻² J."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "2004:Q29",
+          "question": "An A.C. circuit of e.m.f. 12V has a resistor of resistance 8Ω connected in series to an inductor of inductive reactance 16Ω and a capacitor of capacitive reactance 10Ω. The current flow in the circuit is",
+          "has_diagram": false,
+          "options": {
+            "A": "1.4A",
+            "B": "14.0A",
+            "C": "1.2A",
+            "D": "12.0A"
+          },
+          "correct_answer": "C",
+          "explanation": "Z = √[8² + (16 - 10)²] = √(64 + 36) = 10Ω. I = 12 / 10 = 1.2A."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "2005:Q15",
+          "question": "If two inductors of inductance 3H and 6H are arranged in series, the total inductance is",
+          "has_diagram": false,
+          "options": {
+            "A": "18.0H",
+            "B": "9.0H",
+            "C": "2.0H",
+            "D": "0.5H"
+          },
+          "correct_answer": "B",
+          "explanation": "L_T = L1 + L2 = 3 + 6 = 9.0H."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "2006:Q24",
+          "question": "When an A.C. voltage is applied to a capacitor, no power is consumed because the current",
+          "has_diagram": false,
+          "options": {
+            "A": "and voltage are 180° out of phase",
+            "B": "and voltage are in phase",
+            "C": "lags behind the voltage by 90°",
+            "D": "leads the voltage by 90°"
+          },
+          "correct_answer": "D",
+          "explanation": "In a pure capacitor, current leads voltage by 90°, so cos90° = 0 and average power P = IV cos90° = 0."
+        },
+        {
+          "question_number": 21,
+          "exam_reference": "2006:Q27",
+          "question": "When a certain a.c. supply is connected to a lamp, it lights with the same brightness as it does with a 12V d.c. battery. The r.m.s. value of the a.c. supply is",
+          "has_diagram": false,
+          "options": {
+            "A": "8.5V",
+            "B": "17.0V",
+            "C": "3.5V",
+            "D": "12.0V"
+          },
+          "correct_answer": "D",
+          "explanation": "By definition, V_rms is the steady d.c. voltage that produces the same heating/lighting effect (12.0V)."
+        },
+        {
+          "question_number": 22,
+          "exam_reference": "2007:Q20",
+          "question": "The instantaneous value of the induced e.m.f. as a function of time is ε = ε₀ sin ωt where ε₀ is the peak value of the e.m.f. The instantaneous value of the e.m.f. one quarter of the period is",
+          "has_diagram": false,
+          "options": {
+            "A": "ε₀",
+            "B": "ε₀ / 2",
+            "C": "ε₀ / 4",
+            "D": "0"
+          },
+          "correct_answer": "A",
+          "explanation": "At t = T/4, ωt = (2π/T)(T/4) = π/2 -> sin(π/2) = 1 -> ε = ε₀."
+        },
+        {
+          "question_number": 23,
+          "exam_reference": "2008:Q44",
+          "question": "Given three inductors of inductances 5mH, 10mH and 20mH connected in series, the effective inductance is",
+          "has_diagram": false,
+          "options": {
+            "A": "0.35 mH",
+            "B": "3.50 mH",
+            "C": "2.90 mH",
+            "D": "35.00 mH"
+          },
+          "correct_answer": "D",
+          "explanation": "L_T = 5 + 10 + 20 = 35.00 mH."
+        },
+        {
+          "question_number": 24,
+          "exam_reference": "2009:Q44",
+          "question": "From the diagram above, if the potential difference across the resistor, capacitor and inductor are 80V, 110V and 40V respectively, the effective potential difference is",
+          "has_diagram": true,
+          "diagram_description": "Series RLC circuit with V_R = 80V, V_C = 110V, and V_L = 40V.",
+          "options": {
+            "A": "116.3V",
+            "B": "50.0V",
+            "C": "230.0V",
+            "D": "106.3V"
+          },
+          "correct_answer": "D",
+          "explanation": "V = √[80² + (110 - 40)²] = √(6400 + 4900) = √11300 = 106.3V."
+        },
+        {
+          "question_number": 25,
+          "exam_reference": "2010:Q42",
+          "question": "Two inductors of inductances 5mH and 15mH are connected in series and a current of 5A flows through them. The total energy stored in the inductors is",
+          "has_diagram": false,
+          "options": {
+            "A": "250.0 J",
+            "B": "50.0 J",
+            "C": "62.5 J",
+            "D": "500.0 J"
+          },
+          "correct_answer": "A",
+          "explanation": "L_T = 20mH = 0.02H. E = 1/2 LI² = 1/2 (0.02)(5²) = 0.25 J = 250 mJ. (Book notes JAMB missed milli- prefix and intended option A = 250)."
+        },
+        {
+          "question_number": 26,
+          "exam_reference": "2010:Q43",
+          "question": "In an alternating current circuit at resonance, the angle of lead or lag is",
+          "has_diagram": false,
+          "options": {
+            "A": "π/2",
+            "B": "0°",
+            "C": "π/3",
+            "D": "π"
+          },
+          "correct_answer": "B",
+          "explanation": "At resonance X_L = X_C -> tanφ = (X_L - X_C)/R = 0 -> φ = 0°."
+        },
+        {
+          "question_number": 27,
+          "exam_reference": "2011:Q44",
+          "question": "In an a.c. circuit, the ratio of r.m.s. value to peak value of current is",
+          "has_diagram": false,
+          "options": {
+            "A": "1/√2",
+            "B": "√2",
+            "C": "2",
+            "D": "1/2"
+          },
+          "correct_answer": "A",
+          "explanation": "I_rms / I₀ = 1/√2."
+        },
+        {
+          "question_number": 28,
+          "exam_reference": "2011:Q45",
+          "question": "Two inductances 4H and 8H are arranged in series and a current of 10A is passed through them. What is the energy stored in them?",
+          "has_diagram": false,
+          "options": {
+            "A": "133 J",
+            "B": "250 J",
+            "C": "500 J",
+            "D": "50 J"
+          },
+          "correct_answer": "C",
+          "explanation": "L_T = 4 + 8 = 12H -> E = 1/2 (12)(10²) = 600 J. (Book notes no exact option; 500 J is closest)."
+        },
+        {
+          "question_number": 29,
+          "exam_reference": "2012:Q43",
+          "question": "The current output form of an a.c. source is given as I = 10 sin ωt. The d.c. equivalent of the current is",
+          "has_diagram": false,
+          "options": {
+            "A": "5.0A",
+            "B": "7.1A",
+            "C": "10.0A",
+            "D": "14.1A"
+          },
+          "correct_answer": "B",
+          "explanation": "I_rms = 10 / √2 = 7.07A (~7.1A)."
+        },
+        {
+          "question_number": 30,
+          "exam_reference": "2016:Q4",
+          "question": "The current in an R-L-C series circuit attains its maximum value when the",
+          "has_diagram": false,
+          "options": {
+            "A": "inductive reactance is equal to the capacitive reactance",
+            "B": "inductive reactance is greater than the capacitive reactance",
+            "C": "capacitive reactance is less than the resistance",
+            "D": "impedance is greater than the resistance"
+          },
+          "correct_answer": "A",
+          "explanation": "Current is maximum at resonance when X_L = X_C (minimum impedance Z = R)."
+        },
+        {
+          "question_number": 31,
+          "exam_reference": "2018:Q30",
+          "question": "The capacitive reactance of an a.c. circuit that contains a capacitor of capacitance 10μF and operating at a frequency of 50Hz is",
+          "has_diagram": false,
+          "options": {
+            "A": "2000Ω",
+            "B": "500Ω",
+            "C": "200Ω",
+            "D": "318Ω"
+          },
+          "correct_answer": "D",
+          "explanation": "X_C = 1 / (2πfC) = 1 / (2π x 50 x 10 x 10⁻⁶) = 318.3Ω (~318Ω)."
+        }
+      ]
+    }
+  ],
+  "bonus_section": {
+    "title": "2019 POST UTME STRUCTURED QUESTIONS",
+    "total_questions": 40,
+    "questions": [
+      {
+        "question_number": 1,
+        "exam_reference": "2019_POST_UTME:Q1",
+        "question": "Which of the following is NOT a vector quantity?",
+        "has_diagram": false,
+        "options": {
+          "A": "Force",
+          "B": "Altitude",
+          "C": "Weight",
+          "D": "Displacement"
+        },
+        "correct_answer": "B",
+        "explanation": "Altitude is vertical distance measured from ground level to a specific height (a scalar quantity)."
+      },
+      {
+        "question_number": 2,
+        "exam_reference": "2019_POST_UTME:Q2",
+        "question": "Which of the following is a set of vectors?",
+        "has_diagram": false,
+        "options": {
+          "A": "Force, mass and moment",
+          "B": "Acceleration, velocity and moment",
+          "C": "Mass, weight and density",
+          "D": "Mass, volume and density"
+        },
+        "correct_answer": "B",
+        "explanation": "Acceleration, velocity, and moment are all vector quantities."
+      },
+      {
+        "question_number": 3,
+        "exam_reference": "2019_POST_UTME:Q3",
+        "question": "A train has an initial velocity of 44m/s and an acceleration of -4m/s². Its velocity after 10 seconds is",
+        "has_diagram": false,
+        "options": {
+          "A": "2m/s",
+          "B": "4m/s",
+          "C": "8m/s",
+          "D": "12m/s"
+        },
+        "correct_answer": "B",
+        "explanation": "v = u + at = 44 - 4(10) = 4m/s."
+      },
+      {
+        "question_number": 4,
+        "exam_reference": "2019_POST_UTME:Q4",
+        "question": "A ball is thrown vertically into the air with an initial velocity u. What is the greatest height reached?",
+        "has_diagram": false,
+        "options": {
+          "A": "u / 2g",
+          "B": "3u² / 2g",
+          "C": "u² / g",
+          "D": "u² / 2g"
+        },
+        "correct_answer": "D",
+        "explanation": "v² = u² - 2gh -> 0 = u² - 2gh -> h = u² / 2g."
+      },
+      {
+        "question_number": 5,
+        "exam_reference": "2019_POST_UTME:Q5",
+        "question": "From the diagram above, the bob of the pendulum has the fastest speed at",
+        "has_diagram": true,
+        "diagram_description": "Simple pendulum swinging between extremes W and Z through mid-point Y and lowest equilibrium point X.",
+        "options": {
+          "A": "W",
+          "B": "Z",
+          "C": "Y",
+          "D": "X"
+        },
+        "correct_answer": "D",
+        "explanation": "Speed is maximum at the lowest equilibrium position X and zero at the extremes W and Z."
+      },
+      {
+        "question_number": 6,
+        "exam_reference": "2019_POST_UTME:Q6",
+        "question": "A body of mass 5kg initially at rest is acted upon by two mutually perpendicular forces 12N and 5N as shown in the figure. If the particle moves in the direction OM, calculate the magnitude of the acceleration.",
+        "has_diagram": true,
+        "diagram_description": "Two perpendicular forces 12N and 5N acting on a 5kg mass with resultant along OM.",
+        "options": {
+          "A": "0.40ms⁻²",
+          "B": "1.40ms⁻²",
+          "C": "0.26ms⁻²",
+          "D": "2.60ms⁻²"
+        },
+        "correct_answer": "D",
+        "explanation": "R = √(12² + 5²) = 13N. a = F / m = 13 / 5 = 2.60ms⁻²."
+      },
+      {
+        "question_number": 7,
+        "exam_reference": "2019_POST_UTME:Q7",
+        "question": "A cone in an unstable equilibrium has its potential energy",
+        "has_diagram": false,
+        "options": {
+          "A": "Decreased",
+          "B": "Increased",
+          "C": "Unchanged",
+          "D": "Oscillating"
+        },
+        "correct_answer": "B",
+        "explanation": "In unstable equilibrium (e.g., resting on its apex), its centre of gravity is raised so its potential energy is increased."
+      },
+      {
+        "question_number": 8,
+        "exam_reference": "2019_POST_UTME:Q8",
+        "question": "A car travelling at 60ms⁻¹ produces a force of 400N. Calculate the power of the engine in kW.",
+        "has_diagram": false,
+        "options": {
+          "A": "25",
+          "B": "22",
+          "C": "24",
+          "D": "20"
+        },
+        "correct_answer": "C",
+        "explanation": "P = Fv = 400 x 60 = 24 000W = 24kW."
+      },
+      {
+        "question_number": 9,
+        "exam_reference": "2019_POST_UTME:Q9",
+        "question": "Which of the following is NOT a force?",
+        "has_diagram": false,
+        "options": {
+          "A": "Friction",
+          "B": "Tension",
+          "C": "Upthrust",
+          "D": "Impulse"
+        },
+        "correct_answer": "D",
+        "explanation": "Impulse is the product of force and time (I = Ft), not a force."
+      },
+      {
+        "question_number": 10,
+        "exam_reference": "2019_POST_UTME:Q10",
+        "question": "In elastic collision",
+        "has_diagram": false,
+        "options": {
+          "A": "momentum and kinetic energy are conserved",
+          "B": "only momentum is conserved",
+          "C": "only kinetic energy is conserved",
+          "D": "neither momentum nor kinetic energy is conserved"
+        },
+        "correct_answer": "A",
+        "explanation": "In an elastic collision, both linear momentum and kinetic energy are conserved."
+      },
+      {
+        "question_number": 11,
+        "exam_reference": "2019_POST_UTME:Q11",
+        "question": "The force with which an object is attracted to the earth is called its",
+        "has_diagram": false,
+        "options": {
+          "A": "Acceleration",
+          "B": "Mass",
+          "C": "Gravity",
+          "D": "Weight"
+        },
+        "correct_answer": "D",
+        "explanation": "Weight is the gravitational pull of the earth on a body, expressed in Newtons."
+      },
+      {
+        "question_number": 12,
+        "exam_reference": "2019_POST_UTME:Q12",
+        "question": "An object of mass 80kg is pulled on a horizontal rough ground by a force of 500N. Find the coefficient of static friction.",
+        "has_diagram": false,
+        "options": {
+          "A": "0.8",
+          "B": "0.4",
+          "C": "1.0",
+          "D": "0.6"
+        },
+        "correct_answer": "D",
+        "explanation": "μ = F / R = 500 / 800 = 0.625 (~0.6)."
+      },
+      {
+        "question_number": 13,
+        "exam_reference": "2019_POST_UTME:Q13",
+        "question": "No machine is 100% efficient because of the phenomenon of",
+        "has_diagram": false,
+        "options": {
+          "A": "upthrust",
+          "B": "friction",
+          "C": "viscosity",
+          "D": "gravity"
+        },
+        "correct_answer": "B",
+        "explanation": "Part of the work input is always spent overcoming friction between moving parts."
+      },
+      {
+        "question_number": 14,
+        "exam_reference": "2019_POST_UTME:Q14",
+        "question": "A block and tackle system has 6 pulleys. If the efficiency of the machine is 60%, determine its mechanical advantage.",
+        "has_diagram": false,
+        "options": {
+          "A": "12.0",
+          "B": "10.0",
+          "C": "3.6",
+          "D": "1.8"
+        },
+        "correct_answer": "C",
+        "explanation": "VR = 6. MA = 0.60 x 6 = 3.6."
+      },
+      {
+        "question_number": 15,
+        "exam_reference": "2019_POST_UTME:Q15",
+        "question": "What is the unit of strain?",
+        "has_diagram": false,
+        "options": {
+          "A": "Nm⁻²",
+          "B": "Nm⁻¹",
+          "C": "Nm",
+          "D": "no unit"
+        },
+        "correct_answer": "D",
+        "explanation": "Strain = Extension (m) / Original length (m) is dimensionless (no unit)."
+      },
+      {
+        "question_number": 16,
+        "exam_reference": "2019_POST_UTME:Q16",
+        "question": "According to Archimedes' principle,",
+        "has_diagram": false,
+        "options": {
+          "A": "upthrust is weight of the fluid displaced",
+          "B": "upthrust is loss in weight experienced by an immersed object",
+          "C": "upthrust is equal to the weight of the body when immersed",
+          "D": "A and B are true"
+        },
+        "correct_answer": "D",
+        "explanation": "Upthrust is the apparent loss in weight of an immersed body and equals the weight of fluid displaced (both A and B)."
+      },
+      {
+        "question_number": 17,
+        "exam_reference": "2019_POST_UTME:Q17",
+        "question": "The density of a certain oil on frying becomes 0.4kgm⁻³ with a volume of 20m³. What will be its initial volume when its initial density is 0.8kgm⁻³ assuming no loss of oil due to spillage?",
+        "has_diagram": false,
+        "options": {
+          "A": "10m³",
+          "B": "5m³",
+          "C": "8m³",
+          "D": "12m³"
+        },
+        "correct_answer": "A",
+        "explanation": "0.8 V = 0.4 x 20 -> V = 10m³. (Booklet misprinted option units as kgm⁻³)."
+      },
+      {
+        "question_number": 18,
+        "exam_reference": "2019_POST_UTME:Q18",
+        "question": "The pressure at any point in a liquid at rest depends only on the",
+        "has_diagram": false,
+        "options": {
+          "A": "depth and the density",
+          "B": "mass and the volume",
+          "C": "quantity and the surface area",
+          "D": "surface area and the viscosity."
+        },
+        "correct_answer": "A",
+        "explanation": "From P = hρg, liquid pressure depends on depth h and density ρ."
+      },
+      {
+        "question_number": 19,
+        "exam_reference": "2019_POST_UTME:Q19",
+        "question": "A metallic strip of iron and brass was heated. Which of the following diagrams accurately illustrates the shape of the strip after heating?",
+        "has_diagram": true,
+        "diagram_description": "Four curved bimetallic strips of brass and iron; B has brass on the outer convex side.",
+        "options": {
+          "A": "Diagram A",
+          "B": "Diagram B (Brass on outer convex side)",
+          "C": "Diagram C",
+          "D": "Diagram D"
+        },
+        "correct_answer": "B",
+        "explanation": "Brass expands more than iron when heated, forming the outer convex side."
+      },
+      {
+        "question_number": 20,
+        "exam_reference": "2019_POST_UTME:Q20",
+        "question": "Which of the following graphs represent(s) Charles' Law?",
+        "has_diagram": true,
+        "diagram_description": "Three V vs T graphs: I (V vs T/°C through origin), II (V vs T/K straight line through origin), III (V vs T/°C with positive V-intercept at 0°C).",
+        "options": {
+          "A": "I and II only",
+          "B": "I and III only",
+          "C": "II and III only",
+          "D": "III only"
+        },
+        "correct_answer": "C",
+        "explanation": "Charles' law gives a straight line through the origin on a Kelvin scale (II) and a straight line with a positive V-intercept at 0°C on the Celsius scale (III)."
+      },
+      {
+        "question_number": 21,
+        "exam_reference": "2019_POST_UTME:Q21",
+        "question": "The following are some units: I. Ns II. Nm III. Nm⁻² IV. J°K⁻¹ V. Jkg⁻¹. What are the units of latent heat?",
+        "has_diagram": false,
+        "options": {
+          "A": "I",
+          "B": "II",
+          "C": "III",
+          "D": "V"
+        },
+        "correct_answer": "D",
+        "explanation": "Specific latent heat = Q / m -> Jkg⁻¹ (V)."
+      },
+      {
+        "question_number": 22,
+        "exam_reference": "2019_POST_UTME:Q22",
+        "question": "When the vapour of a substance is in equilibrium with its own liquid, it is said to be",
+        "has_diagram": false,
+        "options": {
+          "A": "gaseous",
+          "B": "unsaturated",
+          "C": "liquefied",
+          "D": "saturated"
+        },
+        "correct_answer": "D",
+        "explanation": "A vapour in dynamic equilibrium with its own liquid is saturated."
+      },
+      {
+        "question_number": 23,
+        "exam_reference": "2019_POST_UTME:Q23",
+        "question": "Which of the following is common to evaporation and boiling? They",
+        "has_diagram": false,
+        "options": {
+          "A": "Take place at any temperature",
+          "B": "Are surface phenomena",
+          "C": "Involve change of state",
+          "D": "Take place at a definite pressure."
+        },
+        "correct_answer": "C",
+        "explanation": "Both involve a change of state from liquid to vapour."
+      },
+      {
+        "question_number": 24,
+        "exam_reference": "2019_POST_UTME:Q24",
+        "question": "The mechanism of heat transfer from one point to another through the vibration of the molecules of the medium is",
+        "has_diagram": false,
+        "options": {
+          "A": "convection",
+          "B": "conduction",
+          "C": "radiation",
+          "D": "diffusion"
+        },
+        "correct_answer": "B",
+        "explanation": "Conduction transfers heat through solids by molecular vibration."
+      },
+      {
+        "question_number": 25,
+        "exam_reference": "2019_POST_UTME:Q25",
+        "question": "Which of the following is a convectional current in nature?",
+        "has_diagram": false,
+        "options": {
+          "A": "mirage",
+          "B": "radiant heat",
+          "C": "sea breeze",
+          "D": "reflection"
+        },
+        "correct_answer": "C",
+        "explanation": "Sea breeze (and land breeze) are natural convection currents."
+      },
+      {
+        "question_number": 26,
+        "exam_reference": "2019_POST_UTME:Q26",
+        "question": "Sound wave is",
+        "has_diagram": false,
+        "options": {
+          "A": "mechanical and transverse",
+          "B": "electromagnetic and longitudinal",
+          "C": "electromagnetic and transverse",
+          "D": "mechanical and longitudinal"
+        },
+        "correct_answer": "D",
+        "explanation": "Sound waves require a material medium (mechanical) and vibrate parallel to propagation (longitudinal)."
+      },
+      {
+        "question_number": 27,
+        "exam_reference": "2019_POST_UTME:Q27",
+        "question": "Which of the following is not a phenomenon of a longitudinal wave?",
+        "has_diagram": false,
+        "options": {
+          "A": "Polarization",
+          "B": "Refraction",
+          "C": "Diffraction",
+          "D": "Interference"
+        },
+        "correct_answer": "A",
+        "explanation": "Only transverse waves can be polarized."
+      },
+      {
+        "question_number": 28,
+        "exam_reference": "2019_POST_UTME:Q28",
+        "question": "A man hears his echo from a nearby hill 2s after he shouted. If the frequency of his voice is 260 Hz and the wavelength is 1.29m, how far away is the hill?",
+        "has_diagram": false,
+        "options": {
+          "A": "330.0m",
+          "B": "335.4m",
+          "C": "660.0m",
+          "D": "670.8m"
+        },
+        "correct_answer": "B",
+        "explanation": "v = 260 x 1.29 = 335.4ms⁻¹. x = (335.4 x 2) / 2 = 335.4m."
+      },
+      {
+        "question_number": 29,
+        "exam_reference": "2019_POST_UTME:Q29",
+        "question": "Which of the following statements supports the assumption that light travels in straight lines?",
+        "has_diagram": false,
+        "options": {
+          "A": "Light can be diffracted",
+          "B": "A source of light produces distinct shadows of opaque objects",
+          "C": "A source of light produces interference patterns on suitably placed screens",
+          "D": "Light can be reflected."
+        },
+        "correct_answer": "B",
+        "explanation": "Distinct shadows and eclipses are direct evidence of rectilinear propagation of light."
+      },
+      {
+        "question_number": 30,
+        "exam_reference": "2019_POST_UTME:Q30",
+        "question": "A concave mirror has a radius of curvature of 36cm. At what distance from the mirror should an object be placed to give a real image three times the size of the object?",
+        "has_diagram": false,
+        "options": {
+          "A": "12cm",
+          "B": "24cm",
+          "C": "48cm",
+          "D": "108cm"
+        },
+        "correct_answer": "B",
+        "explanation": "f = 18cm, v = 3u. 1/u + 1/3u = 1/18 -> 4/3u = 1/18 -> u = 24cm."
+      },
+      {
+        "question_number": 31,
+        "exam_reference": "2019_POST_UTME:Q31",
+        "question": "An object 20cm from a convex lens has an image 25cm away from the lens. Calculate the power of the lens.",
+        "has_diagram": false,
+        "options": {
+          "A": "45D",
+          "B": "9D",
+          "C": "20D",
+          "D": "5D"
+        },
+        "correct_answer": "B",
+        "explanation": "1/f = 1/20 + 1/25 = 9/100 cm⁻¹ -> P = 100/f = 9D."
+      },
+      {
+        "question_number": 32,
+        "exam_reference": "2019_POST_UTME:Q32",
+        "question": "An object 20cm from a convex lens has an image 25cm away from the lens. Calculate the power of the lens. [Booklet duplicate print of Q31]",
+        "has_diagram": false,
+        "options": {
+          "A": "45D",
+          "B": "9D",
+          "C": "20D",
+          "D": "5D"
+        },
+        "correct_answer": "B",
+        "explanation": "Booklet accidentally duplicated Q31's text here (answer 9D); meanwhile, the answer key prints '32D: Beta and Alpha rays are produced in radioactivity' (corresponding to Ch 24 Q18)."
+      },
+      {
+        "question_number": 33,
+        "exam_reference": "2019_POST_UTME:Q33",
+        "question": "The resultant capacitance in the figure above is",
+        "has_diagram": true,
+        "diagram_description": "2μF and 4μF in parallel (6μF) connected in series with 2μF, 3μF, and 4μF capacitors.",
+        "options": {
+          "A": "15.0μF",
+          "B": "9.8μF",
+          "C": "1.3μF",
+          "D": "0.8μF"
+        },
+        "correct_answer": "D",
+        "explanation": "Parallel: 2 + 4 = 6μF. Series: 1/C_T = 1/2 + 1/3 + 1/6 + 1/4 = 15/12 -> C_T = 0.8μF."
+      },
+      {
+        "question_number": 34,
+        "exam_reference": "2019_POST_UTME:Q34",
+        "question": "What is the resultant resistance of the circuit in the figure given below?",
+        "has_diagram": true,
+        "diagram_description": "3Ω, parallel 2Ω and 2Ω (1Ω), and 4Ω in series.",
+        "options": {
+          "A": "11Ω",
+          "B": "8Ω",
+          "C": "3Ω",
+          "D": "3.6Ω"
+        },
+        "correct_answer": "B",
+        "explanation": "2 || 2 = 1Ω -> R_T = 3 + 1 + 4 = 8Ω. (Note: Booklet answer key 34B printed Ch 26 Q34's working instead)."
+      },
+      {
+        "question_number": 35,
+        "exam_reference": "2019_POST_UTME:Q35",
+        "question": "A current of 15A flows through a cable of resistance 30Ω. Calculate the electric power dissipated in the cable.",
+        "has_diagram": false,
+        "options": {
+          "A": "675W",
+          "B": "225W",
+          "C": "75W",
+          "D": "6750W"
+        },
+        "correct_answer": "D",
+        "explanation": "P = I²R = 15² x 30 = 6750W."
+      },
+      {
+        "question_number": 36,
+        "exam_reference": "2019_POST_UTME:Q36",
+        "question": "A transformer has 300 turns of wire in the primary coil and 30 turns in the secondary coil. If the input voltage is 100 volts, the output voltage is",
+        "has_diagram": false,
+        "options": {
+          "A": "5 volts",
+          "B": "10 volts",
+          "C": "15 volts",
+          "D": "20 volts"
+        },
+        "correct_answer": "B",
+        "explanation": "V_s = (30 / 300) x 100 = 10 volts."
+      },
+      {
+        "question_number": 37,
+        "exam_reference": "2019_POST_UTME:Q37",
+        "question": "Which of the following is stored by a dry Leclanche cell?",
+        "has_diagram": false,
+        "options": {
+          "A": "Electrical power",
+          "B": "Kinetic energy",
+          "C": "Electric current",
+          "D": "Chemical energy."
+        },
+        "correct_answer": "D",
+        "explanation": "A dry cell stores chemical energy and converts it to electrical energy."
+      },
+      {
+        "question_number": 38,
+        "exam_reference": "2019_POST_UTME:Q38",
+        "question": "The electrochemical equivalent of silver is 0.0012 g/C. If 36.0g of silver is to be deposited by electrolysis on a surface by passing a steady current for 5.0 minutes, the current must be",
+        "has_diagram": false,
+        "options": {
+          "A": "6 000A",
+          "B": "100A",
+          "C": "10A",
+          "D": "1A"
+        },
+        "correct_answer": "B",
+        "explanation": "I = 36.0 / (0.0012 x 300) = 100A."
+      },
+      {
+        "question_number": 39,
+        "exam_reference": "2019_POST_UTME:Q39",
+        "question": "The number of neutrons contained in the nucleus ²³⁸₉₂U is",
+        "has_diagram": false,
+        "options": {
+          "A": "92",
+          "B": "146",
+          "C": "238",
+          "D": "330"
+        },
+        "correct_answer": "B",
+        "explanation": "Neutrons = A - Z = 238 - 92 = 146."
+      },
+      {
+        "question_number": 40,
+        "exam_reference": "2019_POST_UTME:Q40",
+        "question": "Pure silicon can be converted to a p-type material by adding a controlled amount of",
+        "has_diagram": false,
+        "options": {
+          "A": "pentavalent atoms",
+          "B": "hexavalent atoms",
+          "C": "tetravalent atoms",
+          "D": "trivalent atoms"
+        },
+        "correct_answer": "D",
+        "explanation": "Doping silicon with trivalent (Group III) atoms produces a p-type semiconductor."
+      }
+    ]
+  }
+}
