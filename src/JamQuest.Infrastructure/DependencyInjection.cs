@@ -8,6 +8,7 @@ using JamQuest.Infrastructure.Services;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
+using Microsoft.Extensions.Options;
 
 namespace JamQuest.Infrastructure;
 
@@ -33,6 +34,11 @@ public static class DependencyInjection
         services.AddOptions<NvidiaOptions>()
             .Bind(configuration.GetSection(NvidiaOptions.SectionName));
 
+        services.AddOptions<SeedAdminOptions>()
+            .Bind(configuration.GetSection(SeedAdminOptions.SectionName))
+            .ValidateOnStart();
+        services.AddSingleton<IValidateOptions<SeedAdminOptions>, SeedAdminOptionsValidator>();
+
         services.AddDbContext<AppDbContext>(options =>
             options.UseNpgsql(connectionString, npgsql =>
             {
@@ -56,6 +62,8 @@ public static class DependencyInjection
         services.AddScoped<IQuestionModelRepository, QuestionModelRepository>();
         services.AddScoped<IStudentTopicInsightRepository, StudentTopicInsightRepository>();
         services.AddScoped<IUnitOfWork, UnitOfWork>();
+        services.AddScoped<IAdminSeeder, AdminSeeder>();
+        services.AddScoped<IDatabaseInitializer, DatabaseInitializer>();
 
         services.AddScoped<IPasswordHasher, PasswordHasher>();
         services.AddScoped<IAuthService, JwtService>();

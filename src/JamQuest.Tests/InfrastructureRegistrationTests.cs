@@ -1,0 +1,64 @@
+using FluentAssertions;
+using JamQuest.Infrastructure;
+using JamQuest.Infrastructure.Options;
+using Microsoft.Extensions.Configuration;
+using Microsoft.Extensions.DependencyInjection;
+using Microsoft.Extensions.Options;
+
+namespace JamQuest.Tests;
+
+public class InfrastructureRegistrationTests
+{
+    [Fact]
+    public void AddInfrastructure_RegistersDatabaseInitializerAndAdminSeeder()
+    {
+        using var provider = BuildServices().BuildServiceProvider();
+        using var scope = provider.CreateScope();
+
+        scope.ServiceProvider
+            .GetRequiredService<IDatabaseInitializer>()
+            .Should()
+            .BeOfType<DatabaseInitializer>();
+        scope.ServiceProvider
+            .GetRequiredService<IAdminSeeder>()
+            .Should()
+            .BeOfType<AdminSeeder>();
+    }
+
+    [Fact]
+    public void AddInfrastructure_WhenSeedAdminConfigIsPartial_ThrowsOptionsValidationException()
+    {
+        var overrides = new Dictionary<string, string?>
+        {
+            ["SeedAdmin:Email"] = "admin@example.com"
+        };
+        using var provider = BuildServices(overrides).BuildServiceProvider();
+
+        var act = () => provider.GetRequiredService<IOptions<SeedAdminOptions>>().Value;
+
+        act.Should().Throw<OptionsValidationException>();
+    }
+
+    private static IServiceCollection BuildServices(Dictionary<string, string?>? overrides = null)
+    {
+        var settings = new Dictionary<string, string?>
+        {
+            ["ConnectionStrings:DefaultConnection"] =
+                "Host=localhost;Port=5432;Database=jamquest;Username=jamquest;Password=jamquest"
+        };
+
+        if (overrides is not null)
+        {
+            foreach (var pair in overrides)
+                settings[pair.Key] = pair.Value;
+        }
+
+        var configuration = new ConfigurationBuilder()
+            .AddInMemoryCollection(settings)
+            .Build();
+
+        return new ServiceCollection()
+            .AddLogging()
+            .AddInfrastructure(configuration);
+    }
+}
