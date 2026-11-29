@@ -24,11 +24,14 @@ PostgreSQL via Npgsql + EF Core (code-first).
 - Update: `dotnet ef database update`
 - No manual SQL in migrations unless unavoidable
 
-## Repositories
-- No generic repository wrapping `DbSet`
-- Repository per aggregate root where it protects boundaries (e.g., `IQuestionRepository`, `IAttemptRepository`)
+## Repositories and Unit of Work
+- Repository contracts are domain-specific and live in Application (e.g., `IQuestionRepository`, `IAttemptRepository`)
+- No public generic `IRepository<T>` in Application
+- Infrastructure may use the internal `Repository<T>` base for shared `GetByIdAsync`, `AddAsync`, and `AddRangeAsync` staging code
+- Repositories stage changes only and never call `SaveChangesAsync`
+- Handlers/services call `IUnitOfWork.CommitAsync` exactly once per use case
+- Use `IUnitOfWork.BeginTransactionAsync` for atomic multi-step writes, especially `ExecuteDeleteAsync` followed by inserts
 - Read queries use `AsNoTracking` + `Select` projection
-- Transactions via `DbContext` or `IUnitOfWork` for atomic operations (e.g., submit attempt + update mastery + update streak)
 
 ## Seed Data
 - Syllabus tree + initial questions via JSON importer (admin upload endpoint)

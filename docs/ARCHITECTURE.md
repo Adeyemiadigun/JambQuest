@@ -31,11 +31,11 @@ JamQuest.Tests        (unit + integration tests)
 - CQRS queries (read): GetSyllabus, GetQuestionsForSubtopic, GetAttemptDetail, GetDashboard, GetStudyNote
 - FluentValidation validators
 - MediatR pipeline behaviors (validation, logging, performance)
-- Repository interfaces defined here
+- Repository interfaces, `IUnitOfWork`, and `ITransaction` defined here
 
 ### Infrastructure
 - `AppDbContext` + EF Core migrations (PostgreSQL/Npgsql)
-- Repository implementations
+- Repository implementations over an internal `Repository<T>` base; `UnitOfWork` owns commits and transactions
 - JWT token service, refresh token rotation, password hashing (BCrypt)
 - Question bank JSON importer
 - Connection string from configuration (Supabase Postgres in prod, Docker Postgres locally)
@@ -54,4 +54,8 @@ JamQuest.Tests        (unit + integration tests)
 - Code-first EF Core migrations
 - UTC timestamps (`created_at`, `updated_at`)
 - Proper indexes, foreign keys, unique constraints
-- No generic repository anti-pattern
+- Domain-specific repository contracts stay in Application; no public `IRepository<T>` is exposed to handlers
+- The internal `Repository<T>` base in Infrastructure removes repeated key-lookup and staged-write code
+- Repositories stage changes only; commands call `IUnitOfWork.CommitAsync` once per use case
+- Delete-and-replace analytics jobs run inside `ITransaction`
+- See [ADR 0001](decisions/0001-unit-of-work-and-internal-repository-base.md)

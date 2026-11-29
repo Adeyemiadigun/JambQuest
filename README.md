@@ -8,9 +8,11 @@ Clean Architecture (ASP.NET Core Web API):
 
 - `src/JamQuest.Domain` — entities and business rules
 - `src/JamQuest.Application` — CQRS commands/queries, handlers, validators
-- `src/JamQuest.Infrastructure` — EF Core + PostgreSQL, repositories, auth, AI embeddings
+- `src/JamQuest.Infrastructure` — EF Core + PostgreSQL, repositories, Unit of Work, auth, AI embeddings
 - `src/JamQuest.API` — REST endpoints, middleware, Swagger
 - `src/JamQuest.Tests` — xUnit tests
+
+Repositories stage EF Core changes only; command handlers call `IUnitOfWork.CommitAsync` once. Domain-specific repository contracts stay in Application, while the generic `Repository<T>` base is internal to Infrastructure and is never injected into handlers.
 
 ## Tech Stack
 

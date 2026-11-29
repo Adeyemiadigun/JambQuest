@@ -17,7 +17,7 @@
 - [x] Unit tests for domain rules
 
 ## Phase 3: Application Layer
-- [x] Repository interfaces
+- [x] Repository interfaces plus `IUnitOfWork` / `ITransaction`
 - [x] CQRS contracts (commands, queries, DTOs as records)
 - [x] FluentValidation validators
 - [x] MediatR pipeline behaviors (validation, logging, performance)
@@ -27,7 +27,8 @@
 ## Phase 4: Infrastructure Layer
 - [x] `AppDbContext` + `IEntityTypeConfiguration<T>` mappings
 - [x] EF Core initial migration + subject index correction migration
-- [x] Repository implementations
+- [x] Repository implementations over an internal `Repository<T>` base
+- [x] `UnitOfWork` with explicit commit and transaction boundaries
 - [x] JWT service + refresh token rotation + password hashing
 - [x] Question bank JSON importer command
 - [x] Testcontainers Postgres integration test written (runs only when Docker is available)
@@ -59,6 +60,7 @@
 | Infrastructure + Postgres migrations | Complete (code) | Initial and index-correction migrations generated; fresh-DB apply not yet verified |
 | API controllers + auth | Complete | JWT bearer, Admin policy, Swagger bearer support, CORS, ProblemDetails |
 | Question bank JSON importer | Complete (payload path) | Physics part 1 seed validated: 292 questions; DB import not yet executed locally |
+| Unit of Work + repository refactor | Complete | Repositories stage changes; one commit per use case; internal generic base only in Infrastructure |
 | SQL analytics | Complete | Trend compute, hot topics, and overdue topics implemented |
 | Semantic repetition models | Complete (code) | Server-side NVIDIA batch embeddings + clustering + precomputed read endpoint; live NVIDIA call unverified without key |
 | Full test suite green | Partial | 15 tests pass and 1 Docker-gated integration test skips locally |

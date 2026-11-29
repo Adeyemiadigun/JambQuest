@@ -8,7 +8,8 @@
 - One handler per use case. No god handlers.
 - Handler naming: `{CommandOrQueryName}Handler`
 - Handler implements `IRequestHandler<TRequest, TResponse>`
-- Constructor takes repository interfaces and domain services only — no EF Core `DbContext` directly unless justified (repositories preferred).
+- Constructor takes repository interfaces, domain services, and `IUnitOfWork` for writes — no EF Core `DbContext` directly unless justified (repositories preferred).
+- Commands call `IUnitOfWork.CommitAsync` once after all changes are staged.
 
 ## Validation
 - FluentValidation validators registered as `IValidator<T>`
