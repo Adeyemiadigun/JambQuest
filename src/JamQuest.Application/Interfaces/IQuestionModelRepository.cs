@@ -7,5 +7,4 @@ public interface IQuestionModelRepository
     Task<QuestionModel?> GetByIdAsync(int id, CancellationToken ct = default);
     Task AddRangeAsync(IEnumerable<QuestionModel> models, CancellationToken ct = default);
     Task DeleteAllAsync(CancellationToken ct = default);
-    Task SaveChangesAsync(CancellationToken ct = default);
 }

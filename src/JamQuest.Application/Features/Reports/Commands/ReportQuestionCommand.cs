@@ -6,11 +6,16 @@ public class ReportQuestionCommandHandler : IRequestHandler<ReportQuestionComman
 {
     private readonly IQuestionReportRepository _reportRepository;
     private readonly IQuestionRepository _questionRepository;
+    private readonly IUnitOfWork _unitOfWork;
 
-    public ReportQuestionCommandHandler(IQuestionReportRepository reportRepository, IQuestionRepository questionRepository)
+    public ReportQuestionCommandHandler(
+        IQuestionReportRepository reportRepository,
+        IQuestionRepository questionRepository,
+        IUnitOfWork unitOfWork)
     {
         _reportRepository = reportRepository;
         _questionRepository = questionRepository;
+        _unitOfWork = unitOfWork;
     }
 
     public async Task Handle(ReportQuestionCommand command, CancellationToken ct)
@@ -20,6 +25,6 @@ public class ReportQuestionCommandHandler : IRequestHandler<ReportQuestionComman
 
         var report = new QuestionReport(command.QuestionId, command.UserId, command.Reason, command.Description);
         await _reportRepository.AddAsync(report, ct);
-        await _reportRepository.SaveChangesAsync(ct);
+        await _unitOfWork.CommitAsync(ct);
     }
 }

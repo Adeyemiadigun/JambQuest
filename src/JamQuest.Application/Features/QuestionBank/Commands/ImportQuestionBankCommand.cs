@@ -6,11 +6,16 @@ public class ImportQuestionBankCommandHandler : IRequestHandler<ImportQuestionBa
 {
     private readonly ISubjectRepository _subjectRepository;
     private readonly IQuestionRepository _questionRepository;
+    private readonly IUnitOfWork _unitOfWork;
 
-    public ImportQuestionBankCommandHandler(ISubjectRepository subjectRepository, IQuestionRepository questionRepository)
+    public ImportQuestionBankCommandHandler(
+        ISubjectRepository subjectRepository,
+        IQuestionRepository questionRepository,
+        IUnitOfWork unitOfWork)
     {
         _subjectRepository = subjectRepository;
         _questionRepository = questionRepository;
+        _unitOfWork = unitOfWork;
     }
 
     public async Task<int> Handle(ImportQuestionBankCommand command, CancellationToken ct)
@@ -25,7 +30,6 @@ public class ImportQuestionBankCommandHandler : IRequestHandler<ImportQuestionBa
         {
             subject = new Subject(ResolveSubjectName(subjectCode), subjectCode, 1);
             await _subjectRepository.AddAsync(subject, ct);
-            await _subjectRepository.SaveChangesAsync(ct);
         }
 
         int importedCount = 0;
@@ -38,22 +42,23 @@ public class ImportQuestionBankCommandHandler : IRequestHandler<ImportQuestionBa
             {
                 topic = new Topic(subject.Id, topicName, subject.Topics.Count + 1);
                 subject.Topics.Add(topic);
-                await _subjectRepository.SaveChangesAsync(ct);
             }
 
             var subtopicName = topicName;
             var subtopic = topic.Subtopics.FirstOrDefault(st => st.Name.Equals(subtopicName, StringComparison.OrdinalIgnoreCase));
+            var subtopicIsNew = subtopic is null;
             if (subtopic is null)
             {
                 subtopic = new Subtopic(topic.Id, subtopicName, topic.Subtopics.Count + 1);
                 topic.Subtopics.Add(subtopic);
-                await _subjectRepository.SaveChangesAsync(ct);
             }
 
-            var existingQuestions = await _questionRepository.GetBySubtopicIdAsync(subtopic.Id, ct);
-            var existingTexts = existingQuestions.Select(q => q.QuestionText).ToHashSet(StringComparer.OrdinalIgnoreCase);
+            var existingTexts = subtopicIsNew
+                ? new HashSet<string>(StringComparer.OrdinalIgnoreCase)
+                : (await _questionRepository.GetBySubtopicIdAsync(subtopic.Id, ct))
+                    .Select(q => q.QuestionText)
+                    .ToHashSet(StringComparer.OrdinalIgnoreCase);
 
-            var newQuestions = new List<Question>();
             foreach (var qDto in chapterDto.Questions)
             {
                 var questionText = qDto.Question.Trim();
@@ -74,21 +79,15 @@ public class ImportQuestionBankCommandHandler : IRequestHandler<ImportQuestionBa
                     qDto.ExamReference,
                     qDto.HasDiagram,
                     qDto.DiagramDescription,
-                    options
-                );
+                    options);
 
-                newQuestions.Add(question);
+                subtopic.Questions.Add(question);
                 existingTexts.Add(questionText);
-            }
-
-            if (newQuestions.Count > 0)
-            {
-                await _questionRepository.AddRangeAsync(newQuestions, ct);
-                await _questionRepository.SaveChangesAsync(ct);
-                importedCount += newQuestions.Count;
+                importedCount++;
             }
         }
 
+        await _unitOfWork.CommitAsync(ct);
         return importedCount;
     }
 

@@ -34,6 +34,4 @@ public class TopicTrendRepository : ITopicTrendRepository
     public Task DeleteBySubjectIdAsync(int subjectId, CancellationToken ct = default) =>
         _db.TopicTrends.Where(t => t.SubjectId == subjectId).ExecuteDeleteAsync(ct);
 
-    public Task SaveChangesAsync(CancellationToken ct = default) =>
-        _db.SaveChangesAsync(ct);
 }

@@ -32,16 +32,17 @@ public class JwtServiceTests
             .Setup(r => r.AddAsync(It.IsAny<RefreshToken>(), It.IsAny<CancellationToken>()))
             .Callback<RefreshToken, CancellationToken>((token, _) => addedToken = token)
             .Returns(Task.CompletedTask);
-        refreshTokens
-            .Setup(r => r.SaveChangesAsync(It.IsAny<CancellationToken>()))
-            .Returns(Task.CompletedTask);
-
         var users = new Mock<IUserRepository>();
         users
             .Setup(r => r.GetByIdAsync(user.Id, It.IsAny<CancellationToken>()))
             .ReturnsAsync(user);
 
-        var service = new JwtService(BuildConfiguration(), refreshTokens.Object, users.Object);
+        var unitOfWork = new Mock<IUnitOfWork>();
+        unitOfWork
+            .Setup(u => u.CommitAsync(It.IsAny<CancellationToken>()))
+            .ReturnsAsync(1);
+
+        var service = new JwtService(BuildConfiguration(), refreshTokens.Object, users.Object, unitOfWork.Object);
 
         var response = await service.RefreshAccessTokenAsync(presentedToken);
 
@@ -55,6 +56,8 @@ public class JwtServiceTests
 
         storedToken.IsActive.Should().BeFalse();
         storedToken.ReplacedByTokenHash.Should().Be(newHash);
+
+        unitOfWork.Verify(u => u.CommitAsync(It.IsAny<CancellationToken>()), Times.Once);
     }
 
     [Fact]
@@ -70,7 +73,8 @@ public class JwtServiceTests
             .ReturnsAsync(storedToken);
 
         var users = new Mock<IUserRepository>();
-        var service = new JwtService(BuildConfiguration(), refreshTokens.Object, users.Object);
+        var unitOfWork = new Mock<IUnitOfWork>();
+        var service = new JwtService(BuildConfiguration(), refreshTokens.Object, users.Object, unitOfWork.Object);
 
         var action = async () => await service.RefreshAccessTokenAsync(presentedToken);
 

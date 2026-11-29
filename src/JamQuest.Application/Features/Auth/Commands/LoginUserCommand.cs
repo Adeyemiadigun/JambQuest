@@ -9,12 +9,18 @@ public class LoginUserCommandHandler : IRequestHandler<LoginUserCommand, AuthRes
     private readonly IUserRepository _userRepository;
     private readonly IAuthService _authService;
     private readonly IPasswordHasher _passwordHasher;
+    private readonly IUnitOfWork _unitOfWork;
 
-    public LoginUserCommandHandler(IUserRepository userRepository, IAuthService authService, IPasswordHasher passwordHasher)
+    public LoginUserCommandHandler(
+        IUserRepository userRepository,
+        IAuthService authService,
+        IPasswordHasher passwordHasher,
+        IUnitOfWork unitOfWork)
     {
         _userRepository = userRepository;
         _authService = authService;
         _passwordHasher = passwordHasher;
+        _unitOfWork = unitOfWork;
     }
 
     public async Task<AuthResponse> Handle(LoginUserCommand command, CancellationToken ct)
@@ -26,6 +32,9 @@ public class LoginUserCommandHandler : IRequestHandler<LoginUserCommand, AuthRes
         if (!_passwordHasher.Verify(command.Password, user.PasswordHash))
             throw new UnauthorizedAccessException("Invalid email or password.");
 
-        return await _authService.GenerateTokensAsync(user, ct);
+        var response = await _authService.GenerateTokensAsync(user, ct);
+        await _unitOfWork.CommitAsync(ct);
+
+        return response;
     }
 }

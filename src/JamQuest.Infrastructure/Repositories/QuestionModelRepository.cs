@@ -42,6 +42,4 @@ public class QuestionModelRepository : IQuestionModelRepository
         await _db.QuestionModels.ExecuteDeleteAsync(ct);
     }
 
-    public Task SaveChangesAsync(CancellationToken ct = default) =>
-        _db.SaveChangesAsync(ct);
 }

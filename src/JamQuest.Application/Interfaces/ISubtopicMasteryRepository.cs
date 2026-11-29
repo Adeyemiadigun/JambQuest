@@ -5,5 +5,4 @@ public interface ISubtopicMasteryRepository
     Task<SubtopicMastery?> GetByUserAndSubtopicAsync(int userId, int subtopicId, CancellationToken ct = default);
     Task<List<SubtopicMastery>> GetByUserIdAsync(int userId, CancellationToken ct = default);
     Task AddAsync(SubtopicMastery mastery, CancellationToken ct = default);
-    Task SaveChangesAsync(CancellationToken ct = default);
 }

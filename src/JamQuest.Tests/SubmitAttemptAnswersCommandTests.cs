@@ -30,10 +30,6 @@ public class SubmitAttemptAnswersCommandTests
         attemptRepository
             .Setup(r => r.GetByIdAsync(attemptId, It.IsAny<CancellationToken>()))
             .ReturnsAsync(attempt);
-        attemptRepository
-            .Setup(r => r.SaveChangesAsync(It.IsAny<CancellationToken>()))
-            .Returns(Task.CompletedTask);
-
         var questionRepository = new Mock<IQuestionRepository>();
         questionRepository
             .Setup(r => r.GetBySubjectIdAsync(subjectId, It.IsAny<CancellationToken>()))
@@ -46,10 +42,6 @@ public class SubmitAttemptAnswersCommandTests
         masteryRepository
             .Setup(r => r.AddAsync(It.IsAny<SubtopicMastery>(), It.IsAny<CancellationToken>()))
             .Returns(Task.CompletedTask);
-        masteryRepository
-            .Setup(r => r.SaveChangesAsync(It.IsAny<CancellationToken>()))
-            .Returns(Task.CompletedTask);
-
         var streakRepository = new Mock<IUserStreakRepository>();
         streakRepository
             .Setup(r => r.GetByUserIdAsync(userId, It.IsAny<CancellationToken>()))
@@ -57,15 +49,17 @@ public class SubmitAttemptAnswersCommandTests
         streakRepository
             .Setup(r => r.AddAsync(It.IsAny<UserStreak>(), It.IsAny<CancellationToken>()))
             .Returns(Task.CompletedTask);
-        streakRepository
-            .Setup(r => r.SaveChangesAsync(It.IsAny<CancellationToken>()))
-            .Returns(Task.CompletedTask);
+        var unitOfWork = new Mock<IUnitOfWork>();
+        unitOfWork
+            .Setup(u => u.CommitAsync(It.IsAny<CancellationToken>()))
+            .ReturnsAsync(1);
 
         var handler = new SubmitAttemptAnswersCommandHandler(
             attemptRepository.Object,
             questionRepository.Object,
             masteryRepository.Object,
-            streakRepository.Object);
+            streakRepository.Object,
+            unitOfWork.Object);
 
         var command = new SubmitAttemptAnswersCommand(
             userId,
@@ -90,7 +84,7 @@ public class SubmitAttemptAnswersCommandTests
         attempt.Answers.Single(a => a.QuestionId == questionOne.Id).IsCorrect.Should().BeTrue();
         attempt.Answers.Single(a => a.QuestionId == questionTwo.Id).IsCorrect.Should().BeFalse();
 
-        attemptRepository.Verify(r => r.SaveChangesAsync(It.IsAny<CancellationToken>()), Times.Once);
+        unitOfWork.Verify(u => u.CommitAsync(It.IsAny<CancellationToken>()), Times.Once);
         masteryRepository.Verify(r => r.AddAsync(It.IsAny<SubtopicMastery>(), It.IsAny<CancellationToken>()), Times.Once);
         streakRepository.Verify(r => r.AddAsync(It.IsAny<UserStreak>(), It.IsAny<CancellationToken>()), Times.Once);
     }

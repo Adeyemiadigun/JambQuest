@@ -10,15 +10,18 @@ public class ComputeQuestionModelsCommandHandler : IRequestHandler<ComputeQuesti
     private readonly IQuestionRepository _questionRepository;
     private readonly IQuestionModelRepository _modelRepository;
     private readonly IAiEmbeddingService _embeddingService;
+    private readonly IUnitOfWork _unitOfWork;
 
     public ComputeQuestionModelsCommandHandler(
         IQuestionRepository questionRepository,
         IQuestionModelRepository modelRepository,
-        IAiEmbeddingService embeddingService)
+        IAiEmbeddingService embeddingService,
+        IUnitOfWork unitOfWork)
     {
         _questionRepository = questionRepository;
         _modelRepository = modelRepository;
         _embeddingService = embeddingService;
+        _unitOfWork = unitOfWork;
     }
 
     public async Task<int> Handle(ComputeQuestionModelsCommand command, CancellationToken ct)
@@ -73,12 +76,13 @@ public class ComputeQuestionModelsCommandHandler : IRequestHandler<ComputeQuesti
             models.Add(model);
         }
 
+        await using var transaction = await _unitOfWork.BeginTransactionAsync(ct);
+
         await _modelRepository.DeleteAllAsync(ct);
         if (models.Count > 0)
-        {
             await _modelRepository.AddRangeAsync(models, ct);
-            await _modelRepository.SaveChangesAsync(ct);
-        }
+
+        await _unitOfWork.CommitAsync(ct);
 
         return models.Count;
     }

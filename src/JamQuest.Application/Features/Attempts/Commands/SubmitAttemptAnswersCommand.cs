@@ -10,17 +10,20 @@ public class SubmitAttemptAnswersCommandHandler : IRequestHandler<SubmitAttemptA
     private readonly IQuestionRepository _questionRepository;
     private readonly ISubtopicMasteryRepository _masteryRepository;
     private readonly IUserStreakRepository _streakRepository;
+    private readonly IUnitOfWork _unitOfWork;
 
     public SubmitAttemptAnswersCommandHandler(
         IAttemptRepository attemptRepository,
         IQuestionRepository questionRepository,
         ISubtopicMasteryRepository masteryRepository,
-        IUserStreakRepository streakRepository)
+        IUserStreakRepository streakRepository,
+        IUnitOfWork unitOfWork)
     {
         _attemptRepository = attemptRepository;
         _questionRepository = questionRepository;
         _masteryRepository = masteryRepository;
         _streakRepository = streakRepository;
+        _unitOfWork = unitOfWork;
     }
 
     public async Task<SubmitAttemptResponse> Handle(SubmitAttemptAnswersCommand command, CancellationToken ct)
@@ -73,7 +76,6 @@ public class SubmitAttemptAnswersCommandHandler : IRequestHandler<SubmitAttemptA
         }
 
         attempt.Complete(score, (int)(DateTime.UtcNow - attempt.StartedAt).TotalSeconds);
-        await _attemptRepository.SaveChangesAsync(ct);
 
         double percentage = attempt.Percentage;
         bool passed = attempt.IsPassed;
@@ -99,8 +101,6 @@ public class SubmitAttemptAnswersCommandHandler : IRequestHandler<SubmitAttemptA
                 weakTopics.Add(name);
         }
 
-        await _masteryRepository.SaveChangesAsync(ct);
-
         var streak = await _streakRepository.GetByUserIdAsync(command.UserId, ct);
         if (streak is null)
         {
@@ -108,7 +108,8 @@ public class SubmitAttemptAnswersCommandHandler : IRequestHandler<SubmitAttemptA
             await _streakRepository.AddAsync(streak, ct);
         }
         streak.RecordActivity(DateOnly.FromDateTime(DateTime.UtcNow));
-        await _streakRepository.SaveChangesAsync(ct);
+
+        await _unitOfWork.CommitAsync(ct);
 
         return new SubmitAttemptResponse(
             attempt.Id,

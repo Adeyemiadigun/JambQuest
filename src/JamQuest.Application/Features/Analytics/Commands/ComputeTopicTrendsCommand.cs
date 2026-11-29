@@ -6,11 +6,16 @@ public class ComputeTopicTrendsCommandHandler : IRequestHandler<ComputeTopicTren
 {
     private readonly IQuestionRepository _questionRepository;
     private readonly ITopicTrendRepository _trendRepository;
+    private readonly IUnitOfWork _unitOfWork;
 
-    public ComputeTopicTrendsCommandHandler(IQuestionRepository questionRepository, ITopicTrendRepository trendRepository)
+    public ComputeTopicTrendsCommandHandler(
+        IQuestionRepository questionRepository,
+        ITopicTrendRepository trendRepository,
+        IUnitOfWork unitOfWork)
     {
         _questionRepository = questionRepository;
         _trendRepository = trendRepository;
+        _unitOfWork = unitOfWork;
     }
 
     public async Task<int> Handle(ComputeTopicTrendsCommand command, CancellationToken ct)
@@ -41,9 +46,11 @@ public class ComputeTopicTrendsCommandHandler : IRequestHandler<ComputeTopicTren
                 Math.Round((double)g.Count() / totalYears * 100, 2)))
             .ToList();
 
+        await using var transaction = await _unitOfWork.BeginTransactionAsync(ct);
+
         await _trendRepository.DeleteBySubjectIdAsync(command.SubjectId, ct);
         await _trendRepository.AddRangeAsync(trends, ct);
-        await _trendRepository.SaveChangesAsync(ct);
+        await _unitOfWork.CommitAsync(ct);
 
         return trends.Count;
     }

@@ -52,11 +52,24 @@ public class ComputeQuestionModelsCommandTests
             .Setup(r => r.AddRangeAsync(It.IsAny<IEnumerable<QuestionModel>>(), It.IsAny<CancellationToken>()))
             .Callback<IEnumerable<QuestionModel>, CancellationToken>((models, _) => addedModels = models.ToList())
             .Returns(Task.CompletedTask);
-        modelRepository
-            .Setup(r => r.SaveChangesAsync(It.IsAny<CancellationToken>()))
-            .Returns(Task.CompletedTask);
+        var transaction = new Mock<ITransaction>();
+        transaction
+            .Setup(t => t.DisposeAsync())
+            .Returns(default(ValueTask));
 
-        var handler = new ComputeQuestionModelsCommandHandler(questions.Object, modelRepository.Object, embeddings.Object);
+        var unitOfWork = new Mock<IUnitOfWork>();
+        unitOfWork
+            .Setup(u => u.BeginTransactionAsync(It.IsAny<CancellationToken>()))
+            .ReturnsAsync(transaction.Object);
+        unitOfWork
+            .Setup(u => u.CommitAsync(It.IsAny<CancellationToken>()))
+            .ReturnsAsync(1);
+
+        var handler = new ComputeQuestionModelsCommandHandler(
+            questions.Object,
+            modelRepository.Object,
+            embeddings.Object,
+            unitOfWork.Object);
 
         var computed = await handler.Handle(new ComputeQuestionModelsCommand(1), CancellationToken.None);
 
@@ -75,7 +88,8 @@ public class ComputeQuestionModelsCommandTests
         model.Instances.Single(instance => instance.QuestionId == second.Id).VariationType.Should().Be("numbers");
 
         modelRepository.Verify(r => r.DeleteAllAsync(It.IsAny<CancellationToken>()), Times.Once);
-        modelRepository.Verify(r => r.SaveChangesAsync(It.IsAny<CancellationToken>()), Times.Once);
+        unitOfWork.Verify(u => u.BeginTransactionAsync(It.IsAny<CancellationToken>()), Times.Once);
+        unitOfWork.Verify(u => u.CommitAsync(It.IsAny<CancellationToken>()), Times.Once);
     }
 
     private static Question BuildQuestion(int id, Subtopic subtopic, string text, int year)

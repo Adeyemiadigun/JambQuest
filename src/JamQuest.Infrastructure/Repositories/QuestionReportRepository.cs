@@ -22,6 +22,4 @@ public class QuestionReportRepository : IQuestionReportRepository
             .Where(r => r.Status == "open")
             .ToListAsync(ct);
 
-    public Task SaveChangesAsync(CancellationToken ct = default) =>
-        _db.SaveChangesAsync(ct);
 }

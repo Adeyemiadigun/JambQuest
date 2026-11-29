@@ -6,11 +6,16 @@ public class StartAttemptCommandHandler : IRequestHandler<StartAttemptCommand, S
 {
     private readonly IQuestionRepository _questionRepository;
     private readonly IAttemptRepository _attemptRepository;
+    private readonly IUnitOfWork _unitOfWork;
 
-    public StartAttemptCommandHandler(IQuestionRepository questionRepository, IAttemptRepository attemptRepository)
+    public StartAttemptCommandHandler(
+        IQuestionRepository questionRepository,
+        IAttemptRepository attemptRepository,
+        IUnitOfWork unitOfWork)
     {
         _questionRepository = questionRepository;
         _attemptRepository = attemptRepository;
+        _unitOfWork = unitOfWork;
     }
 
     public async Task<StartAttemptResponse> Handle(StartAttemptCommand command, CancellationToken ct)
@@ -24,7 +29,7 @@ public class StartAttemptCommandHandler : IRequestHandler<StartAttemptCommand, S
 
         var attempt = new Attempt(command.UserId, command.SubjectId, command.SubtopicId, questions.Count, command.TimeLimitMinutes);
         await _attemptRepository.AddAsync(attempt, ct);
-        await _attemptRepository.SaveChangesAsync(ct);
+        await _unitOfWork.CommitAsync(ct);
 
         return new StartAttemptResponse(attempt.Id, questions.Count, command.TimeLimitMinutes);
     }

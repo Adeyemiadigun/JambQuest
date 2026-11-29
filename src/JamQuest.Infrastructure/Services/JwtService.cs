@@ -16,31 +16,22 @@ public class JwtService : IAuthService
     private readonly IConfiguration _config;
     private readonly IRefreshTokenRepository _refreshTokens;
     private readonly IUserRepository _users;
+    private readonly IUnitOfWork _unitOfWork;
 
     public JwtService(
         IConfiguration config,
         IRefreshTokenRepository refreshTokens,
-        IUserRepository users)
+        IUserRepository users,
+        IUnitOfWork unitOfWork)
     {
         _config = config;
         _refreshTokens = refreshTokens;
         _users = users;
+        _unitOfWork = unitOfWork;
     }
 
-    public async Task<AuthResponse> GenerateTokensAsync(User user, CancellationToken ct = default)
-    {
-        var (accessToken, accessTokenExpiresAt) = CreateAccessToken(user);
-
-        var refreshToken = Convert.ToHexString(RandomNumberGenerator.GetBytes(48));
-        var refreshTokenExpiresAt = DateTime.UtcNow.AddDays(
-            _config.GetValue("Jwt:RefreshTokenExpiryDays", 7));
-
-        var storedToken = new RefreshToken(user.Id, HashToken(refreshToken), refreshTokenExpiresAt);
-        await _refreshTokens.AddAsync(storedToken, ct);
-        await _refreshTokens.SaveChangesAsync(ct);
-
-        return new AuthResponse(accessToken, refreshToken, user.Email, user.Id, accessTokenExpiresAt);
-    }
+    public Task<AuthResponse> GenerateTokensAsync(User user, CancellationToken ct = default) =>
+        StageTokensAsync(user, ct);
 
     public async Task<AuthResponse> RefreshAccessTokenAsync(string refreshToken, CancellationToken ct = default)
     {
@@ -54,11 +45,11 @@ public class JwtService : IAuthService
         if (user is null || !user.IsActive)
             throw new UnauthorizedAccessException("Invalid or expired refresh token.");
 
-        var response = await GenerateTokensAsync(user, ct);
+        var response = await StageTokensAsync(user, ct);
 
         // Rotate: the presented token is no longer usable after a successful refresh.
         storedToken.Revoke(HashToken(response.RefreshToken));
-        await _refreshTokens.SaveChangesAsync(ct);
+        await _unitOfWork.CommitAsync(ct);
 
         return response;
     }
@@ -69,7 +60,21 @@ public class JwtService : IAuthService
         if (storedToken is null) return;
 
         storedToken.Revoke();
-        await _refreshTokens.SaveChangesAsync(ct);
+        await _unitOfWork.CommitAsync(ct);
+    }
+
+    private async Task<AuthResponse> StageTokensAsync(User user, CancellationToken ct)
+    {
+        var (accessToken, accessTokenExpiresAt) = CreateAccessToken(user);
+
+        var refreshToken = Convert.ToHexString(RandomNumberGenerator.GetBytes(48));
+        var refreshTokenExpiresAt = DateTime.UtcNow.AddDays(
+            _config.GetValue("Jwt:RefreshTokenExpiryDays", 7));
+
+        var storedToken = new RefreshToken(user.Id, HashToken(refreshToken), refreshTokenExpiresAt);
+        await _refreshTokens.AddAsync(storedToken, ct);
+
+        return new AuthResponse(accessToken, refreshToken, user.Email, user.Id, accessTokenExpiresAt);
     }
 
     private (string Token, DateTime ExpiresAt) CreateAccessToken(User user)

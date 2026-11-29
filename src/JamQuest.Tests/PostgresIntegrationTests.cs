@@ -6,6 +6,7 @@ using JamQuest.Application.DTOs;
 using JamQuest.Application.Features.Analytics.Commands;
 using JamQuest.Application.Features.QuestionBank.Commands;
 using JamQuest.Application.Features.Questions.Queries;
+using JamQuest.Infrastructure;
 using JamQuest.Infrastructure.Data;
 using JamQuest.Infrastructure.Repositories;
 using Microsoft.EntityFrameworkCore;
@@ -70,8 +71,9 @@ public class PostgresIntegrationTests(PostgresFixture fixture)
         var subjectRepository = new SubjectRepository(db);
         var questionRepository = new QuestionRepository(db);
         var trendRepository = new TopicTrendRepository(db);
+        var unitOfWork = new UnitOfWork(db);
 
-        var importHandler = new ImportQuestionBankCommandHandler(subjectRepository, questionRepository);
+        var importHandler = new ImportQuestionBankCommandHandler(subjectRepository, questionRepository, unitOfWork);
         var bank = LoadPhysicsBank();
 
         var importedCount = await importHandler.Handle(new ImportQuestionBankCommand(bank), CancellationToken.None);
@@ -95,7 +97,7 @@ public class PostgresIntegrationTests(PostgresFixture fixture)
         delivered.Should().OnlyContain(q => q.Explanation == null);
         typeof(QuestionOptionDto).GetProperties().Should().NotContain(p => p.Name == "IsCorrect");
 
-        var trendCount = await new ComputeTopicTrendsCommandHandler(questionRepository, trendRepository)
+        var trendCount = await new ComputeTopicTrendsCommandHandler(questionRepository, trendRepository, unitOfWork)
             .Handle(new ComputeTopicTrendsCommand(subject.Id), CancellationToken.None);
 
         trendCount.Should().BeGreaterThan(0);

@@ -35,6 +35,4 @@ public class SubjectRepository : ISubjectRepository
         return Task.CompletedTask;
     }
 
-    public Task SaveChangesAsync(CancellationToken ct = default) =>
-        _db.SaveChangesAsync(ct);
 }
