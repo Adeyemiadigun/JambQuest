@@ -5,21 +5,12 @@ using Microsoft.EntityFrameworkCore;
 
 namespace JamQuest.Infrastructure.Repositories;
 
-public class QuestionReportRepository : IQuestionReportRepository
+internal sealed class QuestionReportRepository : Repository<QuestionReport>, IQuestionReportRepository
 {
-    private readonly AppDbContext _db;
-
-    public QuestionReportRepository(AppDbContext db) => _db = db;
-
-    public Task AddAsync(QuestionReport report, CancellationToken ct = default)
-    {
-        _db.QuestionReports.Add(report);
-        return Task.CompletedTask;
-    }
+    public QuestionReportRepository(AppDbContext db) : base(db) { }
 
     public Task<List<QuestionReport>> GetOpenReportsAsync(CancellationToken ct = default) =>
-        _db.QuestionReports
+        Db.QuestionReports
             .Where(r => r.Status == "open")
             .ToListAsync(ct);
-
 }

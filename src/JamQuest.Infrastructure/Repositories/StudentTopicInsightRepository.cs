@@ -5,27 +5,18 @@ using Microsoft.EntityFrameworkCore;
 
 namespace JamQuest.Infrastructure.Repositories;
 
-public class StudentTopicInsightRepository : IStudentTopicInsightRepository
+internal sealed class StudentTopicInsightRepository : Repository<StudentTopicInsight>, IStudentTopicInsightRepository
 {
-    private readonly AppDbContext _db;
-
-    public StudentTopicInsightRepository(AppDbContext db) => _db = db;
+    public StudentTopicInsightRepository(AppDbContext db) : base(db) { }
 
     public Task<StudentTopicInsight?> GetByUserAndSubtopicAsync(int userId, int subtopicId, CancellationToken ct = default) =>
-        _db.StudentTopicInsights
+        Db.StudentTopicInsights
             .Include(i => i.Subtopic)
             .FirstOrDefaultAsync(i => i.UserId == userId && i.SubtopicId == subtopicId, ct);
 
     public Task<List<StudentTopicInsight>> GetByUserIdAsync(int userId, CancellationToken ct = default) =>
-        _db.StudentTopicInsights
+        Db.StudentTopicInsights
             .Include(i => i.Subtopic)
             .Where(i => i.UserId == userId)
             .ToListAsync(ct);
-
-    public Task AddAsync(StudentTopicInsight insight, CancellationToken ct = default)
-    {
-        _db.StudentTopicInsights.Add(insight);
-        return Task.CompletedTask;
-    }
-
 }

@@ -5,19 +5,10 @@ using Microsoft.EntityFrameworkCore;
 
 namespace JamQuest.Infrastructure.Repositories;
 
-public class RefreshTokenRepository : IRefreshTokenRepository
+internal sealed class RefreshTokenRepository : Repository<RefreshToken>, IRefreshTokenRepository
 {
-    private readonly AppDbContext _db;
-
-    public RefreshTokenRepository(AppDbContext db) => _db = db;
+    public RefreshTokenRepository(AppDbContext db) : base(db) { }
 
     public Task<RefreshToken?> GetByTokenHashAsync(string tokenHash, CancellationToken ct = default) =>
-        _db.RefreshTokens.FirstOrDefaultAsync(t => t.TokenHash == tokenHash, ct);
-
-    public Task AddAsync(RefreshToken refreshToken, CancellationToken ct = default)
-    {
-        _db.RefreshTokens.Add(refreshToken);
-        return Task.CompletedTask;
-    }
-
+        Db.RefreshTokens.FirstOrDefaultAsync(t => t.TokenHash == tokenHash, ct);
 }

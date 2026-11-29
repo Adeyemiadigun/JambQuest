@@ -5,14 +5,12 @@ using Microsoft.EntityFrameworkCore;
 
 namespace JamQuest.Infrastructure.Repositories;
 
-public class AttemptRepository : IAttemptRepository
+internal sealed class AttemptRepository : Repository<Attempt>, IAttemptRepository
 {
-    private readonly AppDbContext _db;
+    public AttemptRepository(AppDbContext db) : base(db) { }
 
-    public AttemptRepository(AppDbContext db) => _db = db;
-
-    public Task<Attempt?> GetByIdAsync(int id, CancellationToken ct = default) =>
-        _db.Attempts
+    public override Task<Attempt?> GetByIdAsync(int id, CancellationToken ct = default) =>
+        Db.Attempts
             .Include(a => a.Answers)
             .ThenInclude(aa => aa.Question)
             .ThenInclude(q => q.Options)
@@ -20,22 +18,15 @@ public class AttemptRepository : IAttemptRepository
             .FirstOrDefaultAsync(a => a.Id == id, ct);
 
     public Task<List<Attempt>> GetByUserIdAsync(int userId, CancellationToken ct = default) =>
-        _db.Attempts
+        Db.Attempts
             .Include(a => a.Answers)
             .Where(a => a.UserId == userId && a.CompletedAt.HasValue)
             .OrderByDescending(a => a.StartedAt)
             .ToListAsync(ct);
 
     public Task<List<Attempt>> GetByUserAndSubtopicAsync(int userId, int subtopicId, CancellationToken ct = default) =>
-        _db.Attempts
+        Db.Attempts
             .Where(a => a.UserId == userId && a.SubtopicId == subtopicId && a.CompletedAt.HasValue)
             .OrderByDescending(a => a.StartedAt)
             .ToListAsync(ct);
-
-    public Task AddAsync(Attempt attempt, CancellationToken ct = default)
-    {
-        _db.Attempts.Add(attempt);
-        return Task.CompletedTask;
-    }
-
 }

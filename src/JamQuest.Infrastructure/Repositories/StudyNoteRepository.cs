@@ -5,19 +5,10 @@ using Microsoft.EntityFrameworkCore;
 
 namespace JamQuest.Infrastructure.Repositories;
 
-public class StudyNoteRepository : IStudyNoteRepository
+internal sealed class StudyNoteRepository : Repository<StudyNote>, IStudyNoteRepository
 {
-    private readonly AppDbContext _db;
-
-    public StudyNoteRepository(AppDbContext db) => _db = db;
+    public StudyNoteRepository(AppDbContext db) : base(db) { }
 
     public Task<StudyNote?> GetBySubtopicIdAsync(int subtopicId, CancellationToken ct = default) =>
-        _db.StudyNotes.FirstOrDefaultAsync(s => s.SubtopicId == subtopicId, ct);
-
-    public Task AddAsync(StudyNote note, CancellationToken ct = default)
-    {
-        _db.StudyNotes.Add(note);
-        return Task.CompletedTask;
-    }
-
+        Db.StudyNotes.FirstOrDefaultAsync(s => s.SubtopicId == subtopicId, ct);
 }
