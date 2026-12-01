@@ -19,7 +19,11 @@ public record SubmitAttemptResponse(
     List<string> WeakTopics,
     List<AttemptTimingSummaryDto> TimingDiagnostics,
     List<TopStudyActionDto> TopStudyActions,
-    List<QuestionSkillMetricDto> QuestionTypeMetrics
+    List<QuestionSkillMetricDto> QuestionTypeMetrics,
+    bool RecommendSmartRetake,
+    int NewMistakesCount,
+    int UpdatedMistakesCount,
+    int ResolvedMistakesCount
 );
 public record QuestionResult(
     int QuestionId,

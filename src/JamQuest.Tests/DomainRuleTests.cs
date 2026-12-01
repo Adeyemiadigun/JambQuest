@@ -6,6 +6,46 @@ namespace JamQuest.Tests;
 public class DomainRuleTests
 {
     [Fact]
+    public void MistakeBank_FirstMissAndSeparateDayProgress_ResolveAtTwoDays()
+    {
+        var utc = new DateTime(2026, 12, 1, 12, 0, 0, DateTimeKind.Utc);
+        var mistake = new MistakeBankEntry(1, 10, 7, utc);
+
+        mistake.Status.Should().Be(MistakeStatus.Active);
+        mistake.TimesMissed.Should().Be(1);
+
+        var resolvedBySecondDate = mistake.RecordCorrect(new DateOnly(2026, 12, 1), utc);
+        resolvedBySecondDate.Should().BeFalse();
+        mistake.ConsecutiveCorrect.Should().Be(1);
+
+        resolvedBySecondDate = mistake.RecordCorrect(new DateOnly(2026, 12, 1), utc.AddMinutes(10));
+        resolvedBySecondDate.Should().BeFalse();
+        mistake.ConsecutiveCorrect.Should().Be(1);
+
+        resolvedBySecondDate = mistake.RecordCorrect(new DateOnly(2026, 12, 2), utc.AddDays(1));
+        resolvedBySecondDate.Should().BeTrue();
+        mistake.Status.Should().Be(MistakeStatus.Resolved);
+        mistake.ConsecutiveCorrect.Should().Be(2);
+        mistake.ResolvedAt.Should().NotBeNull();
+    }
+
+    [Fact]
+    public void MistakeBank_WrongAnswerResetsAndResolvedMissReopensWithRelapse()
+    {
+        var utc = new DateTime(2026, 12, 1, 12, 0, 0, DateTimeKind.Utc);
+        var mistake = new MistakeBankEntry(1, 10, 7, utc);
+        mistake.RecordCorrect(new DateOnly(2026, 12, 1), utc);
+        mistake.RecordCorrect(new DateOnly(2026, 12, 2), utc.AddDays(1));
+
+        mistake.RecordMiss(utc.AddDays(2));
+
+        mistake.Status.Should().Be(MistakeStatus.Active);
+        mistake.RelapseCount.Should().Be(1);
+        mistake.ConsecutiveCorrect.Should().Be(0);
+        mistake.TimesMissed.Should().Be(2);
+    }
+
+    [Fact]
     public void Attempt_AddSelectedQuestions_PreservesDistinctQuestionOrder()
     {
         var attempt = new Attempt(1, 1, null, 2, 30);

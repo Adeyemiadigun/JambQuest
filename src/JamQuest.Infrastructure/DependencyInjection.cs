@@ -70,6 +70,7 @@ public static class DependencyInjection
         services.AddScoped<ITopicTrendRepository, TopicTrendRepository>();
         services.AddScoped<IQuestionModelRepository, QuestionModelRepository>();
         services.AddScoped<IStudentTopicInsightRepository, StudentTopicInsightRepository>();
+        services.AddScoped<IMistakeBankRepository, MistakeBankRepository>();
         services.AddScoped<IUnitOfWork, UnitOfWork>();
         services.AddScoped<IAdminSeeder, AdminSeeder>();
         services.AddScoped<IDatabaseInitializer, DatabaseInitializer>();
