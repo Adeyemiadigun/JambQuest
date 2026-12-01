@@ -11,7 +11,7 @@
 - [x] Health checks
 
 ## Phase 2: Domain Layer
-- [x] Entities: User, Subject, Topic, Subtopic, Question, QuestionOption, Attempt, AttemptAnswer, UserStreak, SubtopicMastery, StudyNote, QuestionReport, RefreshToken, TopicTrend, QuestionModel
+- [x] Entities: User, Subject, Topic, Question, QuestionOption, Attempt, AttemptAnswer, UserStreak, TopicMastery, StudyNote, QuestionReport, RefreshToken, TopicTrend, QuestionModel (topic-only syllabus; no Subtopic entity)
 - [ ] Value objects (none identified yet)
 - [x] Domain invariants (one correct option per question, attempt completion rules, refresh-token revocation)
 - [x] Unit tests for domain rules

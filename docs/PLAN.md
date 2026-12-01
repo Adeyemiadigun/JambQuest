@@ -53,18 +53,17 @@ JamQuest/
 |---|---|
 | `subjects` | Physics, Chemistry, Biology, English |
 | `topics` | subject_id, name, order_index |
-| `subtopics` | topic_id, name, order_index |
-| `questions` | subtopic_id, question_text, explanation, difficulty, year, source |
+| `questions` | topic_id, question_text, explanation, difficulty, year, source |
 | `question_options` | question_id, option_letter, option_text, is_correct |
 | `users` | id, email, password_hash, created_at |
 | `user_streaks` | user_id, current_streak, longest_streak, last_activity_date |
-| `attempts` | user_id, subject_id, subtopic_id, score, total, started_at, completed_at |
+| `attempts` | user_id, subject_id, topic_id (nullable for subject-wide attempts), score, total, started_at, completed_at |
 | `attempt_answers` | attempt_id, question_id, selected_option_id, is_correct |
-| `subtopic_mastery` | user_id, subtopic_id, best_score, attempts, mastered_at |
-| `study_notes` | subtopic_id, key_concepts, key_formulas, worked_example, video_url |
+| `topic_masteries` | user_id, topic_id, best_score, attempts, mastered_at |
+| `study_notes` | topic_id, key_concepts, key_formulas, worked_example, video_url |
 | `question_reports` | question_id, user_id, reason, description, status |
 
-Mastery rule (from spec): subtopic complete at **60% or higher**. Below 60% → study note triggers → retake with missed + new questions.
+Mastery rule: a topic is mastered at **60% or higher**. Topic-specific practice selects questions assigned directly to that topic; a subject-wide attempt may omit the topic selection.
 
 ---
 
@@ -72,12 +71,14 @@ Mastery rule (from spec): subtopic complete at **60% or higher**. Below 60% → 
 
 - `POST /api/auth/register` — email/password signup
 - `POST /api/auth/login` — JWT issue
-- `GET /api/syllabus` — full subject > topic > subtopic tree
-- `GET /api/subtopics/{id}/questions` — questions for a subtopic (answers hidden client-side)
-- `POST /api/attempts` — start a test attempt
-- `POST /api/attempts/{id}/answers` — submit answers; returns score + per-subtopic breakdown + weak topics
-- `GET /api/attempts/{id}` — attempt detail (review screen)
-- `GET /api/study-notes/{subtopicId}` — diagnostic study note
+- `GET /api/v1/syllabus` — subject and topic tree
+- `GET /api/v1/questions/topic/{topicId}` — paged questions for a topic (correct answers and explanations are not exposed during delivery)
+- `POST /api/v1/attempts/start` — start a topic-specific attempt or a subject-wide attempt
+- `POST /api/v1/attempts/{attemptId}/submit` — submit answers; returns score and topic diagnostics
+- `GET /api/v1/attempts/{attemptId}` — attempt detail (review screen)
+- `GET /api/v1/study-notes/topic/{topicId}` — topic study note
+
+> **API contract note:** the start-attempt handler interprets its optional topic selector as a `TopicId`, but the current request DTO still names that JSON property `SubtopicId`. Rename that property before clients adopt the topic-based request contract.
 - `GET /api/streak` — user streak status
 - `POST /api/questions/{id}/report` — flag a bad question/answer key
 
@@ -85,10 +86,10 @@ Mastery rule (from spec): subtopic complete at **60% or higher**. Below 60% → 
 
 ## Frontend (MVP)
 
-- **Syllabus browser**: pick subject → topic → subtopic
+- **Syllabus browser**: pick subject → topic
 - **CBT test screen**: question navigator grid, timer, flag-for-review, A–E options
 - **Review screen**: per-question correct/wrong, explanation, correct answer
-- **Dashboard**: streak, mastery per subtopic, weak topics, attempt history
+- **Dashboard**: streak, mastery per topic, weak topics, attempt history
 - **PWA**: installable, offline-ready shell
 
 ---

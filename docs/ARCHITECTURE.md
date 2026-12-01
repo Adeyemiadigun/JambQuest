@@ -21,14 +21,16 @@ JamQuest.Tests        (unit + integration tests)
 ## Layer Responsibilities
 
 ### Domain
-- Entities: `User`, `Subject`, `Topic`, `Subtopic`, `Question`, `QuestionOption`, `Attempt`, `AttemptAnswer`, `UserStreak`, `SubtopicMastery`, `StudyNote`, `QuestionReport`
+- Entities: `User`, `Subject`, `Topic`, `Question`, `QuestionOption`, `Attempt`, `AttemptAnswer`, `UserStreak`, `TopicMastery`, `StudyNote`, `QuestionReport`
+- Questions, attempts, study notes, trends, and mastery records are associated directly with a topic; there is no `Subtopic` entity
 - Value objects where appropriate
 - Domain events (future: streak milestones, mastery unlocked)
-- Business invariants enforced in entities (e.g., exactly one correct option per question, mastery threshold 60%)
+- Business invariants enforced in entities (e.g., exactly one correct option per question, mastery threshold 60% per topic)
 
 ### Application
 - CQRS commands (write): RegisterUser, LoginUser, StartAttempt, SubmitAttemptAnswers, UploadQuestionBank, ReportQuestion
-- CQRS queries (read): GetSyllabus, GetQuestionsForSubtopic, GetAttemptDetail, GetDashboard, GetStudyNote
+- `StartAttempt` can target one topic or, when no topic is selected, draw from the whole subject
+- CQRS queries (read): GetSyllabus, GetQuestionsForTopic, GetAttemptDetail, GetDashboard, GetStudyNote
 - FluentValidation validators
 - MediatR pipeline behaviors (validation, logging, performance)
 - Repository interfaces, `IUnitOfWork`, and `ITransaction` defined here

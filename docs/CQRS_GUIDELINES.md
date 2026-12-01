@@ -32,8 +32,8 @@ Commands:
 - ReportQuestionCommand
 
 Queries:
-- GetSyllabusQuery
-- GetQuestionsForSubtopicQuery
+- GetSyllabusQuery (Subject → Topic)
+- GetQuestionsForTopicQuery
 - GetAttemptDetailQuery
 - GetDashboardQuery
 - GetStudyNoteQuery

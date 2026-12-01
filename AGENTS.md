@@ -28,7 +28,7 @@ src/
 
 ## Question Bank Workflow
 - Questions are owned in Postgres (Route B).
-- Admin uploads JSON (syllabus → topics → subtopics → questions) via API endpoint.
+- Admin uploads JSON with the topic-only hierarchy (syllabus → topics → questions); each question belongs directly to a topic.
 - No dependency on ALOC/SdashAPI for the bank (avoids vendor lock-in and ToS restrictions).
 
 ## Auth
