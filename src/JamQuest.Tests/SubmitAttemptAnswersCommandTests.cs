@@ -30,6 +30,9 @@ public class SubmitAttemptAnswersCommandTests
         masteryRepository
             .Setup(r => r.GetByUserAndTopicAsync(userId, topicId, It.IsAny<CancellationToken>()))
             .ReturnsAsync((TopicMastery?)null);
+        masteryRepository
+            .Setup(r => r.GetByUserAndTopicsAsync(userId, It.IsAny<IReadOnlyCollection<int>>(), It.IsAny<CancellationToken>()))
+            .ReturnsAsync(new List<TopicMastery>());
 
         var questionRepository = new Mock<IQuestionRepository>();
         questionRepository
@@ -41,6 +44,11 @@ public class SubmitAttemptAnswersCommandTests
             .Setup(r => r.GetByUserIdAsync(userId, It.IsAny<CancellationToken>()))
             .ReturnsAsync((UserStreak?)null);
 
+        var attemptRepository = new Mock<IAttemptRepository>();
+        attemptRepository
+            .Setup(r => r.GetByIdAsync(AttemptId, It.IsAny<CancellationToken>()))
+            .ReturnsAsync(attempt);
+
         var unitOfWork = new Mock<IUnitOfWork>();
         unitOfWork
             .Setup(u => u.ExecuteInTransactionAsync(It.IsAny<Func<CancellationToken, Task>>(), It.IsAny<CancellationToken>()))
@@ -50,6 +58,7 @@ public class SubmitAttemptAnswersCommandTests
             .ReturnsAsync(1);
 
         var handler = new SubmitAttemptAnswersCommandHandler(
+            attemptRepository.Object,
             questionRepository.Object,
             masteryRepository.Object,
             streakRepository.Object,
@@ -57,8 +66,8 @@ public class SubmitAttemptAnswersCommandTests
 
         var result = await handler.Handle(new SubmitAttemptAnswersCommand(userId, AttemptId, new List<SubmitAnswerDto>
         {
-            new SubmitAnswerDto(11, 10),
-            new SubmitAnswerDto(12, 11)
+            new SubmitAnswerDto(11, questionOne.Options.First(o => o.IsCorrect).Id),
+            new SubmitAnswerDto(12, questionTwo.Options.First(o => o.IsCorrect).Id)
         }), CancellationToken.None);
 
         result.Should().NotBeNull();
@@ -77,23 +86,31 @@ public class SubmitAttemptAnswersCommandTests
 
         var questionOne = BuildQuestion(11, topic, "Q1");
 
-        var attempt = new Attempt(userId, subjectId, topicId, 1, 30);
+        var attempt = new Attempt(userId, subjectId, topicId, 10, 30);
         EntityTestHelpers.SetId(attempt, AttemptId);
 
         var masteryRepository = new Mock<ITopicMasteryRepository>();
         masteryRepository
-            .Setup(r => r.GetByUserAndTopicAsync(userId, topicId, It.IsAny<CancellationToken>))
+            .Setup(r => r.GetByUserAndTopicAsync(userId, topicId, It.IsAny<CancellationToken>()))
             .ReturnsAsync((TopicMastery?)null);
+        masteryRepository
+            .Setup(r => r.GetByUserAndTopicsAsync(userId, It.IsAny<IReadOnlyCollection<int>>(), It.IsAny<CancellationToken>()))
+            .ReturnsAsync(new List<TopicMastery>());
 
         var questionRepository = new Mock<IQuestionRepository>();
         questionRepository
-            .Setup(r => r.GetByIdsForAttemptAsync(subjectId, topicId, new[] { 11 }, It.IsAny<CancellationToken>))
+            .Setup(r => r.GetByIdsForAttemptAsync(subjectId, topicId, new[] { 11 }, It.IsAny<CancellationToken>()))
             .ReturnsAsync(new List<Question> { questionOne });
 
         var streakRepository = new Mock<IUserStreakRepository>();
         streakRepository
-            .Setup(r => r.GetByUserIdAsync(userId, It.IsAny<CancellationToken>))
+            .Setup(r => r.GetByUserIdAsync(userId, It.IsAny<CancellationToken>()))
             .ReturnsAsync((UserStreak?)null);
+
+        var attemptRepository = new Mock<IAttemptRepository>();
+        attemptRepository
+            .Setup(r => r.GetByIdAsync(AttemptId, It.IsAny<CancellationToken>()))
+            .ReturnsAsync(attempt);
 
         var unitOfWork = new Mock<IUnitOfWork>();
         unitOfWork
@@ -104,6 +121,7 @@ public class SubmitAttemptAnswersCommandTests
             .ReturnsAsync(1);
 
         var handler = new SubmitAttemptAnswersCommandHandler(
+            attemptRepository.Object,
             questionRepository.Object,
             masteryRepository.Object,
             streakRepository.Object,
@@ -111,17 +129,18 @@ public class SubmitAttemptAnswersCommandTests
 
         var result = await handler.Handle(new SubmitAttemptAnswersCommand(userId, AttemptId, new List<SubmitAnswerDto>
         {
-            new SubmitAnswerDto(11, 10)
+            new SubmitAnswerDto(11, questionOne.Options.First(o => o.IsCorrect).Id)
         }), CancellationToken.None);
 
         result.Should().NotBeNull();
-        var savedMastery = masteryRepository.Invocations
-            .Single(v => v.Method.Name == "AddAsync")
-            .Args[0] as TopicMastery;
+        TopicMastery? savedMastery = null;
+        var callbackInvocation = masteryRepository.Invocations
+            .Single(v => v.Method.Name == "AddAsync");
+        savedMastery = callbackInvocation.Arguments[0] as TopicMastery;
 
         savedMastery.Should().NotBeNull();
-        savedMastery!.BestScore.Should().Be(50);
-        savedMastery!.Attempts.Should().Be(2);
+        savedMastery!.BestScore.Should().Be(10);
+        savedMastery!.Attempts.Should().Be(1);
         savedMastery!.IsMastered.Should().BeFalse();
         savedMastery!.MasteredAt.Should().BeNull();
     }
@@ -140,17 +159,20 @@ public class SubmitAttemptAnswersCommandTests
 
         var masteryRepository = new Mock<ITopicMasteryRepository>();
         masteryRepository
-            .Setup(r => r.GetByUserAndTopicAsync(userId, topicId, It.IsAny<CancellationToken>))
+            .Setup(r => r.GetByUserAndTopicAsync(userId, topicId, It.IsAny<CancellationToken>()))
             .ReturnsAsync((TopicMastery?)null);
+        masteryRepository
+            .Setup(r => r.GetByUserAndTopicsAsync(userId, It.IsAny<IReadOnlyCollection<int>>(), It.IsAny<CancellationToken>()))
+            .ReturnsAsync(new List<TopicMastery>());
 
         var questionRepository = new Mock<IQuestionRepository>();
         questionRepository
-            .Setup(r => r.GetByIdsForAttemptAsync(subjectId, topicId, new[] { 11 }, It.IsAny<CancellationToken>))
+            .Setup(r => r.GetByIdsForAttemptAsync(subjectId, topicId, new[] { 11 }, It.IsAny<CancellationToken>()))
             .ReturnsAsync(new List<Question> { question });
 
         var streakRepository = new Mock<IUserStreakRepository>();
         streakRepository
-            .Setup(r => r.GetByUserIdAsync(userId, It.IsAny<CancellationToken>))
+            .Setup(r => r.GetByUserIdAsync(userId, It.IsAny<CancellationToken>()))
             .ReturnsAsync((UserStreak?)null);
 
         var unitOfWork = new Mock<IUnitOfWork>();
@@ -161,28 +183,37 @@ public class SubmitAttemptAnswersCommandTests
             .Setup(u => u.SaveChangesAsync(It.IsAny<CancellationToken>()))
             .ReturnsAsync(1);
 
+        // Repository setup must return an active attempt before the handler runs.
+        var firstAttempt = new Attempt(userId, subjectId, topicId, 1, 30);
+        EntityTestHelpers.SetId(firstAttempt, AttemptId);
+
+        var secondAttempt = new Attempt(userId, subjectId, topicId, 1, 30);
+        EntityTestHelpers.SetId(secondAttempt, AttemptId + 1);
+
+        var attemptRepository = new Mock<IAttemptRepository>();
+        attemptRepository
+            .Setup(r => r.GetByIdAsync(AttemptId, It.IsAny<CancellationToken>()))
+            .ReturnsAsync(firstAttempt);
+        attemptRepository
+            .Setup(r => r.GetByIdAsync(AttemptId + 1, It.IsAny<CancellationToken>()))
+            .ReturnsAsync(secondAttempt);
+
         var handler = new SubmitAttemptAnswersCommandHandler(
+            attemptRepository.Object,
             questionRepository.Object,
             masteryRepository.Object,
             streakRepository.Object,
             unitOfWork.Object);
 
-        // First attempt: 1 correct out of 1
-        var firstAttempt = new Attempt(userId, subjectId, topicId, 1, 30);
-        EntityTestHelpers.SetId(firstAttempt, AttemptId);
-
         var result1 = await handler.Handle(new SubmitAttemptAnswersCommand(userId, AttemptId, new List<SubmitAnswerDto>
         {
-            new SubmitAnswerDto(11, 10)
+            new SubmitAnswerDto(11, question.Options.First(o => o.IsCorrect).Id)
         }), CancellationToken.None);
 
         // Second attempt: 1 correct out of 1 (same question, score should improve or stay)
-        var secondAttempt = new Attempt(userId, subjectId, topicId, 1, 30);
-        EntityTestHelpers.SetId(secondAttempt, AttemptId);
-
-        var result2 = await handler.Handle(new SubmitAttemptAnswersCommand(userId, AttemptId, new List<SubmitAnswerDto>
+        var result2 = await handler.Handle(new SubmitAttemptAnswersCommand(userId, AttemptId + 1, new List<SubmitAnswerDto>
         {
-            new SubmitAnswerDto(11, 10)
+            new SubmitAnswerDto(11, question.Options.First(o => o.IsCorrect).Id)
         }), CancellationToken.None);
 
         masteryRepository.Verify(r => r.AddAsync(It.IsAny<TopicMastery>(), It.IsAny<CancellationToken>()), Times.Exactly(2));
@@ -200,19 +231,27 @@ public class SubmitAttemptAnswersCommandTests
 
         var question = BuildQuestion(11, topic, "Q1");
 
+        TopicMastery? createdMastery = null;
         var masteryRepository = new Mock<ITopicMasteryRepository>();
         masteryRepository
-            .Setup(r => r.GetByUserAndTopicAsync(userId, topicId, It.IsAny<CancellationToken>))
-            .ReturnsAsync((TopicMastery?)null);
+            .Setup(r => r.GetByUserAndTopicAsync(userId, topicId, It.IsAny<CancellationToken>()))
+            .ReturnsAsync(() => createdMastery);
+        masteryRepository
+            .Setup(r => r.GetByUserAndTopicsAsync(userId, It.IsAny<IReadOnlyCollection<int>>(), It.IsAny<CancellationToken>()))
+            .ReturnsAsync(() => createdMastery is null ? new List<TopicMastery>() : new List<TopicMastery> { createdMastery });
+        masteryRepository
+            .Setup(r => r.AddAsync(It.IsAny<TopicMastery>(), It.IsAny<CancellationToken>()))
+            .Callback<TopicMastery, CancellationToken>((mastery, _) => createdMastery = mastery)
+            .Returns(Task.CompletedTask);
 
         var questionRepository = new Mock<IQuestionRepository>();
         questionRepository
-            .Setup(r => r.GetByIdsForAttemptAsync(subjectId, topicId, new[] { 11 }, It.IsAny<CancellationToken>))
+            .Setup(r => r.GetByIdsForAttemptAsync(subjectId, topicId, new[] { 11 }, It.IsAny<CancellationToken>()))
             .ReturnsAsync(new List<Question> { question });
 
         var streakRepository = new Mock<IUserStreakRepository>();
         streakRepository
-            .Setup(r => r.GetByUserIdAsync(userId, It.IsAny<CancellationToken>))
+            .Setup(r => r.GetByUserIdAsync(userId, It.IsAny<CancellationToken>()))
             .ReturnsAsync((UserStreak?)null);
 
         var unitOfWork = new Mock<IUnitOfWork>();
@@ -223,19 +262,26 @@ public class SubmitAttemptAnswersCommandTests
             .Setup(u => u.SaveChangesAsync(It.IsAny<CancellationToken>()))
             .ReturnsAsync(1);
 
+        var submitAttempt = new Attempt(userId, subjectId, topicId, 1, 30);
+        EntityTestHelpers.SetId(submitAttempt, AttemptId);
+
+        var attemptRepository = new Mock<IAttemptRepository>();
+        attemptRepository
+            .Setup(r => r.GetByIdAsync(AttemptId, It.IsAny<CancellationToken>()))
+            .ReturnsAsync(submitAttempt);
+
         var handler = new SubmitAttemptAnswersCommandHandler(
+            attemptRepository.Object,
             questionRepository.Object,
             masteryRepository.Object,
             streakRepository.Object,
             unitOfWork.Object);
-
-        var submitAttempt = new Attempt(userId, subjectId, topicId, 1, 30);
         EntityTestHelpers.SetId(submitAttempt, AttemptId);
 
         // Attempt with all correct answers
         await handler.Handle(new SubmitAttemptAnswersCommand(userId, AttemptId, new List<SubmitAnswerDto>
         {
-            new SubmitAnswerDto(11, 10)
+            new SubmitAnswerDto(11, question.Options.First(o => o.IsCorrect).Id)
         }), CancellationToken.None);
 
         masteryRepository.Verify(r => r.AddAsync(It.IsAny<TopicMastery>(), It.IsAny<CancellationToken>()), Times.Once);
@@ -268,6 +314,15 @@ public class SubmitAttemptAnswersCommandTests
 
         EntityTestHelpers.SetId(question, questionId);
         EntityTestHelpers.SetPrivateProperty(question, nameof(Question.Topic), topic);
+
+        var optionIndex = questionId * 10;
+        foreach (var option in question.Options)
+        {
+            EntityTestHelpers.SetId(option, optionIndex++);
+            EntityTestHelpers.SetPrivateProperty(option, nameof(QuestionOption.QuestionId), questionId);
+            EntityTestHelpers.SetPrivateProperty(option, nameof(QuestionOption.Question), question);
+        }
+
         return question;
     }
 }

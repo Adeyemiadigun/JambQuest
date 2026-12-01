@@ -145,6 +145,67 @@ internal sealed class QuestionRepository : Repository<Question>, IQuestionReposi
             .ToListAsync(ct);
     }
 
+    public async Task<QuestionPoolAvailabilityDto> GetPoolAvailabilityAsync(int userId, int subjectId, int? topicId, CancellationToken ct = default)
+    {
+        var pool = Db.Questions.AsNoTracking()
+            .Where(q => q.Topic.SubjectId == subjectId);
+        if (topicId.HasValue)
+            pool = pool.Where(q => q.TopicId == topicId.Value);
+
+        var total = await pool.CountAsync(ct);
+        var answeredIds = await Db.AttemptAnswers
+            .AsNoTracking()
+            .Where(a => a.Attempt.UserId == userId
+                && a.Attempt.CompletedAt.HasValue
+                && a.SelectedOptionId.HasValue)
+            .Select(a => a.QuestionId)
+            .Distinct()
+            .ToListAsync(ct);
+
+        var previouslyAnswered = await pool.CountAsync(q => answeredIds.Contains(q.Id), ct);
+        var unseen = total - previouslyAnswered;
+        return new QuestionPoolAvailabilityDto(
+            subjectId,
+            topicId,
+            total,
+            previouslyAnswered,
+            unseen,
+            total > 0 && unseen == 0);
+    }
+
+    public async Task<List<Question>> SelectForAttemptAsync(int userId, int subjectId, int? topicId, bool includePreviouslyAttempted, int count, CancellationToken ct = default)
+    {
+        var pool = Db.Questions
+            .AsNoTracking()
+            .Include(q => q.Options)
+            .Where(q => q.Topic.SubjectId == subjectId);
+        if (topicId.HasValue)
+            pool = pool.Where(q => q.TopicId == topicId.Value);
+
+        if (!includePreviouslyAttempted)
+        {
+            var answeredIds = await Db.AttemptAnswers
+                .AsNoTracking()
+                .Where(a => a.Attempt.UserId == userId
+                    && a.Attempt.CompletedAt.HasValue
+                    && a.SelectedOptionId.HasValue)
+                .Select(a => a.QuestionId)
+                .Distinct()
+                .ToListAsync(ct);
+            pool = pool.Where(q => !answeredIds.Contains(q.Id));
+        }
+
+        var eligible = await pool.ToListAsync(ct);
+        if (eligible.Count == 0)
+            return [];
+
+        var requested = Math.Min(Math.Max(count, 1), eligible.Count);
+        return eligible
+            .OrderBy(_ => Guid.NewGuid())
+            .Take(requested)
+            .ToList();
+    }
+
     public Task<List<Question>> GetBySubjectIdAsync(int subjectId, CancellationToken ct = default) =>
         Db.Questions
             .AsNoTracking()

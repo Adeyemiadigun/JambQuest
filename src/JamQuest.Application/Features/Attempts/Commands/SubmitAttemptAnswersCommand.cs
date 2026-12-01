@@ -48,6 +48,9 @@ public class SubmitAttemptAnswersCommandHandler : IRequestHandler<SubmitAttemptA
             throw new BusinessRuleViolationException("EmptyAnswers", "At least one answer must be submitted.");
 
         var questionIds = command.Answers.Select(a => a.QuestionId).ToHashSet();
+        var assignedQuestionIds = attempt.SelectedQuestions.Select(aq => aq.QuestionId).ToHashSet();
+        if (assignedQuestionIds.Count > 0 && questionIds.Any(id => !assignedQuestionIds.Contains(id)))
+            throw new BusinessRuleViolationException("InvalidQuestion", "One or more submitted questions were not assigned to this attempt.");
         if (questionIds.Count != command.Answers.Count)
             throw new BusinessRuleViolationException("DuplicateAnswers", "Each question may only be answered once per attempt.");
 

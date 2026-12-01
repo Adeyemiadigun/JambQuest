@@ -1,4 +1,5 @@
 using FluentAssertions;
+using JamQuest.Application.DTOs;
 using JamQuest.Application.Features.Analytics.Commands;
 using JamQuest.Application.Features.Attempts.Commands;
 using JamQuest.Application.Features.Attempts.Queries;
@@ -14,25 +15,25 @@ public class AnalyticsAndAttemptsTests
     [Fact]
     public async Task ComputeTopicTrends_CalculatesTrueYearlyRecurrenceRateBoundedAt100Percent()
     {
-        var topic = new Topic(1, "Mechanics", 1);
-        EntityTestHelpers.SetId(topic, 10);
+        var mechanicsTopic = new Topic(1, "Mechanics", 1);
+        EntityTestHelpers.SetId(mechanicsTopic, 10);
 
-        var topicMastery1 = new TopicMastery(1, 101);
-        EntityTestHelpers.SetId(topicMastery1, 101);
+        var kinematicsTopic = new Topic(1, "Kinematics", 2);
+        EntityTestHelpers.SetId(kinematicsTopic, 101);
 
-        var topicMastery2 = new TopicMastery(1, 102);
-        EntityTestHelpers.SetId(topicMastery2, 102);
+        var frictionTopic = new Topic(1, "Friction", 3);
+        EntityTestHelpers.SetId(frictionTopic, 102);
 
         // 2 distinct exam years (2020, 2021):
         // Kinematics appears in 2/2 years (1 q/yr) => 100% recurrence.
         // Friction appears in 1/2 years with 3 questions in 2020 => 50% recurrence (NOT 150%).
         var questions = new List<Question>
         {
-            BuildQuestion(1, topic, "K1", 2020),
-            BuildQuestion(2, topic, "K2", 2021),
-            BuildQuestion(3, topic, "F1", 2020),
-            BuildQuestion(4, topic, "F2", 2020),
-            BuildQuestion(5, topic, "F3", 2020)
+            BuildQuestion(1, kinematicsTopic, "K1", 2020),
+            BuildQuestion(2, kinematicsTopic, "K2", 2021),
+            BuildQuestion(3, frictionTopic, "F1", 2020),
+            BuildQuestion(4, frictionTopic, "F2", 2020),
+            BuildQuestion(5, frictionTopic, "F3", 2020)
         };
 
         var questionRepo = new Mock<IQuestionRepository>();
@@ -69,8 +70,8 @@ public class AnalyticsAndAttemptsTests
         EntityTestHelpers.SetId(subject, 1);
 
         var subjectRepo = new Mock<ISubjectRepository>();
-        subjectRepo.Setup(r => r.GetByIdAsync(1, It.IsAny<CancellationToken>)).ReturnsAsync(subject);
-        subjectRepo.Setup(r => r.TopicBelongsToSubjectAsync(1, 99, It.IsAny<CancellationToken>)).ReturnsAsync(false);
+        subjectRepo.Setup(r => r.GetByIdAsync(1, It.IsAny<CancellationToken>())).ReturnsAsync(subject);
+        subjectRepo.Setup(r => r.TopicBelongsToSubjectAsync(1, 99, It.IsAny<CancellationToken>())).ReturnsAsync(false);
 
         var handler = new StartAttemptCommandHandler(
             subjectRepo.Object,
@@ -102,7 +103,7 @@ public class AnalyticsAndAttemptsTests
         attempt.Complete(0, 10);
 
         var attemptRepo = new Mock<IAttemptRepository>();
-        attemptRepo.Setup(r => r.GetByIdReadOnlyAsync(5, It.IsAny<CancellationToken>)).ReturnsAsync(attempt);
+        attemptRepo.Setup(r => r.GetByIdReadOnlyAsync(5, It.IsAny<CancellationToken>())).ReturnsAsync(attempt);
 
         var handler = new GetAttemptDetailQueryHandler(attemptRepo.Object);
 
@@ -123,15 +124,18 @@ public class AnalyticsAndAttemptsTests
         staleStreak.RecordActivity(DateOnly.FromDateTime(DateTime.UtcNow).AddDays(-4));
 
         var streakRepo = new Mock<IUserStreakRepository>();
-        streakRepo.Setup(r => r.GetByUserIdReadOnlyAsync(1, It.IsAny<CancellationToken>)).ReturnsAsync(staleStreak);
+        streakRepo.Setup(r => r.GetByUserIdReadOnlyAsync(1, It.IsAny<CancellationToken>())).ReturnsAsync(staleStreak);
 
         var attemptRepo = new Mock<IAttemptRepository>();
-        attemptRepo.Setup(r => r.GetUserDashboardStatsAsync(1, It.IsAny<CancellationToken>)).ReturnsAsync((0, 0.0));
+        attemptRepo.Setup(r => r.GetUserDashboardStatsAsync(1, It.IsAny<CancellationToken>())).ReturnsAsync((0, 0.0));
+        attemptRepo.Setup(r => r.GetStudentMetricsAsync(1, null, null, It.IsAny<CancellationToken>()))
+            .ReturnsAsync(new MetricsDto(0, 2, 0, 0.0, [], [], []));
 
         var masteryRepo = new Mock<ITopicMasteryRepository>();
-        masteryRepo.Setup(r => r.GetByUserIdAsync(1, It.IsAny<CancellationToken>)).ReturnsAsync([]);
+        masteryRepo.Setup(r => r.GetByUserIdAsync(1, It.IsAny<CancellationToken>())).ReturnsAsync([]);
 
-        var handler = new GetDashboardQueryHandler(streakRepo.Object, attemptRepo.Object, masteryRepo.Object);
+        var subjectRepo = new Mock<ISubjectRepository>();
+        var handler = new GetDashboardQueryHandler(streakRepo.Object, attemptRepo.Object, masteryRepo.Object, subjectRepo.Object);
 
         var dashboard = await handler.Handle(new GetDashboardQuery(1), CancellationToken.None);
 

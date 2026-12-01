@@ -16,7 +16,7 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
     // If you encounter a merge conflict in the line below, it means you need to
     // discard one of the migration branches and recreate its migrations on top of
     // the other branch. See https://aka.ms/efcore-docs-migrations-conflicts for more info.
-    public override string LastMigrationId => "20261201160853_CollapseSubtopics2IntoTopics";
+    public override string LastMigrationId => "20261201202342_PersistAttemptQuestionAssignments";
 
     protected override void BuildModel(ModelBuilder modelBuilder)
     {
@@ -114,6 +114,26 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
                     .IsUnique();
 
                 b.ToTable("AttemptAnswers");
+            });
+
+        modelBuilder.Entity("JamQuest.Domain.Entities.AttemptQuestion", b =>
+            {
+                b.Property<int>("AttemptId")
+                    .HasColumnType("integer");
+
+                b.Property<int>("QuestionId")
+                    .HasColumnType("integer");
+
+                b.Property<int>("OrderIndex")
+                    .HasColumnType("integer");
+
+                b.HasKey("AttemptId", "QuestionId");
+
+                b.HasIndex("QuestionId");
+
+                b.HasIndex("AttemptId", "OrderIndex");
+
+                b.ToTable("AttemptQuestions");
             });
 
         modelBuilder.Entity("JamQuest.Domain.Entities.Question", b =>
@@ -727,6 +747,25 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
                 b.Navigation("SelectedOption");
             });
 
+        modelBuilder.Entity("JamQuest.Domain.Entities.AttemptQuestion", b =>
+            {
+                b.HasOne("JamQuest.Domain.Entities.Attempt", "Attempt")
+                    .WithMany("SelectedQuestions")
+                    .HasForeignKey("AttemptId")
+                    .OnDelete(DeleteBehavior.Cascade)
+                    .IsRequired();
+
+                b.HasOne("JamQuest.Domain.Entities.Question", "Question")
+                    .WithMany()
+                    .HasForeignKey("QuestionId")
+                    .OnDelete(DeleteBehavior.Restrict)
+                    .IsRequired();
+
+                b.Navigation("Attempt");
+
+                b.Navigation("Question");
+            });
+
         modelBuilder.Entity("JamQuest.Domain.Entities.Question", b =>
             {
                 b.HasOne("JamQuest.Domain.Entities.Topic", "Topic")
@@ -901,6 +940,8 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
         modelBuilder.Entity("JamQuest.Domain.Entities.Attempt", b =>
             {
                 b.Navigation("Answers");
+
+                b.Navigation("SelectedQuestions");
             });
 
         modelBuilder.Entity("JamQuest.Domain.Entities.Question", b =>

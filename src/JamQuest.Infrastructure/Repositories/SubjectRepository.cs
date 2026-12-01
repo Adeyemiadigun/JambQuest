@@ -29,6 +29,7 @@ internal sealed class SubjectRepository : Repository<Subject>, ISubjectRepositor
                 s.Name,
                 s.Code,
                 s.OrderIndex,
+                s.Topics.Sum(t => t.Questions.Count),
                 s.Topics
                     .OrderBy(t => t.OrderIndex)
                     .Select(t => new TopicDto(

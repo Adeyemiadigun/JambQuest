@@ -1,7 +1,13 @@
 namespace JamQuest.Application.DTOs;
 
 public record SubmitAnswer(int QuestionId, int? SelectedOptionId);
-public record StartAttemptRequest(int SubjectId, int? SubtopicId, int TimeLimitMinutes, int? QuestionCount = null);
+public record StartAttemptRequest(
+    int SubjectId,
+    int? TopicId,
+    int TimeLimitMinutes,
+    int? QuestionCount = null,
+    bool AttemptAll = false,
+    bool IncludePreviouslyAttempted = true);
 public record StartAttemptResponse(int AttemptId, int TotalQuestions, int TimeLimitMinutes);
 public record SubmitAttemptResponse(
     int AttemptId,
@@ -19,7 +25,7 @@ public record QuestionResult(
     int CorrectOptionId,
     bool IsCorrect,
     string? Explanation,
-    string SubtopicName
+    string TopicName
 );
 public record AttemptDetail(
     int Id,
@@ -38,6 +44,55 @@ public record DashboardDto(
     int TotalAttempts,
     double AverageScore,
     List<MasteryItem> Masteries,
-    List<string> WeakTopics
+    List<string> WeakTopics,
+    List<SubjectMetricDto> Subjects,
+    List<TopicMetricDto> Topics
 );
-public record StudyNoteDto(int SubtopicId, string Title, string Content, string? KeyConcepts, string? KeyFormulas, string? WorkedExample, string? VideoUrl);
+public record StudyNoteDto(int TopicId, string Title, string Content, string? KeyConcepts, string? KeyFormulas, string? WorkedExample, string? VideoUrl);
+
+public record QuestionPoolAvailabilityDto(
+    int SubjectId,
+    int? TopicId,
+    int TotalQuestions,
+    int PreviouslyAnsweredQuestions,
+    int UnseenQuestions,
+    bool AllQuestionsAnswered);
+
+public record AttemptHistoryItemDto(
+    int AttemptId,
+    int SubjectId,
+    string SubjectName,
+    int? TopicId,
+    string? TopicName,
+    string Scope,
+    int Score,
+    int TotalQuestions,
+    double Percentage,
+    DateTime StartedAt,
+    DateTime? CompletedAt,
+    int TimeSpentSeconds);
+
+public record SubjectMetricDto(
+    int SubjectId,
+    string SubjectName,
+    int CompletedAttempts,
+    double AverageScore);
+
+public record TopicMetricDto(
+    int TopicId,
+    string TopicName,
+    int CompletedAttempts,
+    int QuestionsAnswered,
+    int CorrectAnswers,
+    double Accuracy,
+    int BestScore,
+    bool Mastered);
+
+public record MetricsDto(
+    int CurrentStreak,
+    int LongestStreak,
+    int TotalAttempts,
+    double AverageScore,
+    List<SubjectMetricDto> Subjects,
+    List<TopicMetricDto> Topics,
+    List<string> WeakTopics);

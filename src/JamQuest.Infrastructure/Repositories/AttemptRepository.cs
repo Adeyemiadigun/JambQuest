@@ -18,6 +18,7 @@ internal sealed class AttemptRepository : Repository<Attempt>, IAttemptRepositor
             .ThenInclude(aa => aa.Question)
             .ThenInclude(q => q.Topic)
             .Include(a => a.Topic)
+            .Include(a => a.SelectedQuestions)
             .AsSplitQuery()
             .FirstOrDefaultAsync(a => a.Id == id, ct);
 
@@ -31,6 +32,7 @@ internal sealed class AttemptRepository : Repository<Attempt>, IAttemptRepositor
             .ThenInclude(aa => aa.Question)
             .ThenInclude(q => q.Topic)
             .Include(a => a.Topic)
+            .Include(a => a.SelectedQuestions)
             .AsSplitQuery()
             .FirstOrDefaultAsync(a => a.Id == id, ct);
 
@@ -59,6 +61,172 @@ internal sealed class AttemptRepository : Repository<Attempt>, IAttemptRepositor
         return summary is null
             ? (0, 0)
             : (summary.TotalAttempts, Math.Round(summary.AverageScore, 1));
+    }
+
+    public async Task<PagedResult<QuestionDto>> GetAssignedQuestionsAsync(int attemptId, int page, int pageSize, CancellationToken ct = default)
+    {
+        page = Math.Max(page, 1);
+        pageSize = Math.Clamp(pageSize, 1, 100);
+
+        var query = Db.AttemptQuestions
+            .AsNoTracking()
+            .Where(aq => aq.AttemptId == attemptId)
+            .Include(aq => aq.Question)
+            .ThenInclude(q => q.Options)
+            .OrderBy(aq => aq.OrderIndex)
+            .Select(aq => aq.Question);
+
+        var total = await query.CountAsync(ct);
+        var totalPages = (int)Math.Ceiling(total / (double)pageSize);
+        var items = await query
+            .Skip((page - 1) * pageSize)
+            .Take(pageSize)
+            .Select(q => new QuestionDto(
+                q.Id,
+                q.QuestionText,
+                null,
+                q.ImageUrl,
+                q.Difficulty,
+                q.Year,
+                q.ExamReference,
+                q.HasDiagram,
+                q.DiagramDescription,
+                q.Options.OrderBy(o => o.OptionLetter)
+                    .Select(o => new QuestionOptionDto(o.Id, o.OptionLetter, o.OptionText))
+                    .ToList()))
+            .ToListAsync(ct);
+
+        return new PagedResult<QuestionDto>(items, page, pageSize, total, totalPages);
+    }
+
+    public async Task<MetricsDto> GetStudentMetricsAsync(int userId, int? subjectId, int? topicId, CancellationToken ct = default)
+    {
+        var attempts = Db.Attempts
+            .AsNoTracking()
+            .Include(a => a.Answers)
+            .ThenInclude(a => a.Question)
+            .ThenInclude(q => q.Topic)
+            .Where(a => a.UserId == userId && a.CompletedAt.HasValue);
+
+        if (subjectId.HasValue)
+            attempts = attempts.Where(a => a.SubjectId == subjectId.Value);
+
+        var attemptList = await attempts.ToListAsync(ct);
+
+        var subjectMetrics = await Db.Attempts
+            .AsNoTracking()
+            .Include(a => a.Subject)
+            .Where(a => a.UserId == userId && a.CompletedAt.HasValue)
+            .GroupBy(a => new { a.SubjectId, a.Subject.Name })
+            .Select(g => new SubjectMetricDto(
+                g.Key.SubjectId,
+                g.Key.Name,
+                g.Count(),
+                g.Average(a => (double)a.Score / a.TotalQuestions * 100)))
+            .ToListAsync(ct);
+
+        var topicQuery = attemptList
+            .SelectMany(a => a.Answers.Where(answer => answer.SelectedOptionId.HasValue).Select(answer => new
+            {
+                AttemptId = a.Id,
+                answer.IsCorrect,
+                Topic = answer.Question.Topic,
+                QuestionId = answer.QuestionId
+            }))
+            .Where(x => !topicId.HasValue || x.Topic.Id == topicId.Value)
+            .ToList();
+
+        var topicMetrics = topicQuery
+            .GroupBy(x => new { x.Topic.Id, x.Topic.Name })
+            .Select(g => new TopicMetricDto(
+                g.Key.Id,
+                g.Key.Name,
+                g.Select(x => x.AttemptId).Distinct().Count(),
+                g.Select(x => x.QuestionId).Distinct().Count(),
+                g.Count(x => x.IsCorrect),
+                g.Count() == 0 ? 0 : Math.Round(g.Count(x => x.IsCorrect) * 100.0 / g.Count(), 1),
+                0,
+                false))
+            .ToList();
+
+        var completedCount = await Db.Attempts.AsNoTracking()
+            .Where(a => a.UserId == userId && a.CompletedAt.HasValue)
+            .CountAsync(ct);
+        var average = await Db.Attempts.AsNoTracking()
+            .Where(a => a.UserId == userId && a.CompletedAt.HasValue && a.TotalQuestions > 0)
+            .AverageAsync(a => (double?)a.Score / a.TotalQuestions * 100) ?? 0;
+
+        var mastery = await Db.TopicMasteries.AsNoTracking()
+            .Include(m => m.Topic)
+            .Where(m => m.UserId == userId)
+            .ToListAsync(ct);
+        topicMetrics = topicMetrics
+            .Select(item =>
+            {
+                var existing = mastery.SingleOrDefault(m => m.TopicId == item.TopicId);
+                return existing is null
+                    ? item
+                    : item with { BestScore = existing.BestScore, Mastered = existing.IsMastered };
+            })
+            .ToList();
+
+        var weak = topicMetrics.Where(t => t.Accuracy < 60).Select(t => t.TopicName).Distinct().ToList();
+        var streak = await Db.UserStreaks.AsNoTracking().SingleOrDefaultAsync(s => s.UserId == userId, ct);
+        var today = DateOnly.FromDateTime(DateTime.UtcNow);
+
+        return new MetricsDto(
+            streak?.GetEffectiveCurrentStreak(today) ?? 0,
+            streak?.LongestStreak ?? 0,
+            completedCount,
+            Math.Round(average, 1),
+            subjectMetrics,
+            topicMetrics,
+            weak);
+    }
+
+    public async Task<PagedResult<AttemptHistoryItemDto>> GetHistoryAsync(int userId, int? subjectId, int? topicId, int page, int pageSize, CancellationToken ct = default)
+    {
+        page = Math.Max(page, 1);
+        pageSize = Math.Clamp(pageSize, 1, 100);
+
+        var query = Db.Attempts
+            .AsNoTracking()
+            .Include(a => a.Subject)
+            .Include(a => a.Topic)
+            .Where(a => a.UserId == userId && a.CompletedAt.HasValue);
+
+        if (subjectId.HasValue)
+            query = query.Where(a => a.SubjectId == subjectId.Value);
+
+        if (topicId.HasValue)
+        {
+            query = query.Where(a => a.TopicId == topicId.Value
+                || (a.TopicId == null && a.SelectedQuestions.Any(aq => aq.Question.TopicId == topicId.Value)));
+        }
+
+        var total = await query.CountAsync(ct);
+        var items = await query
+            .OrderByDescending(a => a.StartedAt)
+            .ThenByDescending(a => a.Id)
+            .Skip((page - 1) * pageSize)
+            .Take(pageSize)
+            .Select(a => new AttemptHistoryItemDto(
+                a.Id,
+                a.SubjectId,
+                a.Subject.Name,
+                a.TopicId,
+                a.Topic != null ? a.Topic.Name : null,
+                a.TopicId.HasValue ? "topic" : "subject",
+                a.Score,
+                a.TotalQuestions,
+                a.Percentage,
+                a.StartedAt,
+                a.CompletedAt,
+                a.TimeSpentSeconds))
+            .ToListAsync(ct);
+
+        var totalPages = (int)Math.Ceiling(total / (double)pageSize);
+        return new PagedResult<AttemptHistoryItemDto>(items, page, pageSize, total, totalPages);
     }
 
     public Task<List<Attempt>> GetByUserAndTopicAsync(int userId, int topicId, CancellationToken ct = default) =>

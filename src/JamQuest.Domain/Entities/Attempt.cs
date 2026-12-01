@@ -35,6 +35,21 @@ public class Attempt
     public Subject Subject { get; private set; } = null!;
     public Topic? Topic { get; private set; }
     public ICollection<AttemptAnswer> Answers { get; private set; } = new List<AttemptAnswer>();
+    public ICollection<AttemptQuestion> SelectedQuestions { get; private set; } = new List<AttemptQuestion>();
+
+    public void AddSelectedQuestions(IEnumerable<int> questionIds)
+    {
+        if (IsCompleted) throw new InvalidOperationException("Cannot change questions after an attempt is completed.");
+
+        var ids = questionIds.Distinct().ToList();
+        if (ids.Count == 0) throw new ArgumentException("At least one question is required.", nameof(questionIds));
+
+        foreach (var (questionId, index) in ids.Select((id, index) => (id, index)))
+        {
+            if (questionId <= 0) throw new ArgumentOutOfRangeException(nameof(questionIds));
+            SelectedQuestions.Add(new AttemptQuestion(Id, questionId, index));
+        }
+    }
 
     public double Percentage => TotalQuestions > 0 ? (double)Score / TotalQuestions * 100 : 0;
     public bool IsPassed => Percentage >= 60; // Domain mastery threshold

@@ -16,5 +16,7 @@ public interface IQuestionRepository
         int limit,
         CancellationToken ct = default);
     Task<List<Question>> GetBySubjectIdAsync(int subjectId, CancellationToken ct = default);
+    Task<QuestionPoolAvailabilityDto> GetPoolAvailabilityAsync(int userId, int subjectId, int? topicId, CancellationToken ct = default);
+    Task<List<Question>> SelectForAttemptAsync(int userId, int subjectId, int? topicId, bool includePreviouslyAttempted, int count, CancellationToken ct = default);
     Task AddRangeAsync(IEnumerable<Question> questions, CancellationToken ct = default);
 }
