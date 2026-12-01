@@ -4,10 +4,10 @@ public class StudentTopicInsight
 {
     private StudentTopicInsight() { } // EF Core
 
-    public StudentTopicInsight(int userId, int subtopicId, int masteryScore, double topicRecurrenceRate, int yearsSinceLastAppearance, double predictedLikelihoodNextExam, string recommendedFocus)
+    public StudentTopicInsight(int userId, int topicId, int masteryScore, double topicRecurrenceRate, int yearsSinceLastAppearance, double predictedLikelihoodNextExam, string recommendedFocus)
     {
         UserId = userId;
-        SubtopicId = subtopicId;
+        TopicId = topicId;
         MasteryScore = masteryScore;
         TopicRecurrenceRate = topicRecurrenceRate;
         YearsSinceLastAppearance = yearsSinceLastAppearance;
@@ -18,7 +18,7 @@ public class StudentTopicInsight
 
     public int Id { get; private set; }
     public int UserId { get; private set; }
-    public int SubtopicId { get; private set; }
+    public int TopicId { get; private set; }
     public int MasteryScore { get; private set; }
     public double TopicRecurrenceRate { get; private set; }
     public int YearsSinceLastAppearance { get; private set; }
@@ -27,7 +27,7 @@ public class StudentTopicInsight
     public DateTime UpdatedAt { get; private set; }
 
     public User User { get; private set; } = null!;
-    public Subtopic Subtopic { get; private set; } = null!;
+    public Topic Topic { get; private set; } = null!;
 
     public void UpdateInsight(int masteryScore, double topicRecurrenceRate, int yearsSinceLastAppearance, double predictedLikelihood, string recommendedFocus)
     {

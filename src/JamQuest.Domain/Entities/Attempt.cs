@@ -4,14 +4,14 @@ public class Attempt
 {
     private Attempt() { } // EF Core
 
-    public Attempt(int userId, int subjectId, int? subtopicId, int totalQuestions, int timeLimitMinutes)
+    public Attempt(int userId, int subjectId, int? topicId, int totalQuestions, int timeLimitMinutes)
     {
         if (totalQuestions <= 0) throw new ArgumentException("Total questions must be greater than zero.", nameof(totalQuestions));
         if (timeLimitMinutes <= 0) throw new ArgumentException("Time limit must be greater than zero.", nameof(timeLimitMinutes));
 
         UserId = userId;
         SubjectId = subjectId;
-        SubtopicId = subtopicId;
+        TopicId = topicId;
         TotalQuestions = totalQuestions;
         TimeLimitMinutes = timeLimitMinutes;
         Score = 0;
@@ -23,7 +23,7 @@ public class Attempt
     public int Id { get; private set; }
     public int UserId { get; private set; }
     public int SubjectId { get; private set; }
-    public int? SubtopicId { get; private set; }
+    public int? TopicId { get; private set; }
     public int Score { get; private set; }
     public int TotalQuestions { get; private set; }
     public int TimeLimitMinutes { get; private set; }
@@ -33,7 +33,7 @@ public class Attempt
 
     public User User { get; private set; } = null!;
     public Subject Subject { get; private set; } = null!;
-    public Subtopic? Subtopic { get; private set; }
+    public Topic? Topic { get; private set; }
     public ICollection<AttemptAnswer> Answers { get; private set; } = new List<AttemptAnswer>();
 
     public double Percentage => TotalQuestions > 0 ? (double)Score / TotalQuestions * 100 : 0;

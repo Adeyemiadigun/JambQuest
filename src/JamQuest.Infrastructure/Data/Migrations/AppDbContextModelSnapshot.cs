@@ -16,7 +16,7 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
     // If you encounter a merge conflict in the line below, it means you need to
     // discard one of the migration branches and recreate its migrations on top of
     // the other branch. See https://aka.ms/efcore-docs-migrations-conflicts for more info.
-    public override string LastMigrationId => "20261201134921_TopicTrendNullsNotDistinct";
+    public override string LastMigrationId => "20261201160853_CollapseSubtopics2IntoTopics";
 
     protected override void BuildModel(ModelBuilder modelBuilder)
     {
@@ -47,13 +47,13 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
                 b.Property<int>("SubjectId")
                     .HasColumnType("integer");
 
-                b.Property<int?>("SubtopicId")
-                    .HasColumnType("integer");
-
                 b.Property<int>("TimeLimitMinutes")
                     .HasColumnType("integer");
 
                 b.Property<int>("TimeSpentSeconds")
+                    .HasColumnType("integer");
+
+                b.Property<int?>("TopicId")
                     .HasColumnType("integer");
 
                 b.Property<int>("TotalQuestions")
@@ -72,7 +72,7 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
 
                 b.HasIndex("SubjectId");
 
-                b.HasIndex("SubtopicId");
+                b.HasIndex("TopicId");
 
                 b.HasIndex("UserId");
 
@@ -161,7 +161,7 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
                     .HasMaxLength(100)
                     .HasColumnType("character varying(100)");
 
-                b.Property<int>("SubtopicId")
+                b.Property<int>("TopicId")
                     .HasColumnType("integer");
 
                 b.Property<int?>("Year")
@@ -169,7 +169,7 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
 
                 b.HasKey("Id");
 
-                b.HasIndex("SubtopicId", "Year");
+                b.HasIndex("TopicId", "Year");
 
                 b.ToTable("Questions");
             });
@@ -390,7 +390,7 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
                     .HasMaxLength(500)
                     .HasColumnType("character varying(500)");
 
-                b.Property<int>("SubtopicId")
+                b.Property<int>("TopicId")
                     .HasColumnType("integer");
 
                 b.Property<double>("TopicRecurrenceRate")
@@ -407,9 +407,9 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
 
                 b.HasKey("Id");
 
-                b.HasIndex("SubtopicId");
+                b.HasIndex("TopicId");
 
-                b.HasIndex("UserId", "SubtopicId")
+                b.HasIndex("UserId", "TopicId")
                     .IsUnique();
 
                 b.ToTable("StudentTopicInsights");
@@ -442,13 +442,13 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
                     .HasMaxLength(2000)
                     .HasColumnType("character varying(2000)");
 
-                b.Property<int>("SubtopicId")
-                    .HasColumnType("integer");
-
                 b.Property<string>("Title")
                     .IsRequired()
                     .HasMaxLength(200)
                     .HasColumnType("character varying(200)");
+
+                b.Property<int>("TopicId")
+                    .HasColumnType("integer");
 
                 b.Property<DateTime>("UpdatedAt")
                     .HasColumnType("timestamp with time zone");
@@ -463,7 +463,7 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
 
                 b.HasKey("Id");
 
-                b.HasIndex("SubtopicId")
+                b.HasIndex("TopicId")
                     .IsUnique();
 
                 b.ToTable("StudyNotes");
@@ -504,69 +504,6 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
                 b.ToTable("Subjects");
             });
 
-        modelBuilder.Entity("JamQuest.Domain.Entities.Subtopic", b =>
-            {
-                var id = b.Property<int>("Id")
-                    .ValueGeneratedOnAdd()
-                    .HasColumnType("integer");
-
-                NpgsqlPropertyBuilderExtensions.UseIdentityByDefaultColumn(id);
-
-                b.Property<DateTime>("CreatedAt")
-                    .HasColumnType("timestamp with time zone");
-
-                b.Property<string>("Name")
-                    .IsRequired()
-                    .HasMaxLength(200)
-                    .HasColumnType("character varying(200)");
-
-                b.Property<int>("OrderIndex")
-                    .HasColumnType("integer");
-
-                b.Property<int>("TopicId")
-                    .HasColumnType("integer");
-
-                b.HasKey("Id");
-
-                b.HasIndex("TopicId", "OrderIndex")
-                    .IsUnique();
-
-                b.ToTable("Subtopics");
-            });
-
-        modelBuilder.Entity("JamQuest.Domain.Entities.SubtopicMastery", b =>
-            {
-                var id = b.Property<int>("Id")
-                    .ValueGeneratedOnAdd()
-                    .HasColumnType("integer");
-
-                NpgsqlPropertyBuilderExtensions.UseIdentityByDefaultColumn(id);
-
-                b.Property<int>("Attempts")
-                    .HasColumnType("integer");
-
-                b.Property<int>("BestScore")
-                    .HasColumnType("integer");
-
-                b.Property<DateTime?>("MasteredAt")
-                    .HasColumnType("timestamp with time zone");
-
-                b.Property<int>("SubtopicId")
-                    .HasColumnType("integer");
-
-                b.Property<int>("UserId")
-                    .HasColumnType("integer");
-
-                b.HasKey("Id");
-
-                b.HasIndex("SubtopicId");
-
-                b.HasIndex("UserId", "SubtopicId")
-                    .IsUnique();
-
-                b.ToTable("SubtopicMasteries");
-            });
-
         modelBuilder.Entity("JamQuest.Domain.Entities.Topic", b =>
             {
                 var id = b.Property<int>("Id")
@@ -597,6 +534,39 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
                 b.ToTable("Topics");
             });
 
+        modelBuilder.Entity("JamQuest.Domain.Entities.TopicMastery", b =>
+            {
+                var id = b.Property<int>("Id")
+                    .ValueGeneratedOnAdd()
+                    .HasColumnType("integer");
+
+                NpgsqlPropertyBuilderExtensions.UseIdentityByDefaultColumn(id);
+
+                b.Property<int>("Attempts")
+                    .HasColumnType("integer");
+
+                b.Property<int>("BestScore")
+                    .HasColumnType("integer");
+
+                b.Property<DateTime?>("MasteredAt")
+                    .HasColumnType("timestamp with time zone");
+
+                b.Property<int>("TopicId")
+                    .HasColumnType("integer");
+
+                b.Property<int>("UserId")
+                    .HasColumnType("integer");
+
+                b.HasKey("Id");
+
+                b.HasIndex("TopicId");
+
+                b.HasIndex("UserId", "TopicId")
+                    .IsUnique();
+
+                b.ToTable("TopicMasteries");
+            });
+
         modelBuilder.Entity("JamQuest.Domain.Entities.TopicTrend", b =>
             {
                 var id = b.Property<int>("Id")
@@ -620,19 +590,14 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
                 b.Property<int>("SubjectId")
                     .HasColumnType("integer");
 
-                b.Property<int?>("SubtopicId")
-                    .HasColumnType("integer");
-
                 b.Property<int>("TopicId")
                     .HasColumnType("integer");
 
                 b.HasKey("Id");
 
-                b.HasIndex("SubtopicId");
-
                 b.HasIndex("TopicId");
 
-                var index = b.HasIndex("SubjectId", "TopicId", "SubtopicId", "ExamYear")
+                var index = b.HasIndex("SubjectId", "TopicId", "ExamYear")
                     .IsUnique();
 
                 NpgsqlIndexBuilderExtensions.AreNullsDistinct(index, false);
@@ -718,9 +683,9 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
                     .OnDelete(DeleteBehavior.Restrict)
                     .IsRequired();
 
-                b.HasOne("JamQuest.Domain.Entities.Subtopic", "Subtopic")
+                b.HasOne("JamQuest.Domain.Entities.Topic", "Topic")
                     .WithMany()
-                    .HasForeignKey("SubtopicId")
+                    .HasForeignKey("TopicId")
                     .OnDelete(DeleteBehavior.SetNull);
 
                 b.HasOne("JamQuest.Domain.Entities.User", "User")
@@ -731,7 +696,7 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
 
                 b.Navigation("Subject");
 
-                b.Navigation("Subtopic");
+                b.Navigation("Topic");
 
                 b.Navigation("User");
             });
@@ -764,13 +729,13 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
 
         modelBuilder.Entity("JamQuest.Domain.Entities.Question", b =>
             {
-                b.HasOne("JamQuest.Domain.Entities.Subtopic", "Subtopic")
+                b.HasOne("JamQuest.Domain.Entities.Topic", "Topic")
                     .WithMany("Questions")
-                    .HasForeignKey("SubtopicId")
+                    .HasForeignKey("TopicId")
                     .OnDelete(DeleteBehavior.Cascade)
                     .IsRequired();
 
-                b.Navigation("Subtopic");
+                b.Navigation("Topic");
             });
 
         modelBuilder.Entity("JamQuest.Domain.Entities.QuestionModel", b =>
@@ -845,9 +810,9 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
 
         modelBuilder.Entity("JamQuest.Domain.Entities.StudentTopicInsight", b =>
             {
-                b.HasOne("JamQuest.Domain.Entities.Subtopic", "Subtopic")
+                b.HasOne("JamQuest.Domain.Entities.Topic", "Topic")
                     .WithMany()
-                    .HasForeignKey("SubtopicId")
+                    .HasForeignKey("TopicId")
                     .OnDelete(DeleteBehavior.Cascade)
                     .IsRequired();
 
@@ -857,50 +822,20 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
                     .OnDelete(DeleteBehavior.Cascade)
                     .IsRequired();
 
-                b.Navigation("Subtopic");
+                b.Navigation("Topic");
 
                 b.Navigation("User");
             });
 
         modelBuilder.Entity("JamQuest.Domain.Entities.StudyNote", b =>
             {
-                b.HasOne("JamQuest.Domain.Entities.Subtopic", "Subtopic")
-                    .WithMany()
-                    .HasForeignKey("SubtopicId")
-                    .OnDelete(DeleteBehavior.Cascade)
-                    .IsRequired();
-
-                b.Navigation("Subtopic");
-            });
-
-        modelBuilder.Entity("JamQuest.Domain.Entities.Subtopic", b =>
-            {
                 b.HasOne("JamQuest.Domain.Entities.Topic", "Topic")
-                    .WithMany("Subtopics")
+                    .WithMany()
                     .HasForeignKey("TopicId")
                     .OnDelete(DeleteBehavior.Cascade)
                     .IsRequired();
 
                 b.Navigation("Topic");
-            });
-
-        modelBuilder.Entity("JamQuest.Domain.Entities.SubtopicMastery", b =>
-            {
-                b.HasOne("JamQuest.Domain.Entities.Subtopic", "Subtopic")
-                    .WithMany("Masteries")
-                    .HasForeignKey("SubtopicId")
-                    .OnDelete(DeleteBehavior.Cascade)
-                    .IsRequired();
-
-                b.HasOne("JamQuest.Domain.Entities.User", "User")
-                    .WithMany("Masteries")
-                    .HasForeignKey("UserId")
-                    .OnDelete(DeleteBehavior.Cascade)
-                    .IsRequired();
-
-                b.Navigation("Subtopic");
-
-                b.Navigation("User");
             });
 
         modelBuilder.Entity("JamQuest.Domain.Entities.Topic", b =>
@@ -914,6 +849,25 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
                 b.Navigation("Subject");
             });
 
+        modelBuilder.Entity("JamQuest.Domain.Entities.TopicMastery", b =>
+            {
+                b.HasOne("JamQuest.Domain.Entities.Topic", "Topic")
+                    .WithMany("Masteries")
+                    .HasForeignKey("TopicId")
+                    .OnDelete(DeleteBehavior.Cascade)
+                    .IsRequired();
+
+                b.HasOne("JamQuest.Domain.Entities.User", "User")
+                    .WithMany("Masteries")
+                    .HasForeignKey("UserId")
+                    .OnDelete(DeleteBehavior.Cascade)
+                    .IsRequired();
+
+                b.Navigation("Topic");
+
+                b.Navigation("User");
+            });
+
         modelBuilder.Entity("JamQuest.Domain.Entities.TopicTrend", b =>
             {
                 b.HasOne("JamQuest.Domain.Entities.Subject", "Subject")
@@ -922,10 +876,6 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
                     .OnDelete(DeleteBehavior.Cascade)
                     .IsRequired();
 
-                b.HasOne("JamQuest.Domain.Entities.Subtopic", "Subtopic")
-                    .WithMany()
-                    .HasForeignKey("SubtopicId");
-
                 b.HasOne("JamQuest.Domain.Entities.Topic", "Topic")
                     .WithMany()
                     .HasForeignKey("TopicId")
@@ -933,8 +883,6 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
                     .IsRequired();
 
                 b.Navigation("Subject");
-
-                b.Navigation("Subtopic");
 
                 b.Navigation("Topic");
             });
@@ -974,16 +922,11 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
                 b.Navigation("Topics");
             });
 
-        modelBuilder.Entity("JamQuest.Domain.Entities.Subtopic", b =>
+        modelBuilder.Entity("JamQuest.Domain.Entities.Topic", b =>
             {
                 b.Navigation("Masteries");
 
                 b.Navigation("Questions");
-            });
-
-        modelBuilder.Entity("JamQuest.Domain.Entities.Topic", b =>
-            {
-                b.Navigation("Subtopics");
             });
 
         modelBuilder.Entity("JamQuest.Domain.Entities.User", b =>

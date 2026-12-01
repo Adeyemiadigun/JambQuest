@@ -1,6 +1,6 @@
 namespace JamQuest.Application.Features.StudyNotes.Queries;
 
-public record GetStudyNoteQuery(int SubtopicId) : IRequest<StudyNoteDto?>;
+public record GetStudyNoteQuery(int TopicId) : IRequest<StudyNoteDto?>;
 
 public class GetStudyNoteQueryHandler : IRequestHandler<GetStudyNoteQuery, StudyNoteDto?>
 {
@@ -13,11 +13,11 @@ public class GetStudyNoteQueryHandler : IRequestHandler<GetStudyNoteQuery, Study
 
     public async Task<StudyNoteDto?> Handle(GetStudyNoteQuery query, CancellationToken ct)
     {
-        var note = await _studyNoteRepository.GetBySubtopicIdAsync(query.SubtopicId, ct);
+        var note = await _studyNoteRepository.GetByTopicIdAsync(query.TopicId, ct);
         if (note is null) return null;
 
         return new StudyNoteDto(
-            note.SubtopicId,
+            note.TopicId,
             note.Title,
             note.Content,
             note.KeyConcepts,

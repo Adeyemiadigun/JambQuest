@@ -10,36 +10,36 @@ internal sealed class QuestionRepository : Repository<Question>, IQuestionReposi
 {
     public QuestionRepository(AppDbContext db) : base(db) { }
 
-    public Task<List<Question>> GetBySubtopicIdAsync(int subtopicId, CancellationToken ct = default) =>
+    public Task<List<Question>> GetByTopicIdAsync(int topicId, CancellationToken ct = default) =>
         Db.Questions
             .AsNoTracking()
             .Include(q => q.Options)
-            .Where(q => q.SubtopicId == subtopicId)
+            .Where(q => q.TopicId == topicId)
             .OrderBy(q => q.Id)
             .ToListAsync(ct);
 
-    public async Task<List<(string ExamReference, string QuestionText)>> GetIdentitiesBySubtopicIdAsync(
-        int subtopicId,
+    public async Task<List<(string ExamReference, string QuestionText)>> GetIdentitiesByTopicIdAsync(
+        int topicId,
         CancellationToken ct = default)
     {
         var rows = await Db.Questions
             .AsNoTracking()
-            .Where(q => q.SubtopicId == subtopicId)
+            .Where(q => q.TopicId == topicId)
             .Select(q => new { q.ExamReference, q.QuestionText })
             .ToListAsync(ct);
 
         return rows.Select(r => (r.ExamReference, r.QuestionText)).ToList();
     }
 
-    public async Task<PagedResult<QuestionDto>> GetPagedBySubtopicIdAsync(
-        int subtopicId,
+    public async Task<PagedResult<QuestionDto>> GetPagedByTopicIdAsync(
+        int topicId,
         int page,
         int pageSize,
         CancellationToken ct = default)
     {
         var query = Db.Questions
             .AsNoTracking()
-            .Where(q => q.SubtopicId == subtopicId);
+            .Where(q => q.TopicId == topicId);
 
         var totalCount = await query.CountAsync(ct);
         if (totalCount == 0)
@@ -72,35 +72,35 @@ internal sealed class QuestionRepository : Repository<Question>, IQuestionReposi
         return new PagedResult<QuestionDto>(items, page, pageSize, totalCount, totalPages);
     }
 
-    public Task<int> CountBySubtopicIdAsync(int subtopicId, CancellationToken ct = default) =>
-        Db.Questions.AsNoTracking().CountAsync(q => q.SubtopicId == subtopicId, ct);
+    public Task<int> CountByTopicIdAsync(int topicId, CancellationToken ct = default) =>
+        Db.Questions.AsNoTracking().CountAsync(q => q.TopicId == topicId, ct);
 
     public Task<int> CountBySubjectIdAsync(int subjectId, CancellationToken ct = default) =>
-        Db.Questions.AsNoTracking().CountAsync(q => q.Subtopic.Topic.SubjectId == subjectId, ct);
+        Db.Questions.AsNoTracking().CountAsync(q => q.Topic.SubjectId == subjectId, ct);
 
-    public Task<Dictionary<int, int>> GetCountsBySubtopicsAsync(
-        IReadOnlyCollection<int> subtopicIds,
+    public Task<Dictionary<int, int>> GetCountsByTopicsAsync(
+        IReadOnlyCollection<int> topicIds,
         CancellationToken ct = default) =>
         Db.Questions
             .AsNoTracking()
-            .Where(q => subtopicIds.Contains(q.SubtopicId))
-            .GroupBy(q => q.SubtopicId)
+            .Where(q => topicIds.Contains(q.TopicId))
+            .GroupBy(q => q.TopicId)
             .ToDictionaryAsync(g => g.Key, g => g.Count(), ct);
 
     public Task<List<Question>> GetByIdsForAttemptAsync(
         int subjectId,
-        int? subtopicId,
+        int? topicId,
         IReadOnlyCollection<int> questionIds,
         CancellationToken ct = default)
     {
         var query = Db.Questions
             .AsNoTracking()
             .Include(q => q.Options)
-            .Include(q => q.Subtopic)
-            .Where(q => q.Subtopic.Topic.SubjectId == subjectId && questionIds.Contains(q.Id));
+            .Include(q => q.Topic)
+            .Where(q => q.Topic.SubjectId == subjectId && questionIds.Contains(q.Id));
 
-        if (subtopicId.HasValue)
-            query = query.Where(q => q.SubtopicId == subtopicId.Value);
+        if (topicId.HasValue)
+            query = query.Where(q => q.TopicId == topicId.Value);
 
         return query.ToListAsync(ct);
     }
@@ -140,9 +140,8 @@ internal sealed class QuestionRepository : Repository<Question>, IQuestionReposi
                 q.Year,
                 q.HasDiagram,
                 q.ImageUrl,
-                q.Subtopic.Topic.Subject.Name,
-                q.Subtopic.Topic.Name,
-                q.Subtopic.Name))
+                q.Topic.Subject.Name,
+                q.Topic.Name))
             .ToListAsync(ct);
     }
 
@@ -150,17 +149,9 @@ internal sealed class QuestionRepository : Repository<Question>, IQuestionReposi
         Db.Questions
             .AsNoTracking()
             .Include(q => q.Options)
-            .Include(q => q.Subtopic)
-            .ThenInclude(st => st.Topic)
+            .Include(q => q.Topic)
             .ThenInclude(t => t.Subject)
-            .Where(q => q.Subtopic.Topic.SubjectId == subjectId)
+            .Where(q => q.Topic.SubjectId == subjectId)
             .AsSplitQuery()
-            .ToListAsync(ct);
-
-    public Task<List<Question>> GetByTopicIdAsync(int topicId, CancellationToken ct = default) =>
-        Db.Questions
-            .AsNoTracking()
-            .Include(q => q.Options)
-            .Where(q => q.Subtopic.TopicId == topicId)
             .ToListAsync(ct);
 }

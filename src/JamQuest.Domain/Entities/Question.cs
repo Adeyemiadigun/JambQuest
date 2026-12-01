@@ -23,7 +23,7 @@ public class Question
     private Question() { } // EF Core
 
     public Question(
-        int subtopicId,
+        int topicId,
         string questionText,
         string? explanation,
         string? imageUrl,
@@ -45,7 +45,7 @@ public class Question
         var correctCount = options.Count(o => o.IsCorrect);
         if (correctCount != 1) throw new InvalidOperationException("A question must have exactly one correct option.");
 
-        SubtopicId = subtopicId;
+        TopicId = topicId;
         QuestionText = questionText.Trim();
         Explanation = explanation?.Trim();
         ImageUrl = NormalizeImageUrl(imageUrl);
@@ -64,7 +64,7 @@ public class Question
     }
 
     public int Id { get; private set; }
-    public int SubtopicId { get; private set; }
+    public int TopicId { get; private set; }
     public string QuestionText { get; private set; } = string.Empty;
     public string? Explanation { get; private set; }
     public string? ImageUrl { get; private set; }
@@ -76,7 +76,7 @@ public class Question
     public string? DiagramDescription { get; private set; }
     public DateTime CreatedAt { get; private set; }
 
-    public Subtopic Subtopic { get; private set; } = null!;
+    public Topic Topic { get; private set; } = null!;
     private readonly List<QuestionOption> _options = new();
     public IReadOnlyCollection<QuestionOption> Options => _options.AsReadOnly();
     public ICollection<AttemptAnswer> AttemptAnswers { get; private set; } = new List<AttemptAnswer>();

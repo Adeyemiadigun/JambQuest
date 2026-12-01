@@ -9,9 +9,9 @@ namespace JamQuest.Tests;
 public class QuestionDeliveryTests
 {
     [Fact]
-    public async Task GetQuestionsForSubtopic_ReturnsPagedResultWithoutExplanationOrCorrectOption()
+    public async Task GetQuestionsForTopic_ReturnsPagedResultWithoutExplanationOrCorrectOption()
     {
-        const int subtopicId = 7;
+        const int topicId = 7;
 
         var expectedPage = new PagedResult<QuestionDto>(
             [
@@ -37,12 +37,12 @@ public class QuestionDeliveryTests
 
         var repository = new Mock<IQuestionRepository>();
         repository
-            .Setup(r => r.GetPagedBySubtopicIdAsync(subtopicId, 1, 50, It.IsAny<CancellationToken>()))
+            .Setup(r => r.GetPagedByTopicIdAsync(topicId, 1, 50, It.IsAny<CancellationToken>()))
             .ReturnsAsync(expectedPage);
 
-        var handler = new GetQuestionsForSubtopicQueryHandler(repository.Object);
+        var handler = new GetQuestionsForTopicQueryHandler(repository.Object);
 
-        var result = await handler.Handle(new GetQuestionsForSubtopicQuery(subtopicId), CancellationToken.None);
+        var result = await handler.Handle(new GetQuestionsForTopicQuery(topicId), CancellationToken.None);
 
         result.Items.Should().ContainSingle();
         result.Items[0].Explanation.Should().BeNull();

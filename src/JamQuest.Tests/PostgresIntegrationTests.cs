@@ -74,7 +74,7 @@ public class PostgresIntegrationTests(PostgresFixture fixture)
                 .SqlQueryRaw<string>("SELECT table_name::text FROM information_schema.tables WHERE table_schema = 'public'")
                 .ToListAsync();
 
-            tables.Should().Contain(["Subjects", "Topics", "Subtopics", "Questions", "Attempts", "TopicTrends"]);
+            tables.Should().Contain(["Subjects", "Topics", "Questions", "Attempts", "TopicTrends"]);
         }
 
         await using var db = fixture.CreateDbContext();
@@ -99,9 +99,9 @@ public class PostgresIntegrationTests(PostgresFixture fixture)
         questions.Should().OnlyContain(q => q.Options.Count(o => o.IsCorrect) == 1);
         questions.Should().OnlyContain(q => q.Explanation != null);
 
-        var firstSubtopicId = questions.First().SubtopicId;
-        var delivered = await new GetQuestionsForSubtopicQueryHandler(questionRepository)
-            .Handle(new GetQuestionsForSubtopicQuery(firstSubtopicId), CancellationToken.None);
+        var firstTopicId = questions.First().TopicId;
+        var delivered = await new GetQuestionsForTopicQueryHandler(questionRepository)
+            .Handle(new GetQuestionsForTopicQuery(firstTopicId), CancellationToken.None);
 
         delivered.Items.Should().NotBeEmpty();
         delivered.Items.Should().OnlyContain(q => q.Explanation == null);

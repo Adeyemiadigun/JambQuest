@@ -31,7 +31,7 @@ public record AttemptDetail(
     DateTime? CompletedAt,
     List<QuestionResult> Results
 );
-public record MasteryItem(int SubtopicId, string SubtopicName, int BestScore, int Attempts, bool Mastered);
+public record MasteryItem(int TopicId, string TopicName, int BestScore, int Attempts, bool Mastered);
 public record DashboardDto(
     int CurrentStreak,
     int LongestStreak,

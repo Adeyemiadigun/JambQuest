@@ -16,8 +16,8 @@ internal sealed class AttemptRepository : Repository<Attempt>, IAttemptRepositor
             .ThenInclude(q => q.Options)
             .Include(a => a.Answers)
             .ThenInclude(aa => aa.Question)
-            .ThenInclude(q => q.Subtopic)
-            .Include(a => a.Subtopic)
+            .ThenInclude(q => q.Topic)
+            .Include(a => a.Topic)
             .AsSplitQuery()
             .FirstOrDefaultAsync(a => a.Id == id, ct);
 
@@ -29,8 +29,8 @@ internal sealed class AttemptRepository : Repository<Attempt>, IAttemptRepositor
             .ThenInclude(q => q.Options)
             .Include(a => a.Answers)
             .ThenInclude(aa => aa.Question)
-            .ThenInclude(q => q.Subtopic)
-            .Include(a => a.Subtopic)
+            .ThenInclude(q => q.Topic)
+            .Include(a => a.Topic)
             .AsSplitQuery()
             .FirstOrDefaultAsync(a => a.Id == id, ct);
 
@@ -61,10 +61,10 @@ internal sealed class AttemptRepository : Repository<Attempt>, IAttemptRepositor
             : (summary.TotalAttempts, Math.Round(summary.AverageScore, 1));
     }
 
-    public Task<List<Attempt>> GetByUserAndSubtopicAsync(int userId, int subtopicId, CancellationToken ct = default) =>
+    public Task<List<Attempt>> GetByUserAndTopicAsync(int userId, int topicId, CancellationToken ct = default) =>
         Db.Attempts
             .AsNoTracking()
-            .Where(a => a.UserId == userId && a.SubtopicId == subtopicId && a.CompletedAt.HasValue)
+            .Where(a => a.UserId == userId && a.TopicId == topicId && a.CompletedAt.HasValue)
             .OrderByDescending(a => a.StartedAt)
             .ToListAsync(ct);
 }

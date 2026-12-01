@@ -9,10 +9,10 @@ public class StartAttemptCommandValidator : AbstractValidator<StartAttemptComman
         RuleFor(x => x.SubjectId)
             .GreaterThan(0).WithMessage("Valid subject is required.");
 
-        RuleFor(x => x.SubtopicId)
+        RuleFor(x => x.TopicId)
             .GreaterThan(0)
-            .When(x => x.SubtopicId.HasValue)
-            .WithMessage("Valid subtopic is required.");
+            .When(x => x.TopicId.HasValue)
+            .WithMessage("Valid topic is required.");
 
         RuleFor(x => x.TimeLimitMinutes)
             .InclusiveBetween(1, 240)

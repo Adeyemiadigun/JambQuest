@@ -15,13 +15,13 @@ public class QuestionsController : ControllerBase
 
     public QuestionsController(ISender sender) => _sender = sender;
 
-    [HttpGet("subtopic/{subtopicId:int}")]
+    [HttpGet("topic/{topicId:int}")]
     [ProducesResponseType(typeof(PagedResult<QuestionDto>), StatusCodes.Status200OK)]
     [ProducesResponseType(typeof(ValidationProblemDetails), StatusCodes.Status400BadRequest)]
-    public async Task<IActionResult> GetForSubtopic(
-        [FromRoute] int subtopicId,
+    public async Task<IActionResult> GetForTopic(
+        [FromRoute] int topicId,
         [FromQuery] int page = 1,
         [FromQuery] int pageSize = 50,
         CancellationToken ct = default) =>
-        Ok(await _sender.Send(new GetQuestionsForSubtopicQuery(subtopicId, page, pageSize), ct));
+        Ok(await _sender.Send(new GetQuestionsForTopicQuery(topicId, page, pageSize), ct));
 }

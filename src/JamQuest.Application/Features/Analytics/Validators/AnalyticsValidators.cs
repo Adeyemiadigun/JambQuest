@@ -59,11 +59,11 @@ public class GetQuestionModelsQueryValidator : AbstractValidator<GetQuestionMode
     }
 }
 
-public class GetQuestionsForSubtopicQueryValidator : AbstractValidator<GetQuestionsForSubtopicQuery>
+public class GetQuestionsForTopicQueryValidator : AbstractValidator<GetQuestionsForTopicQuery>
 {
-    public GetQuestionsForSubtopicQueryValidator()
+    public GetQuestionsForTopicQueryValidator()
     {
-        RuleFor(x => x.SubtopicId).GreaterThan(0).WithMessage("Valid subtopic is required.");
+        RuleFor(x => x.TopicId).GreaterThan(0).WithMessage("Valid topic is required.");
         RuleFor(x => x.Page).InclusiveBetween(1, 10_000).WithMessage("Page must be between 1 and 10000.");
         RuleFor(x => x.PageSize).InclusiveBetween(1, 100).WithMessage("PageSize must be between 1 and 100.");
     }

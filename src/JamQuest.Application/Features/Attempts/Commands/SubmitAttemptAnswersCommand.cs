@@ -10,14 +10,14 @@ public class SubmitAttemptAnswersCommandHandler : IRequestHandler<SubmitAttemptA
 
     private readonly IAttemptRepository _attemptRepository;
     private readonly IQuestionRepository _questionRepository;
-    private readonly ISubtopicMasteryRepository _masteryRepository;
+    private readonly ITopicMasteryRepository _masteryRepository;
     private readonly IUserStreakRepository _streakRepository;
     private readonly IUnitOfWork _unitOfWork;
 
     public SubmitAttemptAnswersCommandHandler(
         IAttemptRepository attemptRepository,
         IQuestionRepository questionRepository,
-        ISubtopicMasteryRepository masteryRepository,
+        ITopicMasteryRepository masteryRepository,
         IUserStreakRepository streakRepository,
         IUnitOfWork unitOfWork)
     {
@@ -56,7 +56,7 @@ public class SubmitAttemptAnswersCommandHandler : IRequestHandler<SubmitAttemptA
 
         var questions = await _questionRepository.GetByIdsForAttemptAsync(
             attempt.SubjectId,
-            attempt.SubtopicId,
+            attempt.TopicId,
             questionIds,
             ct);
 
@@ -70,7 +70,7 @@ public class SubmitAttemptAnswersCommandHandler : IRequestHandler<SubmitAttemptA
 
         int score = 0;
         var results = new List<QuestionResult>(command.Answers.Count);
-        var subtopicScores = new Dictionary<int, (int correct, int answered, string name)>();
+        var topicScores = new Dictionary<int, (int correct, int answered, string name)>();
 
         foreach (var answer in command.Answers)
         {
@@ -87,12 +87,12 @@ public class SubmitAttemptAnswersCommandHandler : IRequestHandler<SubmitAttemptA
             var isCorrect = answer.SelectedOptionId is int sel && sel == correctOptionId;
             if (isCorrect) score++;
 
-            var key = q.SubtopicId;
-            var subtopicName = q.Subtopic?.Name ?? "Unknown";
-            if (!subtopicScores.ContainsKey(key))
-                subtopicScores[key] = (0, 0, subtopicName);
-            var (c, a, name) = subtopicScores[key];
-            subtopicScores[key] = (c + (isCorrect ? 1 : 0), a + 1, name);
+            var key = q.TopicId;
+            var topicName = q.Topic?.Name ?? "Unknown";
+            if (!topicScores.ContainsKey(key))
+                topicScores[key] = (0, 0, topicName);
+            var (c, a, name) = topicScores[key];
+            topicScores[key] = (c + (isCorrect ? 1 : 0), a + 1, name);
 
             var answerRecord = new AttemptAnswer(q.Id, answer.SelectedOptionId, 0);
             answerRecord.MarkCorrect(isCorrect);
@@ -105,7 +105,7 @@ public class SubmitAttemptAnswersCommandHandler : IRequestHandler<SubmitAttemptA
                 correctOptionId,
                 isCorrect,
                 q.Explanation,
-                subtopicName
+                topicName
             ));
         }
 
@@ -116,32 +116,32 @@ public class SubmitAttemptAnswersCommandHandler : IRequestHandler<SubmitAttemptA
         var weakTopics = new List<string>();
 
         // Batch-fetch existing masteries to avoid N+1 round trips.
-        var existingMasteries = (await _masteryRepository.GetByUserAndSubtopicsAsync(
+        var existingMasteries = (await _masteryRepository.GetByUserAndTopicsAsync(
                 command.UserId,
-                subtopicScores.Keys.ToList(),
+                topicScores.Keys.ToList(),
                 ct))
-            .ToDictionary(m => m.SubtopicId);
+            .ToDictionary(m => m.TopicId);
 
-        // For subject-wide attempts, fetch per-subtopic bank counts so answering 1 easy question cannot game 100% mastery.
-        Dictionary<int, int>? subtopicBankCounts = null;
-        if (!attempt.SubtopicId.HasValue && subtopicScores.Count > 0)
+        // For subject-wide attempts, fetch per-topic bank counts so answering 1 easy question cannot game 100% mastery.
+        Dictionary<int, int>? topicBankCounts = null;
+        if (!attempt.TopicId.HasValue && topicScores.Count > 0)
         {
-            subtopicBankCounts = await _questionRepository.GetCountsBySubtopicsAsync(subtopicScores.Keys.ToList(), ct);
+            topicBankCounts = await _questionRepository.GetCountsByTopicsAsync(topicScores.Keys.ToList(), ct);
         }
 
-        foreach (var (subId, (correct, answered, name)) in subtopicScores)
+        foreach (var (topicId, (correct, answered, name)) in topicScores)
         {
-            // Denominator is the full subtopic attempt size (subtopic mode) or at least min(5, subtopic bank size) in subject mode.
-            var denominator = attempt.SubtopicId.HasValue
+            // Denominator is the full topic attempt size (topic mode) or at least min(5, topic bank size) in subject mode.
+            var denominator = attempt.TopicId.HasValue
                 ? Math.Max(answered, attempt.TotalQuestions)
-                : Math.Max(answered, Math.Min(5, subtopicBankCounts?.GetValueOrDefault(subId, answered) ?? answered));
+                : Math.Max(answered, Math.Min(5, topicBankCounts?.GetValueOrDefault(topicId, answered) ?? answered));
 
             var subPct = denominator > 0 ? Math.Round((double)correct / denominator * 100, 1) : 0;
             var roundedPct = (int)Math.Round(subPct, MidpointRounding.AwayFromZero);
 
-            if (!existingMasteries.TryGetValue(subId, out var mastery))
+            if (!existingMasteries.TryGetValue(topicId, out var mastery))
             {
-                var newMastery = new SubtopicMastery(command.UserId, subId);
+                var newMastery = new TopicMastery(command.UserId, topicId);
                 newMastery.UpdateMastery(roundedPct);
                 await _masteryRepository.AddAsync(newMastery, ct);
             }

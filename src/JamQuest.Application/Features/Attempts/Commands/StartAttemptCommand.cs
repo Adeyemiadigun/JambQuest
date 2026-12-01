@@ -1,6 +1,6 @@
 namespace JamQuest.Application.Features.Attempts.Commands;
 
-public record StartAttemptCommand(int UserId, int SubjectId, int? SubtopicId, int TimeLimitMinutes, int? QuestionCount = null) : IRequest<StartAttemptResponse>;
+public record StartAttemptCommand(int UserId, int SubjectId, int? TopicId, int TimeLimitMinutes, int? QuestionCount = null) : IRequest<StartAttemptResponse>;
 
 public class StartAttemptCommandHandler : IRequestHandler<StartAttemptCommand, StartAttemptResponse>
 {
@@ -27,19 +27,19 @@ public class StartAttemptCommandHandler : IRequestHandler<StartAttemptCommand, S
         if (subject is null || !subject.IsActive)
             throw new EntityNotFoundException("Subject", command.SubjectId);
 
-        if (command.SubtopicId is int subtopicId)
+        if (command.TopicId is int topicId)
         {
-            var belongsToSubject = await _subjectRepository.SubtopicBelongsToSubjectAsync(command.SubjectId, subtopicId, ct);
+            var belongsToSubject = await _subjectRepository.TopicBelongsToSubjectAsync(command.SubjectId, topicId, ct);
             if (!belongsToSubject)
             {
                 throw new BusinessRuleViolationException(
-                    "InvalidSubtopic",
-                    $"Subtopic {subtopicId} does not belong to subject {command.SubjectId}.");
+                    "InvalidTopic",
+                    $"Topic {topicId} does not belong to subject {command.SubjectId}.");
             }
         }
 
-        var availableQuestions = command.SubtopicId is int sid
-            ? await _questionRepository.CountBySubtopicIdAsync(sid, ct)
+        var availableQuestions = command.TopicId is int tid
+            ? await _questionRepository.CountByTopicIdAsync(tid, ct)
             : await _questionRepository.CountBySubjectIdAsync(command.SubjectId, ct);
 
         if (availableQuestions == 0)
@@ -49,7 +49,7 @@ public class StartAttemptCommandHandler : IRequestHandler<StartAttemptCommand, S
             ? Math.Min(command.QuestionCount.Value, availableQuestions)
             : availableQuestions;
 
-        var attempt = new Attempt(command.UserId, command.SubjectId, command.SubtopicId, totalQuestions, command.TimeLimitMinutes);
+        var attempt = new Attempt(command.UserId, command.SubjectId, command.TopicId, totalQuestions, command.TimeLimitMinutes);
         await _attemptRepository.AddAsync(attempt, ct);
         await _unitOfWork.CommitAsync(ct);
 

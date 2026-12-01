@@ -4,11 +4,11 @@ using Microsoft.EntityFrameworkCore.Metadata.Builders;
 
 namespace JamQuest.Infrastructure.Data.Configurations;
 
-public class SubtopicMasteryConfiguration : IEntityTypeConfiguration<SubtopicMastery>
+public class TopicMasteryConfiguration : IEntityTypeConfiguration<TopicMastery>
 {
-    public void Configure(EntityTypeBuilder<SubtopicMastery> builder)
+    public void Configure(EntityTypeBuilder<TopicMastery> builder)
     {
-        builder.ToTable("SubtopicMasteries");
+        builder.ToTable("TopicMasteries");
         builder.HasKey(m => m.Id);
         builder.Property(m => m.Id).ValueGeneratedOnAdd();
         builder.Property(m => m.BestScore).IsRequired();

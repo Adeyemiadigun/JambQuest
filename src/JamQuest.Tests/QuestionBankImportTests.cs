@@ -14,8 +14,6 @@ public class QuestionBankImportTests
     {
         var subject = new Subject("Physics", "PHY", 1);
         var topic = new Topic(0, "CHANGE OF STATE, VAPOURS", 1);
-        var subtopic = new Subtopic(0, "CHANGE OF STATE, VAPOURS", 1);
-        topic.Subtopics.Add(subtopic);
         subject.Topics.Add(topic);
 
         var subjectRepository = new Mock<ISubjectRepository>();
@@ -25,8 +23,8 @@ public class QuestionBankImportTests
 
         var questionRepository = new Mock<IQuestionRepository>();
         questionRepository
-            .Setup(r => r.GetIdentitiesBySubtopicIdAsync(It.IsAny<int>(), It.IsAny<CancellationToken>()))
-            .Returns(() => Task.FromResult(subtopic.Questions.Select(q => (q.ExamReference, q.QuestionText)).ToList()));
+            .Setup(r => r.GetIdentitiesByTopicIdAsync(It.IsAny<int>(), It.IsAny<CancellationToken>()))
+            .Returns(() => Task.FromResult(topic.Questions.Select(q => (q.ExamReference, q.QuestionText)).ToList()));
 
         var unitOfWork = new Mock<IUnitOfWork>();
         unitOfWork
@@ -52,12 +50,12 @@ public class QuestionBankImportTests
         var firstImport = await handler.Handle(new ImportQuestionBankCommand(bank), CancellationToken.None);
 
         firstImport.Should().Be(4);
-        subtopic.Questions.Should().HaveCount(4);
+        topic.Questions.Should().HaveCount(4);
 
         var secondImport = await handler.Handle(new ImportQuestionBankCommand(bank), CancellationToken.None);
 
         secondImport.Should().Be(0);
-        subtopic.Questions.Should().HaveCount(4);
+        topic.Questions.Should().HaveCount(4);
     }
 
     [Fact]
@@ -72,7 +70,7 @@ public class QuestionBankImportTests
 
         var questionRepository = new Mock<IQuestionRepository>();
         questionRepository
-            .Setup(r => r.GetIdentitiesBySubtopicIdAsync(It.IsAny<int>(), It.IsAny<CancellationToken>()))
+            .Setup(r => r.GetIdentitiesByTopicIdAsync(It.IsAny<int>(), It.IsAny<CancellationToken>()))
             .ReturnsAsync([]);
 
         var unitOfWork = new Mock<IUnitOfWork>();
@@ -104,13 +102,13 @@ public class QuestionBankImportTests
 
         imported.Should().Be(2);
         subject.Topics.Should().HaveCount(2);
-        subject.Topics.Select(topic => topic.Name)
+        subject.Topics.Select(t => t.Name)
             .Should()
             .Contain("2019 POST UTME STRUCTURED QUESTIONS");
 
         var bonusTopic = subject.Topics.Single(topic => topic.Name == "2019 POST UTME STRUCTURED QUESTIONS");
-        bonusTopic.Subtopics.Should().HaveCount(1);
-        var bonusQuestion = bonusTopic.Subtopics.Single().Questions.Single();
+        bonusTopic.Questions.Should().HaveCount(1);
+        var bonusQuestion = bonusTopic.Questions.Single();
         bonusQuestion.Year.Should().Be(2019);
     }
 
@@ -126,7 +124,7 @@ public class QuestionBankImportTests
 
         var questionRepository = new Mock<IQuestionRepository>();
         questionRepository
-            .Setup(r => r.GetIdentitiesBySubtopicIdAsync(It.IsAny<int>(), It.IsAny<CancellationToken>()))
+            .Setup(r => r.GetIdentitiesByTopicIdAsync(It.IsAny<int>(), It.IsAny<CancellationToken>()))
             .ReturnsAsync([]);
 
         var unitOfWork = new Mock<IUnitOfWork>();
@@ -150,7 +148,7 @@ public class QuestionBankImportTests
         var imported = await handler.Handle(new ImportQuestionBankCommand(bank), CancellationToken.None);
 
         imported.Should().Be(1);
-        var question = subject.Topics.Single().Subtopics.Single().Questions.Single();
+        var question = subject.Topics.Single().Questions.Single();
         question.ImageUrl.Should().Be(imageUrl);
     }
 

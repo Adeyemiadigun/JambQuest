@@ -8,5 +8,4 @@ public record AdminQuestionSummaryDto(
     bool HasDiagram,
     string? ImageUrl,
     string Subject,
-    string Topic,
-    string Subtopic);
+    string Topic);

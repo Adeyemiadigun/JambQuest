@@ -141,9 +141,9 @@ public class DomainRuleTests
     }
 
     [Fact]
-    public void SubtopicMastery_MastersAtSixtyPercentThreshold()
+    public void TopicMastery_MastersAtSixtyPercentThreshold()
     {
-        var mastery = new SubtopicMastery(1, 5);
+        var mastery = new TopicMastery(1, 1);
 
         mastery.UpdateMastery(59);
         mastery.IsMastered.Should().BeFalse();

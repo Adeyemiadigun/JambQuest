@@ -13,16 +13,14 @@ internal sealed class TopicTrendRepository : Repository<TopicTrend>, ITopicTrend
         Db.TopicTrends
             .AsNoTracking()
             .Include(t => t.Topic)
-            .Include(t => t.Subtopic)
             .Where(t => t.SubjectId == subjectId)
             .ToListAsync(ct);
 
-    public Task<List<TopicTrend>> GetBySubtopicIdAsync(int subtopicId, CancellationToken ct = default) =>
+    public Task<List<TopicTrend>> GetByTopicIdAsync(int topicId, CancellationToken ct = default) =>
         Db.TopicTrends
             .AsNoTracking()
             .Include(t => t.Topic)
-            .Include(t => t.Subtopic)
-            .Where(t => t.SubtopicId == subtopicId)
+            .Where(t => t.TopicId == topicId)
             .ToListAsync(ct);
 
     public Task DeleteBySubjectIdAsync(int subjectId, CancellationToken ct = default) =>

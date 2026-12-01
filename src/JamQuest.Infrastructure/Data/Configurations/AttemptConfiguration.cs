@@ -26,9 +26,9 @@ public class AttemptConfiguration : IEntityTypeConfiguration<Attempt>
             .HasForeignKey(a => a.SubjectId)
             .OnDelete(DeleteBehavior.Restrict);
 
-        builder.HasOne(a => a.Subtopic)
+        builder.HasOne(a => a.Topic)
             .WithMany()
-            .HasForeignKey(a => a.SubtopicId)
+            .HasForeignKey(a => a.TopicId)
             .OnDelete(DeleteBehavior.SetNull);
 
         builder.HasMany(a => a.Answers)

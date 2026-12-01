@@ -16,7 +16,6 @@ internal sealed class SubjectRepository : Repository<Subject>, ISubjectRepositor
             .Where(s => s.IsActive)
             .OrderBy(s => s.OrderIndex)
             .Include(s => s.Topics)
-            .ThenInclude(t => t.Subtopics)
             .AsSplitQuery()
             .ToListAsync(ct);
 
@@ -36,27 +35,19 @@ internal sealed class SubjectRepository : Repository<Subject>, ISubjectRepositor
                         t.Id,
                         t.Name,
                         t.OrderIndex,
-                        t.Subtopics
-                            .OrderBy(st => st.OrderIndex)
-                            .Select(st => new SubtopicDto(
-                                st.Id,
-                                st.Name,
-                                st.OrderIndex,
-                                st.Questions.Count))
-                            .ToList()))
+                        t.Questions.Count))
                     .ToList()))
             .ToListAsync(ct);
 
     public Task<Subject?> GetByCodeAsync(string code, CancellationToken ct = default) =>
         Db.Subjects
             .Include(s => s.Topics)
-            .ThenInclude(t => t.Subtopics)
             .FirstOrDefaultAsync(s => s.Code == code, ct);
 
-    public Task<bool> SubtopicBelongsToSubjectAsync(int subjectId, int subtopicId, CancellationToken ct = default) =>
-        Db.Subtopics
+    public Task<bool> TopicBelongsToSubjectAsync(int subjectId, int topicId, CancellationToken ct = default) =>
+        Db.Topics
             .AsNoTracking()
-            .AnyAsync(st => st.Id == subtopicId && st.Topic.SubjectId == subjectId, ct);
+            .AnyAsync(t => t.Id == topicId && t.SubjectId == subjectId, ct);
 
     public async Task<int> GetNextOrderIndexAsync(CancellationToken ct = default)
     {

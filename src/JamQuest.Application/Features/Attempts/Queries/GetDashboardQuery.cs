@@ -6,12 +6,12 @@ public class GetDashboardQueryHandler : IRequestHandler<GetDashboardQuery, Dashb
 {
     private readonly IUserStreakRepository _streakRepository;
     private readonly IAttemptRepository _attemptRepository;
-    private readonly ISubtopicMasteryRepository _masteryRepository;
+    private readonly ITopicMasteryRepository _masteryRepository;
 
     public GetDashboardQueryHandler(
         IUserStreakRepository streakRepository,
         IAttemptRepository attemptRepository,
-        ISubtopicMasteryRepository masteryRepository)
+        ITopicMasteryRepository masteryRepository)
     {
         _streakRepository = streakRepository;
         _attemptRepository = attemptRepository;
@@ -26,7 +26,7 @@ public class GetDashboardQueryHandler : IRequestHandler<GetDashboardQuery, Dashb
 
         var weakTopics = masteries
             .Where(m => !m.IsMastered)
-            .Select(m => m.Subtopic.Name)
+            .Select(m => m.Topic.Name)
             .ToList();
 
         var today = DateOnly.FromDateTime(DateTime.UtcNow);
@@ -37,8 +37,8 @@ public class GetDashboardQueryHandler : IRequestHandler<GetDashboardQuery, Dashb
             totalAttempts,
             averageScore,
             masteries.Select(m => new MasteryItem(
-                m.SubtopicId,
-                m.Subtopic.Name,
+                m.TopicId,
+                m.Topic.Name,
                 m.BestScore,
                 m.Attempts,
                 m.IsMastered

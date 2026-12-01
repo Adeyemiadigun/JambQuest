@@ -9,14 +9,14 @@ internal sealed class StudentTopicInsightRepository : Repository<StudentTopicIns
 {
     public StudentTopicInsightRepository(AppDbContext db) : base(db) { }
 
-    public Task<StudentTopicInsight?> GetByUserAndSubtopicAsync(int userId, int subtopicId, CancellationToken ct = default) =>
+    public Task<StudentTopicInsight?> GetByUserAndTopicAsync(int userId, int topicId, CancellationToken ct = default) =>
         Db.StudentTopicInsights
-            .Include(i => i.Subtopic)
-            .FirstOrDefaultAsync(i => i.UserId == userId && i.SubtopicId == subtopicId, ct);
+            .Include(i => i.Topic)
+            .FirstOrDefaultAsync(i => i.UserId == userId && i.TopicId == topicId, ct);
 
     public Task<List<StudentTopicInsight>> GetByUserIdAsync(int userId, CancellationToken ct = default) =>
         Db.StudentTopicInsights
-            .Include(i => i.Subtopic)
+            .Include(i => i.Topic)
             .Where(i => i.UserId == userId)
             .ToListAsync(ct);
 }

@@ -21,7 +21,8 @@ public class Topic
     public DateTime CreatedAt { get; private set; }
 
     public Subject Subject { get; private set; } = null!;
-    public ICollection<Subtopic> Subtopics { get; private set; } = new List<Subtopic>();
+    public ICollection<Question> Questions { get; private set; } = new List<Question>();
+    public ICollection<TopicMastery> Masteries { get; private set; } = new List<TopicMastery>();
 
     public void UpdateDetails(string name, int orderIndex)
     {

@@ -15,13 +15,13 @@ public class ComputeQuestionModelsCommandTests
         var topic = new Topic(1, "Motion", 1);
         EntityTestHelpers.SetId(topic, 3);
 
-        var subtopic = new Subtopic(topic.Id, "Kinematics", 1);
-        EntityTestHelpers.SetId(subtopic, 4);
-        EntityTestHelpers.SetPrivateProperty(subtopic, nameof(Subtopic.Topic), topic);
+        var topicMastery = new TopicMastery(1, 3);
+        EntityTestHelpers.SetId(topicMastery, 4);
+        EntityTestHelpers.SetPrivateProperty(topicMastery, nameof(TopicMastery.Topic), topic);
 
-        var first = BuildQuestion(11, subtopic, "A body moves at 20 m/s for 5 s. Find the distance.", 2000);
-        var second = BuildQuestion(12, subtopic, "A body moves at 25 m/s for 5 s. Find the distance.", 2004);
-        var unrelated = BuildQuestion(13, subtopic, "Define entropy in thermodynamics.", 2008);
+        var first = BuildQuestion(11, topic, "A body moves at 20 m/s for 5 s. Find the distance.", 2000);
+        var second = BuildQuestion(12, topic, "A body moves at 25 m/s for 5 s. Find the distance.", 2004);
+        var unrelated = BuildQuestion(13, topic, "Define entropy in thermodynamics.", 2008);
 
         var questions = new Mock<IQuestionRepository>();
         questions
@@ -71,9 +71,9 @@ public class ComputeQuestionModelsCommandTests
 
         computed.Should().Be(1);
         addedModels.Should().NotBeNull();
-        addedModels!.Should().ContainSingle();
+        addedModels.Should().ContainSingle();
 
-        var model = addedModels[0];
+        var model = addedModels![0];
         model.SubjectId.Should().Be(1);
         model.TotalOccurrences.Should().Be(2);
         model.FirstYearSeen.Should().Be(2000);
@@ -89,12 +89,12 @@ public class ComputeQuestionModelsCommandTests
         unitOfWork.Verify(u => u.SaveChangesAsync(It.IsAny<CancellationToken>()), Times.Once);
     }
 
-    private static Question BuildQuestion(int id, Subtopic subtopic, string text, int year)
+    private static Question BuildQuestion(int id, Topic topic, string text, int year)
     {
         var correct = new QuestionOption("A", "Correct", true);
         var wrong = new QuestionOption("B", "Wrong", false);
         var question = new Question(
-            subtopic.Id,
+            topic.Id,
             text,
             null,
             null,
@@ -107,7 +107,7 @@ public class ComputeQuestionModelsCommandTests
             new[] { correct, wrong });
 
         EntityTestHelpers.SetId(question, id);
-        EntityTestHelpers.SetPrivateProperty(question, nameof(Question.Subtopic), subtopic);
+        EntityTestHelpers.SetPrivateProperty(question, nameof(Question.Topic), topic);
         return question;
     }
 

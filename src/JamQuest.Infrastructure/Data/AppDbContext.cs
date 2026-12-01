@@ -10,14 +10,13 @@ public class AppDbContext : DbContext
 
     public DbSet<Subject> Subjects => Set<Subject>();
     public DbSet<Topic> Topics => Set<Topic>();
-    public DbSet<Subtopic> Subtopics => Set<Subtopic>();
     public DbSet<Question> Questions => Set<Question>();
     public DbSet<QuestionOption> QuestionOptions => Set<QuestionOption>();
     public DbSet<User> Users => Set<User>();
     public DbSet<UserStreak> UserStreaks => Set<UserStreak>();
     public DbSet<Attempt> Attempts => Set<Attempt>();
     public DbSet<AttemptAnswer> AttemptAnswers => Set<AttemptAnswer>();
-    public DbSet<SubtopicMastery> SubtopicMasteries => Set<SubtopicMastery>();
+    public DbSet<TopicMastery> TopicMasteries => Set<TopicMastery>();
     public DbSet<StudyNote> StudyNotes => Set<StudyNote>();
     public DbSet<QuestionReport> QuestionReports => Set<QuestionReport>();
     public DbSet<TopicTrend> TopicTrends => Set<TopicTrend>();
@@ -34,14 +33,12 @@ public class AppDbContext : DbContext
 
         modelBuilder.Entity<User>().HasIndex(u => u.Email).IsUnique();
         modelBuilder.Entity<UserStreak>().HasIndex(s => s.UserId).IsUnique();
-        modelBuilder.Entity<SubtopicMastery>().HasIndex(m => new { m.UserId, m.SubtopicId }).IsUnique();
+        modelBuilder.Entity<TopicMastery>().HasIndex(m => new { m.UserId, m.TopicId }).IsUnique();
         modelBuilder.Entity<Attempt>().HasIndex(a => a.UserId);
-        modelBuilder.Entity<Attempt>().HasIndex(a => a.SubtopicId);
+        modelBuilder.Entity<Attempt>().HasIndex(a => a.TopicId);
         modelBuilder.Entity<AttemptAnswer>().HasIndex(a => a.QuestionId);
         modelBuilder.Entity<QuestionOption>()
             .HasIndex(qo => new { qo.QuestionId, qo.OptionLetter }).IsUnique();
-        modelBuilder.Entity<Subtopic>()
-            .HasIndex(s => new { s.TopicId, s.OrderIndex }).IsUnique();
         modelBuilder.Entity<Topic>()
             .HasIndex(t => new { t.SubjectId, t.OrderIndex }).IsUnique();
         modelBuilder.Entity<Subject>()

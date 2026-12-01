@@ -9,7 +9,7 @@ public record UpsertStudyNoteRequest(
     string? VideoUrl);
 
 public record UpsertStudyNoteCommand(
-    int SubtopicId,
+    int TopicId,
     string Title,
     string Content,
     string? KeyConcepts,
@@ -23,11 +23,11 @@ public class UpsertStudyNoteCommandHandler(
 {
     public async Task<StudyNoteDto> Handle(UpsertStudyNoteCommand command, CancellationToken ct)
     {
-        var existing = await studyNoteRepository.GetTrackedBySubtopicIdAsync(command.SubtopicId, ct);
+        var existing = await studyNoteRepository.GetTrackedByTopicIdAsync(command.TopicId, ct);
         if (existing is null)
         {
             var note = new StudyNote(
-                command.SubtopicId,
+                command.TopicId,
                 command.Title,
                 command.Content,
                 command.KeyConcepts,
@@ -55,7 +55,7 @@ public class UpsertStudyNoteCommandHandler(
     }
 
     private static StudyNoteDto ToDto(StudyNote note) => new(
-        note.SubtopicId,
+        note.TopicId,
         note.Title,
         note.Content,
         note.KeyConcepts,
@@ -68,7 +68,7 @@ public class UpsertStudyNoteCommandValidator : AbstractValidator<UpsertStudyNote
 {
     public UpsertStudyNoteCommandValidator()
     {
-        RuleFor(x => x.SubtopicId).GreaterThan(0).WithMessage("Valid subtopic is required.");
+        RuleFor(x => x.TopicId).GreaterThan(0).WithMessage("Valid topic is required.");
         RuleFor(x => x.Title).NotEmpty().MaximumLength(200);
         RuleFor(x => x.Content).NotEmpty().MaximumLength(10000);
         RuleFor(x => x.KeyConcepts).MaximumLength(4000);

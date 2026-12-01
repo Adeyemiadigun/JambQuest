@@ -16,7 +16,7 @@ public class TopicTrendConfiguration : IEntityTypeConfiguration<TopicTrend>
         builder.Property(tt => tt.RecurrenceRate).IsRequired();
         builder.Property(tt => tt.ComputedAt).IsRequired();
 
-        builder.HasIndex(tt => new { tt.SubjectId, tt.TopicId, tt.SubtopicId, tt.ExamYear })
+        builder.HasIndex(tt => new { tt.SubjectId, tt.TopicId, tt.ExamYear })
             .IsUnique()
             .AreNullsDistinct(false);
     }

@@ -30,8 +30,8 @@ public class ComputeTopicTrendsCommandHandler : IRequestHandler<ComputeTopicTren
 
         var totalYears = datedQuestions.Select(q => q.Year!.Value).Distinct().Count();
 
-        var yearsAppearedBySubtopic = datedQuestions
-            .GroupBy(q => (q.Subtopic.TopicId, q.SubtopicId))
+        var yearsAppearedByTopic = datedQuestions
+            .GroupBy(q => q.TopicId)
             .ToDictionary(
                 g => g.Key,
                 g => g.Select(q => q.Year!.Value).Distinct().Count());
@@ -39,19 +39,17 @@ public class ComputeTopicTrendsCommandHandler : IRequestHandler<ComputeTopicTren
         var trends = datedQuestions
             .GroupBy(q => new
             {
-                q.Subtopic.TopicId,
-                q.SubtopicId,
+                q.TopicId,
                 Year = q.Year!.Value
             })
             .Select(g =>
             {
-                var yearsAppeared = yearsAppearedBySubtopic[(g.Key.TopicId, g.Key.SubtopicId)];
+                var yearsAppeared = yearsAppearedByTopic[g.Key.TopicId];
                 var recurrenceRate = Math.Round((double)yearsAppeared / totalYears * 100, 2);
 
                 return new TopicTrend(
                     command.SubjectId,
                     g.Key.TopicId,
-                    g.Key.SubtopicId,
                     g.Key.Year,
                     g.Count(),
                     recurrenceRate);

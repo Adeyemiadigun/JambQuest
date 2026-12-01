@@ -16,17 +16,17 @@ public class StudyNotesController : ControllerBase
 
     public StudyNotesController(ISender sender) => _sender = sender;
 
-    [HttpGet("subtopic/{subtopicId:int}")]
+    [HttpGet("topic/{topicId:int}")]
     [ProducesResponseType(typeof(StudyNoteDto), StatusCodes.Status200OK)]
     [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status404NotFound)]
-    public async Task<IActionResult> Get([FromRoute] int subtopicId, CancellationToken ct)
+    public async Task<IActionResult> Get([FromRoute] int topicId, CancellationToken ct)
     {
-        var note = await _sender.Send(new GetStudyNoteQuery(subtopicId), ct);
+        var note = await _sender.Send(new GetStudyNoteQuery(topicId), ct);
         if (note is null)
         {
             return Problem(
                 title: "Not found",
-                detail: $"Study note for subtopic {subtopicId} was not found.",
+                detail: $"Study note for topic {topicId} was not found.",
                 statusCode: StatusCodes.Status404NotFound,
                 type: "https://jamquest.app/problems/not-found");
         }
@@ -34,16 +34,16 @@ public class StudyNotesController : ControllerBase
         return Ok(note);
     }
 
-    [HttpPut("subtopic/{subtopicId:int}")]
+    [HttpPut("topic/{topicId:int}")]
     [Authorize(Policy = "Admin")]
     [ProducesResponseType(typeof(StudyNoteDto), StatusCodes.Status200OK)]
     [ProducesResponseType(typeof(ValidationProblemDetails), StatusCodes.Status400BadRequest)]
     public async Task<IActionResult> Upsert(
-        [FromRoute] int subtopicId,
+        [FromRoute] int topicId,
         [FromBody] UpsertStudyNoteRequest request,
         CancellationToken ct) =>
         Ok(await _sender.Send(new UpsertStudyNoteCommand(
-            subtopicId,
+            topicId,
             request.Title,
             request.Content,
             request.KeyConcepts,

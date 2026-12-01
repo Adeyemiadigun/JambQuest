@@ -15,10 +15,10 @@ public class GetHotTopicsQueryHandler : IRequestHandler<GetHotTopicsQuery, List<
     {
         var trends = await _trendRepository.GetBySubjectIdAsync(query.SubjectId, ct);
         return trends
-            .GroupBy(t => new { SubtopicId = t.SubtopicId, SubtopicName = t.Subtopic?.Name })
+            .GroupBy(t => new { TopicId = t.TopicId, TopicName = t.Topic.Name })
             .Select(g => new HotTopicDto(
-                g.Key.SubtopicId ?? 0,
-                g.Key.SubtopicName ?? "Unknown",
+                g.Key.TopicId,
+                g.Key.TopicName,
                 g.Sum(t => t.QuestionCount),
                 g.Average(t => t.RecurrenceRate),
                 g.Max(t => t.ExamYear)

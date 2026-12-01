@@ -17,24 +17,22 @@ public class AnalyticsAndAttemptsTests
         var topic = new Topic(1, "Mechanics", 1);
         EntityTestHelpers.SetId(topic, 10);
 
-        var subAlways = new Subtopic(topic.Id, "Kinematics", 1);
-        EntityTestHelpers.SetId(subAlways, 101);
-        EntityTestHelpers.SetPrivateProperty(subAlways, nameof(Subtopic.Topic), topic);
+        var topicMastery1 = new TopicMastery(1, 101);
+        EntityTestHelpers.SetId(topicMastery1, 101);
 
-        var subOnceMany = new Subtopic(topic.Id, "Friction", 2);
-        EntityTestHelpers.SetId(subOnceMany, 102);
-        EntityTestHelpers.SetPrivateProperty(subOnceMany, nameof(Subtopic.Topic), topic);
+        var topicMastery2 = new TopicMastery(1, 102);
+        EntityTestHelpers.SetId(topicMastery2, 102);
 
         // 2 distinct exam years (2020, 2021):
         // Kinematics appears in 2/2 years (1 q/yr) => 100% recurrence.
         // Friction appears in 1/2 years with 3 questions in 2020 => 50% recurrence (NOT 150%).
         var questions = new List<Question>
         {
-            BuildQuestion(1, subAlways, "K1", 2020),
-            BuildQuestion(2, subAlways, "K2", 2021),
-            BuildQuestion(3, subOnceMany, "F1", 2020),
-            BuildQuestion(4, subOnceMany, "F2", 2020),
-            BuildQuestion(5, subOnceMany, "F3", 2020)
+            BuildQuestion(1, topic, "K1", 2020),
+            BuildQuestion(2, topic, "K2", 2021),
+            BuildQuestion(3, topic, "F1", 2020),
+            BuildQuestion(4, topic, "F2", 2020),
+            BuildQuestion(5, topic, "F3", 2020)
         };
 
         var questionRepo = new Mock<IQuestionRepository>();
@@ -59,20 +57,20 @@ public class AnalyticsAndAttemptsTests
 
         count.Should().Be(3);
         savedTrends.Should().NotBeNull();
-        savedTrends!.Where(t => t.SubtopicId == 101).Should().OnlyContain(t => t.RecurrenceRate == 100.0);
-        savedTrends!.Single(t => t.SubtopicId == 102).RecurrenceRate.Should().Be(50.0);
-        savedTrends!.Single(t => t.SubtopicId == 102).QuestionCount.Should().Be(3);
+        savedTrends!.Where(t => t.TopicId == 101).Should().OnlyContain(t => t.RecurrenceRate == 100.0);
+        savedTrends!.Single(t => t.TopicId == 102).RecurrenceRate.Should().Be(50.0);
+        savedTrends!.Single(t => t.TopicId == 102).QuestionCount.Should().Be(3);
     }
 
     [Fact]
-    public async Task StartAttempt_WhenSubtopicDoesNotBelongToSubject_ThrowsBusinessRuleViolation()
+    public async Task StartAttempt_WhenTopicDoesNotBelongToSubject_ThrowsBusinessRuleViolation()
     {
         var subject = new Subject("Physics", "PHY", 1);
         EntityTestHelpers.SetId(subject, 1);
 
         var subjectRepo = new Mock<ISubjectRepository>();
-        subjectRepo.Setup(r => r.GetByIdAsync(1, It.IsAny<CancellationToken>())).ReturnsAsync(subject);
-        subjectRepo.Setup(r => r.SubtopicBelongsToSubjectAsync(1, 99, It.IsAny<CancellationToken>())).ReturnsAsync(false);
+        subjectRepo.Setup(r => r.GetByIdAsync(1, It.IsAny<CancellationToken>)).ReturnsAsync(subject);
+        subjectRepo.Setup(r => r.TopicBelongsToSubjectAsync(1, 99, It.IsAny<CancellationToken>)).ReturnsAsync(false);
 
         var handler = new StartAttemptCommandHandler(
             subjectRepo.Object,
@@ -83,15 +81,15 @@ public class AnalyticsAndAttemptsTests
         var action = async () => await handler.Handle(new StartAttemptCommand(1, 1, 99, 30), CancellationToken.None);
 
         await action.Should().ThrowAsync<BusinessRuleViolationException>()
-            .Where(ex => ex.Rule == "InvalidSubtopic");
+            .Where(ex => ex.Rule == "InvalidTopic");
     }
 
     [Fact]
     public async Task GetAttemptDetail_ByWrongUser_ThrowsForbidden_AndUsesPersistedIsCorrect()
     {
-        var subtopic = new Subtopic(1, "Motion", 1);
-        EntityTestHelpers.SetId(subtopic, 7);
-        var question = BuildQuestion(11, subtopic, "Q1", 2020);
+        var topic = new Topic(1, "Motion", 1);
+        EntityTestHelpers.SetId(topic, 7);
+        var question = BuildQuestion(11, topic, "Q1", 2020);
         var optionA = question.Options.First(o => o.OptionLetter == "A");
         EntityTestHelpers.SetId(optionA, 101);
 
@@ -104,7 +102,7 @@ public class AnalyticsAndAttemptsTests
         attempt.Complete(0, 10);
 
         var attemptRepo = new Mock<IAttemptRepository>();
-        attemptRepo.Setup(r => r.GetByIdReadOnlyAsync(5, It.IsAny<CancellationToken>())).ReturnsAsync(attempt);
+        attemptRepo.Setup(r => r.GetByIdReadOnlyAsync(5, It.IsAny<CancellationToken>)).ReturnsAsync(attempt);
 
         var handler = new GetAttemptDetailQueryHandler(attemptRepo.Object);
 
@@ -125,13 +123,13 @@ public class AnalyticsAndAttemptsTests
         staleStreak.RecordActivity(DateOnly.FromDateTime(DateTime.UtcNow).AddDays(-4));
 
         var streakRepo = new Mock<IUserStreakRepository>();
-        streakRepo.Setup(r => r.GetByUserIdReadOnlyAsync(1, It.IsAny<CancellationToken>())).ReturnsAsync(staleStreak);
+        streakRepo.Setup(r => r.GetByUserIdReadOnlyAsync(1, It.IsAny<CancellationToken>)).ReturnsAsync(staleStreak);
 
         var attemptRepo = new Mock<IAttemptRepository>();
-        attemptRepo.Setup(r => r.GetUserDashboardStatsAsync(1, It.IsAny<CancellationToken>())).ReturnsAsync((0, 0.0));
+        attemptRepo.Setup(r => r.GetUserDashboardStatsAsync(1, It.IsAny<CancellationToken>)).ReturnsAsync((0, 0.0));
 
-        var masteryRepo = new Mock<ISubtopicMasteryRepository>();
-        masteryRepo.Setup(r => r.GetByUserIdAsync(1, It.IsAny<CancellationToken>())).ReturnsAsync([]);
+        var masteryRepo = new Mock<ITopicMasteryRepository>();
+        masteryRepo.Setup(r => r.GetByUserIdAsync(1, It.IsAny<CancellationToken>)).ReturnsAsync([]);
 
         var handler = new GetDashboardQueryHandler(streakRepo.Object, attemptRepo.Object, masteryRepo.Object);
 
@@ -141,16 +139,16 @@ public class AnalyticsAndAttemptsTests
         dashboard.LongestStreak.Should().Be(2);
     }
 
-    private static Question BuildQuestion(int id, Subtopic subtopic, string text, int year)
+    private static Question BuildQuestion(int id, Topic topic, string text, int year)
     {
         var options = new List<QuestionOption>
         {
             new("A", "Opt A", true),
             new("B", "Opt B", false)
         };
-        var question = new Question(subtopic.Id, text, null, null, "medium", year, "JAMB", $"{year}:Q1", false, null, options);
+        var question = new Question(topic.Id, text, null, null, "medium", year, "JAMB", $"{year}:Q1", false, null, options);
         EntityTestHelpers.SetId(question, id);
-        EntityTestHelpers.SetPrivateProperty(question, nameof(Question.Subtopic), subtopic);
+        EntityTestHelpers.SetPrivateProperty(question, nameof(Question.Topic), topic);
         return question;
     }
 }

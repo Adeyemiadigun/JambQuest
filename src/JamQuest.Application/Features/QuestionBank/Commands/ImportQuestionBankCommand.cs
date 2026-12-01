@@ -55,6 +55,7 @@ public class ImportQuestionBankCommandHandler : IRequestHandler<ImportQuestionBa
 
                 var topicName = chapterDto.Title.Trim();
                 var topic = subject.Topics.FirstOrDefault(t => t.Name.Equals(topicName, StringComparison.OrdinalIgnoreCase));
+                var topicIsNew = topic is null;
                 if (topic is null)
                 {
                     var nextTopicOrder = subject.Topics.Select(t => t.OrderIndex).DefaultIfEmpty(0).Max() + 1;
@@ -62,19 +63,9 @@ public class ImportQuestionBankCommandHandler : IRequestHandler<ImportQuestionBa
                     subject.Topics.Add(topic);
                 }
 
-                var subtopicName = topicName;
-                var subtopic = topic.Subtopics.FirstOrDefault(st => st.Name.Equals(subtopicName, StringComparison.OrdinalIgnoreCase));
-                var subtopicIsNew = subtopic is null;
-                if (subtopic is null)
-                {
-                    var nextSubtopicOrder = topic.Subtopics.Select(st => st.OrderIndex).DefaultIfEmpty(0).Max() + 1;
-                    subtopic = new Subtopic(topic.Id, subtopicName, nextSubtopicOrder);
-                    topic.Subtopics.Add(subtopic);
-                }
-
-                var existingQuestions = subtopicIsNew
+                var existingQuestions = topicIsNew
                     ? new HashSet<string>(StringComparer.OrdinalIgnoreCase)
-                    : (await _questionRepository.GetIdentitiesBySubtopicIdAsync(subtopic.Id, token))
+                    : (await _questionRepository.GetIdentitiesByTopicIdAsync(topic.Id, token))
                         .Select(q => BuildQuestionIdentity(q.ExamReference, q.QuestionText))
                         .ToHashSet(StringComparer.OrdinalIgnoreCase);
 
@@ -103,7 +94,7 @@ public class ImportQuestionBankCommandHandler : IRequestHandler<ImportQuestionBa
                             .ToList();
 
                         var question = new Question(
-                            subtopic.Id,
+                            topic.Id,
                             questionText,
                             qDto.Explanation,
                             qDto.ImageUrl,
@@ -115,7 +106,7 @@ public class ImportQuestionBankCommandHandler : IRequestHandler<ImportQuestionBa
                             qDto.DiagramDescription,
                             options);
 
-                        subtopic.Questions.Add(question);
+                        topic.Questions.Add(question);
                         existingQuestions.Add(questionIdentity);
                         importedCount++;
                     }

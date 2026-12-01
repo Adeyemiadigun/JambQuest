@@ -40,6 +40,6 @@ public class QuestionConfiguration : IEntityTypeConfiguration<Question>
             .HasForeignKey(r => r.QuestionId)
             .OnDelete(DeleteBehavior.Cascade);
 
-        builder.HasIndex(q => new { q.SubtopicId, q.Year });
+        builder.HasIndex(q => new { q.TopicId, q.Year });
     }
 }

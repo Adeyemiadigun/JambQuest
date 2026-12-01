@@ -9,12 +9,12 @@ internal sealed class StudyNoteRepository : Repository<StudyNote>, IStudyNoteRep
 {
     public StudyNoteRepository(AppDbContext db) : base(db) { }
 
-    public Task<StudyNote?> GetBySubtopicIdAsync(int subtopicId, CancellationToken ct = default) =>
+    public Task<StudyNote?> GetByTopicIdAsync(int topicId, CancellationToken ct = default) =>
         Db.StudyNotes
             .AsNoTracking()
-            .FirstOrDefaultAsync(n => n.SubtopicId == subtopicId, ct);
+            .FirstOrDefaultAsync(n => n.TopicId == topicId, ct);
 
-    public Task<StudyNote?> GetTrackedBySubtopicIdAsync(int subtopicId, CancellationToken ct = default) =>
+    public Task<StudyNote?> GetTrackedByTopicIdAsync(int topicId, CancellationToken ct = default) =>
         Db.StudyNotes
-            .FirstOrDefaultAsync(n => n.SubtopicId == subtopicId, ct);
+            .FirstOrDefaultAsync(n => n.TopicId == topicId, ct);
 }

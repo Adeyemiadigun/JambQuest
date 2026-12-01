@@ -1,13 +1,13 @@
 namespace JamQuest.Domain.Entities;
 
-public class SubtopicMastery
+public class TopicMastery
 {
-    private SubtopicMastery() { } // EF Core
+    private TopicMastery() { } // EF Core
 
-    public SubtopicMastery(int userId, int subtopicId)
+    public TopicMastery(int userId, int topicId)
     {
         UserId = userId;
-        SubtopicId = subtopicId;
+        TopicId = topicId;
         BestScore = 0;
         Attempts = 0;
         MasteredAt = null;
@@ -15,13 +15,13 @@ public class SubtopicMastery
 
     public int Id { get; private set; }
     public int UserId { get; private set; }
-    public int SubtopicId { get; private set; }
+    public int TopicId { get; private set; }
     public int BestScore { get; private set; } // Percentage (0-100)
     public int Attempts { get; private set; }
     public DateTime? MasteredAt { get; private set; } // Set when BestScore >= 60
 
     public User User { get; private set; } = null!;
-    public Subtopic Subtopic { get; private set; } = null!;
+    public Topic Topic { get; private set; } = null!;
 
     public bool IsMastered => BestScore >= 60;
 

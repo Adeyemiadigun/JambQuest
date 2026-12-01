@@ -172,7 +172,7 @@ public class QuestionImageTests
     }
 
     private static Question BuildQuestion() => new(
-        subtopicId: 1,
+        topicId: 1,
         questionText: "Which diagram shows the correct magnetic field?",
         explanation: "Field lines leave the north pole.",
         imageUrl: null,

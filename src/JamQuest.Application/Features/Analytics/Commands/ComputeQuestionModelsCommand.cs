@@ -55,7 +55,7 @@ public class ComputeQuestionModelsCommandHandler : IRequestHandler<ComputeQuesti
                 ? years.Zip(years.Skip(1), (previous, next) => next - previous).Average()
                 : 0;
             var difficultyProfile = BuildDifficultyProfile(clusterQuestions);
-            var topicName = clusterQuestions[0].Subtopic?.Topic?.Name ?? "Unknown topic";
+            var topicName = clusterQuestions[0].Topic?.Name ?? "Unknown topic";
             var modelName = Truncate($"{topicName}: {clusterQuestions[0].QuestionText}", 200);
             var description = Truncate(
                 $"Recurring question pattern in {topicName}; seen in {years.Count} exam years ({string.Join(", ", years)}).",

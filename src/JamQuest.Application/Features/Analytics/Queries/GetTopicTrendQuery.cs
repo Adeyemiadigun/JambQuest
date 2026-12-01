@@ -20,12 +20,10 @@ public class GetTopicTrendQueryHandler : IRequestHandler<GetTopicTrendQuery, Lis
 
         var trends = await _trendRepository.GetBySubjectIdAsync(query.SubjectId, ct);
         return trends
-            .GroupBy(t => new { TopicId = t.TopicId, TopicName = t.Topic.Name, SubtopicId = t.SubtopicId, SubtopicName = t.Subtopic?.Name })
+            .GroupBy(t => new { TopicId = t.TopicId, TopicName = t.Topic.Name })
             .Select(g => new TopicTrendDto(
                 g.Key.TopicId,
                 g.Key.TopicName,
-                g.Key.SubtopicId,
-                g.Key.SubtopicName,
                 g.OrderBy(t => t.ExamYear).Select(t => new YearlyTrendDto(t.ExamYear, t.QuestionCount, t.RecurrenceRate)).ToList()
             ))
             .ToList();

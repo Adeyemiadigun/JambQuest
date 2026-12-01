@@ -46,7 +46,7 @@ public class User
 
     public UserStreak? Streak { get; private set; }
     public ICollection<Attempt> Attempts { get; private set; } = new List<Attempt>();
-    public ICollection<SubtopicMastery> Masteries { get; private set; } = new List<SubtopicMastery>();
+    public ICollection<TopicMastery> Masteries { get; private set; } = new List<TopicMastery>();
     public ICollection<QuestionReport> Reports { get; private set; } = new List<QuestionReport>();
     public ICollection<RefreshToken> RefreshTokens { get; private set; } = new List<RefreshToken>();
 

@@ -17,10 +17,10 @@ public class GetOverdueTopicsQueryHandler : IRequestHandler<GetOverdueTopicsQuer
         var maxYear = trends.Select(t => t.ExamYear).DefaultIfEmpty(0).Max();
 
         return trends
-            .GroupBy(t => new { t.SubtopicId, SubtopicName = t.Subtopic?.Name })
+            .GroupBy(t => new { t.TopicId, TopicName = t.Topic.Name })
             .Select(g => new OverdueTopicDto(
-                g.Key.SubtopicId ?? 0,
-                g.Key.SubtopicName ?? "Unknown",
+                g.Key.TopicId,
+                g.Key.TopicName,
                 g.Sum(t => t.QuestionCount),
                 maxYear - g.Max(t => t.ExamYear)
             ))

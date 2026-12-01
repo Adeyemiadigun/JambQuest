@@ -4,12 +4,12 @@ public class StudyNote
 {
     private StudyNote() { } // EF Core
 
-    public StudyNote(int subtopicId, string title, string content, string? keyConcepts, string? keyFormulas, string? workedExample, string? videoUrl)
+    public StudyNote(int topicId, string title, string content, string? keyConcepts, string? keyFormulas, string? workedExample, string? videoUrl)
     {
         if (string.IsNullOrWhiteSpace(title)) throw new ArgumentException("Title is required.", nameof(title));
         if (string.IsNullOrWhiteSpace(content)) throw new ArgumentException("Content is required.", nameof(content));
 
-        SubtopicId = subtopicId;
+        TopicId = topicId;
         Title = title.Trim();
         Content = content.Trim();
         KeyConcepts = keyConcepts?.Trim();
@@ -22,7 +22,7 @@ public class StudyNote
     }
 
     public int Id { get; private set; }
-    public int SubtopicId { get; private set; }
+    public int TopicId { get; private set; }
     public string Title { get; private set; } = string.Empty;
     public string Content { get; private set; } = string.Empty;
     public string? KeyConcepts { get; private set; } // JSON array string
@@ -33,7 +33,7 @@ public class StudyNote
     public DateTime CreatedAt { get; private set; }
     public DateTime UpdatedAt { get; private set; }
 
-    public Subtopic Subtopic { get; private set; } = null!;
+    public Topic Topic { get; private set; } = null!;
 
     public void UpdateContent(string title, string content, string? keyConcepts, string? keyFormulas, string? workedExample, string? videoUrl, bool isAiGenerated)
     {

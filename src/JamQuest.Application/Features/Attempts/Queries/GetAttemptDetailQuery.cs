@@ -31,7 +31,7 @@ public class GetAttemptDetailQueryHandler : IRequestHandler<GetAttemptDetailQuer
                     correctOptionId,
                     a.IsCorrect,
                     q.Explanation,
-                    q.Subtopic?.Name ?? "Unknown"
+                    q.Topic?.Name ?? "Unknown"
                 );
             })
             .ToList();

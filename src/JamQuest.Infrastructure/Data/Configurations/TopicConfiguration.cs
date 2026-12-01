@@ -15,9 +15,14 @@ public class TopicConfiguration : IEntityTypeConfiguration<Topic>
         builder.Property(t => t.OrderIndex).IsRequired();
         builder.Property(t => t.CreatedAt).IsRequired();
 
-        builder.HasMany(t => t.Subtopics)
-            .WithOne(st => st.Topic)
-            .HasForeignKey(st => st.TopicId)
+        builder.HasMany(t => t.Questions)
+            .WithOne(q => q.Topic)
+            .HasForeignKey(q => q.TopicId)
+            .OnDelete(DeleteBehavior.Cascade);
+
+        builder.HasMany(t => t.Masteries)
+            .WithOne(m => m.Topic)
+            .HasForeignKey(m => m.TopicId)
             .OnDelete(DeleteBehavior.Cascade);
     }
 }
