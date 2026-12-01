@@ -146,6 +146,53 @@ public class SubmitAttemptAnswersCommandTests
     }
 
     [Fact]
+    public async Task Submit_ReturnsSpeedAccuracyDiagnoses()
+    {
+        const int userId = 1;
+        const int topicId = 7;
+        const int subjectId = 1;
+
+        var topic = new Topic(subjectId, "Motion", 1);
+        EntityTestHelpers.SetId(topic, topicId);
+
+        var question = BuildQuestion(11, topic, "Q1");
+        var attempt = new Attempt(userId, subjectId, topicId, 1, 30);
+        EntityTestHelpers.SetId(attempt, AttemptId);
+
+        var attemptRepository = new Mock<IAttemptRepository>();
+        attemptRepository.Setup(r => r.GetByIdAsync(AttemptId, It.IsAny<CancellationToken>())).ReturnsAsync(attempt);
+
+        var questionRepository = new Mock<IQuestionRepository>();
+        questionRepository.Setup(r => r.GetByIdsForAttemptAsync(subjectId, topicId, new[] { 11 }, It.IsAny<CancellationToken>()))
+            .ReturnsAsync(new List<Question> { question });
+
+        var masteryRepository = new Mock<ITopicMasteryRepository>();
+        masteryRepository.Setup(r => r.GetByUserAndTopicsAsync(userId, It.IsAny<IReadOnlyCollection<int>>(), It.IsAny<CancellationToken>()))
+            .ReturnsAsync(new List<TopicMastery>());
+
+        var streakRepository = new Mock<IUserStreakRepository>();
+        streakRepository.Setup(r => r.GetByUserIdAsync(userId, It.IsAny<CancellationToken>())).ReturnsAsync((UserStreak?)null);
+
+        var unitOfWork = new Mock<IUnitOfWork>();
+        unitOfWork.Setup(u => u.SaveChangesAsync(It.IsAny<CancellationToken>())).ReturnsAsync(1);
+
+        var handler = new SubmitAttemptAnswersCommandHandler(
+            attemptRepository.Object,
+            questionRepository.Object,
+            masteryRepository.Object,
+            streakRepository.Object,
+            unitOfWork.Object);
+
+        var result = await handler.Handle(new SubmitAttemptAnswersCommand(
+            userId,
+            AttemptId,
+            [new SubmitAnswerDto(11, question.Options.First(o => o.IsCorrect).Id, 39)]), CancellationToken.None);
+
+        result.Results.Single().SpeedAccuracyDiagnosis.Should().Be("fast_right");
+        result.TimingDiagnostics.Should().ContainSingle(d => d.Category == "fast_right");
+    }
+
+    [Fact]
     public async Task Submit_MultipleAttempts_MasteryImproves()
     {
         const int userId = 1;

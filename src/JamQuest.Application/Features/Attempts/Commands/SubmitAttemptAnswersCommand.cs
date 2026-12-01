@@ -2,7 +2,7 @@ namespace JamQuest.Application.Features.Attempts.Commands;
 
 public record SubmitAttemptAnswersCommand(int UserId, int AttemptId, List<SubmitAnswerDto> Answers) : IRequest<SubmitAttemptResponse>;
 
-public record SubmitAnswerDto(int QuestionId, int? SelectedOptionId);
+public record SubmitAnswerDto(int QuestionId, int? SelectedOptionId, int TimeTakenSeconds = 0);
 
 public class SubmitAttemptAnswersCommandHandler : IRequestHandler<SubmitAttemptAnswersCommand, SubmitAttemptResponse>
 {
@@ -97,9 +97,16 @@ public class SubmitAttemptAnswersCommandHandler : IRequestHandler<SubmitAttemptA
             var (c, a, name) = topicScores[key];
             topicScores[key] = (c + (isCorrect ? 1 : 0), a + 1, name);
 
-            var answerRecord = new AttemptAnswer(q.Id, answer.SelectedOptionId, 0);
+            var answerRecord = new AttemptAnswer(
+                q.Id,
+                answer.SelectedOptionId,
+                Math.Max(0, answer.TimeTakenSeconds));
             answerRecord.MarkCorrect(isCorrect);
             attempt.Answers.Add(answerRecord);
+
+            var (diagnosis, practiceAction) = GetSpeedAccuracyDiagnosis(
+                isCorrect,
+                answer.TimeTakenSeconds);
 
             results.Add(new QuestionResult(
                 q.Id,
@@ -108,7 +115,10 @@ public class SubmitAttemptAnswersCommandHandler : IRequestHandler<SubmitAttemptA
                 correctOptionId,
                 isCorrect,
                 q.Explanation,
-                topicName
+                topicName,
+                Math.Max(0, answer.TimeTakenSeconds),
+                diagnosis,
+                practiceAction
             ));
         }
 
@@ -167,6 +177,8 @@ public class SubmitAttemptAnswersCommandHandler : IRequestHandler<SubmitAttemptA
 
         await _unitOfWork.CommitAsync(ct);
 
+        var timingDiagnostics = BuildTimingDiagnostics(results);
+
         return new SubmitAttemptResponse(
             attempt.Id,
             score,
@@ -174,7 +186,55 @@ public class SubmitAttemptAnswersCommandHandler : IRequestHandler<SubmitAttemptA
             percentage,
             passed,
             results,
-            weakTopics
+            weakTopics,
+            timingDiagnostics,
+            [],
+            []
         );
+    }
+
+    private const int FastThresholdSeconds = 40;
+
+    private static (string? Diagnosis, string? PracticeAction) GetSpeedAccuracyDiagnosis(
+        bool isCorrect,
+        int timeTakenSeconds)
+    {
+        if (timeTakenSeconds <= 0)
+            return (null, null);
+
+        var isFast = timeTakenSeconds < FastThresholdSeconds;
+        if (isFast && isCorrect)
+            return ("fast_right", "Maintain this pace with mixed timed drills.");
+        if (!isFast && isCorrect)
+            return ("slow_right", "Use timed speed drills to improve pace without losing accuracy.");
+        if (isFast)
+            return ("fast_wrong", "Review the question stem and JAMB distractors before repeating it.");
+
+        return ("slow_wrong", "Study the concept and worked example first, then retry a similar question.");
+    }
+
+    private static List<AttemptTimingSummaryDto> BuildTimingDiagnostics(IReadOnlyCollection<QuestionResult> results)
+    {
+        var categorized = results
+            .Where(r => r.SpeedAccuracyDiagnosis is not null)
+            .GroupBy(r => r.SpeedAccuracyDiagnosis!)
+            .Select(g =>
+            {
+                var sample = g.First();
+                var action = sample.PracticeAction ?? "Review this answer type with guided practice.";
+                var diagnosis = g.Key switch
+                {
+                    "fast_right" => "Strong exam fluency",
+                    "slow_right" => "Correct but pace needs work",
+                    "fast_wrong" => "Likely guessing or distractor trap",
+                    "slow_wrong" => "Concept block and clock pressure",
+                    _ => "Mixed performance"
+                };
+                return new AttemptTimingSummaryDto(g.Key, g.Count(), diagnosis, action);
+            })
+            .OrderByDescending(c => c.QuestionCount)
+            .ToList();
+
+        return categorized;
     }
 }

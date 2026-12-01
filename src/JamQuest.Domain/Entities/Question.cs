@@ -81,6 +81,7 @@ public class Question
     public IReadOnlyCollection<QuestionOption> Options => _options.AsReadOnly();
     public ICollection<AttemptAnswer> AttemptAnswers { get; private set; } = new List<AttemptAnswer>();
     public ICollection<QuestionReport> Reports { get; private set; } = new List<QuestionReport>();
+    public ICollection<QuestionModelInstance> ModelInstances { get; private set; } = new List<QuestionModelInstance>();
 
     public void AttachImage(string imageUrl)
     {

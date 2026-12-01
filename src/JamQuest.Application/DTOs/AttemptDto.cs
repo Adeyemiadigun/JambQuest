@@ -1,6 +1,6 @@
 namespace JamQuest.Application.DTOs;
 
-public record SubmitAnswer(int QuestionId, int? SelectedOptionId);
+public record SubmitAnswer(int QuestionId, int? SelectedOptionId, int TimeTakenSeconds = 0);
 public record StartAttemptRequest(
     int SubjectId,
     int? TopicId,
@@ -16,7 +16,10 @@ public record SubmitAttemptResponse(
     double Percentage,
     bool Passed,
     List<QuestionResult> Results,
-    List<string> WeakTopics
+    List<string> WeakTopics,
+    List<AttemptTimingSummaryDto> TimingDiagnostics,
+    List<TopStudyActionDto> TopStudyActions,
+    List<QuestionSkillMetricDto> QuestionTypeMetrics
 );
 public record QuestionResult(
     int QuestionId,
@@ -25,8 +28,10 @@ public record QuestionResult(
     int CorrectOptionId,
     bool IsCorrect,
     string? Explanation,
-    string TopicName
-);
+    string TopicName,
+    int TimeTakenSeconds,
+    string? SpeedAccuracyDiagnosis,
+    string? PracticeAction);
 public record AttemptDetail(
     int Id,
     int Score,
@@ -46,7 +51,9 @@ public record DashboardDto(
     List<MasteryItem> Masteries,
     List<string> WeakTopics,
     List<SubjectMetricDto> Subjects,
-    List<TopicMetricDto> Topics
+    List<TopicMetricDto> Topics,
+    List<TopStudyActionDto> TopStudyActions,
+    List<QuestionSkillMetricDto> QuestionTypeMetrics
 );
 public record StudyNoteDto(int TopicId, string Title, string Content, string? KeyConcepts, string? KeyFormulas, string? WorkedExample, string? VideoUrl);
 
@@ -95,4 +102,29 @@ public record MetricsDto(
     double AverageScore,
     List<SubjectMetricDto> Subjects,
     List<TopicMetricDto> Topics,
-    List<string> WeakTopics);
+    List<string> WeakTopics,
+    List<TopStudyActionDto> TopStudyActions,
+    List<QuestionSkillMetricDto> QuestionTypeMetrics);
+
+public record AttemptTimingSummaryDto(
+    string Category,
+    int QuestionCount,
+    string Diagnosis,
+    string PracticeAction);
+
+public record TopStudyActionDto(
+    int Rank,
+    int TopicId,
+    string TopicName,
+    int MasteryScore,
+    double TopicRecurrenceRate,
+    int YearsSinceLastAppearance,
+    double PriorityScore,
+    string TeacherAdvice);
+
+public record QuestionSkillMetricDto(
+    string SkillType,
+    int QuestionsAnswered,
+    int CorrectAnswers,
+    double Accuracy,
+    string PracticeAction);

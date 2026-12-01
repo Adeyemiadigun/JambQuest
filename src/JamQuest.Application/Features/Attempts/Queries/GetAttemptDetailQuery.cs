@@ -31,7 +31,22 @@ public class GetAttemptDetailQueryHandler : IRequestHandler<GetAttemptDetailQuer
                     correctOptionId,
                     a.IsCorrect,
                     q.Explanation,
-                    q.Topic?.Name ?? "Unknown"
+                    q.Topic?.Name ?? "Unknown",
+                    a.TimeTakenSeconds,
+                    a.TimeTakenSeconds > 0
+                        ? (a.IsCorrect
+                            ? (a.TimeTakenSeconds < 40 ? "fast_right" : "slow_right")
+                            : (a.TimeTakenSeconds < 40 ? "fast_wrong" : "slow_wrong"))
+                        : null,
+                    a.TimeTakenSeconds > 0
+                        ? (a.IsCorrect
+                            ? (a.TimeTakenSeconds < 40
+                                ? "Maintain this pace with mixed timed drills."
+                                : "Use timed speed drills to improve pace without losing accuracy.")
+                            : (a.TimeTakenSeconds < 40
+                                ? "Review the question stem and JAMB distractors before repeating it."
+                                : "Study the concept and worked example first, then retry a similar question."))
+                        : null
                 );
             })
             .ToList();

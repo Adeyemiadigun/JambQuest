@@ -129,7 +129,7 @@ public class AnalyticsAndAttemptsTests
         var attemptRepo = new Mock<IAttemptRepository>();
         attemptRepo.Setup(r => r.GetUserDashboardStatsAsync(1, It.IsAny<CancellationToken>())).ReturnsAsync((0, 0.0));
         attemptRepo.Setup(r => r.GetStudentMetricsAsync(1, null, null, It.IsAny<CancellationToken>()))
-            .ReturnsAsync(new MetricsDto(0, 2, 0, 0.0, [], [], []));
+            .ReturnsAsync(new MetricsDto(0, 2, 0, 0.0, [], [], [], [], []));
 
         var masteryRepo = new Mock<ITopicMasteryRepository>();
         masteryRepo.Setup(r => r.GetByUserIdAsync(1, It.IsAny<CancellationToken>())).ReturnsAsync([]);

@@ -24,6 +24,10 @@ public class SubmitAttemptAnswersCommandValidator : AbstractValidator<SubmitAtte
                 .GreaterThan(0)
                 .When(a => a.SelectedOptionId.HasValue)
                 .WithMessage("Valid selected option is required.");
+
+            answer.RuleFor(a => a.TimeTakenSeconds)
+                .InclusiveBetween(0, 3600)
+                .WithMessage("Time taken must be between 0 and 3600 seconds.");
         });
     }
 }
