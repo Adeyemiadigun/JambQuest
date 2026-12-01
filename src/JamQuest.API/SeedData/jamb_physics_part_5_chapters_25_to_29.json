@@ -84,6 +84,7 @@
           "exam_reference": "1980:Q9",
           "question": "The total capacitance of the circuit above is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127808/jamquest/questions/1244.png",
           "diagram_description": "Three 2μF capacitors in parallel connected in series with a 2μF capacitor.",
           "options": {
             "A": "0.25μF",
@@ -145,6 +146,7 @@
           "exam_reference": "1982:Q26",
           "question": "What is the resultant capacity of the circuit (Fig. 5) given above?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127809/jamquest/questions/1248.png",
           "diagram_description": "1μF and 5μF capacitors in parallel, connected in series with two 4μF capacitors.",
           "options": {
             "A": "1.5μF",
@@ -206,6 +208,7 @@
           "exam_reference": "1984:Q35",
           "question": "In the circuit shown in the figure below, calculate the effective capacitance between X and Y.",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127811/jamquest/questions/1252.png",
           "diagram_description": "2μF, 3μF, and 4μF capacitors in parallel connected in series with a 4μF capacitor between X and Y.",
           "options": {
             "A": "3/4 μF",
@@ -265,6 +268,7 @@
           "exam_reference": "1987:Q41",
           "question": "In the figure above, M and N are insulated metal spheres in contact. A negatively charged ebonite rod P is brought near M. When M and N are separated and the rod is taken away, which of the following statements is CORRECT?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127814/jamquest/questions/1256.png",
           "diagram_description": "Negatively charged rod P near insulated sphere M touching sphere N.",
           "options": {
             "A": "Both M and N have acquired negative charges",
@@ -280,6 +284,7 @@
           "exam_reference": "1988:Q42",
           "question": "Which of the following combinations of 2μF capacitors will give an effective capacitance of 3μF across terminal XY?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127817/jamquest/questions/1257.png",
           "diagram_description": "Four combinations of three 2μF capacitors; A has two in series (1μF) connected in parallel with the third (2μF).",
           "options": {
             "A": "Two in series, parallel with one (3μF)",
@@ -351,6 +356,7 @@
           "exam_reference": "1991:Q39",
           "question": "The net capacitance in the circuit shown above is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127818/jamquest/questions/1262.png",
           "diagram_description": "Two 2μF capacitors in parallel connected in series with a 4μF capacitor.",
           "options": {
             "A": "8.0μF",
@@ -408,6 +414,7 @@
           "exam_reference": "1992:Q41",
           "question": "A capacitor of 10μF is connected across a cell of 12 volts as shown above. Calculate the energy stored in the capacitor.",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127823/jamquest/questions/1266.png",
           "diagram_description": "10μF capacitor connected across a 12V cell.",
           "options": {
             "A": "7.2 x 10⁻⁴ J",
@@ -451,6 +458,7 @@
           "exam_reference": "1993:Q41",
           "question": "In the network shown above, determine the potential difference across the 5μF capacitor.",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127825/jamquest/questions/1269.png",
           "diagram_description": "5μF and 15μF capacitors in series connected in parallel with a 20μF capacitor across a 24V supply.",
           "options": {
             "A": "3V",
@@ -522,6 +530,7 @@
           "exam_reference": "1995:Q43",
           "question": "The resultant capacitance in the figure above is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127825/jamquest/questions/1274.png",
           "diagram_description": "2μF and 4μF in parallel, connected in series with 2μF, 3μF, and 4μF capacitors.",
           "options": {
             "A": "15.0μF",
@@ -537,6 +546,7 @@
           "exam_reference": "1997:Q39",
           "question": "Which of the figures below shows the correct distribution of charges on an isolated positively charged hollow metal sphere?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127828/jamquest/questions/1275.png",
           "diagram_description": "Four spheres; C shows positive charges distributed uniformly on the outer surface only.",
           "options": {
             "A": "Diagram A",
@@ -608,6 +618,7 @@
           "exam_reference": "1999:Q38",
           "question": "In the circuit above, the potential across each capacitor is 100V. The total energy stored in the two capacitors is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127829/jamquest/questions/1280.png",
           "diagram_description": "2μF and 3μF capacitors connected in parallel across a 100V supply.",
           "options": {
             "A": "3.0 x 10⁻⁴ J",
@@ -623,6 +634,7 @@
           "exam_reference": "2000:Q30",
           "question": "The diagram below shows two capacitors P and Q of capacitances 5μF and 10μF [in parallel across 20V]. Find the charges stored in P and Q respectively.",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127832/jamquest/questions/1281.png",
           "diagram_description": "5μF (P) and 10μF (Q) capacitors connected in parallel across a 20V supply.",
           "options": {
             "A": "200μC and 100μC",
@@ -638,6 +650,7 @@
           "exam_reference": "2001:Q23",
           "question": "The diagram below shows two capacitors P and Q of capacitances 2μF and 4μF respectively connected [in parallel] to a d.c. source. The ratio of energy stored in P to Q is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127835/jamquest/questions/1282.png",
           "diagram_description": "2μF (P) and 4μF (Q) capacitors connected in parallel across a d.c. voltage source.",
           "options": {
             "A": "4:1",
@@ -653,6 +666,7 @@
           "exam_reference": "2001:Q25",
           "question": "The diagram below shows three capacitors C1, C2 and C3 of capacitances 2μF, 6μF and 3μF respectively [in series across 12V]. The potential differences across C1, C2 and C3 respectively are",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127837/jamquest/questions/1283.png",
           "diagram_description": "2μF, 6μF, and 3μF capacitors connected in series across a 12V battery.",
           "options": {
             "A": "4V, 6V and 2V",
@@ -682,6 +696,7 @@
           "exam_reference": "2001:Q30",
           "question": "The diagram below shows a closed square box of side 0.5m in a uniform electric field E in the direction shown by the arrows. What is the net flux for the box?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127840/jamquest/questions/1285.png",
           "diagram_description": "Closed cube/square box of side 0.5m placed in a uniform electric field E.",
           "options": {
             "A": "0.5E",
@@ -739,6 +754,7 @@
           "exam_reference": "2002:Q38",
           "question": "The electric field between the two point charges is shown in the diagram above. What types of charges are at X and Y?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127842/jamquest/questions/1289.png",
           "diagram_description": "Electric field lines radiating outwards from both X and Y and repelling each other in the middle.",
           "options": {
             "A": "Both X and Y are positive",
@@ -810,6 +826,7 @@
           "exam_reference": "2005:Q19",
           "question": "The figure above shows three capacitors, 2μF, 3μF and 6μF connected in series. If the p.d. across the system is 12V, the p.d. across the 6μF capacitor is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127843/jamquest/questions/1294.png",
           "diagram_description": "2μF, 3μF, and 6μF capacitors in series across a 12V source.",
           "options": {
             "A": "4V",
@@ -1035,6 +1052,7 @@
           "exam_reference": "2014:Q35",
           "question": "Calculate the effective capacitance of the circuit above.",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127845/jamquest/questions/1310.png",
           "diagram_description": "Three 2μF capacitors in parallel (6μF) connected in series with 2μF and 3μF capacitors.",
           "options": {
             "A": "1μF",
@@ -1064,6 +1082,7 @@
           "exam_reference": "2015:Q11",
           "question": "From the diagram below, the equivalent capacitance of the three capacitors is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127847/jamquest/questions/1312.png",
           "diagram_description": "Three 3μF capacitors connected in series.",
           "options": {
             "A": "1/3 μF",
@@ -1079,6 +1098,7 @@
           "exam_reference": "2015:Q15",
           "question": "In the diagram below, the charges on X and Y are opposite. What happens when they are brought close/in contact?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127849/jamquest/questions/1313.png",
           "diagram_description": "Two suspended spheres X and Y carrying opposite charges.",
           "options": {
             "A": "X and Y become negatively charged",
@@ -1188,6 +1208,7 @@
           "exam_reference": "1979:Q12",
           "question": "In the given circuit in the figure, cell P has an e.m.f. of 1.5V and an unknown internal resistance r while the cell Q has an e.m.f. of 2.0V and an internal resistance of 1 ohm. If the ammeter reads 50mA, then r is equal to",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127850/jamquest/questions/1320.png",
           "diagram_description": "Cells P (1.5V, r) and Q (2.0V, 1Ω) connected in opposition in series with a 7Ω resistor and an ammeter reading 50mA.",
           "options": {
             "A": "0.5 ohm",
@@ -1204,6 +1225,7 @@
           "exam_reference": "1979:Q15",
           "question": "The sum of the currents I1 and I2 in the figure is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127853/jamquest/questions/1321.png",
           "diagram_description": "12V battery across two parallel branches: upper branch has 10Ω (current I1), lower branch has 5Ω and 10Ω in series (current I2).",
           "options": {
             "A": "1.2A",
@@ -1235,6 +1257,7 @@
           "exam_reference": "1979:Q45",
           "question": "An electrical circuit of the figure is connected up as shown; which of the following is the correct value of the current through the 1 ohm resistance?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127856/jamquest/questions/1323.png",
           "diagram_description": "12V source in series with 1Ω resistor and a parallel network of two 6Ω branches (each composed of two 3Ω resistors in series).",
           "options": {
             "A": "12/13 A",
@@ -1251,6 +1274,7 @@
           "exam_reference": "1980:Q8",
           "question": "What is the total resistance in the above diagram?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127858/jamquest/questions/1324.png",
           "diagram_description": "10Ω resistor in series with two parallel 10Ω resistors and another 10Ω resistor.",
           "options": {
             "A": "5 ohms",
@@ -1342,6 +1366,7 @@
           "exam_reference": "1981:Q21",
           "question": "The effect of closing the key K in the circuit shown in Fig. 2 would be to",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127861/jamquest/questions/1330.png",
           "diagram_description": "6V battery with 2Ω resistor in series with an 8Ω resistor, and a second 8Ω resistor in parallel switched by key K.",
           "options": {
             "A": "increase the current by 0.6A",
@@ -1373,6 +1398,7 @@
           "exam_reference": "1982:Q9",
           "question": "Which of the circuits illustrated below will give a total resistance of 1Ω?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127867/jamquest/questions/1332.png",
           "diagram_description": "Five resistor combinations of 2Ω, 3Ω, and 6Ω; C connects all three in parallel.",
           "options": {
             "A": "Circuit A (2+3+6 = 11Ω)",
@@ -1389,6 +1415,7 @@
           "exam_reference": "1982:Q27",
           "question": "What is the resultant resistance of the circuit in the figure given below?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127869/jamquest/questions/1333.png",
           "diagram_description": "3Ω resistor in series with two parallel 2Ω resistors and a 4Ω resistor.",
           "options": {
             "A": "11Ω",
@@ -1436,6 +1463,7 @@
           "exam_reference": "1983:Q19",
           "question": "The diagrams in the figure show three circuits. The internal resistances of the batteries are negligible. Which of the currents is the largest?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127878/jamquest/questions/1336.png",
           "diagram_description": "Circuits showing I1 (10V/2Ω=5A), I2 (10V/1Ω=10A), I3 (20V/3Ω=6.7A), I4 (20V/2Ω=10A), I5 (20V/1Ω=20A).",
           "options": {
             "A": "I1",
@@ -1513,6 +1541,7 @@
           "exam_reference": "1983:Q43",
           "question": "Four equal resistors R1, R2, R3 and R4 are connected in series as shown in Fig. 9 below. V1, V2 and V3 are voltmeters connected as indicated. Which of the following relations is CORRECT?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127882/jamquest/questions/1341.png",
           "diagram_description": "Four equal series resistors with V1 across R1, V2 across R2+R3, and V3 across R4.",
           "options": {
             "A": "V1 = V3 = V2 / 2",
@@ -1620,6 +1649,7 @@
           "exam_reference": "1985:Q40",
           "question": "Which of the graphs A–E in the figure represents the current-voltage (I–V) relationship for a cell with internal resistance?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127886/jamquest/questions/1348.png",
           "diagram_description": "Five I vs V graphs; C is a straight line with negative slope -1/r, I-intercept E/r, and V-intercept E.",
           "options": {
             "A": "Graph A",
@@ -1651,6 +1681,7 @@
           "exam_reference": "1986:Q39",
           "question": "In the figure is an accumulator E with negligible internal resistance. If the e.m.f. is 9.0V, then the total current is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127891/jamquest/questions/1350.png",
           "diagram_description": "9.0V accumulator across 5Ω resistor in series with parallel 5Ω and 20Ω resistors.",
           "options": {
             "A": "0.3A",
@@ -1666,6 +1697,7 @@
           "exam_reference": "1986:Q40",
           "question": "In the figure below the value of R is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127901/jamquest/questions/1351.png",
           "diagram_description": "12V battery supplying 2A to a 3Ω resistor in series with parallel 6Ω and R resistors.",
           "options": {
             "A": "3Ω",
@@ -1681,6 +1713,7 @@
           "exam_reference": "1986:Q43",
           "question": "Which of the following arrangements will produce an equivalent resistance of 1.5Ω from three 1Ω resistors?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127911/jamquest/questions/1352.png",
           "diagram_description": "Four circuits of three 1Ω resistors; one has two in parallel (0.5Ω) in series with the third (1Ω).",
           "options": {
             "A": "Circuit A",
@@ -1696,6 +1729,7 @@
           "exam_reference": "1987:Q39",
           "question": "In the figure below, a voltage V is applied across the terminals P and Q. The voltage across the 1Ω resistor is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127925/jamquest/questions/1353.png",
           "diagram_description": "1Ω resistor in series with two parallel 4Ω resistors across voltage V.",
           "options": {
             "A": "V/8",
@@ -1753,6 +1787,7 @@
           "exam_reference": "1988:Q41",
           "question": "In the circuit above, the ammeter reads a current of 3A when R is 5Ω and reads 6A when R is 2Ω. The value of the unknown resistance X is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127929/jamquest/questions/1357.png",
           "diagram_description": "Series circuit with battery, ammeter, unknown resistance X, and variable resistor R.",
           "options": {
             "A": "1Ω",
@@ -1881,6 +1916,7 @@
           "exam_reference": "1990:Q40",
           "question": "Which of the following graphs of current against voltage illustrates Ohm's law?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127934/jamquest/questions/1366.png",
           "diagram_description": "Four I vs V graphs; A is a straight line passing through the origin.",
           "options": {
             "A": "Graph A (straight line through origin)",
@@ -1910,6 +1946,7 @@
           "exam_reference": "1991:Q35",
           "question": "The internal resistance of each of the cells E1 and E2 shown in the figure above is 2Ω. Calculate the total current in the circuit.",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127940/jamquest/questions/1368.png",
           "diagram_description": "Two 2V cells (2Ω internal resistance each) in parallel connected across a 4Ω external resistor.",
           "options": {
             "A": "0.80A",
@@ -1967,6 +2004,7 @@
           "exam_reference": "1992:Q37",
           "question": "The diagram above shows a metre bridge in which two of the arms contain resistance R and 2Ω. A balance point is obtained at 60cm from the left end. Calculate the value of R.",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127941/jamquest/questions/1372.png",
           "diagram_description": "Metre bridge with R in left gap, 2Ω in right gap, balance point at 60cm from left (40cm from right).",
           "options": {
             "A": "1.2Ω",
@@ -1982,6 +2020,7 @@
           "exam_reference": "1992:Q38",
           "question": "The circuit diagram above contains four ammeters W, X, Y and Z. Which of the following statements about the ammeter readings is correct?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127945/jamquest/questions/1373.png",
           "diagram_description": "Series-parallel circuit where W, Y, and Z are in the main branch and X is in one of two parallel branches.",
           "options": {
             "A": "The reading of W is equal to that of Y and twice that of X.",
@@ -2025,6 +2064,7 @@
           "exam_reference": "1993:Q38",
           "question": "The current I in the figure above is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127949/jamquest/questions/1376.png",
           "diagram_description": "12V battery connected across a 1Ω resistor in series with a parallel network of equivalent resistance 2Ω.",
           "options": {
             "A": "4.00A",
@@ -2040,6 +2080,7 @@
           "exam_reference": "1994:Q42",
           "question": "In the figure above, XY is of length 1m. The value of R at balance point Z is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127953/jamquest/questions/1377.png",
           "diagram_description": "Metre bridge XY (100cm) with R and 10Ω in the gaps, balanced at Z.",
           "options": {
             "A": "3.0Ω",
@@ -2055,6 +2096,7 @@
           "exam_reference": "1994:Q45",
           "question": "In the circuit diagram below, calculate the current in the 12-Ω resistor if the cell has an e.m.f. of 12V and an internal resistance of 1Ω.",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127955/jamquest/questions/1378.png",
           "diagram_description": "12V cell (r = 1Ω) connected across parallel 6Ω and 12Ω resistors.",
           "options": {
             "A": "0.8A",
@@ -2140,6 +2182,7 @@
           "exam_reference": "1998:Q40",
           "question": "The total resistance measured at PQ in the diagram below is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127956/jamquest/questions/1384.png",
           "diagram_description": "1Ω resistor, parallel combination of 3Ω and three series 2Ω resistors (6Ω), and another 1Ω resistor in series between P and Q.",
           "options": {
             "A": "18.0Ω",
@@ -2212,6 +2255,7 @@
           "exam_reference": "2000:Q33",
           "question": "In the diagram above, the values of V1 and V2 are respectively",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127957/jamquest/questions/1389.png",
           "diagram_description": "2V cell (r = 1Ω) connected across 3Ω (V1) and 2Ω (V2) resistors in series.",
           "options": {
             "A": "1V and 1/3 V",
@@ -2269,6 +2313,7 @@
           "exam_reference": "2001:Q22",
           "question": "In the diagram above, the current I is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127959/jamquest/questions/1393.png",
           "diagram_description": "6V cell (r = 1Ω) in series with 3Ω resistor and parallel 10Ω and 5Ω resistors.",
           "options": {
             "A": "3/8 A",
@@ -2298,6 +2343,7 @@
           "exam_reference": "2001:Q32",
           "question": "In the circuit diagram above, the ammeter reads a current of 3A when R is 5Ω and 6A when R is 2Ω. Determine the value of x.",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127960/jamquest/questions/1395.png",
           "diagram_description": "Parallel combination of R and unknown resistor x connected to a cell and ammeter.",
           "options": {
             "A": "8Ω",
@@ -2341,6 +2387,7 @@
           "exam_reference": "2002:Q34",
           "question": "From the diagram above, determine the value of the resistance X.",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127962/jamquest/questions/1398.png",
           "diagram_description": "12V battery supplying 2A to 2Ω and 1.5Ω resistors in series with parallel 3Ω and X resistors.",
           "options": {
             "A": "9Ω",
@@ -2356,6 +2403,7 @@
           "exam_reference": "2003:Q30",
           "question": "In the diagram above, what would happen to the current I, if another resistor R2 is connected in parallel to R1?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127964/jamquest/questions/1399.png",
           "diagram_description": "Battery connected across resistor R1 with main current I.",
           "options": {
             "A": "It will increase because the equivalent resistance will increase",
@@ -2441,6 +2489,7 @@
           "exam_reference": "2007:Q17",
           "question": "Three cells each of e.m.f. 1.5V and internal resistance 2.5Ω are connected [in parallel] as shown in the diagram above. Find the net e.m.f. and the internal resistance.",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127965/jamquest/questions/1405.png",
           "diagram_description": "Three identical 1.5V, 2.5Ω cells connected in parallel.",
           "options": {
             "A": "4.5V, 7.50Ω",
@@ -2485,6 +2534,7 @@
           "exam_reference": "2009:Q40",
           "question": "Calculate the e.m.f. of the cell in the above circuit if its internal resistance is negligible.",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127968/jamquest/questions/1408.png",
           "diagram_description": "Cell supplying 4.0A total current across parallel 3Ω and 6Ω resistors.",
           "options": {
             "A": "12V",
@@ -2514,6 +2564,7 @@
           "exam_reference": "2010:Q36",
           "question": "The diagram above shows a balanced metre bridge, the value of x is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127971/jamquest/questions/1410.png",
           "diagram_description": "Metre bridge with two parallel 8Ω resistors (4Ω) in left gap, 8Ω in right gap, balance length x from left.",
           "options": {
             "A": "66.7cm",
@@ -2557,6 +2608,7 @@
           "exam_reference": "2011:Q34",
           "question": "In the circuit above, three resistors 2Ω, 4Ω and 12Ω are connected in parallel and a 12V battery is connected across the combination. The current flowing through the 12Ω resistor is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127974/jamquest/questions/1413.png",
           "diagram_description": "2Ω, 4Ω, and 12Ω resistors connected in parallel across a 12V battery.",
           "options": {
             "A": "3.2A",
@@ -2586,6 +2638,7 @@
           "exam_reference": "2012:Q39",
           "question": "Six identical cells, each of e.m.f. 2V, are connected as shown above. The effective e.m.f. of the cell is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127999/jamquest/questions/1415.png",
           "diagram_description": "Six 2V cells in series with one cell reversed in polarity.",
           "options": {
             "A": "0V",
@@ -2970,6 +3023,7 @@
           "exam_reference": "1984:Q46",
           "question": "In the diagram above (Fig. 7), X and Y are resistances 4Ω and 6Ω respectively [connected in parallel]. If power dissipation in X is 10W, then power dissipation in Y is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796128001/jamquest/questions/1441.png",
           "diagram_description": "Resistors X (4Ω) and Y (6Ω) connected in parallel across a cell.",
           "options": {
             "A": "2.4W",
@@ -3016,6 +3070,7 @@
           "exam_reference": "1985:Q44",
           "question": "In the figure, a current I passes through the parallel combination [5Ω and 10Ω]. If the power dissipated in the 5 ohm resistor is 40W, then the power dissipated in the 10Ω resistor is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796128002/jamquest/questions/1444.png",
           "diagram_description": "5Ω and 10Ω resistors connected in parallel.",
           "options": {
             "A": "10W",
@@ -3103,6 +3158,7 @@
           "exam_reference": "1989:Q42",
           "question": "Which of the following correctly represents the relationship between the temperature rise θ and the current I in an experiment to illustrate the heating effect of the electric current?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796128007/jamquest/questions/1450.png",
           "diagram_description": "Four graphs of θ vs I (or I²); since θ ∝ I², θ vs I is an upward-curving parabola from the origin (and θ vs I² is a straight line).",
           "options": {
             "A": "Graph A",
@@ -3160,6 +3216,7 @@
           "exam_reference": "1991:Q40",
           "question": "In the above circuit, the [2A] fuse wire melts when",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796128032/jamquest/questions/1454.png",
           "diagram_description": "36V battery in series with 2A fuse, 14Ω resistor, and 6Ω resistor which can be short-circuited by key K.",
           "options": {
             "A": "K is opened",
@@ -3245,6 +3302,7 @@
           "exam_reference": "1995:Q41",
           "question": "The diagram below shows two similar bulbs X and Y connected [in parallel] to a suitable power supply with F as an appropriate fuse rating. If the filament of X breaks, then the",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796128038/jamquest/questions/1460.png",
           "diagram_description": "Bulbs X and Y in parallel across a power supply with fuse F in the main line.",
           "options": {
             "A": "Brightness of Y will reduce",
@@ -3330,6 +3388,7 @@
           "exam_reference": "1999:Q42",
           "question": "In the diagram below, if the internal resistance of the cell is zero, the ratio of the power P1 and P2 dissipated by R1 and R2 respectively is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796128043/jamquest/questions/1466.png",
           "diagram_description": "Resistors R1 and R2 connected in parallel across a cell of negligible internal resistance.",
           "options": {
             "A": "R2 / R1",
@@ -3444,6 +3503,7 @@
           "exam_reference": "2003:Q28",
           "question": "In the diagram above, if each of the [three 2Ω] resistors can dissipate a maximum of 18W without becoming excessively heated, what is the maximum power the circuit can dissipate?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796128048/jamquest/questions/1474.png",
           "diagram_description": "2Ω resistor in series with two parallel 2Ω resistors.",
           "options": {
             "A": "27W",
@@ -3473,6 +3533,7 @@
           "exam_reference": "2004:Q45",
           "question": "In the diagram below, the ratio of the electric power dissipated in the 6Ω and 3Ω resistors respectively is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796128055/jamquest/questions/1476.png",
           "diagram_description": "6Ω and 3Ω resistors connected in parallel across a 12V supply.",
           "options": {
             "A": "2:3",
@@ -3949,6 +4010,7 @@
           "exam_reference": "1979:Q33",
           "question": "The figure shows a current I flowing in a copper wire situated in the magnetic field existing between the pole-pieces of a horse-shoe magnet. Which of the following statements is correct?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796128059/jamquest/questions/1509.png",
           "diagram_description": "Vertical wire carrying upward current I between North (left) and South (right) magnetic poles.",
           "options": {
             "A": "The wire will experience a force in the direction into the paper.",
@@ -4010,6 +4072,7 @@
           "exam_reference": "1980:Q38",
           "question": "In the diagram below a straight vertical wire is placed between two opposite magnetic poles which are separated horizontally by a short distance. If a current is passed down the wire, in which direction will the wire move?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796128062/jamquest/questions/1513.png",
           "diagram_description": "Vertical wire carrying downward current between North (left) and South (right) magnetic poles.",
           "options": {
             "A": "Towards the observer",
@@ -4116,6 +4179,7 @@
           "exam_reference": "1983:Q33",
           "question": "Each of the diagrams in the figure represents two current-carrying conductors situated close to each other. In which two diagrams are the forces between the two wires attractive?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796128063/jamquest/questions/1520.png",
           "diagram_description": "Five pairs of parallel wires I–V showing current directions; I and III show currents flowing in the same direction.",
           "options": {
             "A": "I and V",
@@ -4132,6 +4196,7 @@
           "exam_reference": "1983:Q40",
           "question": "In the figure above, QR is a vertical conductor and the current I flows from R to Q (upwards). P is a point on the horizontal plane and is to the South of the wire. The direction of the magnetic field at P due to the current is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796128066/jamquest/questions/1521.png",
           "diagram_description": "Vertical wire QR carrying upward current I with point P directly South of the wire.",
           "options": {
             "A": "Upward",
@@ -4163,6 +4228,7 @@
           "exam_reference": "1984:Q34",
           "question": "A short bar magnet is placed in the earth's magnetic field as shown in the figure. Which of the points I, II and III is (are) possible position(s) of a neutral point?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796128068/jamquest/questions/1523.png",
           "diagram_description": "Bar magnet aligned in Earth's magnetic field with points I, II, III marked around it.",
           "options": {
             "A": "I only",
@@ -4179,6 +4245,7 @@
           "exam_reference": "1984:Q50",
           "question": "The figure below represents an insulated cylindrical coil of copper wire wound round a paper tube. The ends of the coil are connected to a sensitive galvanometer. When a magnet was plunged into the coil it was observed that the galvanometer needle gave a deflection. Which of the following correctly describes this experiment?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796128071/jamquest/questions/1524.png",
           "diagram_description": "Bar magnet being plunged into a solenoid connected to a galvanometer.",
           "options": {
             "A": "The effect illustrated is induced electromotive force.",
@@ -4297,6 +4364,7 @@
           "exam_reference": "1986:Q47",
           "question": "The diagrams below depict the current induced in a coil as a result of the relative motion between it and a bar magnet. Which of the diagrams illustrates the correct direction of the induced current?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796128074/jamquest/questions/1532.png",
           "diagram_description": "Four coil-and-magnet diagrams; A shows North pole approaching coil inducing anticlockwise current (North polarity) opposing motion.",
           "options": {
             "A": "Diagram A",
@@ -4382,6 +4450,7 @@
           "exam_reference": "1988:Q37",
           "question": "The wire X in the figure above is at right angles to the plane of the paper and carries a current into the paper. At which of the points labelled 1–4 will the magnetic flux density due to this current be in the same direction as that of the horizontal component of the earth's magnetic field?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796128076/jamquest/questions/1538.png",
           "diagram_description": "Wire X carrying current into the page with points 1 (North), 2 (East), 3 (West), 4 (South) around it.",
           "options": {
             "A": "1",
@@ -4467,6 +4536,7 @@
           "exam_reference": "1989:Q45",
           "question": "The figure above shows a conductor PQ carrying a current I in the direction shown. At a particular position near the conductor is a compass needle K. Neglecting the earth's magnetic field, the compass needle will",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796128078/jamquest/questions/1544.png",
           "diagram_description": "Straight conductor PQ carrying current I with nearby compass needle K.",
           "options": {
             "A": "Settle in any direction",
@@ -4552,6 +4622,7 @@
           "exam_reference": "1992:Q31",
           "question": "The diagram below represents the field pattern obtained by bringing the poles of two magnets near each other. The poles must be",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796128081/jamquest/questions/1550.png",
           "diagram_description": "Repulsive magnetic field lines with arrows pointing inward towards both facing poles.",
           "options": {
             "A": "N–N poles",
@@ -4581,6 +4652,7 @@
           "exam_reference": "1992:Q43",
           "question": "PQRS is a rectangular coil with PQ perpendicular to the magnetic field as shown in the diagram. If a current flows in the direction PQRS, in what direction will the side PQ move?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796128082/jamquest/questions/1552.png",
           "diagram_description": "Rectangular coil PQRS between magnetic poles with current flowing along PQRS.",
           "options": {
             "A": "Upwards",
@@ -4596,6 +4668,7 @@
           "exam_reference": "1993:Q33",
           "question": "A horizontal component of the earth's magnetic field and the magnetic field of a straight wire X carrying current into the plane of a paper interact. Which of the following figures correctly illustrates the resultant magnetic field pattern in the horizontal plane?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796128085/jamquest/questions/1553.png",
           "diagram_description": "Four resultant magnetic field patterns; A shows a neutral point where the wire's clockwise field opposes the Earth's horizontal field.",
           "options": {
             "A": "Diagram A",
@@ -4709,6 +4782,7 @@
           "exam_reference": "1999:Q28",
           "question": "The diagram below shows a magnet X with its South pole moved along a soft-iron bar PQ in the direction shown [from P to Q]. After some time, the poles at P and Q respectively are",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796128089/jamquest/questions/1561.png",
           "diagram_description": "Single-touch magnetization of bar PQ stroked from P to Q using the South pole of magnet X.",
           "options": {
             "A": "North-North",
@@ -4766,6 +4840,7 @@
           "exam_reference": "2000:Q47",
           "question": "If current flows in the direction of the arrows in the solenoid above, the North pole is at",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796128091/jamquest/questions/1565.png",
           "diagram_description": "Solenoid with ends P and Q where current viewed from end Q flows anticlockwise.",
           "options": {
             "A": "P",
@@ -4795,6 +4870,7 @@
           "exam_reference": "2001:Q30",
           "question": "The diagram above shows a closed square box of side 0.5m in a uniform electric field E in the direction shown by the arrows. What is the flux Φ for the box?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796128093/jamquest/questions/1567.png",
           "diagram_description": "Closed square/cubic box of side 0.5m in a uniform field E.",
           "options": {
             "A": "0.5E",
@@ -5020,6 +5096,7 @@
           "exam_reference": "2006:Q30",
           "question": "Which of the following diagrams represents the magnetic field of two isolated unlike poles?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796128095/jamquest/questions/1583.png",
           "diagram_description": "Four magnetic field diagrams; C shows attractive field lines running directly from N pole to S pole.",
           "options": {
             "A": "Diagram A",
@@ -5161,6 +5238,7 @@
           "exam_reference": "2014:Q42",
           "question": "The diagram above is that of",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796128103/jamquest/questions/1593.png",
           "diagram_description": "Transformer with fewer turns on primary (input) coil and more turns on secondary (output) coil.",
           "options": {
             "A": "a step-up transformer",
@@ -5205,6 +5283,7 @@
           "exam_reference": "2015:Q44",
           "question": "In the diagram below, the neutral point is at",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796128107/jamquest/questions/1596.png",
           "diagram_description": "Two like poles facing each other with zero-flux point marked X midway between them.",
           "options": {
             "A": "S",
@@ -5542,6 +5621,7 @@
           "exam_reference": "2001:Q37",
           "question": "Which of the following graphs correctly represents the variation of mass of a given material deposited with time for constant current in Faraday's law of electrolysis?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796128110/jamquest/questions/1619.png",
           "diagram_description": "Four m vs t graphs; C is a straight line passing through the origin.",
           "options": {
             "A": "Graph A",

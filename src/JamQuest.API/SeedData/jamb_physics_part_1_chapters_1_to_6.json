@@ -258,6 +258,7 @@
           "exam_reference": "1990:Q1",
           "question": "What is the reading of the vernier scale above?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127332/jamquest/questions/17.png",
           "diagram_description": "Vernier scale reading main scale at 1.80cm and vernier scale at 0.08cm.",
           "options": {
             "A": "1.88cm",
@@ -329,6 +330,7 @@
           "exam_reference": "1994:Q1",
           "question": "What is the reading of the vernier calipers shown above?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127435/jamquest/questions/22.png",
           "diagram_description": "Vernier caliper showing main scale at 1.30cm and 9th vernier mark coinciding.",
           "options": {
             "A": "1.79cm",
@@ -414,6 +416,7 @@
           "exam_reference": "2003:Q4",
           "question": "The length of a piece of glass block was measured by means of a vernier calliper as shown above. The length of a glass block is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127441/jamquest/questions/28.png",
           "diagram_description": "Vernier caliper showing main scale at 1.60cm and 4th vernier division aligned.",
           "options": {
             "A": "1.63cm",
@@ -597,6 +600,7 @@
           "exam_reference": "2015:Q33",
           "question": "From the diagram above, the measuring accuracy of the micrometer screw gauge is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127442/jamquest/questions/41.png",
           "diagram_description": "Micrometer screw gauge showing 4.0mm on sleeve and 16 on thimble.",
           "options": {
             "A": "4.70mm",
@@ -705,6 +709,7 @@
           "exam_reference": "1979:Q49",
           "question": "The figure below shows the velocity-time graph of a car which starts from rest and is accelerated uniformly at the rate of 3m sec⁻² for 5 seconds. It attains a velocity which is maintained for 1 minute, another 3 seconds. Calculate the total distance covered",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127444/jamquest/questions/48.png",
           "diagram_description": "Trapezoidal velocity-time graph starting from origin, accelerating to peak velocity v over 5s, maintaining constant velocity for 60s, and decelerating to rest over 3s.",
           "options": {
             "A": "900 metres",
@@ -736,6 +741,7 @@
           "exam_reference": "1980:Q23",
           "question": "What is the acceleration of a particle whose motion is graphically displayed in the above figure?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127445/jamquest/questions/50.png",
           "diagram_description": "Velocity-time graph starting at (0, 2) and rising linearly to (10, 10).",
           "options": {
             "A": "0.67ms⁻²",
@@ -797,6 +803,7 @@
           "exam_reference": "1982:Q12",
           "question": "Two taxis leave Benin and Agbor some 80km apart at 1200hr (Fig. 1). From the distance time graph shown, [find] the distance of their meeting point P from Benin, and the time of their meeting are",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127446/jamquest/questions/54.png",
           "diagram_description": "Distance-time graph showing one taxi starting from Agbor (80km) at t=0 towards 0km at t=3hr, and another starting from Benin (0km) at t=0.5hr towards 80km at t=2hr, intersecting at P.",
           "options": {
             "A": "27km, 1218hr",
@@ -888,6 +895,7 @@
           "exam_reference": "1985:Q5",
           "question": "The graph above describes the motion of a particle. The acceleration of the particle during the motion is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127449/jamquest/questions/60.png",
           "diagram_description": "Velocity-time graph rising linearly from (0, 2) to (2, 10) and then remaining constant at 10 ms⁻¹ from t=2s to t=5s.",
           "options": {
             "A": "0.00ms⁻²",
@@ -947,6 +955,7 @@
           "exam_reference": "1987:Q3",
           "question": "The velocity-time graph above describes the motion of a particle between two points P and Q. What is the distance between P and Q?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127453/jamquest/questions/64.png",
           "diagram_description": "Grid velocity-time graph broken into 4 segments: triangle from (0,0) to (1,4), trapezium from (1,4) to (2,6), rectangle from (2,6) to (3.5,6), and trapezium from (3.5,6) to (4,2).",
           "options": {
             "A": "17.0m",
@@ -976,6 +985,7 @@
           "exam_reference": "1988:Q9",
           "question": "The figure above show the displacement-time graphs for three different motions. Which of the following statements is correct?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127454/jamquest/questions/66.png",
           "diagram_description": "Displacement X(m) vs time t(s) graph showing line 1 horizontal, line 2 sloping downwards, and line 3 sloping steeply upwards.",
           "options": {
             "A": "Graph 2 corresponds to the highest velocity",
@@ -1005,6 +1015,7 @@
           "exam_reference": "1989:Q5",
           "question": "Which of the following graphs represents motion with uniform velocity?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127456/jamquest/questions/68.png",
           "diagram_description": "Four graphs: A (Velocity-Time sloping down), B (Displacement-Time sloping up), C (Velocity-Time sloping up), D (Displacement-Time horizontal line).",
           "options": {
             "A": "Graph A (Velocity vs Time sloping downwards)",
@@ -1034,6 +1045,7 @@
           "exam_reference": "1990:Q6",
           "question": "What is the average velocity of the sprinter whose velocity-time graph is shown in the figure above?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127459/jamquest/questions/70.png",
           "diagram_description": "Trapezoidal velocity-time graph rising from (0,0) to (2,10), constant at 10ms⁻¹ from t=2s to t=8s, and dropping to (10,0).",
           "options": {
             "A": "85.0ms⁻¹",
@@ -1091,6 +1103,7 @@
           "exam_reference": "1993:Q3",
           "question": "The diagram above shows a velocity-time graph representing the motion of a car. Find the total distance covered during the acceleration and the retardation periods of the motion.",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127460/jamquest/questions/74.png",
           "diagram_description": "Trapezoidal velocity-time graph accelerating from (0,0) to (10,10), constant at 10ms⁻¹ until t=40s, and decelerating to (50,0).",
           "options": {
             "A": "75m",
@@ -1148,6 +1161,7 @@
           "exam_reference": "1994:Q7",
           "question": "A stone thrown vertically upwards returns to the ground. Which of the following figures represents the velocity-time graph?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127463/jamquest/questions/78.png",
           "diagram_description": "Four V-t graphs for vertical throw and return: A (V-shape above axis), B (straight line starting at +V, crossing 0 at T, reaching -V at 2T), C (inverted V), D (linear drop to 0 at T then jump).",
           "options": {
             "A": "Graph A (V-shaped curve)",
@@ -1177,6 +1191,7 @@
           "exam_reference": "1995:Q6",
           "question": "The velocity-time graph of a body moving in a straight line and decelerating uniformly to rest is represented by",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127466/jamquest/questions/80.png",
           "diagram_description": "Four V-t graphs: A (curve), B (horizontal then drop), C (straight line sloping downwards from positive V to the time axis), D (sloping upwards).",
           "options": {
             "A": "Graph A",
@@ -1234,6 +1249,7 @@
           "exam_reference": "1999:Q7",
           "question": "The diagram above shows the velocity-time graph of a vehicle. Its acceleration and retardation respectively are",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127468/jamquest/questions/84.png",
           "diagram_description": "Trapezoidal V-t graph rising from (0,0) to (20,80), flat from 20s to 50s, and dropping to (90,0).",
           "options": {
             "A": "8.0ms⁻², 4.0ms⁻²",
@@ -1347,6 +1363,7 @@
           "exam_reference": "2010:Q3",
           "question": "The diagram above shows a velocity-time graph. The statement that is true about this motion is that the car",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127469/jamquest/questions/92.png",
           "diagram_description": "Trapezoidal V-t graph labeled O, E, F, G, H where EF slopes up, FG is horizontal, and GH slopes down.",
           "options": {
             "A": "decelerates between points F and H.",
@@ -1418,6 +1435,7 @@
           "exam_reference": "2012:Q5",
           "question": "From the velocity-time graph shown above, which of the following quantities CANNOT be determined?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127470/jamquest/questions/97.png",
           "diagram_description": "Velocity-time graph starting at (0, 60), horizontal until t=20s, and dropping linearly to (25, 0).",
           "options": {
             "A": "Deceleration",
@@ -1489,6 +1507,7 @@
           "exam_reference": "2014:Q6",
           "question": "From the diagram above, the region of zero acceleration is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127472/jamquest/questions/102.png",
           "diagram_description": "Velocity-time graph with segments MN (sloping up), NS (horizontal), SP (sloping up), and PQ (sloping down).",
           "options": {
             "A": "MN.",
@@ -1518,6 +1537,7 @@
           "exam_reference": "2015:Q26",
           "question": "Which of the velocity-time graphs shows uniform acceleration of a body from rest?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127474/jamquest/questions/104.png",
           "diagram_description": "Four V-t graphs: A (horizontal line), B (sloping line starting above origin), C (straight line starting from origin (0,0)), D (curve).",
           "options": {
             "A": "Graph A (Horizontal line)",
@@ -1655,6 +1675,7 @@
           "exam_reference": "1982:Q48",
           "question": "A body of mass 10kg on a smooth inclined plane is connected over a smooth pulley to a mass of 15kg as shown (Fig. 13). The acceleration of the system is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127475/jamquest/questions/113.png",
           "diagram_description": "10kg mass on an inclined plane at 30° connected via a smooth pulley to a vertically hanging 15kg mass.",
           "options": {
             "A": "1/4 g",
@@ -1943,6 +1964,7 @@
           "exam_reference": "1998:Q7",
           "question": "In an experiment, a constant force is applied to several masses (m) and the corresponding accelerations (a) are measured. Which of the following graphs correctly represents the experiment?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127476/jamquest/questions/133.png",
           "diagram_description": "Four graphs: I (a vs m sloping down linearly), II (a vs 1/m sloping down), III (a vs 1/m linear through origin), IV (a vs m hyperbola curving down).",
           "options": {
             "A": "III and IV only",
@@ -2308,6 +2330,7 @@
           "exam_reference": "1986:Q16",
           "question": "A ball attached to one end of a string moves anticlockwise around a circle whose centre is O. If the string suddenly breaks when the ball is at point P, along which of the following paths will it move?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127478/jamquest/questions/158.png",
           "diagram_description": "Circle with centre O and ball at rightmost point P moving anticlockwise; paths A (outward radial), B (upward tangent), C (inward radial), D (curved).",
           "options": {
             "A": "Path A (radially outward)",
@@ -2323,6 +2346,7 @@
           "exam_reference": "1988:Q1",
           "question": "Which of the following diagrams correctly represents the relationship between the time (T) of swing of a simple pendulum and its length (L)?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127482/jamquest/questions/159.png",
           "diagram_description": "Four graphs: A (L vs T curve), B (T² vs L straight line through origin), C (T² vs 1/L curve), D (L vs T curve).",
           "options": {
             "A": "Graph A (L vs T)",
@@ -2338,6 +2362,7 @@
           "exam_reference": "1989:Q6",
           "question": "A simple pendulum of mass, m moves along an arc of a circle radius R in a vertical plane as shown in the figure above. What is the work done by gravity in a downward swing through the angle θ to 0°?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127484/jamquest/questions/160.png",
           "diagram_description": "Simple pendulum of length R displaced by angle θ from vertical.",
           "options": {
             "A": "mgRsinθ",
@@ -2535,6 +2560,7 @@
           "exam_reference": "2007:Q50",
           "question": "From the diagram above, the bob of the pendulum has the fastest speed at",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127485/jamquest/questions/174.png",
           "diagram_description": "Simple pendulum swinging between extremes W and Z, passing through mid-points Y and lowest equilibrium point X.",
           "options": {
             "A": "W.",
@@ -3043,6 +3069,7 @@
           "exam_reference": "1978:Q13",
           "question": "In the diagram below, what is the value of W?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127487/jamquest/questions/209.png",
           "diagram_description": "Suspended horizontal beam with upward tension T=20N at distance 1m left of pivot G, 25N downward at 2m left of G, and W downward at 1m right of G.",
           "options": {
             "A": "5N",
@@ -3059,6 +3086,7 @@
           "exam_reference": "1979:Q25",
           "question": "A uniform beam HK of length 10m and weighing 200N is supported at both ends as shown. A man weighing 1000N stands at a point P on the beam. If the reactions at H and K are respectively 800N and 400N, then the distance HP is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127491/jamquest/questions/210.png",
           "diagram_description": "Uniform beam HK of length 10m supported at ends H (800N) and K (400N), with 200N weight at midpoint (5m) and 1000N man at P distance x from H.",
           "options": {
             "A": "4m",
@@ -3075,6 +3103,7 @@
           "exam_reference": "1979:Q39",
           "question": "The figure shows a see-saw which is exactly in balance. The weights of the people sitting on it are 50kg, Xkg and 15kg as shown. They sit at distances of 1 1/2 m, 1 1/2 m and 2m from the pivot respectively. The value of X is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127492/jamquest/questions/211.png",
           "diagram_description": "See-saw balanced at pivot with 50kg at 1.5m on the left, Xkg at 1.5m on the right, and 15kg at 2m on the right.",
           "options": {
             "A": "30",
@@ -3121,6 +3150,7 @@
           "exam_reference": "1980:Q31",
           "question": "In the above diagram MN is perpendicular to ON and MP. What is the difference between the moment about N of the force of 20 newtons applied along MP and its moment about O?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127494/jamquest/questions/214.png",
           "diagram_description": "Vertical wall ON (0.3m) with horizontal arm MN (0.5m) and 20N downward weight suspended at M.",
           "options": {
             "A": "Zero",
@@ -3152,6 +3182,7 @@
           "exam_reference": "1981:Q41",
           "question": "A particle is under the action of three forces in equilibrium. Two of the forces are as shown in Fig. 5 [40N upward P and 40N rightward Q]. The third force is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127496/jamquest/questions/216.png",
           "diagram_description": "Two perpendicular forces P (40N vertically up) and Q (40N horizontally right).",
           "options": {
             "A": "80N along P",
@@ -3168,6 +3199,7 @@
           "exam_reference": "1982:Q28",
           "question": "A body is acted on by forces applied at points P and Q as shown. Their resultant is equal to",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127498/jamquest/questions/217.png",
           "diagram_description": "4N force acting North and 6N force acting East.",
           "options": {
             "A": "2√2N in a direction N 56° E",
@@ -3184,6 +3216,7 @@
           "exam_reference": "1982:Q29",
           "question": "A uniform beam PQ of mass 20kg and length 5m is balanced as shown (Fig. 8). A man of weight 800 N stands at M such that QM = 2m. The reactions at P and Q respectively are (take g = 10ms⁻²)",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127499/jamquest/questions/218.png",
           "diagram_description": "Uniform beam PQ of length 5m supported at P and Q, with 200N beam weight at midpoint (2.5m from P) and 800N man at M (3m from P, 2m from Q).",
           "options": {
             "A": "300 N and 500 N",
@@ -3200,6 +3233,7 @@
           "exam_reference": "1982:Q46",
           "question": "In the given diagram (Fig. 11), the values of the vertically suspended weight W and angle X are",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127501/jamquest/questions/219.png",
           "diagram_description": "Triangle of forces with vertical side W, horizontal side 3kgf, and hypotenuse 5kgf making angle X with the vertical.",
           "options": {
             "A": "2kgf, 30.9°",
@@ -3216,6 +3250,7 @@
           "exam_reference": "1983:Q3",
           "question": "Consider the three forces acting at O and in equilibrium as shown in Fig. 1. Which of the following equations is/are CORRECT? I. P1 cosθ1 = P2 cosθ2 II. P3 = P1 cosθ1 + P2 cosθ2 III. P1 sinθ1 = P2 sinθ2",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127503/jamquest/questions/220.png",
           "diagram_description": "Three concurrent forces at O: P3 horizontally left, P1 at angle θ1 above horizontal right, P2 at angle θ2 below horizontal right.",
           "options": {
             "A": "I only",
@@ -3232,6 +3267,7 @@
           "exam_reference": "1983:Q25",
           "question": "Which of the diagrams in Fig. 5 gives the correct resultant R of two vectors P and Q?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127504/jamquest/questions/221.png",
           "diagram_description": "Five parallelogram vector diagrams I to V showing vectors P, Q, and diagonal R.",
           "options": {
             "A": "I",
@@ -3248,6 +3284,7 @@
           "exam_reference": "1984:Q2",
           "question": "In Fig. 1, PT is a uniform metre rule pivoted at R, the 70cm mark. Two forces 0.1N and 0.4N are applied at Q, the 60cm mark and S, the 85cm mark. If the metre rule is kept in equilibrium by the forces and its weight, then the weight of the metre rule is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127505/jamquest/questions/222.png",
           "diagram_description": "Uniform metre rule pivoted at 70cm mark, with 0.1N at 60cm, 0.4N at 85cm, and weight W at 50cm.",
           "options": {
             "A": "0.25 N",
@@ -3264,6 +3301,7 @@
           "exam_reference": "1984:Q21",
           "question": "A body of mass 5kg initially at rest is acted upon by two mutually perpendicular forces 12N and 5N as shown in Fig.3. If the particle moves in the direction OA, calculate the magnitude of the acceleration.",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127507/jamquest/questions/223.png",
           "diagram_description": "Right-angled force diagram with 12N vertical, 5N horizontal, and diagonal resultant OA.",
           "options": {
             "A": "0.40ms⁻²",
@@ -3310,6 +3348,7 @@
           "exam_reference": "1985:Q11",
           "question": "In the figure above. MN is a light uniform metre rule pivoted at O, the 80cm mark. A load of mass 3.0kg is suspended on the rule at L, the 10cm mark. If the rule is kept in equilibrium by a string RP, fixed at P and attached to the rule at R, the 20cm mark, then the tension T in the string is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127510/jamquest/questions/226.png",
           "diagram_description": "Metre rule MN pivoted at 80cm mark O, 3.0kg load at 10cm mark L, and inclined string at 30° attached at 20cm mark R.",
           "options": {
             "A": "3.0N",
@@ -3340,6 +3379,7 @@
           "exam_reference": "1986:Q9",
           "question": "A uniform metre rule QR is balanced on a knife edge which is 55cm from R. when a mass of 10g is hung at P as shown in Fig. 2, the mass of the metre rule is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127511/jamquest/questions/228.png",
           "diagram_description": "Metre rule QR pivoted at 45cm from Q (55cm from R), with 10g mass hung at 10cm from Q.",
           "options": {
             "A": "550g",
@@ -3355,6 +3395,7 @@
           "exam_reference": "1986:Q10",
           "question": "In Fig. 1, F1, F2, F3, acting at O are in equilibrium. If the magnitude of F1 is 10.0N and the magnitude of F2 is 5.0N, find the magnitude of F3.",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127512/jamquest/questions/229.png",
           "diagram_description": "Three forces F1 (10N at 60° above horizontal), F2 (5N horizontal right), and equilibrant F3.",
           "options": {
             "A": "26.4 N",
@@ -3384,6 +3425,7 @@
           "exam_reference": "1987:Q5",
           "question": "The figure shows two masses m1 and m2 in equilibrium under gravity. The tension in the upper string is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127514/jamquest/questions/231.png",
           "diagram_description": "Mass Q1 (m1) suspended from ceiling by upper string, with Q2 (m2) hanging below Q1 by a lower string.",
           "options": {
             "A": "(m1 - m2)g",
@@ -3427,6 +3469,7 @@
           "exam_reference": "1988:Q10",
           "question": "The figures above show three different ways of hanging a heavy picture from a hook. The tension in the string would be",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127516/jamquest/questions/234.png",
           "diagram_description": "Three picture-hanging string configurations: X (angle 60° to vertical), Y (wider angle 120°), Z (vertical parallel strings).",
           "options": {
             "A": "Greatest in X",
@@ -3456,6 +3499,7 @@
           "exam_reference": "1989:Q4",
           "question": "The figure above shows a uniform circular object, Centre R and diameter PS. A circular section, centre Q and diameter PR is cut away from it. If PQRS is a straight line, where is the centre of gravity of the figure?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127517/jamquest/questions/236.png",
           "diagram_description": "Large circle of diameter PS and centre R with smaller circular hole of diameter PR and centre Q cut out on the left half.",
           "options": {
             "A": "Q",
@@ -3471,6 +3515,7 @@
           "exam_reference": "1990:Q3",
           "question": "Two horizontal forces, 10N and 8N and another force F, inclined at 30° to the vertical acting as shown in the diagram above, keep the body P in equilibrium. The weight of the body is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127519/jamquest/questions/237.png",
           "diagram_description": "Block P acted upon by 10N left, 8N right, downward weight W, and force F at 30° to vertical.",
           "options": {
             "A": "2√3 / 3 N",
@@ -3500,6 +3545,7 @@
           "exam_reference": "1990:Q8",
           "question": "A force of 5N acts at a point Y on a rod XYZ as shown in the diagram above. If XY is 2m, what is the moment of the force about point X?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127524/jamquest/questions/239.png",
           "diagram_description": "Rod XYZ with a 5N force acting along the line of the rod from Y towards Z.",
           "options": {
             "A": "0Nm",
@@ -3529,6 +3575,7 @@
           "exam_reference": "1991:Q6",
           "question": "Find the tension T1 in the diagram above if the system is in equilibrium. [g = 10ms⁻²]",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127526/jamquest/questions/241.png",
           "diagram_description": "10kg mass suspended by horizontal string T1 and inclined string T2 at 30° to vertical.",
           "options": {
             "A": "200 / √3 N",
@@ -3558,6 +3605,7 @@
           "exam_reference": "1992:Q7",
           "question": "A uniform light rod is kept in horizontal equilibrium under the influence of four forces as shown above. Which of the following equations correctly represents the condition of equilibrium for the rod?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127528/jamquest/questions/243.png",
           "diagram_description": "Rod pivoted at fulcrum with downward forces F1 (distance a), F2 (distance b) on left, and F3 (distance c), F4 (distance d) on right.",
           "options": {
             "A": "F1 + F2 = F3 + F4",
@@ -3587,6 +3635,7 @@
           "exam_reference": "1993:Q11",
           "question": "In the figure, the weight X is held in position by pulling the rope KLM in the direction LM. Which of the following diagrams shows the force triangle?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127530/jamquest/questions/245.png",
           "diagram_description": "Weight X suspended from K, pulled horizontally right by rope LM, with four force triangles A, B, C, D.",
           "options": {
             "A": "Triangle A",
@@ -3602,6 +3651,7 @@
           "exam_reference": "1993:Q12",
           "question": "In the diagram above, a lever of length 200m is used to lift a load of mass 180kg. The pivot at P is 120m from the load. What minimum force must be applied at the end of the lever? [g = 10ms⁻²]",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127532/jamquest/questions/246.png",
           "diagram_description": "Lever of length 200m with 180kg load at one end, pivot P at 120m from load, and effort F at 80m from P.",
           "options": {
             "A": "9N",
@@ -3631,6 +3681,7 @@
           "exam_reference": "1994:Q8",
           "question": "The diagram above shows a uniform wood of weight 200N and length 50 m. It is pivoted at one end and suspended by a cord at the other end at an angle of 30° to the wood. Calculate the tension in the cord if the wood is horizontal.",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127542/jamquest/questions/248.png",
           "diagram_description": "Horizontal beam pivoted at left end, 200N weight at center, and cord at right end inclined at 30°.",
           "options": {
             "A": "100N",
@@ -3646,6 +3697,7 @@
           "exam_reference": "1995:Q3",
           "question": "In the diagram above, P, Q and R are vectors. Which of the following options gives the correct relationship between the vectors?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127545/jamquest/questions/249.png",
           "diagram_description": "Vector triangle where Q and R are head-to-tail and P is drawn from the tail of Q to the head of R.",
           "options": {
             "A": "P = Q + R",
@@ -3661,6 +3713,7 @@
           "exam_reference": "1995:Q4",
           "question": "The value of T in the figure above is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127546/jamquest/questions/250.png",
           "diagram_description": "30N weight suspended symmetrically by two strings each at 30° to the horizontal.",
           "options": {
             "A": "10.0N",
@@ -3690,6 +3743,7 @@
           "exam_reference": "1997:Q9",
           "question": "For what value of θ are the forces in the diagram above in equilibrium?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127547/jamquest/questions/252.png",
           "diagram_description": "Three forces in equilibrium: 6N downward, 6√3N horizontally right, and 12N at angle θ to the vertical.",
           "options": {
             "A": "15°",
@@ -3705,6 +3759,7 @@
           "exam_reference": "1997:Q11",
           "question": "A uniform light beam XZ is hinged at X and kept in equilibrium by the forces T and F as shown in the diagram above. If XO = 20cm and OY = 30cm, express T in terms of F.",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127548/jamquest/questions/253.png",
           "diagram_description": "Horizontal beam XZ hinged at X, with string T at 30° attached at O (20cm from X) and downward force F at Y (30cm from O).",
           "options": {
             "A": "T = 2√3 F / 3",
@@ -3734,6 +3789,7 @@
           "exam_reference": "1998:Q3",
           "question": "A body on the ground is acted on by a force of 10N at a point P as shown in the diagram above [60° North of East]. What force is needed to stop the body from moving eastward?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127550/jamquest/questions/255.png",
           "diagram_description": "10N force acting at 60° above the East axis.",
           "options": {
             "A": "5N in the direction of East",
@@ -3763,6 +3819,7 @@
           "exam_reference": "1999:Q5",
           "question": "The diagram above shows a solid figure with base PQ and centre gravity G on an inclined plane. Which of the following statements is correct?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127552/jamquest/questions/257.png",
           "diagram_description": "Solid block on an inclined plane with vertical line from centre of gravity G falling outside base PQ.",
           "options": {
             "A": "The solid will fall over if the vertical line through G lies outside the base.",
@@ -3848,6 +3905,7 @@
           "exam_reference": "2003:Q12",
           "question": "The figure shows two vectors v1 and v2. Which of the following diagrams correctly represents the vector difference w = v1 - v2?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127553/jamquest/questions/263.png",
           "diagram_description": "Four vector triangles A, B, C, D showing v1, v2, and w.",
           "options": {
             "A": "Diagram A",
@@ -3877,6 +3935,7 @@
           "exam_reference": "2004:Q18",
           "question": "The diagram shows forces 4N, 6N and 10N and 8N which act at a point O in the directions indicated. The net horizontal force is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127554/jamquest/questions/265.png",
           "diagram_description": "Forces at O: 10N right, 4N left, 8N at 60° above right, 6N at 60° below right.",
           "options": {
             "A": "7.√3N",
@@ -3892,6 +3951,7 @@
           "exam_reference": "2005:Q25",
           "question": "The value of F in the figure above when in equilibrium is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127556/jamquest/questions/266.png",
           "diagram_description": "Three concurrent forces in equilibrium: 10N, 17N (at 90° to 10N), and F at 150°.",
           "options": {
             "A": "10N",
@@ -3907,6 +3967,7 @@
           "exam_reference": "2005:Q29",
           "question": "If the system above is in equilibrium, the tension in the string Q is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127557/jamquest/questions/267.png",
           "diagram_description": "Three blocks hung vertically in series: 2N at top (string P), 4N in middle (string Q), 5N at bottom (string R).",
           "options": {
             "A": "6N.",
@@ -3950,6 +4011,7 @@
           "exam_reference": "2007:Q42",
           "question": "The figure above shows 4 forces 3N, 10N, 3√3N and 6 N acting on a particle P. The resultant of the four forces is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127558/jamquest/questions/270.png",
           "diagram_description": "Four forces acting on particle P: 10N at 30° above East, 3N East, 3√3N North, and 6N at 60° South of West.",
           "options": {
             "A": "10√3N.",
@@ -3979,6 +4041,7 @@
           "exam_reference": "2007:Q47",
           "question": "In the diagram above, a rod 50cm long of uniform cross section is suspended horizontally on a fulcrum, F, by the action of two forces. What is the weight of the rod?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127559/jamquest/questions/272.png",
           "diagram_description": "50cm uniform rod pivoted at F (15cm mark) with 200N at 5cm mark and 40N at 45cm mark.",
           "options": {
             "A": "120N",
@@ -4022,6 +4085,7 @@
           "exam_reference": "2008:Q8",
           "question": "The diagram above shows plank RS pivoted at its centre of gravity O and is in equilibrium with the weights P and Q. If a weight 2P is added to P, the plank will be in equilibrium again by",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127561/jamquest/questions/275.png",
           "diagram_description": "Uniform plank RS pivoted at center O with weight P on the left and weight Q on the right.",
           "options": {
             "A": "moving Q nearer to O.",
@@ -4065,6 +4129,7 @@
           "exam_reference": "2009:Q6",
           "question": "Which of the diagrams below shows the position at which a small ball-bearing is in neutral equilibrium?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127563/jamquest/questions/278.png",
           "diagram_description": "Four surfaces with ball-bearing: A (concave bowl), B (convex dome), C (stepped), D (flat horizontal surface).",
           "options": {
             "A": "Diagram A (concave surface)",
@@ -4094,6 +4159,7 @@
           "exam_reference": "2010:Q7",
           "question": "The diagram above represents balls in an undulating surface. Which of the following options represents of stable equilibrium?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127565/jamquest/questions/280.png",
           "diagram_description": "Undulating curve with balls numbered I to IX at peaks, slopes, and valleys (III, VI, IX in valleys).",
           "options": {
             "A": "II, V and VIII",
@@ -4109,6 +4175,7 @@
           "exam_reference": "2011:Q5",
           "question": "The diagram above shows two vectors at right angles to each other. The value of the resultant vector is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127567/jamquest/questions/281.png",
           "diagram_description": "Two perpendicular vectors of magnitudes 6.0N and 8.0N.",
           "options": {
             "A": "12.0N",
@@ -4124,6 +4191,7 @@
           "exam_reference": "2011:Q8",
           "question": "The diagrams above show the positions of a cone. The position which can be described as neutral equilibrium is represented as",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127569/jamquest/questions/282.png",
           "diagram_description": "Three positions of a cone: X (balanced on apex), Y (resting on base), Z (lying on its side/slant edge).",
           "options": {
             "A": "Y and Z",
@@ -4195,6 +4263,7 @@
           "exam_reference": "2016:Q16",
           "question": "In the diagram below, the forces whose resultant is represented in magnitude and direction by QY are",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127570/jamquest/questions/287.png",
           "diagram_description": "Parallelogram QXYZ with adjacent sides QX and QZ and diagonal QY.",
           "options": {
             "A": "QX and QZ.",
@@ -4210,6 +4279,7 @@
           "exam_reference": "2016:Q34",
           "question": "In the diagram below, the mass of the uniform metre rule is [g=10ms⁻²]",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127572/jamquest/questions/288.png",
           "diagram_description": "Metre rule pivoted at 60cm mark (10cm from center 50cm, 30cm from 90cm mark) with 0.2N at 90cm mark.",
           "options": {
             "A": "0.4kg",
@@ -4225,6 +4295,7 @@
           "exam_reference": "2017:Q18",
           "question": "From the diagram below, a weight W = 60N is suspended horizontally by a string attached to a wall. Find the tension T on the string?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127573/jamquest/questions/289.png",
           "diagram_description": "Weight W=60N held in equilibrium by horizontal force F and string tension T at 30° to vertical (60° to horizontal).",
           "options": {
             "A": "60√3",
@@ -4268,6 +4339,7 @@
           "exam_reference": "2018:Q10",
           "question": "An object, A is held in equilibrium as illustrated in the diagram. Using the data on the diagram, determine the magnitude w of the weight",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127574/jamquest/questions/292.png",
           "diagram_description": "Object A suspended by two perpendicular strings with tensions T2 = 15N and T1 = 8N.",
           "options": {
             "A": "23N",

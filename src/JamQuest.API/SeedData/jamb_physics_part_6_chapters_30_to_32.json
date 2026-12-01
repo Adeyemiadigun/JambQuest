@@ -450,6 +450,7 @@
           "exam_reference": "1988:Q50",
           "question": "A particle is injected perpendicularly into an electric field. It travels along a curved path [towards the positive plate] as depicted in the figure above. The particle is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796128115/jamquest/questions/1666.png",
           "diagram_description": "Particle entering uniform electric field between parallel plates and curving towards the positive plate.",
           "options": {
             "A": "A gamma ray",
@@ -521,6 +522,7 @@
           "exam_reference": "1989:Q50",
           "question": "A beam of radiation is passed between a pair of charged plates indicated in the diagram above. Beam P is undeflected while Q is deflected to the left [towards positive plate]. P and Q respectively could be: I. γ-rays and β-rays II. x-rays and β-rays III. γ-rays and α-rays IV. x-rays and α-rays.",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796128119/jamquest/questions/1671.png",
           "diagram_description": "Radiation passing between positive (left) and negative (right) plates; P goes straight, Q deflects left.",
           "options": {
             "A": "I only",
@@ -662,6 +664,7 @@
           "exam_reference": "1992:Q47",
           "question": "Which of the following graphs correctly illustrates the number of remaining atoms during a radioactive decay?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796128121/jamquest/questions/1681.png",
           "diagram_description": "Four N vs t graphs; B is an exponential decay curve starting at N₀ on the y-axis and approaching the t-axis asymptotically.",
           "options": {
             "A": "Graph A",
@@ -1377,6 +1380,7 @@
           "exam_reference": "2005:Q14",
           "question": "In photoelectric effect, which of the following graphs correctly represents the graph of stopping potential V₀ against frequency f of incident light?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796128123/jamquest/questions/1732.png",
           "diagram_description": "Four V₀ vs f graphs; D is a straight line with positive slope cutting the f-axis at positive threshold frequency f₀.",
           "options": {
             "A": "Graph A",
@@ -2073,6 +2077,7 @@
           "exam_reference": "2005:Q11",
           "question": "In the circuit diagram of a transistor above, the terminals P, Q and R represent",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796128124/jamquest/questions/1781.png",
           "diagram_description": "PNP transistor symbol with arrow on terminal P (emitter), central terminal Q (base), and terminal R (collector).",
           "options": {
             "A": "Collector, Emitter and Base",
@@ -2116,6 +2121,7 @@
           "exam_reference": "2006:Q6",
           "question": "Which of the following represents correctly an n-p-n transistor?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796128126/jamquest/questions/1784.png",
           "diagram_description": "Four transistor circuit symbols A–D; A has the emitter arrow pointing outward away from the base.",
           "options": {
             "A": "Symbol A (emitter arrow pointing outward)",
@@ -2475,6 +2481,7 @@
           "exam_reference": "1994:Q49",
           "question": "In the curve above, PQRST represents an alternating voltage of frequency 50Hz. The time interval between points P and Q [quarter cycle] on the graph is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796128128/jamquest/questions/1809.png",
           "diagram_description": "Full sinusoidal wave cycle P-Q-R-S-T where P is origin, Q is first peak (1/4 T), R is zero crossing (1/2 T), T is full period.",
           "options": {
             "A": "25s",
@@ -2532,6 +2539,7 @@
           "exam_reference": "1998:Q45",
           "question": "In the a.c. circuit diagram above [L = 8 x 10⁻³ H, C = 5 x 10⁻⁶ F], the resonance frequency is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796128130/jamquest/questions/1813.png",
           "diagram_description": "Series RLC circuit with L = 8mH and C = 5μF.",
           "options": {
             "A": "5000 Hz",
@@ -2547,6 +2555,7 @@
           "exam_reference": "1999:Q35",
           "question": "In the series a.c. circuit shown above, the p.d. across the inductor is 8V r.m.s. and that across the resistor is 6V r.m.s. The effective voltage is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796128132/jamquest/questions/1814.png",
           "diagram_description": "Series RL circuit with V_L = 8V and V_R = 6V.",
           "options": {
             "A": "2V",
@@ -2618,6 +2627,7 @@
           "exam_reference": "2002:Q46",
           "question": "Which of the following graphs shows the correct vector diagram for the [series RL] circuit above?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796128137/jamquest/questions/1819.png",
           "diagram_description": "Four phasor diagrams for RL circuit; B has V_R horizontal and V_L pointing vertically upwards (+90° lead).",
           "options": {
             "A": "Diagram A",
@@ -2759,6 +2769,7 @@
           "exam_reference": "2009:Q44",
           "question": "From the diagram above, if the potential difference across the resistor, capacitor and inductor are 80V, 110V and 40V respectively, the effective potential difference is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796128140/jamquest/questions/1829.png",
           "diagram_description": "Series RLC circuit with V_R = 80V, V_C = 110V, and V_L = 40V.",
           "options": {
             "A": "116.3V",
@@ -2935,6 +2946,7 @@
         "exam_reference": "2019_POST_UTME:Q5",
         "question": "From the diagram above, the bob of the pendulum has the fastest speed at",
         "has_diagram": true,
+        "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796128141/jamquest/questions/1841.png",
         "diagram_description": "Simple pendulum swinging between extremes W and Z through mid-point Y and lowest equilibrium point X.",
         "options": {
           "A": "W",
@@ -2950,6 +2962,7 @@
         "exam_reference": "2019_POST_UTME:Q6",
         "question": "A body of mass 5kg initially at rest is acted upon by two mutually perpendicular forces 12N and 5N as shown in the figure. If the particle moves in the direction OM, calculate the magnitude of the acceleration.",
         "has_diagram": true,
+        "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796128142/jamquest/questions/1842.png",
         "diagram_description": "Two perpendicular forces 12N and 5N acting on a 5kg mass with resultant along OM.",
         "options": {
           "A": "0.40ms⁻²",
@@ -3133,6 +3146,7 @@
         "exam_reference": "2019_POST_UTME:Q19",
         "question": "A metallic strip of iron and brass was heated. Which of the following diagrams accurately illustrates the shape of the strip after heating?",
         "has_diagram": true,
+        "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796128145/jamquest/questions/1855.png",
         "diagram_description": "Four curved bimetallic strips of brass and iron; B has brass on the outer convex side.",
         "options": {
           "A": "Diagram A",
@@ -3148,6 +3162,7 @@
         "exam_reference": "2019_POST_UTME:Q20",
         "question": "Which of the following graphs represent(s) Charles' Law?",
         "has_diagram": true,
+        "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796128147/jamquest/questions/1856.png",
         "diagram_description": "Three V vs T graphs: I (V vs T/°C through origin), II (V vs T/K straight line through origin), III (V vs T/°C with positive V-intercept at 0°C).",
         "options": {
           "A": "I and II only",
@@ -3331,6 +3346,7 @@
         "exam_reference": "2019_POST_UTME:Q33",
         "question": "The resultant capacitance in the figure above is",
         "has_diagram": true,
+        "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796128149/jamquest/questions/1869.png",
         "diagram_description": "2μF and 4μF in parallel (6μF) connected in series with 2μF, 3μF, and 4μF capacitors.",
         "options": {
           "A": "15.0μF",
@@ -3346,6 +3362,7 @@
         "exam_reference": "2019_POST_UTME:Q34",
         "question": "What is the resultant resistance of the circuit in the figure given below?",
         "has_diagram": true,
+        "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796128353/jamquest/questions/1870.png",
         "diagram_description": "3Ω, parallel 2Ω and 2Ω (1Ω), and 4Ω in series.",
         "options": {
           "A": "11Ω",

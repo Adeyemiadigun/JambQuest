@@ -70,6 +70,7 @@
           "exam_reference": "1979:Q36",
           "question": "For the wave motion represented in the figure the wavelength is given by",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127689/jamquest/questions/838.png",
           "diagram_description": "Sinusoidal wave showing labeled intervals p, q, r, s, t where s spans one complete cycle (two successive crests/troughs).",
           "options": {
             "A": "p",
@@ -116,6 +117,7 @@
           "exam_reference": "1981:Q22",
           "question": "The wave motion shown (Fig. 3) has a frequency of",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127691/jamquest/questions/841.png",
           "diagram_description": "Displacement vs Time graph showing one full oscillation completed in 0.2s.",
           "options": {
             "A": "0.1Hz",
@@ -248,6 +250,7 @@
           "exam_reference": "1988:Q22",
           "question": "The diagram above shows two waveforms X and Y. If the frequency of X is 30 Hz, what is the frequency of Y?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127692/jamquest/questions/850.png",
           "diagram_description": "Wave X completes 1 full cycle over the same distance in which wave Y completes 2.5 cycles.",
           "options": {
             "A": "12Hz",
@@ -473,6 +476,7 @@
           "exam_reference": "1997:Q31",
           "question": "The diagram below shows two waveforms P and Q at a particular instant of time. The two waves will interfere",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127693/jamquest/questions/866.png",
           "diagram_description": "Two identical waveforms P and Q completely in phase (crest aligned with crest, trough with trough).",
           "options": {
             "A": "destructively to produce a wave of a larger amplitude",
@@ -502,6 +506,7 @@
           "exam_reference": "1999:Q22",
           "question": "The diagram below represents a transverse electromagnetic wave travelling with speed 3.0 x 10⁸ ms⁻¹. What is the frequency of the wave?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127695/jamquest/questions/868.png",
           "diagram_description": "Transverse wave showing 3 complete wavelengths spanning a total distance of 0.3m.",
           "options": {
             "A": "3.0 x 10⁷ Hz",
@@ -643,6 +648,7 @@
           "exam_reference": "2006:Q34",
           "question": "The frequency of the wave in the diagram above is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127708/jamquest/questions/878.png",
           "diagram_description": "Sinusoidal wave vs time(s) completing one full cycle in 4.0s.",
           "options": {
             "A": "1.05Hz",
@@ -743,6 +749,7 @@
           "exam_reference": "2009:Q27",
           "question": "The wave phenomenon demonstrated in the diagram is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127709/jamquest/questions/885.png",
           "diagram_description": "Plane wavefronts passing through a narrow slit and spreading out as circular wavefronts.",
           "options": {
             "A": "reflection",
@@ -814,6 +821,7 @@
           "exam_reference": "2012:Q27",
           "question": "From the diagram below, if the particle F is at a distance x from O to the right, the phase of the vibration will be different from that at O by",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127713/jamquest/questions/890.png",
           "diagram_description": "Progressive wave moving right from origin O to particle F at distance x.",
           "options": {
             "A": "2πx / λ",
@@ -979,6 +987,7 @@
           "exam_reference": "1979:Q23",
           "question": "In a resonance tube experiment which is illustrated in the figure, velocity of sound in air is 327.68m/s. The frequency of the tuning fork used is therefore",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127716/jamquest/questions/901.png",
           "diagram_description": "Resonance tube showing first resonance air column length L = 16cm.",
           "options": {
             "A": "128Hz",
@@ -1101,6 +1110,7 @@
           "exam_reference": "1982:Q47",
           "question": "In a resonance tube experiment in the figure below, the frequency of the tuning fork is 750Hz and the resonating length of the air column is 0.3m as shown. The velocity of sound in air is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127719/jamquest/questions/909.png",
           "diagram_description": "Closed resonance tube showing second resonance (L = 3λ/4 = 0.3m) with a 750Hz tuning fork.",
           "options": {
             "A": "900ms⁻¹",
@@ -1280,6 +1290,7 @@
           "exam_reference": "1986:Q35",
           "question": "In the figure below a resonance tube experiment is performed using one tuning fork. As the water level is lowered the first resonance is obtained when the length of the air column L = λ/4. The second resonance is obtained when L equals",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127726/jamquest/questions/921.png",
           "diagram_description": "Resonance tube with adjustable water column showing first resonance at L = λ/4.",
           "options": {
             "A": "λ/2",
@@ -1477,6 +1488,7 @@
           "exam_reference": "1989:Q20",
           "question": "The air column as shown in the figure above is set into vibration by the tuning fork. In this state of resonance, the waves in the air column will be",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127731/jamquest/questions/935.png",
           "diagram_description": "Vibrating tuning fork held over a closed resonance tube.",
           "options": {
             "A": "Stationary and transverse",
@@ -1506,6 +1518,7 @@
           "exam_reference": "1989:Q23",
           "question": "In which of the following diagrams is the length of the tube equal to one wavelength?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127733/jamquest/questions/937.png",
           "diagram_description": "Four open/closed pipe standing-wave diagrams; C shows an open tube with two nodes and an antinode at each end plus one in the middle (L = λ/4 + λ/2 + λ/4 = λ).",
           "options": {
             "A": "Diagram A",
@@ -1619,6 +1632,7 @@
           "exam_reference": "1993:Q20",
           "question": "The relationship between L and the wavelength λ of the stationary wave in the closed tube above is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127734/jamquest/questions/945.png",
           "diagram_description": "Closed tube of length L showing second resonance (node at closed end, another node inside, antinode at open end).",
           "options": {
             "A": "2L = λ",
@@ -1649,6 +1663,7 @@
           "exam_reference": "1993:Q24",
           "question": "The fundamental frequency of vibration (f) of a wire is measured as a function of the tension (T) in the wire. Which of the following curves adequately represents the data?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127738/jamquest/questions/947.png",
           "diagram_description": "Four f vs T graphs; C is a concave-down square-root curve starting from the origin.",
           "options": {
             "A": "Graph A",
@@ -1720,6 +1735,7 @@
           "exam_reference": "1995:Q30",
           "question": "Which of the diagrams below represents the second overtone of a vibrating string fixed at both ends?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127740/jamquest/questions/952.png",
           "diagram_description": "Four string standing-wave diagrams; C shows 3 loops (4 nodes, 3 antinodes).",
           "options": {
             "A": "1 loop (fundamental)",
@@ -2309,6 +2325,7 @@
           "exam_reference": "2014:Q28",
           "question": "The diagram above shows a stationary wave of wavelength 40cm in a closed tube. The length L of the resonating air column is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127741/jamquest/questions/994.png",
           "diagram_description": "Closed tube showing second resonance (L = 3λ/4).",
           "options": {
             "A": "40cm",
@@ -2420,6 +2437,7 @@
           "exam_reference": "1982:Q23",
           "question": "In the figure below an incident ray XY makes an angle of 15° with a fixed line AY which is normal to the surface of a plane mirror. If the mirror is turned as indicated by the arrow through 40°, what angle will the reflected ray make with AY?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127742/jamquest/questions/1001.png",
           "diagram_description": "Plane mirror with normal AY, incident ray XY at 15° to AY, mirror rotated through 40°.",
           "options": {
             "A": "25°",
@@ -2436,6 +2454,7 @@
           "exam_reference": "1982:Q36",
           "question": "Two mirrors of the same length are arranged as shown in the diagram. A ray of light NO strikes the system at O and emerges along PQ. The emergent ray has been deviated through",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127744/jamquest/questions/1002.png",
           "diagram_description": "Two plane mirrors inclined at 90° reflecting an incident ray back parallel to its original path.",
           "options": {
             "A": "220°",
@@ -2452,6 +2471,7 @@
           "exam_reference": "1983:Q45",
           "question": "PQ is a thin rod on a horizontal table, RS is a plane mirror inclined at 45° to the horizontal as shown in figure above. The image of PQ as seen in the mirror RS by the eye T is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127746/jamquest/questions/1003.png",
           "diagram_description": "Horizontal rod PQ in front of a plane mirror RS inclined at 45° to the horizontal.",
           "options": {
             "A": "Horizontal",
@@ -2510,6 +2530,7 @@
           "exam_reference": "1988:Q31",
           "question": "In the figure above, what is the angle of reflection of the ray of light at mirror M2?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127748/jamquest/questions/1007.png",
           "diagram_description": "Two perpendicular mirrors M1 and M2 with a ray striking M1 at 30° to the normal.",
           "options": {
             "A": "90°",
@@ -2595,6 +2616,7 @@
           "exam_reference": "1993:Q25",
           "question": "Two mirrors, M1 and M2 are inclined at right angles as shown above. Calculate the angle of reflection of the ray of light at mirror M2.",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127750/jamquest/questions/1013.png",
           "diagram_description": "Two mirrors M1 and M2 at 90° with ray incident at 30° to normal at M1.",
           "options": {
             "A": "30°",
@@ -2624,6 +2646,7 @@
           "exam_reference": "1997:Q33",
           "question": "When the sun, the moon and the earth are as shown in the diagram above, an observer standing at X is in",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127752/jamquest/questions/1015.png",
           "diagram_description": "Solar eclipse diagram with observer X positioned in the outer partial-shadow (penumbra) region on Earth.",
           "options": {
             "A": "penumbra and sees a partial eclipse",
@@ -2988,6 +3011,7 @@
           "exam_reference": "1984:Q30",
           "question": "The image and object distances of a converging mirror are related by the equation 1/f = 1/v + 1/u and the magnification of the image is m = v/u. Which of the graphs below represents the relation between m and v?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127754/jamquest/questions/1040.png",
           "diagram_description": "Five m vs v graphs; linear graph with positive slope 1/f and negative m-intercept (-1).",
           "options": {
             "A": "Graph A",
@@ -3174,6 +3198,7 @@
           "exam_reference": "1995:Q34",
           "question": "Which of the graphs represents the relationship between m and v for a converging mirror?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127755/jamquest/questions/1053.png",
           "diagram_description": "Four m vs v graphs; straight line with positive slope and negative m-intercept (-1).",
           "options": {
             "A": "Graph A",
@@ -3533,6 +3558,7 @@
           "exam_reference": "1979:Q8",
           "question": "PQR is an equilateral glass prism of refractive index 1.5. Light incident normally on face PQ as shown in the figure will",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127756/jamquest/questions/1078.png",
           "diagram_description": "Equilateral glass prism PQR (60° angles) with ray incident normally on face PQ.",
           "options": {
             "A": "undergo total internal reflection at face PR and then emerge normal to the face QR",
@@ -3564,6 +3590,7 @@
           "exam_reference": "1980:Q14",
           "question": "The diagram in the above figure shows the prism arrangement in a",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127758/jamquest/questions/1080.png",
           "diagram_description": "Two 45°-90°-45° prisms arranged vertically with parallel reflecting hypotenuses to view over an obstacle.",
           "options": {
             "A": "microscope",
@@ -3595,6 +3622,7 @@
           "exam_reference": "1980:Q25",
           "question": "Given that SQ = 10cm and SP = 6cm, the refractive index of the block of glass shown in the above figure is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127759/jamquest/questions/1082.png",
           "diagram_description": "Glass block with real depth SQ = 10cm and apparent depth SP = 6cm.",
           "options": {
             "A": "0.30",
@@ -3611,6 +3639,7 @@
           "exam_reference": "1980:Q35",
           "question": "In the diagram below, a ray of light passes from glass into air. If the angle of incidence in glass is α and the angle of refraction in air is β, which of the following statements is true?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127761/jamquest/questions/1083.png",
           "diagram_description": "Light ray emerging from glass (angle α to normal) into air (angle β to normal).",
           "options": {
             "A": "α = β",
@@ -3657,6 +3686,7 @@
           "exam_reference": "1981:Q32",
           "question": "When a lamp is placed on the axis and at various distances u from a converging lens, real images are formed at various distances v from the lens. Which of the graphs below will be obtained by plotting the values of quantity y (y = 1/v) against another quantity x (x = 1/u)?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127763/jamquest/questions/1086.png",
           "diagram_description": "Five graphs of 1/v vs 1/u; D is a straight line with slope -1 and equal positive intercepts 1/f on both axes.",
           "options": {
             "A": "Graph A",
@@ -3688,6 +3718,7 @@
           "exam_reference": "1981:Q44",
           "question": "In a light experiment with a convex lens a student plotted a graph, shown above (Fig. 6), of the reciprocal of object distance (1/u) against the reciprocal of the image distance (1/v). The focal length of the lens is given by",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127764/jamquest/questions/1088.png",
           "diagram_description": "Straight line graph PQ of 1/u vs 1/v with intercepts P on y-axis and Q on x-axis.",
           "options": {
             "A": "slope of the line PQ",
@@ -3840,6 +3871,7 @@
           "exam_reference": "1986:Q27",
           "question": "In Fig. 6, a ray of light in air strikes a glass plate at an angle of incidence of 60°. The reflected ray is observed to be perpendicular to the refracted ray. What is the refractive index of the glass?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127766/jamquest/questions/1098.png",
           "diagram_description": "Ray incident at 60° on glass plate with reflected ray at 90° to refracted ray.",
           "options": {
             "A": "1.73",
@@ -3981,6 +4013,7 @@
           "exam_reference": "1990:Q26",
           "question": "Which of the following diagrams correctly illustrates the path of a ray of light through a glass prism?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127769/jamquest/questions/1108.png",
           "diagram_description": "Four prism ray diagrams; D shows the ray bending towards the base at both faces (towards normal on entry, away on exit).",
           "options": {
             "A": "Diagram A",
@@ -4010,6 +4043,7 @@
           "exam_reference": "1990:Q28",
           "question": "Which of the following correctly represents the diagram for locating the image P of an object O in a lens if F is the focal point of the lens?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127771/jamquest/questions/1110.png",
           "diagram_description": "Four lens ray diagrams I–IV; I (converging lens) and IV (diverging lens) correctly trace rays through F and optic center.",
           "options": {
             "A": "I and II only",
@@ -4193,6 +4227,7 @@
           "exam_reference": "1997:Q38",
           "question": "In the diagram above which of the angles θ1, θ2, θ3 and θ4 is the angle of deviation of a ray of light through the glass prism, XYZ?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127773/jamquest/questions/1123.png",
           "diagram_description": "Ray refracting through triangular prism XYZ with θ1 marking the angle between extended incident ray and extended emergent ray.",
           "options": {
             "A": "θ1",
@@ -4222,6 +4257,7 @@
           "exam_reference": "1998:Q33",
           "question": "The correct shape of the graph of uv against (u + v) for an object distance u and image distance v in an experiment to find the focal length of a convex lens is given as",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127782/jamquest/questions/1125.png",
           "diagram_description": "Four graphs of uv vs (u+v); A is a straight line passing through the origin with positive slope f.",
           "options": {
             "A": "Graph A (straight line through origin)",
@@ -4279,6 +4315,7 @@
           "exam_reference": "2001:Q15",
           "question": "If a ray travelling in air is incident on a transparent medium as shown in the diagram, the refractive index of the medium is given as",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127783/jamquest/questions/1129.png",
           "diagram_description": "Incident ray in air making glancing angle α with surface, refracting at angle β to the normal in medium.",
           "options": {
             "A": "cosα / sinβ",
@@ -4322,6 +4359,7 @@
           "exam_reference": "2002:Q35",
           "question": "Calculate the refractive index of the material for the glass prism in the diagram above.",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127787/jamquest/questions/1132.png",
           "diagram_description": "Equilateral prism (A = 60°) with angle of minimum deviation D = 30°.",
           "options": {
             "A": "√2",
@@ -4379,6 +4417,7 @@
           "exam_reference": "2004:Q1",
           "question": "The refractive index of the medium M in the diagram above is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127790/jamquest/questions/1136.png",
           "diagram_description": "Ray incident at 60° to normal in air, refracting at 30° to normal in medium M.",
           "options": {
             "A": "2/√3",
@@ -4436,6 +4475,7 @@
           "exam_reference": "2005:Q39",
           "question": "The figure above shows a plot of angles of deviation through a glass prism when light is incident at θ degrees on the prism. The incident angle that produces the minimum deviation is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127792/jamquest/questions/1140.png",
           "diagram_description": "U-shaped curve of deviation vs angle of incidence reaching its lowest point at i = 25°.",
           "options": {
             "A": "25°",
@@ -4605,6 +4645,7 @@
           "exam_reference": "2013:Q31",
           "question": "From the diagram above, calculate the incident angle [ray grazing interface from glass n=1.52 into water n=1.33].",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127794/jamquest/questions/1152.png",
           "diagram_description": "Ray travelling from glass (n=1.52) to water (n=1.33) refracting at 90° along the boundary.",
           "options": {
             "A": "41°",
@@ -4712,6 +4753,7 @@
           "exam_reference": "1979:Q11",
           "question": "The diagram below shows the lens arrangement in",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127796/jamquest/questions/1159.png",
           "diagram_description": "Two convex lenses (long focal length objective and short focal length eyepiece) with coincident focal points and parallel emergent rays.",
           "options": {
             "A": "a compound microscope",
@@ -4944,6 +4986,7 @@
           "exam_reference": "1999:Q33",
           "question": "The diagram below shows the prism arrangement in a",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127798/jamquest/questions/1175.png",
           "diagram_description": "Two 45° reflecting prisms arranged vertically as a periscope.",
           "options": {
             "A": "Binocular",
@@ -5183,6 +5226,7 @@
           "exam_reference": "2013:Q33",
           "question": "What does the diagram above represent?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127800/jamquest/questions/1192.png",
           "diagram_description": "Astronomical telescope ray diagram with lenses separated by f_o + f_e and parallel emergent rays.",
           "options": {
             "A": "telescope in normal use",
@@ -5494,6 +5538,7 @@
           "exam_reference": "1988:Q36",
           "question": "E, F and G are yellow, red and cyan transparent light filters respectively. The colour of a white opaque object when viewed through the arrangement of the filters above is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127805/jamquest/questions/1213.png",
           "diagram_description": "White object viewed sequentially through yellow (E), red (F), and cyan (G) filters.",
           "options": {
             "A": "Yellow",
@@ -5621,6 +5666,7 @@
           "exam_reference": "1994:Q39",
           "question": "Which of the figures below illustrates the dispersion of white light through a triangular glass prism?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127806/jamquest/questions/1222.png",
           "diagram_description": "Four prism dispersion diagrams; C shows white light splitting at the first air-glass interface with red refracted least and violet most.",
           "options": {
             "A": "Diagram A",

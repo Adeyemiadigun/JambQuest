@@ -218,6 +218,7 @@
           "exam_reference": "1983:Q42",
           "question": "Which of the following statements clearly describes the behaviour of the fire alarm shown in the figure below given that the linear expansivities of copper and steel are 2.0 x 10⁻⁵/°C and 1.2 x 10⁻⁵/°C respectively? I. The bimetallic strip will not be able to close the circuit when there is fire II. The bimetallic strip will close the circuit when there is fire III. If the copper and steel are interchanged, the circuit will close when there is fire.",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127645/jamquest/questions/572.png",
           "diagram_description": "Fire alarm circuit with bimetallic strip (copper on bottom facing contact, steel on top) connected to an electric bell.",
           "options": {
             "A": "I only",
@@ -322,6 +323,7 @@
           "exam_reference": "1987:Q17",
           "question": "A metallic strip of iron and brass was heated. Which of the following diagrams accurately illustrates the shape of the strip after heating?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127646/jamquest/questions/579.png",
           "diagram_description": "Four curved bimetallic strips of brass and iron; B shows brass on the outer (convex) side and iron on the inner (concave) side.",
           "options": {
             "A": "Diagram A",
@@ -603,6 +605,7 @@
           "exam_reference": "2000:Q21",
           "question": "The diagram below shows a maximum and minimum thermometer divided into three portions P, Q and R. Which of the following is true about the respective contents of P, Q and R?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127648/jamquest/questions/599.png",
           "diagram_description": "Six's maximum and minimum U-tube thermometer labeled P (left bulb/arm), Q (bottom bend), and R (right arm/bulb).",
           "options": {
             "A": "Alcohol, mercury and alcohol",
@@ -1090,6 +1093,7 @@
           "exam_reference": "1979:Q21",
           "question": "An air column 10cm in length is trapped into the sealed end of a capillary tube by a 15cm column of mercury with the tube held vertically as shown in figure. On inverting the tube, the air column becomes 15cm long. The atmospheric pressure during the experiment is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127649/jamquest/questions/633.png",
           "diagram_description": "Vertical capillary tube sealed at bottom with 10cm air trapped under a 15cm mercury thread.",
           "options": {
             "A": "90cm",
@@ -1314,6 +1318,7 @@
           "exam_reference": "1987:Q20",
           "question": "A fixed quantity of gas is subjected to various pressures P and the corresponding volumes V measured at a constant temperature. Which of the following graphs best represent the results?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127650/jamquest/questions/648.png",
           "diagram_description": "Four graphs: I (P vs V linear), II (P vs V hyperbola), III (P vs 1/V curve), IV (P vs 1/V straight line through origin).",
           "options": {
             "A": "I, II",
@@ -1399,6 +1404,7 @@
           "exam_reference": "1991:Q18",
           "question": "The graphs below show the variation of volume (V) against temperature (T) in Kelvin for a given mass of gas at constant pressure. Which of the graphs depicts the behaviour of an ideal gas?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127652/jamquest/questions/654.png",
           "diagram_description": "Four V vs T(K) graphs; A is a straight line passing through the origin (0,0).",
           "options": {
             "A": "Graph A (linear through origin)",
@@ -1470,6 +1476,7 @@
           "exam_reference": "1994:Q23",
           "question": "A volume of water is heated from 0°C to 15°C. Which of the following diagrams correctly represents the variation of the volume with temperature?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127653/jamquest/questions/659.png",
           "diagram_description": "Four Volume vs Temp(°C) graphs; C decreases from 0°C to a minimum at 4°C, then rises steadily to 15°C.",
           "options": {
             "A": "Graph A",
@@ -1485,6 +1492,7 @@
           "exam_reference": "1994:Q26",
           "question": "Which of the following graphs represents the variation of pressure P against volume V at constant temperature?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127658/jamquest/questions/660.png",
           "diagram_description": "Four P vs V graphs; B is a rectangular hyperbola curving downwards.",
           "options": {
             "A": "Graph A",
@@ -1598,6 +1606,7 @@
           "exam_reference": "1999:Q13",
           "question": "In the J-tube below, Y and X are on the same horizontal level and 30cm³ of air is trapped above Y when the atmospheric pressure is 75cm Hg. Calculate the volume of air trapped above Y when 15cm Hg is now poured into the limb above X.",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127661/jamquest/questions/668.png",
           "diagram_description": "J-tube with closed end above Y trapping 30cm³ of air and open end above X at the same mercury level.",
           "options": {
             "A": "15cm³",
@@ -2984,6 +2993,7 @@
           "exam_reference": "1986:Q19",
           "question": "In an experiment in which molten naphthalene is allowed to cool, the cooling curve in figure 5 was obtained. The temperature 80°C is known as the",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127664/jamquest/questions/764.png",
           "diagram_description": "Cooling curve of naphthalene showing temperature dropping from 100°C to a flat plateau at 80°C before dropping further to 60°C.",
           "options": {
             "A": "Cooling temperature",
@@ -3013,6 +3023,7 @@
           "exam_reference": "1988:Q19",
           "question": "Which of the following graphs clearly illustrates the temperature change which takes place as a piece of ice at -10°C is heated slowly?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127666/jamquest/questions/766.png",
           "diagram_description": "Four heating curves of temperature vs time; A rises from -10°C to 0°C, plateaus at 0°C, rises to 100°C, and plateaus at 100°C.",
           "options": {
             "A": "Graph A (plateaus at 0°C and 100°C)",
@@ -3028,6 +3039,7 @@
           "exam_reference": "1989:Q18",
           "question": "Which of the following correctly represents the variation of the saturated vapour pressure of water with temperature?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127667/jamquest/questions/767.png",
           "diagram_description": "Four SVP vs Temp(°C) graphs; A is an upward-curving exponential-like curve.",
           "options": {
             "A": "Graph A (upward curving non-linear increase)",
@@ -3085,6 +3097,7 @@
           "exam_reference": "1993:Q18",
           "question": "A block of ice at 0°C is put in an open vessel and heated uniformly until half the water boils off. Which of the following graphs best illustrates the change in temperature during the process?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127669/jamquest/questions/771.png",
           "diagram_description": "Four Temp vs time graphs; B starts with a horizontal plateau at 0°C, rises linearly to 100°C, and plateaus at 100°C.",
           "options": {
             "A": "Graph A",
@@ -3128,6 +3141,7 @@
           "exam_reference": "1997:Q26",
           "question": "The correct cooling curve for a molten substance such as naphthalene is represented by",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127670/jamquest/questions/774.png",
           "diagram_description": "Four Temp vs time cooling curves; D drops, plateaus horizontally during solidification, then drops again.",
           "options": {
             "A": "Graph A",
@@ -3297,6 +3311,7 @@
           "exam_reference": "2008:Q23",
           "question": "The diagram above is the heating curve for a solid. QR is the",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1796127686/jamquest/questions/786.png",
           "diagram_description": "Heating curve PQRS with rising segment PQ, first horizontal plateau QR, rising segment RS.",
           "options": {
             "A": "melting region",
