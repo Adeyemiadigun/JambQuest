@@ -1,6 +1,13 @@
 namespace JamQuest.Application.Features.Attempts.Commands;
 
-public record StartAttemptCommand(int UserId, int SubjectId, int? TopicId, int TimeLimitMinutes, int? QuestionCount = null) : IRequest<StartAttemptResponse>;
+public record StartAttemptCommand(
+    int UserId,
+    int SubjectId,
+    int? TopicId,
+    int TimeLimitMinutes,
+    int? QuestionCount = null,
+    bool AttemptAll = false,
+    bool IncludePreviouslyAttempted = true) : IRequest<StartAttemptResponse>;
 
 public class StartAttemptCommandHandler : IRequestHandler<StartAttemptCommand, StartAttemptResponse>
 {
@@ -38,21 +45,37 @@ public class StartAttemptCommandHandler : IRequestHandler<StartAttemptCommand, S
             }
         }
 
-        var availableQuestions = command.TopicId is int tid
-            ? await _questionRepository.CountByTopicIdAsync(tid, ct)
-            : await _questionRepository.CountBySubjectIdAsync(command.SubjectId, ct);
-
-        if (availableQuestions == 0)
+        var availability = await _questionRepository.GetPoolAvailabilityAsync(command.UserId, command.SubjectId, command.TopicId, ct);
+        if (availability.TotalQuestions == 0)
             throw new BusinessRuleViolationException("NoQuestionsAvailable", "No questions available for this selection.");
 
-        var totalQuestions = command.QuestionCount.HasValue
-            ? Math.Min(command.QuestionCount.Value, availableQuestions)
-            : availableQuestions;
+        if (!command.IncludePreviouslyAttempted)
+        {
+            if (availability.UnseenQuestions == 0)
+                throw new BusinessRuleViolationException("NoUnattemptedQuestions", "No new questions remain in this scope. Enable repeat questions to start another attempt.");
+        }
 
-        var attempt = new Attempt(command.UserId, command.SubjectId, command.TopicId, totalQuestions, command.TimeLimitMinutes);
+        var targetCount = command.AttemptAll
+            ? availability.TotalQuestions
+            : command.QuestionCount ?? 20;
+
+        var selected = await _questionRepository.SelectForAttemptAsync(
+            command.UserId,
+            command.SubjectId,
+            command.TopicId,
+            command.IncludePreviouslyAttempted,
+            targetCount,
+            ct);
+
+        if (selected.Count == 0)
+            throw new BusinessRuleViolationException("NoQuestionsAvailable", "No questions available for this selection.");
+
+        var attempt = new Attempt(command.UserId, command.SubjectId, command.TopicId, selected.Count, command.TimeLimitMinutes);
         await _attemptRepository.AddAsync(attempt, ct);
+        await _unitOfWork.SaveChangesAsync(ct);
+        attempt.AddSelectedQuestions(selected.Select(q => q.Id));
         await _unitOfWork.CommitAsync(ct);
 
-        return new StartAttemptResponse(attempt.Id, totalQuestions, command.TimeLimitMinutes);
+        return new StartAttemptResponse(attempt.Id, selected.Count, command.TimeLimitMinutes);
     }
 }

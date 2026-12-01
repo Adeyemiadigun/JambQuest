@@ -16,6 +16,7 @@ public class AppDbContext : DbContext
     public DbSet<UserStreak> UserStreaks => Set<UserStreak>();
     public DbSet<Attempt> Attempts => Set<Attempt>();
     public DbSet<AttemptAnswer> AttemptAnswers => Set<AttemptAnswer>();
+    public DbSet<AttemptQuestion> AttemptQuestions => Set<AttemptQuestion>();
     public DbSet<TopicMastery> TopicMasteries => Set<TopicMastery>();
     public DbSet<StudyNote> StudyNotes => Set<StudyNote>();
     public DbSet<QuestionReport> QuestionReports => Set<QuestionReport>();

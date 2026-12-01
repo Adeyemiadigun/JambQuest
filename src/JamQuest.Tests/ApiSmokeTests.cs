@@ -21,13 +21,22 @@ public sealed class JamQuestApiFactory : WebApplicationFactory<Program>
     protected override void ConfigureWebHost(IWebHostBuilder builder)
     {
         builder.UseEnvironment("Development");
+        builder.UseSetting("ConnectionStrings:DefaultConnection", "Host=localhost;Port=5432;Database=jamquest;Username=jamquest;Password=jamquest");
+        builder.UseSetting("ConnectionStrings:Default", "Host=localhost;Port=5432;Database=jamquest;Username=jamquest;Password=jamquest");
+        builder.UseSetting("Jwt:Key", "smoke-test-jwt-signing-key-at-least-32-bytes-long");
+        builder.UseSetting("Jwt:Issuer", "JamQuest.Tests");
+        builder.UseSetting("Jwt:Audience", "JamQuest.Tests");
+        builder.UseSetting("Database:AutoMigrateOnStartup", "false");
         builder.ConfigureAppConfiguration((_, config) =>
         {
             config.AddInMemoryCollection(new Dictionary<string, string?>
             {
                 ["ConnectionStrings:DefaultConnection"] = "Host=localhost;Port=5432;Database=jamquest;Username=jamquest;Password=jamquest",
+                ["ConnectionStrings:Default"] = "Host=localhost;Port=5432;Database=jamquest;Username=jamquest;Password=jamquest",
                 ["Database:AutoMigrateOnStartup"] = "false",
-                ["Jwt:Key"] = "smoke-test-jwt-signing-key-at-least-32-bytes-long"
+                ["Jwt:Key"] = "smoke-test-jwt-signing-key-at-least-32-bytes-long",
+                ["Jwt:Issuer"] = "JamQuest.Tests",
+                ["Jwt:Audience"] = "JamQuest.Tests"
             });
         });
         builder.ConfigureServices(services =>

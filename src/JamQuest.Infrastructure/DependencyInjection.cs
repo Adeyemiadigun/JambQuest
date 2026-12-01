@@ -55,6 +55,9 @@ public static class DependencyInjection
                     errorCodesToAdd: null);
             }));
 
+        services.AddSingleton<IPracticeSettings>(sp =>
+            new PracticeSettings(sp.GetRequiredService<IConfiguration>()));
+
         services.AddScoped<IUserRepository, UserRepository>();
         services.AddScoped<IRefreshTokenRepository, RefreshTokenRepository>();
         services.AddScoped<ISubjectRepository, SubjectRepository>();

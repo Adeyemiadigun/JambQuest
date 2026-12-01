@@ -22,5 +22,9 @@ public class StartAttemptCommandValidator : AbstractValidator<StartAttemptComman
             .InclusiveBetween(1, 200)
             .When(x => x.QuestionCount.HasValue)
             .WithMessage("Question count must be between 1 and 200.");
+
+        RuleFor(x => x)
+            .Must(x => !x.AttemptAll || !x.QuestionCount.HasValue)
+            .WithMessage("AttemptAll and QuestionCount are mutually exclusive.");
     }
 }

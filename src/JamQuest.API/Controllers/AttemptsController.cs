@@ -26,9 +26,11 @@ public class AttemptsController : JamQuestControllerBase
             new StartAttemptCommand(
                 CurrentUserId,
                 request.SubjectId,
-                request.SubtopicId,
+                request.TopicId,
                 request.TimeLimitMinutes,
-                request.QuestionCount),
+                request.QuestionCount,
+                request.AttemptAll,
+                request.IncludePreviouslyAttempted),
             ct);
 
         return CreatedAtAction(nameof(Get), new { attemptId = response.AttemptId }, response);
@@ -68,8 +70,35 @@ public class AttemptsController : JamQuestControllerBase
         return Ok(attempt);
     }
 
+    [HttpGet("{attemptId:int}/questions")]
+    [ProducesResponseType(typeof(PagedResult<QuestionDto>), StatusCodes.Status200OK)]
+    [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status403Forbidden)]
+    [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status404NotFound)]
+    public async Task<IActionResult> GetQuestions(
+        [FromRoute] int attemptId,
+        [FromQuery] int page = 1,
+        [FromQuery] int pageSize = 50,
+        CancellationToken ct = default)
+    {
+        var result = await _sender.Send(new GetAttemptQuestionsQuery(CurrentUserId, attemptId, page, pageSize), ct);
+        return Ok(result);
+    }
+
+    [HttpGet("history")]
+    [ProducesResponseType(typeof(PagedResult<AttemptHistoryItemDto>), StatusCodes.Status200OK)]
+    public async Task<IActionResult> History(
+        [FromQuery] int? subjectId,
+        [FromQuery] int? topicId,
+        [FromQuery] int page = 1,
+        [FromQuery] int pageSize = 20,
+        CancellationToken ct = default) =>
+        Ok(await _sender.Send(new GetAttemptHistoryQuery(CurrentUserId, subjectId, topicId, page, pageSize), ct));
+
     [HttpGet("dashboard")]
     [ProducesResponseType(typeof(DashboardDto), StatusCodes.Status200OK)]
-    public async Task<IActionResult> Dashboard(CancellationToken ct) =>
-        Ok(await _sender.Send(new GetDashboardQuery(CurrentUserId), ct));
+    public async Task<IActionResult> Dashboard(
+        [FromQuery] int? subjectId,
+        [FromQuery] int? topicId,
+        CancellationToken ct) =>
+        Ok(await _sender.Send(new GetDashboardQuery(CurrentUserId, subjectId, topicId), ct));
 }

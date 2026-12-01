@@ -6,6 +6,28 @@ namespace JamQuest.Tests;
 public class DomainRuleTests
 {
     [Fact]
+    public void Attempt_AddSelectedQuestions_PreservesDistinctQuestionOrder()
+    {
+        var attempt = new Attempt(1, 1, null, 2, 30);
+
+        attempt.AddSelectedQuestions([12, 11, 12]);
+
+        attempt.SelectedQuestions.Select(q => q.QuestionId).Should().Equal(12, 11);
+        attempt.SelectedQuestions.Select(q => q.OrderIndex).Should().Equal(0, 1);
+    }
+
+    [Fact]
+    public void Attempt_AddSelectedQuestions_IsRejectedAfterCompletion()
+    {
+        var attempt = new Attempt(1, 1, null, 1, 30);
+        attempt.Complete(1, 60);
+
+        var action = () => attempt.AddSelectedQuestions([11]);
+
+        action.Should().Throw<InvalidOperationException>();
+    }
+
+    [Fact]
     public void Question_WithMoreThanOneCorrectOption_IsRejected()
     {
         var options = new List<QuestionOption>
