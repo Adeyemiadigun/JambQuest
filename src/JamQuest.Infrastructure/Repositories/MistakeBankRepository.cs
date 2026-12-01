@@ -1,0 +1,80 @@
+using JamQuest.Application.DTOs;
+using JamQuest.Application.Interfaces;
+using JamQuest.Domain.Entities;
+using JamQuest.Infrastructure.Data;
+using Microsoft.EntityFrameworkCore;
+
+namespace JamQuest.Infrastructure.Repositories;
+
+internal sealed class MistakeBankRepository : Repository<MistakeBankEntry>, IMistakeBankRepository
+{
+    public MistakeBankRepository(AppDbContext db) : base(db) { }
+
+    public Task<List<MistakeBankEntry>> GetActiveForUserAsync(int userId, CancellationToken ct = default) =>
+        Db.MistakeBankEntries
+            .Include(m => m.Question)
+            .ThenInclude(q => q.ModelInstances)
+            .Include(m => m.Topic)
+            .Where(m => m.UserId == userId && m.Status == MistakeStatus.Active)
+            .ToListAsync(ct);
+
+    public Task<MistakeBankEntry?> GetByUserAndQuestionAsync(int userId, int questionId, CancellationToken ct = default) =>
+        Db.MistakeBankEntries
+            .Include(m => m.Question)
+            .Include(m => m.Topic)
+            .FirstOrDefaultAsync(m => m.UserId == userId && m.QuestionId == questionId, ct);
+
+    public async Task<PagedResult<MistakeBankItemDto>> GetByStatusAsync(int userId, string status, int page, int pageSize, CancellationToken ct = default)
+    {
+        page = Math.Max(1, page);
+        pageSize = Math.Clamp(pageSize, 1, 100);
+
+        var query = Db.MistakeBankEntries
+            .AsNoTracking()
+            .Include(m => m.Question)
+            .Include(m => m.Topic)
+            .Where(m => m.UserId == userId);
+
+        if (status == "active")
+            query = query.Where(m => m.Status == MistakeStatus.Active);
+        else if (status == "resolved")
+            query = query.Where(m => m.Status == MistakeStatus.Resolved);
+
+        var total = await query.CountAsync(ct);
+        var items = await query
+            .OrderByDescending(m => m.Status == MistakeStatus.Active)
+            .ThenByDescending(m => m.TimesMissed)
+            .ThenByDescending(m => m.LastMissedAt)
+            .Skip((page - 1) * pageSize)
+            .Take(pageSize)
+            .Select(m => new MistakeBankItemDto(
+                m.Id,
+                m.QuestionId,
+                m.Question.QuestionText,
+                m.TopicId,
+                m.Topic.Name,
+                m.Status.ToString().ToLowerInvariant(),
+                m.ConsecutiveCorrect,
+                m.TimesMissed,
+                m.RelapseCount,
+                m.FirstMissedAt,
+                m.LastMissedAt,
+                m.LastCorrectAt,
+                m.ResolvedAt))
+            .ToListAsync(ct);
+
+        var totalPages = (int)Math.Ceiling(total / (double)pageSize);
+        return new PagedResult<MistakeBankItemDto>(items, page, pageSize, total, totalPages);
+    }
+
+    public async Task<MistakeBankCountsDto> GetCountsAsync(int userId, CancellationToken ct = default)
+    {
+        var active = await Db.MistakeBankEntries.CountAsync(m => m.UserId == userId && m.Status == MistakeStatus.Active, ct);
+        var resolved = await Db.MistakeBankEntries.CountAsync(m => m.UserId == userId && m.Status == MistakeStatus.Resolved, ct);
+        var relapses = await Db.MistakeBankEntries
+            .Where(m => m.UserId == userId)
+            .SumAsync(m => (int?)m.RelapseCount, ct) ?? 0;
+
+        return new MistakeBankCountsDto(active, resolved, relapses);
+    }
+}

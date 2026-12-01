@@ -30,12 +30,24 @@ public class Attempt
     public int TimeSpentSeconds { get; private set; }
     public DateTime StartedAt { get; private set; }
     public DateTime? CompletedAt { get; private set; }
+    public string AttemptType { get; private set; } = "normal";
+    public int? SourceAttemptId { get; private set; }
 
     public User User { get; private set; } = null!;
     public Subject Subject { get; private set; } = null!;
     public Topic? Topic { get; private set; }
+    public Attempt? SourceAttempt { get; private set; }
     public ICollection<AttemptAnswer> Answers { get; private set; } = new List<AttemptAnswer>();
     public ICollection<AttemptQuestion> SelectedQuestions { get; private set; } = new List<AttemptQuestion>();
+
+    public void MarkAsSmartRetake(int sourceAttemptId)
+    {
+        if (sourceAttemptId <= 0) throw new ArgumentOutOfRangeException(nameof(sourceAttemptId));
+        if (IsCompleted) throw new InvalidOperationException("Cannot change attempt type after completion.");
+
+        AttemptType = "smart_retake";
+        SourceAttemptId = sourceAttemptId;
+    }
 
     public void AddSelectedQuestions(IEnumerable<int> questionIds)
     {

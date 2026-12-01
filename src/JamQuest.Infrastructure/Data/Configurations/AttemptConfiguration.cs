@@ -17,7 +17,13 @@ public class AttemptConfiguration : IEntityTypeConfiguration<Attempt>
         builder.Property(a => a.TimeSpentSeconds).IsRequired();
         builder.Property(a => a.StartedAt).IsRequired();
         builder.Property(a => a.CompletedAt);
+        builder.Property(a => a.AttemptType).IsRequired().HasMaxLength(20);
+        builder.Property(a => a.SourceAttemptId);
 
+        builder.HasOne(a => a.SourceAttempt)
+            .WithMany()
+            .HasForeignKey(a => a.SourceAttemptId)
+            .OnDelete(DeleteBehavior.Restrict);
         // PostgreSQL system column optimistic concurrency token to prevent double-submit races.
         builder.Property<uint>("xmin").IsRowVersion();
 

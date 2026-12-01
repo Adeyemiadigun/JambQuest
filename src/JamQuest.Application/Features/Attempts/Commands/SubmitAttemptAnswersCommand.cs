@@ -12,6 +12,8 @@ public class SubmitAttemptAnswersCommandHandler : IRequestHandler<SubmitAttemptA
     private readonly IQuestionRepository _questionRepository;
     private readonly ITopicMasteryRepository _masteryRepository;
     private readonly IUserStreakRepository _streakRepository;
+    private readonly IMistakeBankRepository _mistakeBankRepository;
+    private readonly IQuestionRepository _questionRepositoryForModels;
     private readonly IUnitOfWork _unitOfWork;
 
     public SubmitAttemptAnswersCommandHandler(
@@ -19,12 +21,15 @@ public class SubmitAttemptAnswersCommandHandler : IRequestHandler<SubmitAttemptA
         IQuestionRepository questionRepository,
         ITopicMasteryRepository masteryRepository,
         IUserStreakRepository streakRepository,
+        IMistakeBankRepository mistakeBankRepository,
         IUnitOfWork unitOfWork)
     {
         _attemptRepository = attemptRepository;
         _questionRepository = questionRepository;
+        _questionRepositoryForModels = questionRepository;
         _masteryRepository = masteryRepository;
         _streakRepository = streakRepository;
+        _mistakeBankRepository = mistakeBankRepository;
         _unitOfWork = unitOfWork;
     }
 
@@ -122,6 +127,55 @@ public class SubmitAttemptAnswersCommandHandler : IRequestHandler<SubmitAttemptA
             ));
         }
 
+        var utcNow = DateTime.UtcNow;
+        var utcToday = DateOnly.FromDateTime(utcNow);
+        var activeMistakes = await _mistakeBankRepository.GetActiveForUserAsync(command.UserId, ct) ?? [];
+        var newMistakesCount = 0;
+        var updatedMistakesCount = 0;
+        var resolvedMistakesCount = 0;
+
+        foreach (var answer in command.Answers)
+        {
+            var question = questionsById[answer.QuestionId];
+            var isCorrect = answer.SelectedOptionId is int selectedId
+                && selectedId == correctOptions.GetValueOrDefault(question.Id);
+
+            if (!isCorrect)
+            {
+                var existing = await _mistakeBankRepository.GetByUserAndQuestionAsync(command.UserId, question.Id, ct);
+                if (existing is null)
+                {
+                    await _mistakeBankRepository.AddAsync(
+                        new MistakeBankEntry(command.UserId, question.Id, question.TopicId, utcNow),
+                        ct);
+                    newMistakesCount++;
+                }
+                else
+                {
+                    if (existing.Status == MistakeStatus.Resolved)
+                        existing.ReopenAsRelapse(utcNow);
+                    existing.RecordMiss(utcNow);
+                    updatedMistakesCount++;
+                }
+            }
+            else
+            {
+                var submittedModelIds = question.ModelInstances
+                    .Select(mi => mi.QuestionModelId)
+                    .ToHashSet();
+
+                foreach (var mistake in activeMistakes
+                    .Where(m => m.QuestionId == question.Id
+                        || submittedModelIds.Overlaps(m.Question.ModelInstances.Select(mi => mi.QuestionModelId))))
+                {
+                    var resolved = mistake.RecordCorrect(utcToday, utcNow);
+                    updatedMistakesCount++;
+                    if (resolved)
+                        resolvedMistakesCount++;
+                }
+            }
+        }
+
         attempt.Complete(score, timeSpentSeconds);
 
         double percentage = attempt.Percentage;
@@ -189,7 +243,11 @@ public class SubmitAttemptAnswersCommandHandler : IRequestHandler<SubmitAttemptA
             weakTopics,
             timingDiagnostics,
             [],
-            []
+            [],
+            !passed,
+            newMistakesCount,
+            updatedMistakesCount,
+            resolvedMistakesCount
         );
     }
 

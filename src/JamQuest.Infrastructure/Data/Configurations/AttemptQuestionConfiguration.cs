@@ -11,6 +11,8 @@ public sealed class AttemptQuestionConfiguration : IEntityTypeConfiguration<Atte
         builder.ToTable("AttemptQuestions");
         builder.HasKey(x => new { x.AttemptId, x.QuestionId });
         builder.Property(x => x.OrderIndex).IsRequired();
+        builder.Property(x => x.SourceRole).IsRequired().HasMaxLength(20);
+        builder.Property(x => x.SourceMistakeEntryId);
 
         builder.HasOne(x => x.Attempt)
             .WithMany(a => a.SelectedQuestions)
@@ -21,6 +23,11 @@ public sealed class AttemptQuestionConfiguration : IEntityTypeConfiguration<Atte
             .WithMany()
             .HasForeignKey(x => x.QuestionId)
             .OnDelete(DeleteBehavior.Restrict);
+
+        builder.HasOne<MistakeBankEntry>()
+            .WithMany()
+            .HasForeignKey(x => x.SourceMistakeEntryId)
+            .OnDelete(DeleteBehavior.SetNull);
 
         builder.HasIndex(x => new { x.AttemptId, x.OrderIndex });
     }

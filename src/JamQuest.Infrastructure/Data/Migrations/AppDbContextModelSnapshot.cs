@@ -16,7 +16,7 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
     // If you encounter a merge conflict in the line below, it means you need to
     // discard one of the migration branches and recreate its migrations on top of
     // the other branch. See https://aka.ms/efcore-docs-migrations-conflicts for more info.
-    public override string LastMigrationId => "20261201202342_PersistAttemptQuestionAssignments";
+    public override string LastMigrationId => "20261201212650_AddMistakeBankTier2";
 
     protected override void BuildModel(ModelBuilder modelBuilder)
     {
@@ -134,6 +134,71 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
                 b.HasIndex("AttemptId", "OrderIndex");
 
                 b.ToTable("AttemptQuestions");
+            });
+
+        modelBuilder.Entity("JamQuest.Domain.Entities.MistakeBankEntry", b =>
+            {
+                var id = b.Property<int>("Id")
+                    .ValueGeneratedOnAdd()
+                    .HasColumnType("integer");
+
+                NpgsqlPropertyBuilderExtensions.UseIdentityByDefaultColumn(id);
+
+                b.Property<int>("ConsecutiveCorrect")
+                    .HasColumnType("integer");
+
+                b.Property<DateTime>("FirstMissedAt")
+                    .HasColumnType("timestamp with time zone");
+
+                b.Property<DateTime?>("LastCorrectAt")
+                    .HasColumnType("timestamp with time zone");
+
+                b.Property<DateOnly?>("LastCorrectUtcDate")
+                    .HasColumnType("date");
+
+                b.Property<DateTime>("LastMissedAt")
+                    .HasColumnType("timestamp with time zone");
+
+                b.Property<int>("QuestionId")
+                    .HasColumnType("integer");
+
+                b.Property<int>("RelapseCount")
+                    .HasColumnType("integer");
+
+                b.Property<DateTime?>("ResolvedAt")
+                    .HasColumnType("timestamp with time zone");
+
+                b.Property<string>("Status")
+                    .IsRequired()
+                    .HasMaxLength(20)
+                    .HasColumnType("character varying(20)");
+
+                b.Property<int>("TimesMissed")
+                    .HasColumnType("integer");
+
+                b.Property<int>("TopicId")
+                    .HasColumnType("integer");
+
+                b.Property<DateTime>("UpdatedAt")
+                    .HasColumnType("timestamp with time zone");
+
+                b.Property<int>("UserId")
+                    .HasColumnType("integer");
+
+                b.HasKey("Id");
+
+                b.HasIndex("QuestionId");
+
+                b.HasIndex("TopicId");
+
+                b.HasIndex("UserId", "QuestionId")
+                    .IsUnique();
+
+                b.HasIndex("UserId", "Status", "ConsecutiveCorrect");
+
+                b.HasIndex("UserId", "Status", "LastMissedAt");
+
+                b.ToTable("MistakeBankEntries");
             });
 
         modelBuilder.Entity("JamQuest.Domain.Entities.Question", b =>
@@ -766,6 +831,33 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
                 b.Navigation("Question");
             });
 
+        modelBuilder.Entity("JamQuest.Domain.Entities.MistakeBankEntry", b =>
+            {
+                b.HasOne("JamQuest.Domain.Entities.Question", "Question")
+                    .WithMany()
+                    .HasForeignKey("QuestionId")
+                    .OnDelete(DeleteBehavior.Restrict)
+                    .IsRequired();
+
+                b.HasOne("JamQuest.Domain.Entities.Topic", "Topic")
+                    .WithMany()
+                    .HasForeignKey("TopicId")
+                    .OnDelete(DeleteBehavior.Restrict)
+                    .IsRequired();
+
+                b.HasOne("JamQuest.Domain.Entities.User", "User")
+                    .WithMany()
+                    .HasForeignKey("UserId")
+                    .OnDelete(DeleteBehavior.Cascade)
+                    .IsRequired();
+
+                b.Navigation("Question");
+
+                b.Navigation("Topic");
+
+                b.Navigation("User");
+            });
+
         modelBuilder.Entity("JamQuest.Domain.Entities.Question", b =>
             {
                 b.HasOne("JamQuest.Domain.Entities.Topic", "Topic")
@@ -791,7 +883,7 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
         modelBuilder.Entity("JamQuest.Domain.Entities.QuestionModelInstance", b =>
             {
                 b.HasOne("JamQuest.Domain.Entities.Question", "Question")
-                    .WithMany()
+                    .WithMany("ModelInstances")
                     .HasForeignKey("QuestionId")
                     .OnDelete(DeleteBehavior.Cascade)
                     .IsRequired();
@@ -947,6 +1039,8 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
         modelBuilder.Entity("JamQuest.Domain.Entities.Question", b =>
             {
                 b.Navigation("AttemptAnswers");
+
+                b.Navigation("ModelInstances");
 
                 b.Navigation("Options");
 

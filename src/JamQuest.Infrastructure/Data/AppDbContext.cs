@@ -25,6 +25,7 @@ public class AppDbContext : DbContext
     public DbSet<QuestionModelInstance> QuestionModelInstances => Set<QuestionModelInstance>();
     public DbSet<StudentTopicInsight> StudentTopicInsights => Set<StudentTopicInsight>();
     public DbSet<RefreshToken> RefreshTokens => Set<RefreshToken>();
+    public DbSet<MistakeBankEntry> MistakeBankEntries => Set<MistakeBankEntry>();
 
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {

@@ -97,6 +97,7 @@ internal sealed class QuestionRepository : Repository<Question>, IQuestionReposi
             .AsNoTracking()
             .Include(q => q.Options)
             .Include(q => q.Topic)
+            .Include(q => q.ModelInstances)
             .Where(q => q.Topic.SubjectId == subjectId && questionIds.Contains(q.Id));
 
         if (topicId.HasValue)

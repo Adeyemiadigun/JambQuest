@@ -87,6 +87,25 @@ public class AttemptsController : JamQuestControllerBase
         return Ok(result);
     }
 
+    [HttpPost("smart-retake")]
+    [ProducesResponseType(typeof(SmartRetakeResponse), StatusCodes.Status201Created)]
+    [ProducesResponseType(typeof(ValidationProblemDetails), StatusCodes.Status400BadRequest)]
+    [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status409Conflict)]
+    public async Task<IActionResult> SmartRetake(
+        [FromBody] CreateSmartRetakeRequest request,
+        CancellationToken ct)
+    {
+        var response = await _sender.Send(new CreateSmartRetakeCommand(
+            CurrentUserId,
+            request.SourceAttemptId,
+            request.SubjectId,
+            request.TopicId,
+            request.QuestionCount,
+            request.TimeLimitMinutes), ct);
+
+        return CreatedAtAction(nameof(Get), new { attemptId = response.AttemptId }, response);
+    }
+
     [HttpGet("history")]
     [ProducesResponseType(typeof(PagedResult<AttemptHistoryItemDto>), StatusCodes.Status200OK)]
     public async Task<IActionResult> History(
