@@ -23,7 +23,12 @@ public class AttemptsController : JamQuestControllerBase
     public async Task<IActionResult> Start([FromBody] StartAttemptRequest request, CancellationToken ct)
     {
         var response = await _sender.Send(
-            new StartAttemptCommand(CurrentUserId, request.SubjectId, request.SubtopicId, request.TimeLimitMinutes),
+            new StartAttemptCommand(
+                CurrentUserId,
+                request.SubjectId,
+                request.SubtopicId,
+                request.TimeLimitMinutes,
+                request.QuestionCount),
             ct);
 
         return CreatedAtAction(nameof(Get), new { attemptId = response.AttemptId }, response);
@@ -47,11 +52,20 @@ public class AttemptsController : JamQuestControllerBase
     [HttpGet("{attemptId:int}")]
     [ProducesResponseType(typeof(AttemptDetail), StatusCodes.Status200OK)]
     [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status403Forbidden)]
-    [ProducesResponseType(StatusCodes.Status404NotFound)]
+    [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status404NotFound)]
     public async Task<IActionResult> Get([FromRoute] int attemptId, CancellationToken ct)
     {
         var attempt = await _sender.Send(new GetAttemptDetailQuery(CurrentUserId, attemptId), ct);
-        return attempt is null ? NotFound() : Ok(attempt);
+        if (attempt is null)
+        {
+            return Problem(
+                title: "Not found",
+                detail: $"Attempt with ID {attemptId} was not found.",
+                statusCode: StatusCodes.Status404NotFound,
+                type: "https://jamquest.app/problems/not-found");
+        }
+
+        return Ok(attempt);
     }
 
     [HttpGet("dashboard")]

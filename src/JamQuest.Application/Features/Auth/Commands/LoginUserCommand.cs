@@ -34,11 +34,13 @@ public class LoginUserCommandHandler : IRequestHandler<LoginUserCommand, AuthRes
         if (user is null)
         {
             _passwordHasher.Verify(command.Password, DummyPasswordHash);
-            throw new UnauthorizedAccessException("Invalid email or password.");
+            throw new AuthenticationException("Invalid email or password.");
         }
 
-        if (!user.IsActive || !_passwordHasher.Verify(command.Password, user.PasswordHash))
-            throw new UnauthorizedAccessException("Invalid email or password.");
+        // Always verify password hash before checking IsActive to prevent deactivated-account timing leaks.
+        var passwordValid = _passwordHasher.Verify(command.Password, user.PasswordHash);
+        if (!passwordValid || !user.IsActive)
+            throw new AuthenticationException("Invalid email or password.");
 
         var response = await _authService.GenerateTokensAsync(user, ct);
         await _unitOfWork.CommitAsync(ct);

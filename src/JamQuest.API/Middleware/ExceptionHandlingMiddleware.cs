@@ -82,7 +82,7 @@ public class ExceptionHandlingMiddleware
                 "https://jamquest.app/problems/invalid-json",
                 "Invalid JSON payload",
                 "The JSON payload is malformed or does not match the expected schema."),
-            UnauthorizedAccessException => (
+            AuthenticationException => (
                 StatusCodes.Status401Unauthorized,
                 "https://jamquest.app/problems/unauthorized",
                 "Unauthorized",

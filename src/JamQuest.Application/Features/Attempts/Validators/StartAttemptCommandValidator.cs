@@ -17,5 +17,10 @@ public class StartAttemptCommandValidator : AbstractValidator<StartAttemptComman
         RuleFor(x => x.TimeLimitMinutes)
             .InclusiveBetween(1, 240)
             .WithMessage("Time limit must be between 1 and 240 minutes.");
+
+        RuleFor(x => x.QuestionCount)
+            .InclusiveBetween(1, 200)
+            .When(x => x.QuestionCount.HasValue)
+            .WithMessage("Question count must be between 1 and 200.");
     }
 }

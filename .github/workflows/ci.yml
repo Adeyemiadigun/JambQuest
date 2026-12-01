@@ -24,8 +24,15 @@ jobs:
       - name: Build solution
         run: dotnet build src/JamQuest.slnx --configuration Release --no-restore
 
-      - name: Check for vulnerable NuGet packages
-        run: dotnet list src/JamQuest.slnx package --vulnerable --include-transitive
+      - name: Fail on vulnerable NuGet packages
+        shell: bash
+        run: |
+          output=$(dotnet list src/JamQuest.slnx package --vulnerable --include-transitive --format json)
+          echo "$output"
+          if echo "$output" | grep -q '"vulnerabilities"'; then
+            echo "::error::Vulnerable NuGet package(s) detected."
+            exit 1
+          fi
 
       - name: Run unit and integration tests
         run: dotnet test src/JamQuest.slnx --configuration Release --no-build --verbosity normal

@@ -23,6 +23,11 @@ public class BusinessRuleViolationException : DomainException
     public string Rule { get; }
 }
 
+public class AuthenticationException : DomainException
+{
+    public AuthenticationException(string message) : base(message) { }
+}
+
 public class ForbiddenException : DomainException
 {
     public ForbiddenException(string message) : base(message) { }

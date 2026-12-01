@@ -26,6 +26,9 @@ public static class DependencyInjection
                 "Database connection string is not configured. Set ConnectionStrings:DefaultConnection (or ConnectionStrings:Default).");
         }
 
+        services.AddOptions<DatabaseOptions>()
+            .Bind(configuration.GetSection(DatabaseOptions.SectionName));
+
         services.AddOptions<JwtOptions>()
             .Bind(configuration.GetSection(JwtOptions.SectionName))
             .ValidateDataAnnotations()
@@ -70,6 +73,10 @@ public static class DependencyInjection
 
         services.AddScoped<IPasswordHasher, PasswordHasher>();
         services.AddScoped<IAuthService, JwtService>();
+        services.AddSingleton<QuestionModelJobQueue>();
+        services.AddSingleton<IQuestionModelJobQueue>(sp => sp.GetRequiredService<QuestionModelJobQueue>());
+        services.AddHostedService<QuestionModelJobWorker>();
+        services.AddHostedService<RefreshTokenCleanupService>();
         services.AddHttpClient<IAiEmbeddingService, NvidiaEmbeddingService>(client =>
         {
             client.Timeout = TimeSpan.FromSeconds(60);

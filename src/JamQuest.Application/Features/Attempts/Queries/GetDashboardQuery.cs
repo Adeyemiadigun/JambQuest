@@ -20,13 +20,9 @@ public class GetDashboardQueryHandler : IRequestHandler<GetDashboardQuery, Dashb
 
     public async Task<DashboardDto> Handle(GetDashboardQuery query, CancellationToken ct)
     {
-        var streak = await _streakRepository.GetByUserIdAsync(query.UserId, ct);
-        var attempts = await _attemptRepository.GetByUserIdAsync(query.UserId, ct);
+        var streak = await _streakRepository.GetByUserIdReadOnlyAsync(query.UserId, ct);
+        var (totalAttempts, averageScore) = await _attemptRepository.GetUserDashboardStatsAsync(query.UserId, ct);
         var masteries = await _masteryRepository.GetByUserIdAsync(query.UserId, ct);
-
-        var avg = attempts.Count > 0
-            ? Math.Round(attempts.Average(a => a.Percentage), 1)
-            : 0;
 
         var weakTopics = masteries
             .Where(m => !m.IsMastered)
@@ -38,8 +34,8 @@ public class GetDashboardQueryHandler : IRequestHandler<GetDashboardQuery, Dashb
         return new DashboardDto(
             streak?.GetEffectiveCurrentStreak(today) ?? 0,
             streak?.LongestStreak ?? 0,
-            attempts.Count,
-            avg,
+            totalAttempts,
+            averageScore,
             masteries.Select(m => new MasteryItem(
                 m.SubtopicId,
                 m.Subtopic.Name,

@@ -94,11 +94,10 @@ public class JwtServiceTests
 
         var action = async () => await service.RefreshAccessTokenAsync(presentedToken);
 
-        await action.Should().ThrowAsync<UnauthorizedAccessException>()
+        await action.Should().ThrowAsync<AuthenticationException>()
             .WithMessage("Invalid or expired refresh token.");
 
         refreshTokens.Verify(r => r.RevokeAllActiveForUserAsync(42, It.IsAny<CancellationToken>()), Times.Once);
-        unitOfWork.Verify(u => u.CommitAsync(It.IsAny<CancellationToken>()), Times.Once);
     }
 
     [Fact]

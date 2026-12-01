@@ -12,14 +12,17 @@ internal sealed class RefreshTokenRepository : Repository<RefreshToken>, IRefres
     public Task<RefreshToken?> GetByTokenHashAsync(string tokenHash, CancellationToken ct = default) =>
         Db.RefreshTokens.FirstOrDefaultAsync(t => t.TokenHash == tokenHash, ct);
 
-    public async Task RevokeAllActiveForUserAsync(int userId, CancellationToken ct = default)
+    public Task RevokeAllActiveForUserAsync(int userId, CancellationToken ct = default)
     {
         var now = DateTime.UtcNow;
-        var activeTokens = await Db.RefreshTokens
+        // Atomic set-based SQL update avoids xmin contention if multiple sessions refresh concurrently.
+        return Db.RefreshTokens
             .Where(t => t.UserId == userId && t.RevokedAt == null && t.ExpiresAt > now)
-            .ToListAsync(ct);
-
-        foreach (var token in activeTokens)
-            token.Revoke();
+            .ExecuteUpdateAsync(setters => setters.SetProperty(t => t.RevokedAt, now), ct);
     }
+
+    public Task<int> DeleteExpiredAndRevokedOlderThanAsync(DateTime cutoffUtc, CancellationToken ct = default) =>
+        Db.RefreshTokens
+            .Where(t => t.ExpiresAt < cutoffUtc || (t.RevokedAt != null && t.RevokedAt < cutoffUtc))
+            .ExecuteDeleteAsync(ct);
 }

@@ -1,7 +1,7 @@
 namespace JamQuest.Application.DTOs;
 
 public record SubmitAnswer(int QuestionId, int? SelectedOptionId);
-public record StartAttemptRequest(int SubjectId, int? SubtopicId, int TimeLimitMinutes);
+public record StartAttemptRequest(int SubjectId, int? SubtopicId, int TimeLimitMinutes, int? QuestionCount = null);
 public record StartAttemptResponse(int AttemptId, int TotalQuestions, int TimeLimitMinutes);
 public record SubmitAttemptResponse(
     int AttemptId,

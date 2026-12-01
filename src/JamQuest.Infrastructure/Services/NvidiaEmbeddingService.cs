@@ -109,7 +109,7 @@ public class NvidiaEmbeddingService : IAiEmbeddingService
                 {
                     var delay = GetRetryDelay(response, attempt);
                     _logger.LogWarning(
-                        "NVIDIA embeddings request returned {StatusCode} on attempt {Attempt}/{MaxAttempts}. Retrying in {DelayMs}ms.",
+                        "NVIDIA embeddings request returned {StatusCode} on attempt {Attempt}/{MaxAttempts}. Retrying in {DelayMs:F0}ms.",
                         (int)response.StatusCode, attempt, MaxRetries, delay.TotalMilliseconds);
                     await Task.Delay(delay, ct);
                     continue;
@@ -127,6 +127,9 @@ public class NvidiaEmbeddingService : IAiEmbeddingService
                 {
                     var item = dataArray[i];
                     var index = item.GetProperty("index").GetInt32();
+                    if (index < 0 || index >= items.Count)
+                        throw new InvalidOperationException($"NVIDIA embeddings response returned out-of-range index {index}.");
+
                     var embedding = item.GetProperty("embedding")
                         .EnumerateArray()
                         .Select(x => x.GetSingle())
@@ -137,17 +140,20 @@ public class NvidiaEmbeddingService : IAiEmbeddingService
 
                 return results;
             }
-            catch (HttpRequestException ex) when (attempt <= MaxRetries)
+            catch (Exception ex) when (attempt <= MaxRetries && IsRetryableException(ex, ct))
             {
-                var delay = TimeSpan.FromMilliseconds(250 * Math.Pow(2, attempt));
+                var delay = ComputeJitteredBackoff(attempt);
                 _logger.LogWarning(
                     ex,
-                    "Transient network error calling NVIDIA embeddings on attempt {Attempt}/{MaxAttempts}. Retrying in {DelayMs}ms.",
+                    "Transient error calling NVIDIA embeddings on attempt {Attempt}/{MaxAttempts}. Retrying in {DelayMs:F0}ms.",
                     attempt, MaxRetries, delay.TotalMilliseconds);
                 await Task.Delay(delay, ct);
             }
         }
     }
+
+    private static bool IsRetryableException(Exception ex, CancellationToken callerToken) =>
+        ex is HttpRequestException || (ex is TaskCanceledException && !callerToken.IsCancellationRequested);
 
     private static bool IsTransientStatus(HttpStatusCode statusCode) =>
         statusCode == HttpStatusCode.TooManyRequests ||
@@ -159,6 +165,9 @@ public class NvidiaEmbeddingService : IAiEmbeddingService
         if (response.Headers.RetryAfter?.Delta is TimeSpan delta && delta > TimeSpan.Zero && delta <= TimeSpan.FromSeconds(30))
             return delta;
 
-        return TimeSpan.FromMilliseconds(250 * Math.Pow(2, attempt));
+        return ComputeJitteredBackoff(attempt);
     }
+
+    private static TimeSpan ComputeJitteredBackoff(int attempt) =>
+        TimeSpan.FromMilliseconds((250 * Math.Pow(2, attempt)) + Random.Shared.Next(50, 250));
 }

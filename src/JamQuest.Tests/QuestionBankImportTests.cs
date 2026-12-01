@@ -25,8 +25,8 @@ public class QuestionBankImportTests
 
         var questionRepository = new Mock<IQuestionRepository>();
         questionRepository
-            .Setup(r => r.GetBySubtopicIdAsync(It.IsAny<int>(), It.IsAny<CancellationToken>()))
-            .Returns(() => Task.FromResult(subtopic.Questions.ToList()));
+            .Setup(r => r.GetIdentitiesBySubtopicIdAsync(It.IsAny<int>(), It.IsAny<CancellationToken>()))
+            .Returns(() => Task.FromResult(subtopic.Questions.Select(q => (q.ExamReference, q.QuestionText)).ToList()));
 
         var unitOfWork = new Mock<IUnitOfWork>();
         unitOfWork
@@ -72,7 +72,7 @@ public class QuestionBankImportTests
 
         var questionRepository = new Mock<IQuestionRepository>();
         questionRepository
-            .Setup(r => r.GetBySubtopicIdAsync(It.IsAny<int>(), It.IsAny<CancellationToken>()))
+            .Setup(r => r.GetIdentitiesBySubtopicIdAsync(It.IsAny<int>(), It.IsAny<CancellationToken>()))
             .ReturnsAsync([]);
 
         var unitOfWork = new Mock<IUnitOfWork>();
@@ -126,7 +126,7 @@ public class QuestionBankImportTests
 
         var questionRepository = new Mock<IQuestionRepository>();
         questionRepository
-            .Setup(r => r.GetBySubtopicIdAsync(It.IsAny<int>(), It.IsAny<CancellationToken>()))
+            .Setup(r => r.GetIdentitiesBySubtopicIdAsync(It.IsAny<int>(), It.IsAny<CancellationToken>()))
             .ReturnsAsync([]);
 
         var unitOfWork = new Mock<IUnitOfWork>();

@@ -6,6 +6,8 @@ public record SubmitAnswerDto(int QuestionId, int? SelectedOptionId);
 
 public class SubmitAttemptAnswersCommandHandler : IRequestHandler<SubmitAttemptAnswersCommand, SubmitAttemptResponse>
 {
+    public const int TimeLimitGraceSeconds = 60;
+
     private readonly IAttemptRepository _attemptRepository;
     private readonly IQuestionRepository _questionRepository;
     private readonly ISubtopicMasteryRepository _masteryRepository;
@@ -31,7 +33,16 @@ public class SubmitAttemptAnswersCommandHandler : IRequestHandler<SubmitAttemptA
         var attempt = await _attemptRepository.GetByIdAsync(command.AttemptId, ct);
         if (attempt is null) throw new EntityNotFoundException("Attempt", command.AttemptId);
         if (attempt.UserId != command.UserId) throw new ForbiddenException("You do not own this attempt.");
-        if (attempt.IsCompleted) throw new BusinessRuleViolationException("AttemptAlreadyCompleted", "This attempt has already been submitted.");
+        if (attempt.IsCompleted) throw new ConflictException("This attempt has already been submitted.");
+
+        var timeSpentSeconds = Math.Max(0, (int)(DateTime.UtcNow - attempt.StartedAt).TotalSeconds);
+        var maxAllowedSeconds = (attempt.TimeLimitMinutes * 60) + TimeLimitGraceSeconds;
+        if (timeSpentSeconds > maxAllowedSeconds)
+        {
+            throw new BusinessRuleViolationException(
+                "AttemptTimeLimitExceeded",
+                $"This attempt exceeded its {attempt.TimeLimitMinutes}-minute time limit.");
+        }
 
         if (command.Answers is null || command.Answers.Count == 0)
             throw new BusinessRuleViolationException("EmptyAnswers", "At least one answer must be submitted.");
@@ -59,7 +70,7 @@ public class SubmitAttemptAnswersCommandHandler : IRequestHandler<SubmitAttemptA
 
         int score = 0;
         var results = new List<QuestionResult>(command.Answers.Count);
-        var subtopicScores = new Dictionary<int, (int correct, int total, string name)>();
+        var subtopicScores = new Dictionary<int, (int correct, int answered, string name)>();
 
         foreach (var answer in command.Answers)
         {
@@ -80,8 +91,8 @@ public class SubmitAttemptAnswersCommandHandler : IRequestHandler<SubmitAttemptA
             var subtopicName = q.Subtopic?.Name ?? "Unknown";
             if (!subtopicScores.ContainsKey(key))
                 subtopicScores[key] = (0, 0, subtopicName);
-            var (c, t, name) = subtopicScores[key];
-            subtopicScores[key] = (c + (isCorrect ? 1 : 0), t + 1, name);
+            var (c, a, name) = subtopicScores[key];
+            subtopicScores[key] = (c + (isCorrect ? 1 : 0), a + 1, name);
 
             var answerRecord = new AttemptAnswer(q.Id, answer.SelectedOptionId, 0);
             answerRecord.MarkCorrect(isCorrect);
@@ -98,20 +109,37 @@ public class SubmitAttemptAnswersCommandHandler : IRequestHandler<SubmitAttemptA
             ));
         }
 
-        var timeSpentSeconds = Math.Max(0, (int)(DateTime.UtcNow - attempt.StartedAt).TotalSeconds);
         attempt.Complete(score, timeSpentSeconds);
 
         double percentage = attempt.Percentage;
         bool passed = attempt.IsPassed;
         var weakTopics = new List<string>();
 
-        foreach (var (subId, (correct, total, name)) in subtopicScores)
-        {
-            var subPct = total > 0 ? Math.Round((double)correct / total * 100, 1) : 0;
-            var roundedPct = (int)Math.Round(subPct, MidpointRounding.AwayFromZero);
-            var mastery = await _masteryRepository.GetByUserAndSubtopicAsync(command.UserId, subId, ct);
+        // Batch-fetch existing masteries to avoid N+1 round trips.
+        var existingMasteries = (await _masteryRepository.GetByUserAndSubtopicsAsync(
+                command.UserId,
+                subtopicScores.Keys.ToList(),
+                ct))
+            .ToDictionary(m => m.SubtopicId);
 
-            if (mastery is null)
+        // For subject-wide attempts, fetch per-subtopic bank counts so answering 1 easy question cannot game 100% mastery.
+        Dictionary<int, int>? subtopicBankCounts = null;
+        if (!attempt.SubtopicId.HasValue && subtopicScores.Count > 0)
+        {
+            subtopicBankCounts = await _questionRepository.GetCountsBySubtopicsAsync(subtopicScores.Keys.ToList(), ct);
+        }
+
+        foreach (var (subId, (correct, answered, name)) in subtopicScores)
+        {
+            // Denominator is the full subtopic attempt size (subtopic mode) or at least min(5, subtopic bank size) in subject mode.
+            var denominator = attempt.SubtopicId.HasValue
+                ? Math.Max(answered, attempt.TotalQuestions)
+                : Math.Max(answered, Math.Min(5, subtopicBankCounts?.GetValueOrDefault(subId, answered) ?? answered));
+
+            var subPct = denominator > 0 ? Math.Round((double)correct / denominator * 100, 1) : 0;
+            var roundedPct = (int)Math.Round(subPct, MidpointRounding.AwayFromZero);
+
+            if (!existingMasteries.TryGetValue(subId, out var mastery))
             {
                 var newMastery = new SubtopicMastery(command.UserId, subId);
                 newMastery.UpdateMastery(roundedPct);

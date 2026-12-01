@@ -122,6 +122,12 @@ public class Question
         if (trimmed.Length > 500)
             throw new ArgumentException("Image URL must be 500 characters or fewer.", nameof(imageUrl));
 
+        if (!Uri.TryCreate(trimmed, UriKind.Absolute, out var uri) ||
+            !uri.Scheme.Equals(Uri.UriSchemeHttps, StringComparison.OrdinalIgnoreCase))
+        {
+            throw new ArgumentException("Image URL must be a valid HTTPS URL.", nameof(imageUrl));
+        }
+
         return trimmed;
     }
 }

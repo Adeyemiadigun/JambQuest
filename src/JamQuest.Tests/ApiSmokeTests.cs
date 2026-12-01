@@ -1,15 +1,24 @@
 using System.Net;
+using System.Text.Json;
 using FluentAssertions;
+using JamQuest.Infrastructure;
 using Microsoft.AspNetCore.Hosting;
 using Microsoft.AspNetCore.Mvc.Testing;
 using Microsoft.Extensions.Configuration;
+using Microsoft.Extensions.DependencyInjection;
+using Microsoft.Extensions.DependencyInjection.Extensions;
 using Microsoft.Extensions.Hosting;
 
 namespace JamQuest.Tests;
 
+internal sealed class NoOpDatabaseInitializer : IDatabaseInitializer
+{
+    public Task InitializeAsync(CancellationToken ct = default) => Task.CompletedTask;
+}
+
 public sealed class JamQuestApiFactory : WebApplicationFactory<Program>
 {
-    protected override IHost CreateHost(IHostBuilder builder)
+    protected override void ConfigureWebHost(IWebHostBuilder builder)
     {
         builder.UseEnvironment("Development");
         builder.ConfigureAppConfiguration((_, config) =>
@@ -17,12 +26,15 @@ public sealed class JamQuestApiFactory : WebApplicationFactory<Program>
             config.AddInMemoryCollection(new Dictionary<string, string?>
             {
                 ["ConnectionStrings:DefaultConnection"] = "Host=localhost;Port=5432;Database=jamquest;Username=jamquest;Password=jamquest",
-                ["Jwt:Key"] = "smoke-test-jwt-signing-key-at-least-32-bytes-long",
-                ["SeedAdmin:Email"] = "",
-                ["SeedAdmin:Password"] = ""
+                ["Database:AutoMigrateOnStartup"] = "false",
+                ["Jwt:Key"] = "smoke-test-jwt-signing-key-at-least-32-bytes-long"
             });
         });
-        return base.CreateHost(builder);
+        builder.ConfigureServices(services =>
+        {
+            services.RemoveAll<IDatabaseInitializer>();
+            services.AddScoped<IDatabaseInitializer, NoOpDatabaseInitializer>();
+        });
     }
 }
 
@@ -33,7 +45,7 @@ public class ApiSmokeTests : IClassFixture<JamQuestApiFactory>
     public ApiSmokeTests(JamQuestApiFactory factory) => _factory = factory;
 
     [Fact]
-    public async Task HealthCheck_ReturnsOk_WithCorrelationIdAndSecurityHeaders()
+    public async Task HealthCheck_ReturnsStructuredJsonOk_WithCorrelationIdAndSecurityHeaders()
     {
         var client = _factory.CreateClient();
 
@@ -43,6 +55,25 @@ public class ApiSmokeTests : IClassFixture<JamQuestApiFactory>
         response.Headers.Should().ContainKey("X-Correlation-ID");
         response.Headers.Should().ContainKey("X-Content-Type-Options");
         response.Headers.Should().ContainKey("X-Frame-Options");
+
+        var json = await response.Content.ReadAsStringAsync();
+        using var doc = JsonDocument.Parse(json);
+        doc.RootElement.GetProperty("status").GetString().Should().Be("Healthy");
+    }
+
+    [Fact]
+    public async Task CorrelationIdMiddleware_SanitizesUnsafeIncomingHeader()
+    {
+        var client = _factory.CreateClient();
+        using var request = new HttpRequestMessage(HttpMethod.Get, "/health/live");
+        request.Headers.Add("X-Correlation-ID", "bad header!@#$%");
+
+        var response = await client.SendAsync(request);
+
+        response.StatusCode.Should().Be(HttpStatusCode.OK);
+        var echoed = response.Headers.GetValues("X-Correlation-ID").Single();
+        echoed.Should().NotBe("bad header!@#$%");
+        echoed.Should().MatchRegex("^[A-Za-z0-9._-]{1,64}$");
     }
 
     [Fact]

@@ -1,5 +1,6 @@
 **/.git
 **/.github
+**/.archify
 **/bin
 **/obj
 **/logs
@@ -7,6 +8,8 @@
 **/.idea
 **/*.user
 **/appsettings.Development.json
+**/appsettings.*.local.json
+**/.env
 src/JamQuest.Tests
 src/JamQuest.API/SeedData
 docs

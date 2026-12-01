@@ -1,6 +1,6 @@
 namespace JamQuest.Application.Features.Attempts.Commands;
 
-public record StartAttemptCommand(int UserId, int SubjectId, int? SubtopicId, int TimeLimitMinutes) : IRequest<StartAttemptResponse>;
+public record StartAttemptCommand(int UserId, int SubjectId, int? SubtopicId, int TimeLimitMinutes, int? QuestionCount = null) : IRequest<StartAttemptResponse>;
 
 public class StartAttemptCommandHandler : IRequestHandler<StartAttemptCommand, StartAttemptResponse>
 {
@@ -31,22 +31,28 @@ public class StartAttemptCommandHandler : IRequestHandler<StartAttemptCommand, S
         {
             var belongsToSubject = await _subjectRepository.SubtopicBelongsToSubjectAsync(command.SubjectId, subtopicId, ct);
             if (!belongsToSubject)
+            {
                 throw new BusinessRuleViolationException(
                     "InvalidSubtopic",
                     $"Subtopic {subtopicId} does not belong to subject {command.SubjectId}.");
+            }
         }
 
-        var questionCount = command.SubtopicId is int sid
+        var availableQuestions = command.SubtopicId is int sid
             ? await _questionRepository.CountBySubtopicIdAsync(sid, ct)
             : await _questionRepository.CountBySubjectIdAsync(command.SubjectId, ct);
 
-        if (questionCount == 0)
+        if (availableQuestions == 0)
             throw new BusinessRuleViolationException("NoQuestionsAvailable", "No questions available for this selection.");
 
-        var attempt = new Attempt(command.UserId, command.SubjectId, command.SubtopicId, questionCount, command.TimeLimitMinutes);
+        var totalQuestions = command.QuestionCount.HasValue
+            ? Math.Min(command.QuestionCount.Value, availableQuestions)
+            : availableQuestions;
+
+        var attempt = new Attempt(command.UserId, command.SubjectId, command.SubtopicId, totalQuestions, command.TimeLimitMinutes);
         await _attemptRepository.AddAsync(attempt, ct);
         await _unitOfWork.CommitAsync(ct);
 
-        return new StartAttemptResponse(attempt.Id, questionCount, command.TimeLimitMinutes);
+        return new StartAttemptResponse(attempt.Id, totalQuestions, command.TimeLimitMinutes);
     }
 }

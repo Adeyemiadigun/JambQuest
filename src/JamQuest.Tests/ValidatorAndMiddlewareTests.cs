@@ -95,6 +95,16 @@ public class ValidatorAndMiddlewareTests
         var (statusJson, _) = await InvokeMiddlewareAsync(new JsonException("Unexpected token"));
         statusJson.Should().Be(StatusCodes.Status400BadRequest);
 
+        // Authentication -> 401
+        var (status401, body401) = await InvokeMiddlewareAsync(new AuthenticationException("Invalid credentials."));
+        status401.Should().Be(StatusCodes.Status401Unauthorized);
+        body401.Should().Contain("unauthorized");
+
+        // System.UnauthorizedAccessException (non-auth IO error) -> 500 without leaking message
+        var (statusSysUnauth, bodySysUnauth) = await InvokeMiddlewareAsync(new UnauthorizedAccessException("Access to C:\\secret denied"));
+        statusSysUnauth.Should().Be(StatusCodes.Status500InternalServerError);
+        bodySysUnauth.Should().NotContain("C:\\secret");
+
         // Unhandled -> 500 without leaking internal exception message
         var (status500, body500) = await InvokeMiddlewareAsync(new InvalidOperationException("SECRET_DB_INTERNAL"));
         status500.Should().Be(StatusCodes.Status500InternalServerError);

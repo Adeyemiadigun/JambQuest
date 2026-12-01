@@ -14,6 +14,7 @@ namespace JamQuest.Infrastructure.Services;
 public class CloudinaryImageStorageService : IImageStorageService
 {
     private const int MaxRetries = 3;
+    private const long MaxUploadBytes = 5 * 1024 * 1024;
 
     private readonly HttpClient _httpClient;
     private readonly ILogger<CloudinaryImageStorageService> _logger;
@@ -65,9 +66,7 @@ public class CloudinaryImageStorageService : IImageStorageService
 
         var endpoint = $"https://api.cloudinary.com/v1_1/{Uri.EscapeDataString(_cloudName)}/image/upload";
 
-        using var buffer = new MemoryStream();
-        await content.CopyToAsync(buffer, ct);
-        var imageBytes = buffer.ToArray();
+        var imageBytes = await ReadBoundedBytesAsync(content, ct);
 
         for (var attempt = 1; ; attempt++)
         {
@@ -91,9 +90,9 @@ public class CloudinaryImageStorageService : IImageStorageService
 
                 if (IsTransientStatus(response.StatusCode) && attempt <= MaxRetries)
                 {
-                    var delay = GetRetryDelay(attempt);
+                    var delay = ComputeJitteredBackoff(attempt);
                     _logger.LogWarning(
-                        "Cloudinary upload returned {StatusCode} on attempt {Attempt}/{MaxAttempts}. Retrying in {DelayMs}ms.",
+                        "Cloudinary upload returned {StatusCode} on attempt {Attempt}/{MaxAttempts}. Retrying in {DelayMs:F0}ms.",
                         (int)response.StatusCode, attempt, MaxRetries, delay.TotalMilliseconds);
                     await Task.Delay(delay, ct);
                     continue;
@@ -122,12 +121,12 @@ public class CloudinaryImageStorageService : IImageStorageService
 
                 return new StoredImage(secureUrl, storedPublicId ?? fullPublicId);
             }
-            catch (HttpRequestException ex) when (attempt <= MaxRetries)
+            catch (Exception ex) when (attempt <= MaxRetries && IsRetryableException(ex, ct))
             {
-                var delay = TimeSpan.FromMilliseconds(250 * Math.Pow(2, attempt));
+                var delay = ComputeJitteredBackoff(attempt);
                 _logger.LogWarning(
                     ex,
-                    "Transient network error calling Cloudinary on attempt {Attempt}/{MaxAttempts}. Retrying in {DelayMs}ms.",
+                    "Transient error calling Cloudinary on attempt {Attempt}/{MaxAttempts}. Retrying in {DelayMs:F0}ms.",
                     attempt, MaxRetries, delay.TotalMilliseconds);
                 await Task.Delay(delay, ct);
             }
@@ -144,6 +143,27 @@ public class CloudinaryImageStorageService : IImageStorageService
 
         var hash = SHA1.HashData(Encoding.UTF8.GetBytes(toSign + apiSecret));
         return Convert.ToHexString(hash).ToLowerInvariant();
+    }
+
+    private static async Task<byte[]> ReadBoundedBytesAsync(Stream content, CancellationToken ct)
+    {
+        using var buffer = new MemoryStream();
+        var chunk = new byte[16 * 1024];
+        long total = 0;
+
+        while (true)
+        {
+            var read = await content.ReadAsync(chunk, ct);
+            if (read == 0) break;
+
+            total += read;
+            if (total > MaxUploadBytes)
+                throw new InvalidOperationException($"Image exceeds maximum allowed size of {MaxUploadBytes} bytes.");
+
+            buffer.Write(chunk, 0, read);
+        }
+
+        return buffer.ToArray();
     }
 
     private string BuildPublicId(string publicId)
@@ -163,13 +183,16 @@ public class CloudinaryImageStorageService : IImageStorageService
         }
     }
 
+    private static bool IsRetryableException(Exception ex, CancellationToken callerToken) =>
+        ex is HttpRequestException || (ex is TaskCanceledException && !callerToken.IsCancellationRequested);
+
     private static bool IsTransientStatus(HttpStatusCode statusCode) =>
         statusCode == HttpStatusCode.TooManyRequests ||
         statusCode == HttpStatusCode.RequestTimeout ||
         (int)statusCode >= 500;
 
-    private static TimeSpan GetRetryDelay(int attempt) =>
-        TimeSpan.FromMilliseconds(250 * Math.Pow(2, attempt));
+    private static TimeSpan ComputeJitteredBackoff(int attempt) =>
+        TimeSpan.FromMilliseconds((250 * Math.Pow(2, attempt)) + Random.Shared.Next(50, 250));
 
     private static string Truncate(string value, int maxLength) =>
         value.Length <= maxLength ? value : value[..maxLength];

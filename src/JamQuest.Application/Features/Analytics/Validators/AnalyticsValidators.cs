@@ -54,7 +54,7 @@ public class GetQuestionModelsQueryValidator : AbstractValidator<GetQuestionMode
     public GetQuestionModelsQueryValidator()
     {
         RuleFor(x => x.SubjectId).GreaterThan(0).WithMessage("Valid subject is required.");
-        RuleFor(x => x.Page).GreaterThanOrEqualTo(1).WithMessage("Page must be at least 1.");
+        RuleFor(x => x.Page).InclusiveBetween(1, 10_000).WithMessage("Page must be between 1 and 10000.");
         RuleFor(x => x.PageSize).InclusiveBetween(1, 100).WithMessage("PageSize must be between 1 and 100.");
     }
 }
@@ -64,7 +64,7 @@ public class GetQuestionsForSubtopicQueryValidator : AbstractValidator<GetQuesti
     public GetQuestionsForSubtopicQueryValidator()
     {
         RuleFor(x => x.SubtopicId).GreaterThan(0).WithMessage("Valid subtopic is required.");
-        RuleFor(x => x.Page).GreaterThanOrEqualTo(1).WithMessage("Page must be at least 1.");
+        RuleFor(x => x.Page).InclusiveBetween(1, 10_000).WithMessage("Page must be between 1 and 10000.");
         RuleFor(x => x.PageSize).InclusiveBetween(1, 100).WithMessage("PageSize must be between 1 and 100.");
     }
 }

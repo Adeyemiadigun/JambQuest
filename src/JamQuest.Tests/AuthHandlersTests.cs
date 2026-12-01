@@ -100,7 +100,8 @@ public class AuthHandlersTests
 
         var action = async () => await handler.Handle(new LoginUserCommand("Alice@Example.com", "StrongPass123!"), CancellationToken.None);
 
-        await action.Should().ThrowAsync<UnauthorizedAccessException>();
+        await action.Should().ThrowAsync<AuthenticationException>();
+        hasher.Verify(h => h.Verify("StrongPass123!", "hash"), Times.Once);
     }
 
     [Fact]
@@ -121,7 +122,7 @@ public class AuthHandlersTests
 
         var action = async () => await handler.Handle(new LoginUserCommand("missing@example.com", "Password123!"), CancellationToken.None);
 
-        await action.Should().ThrowAsync<UnauthorizedAccessException>();
+        await action.Should().ThrowAsync<AuthenticationException>();
         hasher.Verify(h => h.Verify("Password123!", It.IsAny<string>()), Times.Once);
     }
 

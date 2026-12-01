@@ -11,4 +11,7 @@ internal sealed class UserStreakRepository : Repository<UserStreak>, IUserStreak
 
     public Task<UserStreak?> GetByUserIdAsync(int userId, CancellationToken ct = default) =>
         Db.UserStreaks.FirstOrDefaultAsync(s => s.UserId == userId, ct);
+
+    public Task<UserStreak?> GetByUserIdReadOnlyAsync(int userId, CancellationToken ct = default) =>
+        Db.UserStreaks.AsNoTracking().FirstOrDefaultAsync(s => s.UserId == userId, ct);
 }

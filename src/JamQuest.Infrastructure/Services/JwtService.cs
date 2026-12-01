@@ -42,32 +42,31 @@ public class JwtService : IAuthService
     public async Task<AuthResponse> RefreshAccessTokenAsync(string refreshToken, CancellationToken ct = default)
     {
         if (string.IsNullOrWhiteSpace(refreshToken))
-            throw new UnauthorizedAccessException("Invalid or expired refresh token.");
+            throw new AuthenticationException("Invalid or expired refresh token.");
 
         var tokenHash = HashToken(refreshToken);
         var storedToken = await _refreshTokens.GetByTokenHashAsync(tokenHash, ct);
 
         if (storedToken is null)
-            throw new UnauthorizedAccessException("Invalid or expired refresh token.");
+            throw new AuthenticationException("Invalid or expired refresh token.");
 
         if (storedToken.IsRevoked)
         {
-            // Token replay detected: revoke all active sessions for this user.
+            // Token replay detected: atomically revoke all active sessions for this user.
             _logger.LogWarning(
                 "Security alert: revoked refresh token reuse detected for UserId {UserId}. Revoking all active refresh tokens.",
                 storedToken.UserId);
 
             await _refreshTokens.RevokeAllActiveForUserAsync(storedToken.UserId, ct);
-            await _unitOfWork.CommitAsync(ct);
-            throw new UnauthorizedAccessException("Invalid or expired refresh token.");
+            throw new AuthenticationException("Invalid or expired refresh token.");
         }
 
         if (!storedToken.IsActive)
-            throw new UnauthorizedAccessException("Invalid or expired refresh token.");
+            throw new AuthenticationException("Invalid or expired refresh token.");
 
         var user = await _users.GetByIdAsync(storedToken.UserId, ct);
         if (user is null || !user.IsActive)
-            throw new UnauthorizedAccessException("Invalid or expired refresh token.");
+            throw new AuthenticationException("Invalid or expired refresh token.");
 
         var response = await StageTokensAsync(user, ct);
 
@@ -117,8 +116,7 @@ public class JwtService : IAuthService
         {
             new Claim(JwtRegisteredClaimNames.Sub, user.Id.ToString()),
             new Claim(JwtRegisteredClaimNames.Jti, Guid.NewGuid().ToString("N")),
-            new Claim(ClaimTypes.NameIdentifier, user.Id.ToString()),
-            new Claim(ClaimTypes.Email, user.Email),
+            new Claim(JwtRegisteredClaimNames.Email, user.Email),
             new Claim(ClaimTypes.Role, user.Role)
         };
 

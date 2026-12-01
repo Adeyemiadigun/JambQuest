@@ -5,17 +5,8 @@
 .DESCRIPTION
     Reads a CSV with two columns, QuestionId and ImagePath, then calls
     POST /api/v1/admin/questions/{questionId}/image for each row.
+    Automatically respects HTTP 429 Retry-After headers and paces uploads.
     Requires PowerShell 7+ because it uses Invoke-RestMethod -Form.
-
-.EXAMPLE
-    ./scripts/attach-question-images.ps1 `
-        -AccessToken $env:JAMQUEST_ADMIN_TOKEN `
-        -MappingFile ./question-images.csv
-
-    question-images.csv:
-        QuestionId,ImagePath
-        412,C:\images\1979-q36.png
-        418,C:\images\1981-q12.jpg
 #>
 [CmdletBinding()]
 param(
@@ -25,7 +16,11 @@ param(
     [string]$AccessToken,
 
     [Parameter(Mandatory)]
-    [string]$MappingFile
+    [string]$MappingFile,
+
+    [int]$DelayMsBetweenRequests = 2200,
+
+    [int]$MaxRetriesOnRateLimit = 5
 )
 
 $ErrorActionPreference = "Stop"
@@ -67,20 +62,49 @@ foreach ($row in $rows) {
     }
 
     $file = Get-Item -LiteralPath $row.ImagePath
+    $attached = $false
 
-    try {
-        $response = Invoke-RestMethod `
-            -Uri "$baseUrl/api/v1/admin/questions/$questionId/image" `
-            -Method Post `
-            -Headers $headers `
-            -Form @{ file = $file }
+    for ($attempt = 1; $attempt -le $MaxRetriesOnRateLimit; $attempt++) {
+        try {
+            $response = Invoke-RestMethod `
+                -Uri "$baseUrl/api/v1/admin/questions/$questionId/image" `
+                -Method Post `
+                -Headers $headers `
+                -Form @{ file = $file }
 
-        Write-Host "Question $questionId -> $($response.imageUrl)"
-        $succeeded++
+            Write-Host "Question $questionId -> $($response.imageUrl)"
+            $succeeded++
+            $attached = $true
+            break
+        }
+        catch {
+            $statusCode = $null
+            if ($_.Exception.Response -and $_.Exception.Response.StatusCode) {
+                $statusCode = [int]$_.Exception.Response.StatusCode
+            }
+
+            if ($statusCode -eq 429 -and $attempt -lt $MaxRetriesOnRateLimit) {
+                $retrySeconds = 10 * $attempt
+                $retryHeader = $_.Exception.Response.Headers["Retry-After"]
+                if ($retryHeader -and [int]::TryParse([string]$retryHeader, [ref]$retrySeconds)) {
+                    $retrySeconds = [Math]::Max(1, $retrySeconds)
+                }
+
+                Write-Warning "Question $questionId hit rate limit (429). Waiting ${retrySeconds}s before retry $attempt/$MaxRetriesOnRateLimit..."
+                Start-Sleep -Seconds $retrySeconds
+                continue
+            }
+
+            Write-Warning "Question $questionId failed: $($_.Exception.Message)"
+            break
+        }
     }
-    catch {
-        Write-Warning "Question $questionId failed: $($_.Exception.Message)"
+
+    if (-not $attached) {
         $failed++
+    }
+    elseif ($DelayMsBetweenRequests -gt 0) {
+        Start-Sleep -Milliseconds $DelayMsBetweenRequests
     }
 }
 

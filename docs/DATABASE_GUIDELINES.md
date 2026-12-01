@@ -19,18 +19,18 @@ PostgreSQL via Npgsql + EF Core (code-first).
 - Concurrency: `ConcurrencyToken` where optimistic locking matters (e.g., attempt submission)
 
 ## Migrations
-- Code-first: `dotnet ef migrations add <Name>`
-- Migrations folder: `src/JamQuest.Infrastructure/Migrations`
-- Update: `dotnet ef database update`
-- No manual SQL in migrations unless unavoidable
+- Code-first: `dotnet ef migrations add <Name> --project src/JamQuest.Infrastructure --startup-project src/JamQuest.API --output-dir Data/Migrations`
+- Migrations folder: `src/JamQuest.Infrastructure/Data/Migrations`
+- Update: `dotnet ef database update --project src/JamQuest.Infrastructure --startup-project src/JamQuest.API`
+- No manual SQL in migrations unless required for safe backfill/deduplication on populated databases
 
 ## Repositories and Unit of Work
 - Repository contracts are domain-specific and live in Application (e.g., `IQuestionRepository`, `IAttemptRepository`)
 - No public generic `IRepository<T>` in Application
 - Infrastructure may use the internal `Repository<T>` base for shared `GetByIdAsync`, `AddAsync`, and `AddRangeAsync` staging code
 - Repositories stage changes only and never call `SaveChangesAsync`
-- Handlers/services call `IUnitOfWork.CommitAsync` exactly once per use case
-- Use `IUnitOfWork.BeginTransactionAsync` for atomic multi-step writes, especially `ExecuteDeleteAsync` followed by inserts
+- Handlers/services call `IUnitOfWork.CommitAsync` once per single-step write use case
+- Use `IUnitOfWork.ExecuteInTransactionAsync` for atomic multi-step writes (compatible with Npgsql `EnableRetryOnFailure`), especially `ExecuteDeleteAsync` followed by inserts
 - Read queries use `AsNoTracking` + `Select` projection
 
 ## Seed Data

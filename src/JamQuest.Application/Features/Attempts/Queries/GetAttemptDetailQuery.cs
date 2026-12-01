@@ -13,12 +13,13 @@ public class GetAttemptDetailQueryHandler : IRequestHandler<GetAttemptDetailQuer
 
     public async Task<AttemptDetail?> Handle(GetAttemptDetailQuery query, CancellationToken ct)
     {
-        var attempt = await _attemptRepository.GetByIdAsync(query.AttemptId, ct);
+        var attempt = await _attemptRepository.GetByIdReadOnlyAsync(query.AttemptId, ct);
         if (attempt is null) return null;
         if (attempt.UserId != query.UserId) throw new ForbiddenException("You do not own this attempt.");
 
         var results = attempt.Answers
             .Where(a => a.Question is not null)
+            .OrderBy(a => a.Id)
             .Select(a =>
             {
                 var q = a.Question;

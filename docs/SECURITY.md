@@ -7,7 +7,7 @@
 - No ASP.NET Identity
 
 ## Authorization
-- Role-based (`User`, `Admin`) and policy-based (`CanUploadQuestions`, `CanViewReports`)
+- Role-based (`Student`, `Admin`) and policy-based (`Admin`, `CanUploadQuestions`, `CanViewReports`)
 - Resource ownership enforced in handlers (users access only their own attempts/streaks)
 - `[Authorize]` attributes on controllers or policies in application layer
 

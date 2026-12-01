@@ -4,12 +4,14 @@ using JamQuest.Application.Features.QuestionBank.Commands;
 using MediatR;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.RateLimiting;
 
 namespace JamQuest.API.Controllers;
 
 [ApiController]
 [Route("api/v1/admin/question-bank")]
 [Authorize(Policy = "CanUploadQuestions")]
+[EnableRateLimiting("admin-upload")]
 public class AdminQuestionBankController : ControllerBase
 {
     private const long MaxUploadBytes = 10 * 1024 * 1024; // 10 MB

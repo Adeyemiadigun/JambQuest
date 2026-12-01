@@ -74,6 +74,47 @@ public partial class _20261129112630_HardenSchemaAndConstraints : Migration
             nullable: false,
             defaultValue: 0);
 
+        // Backfill SubjectId on any pre-existing QuestionModels rows before adding FK_QuestionModels_Subjects_SubjectId.
+        migrationBuilder.Sql("""
+            UPDATE "QuestionModels" AS qm
+            SET "SubjectId" = src."SubjectId"
+            FROM (
+                SELECT DISTINCT ON (qmi."QuestionModelId")
+                    qmi."QuestionModelId",
+                    t."SubjectId"
+                FROM "QuestionModelInstances" AS qmi
+                INNER JOIN "Questions" AS q ON q."Id" = qmi."QuestionId"
+                INNER JOIN "Subtopics" AS st ON st."Id" = q."SubtopicId"
+                INNER JOIN "Topics" AS t ON t."Id" = st."TopicId"
+                ORDER BY qmi."QuestionModelId", qmi."Id"
+            ) AS src
+            WHERE qm."Id" = src."QuestionModelId" AND qm."SubjectId" = 0;
+
+            DELETE FROM "QuestionModels" WHERE "SubjectId" = 0;
+            """);
+
+        // Deduplicate existing rows prior to creating new UNIQUE constraints so upgrades on populated DBs succeed safely.
+        migrationBuilder.Sql("""
+            DELETE FROM "TopicTrends" a USING "TopicTrends" b
+            WHERE a."Id" < b."Id"
+              AND a."SubjectId" = b."SubjectId"
+              AND a."TopicId" = b."TopicId"
+              AND a."SubtopicId" IS NOT DISTINCT FROM b."SubtopicId"
+              AND a."ExamYear" = b."ExamYear";
+
+            DELETE FROM "StudyNotes" a USING "StudyNotes" b
+            WHERE a."Id" < b."Id" AND a."SubtopicId" = b."SubtopicId";
+
+            DELETE FROM "StudentTopicInsights" a USING "StudentTopicInsights" b
+            WHERE a."Id" < b."Id" AND a."UserId" = b."UserId" AND a."SubtopicId" = b."SubtopicId";
+
+            DELETE FROM "QuestionModelInstances" a USING "QuestionModelInstances" b
+            WHERE a."Id" < b."Id" AND a."QuestionModelId" = b."QuestionModelId" AND a."QuestionId" = b."QuestionId";
+
+            DELETE FROM "AttemptAnswers" a USING "AttemptAnswers" b
+            WHERE a."Id" < b."Id" AND a."AttemptId" = b."AttemptId" AND a."QuestionId" = b."QuestionId";
+            """);
+
         migrationBuilder.AddColumn<uint>(
             name: "xmin",
             table: "Attempts",

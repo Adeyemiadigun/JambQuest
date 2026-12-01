@@ -9,6 +9,8 @@ namespace JamQuest.Tests;
 
 public class QuestionImageTests
 {
+    private static readonly byte[] ValidPngBytes = [0x89, 0x50, 0x4E, 0x47, 0x0D, 0x0A, 0x1A, 0x0A, 0x00, 0x00];
+
     [Fact]
     public async Task AttachImage_UploadsAndStoresReturnedUrl()
     {
@@ -37,7 +39,7 @@ public class QuestionImageTests
 
         var handler = new AttachQuestionImageCommandHandler(repository.Object, storage.Object, unitOfWork.Object);
 
-        using var stream = new MemoryStream([0x89, 0x50, 0x4E, 0x47]);
+        using var stream = new MemoryStream(ValidPngBytes);
         var url = await handler.Handle(
             new AttachQuestionImageCommand(42, stream, "diagram.png", "image/png"),
             CancellationToken.None);
@@ -60,12 +62,38 @@ public class QuestionImageTests
             Mock.Of<IImageStorageService>(),
             Mock.Of<IUnitOfWork>());
 
-        using var stream = new MemoryStream([1, 2, 3]);
+        using var stream = new MemoryStream(ValidPngBytes);
         var act = () => handler.Handle(
             new AttachQuestionImageCommand(99, stream, "diagram.png", "image/png"),
             CancellationToken.None);
 
         await act.Should().ThrowAsync<EntityNotFoundException>();
+    }
+
+    [Fact]
+    public async Task AttachImage_RejectsInvalidMagicBytesEvenWithPngExtension()
+    {
+        var storage = new Mock<IImageStorageService>();
+        var handler = new AttachQuestionImageCommandHandler(
+            Mock.Of<IQuestionRepository>(),
+            storage.Object,
+            Mock.Of<IUnitOfWork>());
+
+        using var stream = new MemoryStream("<html><script>alert(1)</script></html>"u8.ToArray());
+        var act = () => handler.Handle(
+            new AttachQuestionImageCommand(1, stream, "fake.png", "image/png"),
+            CancellationToken.None);
+
+        await act.Should().ThrowAsync<BusinessRuleViolationException>()
+            .Where(ex => ex.Rule == "InvalidImageSignature");
+        storage.Verify(
+            s => s.UploadImageAsync(
+                It.IsAny<Stream>(),
+                It.IsAny<string>(),
+                It.IsAny<string>(),
+                It.IsAny<string>(),
+                It.IsAny<CancellationToken>()),
+            Times.Never);
     }
 
     [Fact]
@@ -79,7 +107,7 @@ public class QuestionImageTests
             storage.Object,
             Mock.Of<IUnitOfWork>());
 
-        using var stream = new MemoryStream([1, 2, 3]);
+        using var stream = new MemoryStream(ValidPngBytes);
         var act = () => handler.Handle(
             new AttachQuestionImageCommand(1, stream, "notes.txt", "text/plain"),
             CancellationToken.None);
@@ -126,15 +154,21 @@ public class QuestionImageTests
     }
 
     [Fact]
-    public void AttachImage_RejectsBlankUrlAndOverlongUrl()
+    public void AttachImage_RejectsBlankOverlongAndNonHttpsUrls()
     {
         var question = BuildQuestion();
 
         var blank = () => question.AttachImage("   ");
         blank.Should().Throw<ArgumentException>();
 
-        var tooLong = () => question.AttachImage(new string('a', 501));
+        var tooLong = () => question.AttachImage("https://cdn.example.com/" + new string('a', 500));
         tooLong.Should().Throw<ArgumentException>();
+
+        var javascript = () => question.AttachImage("javascript:alert(1)");
+        javascript.Should().Throw<ArgumentException>();
+
+        var http = () => question.AttachImage("http://169.254.169.254/latest/meta-data/");
+        http.Should().Throw<ArgumentException>();
     }
 
     private static Question BuildQuestion() => new(

@@ -104,7 +104,7 @@ public class AnalyticsAndAttemptsTests
         attempt.Complete(0, 10);
 
         var attemptRepo = new Mock<IAttemptRepository>();
-        attemptRepo.Setup(r => r.GetByIdAsync(5, It.IsAny<CancellationToken>())).ReturnsAsync(attempt);
+        attemptRepo.Setup(r => r.GetByIdReadOnlyAsync(5, It.IsAny<CancellationToken>())).ReturnsAsync(attempt);
 
         var handler = new GetAttemptDetailQueryHandler(attemptRepo.Object);
 
@@ -125,10 +125,10 @@ public class AnalyticsAndAttemptsTests
         staleStreak.RecordActivity(DateOnly.FromDateTime(DateTime.UtcNow).AddDays(-4));
 
         var streakRepo = new Mock<IUserStreakRepository>();
-        streakRepo.Setup(r => r.GetByUserIdAsync(1, It.IsAny<CancellationToken>())).ReturnsAsync(staleStreak);
+        streakRepo.Setup(r => r.GetByUserIdReadOnlyAsync(1, It.IsAny<CancellationToken>())).ReturnsAsync(staleStreak);
 
         var attemptRepo = new Mock<IAttemptRepository>();
-        attemptRepo.Setup(r => r.GetByUserIdAsync(1, It.IsAny<CancellationToken>())).ReturnsAsync([]);
+        attemptRepo.Setup(r => r.GetUserDashboardStatsAsync(1, It.IsAny<CancellationToken>())).ReturnsAsync((0, 0.0));
 
         var masteryRepo = new Mock<ISubtopicMasteryRepository>();
         masteryRepo.Setup(r => r.GetByUserIdAsync(1, It.IsAny<CancellationToken>())).ReturnsAsync([]);

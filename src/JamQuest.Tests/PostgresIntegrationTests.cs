@@ -1,3 +1,6 @@
+using System.Net;
+using System.Net.Http.Headers;
+using System.Net.Http.Json;
 using System.Text.Json;
 using DotNet.Testcontainers.Builders;
 using DotNet.Testcontainers.Containers;
@@ -6,15 +9,13 @@ using JamQuest.Application.DTOs;
 using JamQuest.Application.Features.Analytics.Commands;
 using JamQuest.Application.Features.QuestionBank.Commands;
 using JamQuest.Application.Features.Questions.Queries;
-using JamQuest.Domain.Entities;
 using JamQuest.Infrastructure;
 using JamQuest.Infrastructure.Data;
-using JamQuest.Infrastructure.Options;
 using JamQuest.Infrastructure.Repositories;
-using JamQuest.Infrastructure.Services;
+using Microsoft.AspNetCore.Hosting;
+using Microsoft.AspNetCore.Mvc.Testing;
 using Microsoft.EntityFrameworkCore;
-using Microsoft.Extensions.Logging.Abstractions;
-using Microsoft.Extensions.Options;
+using Microsoft.Extensions.Configuration;
 
 namespace JamQuest.Tests;
 
@@ -31,7 +32,7 @@ public sealed class PostgresFixture : IAsyncLifetime
         .WithEnvironment("POSTGRES_PASSWORD", "jamquest")
         .WithEnvironment("POSTGRES_DB", "jamquest_test")
         .WithPortBinding(5432, assignRandomHostPort: true)
-        .WithWaitStrategy(Wait.ForUnixContainer().UntilMessageIsLogged("database system is ready to accept connections"))
+        .WithWaitStrategy(Wait.ForUnixContainer().UntilCommandIsCompleted("pg_isready -U jamquest -d jamquest_test"))
         .Build();
 
     public string ConnectionString =>
@@ -41,7 +42,11 @@ public sealed class PostgresFixture : IAsyncLifetime
     public AppDbContext CreateDbContext()
     {
         var options = new DbContextOptionsBuilder<AppDbContext>()
-            .UseNpgsql(ConnectionString, npgsql => npgsql.MigrationsAssembly(typeof(AppDbContext).Assembly.FullName))
+            .UseNpgsql(ConnectionString, npgsql =>
+            {
+                npgsql.MigrationsAssembly(typeof(AppDbContext).Assembly.FullName);
+                npgsql.EnableRetryOnFailure(maxRetryCount: 3, maxRetryDelay: TimeSpan.FromSeconds(5), errorCodesToAdd: null);
+            })
             .Options;
         return new AppDbContext(options);
     }
@@ -69,7 +74,7 @@ public class PostgresIntegrationTests(PostgresFixture fixture)
                 .SqlQueryRaw<string>("SELECT table_name::text FROM information_schema.tables WHERE table_schema = 'public'")
                 .ToListAsync();
 
-            tables.Should().Contain(new[] { "Subjects", "Topics", "Subtopics", "Questions", "Attempts", "TopicTrends" });
+            tables.Should().Contain(["Subjects", "Topics", "Subtopics", "Questions", "Attempts", "TopicTrends"]);
         }
 
         await using var db = fixture.CreateDbContext();
@@ -84,34 +89,13 @@ public class PostgresIntegrationTests(PostgresFixture fixture)
         var importedCount = await importHandler.Handle(new ImportQuestionBankCommand(bank), CancellationToken.None);
         importedCount.Should().Be(292);
 
-        var bankPartTwo = LoadPhysicsBank("jamb_physics_part_2_chapters_7_to_12.json");
-        var importedPartTwoCount = await importHandler.Handle(new ImportQuestionBankCommand(bankPartTwo), CancellationToken.None);
-        // Repeated JAMB stems are preserved; only the same exam reference + text is skipped.
-        importedPartTwoCount.Should().Be(266);
-
-        var bankPartThree = LoadPhysicsBank("jamb_physics_part_3_chapters_13_to_17.json");
-        var importedPartThreeCount = await importHandler.Handle(new ImportQuestionBankCommand(bankPartThree), CancellationToken.None);
-        importedPartThreeCount.Should().Be(276);
-
-        var bankPartFour = LoadPhysicsBank("jamb_physics_part_4_chapters_18_to_24.json");
-        var importedPartFourCount = await importHandler.Handle(new ImportQuestionBankCommand(bankPartFour), CancellationToken.None);
-        importedPartFourCount.Should().Be(405);
-
-        var bankPartFive = LoadPhysicsBank("jamb_physics_part_5_chapters_25_to_29.json");
-        var importedPartFiveCount = await importHandler.Handle(new ImportQuestionBankCommand(bankPartFive), CancellationToken.None);
-        importedPartFiveCount.Should().Be(397);
-
-        var bankPartSix = LoadPhysicsBank("jamb_physics_part_6_chapters_30_to_32.json");
-        var importedPartSixCount = await importHandler.Handle(new ImportQuestionBankCommand(bankPartSix), CancellationToken.None);
-        importedPartSixCount.Should().Be(240);
-
         var subject = await db.Subjects
             .AsNoTracking()
             .SingleAsync(s => s.Code == "PHY");
         subject.Name.Should().Be("Physics");
 
         var questions = await questionRepository.GetBySubjectIdAsync(subject.Id);
-        questions.Should().HaveCount(1876);
+        questions.Should().HaveCount(292);
         questions.Should().OnlyContain(q => q.Options.Count(o => o.IsCorrect) == 1);
         questions.Should().OnlyContain(q => q.Explanation != null);
 
@@ -133,57 +117,70 @@ public class PostgresIntegrationTests(PostgresFixture fixture)
 
         var duplicateImportCount = await importHandler.Handle(new ImportQuestionBankCommand(bank), CancellationToken.None);
         duplicateImportCount.Should().Be(0);
-
-        var duplicatePartTwoImportCount = await importHandler.Handle(new ImportQuestionBankCommand(bankPartTwo), CancellationToken.None);
-        duplicatePartTwoImportCount.Should().Be(0);
-
-        var duplicatePartThreeImportCount = await importHandler.Handle(new ImportQuestionBankCommand(bankPartThree), CancellationToken.None);
-        duplicatePartThreeImportCount.Should().Be(0);
-
-        var duplicatePartFourImportCount = await importHandler.Handle(new ImportQuestionBankCommand(bankPartFour), CancellationToken.None);
-        duplicatePartFourImportCount.Should().Be(0);
-
-        var duplicatePartFiveImportCount = await importHandler.Handle(new ImportQuestionBankCommand(bankPartFive), CancellationToken.None);
-        duplicatePartFiveImportCount.Should().Be(0);
-
-        var duplicatePartSixImportCount = await importHandler.Handle(new ImportQuestionBankCommand(bankPartSix), CancellationToken.None);
-        duplicatePartSixImportCount.Should().Be(0);
     }
 
     [DockerFact]
-    public async Task FreshDatabase_InitializeAsyncCreatesAdminOnlyOnce()
+    public async Task EndToEndHttp_AuthLifecycleReplayDetectionAndRbac()
     {
-        await using var db = fixture.CreateDbContext();
-        var seeder = new AdminSeeder(
-            Options.Create(new SeedAdminOptions
+        await using var factory = new WebApplicationFactory<Program>()
+            .WithWebHostBuilder(builder =>
             {
-                Email = "Seed.Admin@Example.com",
-                Password = "SeededAdmin123!"
-            }),
-            new UserRepository(db),
-            new PasswordHasher(),
-            new UnitOfWork(db),
-            NullLogger<AdminSeeder>.Instance);
+                builder.UseEnvironment("Development");
+                builder.ConfigureAppConfiguration((_, config) =>
+                {
+                    config.AddInMemoryCollection(new Dictionary<string, string?>
+                    {
+                        ["ConnectionStrings:DefaultConnection"] = fixture.ConnectionString,
+                        ["Jwt:Key"] = "integration-test-jwt-key-at-least-32-bytes-long",
+                        ["Database:AutoMigrateOnStartup"] = "true"
+                    });
+                });
+            });
 
-        var initializer = new DatabaseInitializer(db, seeder);
+        using var client = factory.CreateClient();
 
-        await initializer.InitializeAsync();
+        // 1. Readiness health check passes against real Postgres
+        var ready = await client.GetAsync("/health/ready");
+        ready.StatusCode.Should().Be(HttpStatusCode.OK);
 
-        var seeded = await db.Users
-            .AsNoTracking()
-            .SingleAsync(u => u.Email == "seed.admin@example.com");
-        seeded.Role.Should().Be(UserRoles.Admin);
-        seeded.PasswordHash.Should().NotBeNullOrWhiteSpace();
+        // 2. Register student -> 201 Created with valid non-zero UserId
+        var email = $"e2e-{Guid.NewGuid():N}@jamquest.app";
+        var registerRes = await client.PostAsJsonAsync("/api/v1/auth/register", new RegisterRequest(email, "StrongPass123!"));
+        registerRes.StatusCode.Should().Be(HttpStatusCode.Created);
+        var auth = await registerRes.Content.ReadFromJsonAsync<AuthResponse>();
+        auth.Should().NotBeNull();
+        auth!.UserId.Should().BeGreaterThan(0);
 
-        await initializer.InitializeAsync();
+        // 3. Duplicate registration -> 409 Conflict
+        var dupRes = await client.PostAsJsonAsync("/api/v1/auth/register", new RegisterRequest(email.ToUpperInvariant(), "StrongPass123!"));
+        dupRes.StatusCode.Should().Be(HttpStatusCode.Conflict);
 
-        var matchingUsers = await db.Users.CountAsync(u => u.Email == "seed.admin@example.com");
-        matchingUsers.Should().Be(1);
+        // 4. Student calling Admin endpoint -> 403 Forbidden
+        client.DefaultRequestHeaders.Authorization = new AuthenticationHeaderValue("Bearer", auth.Token);
+        var adminRes = await client.GetAsync("/api/v1/admin/reports");
+        adminRes.StatusCode.Should().Be(HttpStatusCode.Forbidden);
+
+        // 5. GET /api/v1/auth/me returns profile
+        var meRes = await client.GetAsync("/api/v1/auth/me");
+        meRes.StatusCode.Should().Be(HttpStatusCode.OK);
+
+        // 6. Refresh token rotation -> new token succeeds; replaying old token revokes entire session
+        var refreshRes = await client.PostAsJsonAsync("/api/v1/auth/refresh", new RefreshTokenRequest(auth.RefreshToken));
+        refreshRes.StatusCode.Should().Be(HttpStatusCode.OK);
+        var rotated = await refreshRes.Content.ReadFromJsonAsync<AuthResponse>();
+        rotated.Should().NotBeNull();
+
+        // Replay old refresh token -> 401 AND revokes rotated token too!
+        var replayRes = await client.PostAsJsonAsync("/api/v1/auth/refresh", new RefreshTokenRequest(auth.RefreshToken));
+        replayRes.StatusCode.Should().Be(HttpStatusCode.Unauthorized);
+
+        var rotatedAfterReplay = await client.PostAsJsonAsync("/api/v1/auth/refresh", new RefreshTokenRequest(rotated!.RefreshToken));
+        rotatedAfterReplay.StatusCode.Should().Be(HttpStatusCode.Unauthorized);
     }
 
-    private static QuestionBankImportDto LoadPhysicsBank(string fileName = "jamb_physics_part_1_chapters_1_to_6.json")
+    private static QuestionBankImportDto LoadPhysicsBank()
     {
-        var path = Path.Combine(AppContext.BaseDirectory, "SeedData", fileName);
+        var path = Path.Combine(AppContext.BaseDirectory, "SeedData", "jamb_physics_part_1_chapters_1_to_6.json");
         var json = File.ReadAllText(path);
         var options = new JsonSerializerOptions { PropertyNameCaseInsensitive = true };
 

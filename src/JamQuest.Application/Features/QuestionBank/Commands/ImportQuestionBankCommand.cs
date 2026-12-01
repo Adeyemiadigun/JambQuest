@@ -74,7 +74,7 @@ public class ImportQuestionBankCommandHandler : IRequestHandler<ImportQuestionBa
 
                 var existingQuestions = subtopicIsNew
                     ? new HashSet<string>(StringComparer.OrdinalIgnoreCase)
-                    : (await _questionRepository.GetBySubtopicIdAsync(subtopic.Id, token))
+                    : (await _questionRepository.GetIdentitiesBySubtopicIdAsync(subtopic.Id, token))
                         .Select(q => BuildQuestionIdentity(q.ExamReference, q.QuestionText))
                         .ToHashSet(StringComparer.OrdinalIgnoreCase);
 

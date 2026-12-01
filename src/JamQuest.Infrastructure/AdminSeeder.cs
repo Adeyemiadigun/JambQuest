@@ -2,8 +2,10 @@ using JamQuest.Application.Interfaces;
 using JamQuest.Domain.Entities;
 using JamQuest.Domain.Services;
 using JamQuest.Infrastructure.Options;
+using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Logging;
 using Microsoft.Extensions.Options;
+using Npgsql;
 
 namespace JamQuest.Infrastructure;
 
@@ -33,15 +35,22 @@ public sealed class AdminSeeder(
         if (existing is not null)
         {
             logger.LogInformation(
-                "Admin seeding skipped because user {Email} already exists.",
-                email);
+                "Admin seeding skipped because configured admin user (UserId: {UserId}) already exists.",
+                existing.Id);
             return;
         }
 
         var user = new User(email, passwordHasher.Hash(seedOptions.Password), UserRoles.Admin);
         await userRepository.AddAsync(user, ct);
-        await unitOfWork.CommitAsync(ct);
 
-        logger.LogInformation("Seeded admin user {Email}.", email);
+        try
+        {
+            await unitOfWork.CommitAsync(ct);
+            logger.LogInformation("Seeded initial admin user (UserId: {UserId}).", user.Id);
+        }
+        catch (DbUpdateException ex) when (ex.InnerException is PostgresException { SqlState: PostgresErrorCodes.UniqueViolation })
+        {
+            logger.LogInformation("Admin seeding skipped due to concurrent initialization by another replica.");
+        }
     }
 }

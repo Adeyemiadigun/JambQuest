@@ -18,6 +18,19 @@ internal sealed class QuestionRepository : Repository<Question>, IQuestionReposi
             .OrderBy(q => q.Id)
             .ToListAsync(ct);
 
+    public async Task<List<(string ExamReference, string QuestionText)>> GetIdentitiesBySubtopicIdAsync(
+        int subtopicId,
+        CancellationToken ct = default)
+    {
+        var rows = await Db.Questions
+            .AsNoTracking()
+            .Where(q => q.SubtopicId == subtopicId)
+            .Select(q => new { q.ExamReference, q.QuestionText })
+            .ToListAsync(ct);
+
+        return rows.Select(r => (r.ExamReference, r.QuestionText)).ToList();
+    }
+
     public async Task<PagedResult<QuestionDto>> GetPagedBySubtopicIdAsync(
         int subtopicId,
         int page,
@@ -31,6 +44,10 @@ internal sealed class QuestionRepository : Repository<Question>, IQuestionReposi
         var totalCount = await query.CountAsync(ct);
         if (totalCount == 0)
             return PagedResult<QuestionDto>.Empty(page, pageSize);
+
+        var totalPages = (int)Math.Ceiling((double)totalCount / pageSize);
+        if (page > totalPages)
+            return new PagedResult<QuestionDto>([], page, pageSize, totalCount, totalPages);
 
         var items = await query
             .OrderBy(q => q.Id)
@@ -52,7 +69,6 @@ internal sealed class QuestionRepository : Repository<Question>, IQuestionReposi
                     .ToList()))
             .ToListAsync(ct);
 
-        var totalPages = (int)Math.Ceiling((double)totalCount / pageSize);
         return new PagedResult<QuestionDto>(items, page, pageSize, totalCount, totalPages);
     }
 
@@ -61,6 +77,15 @@ internal sealed class QuestionRepository : Repository<Question>, IQuestionReposi
 
     public Task<int> CountBySubjectIdAsync(int subjectId, CancellationToken ct = default) =>
         Db.Questions.AsNoTracking().CountAsync(q => q.Subtopic.Topic.SubjectId == subjectId, ct);
+
+    public Task<Dictionary<int, int>> GetCountsBySubtopicsAsync(
+        IReadOnlyCollection<int> subtopicIds,
+        CancellationToken ct = default) =>
+        Db.Questions
+            .AsNoTracking()
+            .Where(q => subtopicIds.Contains(q.SubtopicId))
+            .GroupBy(q => q.SubtopicId)
+            .ToDictionaryAsync(g => g.Key, g => g.Count(), ct);
 
     public Task<List<Question>> GetByIdsForAttemptAsync(
         int subjectId,

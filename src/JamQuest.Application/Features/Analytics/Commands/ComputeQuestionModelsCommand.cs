@@ -89,43 +89,62 @@ public class ComputeQuestionModelsCommandHandler : IRequestHandler<ComputeQuesti
 
     private List<List<int>> Cluster(int count, Dictionary<int, float[]> embeddings, double threshold)
     {
-        var clusters = new List<List<int>>();
+        var clusters = new List<ClusterAccumulator>();
 
         for (var index = 0; index < count; index++)
         {
             if (!embeddings.TryGetValue(index, out var vector)) continue;
 
-            var targetCluster = clusters.FirstOrDefault(cluster =>
-                _embeddingService.CosineSimilarity(Centroid(cluster, embeddings), vector) >= threshold);
+            ClusterAccumulator? bestCluster = null;
+            var bestSimilarity = double.NegativeInfinity;
 
-            if (targetCluster is null)
-                clusters.Add(new List<int> { index });
+            foreach (var cluster in clusters)
+            {
+                if (vector.Length != cluster.Centroid.Length)
+                    throw new BusinessRuleViolationException("EmbeddingMismatch", "Embedding vectors must have the same length.");
+
+                var similarity = _embeddingService.CosineSimilarity(cluster.Centroid, vector);
+                if (similarity >= threshold && similarity > bestSimilarity)
+                {
+                    bestSimilarity = similarity;
+                    bestCluster = cluster;
+                }
+            }
+
+            if (bestCluster is null)
+                clusters.Add(new ClusterAccumulator(index, vector));
             else
-                targetCluster.Add(index);
+                bestCluster.Add(index, vector);
         }
 
-        return clusters;
+        return clusters.Select(c => c.Indices).ToList();
     }
 
-    private float[] Centroid(IReadOnlyList<int> cluster, Dictionary<int, float[]> embeddings)
+    private sealed class ClusterAccumulator
     {
-        var first = embeddings[cluster[0]];
-        var centroid = new float[first.Length];
+        private readonly float[] _sum;
+        public List<int> Indices { get; }
+        public float[] Centroid { get; }
 
-        foreach (var index in cluster)
+        public ClusterAccumulator(int firstIndex, float[] firstVector)
         {
-            var vector = embeddings[index];
-            if (vector.Length != centroid.Length)
-                throw new BusinessRuleViolationException("EmbeddingMismatch", "Embedding vectors must have the same length.");
-
-            for (var dimension = 0; dimension < vector.Length; dimension++)
-                centroid[dimension] += vector[dimension];
+            Indices = [firstIndex];
+            _sum = new float[firstVector.Length];
+            Centroid = new float[firstVector.Length];
+            Array.Copy(firstVector, _sum, firstVector.Length);
+            Array.Copy(firstVector, Centroid, firstVector.Length);
         }
 
-        for (var dimension = 0; dimension < centroid.Length; dimension++)
-            centroid[dimension] /= cluster.Count;
-
-        return centroid;
+        public void Add(int index, float[] vector)
+        {
+            Indices.Add(index);
+            var count = Indices.Count;
+            for (var i = 0; i < vector.Length; i++)
+            {
+                _sum[i] += vector[i];
+                Centroid[i] = _sum[i] / count;
+            }
+        }
     }
 
     private static string BuildDifficultyProfile(IReadOnlyCollection<Question> questions)

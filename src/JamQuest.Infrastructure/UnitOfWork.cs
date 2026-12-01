@@ -9,7 +9,7 @@ public sealed class UnitOfWork : IUnitOfWork
 {
     private readonly AppDbContext _db;
     private IDbContextTransaction? _activeTransaction;
-    private Transaction? _activeTransactionWrapper;
+    private bool _managedByExecutionStrategy;
 
     public UnitOfWork(AppDbContext db) => _db = db;
 
@@ -20,20 +20,15 @@ public sealed class UnitOfWork : IUnitOfWork
     {
         var affected = await _db.SaveChangesAsync(ct);
 
-        if (_activeTransactionWrapper is not null)
-            await _activeTransactionWrapper.CommitAsync(ct);
+        // When inside ExecuteInTransactionAsync, the strategy wrapper owns transaction commit/rollback.
+        if (_activeTransaction is not null && !_managedByExecutionStrategy)
+        {
+            await _activeTransaction.CommitAsync(ct);
+            await _activeTransaction.DisposeAsync();
+            _activeTransaction = null;
+        }
 
         return affected;
-    }
-
-    public async Task<ITransaction> BeginTransactionAsync(CancellationToken ct = default)
-    {
-        if (_activeTransaction is not null)
-            throw new InvalidOperationException("A transaction is already active for this unit of work.");
-
-        _activeTransaction = await _db.Database.BeginTransactionAsync(ct);
-        _activeTransactionWrapper = new Transaction(_activeTransaction, ClearActiveTransaction);
-        return _activeTransactionWrapper;
     }
 
     public Task ExecuteInTransactionAsync(Func<CancellationToken, Task> operation, CancellationToken ct = default) =>
@@ -47,62 +42,63 @@ public sealed class UnitOfWork : IUnitOfWork
         Func<CancellationToken, Task<TResult>> operation,
         CancellationToken ct = default)
     {
+        if (_activeTransaction is not null)
+            throw new InvalidOperationException("A transaction is already active for this unit of work.");
+
         var strategy = _db.Database.CreateExecutionStrategy();
+        var attempt = 0;
+
         return strategy.ExecuteAsync(async () =>
         {
-            await using var transaction = await BeginTransactionAsync(ct);
-            var result = await operation(ct);
-            await transaction.CommitAsync(ct);
-            return result;
-        });
-    }
-
-    private void ClearActiveTransaction()
-    {
-        _activeTransaction = null;
-        _activeTransactionWrapper = null;
-    }
-
-    private sealed class Transaction : ITransaction
-    {
-        private readonly IDbContextTransaction _transaction;
-        private readonly Action _onCompleted;
-        private bool _completed;
-
-        public Transaction(IDbContextTransaction transaction, Action onCompleted)
-        {
-            _transaction = transaction;
-            _onCompleted = onCompleted;
-        }
-
-        public async Task CommitAsync(CancellationToken ct = default)
-        {
-            if (_completed) return;
-
-            await _transaction.CommitAsync(ct);
-            _completed = true;
-            _onCompleted();
-        }
-
-        public async Task RollbackAsync(CancellationToken ct = default)
-        {
-            if (_completed) return;
-
-            await _transaction.RollbackAsync(ct);
-            _completed = true;
-            _onCompleted();
-        }
-
-        public async ValueTask DisposeAsync()
-        {
-            if (!_completed)
+            if (attempt++ > 0)
             {
-                await _transaction.RollbackAsync();
-                _completed = true;
-                _onCompleted();
+                // Clear partially-tracked entities from any failed prior attempt before retrying.
+                _db.ChangeTracker.Clear();
             }
 
-            await _transaction.DisposeAsync();
-        }
+            _managedByExecutionStrategy = true;
+            IDbContextTransaction? transaction = null;
+            var committed = false;
+
+            try
+            {
+                transaction = await _db.Database.BeginTransactionAsync(ct);
+                _activeTransaction = transaction;
+
+                var result = await operation(ct);
+                await transaction.CommitAsync(ct);
+                committed = true;
+                return result;
+            }
+            finally
+            {
+                if (transaction is not null)
+                {
+                    if (!committed)
+                    {
+                        try
+                        {
+                            await transaction.RollbackAsync(CancellationToken.None);
+                        }
+                        catch
+                        {
+                            // Underlying connection may already be broken on transient failure; safe to ignore during cleanup.
+                        }
+                    }
+
+                    try
+                    {
+                        await transaction.DisposeAsync();
+                    }
+                    catch
+                    {
+                        // Ignore dispose error on already-broken transport.
+                    }
+                }
+
+                _activeTransaction = null;
+                _managedByExecutionStrategy = false;
+            }
+        });
     }
 }

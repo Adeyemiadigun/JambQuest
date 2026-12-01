@@ -39,6 +39,10 @@ internal sealed class QuestionModelRepository : Repository<QuestionModel>, IQues
         if (totalCount == 0)
             return PagedResult<QuestionModelDto>.Empty(page, pageSize);
 
+        var totalPages = (int)Math.Ceiling((double)totalCount / pageSize);
+        if (page > totalPages)
+            return new PagedResult<QuestionModelDto>([], page, pageSize, totalCount, totalPages);
+
         var items = await query
             .OrderByDescending(qm => qm.TotalOccurrences)
             .ThenBy(qm => qm.Id)
@@ -55,7 +59,6 @@ internal sealed class QuestionModelRepository : Repository<QuestionModel>, IQues
                 qm.DifficultyProfile))
             .ToListAsync(ct);
 
-        var totalPages = (int)Math.Ceiling((double)totalCount / pageSize);
         return new PagedResult<QuestionModelDto>(items, page, pageSize, totalCount, totalPages);
     }
 

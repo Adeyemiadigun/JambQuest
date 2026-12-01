@@ -13,4 +13,8 @@ internal sealed class StudyNoteRepository : Repository<StudyNote>, IStudyNoteRep
         Db.StudyNotes
             .AsNoTracking()
             .FirstOrDefaultAsync(n => n.SubtopicId == subtopicId, ct);
+
+    public Task<StudyNote?> GetTrackedBySubtopicIdAsync(int subtopicId, CancellationToken ct = default) =>
+        Db.StudyNotes
+            .FirstOrDefaultAsync(n => n.SubtopicId == subtopicId, ct);
 }
