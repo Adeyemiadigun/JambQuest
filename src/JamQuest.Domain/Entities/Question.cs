@@ -48,7 +48,7 @@ public class Question
         SubtopicId = subtopicId;
         QuestionText = questionText.Trim();
         Explanation = explanation?.Trim();
-        ImageUrl = imageUrl?.Trim();
+        ImageUrl = NormalizeImageUrl(imageUrl);
         Difficulty = QuestionDifficulty.Normalize(difficulty);
         Year = year;
         Source = source?.Trim();
@@ -82,6 +82,16 @@ public class Question
     public ICollection<AttemptAnswer> AttemptAnswers { get; private set; } = new List<AttemptAnswer>();
     public ICollection<QuestionReport> Reports { get; private set; } = new List<QuestionReport>();
 
+    public void AttachImage(string imageUrl)
+    {
+        if (string.IsNullOrWhiteSpace(imageUrl))
+            throw new ArgumentException("Image URL is required.", nameof(imageUrl));
+
+        ImageUrl = NormalizeImageUrl(imageUrl);
+    }
+
+    public void RemoveImage() => ImageUrl = null;
+
     public void UpdateContent(
         string questionText,
         string? explanation,
@@ -95,12 +105,23 @@ public class Question
     {
         QuestionText = string.IsNullOrWhiteSpace(questionText) ? throw new ArgumentException("Question text is required.", nameof(questionText)) : questionText.Trim();
         Explanation = explanation?.Trim();
-        ImageUrl = imageUrl?.Trim();
+        ImageUrl = NormalizeImageUrl(imageUrl);
         Difficulty = QuestionDifficulty.Normalize(difficulty);
         Year = year;
         Source = source?.Trim();
         ExamReference = examReference?.Trim() ?? string.Empty;
         HasDiagram = hasDiagram;
         DiagramDescription = diagramDescription?.Trim();
+    }
+
+    private static string? NormalizeImageUrl(string? imageUrl)
+    {
+        if (string.IsNullOrWhiteSpace(imageUrl)) return null;
+
+        var trimmed = imageUrl.Trim();
+        if (trimmed.Length > 500)
+            throw new ArgumentException("Image URL must be 500 characters or fewer.", nameof(imageUrl));
+
+        return trimmed;
     }
 }

@@ -25,5 +25,11 @@
   "Nvidia": {
     "EmbeddingModel": "nvidia/nv-embedqa-e5-v5",
     "BaseUrl": "https://integrate.api.nvidia.com/v1"
+  },
+  "Cloudinary": {
+    "CloudName": "replace-with-your-cloud-name",
+    "ApiKey": "replace-with-your-api-key",
+    "ApiSecret": "replace-with-your-api-secret",
+    "Folder": "jamquest/questions"
   }
 }

@@ -114,6 +114,46 @@ public class QuestionBankImportTests
         bonusQuestion.Year.Should().Be(2019);
     }
 
+    [Fact]
+    public async Task Import_PersistsQuestionImageUrl()
+    {
+        var subject = new Subject("Physics", "PHY", 1);
+
+        var subjectRepository = new Mock<ISubjectRepository>();
+        subjectRepository
+            .Setup(r => r.GetByCodeAsync("PHY", It.IsAny<CancellationToken>()))
+            .ReturnsAsync(subject);
+
+        var questionRepository = new Mock<IQuestionRepository>();
+        questionRepository
+            .Setup(r => r.GetBySubtopicIdAsync(It.IsAny<int>(), It.IsAny<CancellationToken>()))
+            .ReturnsAsync([]);
+
+        var unitOfWork = new Mock<IUnitOfWork>();
+        unitOfWork
+            .Setup(u => u.ExecuteInTransactionAsync(
+                It.IsAny<Func<CancellationToken, Task<int>>>(),
+                It.IsAny<CancellationToken>()))
+            .Returns<Func<CancellationToken, Task<int>>, CancellationToken>((operation, token) => operation(token));
+        unitOfWork
+            .Setup(u => u.SaveChangesAsync(It.IsAny<CancellationToken>()))
+            .ReturnsAsync(1);
+
+        var imageUrl = "https://res.cloudinary.com/demo/image/upload/v1/jamquest/questions/1.png";
+        var bank = BuildBank(BuildQuestion(1, "2019:Q1", "Which diagram is correct?", imageUrl));
+
+        var handler = new ImportQuestionBankCommandHandler(
+            subjectRepository.Object,
+            questionRepository.Object,
+            unitOfWork.Object);
+
+        var imported = await handler.Handle(new ImportQuestionBankCommand(bank), CancellationToken.None);
+
+        imported.Should().Be(1);
+        var question = subject.Topics.Single().Subtopics.Single().Questions.Single();
+        question.ImageUrl.Should().Be(imageUrl);
+    }
+
     private static QuestionBankImportDto BuildBankWithBonus(
         QuestionBankChapterDto chapter,
         QuestionBankChapterDto bonus) => new(
@@ -134,7 +174,11 @@ public class QuestionBankImportTests
             new(16, "CHANGE OF STATE, VAPOURS", questions.ToList())
         });
 
-    private static QuestionBankQuestionDto BuildQuestion(int number, string reference, string text) => new(
+    private static QuestionBankQuestionDto BuildQuestion(
+        int number,
+        string reference,
+        string text,
+        string? imageUrl = null) => new(
         QuestionNumber: number,
         ExamReference: reference,
         Question: text,
@@ -142,5 +186,6 @@ public class QuestionBankImportTests
         Options: new Dictionary<string, string> { ["A"] = "When its vapour pressure equals the external pressure", ["B"] = "When it is heated" },
         CorrectAnswer: "A",
         Explanation: "Saturated vapour is in dynamic equilibrium with its liquid.",
-        DiagramDescription: null);
+        DiagramDescription: null,
+        ImageUrl: imageUrl);
 }

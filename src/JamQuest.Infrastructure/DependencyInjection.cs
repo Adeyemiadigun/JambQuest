@@ -34,6 +34,9 @@ public static class DependencyInjection
         services.AddOptions<NvidiaOptions>()
             .Bind(configuration.GetSection(NvidiaOptions.SectionName));
 
+        services.AddOptions<CloudinaryOptions>()
+            .Bind(configuration.GetSection(CloudinaryOptions.SectionName));
+
         services.AddOptions<SeedAdminOptions>()
             .Bind(configuration.GetSection(SeedAdminOptions.SectionName))
             .ValidateOnStart();
@@ -68,6 +71,10 @@ public static class DependencyInjection
         services.AddScoped<IPasswordHasher, PasswordHasher>();
         services.AddScoped<IAuthService, JwtService>();
         services.AddHttpClient<IAiEmbeddingService, NvidiaEmbeddingService>(client =>
+        {
+            client.Timeout = TimeSpan.FromSeconds(60);
+        });
+        services.AddHttpClient<IImageStorageService, CloudinaryImageStorageService>(client =>
         {
             client.Timeout = TimeSpan.FromSeconds(60);
         });

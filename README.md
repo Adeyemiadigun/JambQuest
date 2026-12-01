@@ -45,7 +45,7 @@ Set the connection string via environment variables or a local ignored config fi
 cp src/JamQuest.API/appsettings.Development.json.example src/JamQuest.API/appsettings.Development.json
 ```
 
-Edit `ConnectionStrings:DefaultConnection` and `Jwt:Key` (at least 32 UTF-8 bytes). Optionally set `SeedAdmin:Email` and `SeedAdmin:Password`; leave both empty to skip admin creation. `appsettings.json` contains no real secrets; `appsettings.Development.json` is gitignored for local overrides. In production, provide `ConnectionStrings__DefaultConnection`, `Jwt__Key`, `Cors__AllowedOrigins__0`, and the `SeedAdmin__*` values via environment variables.
+Edit `ConnectionStrings:DefaultConnection` and `Jwt:Key` (at least 32 UTF-8 bytes). Optionally set `SeedAdmin:Email` and `SeedAdmin:Password`; leave both empty to skip admin creation. `appsettings.json` contains no real secrets; `appsettings.Development.json` is gitignored for local overrides. In production, provide `ConnectionStrings__DefaultConnection`, `Jwt__Key`, `Cors__AllowedOrigins__0`, the `SeedAdmin__*` values, and the `Cloudinary__*` values via environment variables.
 
 ### 2. Start local Postgres
 
@@ -114,6 +114,46 @@ Replace the `file` path with any of the part 2–6 seed files to import chapters
 Repeated JAMB stems are kept as separate questions. Re-uploading the same file is idempotent: a question is only skipped when its exam reference and text already exist in that chapter.
 
 Answer keys and explanations are never returned with question delivery. They are only returned after an attempt is submitted.
+
+## Question Images
+
+Diagram-based questions store only an image URL in `Questions.ImageUrl`. The image bytes live in Cloudinary and the phone downloads them directly from the Cloudinary CDN; the API never proxies the binary.
+
+Configure Cloudinary through environment variables (or the ignored local config):
+
+```powershell
+$env:Cloudinary__CloudName = "your-cloud-name"
+$env:Cloudinary__ApiKey = "your-api-key"
+$env:Cloudinary__ApiSecret = "your-api-secret"
+$env:Cloudinary__Folder = "jamquest/questions"   # optional
+```
+
+Find the question ID for an exam reference before attaching an image:
+
+```bash
+curl "http://localhost:5173/api/v1/admin/questions/lookup?examReference=1979:Q36" \
+  -H "Authorization: Bearer <admin-access-token>"
+```
+
+Attach or replace one image (5 MB limit; PNG, JPEG, WEBP, or GIF):
+
+```bash
+curl -X POST http://localhost:5173/api/v1/admin/questions/412/image \
+  -H "Authorization: Bearer <admin-access-token>" \
+  -F "file=@C:\images\1979-q36.png"
+```
+
+Re-uploading the same question overwrites the existing Cloudinary asset under the deterministic public ID `jamquest/questions/{questionId}` instead of creating a duplicate. Remove the reference with `DELETE /api/v1/admin/questions/{id}/image`.
+
+For a batch, create a CSV with `QuestionId,ImagePath` columns and run:
+
+```powershell
+./scripts/attach-question-images.ps1 `
+  -AccessToken $env:JAMQUEST_ADMIN_TOKEN `
+  -MappingFile ./question-images.csv
+```
+
+Question-bank JSON may also include `"image_url"` on any question. Imports store that URL directly, which is useful when the asset was uploaded before the bank was imported.
 
 ## Analytics
 

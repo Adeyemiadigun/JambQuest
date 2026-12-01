@@ -1,6 +1,8 @@
 using FluentAssertions;
+using JamQuest.Application.Interfaces;
 using JamQuest.Infrastructure;
 using JamQuest.Infrastructure.Options;
+using JamQuest.Infrastructure.Services;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Options;
@@ -23,6 +25,10 @@ public class InfrastructureRegistrationTests
             .GetRequiredService<IAdminSeeder>()
             .Should()
             .BeOfType<AdminSeeder>();
+        scope.ServiceProvider
+            .GetRequiredService<IImageStorageService>()
+            .Should()
+            .BeOfType<CloudinaryImageStorageService>();
     }
 
     [Fact]

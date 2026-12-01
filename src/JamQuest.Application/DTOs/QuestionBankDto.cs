@@ -25,5 +25,6 @@ public record QuestionBankQuestionDto(
     Dictionary<string, string> Options,
     [property: JsonPropertyName("correct_answer")] string CorrectAnswer,
     string Explanation,
-    [property: JsonPropertyName("diagram_description")] string? DiagramDescription
+    [property: JsonPropertyName("diagram_description")] string? DiagramDescription,
+    [property: JsonPropertyName("image_url")] string? ImageUrl = null
 );

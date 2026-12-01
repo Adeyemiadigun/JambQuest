@@ -8,6 +8,11 @@ public interface IQuestionRepository
     Task<int> CountBySubjectIdAsync(int subjectId, CancellationToken ct = default);
     Task<List<Question>> GetByIdsForAttemptAsync(int subjectId, int? subtopicId, IReadOnlyCollection<int> questionIds, CancellationToken ct = default);
     Task<Question?> GetByIdAsync(int id, CancellationToken ct = default);
+    Task<List<AdminQuestionSummaryDto>> SearchForAdminAsync(
+        string? examReference,
+        string? searchText,
+        int limit,
+        CancellationToken ct = default);
     Task<List<Question>> GetBySubjectIdAsync(int subjectId, CancellationToken ct = default);
     Task<List<Question>> GetByTopicIdAsync(int topicId, CancellationToken ct = default);
     Task AddRangeAsync(IEnumerable<Question> questions, CancellationToken ct = default);

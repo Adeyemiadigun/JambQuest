@@ -106,7 +106,7 @@ public class ImportQuestionBankCommandHandler : IRequestHandler<ImportQuestionBa
                             subtopic.Id,
                             questionText,
                             qDto.Explanation,
-                            null,
+                            qDto.ImageUrl,
                             QuestionDifficulty.Medium,
                             ExtractYear(examReference),
                             command.BankDto.Book,

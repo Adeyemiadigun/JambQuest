@@ -30,7 +30,8 @@ public class QuestionBankImportDtoTests
                   },
                   "correct_answer": "C",
                   "explanation": "The SI base units are kilogram, metre and second.",
-                  "diagram_description": null
+                  "diagram_description": null,
+                  "image_url": "https://cdn.example.com/questions/1978-9.png"
                 }
               ]
             }
@@ -57,6 +58,7 @@ public class QuestionBankImportDtoTests
         question.HasDiagram.Should().BeFalse();
         question.CorrectAnswer.Should().Be("C");
         question.DiagramDescription.Should().BeNull();
+        question.ImageUrl.Should().Be("https://cdn.example.com/questions/1978-9.png");
         question.Options.Should().HaveCount(4);
     }
 }

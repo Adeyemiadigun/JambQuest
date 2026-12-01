@@ -85,6 +85,42 @@ internal sealed class QuestionRepository : Repository<Question>, IQuestionReposi
             .Include(q => q.Options)
             .FirstOrDefaultAsync(q => q.Id == id, ct);
 
+    public Task<List<AdminQuestionSummaryDto>> SearchForAdminAsync(
+        string? examReference,
+        string? searchText,
+        int limit,
+        CancellationToken ct = default)
+    {
+        var query = Db.Questions.AsNoTracking();
+
+        if (!string.IsNullOrWhiteSpace(examReference))
+        {
+            var pattern = $"%{examReference}%";
+            query = query.Where(q => EF.Functions.ILike(q.ExamReference, pattern));
+        }
+
+        if (!string.IsNullOrWhiteSpace(searchText))
+        {
+            var pattern = $"%{searchText}%";
+            query = query.Where(q => EF.Functions.ILike(q.QuestionText, pattern));
+        }
+
+        return query
+            .OrderBy(q => q.Id)
+            .Take(limit)
+            .Select(q => new AdminQuestionSummaryDto(
+                q.Id,
+                q.QuestionText,
+                q.ExamReference,
+                q.Year,
+                q.HasDiagram,
+                q.ImageUrl,
+                q.Subtopic.Topic.Subject.Name,
+                q.Subtopic.Topic.Name,
+                q.Subtopic.Name))
+            .ToListAsync(ct);
+    }
+
     public Task<List<Question>> GetBySubjectIdAsync(int subjectId, CancellationToken ct = default) =>
         Db.Questions
             .AsNoTracking()
