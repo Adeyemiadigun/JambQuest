@@ -46,6 +46,30 @@ public class ValidatorAndMiddlewareTests
     }
 
     [Fact]
+    public async Task SubmitAnswersValidator_RejectsInvalidTiming()
+    {
+        var validator = new SubmitAttemptAnswersCommandValidator();
+
+        var negative = await validator.ValidateAsync(new SubmitAttemptAnswersCommand(
+            1,
+            5,
+            [new SubmitAnswerDto(10, 100, -1)]));
+        negative.IsValid.Should().BeFalse();
+
+        var validMissingTiming = await validator.ValidateAsync(new SubmitAttemptAnswersCommand(
+            1,
+            5,
+            [new SubmitAnswerDto(10, 100, 0)]));
+        validMissingTiming.IsValid.Should().BeTrue();
+
+        var validTimed = await validator.ValidateAsync(new SubmitAttemptAnswersCommand(
+            1,
+            5,
+            [new SubmitAnswerDto(10, 100, 39)]));
+        validTimed.IsValid.Should().BeTrue();
+    }
+
+    [Fact]
     public async Task ReportAndAnalyticsValidators_EnforceAllowedReasonsAndBounds()
     {
         var reportValidator = new ReportQuestionCommandValidator();

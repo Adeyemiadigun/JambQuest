@@ -60,7 +60,9 @@ public class GetDashboardQueryHandler : IRequestHandler<GetDashboardQuery, Dashb
             )).ToList(),
             weakTopics,
             filteredMetrics.Subjects,
-            filteredMetrics.Topics
+            filteredMetrics.Topics,
+            filteredMetrics.TopStudyActions,
+            filteredMetrics.QuestionTypeMetrics
         );
     }
 }

@@ -174,6 +174,9 @@ internal sealed class AttemptRepository : Repository<Attempt>, IAttemptRepositor
         var streak = await Db.UserStreaks.AsNoTracking().SingleOrDefaultAsync(s => s.UserId == userId, ct);
         var today = DateOnly.FromDateTime(DateTime.UtcNow);
 
+        var topStudyActions = await BuildTopStudyActionsAsync(userId, mastery, topicMetrics, ct);
+        var questionTypeMetrics = await BuildQuestionTypeMetricsAsync(userId, subjectId, topicId, ct);
+
         return new MetricsDto(
             streak?.GetEffectiveCurrentStreak(today) ?? 0,
             streak?.LongestStreak ?? 0,
@@ -181,7 +184,125 @@ internal sealed class AttemptRepository : Repository<Attempt>, IAttemptRepositor
             Math.Round(average, 1),
             subjectMetrics,
             topicMetrics,
-            weak);
+            weak,
+            topStudyActions,
+            questionTypeMetrics);
+    }
+
+    private async Task<List<TopStudyActionDto>> BuildTopStudyActionsAsync(
+        int userId,
+        IReadOnlyCollection<TopicMastery> mastery,
+        IReadOnlyCollection<TopicMetricDto> topicMetrics,
+        CancellationToken ct)
+    {
+        var insights = await Db.StudentTopicInsights
+            .AsNoTracking()
+            .Include(i => i.Topic)
+            .Where(i => i.UserId == userId)
+            .ToListAsync(ct);
+
+        var combined = topicMetrics
+            .Select(metric =>
+            {
+                var existingMastery = mastery.SingleOrDefault(m => m.TopicId == metric.TopicId);
+                var insight = insights.SingleOrDefault(i => i.TopicId == metric.TopicId);
+                var masteryScore = existingMastery?.BestScore ?? metric.Accuracy;
+                var recurrence = insight?.TopicRecurrenceRate
+                    ?? (metric.Accuracy > 0 ? metric.Accuracy / 100.0 : 0.5);
+                var yearsSince = insight?.YearsSinceLastAppearance ?? 0;
+                var overdueWeight = 1.0 + (Math.Min(yearsSince, 5) * 0.1);
+                var priority = Math.Round((100 - masteryScore) * recurrence * overdueWeight, 1);
+                var advice = masteryScore < 60
+                    ? $"Focus on {metric.TopicName}: {masteryScore:0}% mastery and recurring JAMB coverage."
+                    : $"Review {metric.TopicName}: {masteryScore:0}% mastery—use timed mixed-question drills.";
+
+                return new
+                {
+                    metric.TopicId,
+                    metric.TopicName,
+                    MasteryScore = (int)Math.Round(masteryScore),
+                    recurrence,
+                    YearsSince = yearsSince,
+                    Priority = priority,
+                    Advice = advice
+                };
+            })
+            .OrderByDescending(x => x.Priority)
+            .Take(3)
+            .ToList();
+
+        return combined
+            .Select((item, index) => new TopStudyActionDto(
+                index + 1,
+                item.TopicId,
+                item.TopicName,
+                item.MasteryScore,
+                item.recurrence,
+                item.YearsSince,
+                item.Priority,
+                item.Advice))
+            .ToList();
+    }
+
+    private async Task<List<QuestionSkillMetricDto>> BuildQuestionTypeMetricsAsync(
+        int userId,
+        int? subjectId,
+        int? topicId,
+        CancellationToken ct)
+    {
+        var query = Db.AttemptAnswers
+            .AsNoTracking()
+            .Include(a => a.Question)
+            .ThenInclude(q => q.Topic)
+            .Include(a => a.Question)
+            .ThenInclude(q => q.ModelInstances)
+            .Where(a => a.Attempt.UserId == userId
+                && a.Attempt.CompletedAt.HasValue
+                && a.SelectedOptionId.HasValue);
+
+        if (subjectId.HasValue)
+            query = query.Where(a => a.Question.Topic.SubjectId == subjectId.Value);
+        if (topicId.HasValue)
+            query = query.Where(a => a.Question.TopicId == topicId.Value);
+
+        var answers = await query.ToListAsync(ct);
+
+        var groups = new List<(string Skill, bool IsMatch, bool IsDiagram)>
+        {
+            ("Theory / Definitions", false, false),
+            ("Calculations / Numbers", false, false),
+            ("Diagram Reading", false, true)
+        };
+
+        var result = new List<QuestionSkillMetricDto>();
+        foreach (var (skill, _, isDiagram) in groups)
+        {
+            var matching = isDiagram
+                ? answers.Where(a => a.Question.HasDiagram).ToList()
+                : skill == "Calculations / Numbers"
+                    ? answers.Where(a => a.Question.ModelInstances.Any(mi =>
+                        mi.VariationType == "numbers")).ToList()
+                    : answers.Where(a => !a.Question.HasDiagram
+                        && a.Question.ModelInstances.Any(mi =>
+                            mi.VariationType is "exact" or "reworded")).ToList();
+
+            if (matching.Count == 0)
+                continue;
+
+            var correct = matching.Count(a => a.IsCorrect);
+            var accuracy = Math.Round(correct * 100.0 / matching.Count, 1);
+            var action = accuracy < 60
+                ? skill == "Diagram Reading"
+                    ? "Practise graph interpretation and label/axis reading."
+                    : skill == "Calculations / Numbers"
+                        ? "Practise timed calculations and unit-checking."
+                        : "Review definitions and use active recall."
+                : $"Maintain {skill.ToLowerInvariant()} performance with mixed practice.";
+
+            result.Add(new QuestionSkillMetricDto(skill, matching.Count, correct, accuracy, action));
+        }
+
+        return result;
     }
 
     public async Task<PagedResult<AttemptHistoryItemDto>> GetHistoryAsync(int userId, int? subjectId, int? topicId, int page, int pageSize, CancellationToken ct = default)
