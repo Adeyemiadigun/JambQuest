@@ -37,6 +37,7 @@ appsettings.*.local.json
 usersecrets/
 .secrets
 .env
+.env.render
 
 ## Test results
 TestResults/
