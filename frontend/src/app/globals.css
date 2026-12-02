@@ -1,0 +1,129 @@
+@import "tailwindcss";
+
+@theme {
+  /* === LAYER 1: PRIMITIVES === */
+  --color-porcelain-50: #F7F8FA;
+  --color-porcelain-100: #EFF2F5;
+  --color-porcelain-200: #E2E7EE;
+  --color-white: #FFFFFF;
+
+  --color-ink-950: #0D1117;
+  --color-ink-700: #475467;
+  --color-ink-500: #667085;
+
+  --color-teal-700: #0F766E;
+  --color-teal-800: #115E59;
+  --color-teal-900: #134E4A;
+  --color-teal-50: #F0FDFA;
+
+  --color-emerald-700: #15803D;
+  --color-emerald-50: #F0FDF4;
+  --color-amber-700: #B45309;
+  --color-amber-50: #FFFBEB;
+  --color-crimson-700: #B91C1C;
+  --color-crimson-50: #FEF2F2;
+
+  /* === LAYER 2: SEMANTIC === */
+  --color-surface-canvas: var(--color-porcelain-50);
+  --color-surface-elevated: var(--color-white);
+  --color-surface-subtle: var(--color-porcelain-100);
+  --color-surface-active: var(--color-porcelain-200);
+
+  --color-text-primary: var(--color-ink-950);
+  --color-text-secondary: var(--color-ink-700);
+  --color-text-muted: var(--color-ink-500);
+
+  --color-accent: var(--color-teal-700);
+  --color-accent-hover: var(--color-teal-800);
+  --color-accent-active: var(--color-teal-900);
+  --color-accent-ink: var(--color-teal-800);
+  --color-accent-tint: var(--color-teal-50);
+
+  --color-status-pass: var(--color-emerald-700);
+  --color-status-pass-bg: var(--color-emerald-50);
+  --color-status-warn: var(--color-amber-700);
+  --color-status-warn-bg: var(--color-amber-50);
+  --color-status-fail: var(--color-crimson-700);
+  --color-status-fail-bg: var(--color-crimson-50);
+
+  --color-border-hairline: rgba(13, 17, 23, 0.08);
+  --color-border-strong: rgba(13, 17, 23, 0.16);
+  --color-focus-ring: rgba(15, 118, 110, 0.35);
+
+  /* === LAYER 3: COMPONENT === */
+  --radius-shell: 1rem;
+  --radius-core: 0.625rem;
+  --radius-control: 0.5rem;
+  --radius-keycap: 0.375rem;
+
+  --shadow-subtle: 0 1px 2px rgba(13, 17, 23, 0.04);
+  --shadow-floating: 0 8px 24px rgba(13, 17, 23, 0.06);
+
+  /* === TYPOGRAPHY === */
+  --font-display: var(--font-playfair), Georgia, serif;
+  --font-sans: var(--font-dm-sans), system-ui, sans-serif;
+  --font-mono: var(--font-ibm-plex-mono), ui-monospace, monospace;
+
+  /* === MOTION === */
+  --ease-atelier: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 150ms;
+  --duration-base: 240ms;
+  --duration-enter: 420ms;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-surface-canvas);
+    color: var(--color-text-primary);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    min-height: 100dvh;
+    background-color: var(--color-surface-canvas);
+    color: var(--color-text-primary);
+  }
+
+  * {
+    border-color: var(--color-border-hairline);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Bounded Ethereal Aurora wash — strictly for Landing Hero & Milestone headers */
+.aurora-hero-wash {
+  background-image:
+    radial-gradient(60% 50% at 18% 12%, rgba(15, 118, 110, 0.09), transparent 70%),
+    radial-gradient(50% 45% at 84% 16%, rgba(56, 189, 248, 0.07), transparent 68%),
+    linear-gradient(180deg, rgba(247, 248, 250, 0) 0%, var(--color-surface-canvas) 100%);
+}
+
+.aurora-milestone-wash {
+  background-image:
+    radial-gradient(55% 80% at 12% 0%, rgba(15, 118, 110, 0.07), transparent 72%),
+    radial-gradient(45% 75% at 90% 0%, rgba(56, 189, 248, 0.05), transparent 70%);
+}
+
+/* Conceptual Sketch drafting hairline grid — strictly for hero margin & study formula boxes */
+.drafting-grid {
+  background-size: 24px 24px;
+  background-image:
+    linear-gradient(to right, rgba(13, 17, 23, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(13, 17, 23, 0.04) 1px, transparent 1px);
+}

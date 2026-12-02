@@ -1,0 +1,30 @@
+import type { MistakeStatusFilter } from "@/types/api";
+
+export const queryKeys = {
+  authMe: ["auth", "me"] as const,
+  syllabus: ["syllabus"] as const,
+  availability: (subjectId: number, topicId?: number | null) =>
+    ["questions", "availability", subjectId, topicId ?? null] as const,
+  dashboard: (subjectId?: number | null, topicId?: number | null) =>
+    ["dashboard", subjectId ?? null, topicId ?? null] as const,
+  attemptHistory: (params: {
+    subjectId?: number | null;
+    topicId?: number | null;
+    page: number;
+    pageSize: number;
+  }) => ["attempts", "history", params] as const,
+  attemptDetail: (attemptId: number) => ["attempts", "detail", attemptId] as const,
+  mistakes: (status: MistakeStatusFilter, page: number, pageSize: number) =>
+    ["mistakes", "list", status, page, pageSize] as const,
+  mistakeCounts: ["mistakes", "count"] as const,
+  mockHistory: (page: number, pageSize: number) =>
+    ["mocks", "history", page, pageSize] as const,
+  mockSummary: (attemptId: number) => ["mocks", "summary", attemptId] as const,
+  studyNote: (topicId: number) => ["study-notes", topicId] as const,
+  topicPrerequisites: (topicId: number) =>
+    ["prerequisites", "topic", topicId] as const,
+  weakFoundations: ["prerequisites", "weak-foundations"] as const,
+  errorTaxonomy: ["analytics", "error-taxonomy"] as const,
+  subjectAnalytics: (subjectId: number, kind: string, extra?: unknown) =>
+    ["analytics", "subject", subjectId, kind, extra ?? null] as const,
+};

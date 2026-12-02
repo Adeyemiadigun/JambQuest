@@ -1,0 +1,443 @@
+export interface PagedResult<T> {
+  items: T[];
+  page: number;
+  pageSize: number;
+  totalCount: number;
+  totalPages: number;
+}
+
+export interface ProblemDetails {
+  type?: string;
+  title?: string;
+  status?: number;
+  detail?: string;
+  instance?: string;
+  traceId?: string;
+  errors?: Record<string, string[]>;
+}
+
+/* === AUTH === */
+export interface RegisterRequest {
+  email: string;
+  password: string;
+}
+
+export interface LoginRequest {
+  email: string;
+  password: string;
+}
+
+export interface AuthResponse {
+  token: string;
+  refreshToken: string;
+  email: string;
+  userId: number;
+  expiresAt: string;
+}
+
+export interface RefreshTokenRequest {
+  refreshToken: string;
+}
+
+export interface ChangePasswordRequest {
+  currentPassword: string;
+  newPassword: string;
+}
+
+export interface UserProfileDto {
+  id: number;
+  email: string;
+  role: string;
+  isActive: boolean;
+  createdAt: string;
+}
+
+/* === SYLLABUS & QUESTIONS === */
+export interface TopicDto {
+  id: number;
+  name: string;
+  orderIndex: number;
+  questionCount: number;
+}
+
+export interface SubjectDto {
+  id: number;
+  name: string;
+  code: string;
+  orderIndex: number;
+  questionCount: number;
+  topics: TopicDto[];
+}
+
+export interface QuestionOptionDto {
+  id: number;
+  optionLetter: string;
+  optionText: string;
+}
+
+export interface QuestionDto {
+  id: number;
+  questionText: string;
+  explanation: string | null;
+  imageUrl: string | null;
+  difficulty: string;
+  year: number | null;
+  examReference: string | null;
+  hasDiagram: boolean;
+  diagramDescription: string | null;
+  options: QuestionOptionDto[];
+}
+
+export interface QuestionPoolAvailabilityDto {
+  subjectId: number;
+  topicId: number | null;
+  totalQuestions: number;
+  previouslyAnsweredQuestions: number;
+  unseenQuestions: number;
+  allQuestionsAnswered: boolean;
+}
+
+/* === ATTEMPTS & DIAGNOSTICS === */
+export interface StartAttemptRequest {
+  subjectId: number;
+  topicId: number | null;
+  timeLimitMinutes: number;
+  questionCount?: number | null;
+  attemptAll?: boolean;
+  includePreviouslyAttempted?: boolean;
+}
+
+export interface StartAttemptResponse {
+  attemptId: number;
+  totalQuestions: number;
+  timeLimitMinutes: number;
+}
+
+export interface SubmitAnswer {
+  questionId: number;
+  selectedOptionId: number | null;
+  timeTakenSeconds: number;
+}
+
+export interface QuestionResult {
+  questionId: number;
+  questionText: string;
+  selectedOptionId: number | null;
+  correctOptionId: number;
+  isCorrect: boolean;
+  explanation: string | null;
+  topicName: string;
+  timeTakenSeconds: number;
+  speedAccuracyDiagnosis: string | null;
+  practiceAction: string | null;
+}
+
+export interface AttemptTimingSummaryDto {
+  category: string;
+  questionCount: number;
+  diagnosis: string;
+  practiceAction: string;
+}
+
+export interface TopStudyActionDto {
+  rank: number;
+  topicId: number;
+  topicName: string;
+  masteryScore: number;
+  topicRecurrenceRate: number;
+  yearsSinceLastAppearance: number;
+  priorityScore: number;
+  teacherAdvice: string;
+}
+
+export interface QuestionSkillMetricDto {
+  skillType: string;
+  questionsAnswered: number;
+  correctAnswers: number;
+  accuracy: number;
+  practiceAction: string;
+}
+
+export interface SubmitAttemptResponse {
+  attemptId: number;
+  score: number;
+  totalQuestions: number;
+  percentage: number;
+  passed: boolean;
+  results: QuestionResult[];
+  weakTopics: string[];
+  timingDiagnostics: AttemptTimingSummaryDto[];
+  topStudyActions: TopStudyActionDto[];
+  questionTypeMetrics: QuestionSkillMetricDto[];
+  recommendSmartRetake: boolean;
+  newMistakesCount: number;
+  updatedMistakesCount: number;
+  resolvedMistakesCount: number;
+  mockSummary: UtmeMockSummaryDto | null;
+}
+
+export interface AttemptDetail {
+  id: number;
+  score: number;
+  totalQuestions: number;
+  percentage: number;
+  passed: boolean;
+  startedAt: string;
+  completedAt: string | null;
+  results: QuestionResult[];
+}
+
+export interface AttemptHistoryItemDto {
+  attemptId: number;
+  subjectId: number;
+  subjectName: string;
+  topicId: number | null;
+  topicName: string | null;
+  scope: string;
+  score: number;
+  totalQuestions: number;
+  percentage: number;
+  startedAt: string;
+  completedAt: string | null;
+  timeSpentSeconds: number;
+}
+
+export interface MasteryItem {
+  topicId: number;
+  topicName: string;
+  bestScore: number;
+  attempts: number;
+  mastered: boolean;
+}
+
+export interface SubjectMetricDto {
+  subjectId: number | null;
+  subjectName: string;
+  completedAttempts: number;
+  averageScore: number;
+}
+
+export interface TopicMetricDto {
+  topicId: number;
+  topicName: string;
+  completedAttempts: number;
+  questionsAnswered: number;
+  correctAnswers: number;
+  accuracy: number;
+  bestScore: number;
+  mastered: boolean;
+}
+
+export interface DashboardDto {
+  currentStreak: number;
+  longestStreak: number;
+  totalAttempts: number;
+  averageScore: number;
+  masteries: MasteryItem[];
+  weakTopics: string[];
+  subjects: SubjectMetricDto[];
+  topics: TopicMetricDto[];
+  topStudyActions: TopStudyActionDto[];
+  questionTypeMetrics: QuestionSkillMetricDto[];
+  weakFoundations: WeakFoundationDto[] | null;
+  errorTaxonomy: ErrorTaxonomyDto | null;
+}
+
+/* === TIER 2: MISTAKE BANK & SMART RETAKE === */
+export type MistakeStatusFilter = "active" | "resolved" | "all";
+
+export interface MistakeBankItemDto {
+  id: number;
+  questionId: number;
+  questionText: string;
+  topicId: number;
+  topicName: string;
+  status: string;
+  consecutiveCorrect: number;
+  timesMissed: number;
+  relapseCount: number;
+  firstMissedAt: string;
+  lastMissedAt: string;
+  lastCorrectAt: string | null;
+  resolvedAt: string | null;
+}
+
+export interface MistakeBankCountsDto {
+  activeCount: number;
+  resolvedCount: number;
+  relapseCount: number;
+}
+
+export interface CreateSmartRetakeRequest {
+  sourceAttemptId: number;
+  subjectId: number;
+  topicId?: number | null;
+  questionCount?: number;
+  timeLimitMinutes?: number;
+}
+
+export interface SmartRetakeItemDto {
+  questionId: number;
+  role: "missed" | "sibling" | "fallback" | string;
+  sourceMistakeEntryId: number | null;
+  variationType: string | null;
+}
+
+export interface SmartRetakeResponse {
+  attemptId: number;
+  totalQuestions: number;
+  timeLimitMinutes: number;
+  items: SmartRetakeItemDto[];
+}
+
+/* === TIER 3: UTME MOCKS, PREREQUISITES & ERROR TAXONOMY === */
+export interface StartUtmeMockRequest {
+  subjectIds: number[];
+  targetCutoff?: number | null;
+  timeLimitMinutes?: number;
+  seed?: number | null;
+}
+
+export interface MockSubjectCountDto {
+  subjectId: number;
+  subjectName: string;
+  questionCount: number;
+}
+
+export interface StartUtmeMockResponse {
+  attemptId: number;
+  totalQuestions: number;
+  timeLimitMinutes: number;
+  subjectCounts: MockSubjectCountDto[];
+  targetCutoff: number | null;
+}
+
+export interface UtmeMockSubjectBreakdownDto {
+  subjectId: number;
+  subjectName: string;
+  correct: number;
+  total: number;
+  percentage: number;
+  projectedContribution: number;
+}
+
+export interface UtmeMockSummaryDto {
+  attemptId: number;
+  targetCutoff: number | null;
+  projectedScore: number;
+  gapToCutoff: number;
+  cutoffStatus: "on_track" | "at_risk" | "below_target" | "not_set" | string;
+  first30Accuracy: number | null;
+  last30Accuracy: number | null;
+  accuracyDrop: number | null;
+  fatigueLevel: "none" | "mild" | "moderate" | "severe" | string;
+  timedAnswerCount: number;
+  subjectBreakdown: UtmeMockSubjectBreakdownDto[];
+  completedAt: string | null;
+  diagnosis: string;
+}
+
+export interface TopicPrerequisiteDto {
+  topicId: number;
+  topicName: string;
+  prerequisiteTopicId: number;
+  prerequisiteTopicName: string;
+  strength: number;
+}
+
+export interface WeakFoundationDto {
+  topicId: number;
+  topicName: string;
+  bestScore: number;
+  prerequisiteTopicId: number;
+  prerequisiteTopicName: string;
+  prerequisiteBestScore: number;
+  strength: number;
+  advice: string;
+}
+
+export type ErrorCategory =
+  | "forgot_formula"
+  | "unit_conversion_arithmetic"
+  | "misread_question"
+  | "did_not_understand_concept";
+
+export interface TagAnswerErrorRequest {
+  category: ErrorCategory;
+}
+
+export interface AnswerErrorTagDto {
+  attemptId: number;
+  questionId: number;
+  category: ErrorCategory;
+  taggedAt: string;
+}
+
+export interface ErrorCategoryShareDto {
+  category: ErrorCategory | string;
+  label: string;
+  taggedMisses: number;
+  share: number;
+  advice: string;
+}
+
+export interface ErrorTaxonomyDto {
+  totalTaggedMisses: number;
+  hasSufficientData: boolean;
+  topCategory: ErrorCategoryShareDto | null;
+  categories: ErrorCategoryShareDto[];
+}
+
+/* === STUDY NOTES, ANALYTICS & REPORTS === */
+export interface StudyNoteDto {
+  topicId: number;
+  title: string;
+  content: string;
+  keyConcepts: string | null;
+  keyFormulas: string | null;
+  workedExample: string | null;
+  videoUrl: string | null;
+}
+
+export interface YearlyTrendDto {
+  year: number;
+  questionCount: number;
+  recurrenceRate: number;
+}
+
+export interface TopicTrendDto {
+  topicId: number;
+  topicName: string;
+  yearlyTrends: YearlyTrendDto[];
+}
+
+export interface HotTopicDto {
+  topicId: number;
+  topicName: string;
+  totalQuestions: number;
+  recurrenceRate: number;
+  lastYearSeen: number;
+}
+
+export interface OverdueTopicDto {
+  topicId: number;
+  topicName: string;
+  totalQuestions: number;
+  yearsSinceLastAppearance: number;
+}
+
+export interface QuestionModelDto {
+  id: number;
+  modelName: string;
+  description: string | null;
+  totalOccurrences: number;
+  firstYearSeen: number;
+  lastYearSeen: number;
+  avgYearsBetween: number;
+  difficultyProfile: string | null;
+}
+
+export interface ReportQuestionRequest {
+  reason: string;
+  description?: string | null;
+}

@@ -11,7 +11,7 @@ Client application for JamQuest — a topic-tagged JAMB UTME CBT practice, diagn
 - **Keywords:** Utilitarian · Luxury Typography · Conceptual Sketch · Ethereal · Aurora
 - **Character:** `Measured, lucid, scholarly`
 - **Palette:** Cool porcelain `#F7F8FA` / `#FFFFFF` surfaces, deep ink `#0D1117`, single locked accent `#0F766E` (Deep Emerald-Teal). Zero raw hex in components — use `@theme` tokens only.
-- **Typography:** `Cormorant Garamond` (display), `Plus Jakarta Sans` (UI & question stems, sentence case everywhere), `JetBrains Mono` (`tabular-nums` for timers, scores, grids, formulas).
+- **Typography:** `Playfair Display` (display), `DM Sans` (UI & question stems, sentence case everywhere), `IBM Plex Mono` (`tabular-nums` for timers, scores, grids, formulas).
 - **Icons:** `@phosphor-icons/react` only (`16px`/`18px`, regular `1.5` stroke). Zero emojis.
 - **Unslop Discipline:** No purple gradients, no glowing chrome, no uppercase tracked eyebrows, no `transition-all`, no `animate-pulse` on non-loading chrome, no exclamation marks or greeting headlines.
 

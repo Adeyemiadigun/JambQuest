@@ -53,3 +53,16 @@ coverage/
 
 ## Local architecture tooling
 .archify/
+
+## Frontend (Next.js / Node)
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.env*.local
+frontend/playwright-report/
+frontend/test-results/
+frontend/tsconfig.tsbuildinfo
+
+## Local untracked progress trackers
+*.local.md
+frontend/PROGRESS.local.md
