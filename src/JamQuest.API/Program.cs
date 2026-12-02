@@ -8,6 +8,7 @@ using System.Threading.RateLimiting;
 using JamQuest.API.HealthChecks;
 using JamQuest.API.Middleware;
 using JamQuest.Application;
+using JamQuest.Application.Behaviors;
 using JamQuest.Domain.Entities;
 using JamQuest.Infrastructure;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
@@ -17,8 +18,13 @@ using Microsoft.AspNetCore.Mvc;
 using Microsoft.Extensions.Diagnostics.HealthChecks;
 using Microsoft.IdentityModel.Tokens;
 using Microsoft.OpenApi;
+using Npgsql;
+using OpenTelemetry.Metrics;
+using OpenTelemetry.Resources;
+using OpenTelemetry.Trace;
 using Serilog;
 using Serilog.Events;
+using Serilog.Formatting.Compact;
 
 Log.Logger = new LoggerConfiguration()
     .MinimumLevel.Information()
@@ -36,15 +42,57 @@ try
             .ReadFrom.Configuration(context.Configuration)
             .Enrich.FromLogContext();
 
-        // Ensure logs are never silently dropped if appsettings.json omits Serilog:WriteTo.
-        if (!context.Configuration.GetSection("Serilog:WriteTo").GetChildren().Any())
+        if (!context.HostingEnvironment.IsDevelopment())
+        {
+            loggerConfiguration.WriteTo.Console(new RenderedCompactJsonFormatter());
+        }
+        else if (!context.Configuration.GetSection("Serilog:WriteTo").GetChildren().Any())
+        {
+            // Ensure logs are never silently dropped if appsettings.json omits Serilog:WriteTo.
             loggerConfiguration.WriteTo.Console();
+        }
     });
 
     builder.Services.Configure<HostOptions>(options =>
     {
         options.ShutdownTimeout = TimeSpan.FromSeconds(15);
     });
+
+    builder.Services.Configure<PerformanceMonitoringOptions>(options =>
+    {
+        var configured = builder.Configuration.GetValue<int?>("PerformanceMonitoringThresholdMs");
+        if (configured is > 0)
+            options.ThresholdMs = configured.Value;
+    });
+
+    var otlpEndpoint = builder.Configuration["OTEL_EXPORTER_OTLP_ENDPOINT"]
+        ?? builder.Configuration["OpenTelemetry:OtlpEndpoint"];
+
+    builder.Services.AddOpenTelemetry()
+        .ConfigureResource(resource => resource.AddService("JamQuest.API"))
+        .WithTracing(tracing =>
+        {
+            tracing
+                .AddAspNetCoreInstrumentation(options =>
+                {
+                    options.Filter = ctx => !ctx.Request.Path.StartsWithSegments("/health");
+                })
+                .AddHttpClientInstrumentation()
+                .AddNpgsql();
+
+            if (!string.IsNullOrWhiteSpace(otlpEndpoint))
+                tracing.AddOtlpExporter();
+        })
+        .WithMetrics(metrics =>
+        {
+            metrics
+                .AddAspNetCoreInstrumentation()
+                .AddHttpClientInstrumentation()
+                .AddNpgsqlInstrumentation();
+
+            if (!string.IsNullOrWhiteSpace(otlpEndpoint))
+                metrics.AddOtlpExporter();
+        });
 
     builder.Services.AddApplication();
     builder.Services.AddInfrastructure(builder.Configuration);

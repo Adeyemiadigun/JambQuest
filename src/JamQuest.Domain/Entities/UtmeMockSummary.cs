@@ -13,6 +13,7 @@ public class UtmeMockSummary
         AttemptId = attemptId;
         UserId = userId;
         TargetCutoff = targetCutoff;
+        CutoffStatus = targetCutoff.HasValue ? "below_target" : "not_set";
         SubjectBreakdownJson = "[]";
         CompletedAt = null;
     }

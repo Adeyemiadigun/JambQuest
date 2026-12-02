@@ -1,66 +1,72 @@
-using System.Collections.Concurrent;
-using System.Threading.Channels;
 using JamQuest.Application.Features.Analytics.Commands;
 using JamQuest.Application.Interfaces;
+using JamQuest.Domain.Entities;
+using JamQuest.Domain.Exceptions;
+using JamQuest.Infrastructure.Data;
 using MediatR;
+using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
 using Microsoft.Extensions.Logging;
 
 namespace JamQuest.Infrastructure.Services;
 
-public sealed class QuestionModelJobQueue : IQuestionModelJobQueue
+public sealed class QuestionModelJobQueue(IServiceScopeFactory scopeFactory) : IQuestionModelJobQueue
 {
-    private readonly Channel<Guid> _channel = Channel.CreateBounded<Guid>(
-        new BoundedChannelOptions(64) { FullMode = BoundedChannelFullMode.Wait });
+    private const int MaxPendingJobs = 64;
+    private readonly SemaphoreSlim _signal = new(0, int.MaxValue);
 
-    private readonly ConcurrentDictionary<Guid, QuestionModelJobStatus> _jobs = new();
+    internal Task WaitForSignalAsync(TimeSpan timeout, CancellationToken ct) =>
+        _signal.WaitAsync(timeout, ct);
 
-    public ChannelReader<Guid> Reader => _channel.Reader;
-
-    public QuestionModelJobStatus Enqueue(int subjectId, double similarityThreshold)
+    public async Task<QuestionModelJobStatus> EnqueueAsync(
+        int subjectId,
+        double similarityThreshold,
+        CancellationToken ct = default)
     {
-        PruneOldCompletedJobs();
+        await using var scope = scopeFactory.CreateAsyncScope();
+        var db = scope.ServiceProvider.GetRequiredService<AppDbContext>();
 
-        var jobId = Guid.NewGuid();
-        var status = new QuestionModelJobStatus(
-            JobId: jobId,
-            SubjectId: subjectId,
-            SimilarityThreshold: similarityThreshold,
-            Status: "queued",
-            ComputedModels: null,
-            Error: null,
-            EnqueuedAtUtc: DateTime.UtcNow,
-            StartedAtUtc: null,
-            CompletedAtUtc: null);
-
-        _jobs[jobId] = status;
-        if (!_channel.Writer.TryWrite(jobId))
-            throw new InvalidOperationException("Question model job queue is currently full. Please retry later.");
-
-        return status;
-    }
-
-    public QuestionModelJobStatus? GetStatus(Guid jobId) =>
-        _jobs.TryGetValue(jobId, out var status) ? status : null;
-
-    internal void UpdateStatus(Guid jobId, Func<QuestionModelJobStatus, QuestionModelJobStatus> update)
-    {
-        if (_jobs.TryGetValue(jobId, out var current))
-            _jobs[jobId] = update(current);
-    }
-
-    private void PruneOldCompletedJobs()
-    {
-        if (_jobs.Count < 100) return;
-
-        var cutoff = DateTime.UtcNow.AddHours(-24);
-        foreach (var pair in _jobs)
+        var pendingCount = await db.QuestionModelJobs
+            .CountAsync(j => j.Status == "queued" || j.Status == "running", ct);
+        if (pendingCount >= MaxPendingJobs)
         {
-            if (pair.Value.CompletedAtUtc is DateTime completed && completed < cutoff)
-                _jobs.TryRemove(pair.Key, out _);
+            throw new BusinessRuleViolationException(
+                "JobQueueFull",
+                "Question model job queue is currently full. Please retry later.");
         }
+
+        var job = new QuestionModelJob(subjectId, similarityThreshold, DateTime.UtcNow);
+        await db.QuestionModelJobs.AddAsync(job, ct);
+        await db.SaveChangesAsync(ct);
+
+        _signal.Release();
+        return ToStatus(job);
     }
+
+    public async Task<QuestionModelJobStatus?> GetStatusAsync(Guid jobId, CancellationToken ct = default)
+    {
+        await using var scope = scopeFactory.CreateAsyncScope();
+        var db = scope.ServiceProvider.GetRequiredService<AppDbContext>();
+
+        var job = await db.QuestionModelJobs
+            .AsNoTracking()
+            .FirstOrDefaultAsync(j => j.Id == jobId, ct);
+
+        return job is null ? null : ToStatus(job);
+    }
+
+    internal static QuestionModelJobStatus ToStatus(QuestionModelJob job) =>
+        new(
+            JobId: job.Id,
+            SubjectId: job.SubjectId,
+            SimilarityThreshold: job.SimilarityThreshold,
+            Status: job.Status,
+            ComputedModels: job.ComputedModels,
+            Error: job.Error,
+            EnqueuedAtUtc: job.EnqueuedAtUtc,
+            StartedAtUtc: job.StartedAtUtc,
+            CompletedAtUtc: job.CompletedAtUtc);
 }
 
 public sealed class QuestionModelJobWorker(
@@ -68,50 +74,112 @@ public sealed class QuestionModelJobWorker(
     IServiceScopeFactory scopeFactory,
     ILogger<QuestionModelJobWorker> logger) : BackgroundService
 {
+    private static readonly TimeSpan PollInterval = TimeSpan.FromSeconds(2);
+
     protected override async Task ExecuteAsync(CancellationToken stoppingToken)
     {
-        await foreach (var jobId in queue.Reader.ReadAllAsync(stoppingToken))
+        while (!stoppingToken.IsCancellationRequested)
         {
-            var job = queue.GetStatus(jobId);
-            if (job is null) continue;
-
-            queue.UpdateStatus(jobId, s => s with { Status = "running", StartedAtUtc = DateTime.UtcNow });
+            QuestionModelJobStatus? claimedJob = null;
 
             try
             {
-                await using var scope = scopeFactory.CreateAsyncScope();
-                var sender = scope.ServiceProvider.GetRequiredService<ISender>();
-                var computed = await sender.Send(
-                    new ComputeQuestionModelsCommand(job.SubjectId, job.SimilarityThreshold),
-                    stoppingToken);
-
-                queue.UpdateStatus(jobId, s => s with
-                {
-                    Status = "completed",
-                    ComputedModels = computed,
-                    CompletedAtUtc = DateTime.UtcNow
-                });
+                claimedJob = await ClaimNextQueuedJobAsync(stoppingToken);
             }
             catch (OperationCanceledException) when (stoppingToken.IsCancellationRequested)
             {
-                queue.UpdateStatus(jobId, s => s with
-                {
-                    Status = "cancelled",
-                    Error = "Host shutting down.",
-                    CompletedAtUtc = DateTime.UtcNow
-                });
                 break;
             }
             catch (Exception ex)
             {
-                logger.LogError(ex, "Question model compute job {JobId} for SubjectId {SubjectId} failed.", jobId, job.SubjectId);
-                queue.UpdateStatus(jobId, s => s with
-                {
-                    Status = "failed",
-                    Error = ex.Message,
-                    CompletedAtUtc = DateTime.UtcNow
-                });
+                logger.LogWarning(ex, "Failed to poll QuestionModelJobs table; retrying after interval.");
             }
+
+            if (claimedJob is null)
+            {
+                try
+                {
+                    await queue.WaitForSignalAsync(PollInterval, stoppingToken);
+                }
+                catch (OperationCanceledException) when (stoppingToken.IsCancellationRequested)
+                {
+                    break;
+                }
+
+                continue;
+            }
+
+            await ProcessClaimedJobAsync(claimedJob, stoppingToken);
         }
+    }
+
+    private async Task<QuestionModelJobStatus?> ClaimNextQueuedJobAsync(CancellationToken ct)
+    {
+        await using var scope = scopeFactory.CreateAsyncScope();
+        var db = scope.ServiceProvider.GetRequiredService<AppDbContext>();
+
+        var strategy = db.Database.CreateExecutionStrategy();
+        return await strategy.ExecuteAsync(async () =>
+        {
+            await using var tx = await db.Database.BeginTransactionAsync(ct);
+
+            var job = await db.QuestionModelJobs
+                .FromSqlRaw(
+                    """
+                    SELECT * FROM "QuestionModelJobs"
+                    WHERE "Status" = 'queued'
+                    ORDER BY "EnqueuedAtUtc" ASC
+                    FOR UPDATE SKIP LOCKED
+                    LIMIT 1
+                    """)
+                .FirstOrDefaultAsync(ct);
+
+            if (job is null)
+            {
+                await tx.RollbackAsync(ct);
+                return null;
+            }
+
+            job.MarkRunning(DateTime.UtcNow);
+            await db.SaveChangesAsync(ct);
+            await tx.CommitAsync(ct);
+
+            return QuestionModelJobQueue.ToStatus(job);
+        });
+    }
+
+    private async Task ProcessClaimedJobAsync(QuestionModelJobStatus job, CancellationToken stoppingToken)
+    {
+        try
+        {
+            await using var scope = scopeFactory.CreateAsyncScope();
+            var sender = scope.ServiceProvider.GetRequiredService<ISender>();
+            var computed = await sender.Send(
+                new ComputeQuestionModelsCommand(job.SubjectId, job.SimilarityThreshold),
+                stoppingToken);
+
+            await UpdateJobAsync(job.JobId, entity => entity.MarkCompleted(computed, DateTime.UtcNow), CancellationToken.None);
+        }
+        catch (OperationCanceledException) when (stoppingToken.IsCancellationRequested)
+        {
+            await UpdateJobAsync(job.JobId, entity => entity.MarkCancelled("Host shutting down.", DateTime.UtcNow), CancellationToken.None);
+        }
+        catch (Exception ex)
+        {
+            logger.LogError(ex, "Question model compute job {JobId} for SubjectId {SubjectId} failed.", job.JobId, job.SubjectId);
+            await UpdateJobAsync(job.JobId, entity => entity.MarkFailed(ex.Message, DateTime.UtcNow), CancellationToken.None);
+        }
+    }
+
+    private async Task UpdateJobAsync(Guid jobId, Action<QuestionModelJob> mutate, CancellationToken ct)
+    {
+        await using var scope = scopeFactory.CreateAsyncScope();
+        var db = scope.ServiceProvider.GetRequiredService<AppDbContext>();
+        var entity = await db.QuestionModelJobs.FirstOrDefaultAsync(j => j.Id == jobId, ct);
+        if (entity is null)
+            return;
+
+        mutate(entity);
+        await db.SaveChangesAsync(ct);
     }
 }

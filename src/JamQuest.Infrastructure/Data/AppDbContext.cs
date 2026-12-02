@@ -29,6 +29,7 @@ public class AppDbContext : DbContext
     public DbSet<UtmeMockSummary> UtmeMockSummaries => Set<UtmeMockSummary>();
     public DbSet<TopicPrerequisite> TopicPrerequisites => Set<TopicPrerequisite>();
     public DbSet<AttemptAnswerErrorTag> AttemptAnswerErrorTags => Set<AttemptAnswerErrorTag>();
+    public DbSet<QuestionModelJob> QuestionModelJobs => Set<QuestionModelJob>();
 
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {

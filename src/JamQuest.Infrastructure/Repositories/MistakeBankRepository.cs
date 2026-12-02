@@ -18,11 +18,49 @@ internal sealed class MistakeBankRepository : Repository<MistakeBankEntry>, IMis
             .Where(m => m.UserId == userId && m.Status == MistakeStatus.Active)
             .ToListAsync(ct);
 
+    public Task<List<MistakeBankEntry>> GetActiveForUserByScopeAsync(
+        int userId,
+        int subjectId,
+        int? topicId,
+        CancellationToken ct = default)
+    {
+        var query = Db.MistakeBankEntries
+            .AsNoTracking()
+            .Include(m => m.Question)
+            .ThenInclude(q => q.ModelInstances)
+            .Include(m => m.Topic)
+            .Where(m => m.UserId == userId
+                && m.Status == MistakeStatus.Active
+                && m.Topic.SubjectId == subjectId);
+
+        if (topicId.HasValue)
+            query = query.Where(m => m.TopicId == topicId.Value);
+
+        return query
+            .OrderByDescending(m => m.TimesMissed)
+            .ThenByDescending(m => m.LastMissedAt)
+            .AsSplitQuery()
+            .ToListAsync(ct);
+    }
+
     public Task<MistakeBankEntry?> GetByUserAndQuestionAsync(int userId, int questionId, CancellationToken ct = default) =>
         Db.MistakeBankEntries
             .Include(m => m.Question)
             .Include(m => m.Topic)
             .FirstOrDefaultAsync(m => m.UserId == userId && m.QuestionId == questionId, ct);
+
+    public Task<List<MistakeBankEntry>> GetByUserAndQuestionsAsync(
+        int userId,
+        IReadOnlyCollection<int> questionIds,
+        CancellationToken ct = default)
+    {
+        if (questionIds.Count == 0)
+            return Task.FromResult<List<MistakeBankEntry>>([]);
+
+        return Db.MistakeBankEntries
+            .Where(m => m.UserId == userId && questionIds.Contains(m.QuestionId))
+            .ToListAsync(ct);
+    }
 
     public async Task<PagedResult<MistakeBankItemDto>> GetByStatusAsync(int userId, string status, int page, int pageSize, CancellationToken ct = default)
     {

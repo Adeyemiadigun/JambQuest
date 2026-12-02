@@ -28,16 +28,34 @@ public sealed class DatabaseInitializer(
             return;
         }
 
+        var timeoutSeconds = Math.Clamp(options.Value.StartupLockTimeoutSeconds, 1, 600);
+        var deadline = DateTime.UtcNow.AddSeconds(timeoutSeconds);
+
         await dbContext.Database.OpenConnectionAsync(ct);
         var lockAcquired = false;
 
         try
         {
-            await dbContext.Database.ExecuteSqlRawAsync(
-                "SELECT pg_advisory_lock({0});",
-                [StartupAdvisoryLockKey],
-                ct);
-            lockAcquired = true;
+            while (!lockAcquired)
+            {
+                var acquired = await dbContext.Database
+                    .SqlQueryRaw<bool>("SELECT pg_try_advisory_lock({0}) AS \"Value\"", StartupAdvisoryLockKey)
+                    .SingleAsync(ct);
+
+                if (acquired)
+                {
+                    lockAcquired = true;
+                    break;
+                }
+
+                if (DateTime.UtcNow >= deadline)
+                {
+                    throw new TimeoutException(
+                        $"Timed out after {timeoutSeconds}s waiting for PostgreSQL startup migration advisory lock.");
+                }
+
+                await Task.Delay(TimeSpan.FromMilliseconds(250), ct);
+            }
 
             await dbContext.Database.MigrateAsync(ct);
             await adminSeeder.SeedAsync(ct);

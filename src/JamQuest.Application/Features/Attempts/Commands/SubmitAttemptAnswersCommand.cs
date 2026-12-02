@@ -63,17 +63,23 @@ public class SubmitAttemptAnswersCommandHandler : IRequestHandler<SubmitAttemptA
         if (command.Answers.Count > attempt.TotalQuestions)
             throw new BusinessRuleViolationException("TooManyAnswers", "Submitted answers exceed the total questions for this attempt.");
 
-        var questions = attempt.AttemptType == "utme_mock"
-            ? await _questionRepository.GetByIdsForMockAttemptAsync(questionIds, ct)
-            : await _questionRepository.GetByIdsForAttemptAsync(
+        List<Question> mockAssignedQuestions;
+        List<Question> questions;
+        if (attempt.AttemptType == "utme_mock")
+        {
+            var mockIdsToFetch = assignedQuestionIds.Count > 0 ? assignedQuestionIds : questionIds;
+            mockAssignedQuestions = await _questionRepository.GetByIdsForMockAttemptAsync(mockIdsToFetch, ct);
+            questions = mockAssignedQuestions.Where(q => questionIds.Contains(q.Id)).ToList();
+        }
+        else
+        {
+            mockAssignedQuestions = [];
+            questions = await _questionRepository.GetByIdsForAttemptAsync(
                 attempt.SubjectId!.Value,
                 attempt.TopicId,
                 questionIds,
                 ct);
-
-        var mockAssignedQuestions = attempt.AttemptType == "utme_mock"
-            ? await _questionRepository.GetByIdsForMockAttemptAsync(assignedQuestionIds, ct)
-            : [];
+        }
 
         var questionsById = questions.ToDictionary(q => q.Id);
         if (questionsById.Count != questionIds.Count)
@@ -141,6 +147,18 @@ public class SubmitAttemptAnswersCommandHandler : IRequestHandler<SubmitAttemptA
         var updatedMistakesCount = 0;
         var resolvedMistakesCount = 0;
 
+        var missedQuestionIds = command.Answers
+            .Where(a => !(a.SelectedOptionId is int selectedId
+                && selectedId == correctOptions.GetValueOrDefault(a.QuestionId)))
+            .Select(a => a.QuestionId)
+            .Distinct()
+            .ToList();
+
+        var existingMistakesByQuestionId = missedQuestionIds.Count > 0
+            ? (await _mistakeBankRepository.GetByUserAndQuestionsAsync(command.UserId, missedQuestionIds, ct) ?? [])
+                .ToDictionary(m => m.QuestionId)
+            : new Dictionary<int, MistakeBankEntry>();
+
         foreach (var answer in command.Answers)
         {
             var question = questionsById[answer.QuestionId];
@@ -149,18 +167,15 @@ public class SubmitAttemptAnswersCommandHandler : IRequestHandler<SubmitAttemptA
 
             if (!isCorrect)
             {
-                var existing = await _mistakeBankRepository.GetByUserAndQuestionAsync(command.UserId, question.Id, ct);
-                if (existing is null)
+                if (!existingMistakesByQuestionId.TryGetValue(question.Id, out var existing))
                 {
-                    await _mistakeBankRepository.AddAsync(
-                        new MistakeBankEntry(command.UserId, question.Id, question.TopicId, utcNow),
-                        ct);
+                    var created = new MistakeBankEntry(command.UserId, question.Id, question.TopicId, utcNow);
+                    await _mistakeBankRepository.AddAsync(created, ct);
+                    existingMistakesByQuestionId[question.Id] = created;
                     newMistakesCount++;
                 }
                 else
                 {
-                    if (existing.Status == MistakeStatus.Resolved)
-                        existing.ReopenAsRelapse(utcNow);
                     existing.RecordMiss(utcNow);
                     updatedMistakesCount++;
                 }

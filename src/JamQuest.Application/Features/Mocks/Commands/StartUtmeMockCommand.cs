@@ -52,11 +52,14 @@ public sealed class StartUtmeMockCommandHandler(
             throw new BusinessRuleViolationException("MockInsufficientQuestions", "The mock requires exactly 180 questions.");
 
         var attempt = Attempt.CreateUtmeMock(command.UserId, UtmeMockScoring.TotalQuestions, command.TimeLimitMinutes);
-        await attemptRepository.AddAsync(attempt, ct);
-        await unitOfWork.SaveChangesAsync(ct);
-        attempt.AddSelectedQuestions(questions.Select(q => q.Id));
-        await mockRepository.AddSummaryAsync(new UtmeMockSummary(attempt.Id, command.UserId, command.TargetCutoff), ct);
-        await unitOfWork.CommitAsync(ct);
+        await unitOfWork.ExecuteInTransactionAsync(async token =>
+        {
+            await attemptRepository.AddAsync(attempt, token);
+            await unitOfWork.SaveChangesAsync(token);
+            attempt.AddSelectedQuestions(questions.Select(q => q.Id));
+            await mockRepository.AddSummaryAsync(new UtmeMockSummary(attempt.Id, command.UserId, command.TargetCutoff), token);
+            await unitOfWork.CommitAsync(token);
+        }, ct);
 
         var counts = subjects
             .Select(s => new MockSubjectCountDto(

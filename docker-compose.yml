@@ -25,6 +25,7 @@ services:
       ASPNETCORE_ENVIRONMENT: ${ASPNETCORE_ENVIRONMENT:-Development}
       ASPNETCORE_HTTP_PORTS: 8080
       ConnectionStrings__DefaultConnection: "Host=postgres;Port=5432;Database=${POSTGRES_DB:-jamquest};Username=${POSTGRES_USER:-jamquest};Password=${POSTGRES_PASSWORD:-jamquest}"
+      Database__AutoMigrateOnStartup: "true"
       Jwt__Key: "${JWT_KEY:-local-docker-development-key-must-be-at-least-32-bytes}"
       Jwt__Issuer: jamquest
       Jwt__Audience: jamquest-app

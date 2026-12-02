@@ -25,7 +25,7 @@ public class AuthController : JamQuestControllerBase
     public async Task<IActionResult> Register([FromBody] RegisterRequest request, CancellationToken ct)
     {
         var response = await _sender.Send(new RegisterUserCommand(request.Email, request.Password), ct);
-        return StatusCode(StatusCodes.Status201Created, response);
+        return CreatedAtAction(nameof(Me), response);
     }
 
     [HttpPost("login")]

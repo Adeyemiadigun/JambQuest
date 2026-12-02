@@ -4,6 +4,7 @@ public interface IAttemptRepository
 {
     Task<Attempt?> GetByIdAsync(int id, CancellationToken ct = default);
     Task<Attempt?> GetByIdReadOnlyAsync(int id, CancellationToken ct = default);
+    Task<int?> GetOwnerIdAsync(int id, CancellationToken ct = default);
     Task<List<Attempt>> GetByUserIdAsync(int userId, CancellationToken ct = default);
     Task<(int TotalAttempts, double AverageScore)> GetUserDashboardStatsAsync(int userId, CancellationToken ct = default);
     Task<List<Attempt>> GetByUserAndTopicAsync(int userId, int topicId, CancellationToken ct = default);

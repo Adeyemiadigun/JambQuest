@@ -16,7 +16,7 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
     // If you encounter a merge conflict in the line below, it means you need to
     // discard one of the migration branches and recreate its migrations on top of
     // the other branch. See https://aka.ms/efcore-docs-migrations-conflicts for more info.
-    public override string LastMigrationId => "20261201215236_AddTier3ExamReadiness";
+    public override string LastMigrationId => "20261202171747_AddQuestionModelJobs";
 
     protected override void BuildModel(ModelBuilder modelBuilder)
     {
@@ -54,7 +54,7 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
                 b.Property<DateTime>("StartedAt")
                     .HasColumnType("timestamp with time zone");
 
-                b.Property<int>("SubjectId")
+                b.Property<int?>("SubjectId")
                     .HasColumnType("integer");
 
                 b.Property<int>("TimeLimitMinutes")
@@ -389,6 +389,46 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
                     .IsUnique();
 
                 b.ToTable("QuestionModelInstances");
+            });
+
+        modelBuilder.Entity("JamQuest.Domain.Entities.QuestionModelJob", b =>
+            {
+                b.Property<Guid>("Id")
+                    .ValueGeneratedOnAdd()
+                    .HasColumnType("uuid");
+
+                b.Property<DateTime?>("CompletedAtUtc")
+                    .HasColumnType("timestamp with time zone");
+
+                b.Property<int?>("ComputedModels")
+                    .HasColumnType("integer");
+
+                b.Property<DateTime>("EnqueuedAtUtc")
+                    .HasColumnType("timestamp with time zone");
+
+                b.Property<string>("Error")
+                    .HasMaxLength(2000)
+                    .HasColumnType("character varying(2000)");
+
+                b.Property<double>("SimilarityThreshold")
+                    .HasColumnType("double precision");
+
+                b.Property<DateTime?>("StartedAtUtc")
+                    .HasColumnType("timestamp with time zone");
+
+                b.Property<string>("Status")
+                    .IsRequired()
+                    .HasMaxLength(32)
+                    .HasColumnType("character varying(32)");
+
+                b.Property<int>("SubjectId")
+                    .HasColumnType("integer");
+
+                b.HasKey("Id");
+
+                b.HasIndex("Status", "EnqueuedAtUtc");
+
+                b.ToTable("QuestionModelJobs");
             });
 
         modelBuilder.Entity("JamQuest.Domain.Entities.QuestionOption", b =>
@@ -913,8 +953,7 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
                 b.HasOne("JamQuest.Domain.Entities.Subject", "Subject")
                     .WithMany()
                     .HasForeignKey("SubjectId")
-                    .OnDelete(DeleteBehavior.Restrict)
-                    .IsRequired();
+                    .OnDelete(DeleteBehavior.Restrict);
 
                 b.HasOne("JamQuest.Domain.Entities.Topic", "Topic")
                     .WithMany()

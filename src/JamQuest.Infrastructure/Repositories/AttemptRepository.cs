@@ -25,6 +25,13 @@ internal sealed class AttemptRepository : Repository<Attempt>, IAttemptRepositor
             .AsSplitQuery()
             .FirstOrDefaultAsync(a => a.Id == id, ct);
 
+    public Task<int?> GetOwnerIdAsync(int id, CancellationToken ct = default) =>
+        Db.Attempts
+            .AsNoTracking()
+            .Where(a => a.Id == id)
+            .Select(a => (int?)a.UserId)
+            .FirstOrDefaultAsync(ct);
+
     public Task<Attempt?> GetByIdReadOnlyAsync(int id, CancellationToken ct = default) =>
         Db.Attempts
             .AsNoTracking()
@@ -107,21 +114,8 @@ internal sealed class AttemptRepository : Repository<Attempt>, IAttemptRepositor
 
     public async Task<MetricsDto> GetStudentMetricsAsync(int userId, int? subjectId, int? topicId, CancellationToken ct = default)
     {
-        var attempts = Db.Attempts
-            .AsNoTracking()
-            .Include(a => a.Answers)
-            .ThenInclude(a => a.Question)
-            .ThenInclude(q => q.Topic)
-            .Where(a => a.UserId == userId && a.CompletedAt.HasValue && a.AttemptType != "utme_mock");
-
-        if (subjectId.HasValue)
-            attempts = attempts.Where(a => a.SubjectId == subjectId);
-
-        var attemptList = await attempts.ToListAsync(ct);
-
         var subjectMetrics = await Db.Attempts
             .AsNoTracking()
-            .Include(a => a.Subject)
             .Where(a => a.UserId == userId && a.CompletedAt.HasValue && a.AttemptType != "utme_mock" && a.SubjectId.HasValue)
             .GroupBy(a => new { a.SubjectId, a.Subject!.Name })
             .Select(g => new SubjectMetricDto(
@@ -131,49 +125,67 @@ internal sealed class AttemptRepository : Repository<Attempt>, IAttemptRepositor
                 g.Average(a => (double)a.Score / a.TotalQuestions * 100)))
             .ToListAsync(ct);
 
-        var topicQuery = attemptList
-            .SelectMany(a => a.Answers.Where(answer => answer.SelectedOptionId.HasValue).Select(answer => new
-            {
-                AttemptId = a.Id,
-                answer.IsCorrect,
-                Topic = answer.Question.Topic,
-                QuestionId = answer.QuestionId
-            }))
-            .Where(x => !topicId.HasValue || x.Topic.Id == topicId.Value)
-            .ToList();
+        var answersQuery = Db.AttemptAnswers
+            .AsNoTracking()
+            .Where(a => a.Attempt.UserId == userId
+                && a.Attempt.CompletedAt.HasValue
+                && a.Attempt.AttemptType != "utme_mock"
+                && a.SelectedOptionId.HasValue);
 
-        var topicMetrics = topicQuery
-            .GroupBy(x => new { x.Topic.Id, x.Topic.Name })
+        if (subjectId.HasValue)
+            answersQuery = answersQuery.Where(a => a.Attempt.SubjectId == subjectId.Value);
+        if (topicId.HasValue)
+            answersQuery = answersQuery.Where(a => a.Question.TopicId == topicId.Value);
+
+        var topicAggregates = await answersQuery
+            .GroupBy(a => new { a.Question.TopicId, a.Question.Topic.Name })
+            .Select(g => new
+            {
+                g.Key.TopicId,
+                TopicName = g.Key.Name,
+                AttemptCount = g.Select(x => x.AttemptId).Distinct().Count(),
+                DistinctQuestions = g.Select(x => x.QuestionId).Distinct().Count(),
+                TotalAnswered = g.Count(),
+                CorrectCount = g.Count(x => x.IsCorrect)
+            })
+            .ToListAsync(ct);
+
+        var topicMetrics = topicAggregates
             .Select(g => new TopicMetricDto(
-                g.Key.Id,
-                g.Key.Name,
-                g.Select(x => x.AttemptId).Distinct().Count(),
-                g.Select(x => x.QuestionId).Distinct().Count(),
-                g.Count(x => x.IsCorrect),
-                g.Count() == 0 ? 0 : Math.Round(g.Count(x => x.IsCorrect) * 100.0 / g.Count(), 1),
+                g.TopicId,
+                g.TopicName,
+                g.AttemptCount,
+                g.DistinctQuestions,
+                g.CorrectCount,
+                g.TotalAnswered == 0 ? 0 : Math.Round(g.CorrectCount * 100.0 / g.TotalAnswered, 1),
                 0,
                 false))
             .ToList();
 
-        var completedCount = await Db.Attempts.AsNoTracking()
+        var attemptStats = await Db.Attempts
+            .AsNoTracking()
             .Where(a => a.UserId == userId && a.CompletedAt.HasValue && a.AttemptType != "utme_mock")
-            .CountAsync(ct);
-        var average = await Db.Attempts.AsNoTracking()
-            .Where(a => a.UserId == userId && a.CompletedAt.HasValue && a.TotalQuestions > 0 && a.AttemptType != "utme_mock")
-            .AverageAsync(a => (double?)a.Score / a.TotalQuestions * 100) ?? 0;
+            .GroupBy(_ => 1)
+            .Select(g => new
+            {
+                Count = g.Count(),
+                Average = g.Where(a => a.TotalQuestions > 0).Average(a => (double?)a.Score / a.TotalQuestions * 100) ?? 0
+            })
+            .FirstOrDefaultAsync(ct);
+
+        var completedCount = attemptStats?.Count ?? 0;
+        var average = attemptStats?.Average ?? 0;
 
         var mastery = await Db.TopicMasteries.AsNoTracking()
             .Include(m => m.Topic)
             .Where(m => m.UserId == userId)
             .ToListAsync(ct);
+        var masteryByTopic = mastery.ToDictionary(m => m.TopicId);
+
         topicMetrics = topicMetrics
-            .Select(item =>
-            {
-                var existing = mastery.SingleOrDefault(m => m.TopicId == item.TopicId);
-                return existing is null
-                    ? item
-                    : item with { BestScore = existing.BestScore, Mastered = existing.IsMastered };
-            })
+            .Select(item => masteryByTopic.TryGetValue(item.TopicId, out var existing)
+                ? item with { BestScore = existing.BestScore, Mastered = existing.IsMastered }
+                : item)
             .ToList();
 
         var weak = topicMetrics.Where(t => t.Accuracy < 60).Select(t => t.TopicName).Distinct().ToList();
@@ -256,48 +268,50 @@ internal sealed class AttemptRepository : Repository<Attempt>, IAttemptRepositor
         int? topicId,
         CancellationToken ct)
     {
-        var query = Db.AttemptAnswers
+        var baseQuery = Db.AttemptAnswers
             .AsNoTracking()
-            .Include(a => a.Question)
-            .ThenInclude(q => q.Topic)
-            .Include(a => a.Question)
-            .ThenInclude(q => q.ModelInstances)
             .Where(a => a.Attempt.UserId == userId
                 && a.Attempt.CompletedAt.HasValue
                 && a.Attempt.AttemptType != "utme_mock"
                 && a.SelectedOptionId.HasValue);
 
         if (subjectId.HasValue)
-            query = query.Where(a => a.Question.Topic.SubjectId == subjectId.Value);
+            baseQuery = baseQuery.Where(a => a.Question.Topic.SubjectId == subjectId.Value);
         if (topicId.HasValue)
-            query = query.Where(a => a.Question.TopicId == topicId.Value);
+            baseQuery = baseQuery.Where(a => a.Question.TopicId == topicId.Value);
 
-        var answers = await query.ToListAsync(ct);
+        var stats = await baseQuery
+            .GroupBy(_ => 1)
+            .Select(g => new
+            {
+                TheoryTotal = g.Count(a => !a.Question.HasDiagram
+                    && a.Question.ModelInstances.Any(mi => mi.VariationType == "exact" || mi.VariationType == "reworded")),
+                TheoryCorrect = g.Count(a => a.IsCorrect && !a.Question.HasDiagram
+                    && a.Question.ModelInstances.Any(mi => mi.VariationType == "exact" || mi.VariationType == "reworded")),
+                CalcTotal = g.Count(a => a.Question.ModelInstances.Any(mi => mi.VariationType == "numbers")),
+                CalcCorrect = g.Count(a => a.IsCorrect && a.Question.ModelInstances.Any(mi => mi.VariationType == "numbers")),
+                DiagramTotal = g.Count(a => a.Question.HasDiagram),
+                DiagramCorrect = g.Count(a => a.IsCorrect && a.Question.HasDiagram)
+            })
+            .FirstOrDefaultAsync(ct);
 
-        var groups = new List<(string Skill, bool IsMatch, bool IsDiagram)>
+        if (stats is null)
+            return [];
+
+        var buckets = new (string Skill, int Total, int Correct)[]
         {
-            ("Theory / Definitions", false, false),
-            ("Calculations / Numbers", false, false),
-            ("Diagram Reading", false, true)
+            ("Theory / Definitions", stats.TheoryTotal, stats.TheoryCorrect),
+            ("Calculations / Numbers", stats.CalcTotal, stats.CalcCorrect),
+            ("Diagram Reading", stats.DiagramTotal, stats.DiagramCorrect)
         };
 
         var result = new List<QuestionSkillMetricDto>();
-        foreach (var (skill, _, isDiagram) in groups)
+        foreach (var (skill, total, correct) in buckets)
         {
-            var matching = isDiagram
-                ? answers.Where(a => a.Question.HasDiagram).ToList()
-                : skill == "Calculations / Numbers"
-                    ? answers.Where(a => a.Question.ModelInstances.Any(mi =>
-                        mi.VariationType == "numbers")).ToList()
-                    : answers.Where(a => !a.Question.HasDiagram
-                        && a.Question.ModelInstances.Any(mi =>
-                            mi.VariationType is "exact" or "reworded")).ToList();
-
-            if (matching.Count == 0)
+            if (total == 0)
                 continue;
 
-            var correct = matching.Count(a => a.IsCorrect);
-            var accuracy = Math.Round(correct * 100.0 / matching.Count, 1);
+            var accuracy = Math.Round(correct * 100.0 / total, 1);
             var action = accuracy < 60
                 ? skill == "Diagram Reading"
                     ? "Practise graph interpretation and label/axis reading."
@@ -306,7 +320,7 @@ internal sealed class AttemptRepository : Repository<Attempt>, IAttemptRepositor
                         : "Review definitions and use active recall."
                 : $"Maintain {skill.ToLowerInvariant()} performance with mixed practice.";
 
-            result.Add(new QuestionSkillMetricDto(skill, matching.Count, correct, accuracy, action));
+            result.Add(new QuestionSkillMetricDto(skill, total, correct, accuracy, action));
         }
 
         return result;

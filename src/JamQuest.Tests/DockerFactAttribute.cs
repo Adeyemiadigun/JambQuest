@@ -6,11 +6,14 @@ public sealed class DockerFactAttribute : FactAttribute
 {
     public DockerFactAttribute()
     {
-        if (!DockerAvailability.IsAvailable)
+        if (!DockerAvailability.IsAvailable && !IsRunningInCi())
         {
             Skip = "Docker daemon is not available; Postgres integration test skipped.";
         }
     }
+
+    private static bool IsRunningInCi() =>
+        string.Equals(Environment.GetEnvironmentVariable("CI"), "true", StringComparison.OrdinalIgnoreCase);
 }
 
 internal static class DockerAvailability

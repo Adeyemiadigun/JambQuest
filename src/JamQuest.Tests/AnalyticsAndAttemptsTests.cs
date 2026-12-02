@@ -142,7 +142,6 @@ public class AnalyticsAndAttemptsTests
             .ReturnsAsync(new ErrorTaxonomyDto(0, false, null, []));
 
         var handler = new GetDashboardQueryHandler(
-            streakRepo.Object,
             attemptRepo.Object,
             masteryRepo.Object,
             subjectRepo.Object,

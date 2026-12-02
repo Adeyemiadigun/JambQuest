@@ -33,27 +33,25 @@ internal sealed class UtmeMockRepository : IUtmeMockRepository
             .ThenBy(s => requestedOrder.IndexOf(s.Id))
             .ToList();
 
-        var selected = new List<Question>();
+        var selectedIds = new List<int>(UtmeMockScoring.TotalQuestions);
         var random = seed.HasValue ? new Random(seed.Value) : Random.Shared;
 
         foreach (var subject in orderedSubjects)
         {
             var count = IsEnglish(subject) ? UtmeMockScoring.EnglishQuestions : UtmeMockScoring.ScienceQuestions;
-            var questions = await _db.Questions
+            var candidates = await _db.Questions
                 .AsNoTracking()
-                .Include(q => q.Topic)
-                .Include(q => q.Options)
-                .Include(q => q.ModelInstances)
                 .Where(q => q.Topic.SubjectId == subject.Id)
                 .OrderBy(q => q.Id)
+                .Select(q => new { q.Id, q.TopicId, q.ExamReference })
                 .ToListAsync(ct);
 
-            var uniqueQuestions = questions
+            var uniqueCandidates = candidates
                 .GroupBy(q => string.IsNullOrWhiteSpace(q.ExamReference) ? $"id:{q.Id}" : q.ExamReference)
                 .Select(g => g.OrderBy(q => q.Id).First())
                 .ToList();
-            if (uniqueQuestions.Count < count)
-                throw new InvalidOperationException($"Subject {subject.Name} has {uniqueQuestions.Count} distinct questions, but {count} are required.");
+            if (uniqueCandidates.Count < count)
+                throw new InvalidOperationException($"Subject {subject.Name} has {uniqueCandidates.Count} distinct questions, but {count} are required.");
 
             var trends = await _db.TopicTrends
                 .AsNoTracking()
@@ -62,20 +60,28 @@ internal sealed class UtmeMockRepository : IUtmeMockRepository
                 .Select(g => new { TopicId = g.Key, Weight = g.Max(t => t.RecurrenceRate) })
                 .ToDictionaryAsync(x => x.TopicId, x => x.Weight, ct);
 
-            var pools = uniqueQuestions
+            var pools = uniqueCandidates
                 .GroupBy(q => q.TopicId)
                 .OrderBy(g => g.Key)
-                .Select(g => new WeightedPool<Question>(
+                .Select(g => new WeightedPool<int>(
                     g.Key,
                     trends.TryGetValue(g.Key, out var weight) ? Math.Max(weight, RecurrenceWeightedSampler.MinimumWeight) : 1,
-                    g.OrderBy(_ => random.Next()).ToList()))
+                    g.Select(q => q.Id).OrderBy(_ => random.Next()).ToList()))
                 .ToList();
 
             var topicSample = RecurrenceWeightedSampler.Sample(pools, count, random);
-            selected.AddRange(topicSample.OrderBy(_ => random.Next()));
+            selectedIds.AddRange(topicSample.OrderBy(_ => random.Next()));
         }
 
-        return selected;
+        var selectedById = await _db.Questions
+            .AsNoTracking()
+            .Where(q => selectedIds.Contains(q.Id))
+            .ToDictionaryAsync(q => q.Id, ct);
+
+        return selectedIds
+            .Where(selectedById.ContainsKey)
+            .Select(id => selectedById[id])
+            .ToList();
     }
 
     private static bool IsEnglish(Subject subject) =>

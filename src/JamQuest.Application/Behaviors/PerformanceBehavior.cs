@@ -1,4 +1,5 @@
 using System.Diagnostics;
+using Microsoft.Extensions.Options;
 
 namespace JamQuest.Application.Behaviors;
 
@@ -8,11 +9,13 @@ public class PerformanceBehavior<TRequest, TResponse> : IPipelineBehavior<TReque
     private readonly ILogger<PerformanceBehavior<TRequest, TResponse>> _logger;
     private readonly int _thresholdMilliseconds;
 
-    public PerformanceBehavior(ILogger<PerformanceBehavior<TRequest, TResponse>> logger, IConfiguration configuration)
+    public PerformanceBehavior(
+        ILogger<PerformanceBehavior<TRequest, TResponse>> logger,
+        IOptions<PerformanceMonitoringOptions> options)
     {
         _logger = logger;
-        _thresholdMilliseconds = int.TryParse(configuration["PerformanceMonitoringThresholdMs"], out var parsed) && parsed > 0
-            ? parsed
+        _thresholdMilliseconds = options.Value.ThresholdMs > 0
+            ? options.Value.ThresholdMs
             : 500;
     }
 

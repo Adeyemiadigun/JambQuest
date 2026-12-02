@@ -9,9 +9,9 @@ public sealed class GetAttemptQuestionsQueryHandler(IAttemptRepository attemptRe
 {
     public async Task<PagedResult<QuestionDto>> Handle(GetAttemptQuestionsQuery query, CancellationToken ct)
     {
-        var attempt = await attemptRepository.GetByIdReadOnlyAsync(query.AttemptId, ct)
+        var ownerId = await attemptRepository.GetOwnerIdAsync(query.AttemptId, ct)
             ?? throw new EntityNotFoundException("Attempt", query.AttemptId);
-        if (attempt.UserId != query.UserId)
+        if (ownerId != query.UserId)
             throw new ForbiddenException("You do not own this attempt.");
 
         return await attemptRepository.GetAssignedQuestionsAsync(query.AttemptId, query.Page, query.PageSize, ct);

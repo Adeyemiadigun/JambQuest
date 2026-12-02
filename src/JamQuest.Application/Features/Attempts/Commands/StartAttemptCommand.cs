@@ -59,7 +59,7 @@ public class StartAttemptCommandHandler : IRequestHandler<StartAttemptCommand, S
             ? availability.TotalQuestions
             : command.QuestionCount ?? 20;
 
-        var selected = await _questionRepository.SelectForAttemptAsync(
+        var selectedIds = await _questionRepository.SelectIdsForAttemptAsync(
             command.UserId,
             command.SubjectId,
             command.TopicId,
@@ -67,15 +67,18 @@ public class StartAttemptCommandHandler : IRequestHandler<StartAttemptCommand, S
             targetCount,
             ct);
 
-        if (selected.Count == 0)
+        if (selectedIds.Count == 0)
             throw new BusinessRuleViolationException("NoQuestionsAvailable", "No questions available for this selection.");
 
-        var attempt = new Attempt(command.UserId, command.SubjectId, command.TopicId, selected.Count, command.TimeLimitMinutes);
-        await _attemptRepository.AddAsync(attempt, ct);
-        await _unitOfWork.SaveChangesAsync(ct);
-        attempt.AddSelectedQuestions(selected.Select(q => q.Id));
-        await _unitOfWork.CommitAsync(ct);
+        var attempt = new Attempt(command.UserId, command.SubjectId, command.TopicId, selectedIds.Count, command.TimeLimitMinutes);
+        await _unitOfWork.ExecuteInTransactionAsync(async token =>
+        {
+            await _attemptRepository.AddAsync(attempt, token);
+            await _unitOfWork.SaveChangesAsync(token);
+            attempt.AddSelectedQuestions(selectedIds);
+            await _unitOfWork.CommitAsync(token);
+        }, ct);
 
-        return new StartAttemptResponse(attempt.Id, selected.Count, command.TimeLimitMinutes);
+        return new StartAttemptResponse(attempt.Id, selectedIds.Count, command.TimeLimitMinutes);
     }
 }

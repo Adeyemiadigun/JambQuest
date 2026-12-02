@@ -1,4 +1,5 @@
 using JamQuest.Application.Features.Analytics.Commands;
+using JamQuest.Application.Features.Analytics.Queries;
 using JamQuest.Application.Interfaces;
 using MediatR;
 using Microsoft.AspNetCore.Authorization;
@@ -11,7 +12,7 @@ namespace JamQuest.API.Controllers;
 [Route("api/v1/admin/analytics")]
 [Authorize(Policy = "Admin")]
 [EnableRateLimiting("admin-compute")]
-public class AdminAnalyticsController(ISender sender, IQuestionModelJobQueue jobQueue) : ControllerBase
+public class AdminAnalyticsController(ISender sender) : ControllerBase
 {
     [HttpPost("compute-trends/{subjectId:int}")]
     [ProducesResponseType(StatusCodes.Status200OK)]
@@ -21,48 +22,22 @@ public class AdminAnalyticsController(ISender sender, IQuestionModelJobQueue job
 
     [HttpPost("compute-question-models/{subjectId:int}")]
     [ProducesResponseType(typeof(QuestionModelJobStatus), StatusCodes.Status202Accepted)]
-    [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status400BadRequest)]
-    public IActionResult ComputeQuestionModels(
+    [ProducesResponseType(typeof(ValidationProblemDetails), StatusCodes.Status400BadRequest)]
+    public async Task<IActionResult> ComputeQuestionModels(
         [FromRoute] int subjectId,
-        [FromQuery] double similarityThreshold = 0.82)
+        [FromQuery] double similarityThreshold = 0.82,
+        CancellationToken ct = default)
     {
-        if (subjectId <= 0)
-        {
-            return Problem(
-                title: "Invalid subject",
-                detail: "Valid subject is required.",
-                statusCode: StatusCodes.Status400BadRequest,
-                type: "https://jamquest.app/problems/validation-error");
-        }
-
-        if (similarityThreshold <= 0 || similarityThreshold > 1)
-        {
-            return Problem(
-                title: "Invalid threshold",
-                detail: "Similarity threshold must be between 0 (exclusive) and 1 (inclusive).",
-                statusCode: StatusCodes.Status400BadRequest,
-                type: "https://jamquest.app/problems/validation-error");
-        }
-
-        var job = jobQueue.Enqueue(subjectId, similarityThreshold);
+        var job = await sender.Send(new EnqueueQuestionModelJobCommand(subjectId, similarityThreshold), ct);
         return AcceptedAtAction(nameof(GetJobStatus), new { jobId = job.JobId }, job);
     }
 
     [HttpGet("jobs/{jobId:guid}")]
     [ProducesResponseType(typeof(QuestionModelJobStatus), StatusCodes.Status200OK)]
     [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status404NotFound)]
-    public IActionResult GetJobStatus([FromRoute] Guid jobId)
+    public async Task<IActionResult> GetJobStatus([FromRoute] Guid jobId, CancellationToken ct)
     {
-        var job = jobQueue.GetStatus(jobId);
-        if (job is null)
-        {
-            return Problem(
-                title: "Not found",
-                detail: $"Job {jobId} was not found.",
-                statusCode: StatusCodes.Status404NotFound,
-                type: "https://jamquest.app/problems/not-found");
-        }
-
+        var job = await sender.Send(new GetQuestionModelJobStatusQuery(jobId), ct);
         return Ok(job);
     }
 }

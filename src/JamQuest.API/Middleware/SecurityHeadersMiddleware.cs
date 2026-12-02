@@ -15,6 +15,10 @@ public sealed class SecurityHeadersMiddleware
             headers.TryAdd("X-Frame-Options", "DENY");
             headers.TryAdd("Referrer-Policy", "no-referrer");
             headers.TryAdd("Permissions-Policy", "camera=(), microphone=(), geolocation=()");
+            if (!context.Request.Path.StartsWithSegments("/swagger"))
+            {
+                headers.TryAdd("Content-Security-Policy", "default-src 'none'; frame-ancestors 'none'");
+            }
             return Task.CompletedTask;
         });
 

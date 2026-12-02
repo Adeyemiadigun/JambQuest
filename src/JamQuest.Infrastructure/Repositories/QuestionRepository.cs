@@ -112,7 +112,9 @@ internal sealed class QuestionRepository : Repository<Question>, IQuestionReposi
             .Include(q => q.Options)
             .Include(q => q.Topic)
             .ThenInclude(t => t.Subject)
+            .Include(q => q.ModelInstances)
             .Where(q => questionIds.Contains(q.Id))
+            .AsSplitQuery()
             .ToListAsync(ct);
 
     public override Task<Question?> GetByIdAsync(int id, CancellationToken ct = default) =>
@@ -163,16 +165,13 @@ internal sealed class QuestionRepository : Repository<Question>, IQuestionReposi
             pool = pool.Where(q => q.TopicId == topicId.Value);
 
         var total = await pool.CountAsync(ct);
-        var answeredIds = await Db.AttemptAnswers
-            .AsNoTracking()
-            .Where(a => a.Attempt.UserId == userId
+        var previouslyAnswered = await pool.CountAsync(
+            q => Db.AttemptAnswers.Any(a =>
+                a.QuestionId == q.Id
+                && a.Attempt.UserId == userId
                 && a.Attempt.CompletedAt.HasValue
-                && a.SelectedOptionId.HasValue)
-            .Select(a => a.QuestionId)
-            .Distinct()
-            .ToListAsync(ct);
-
-        var previouslyAnswered = await pool.CountAsync(q => answeredIds.Contains(q.Id), ct);
+                && a.SelectedOptionId.HasValue),
+            ct);
         var unseen = total - previouslyAnswered;
         return new QuestionPoolAvailabilityDto(
             subjectId,
@@ -185,34 +184,19 @@ internal sealed class QuestionRepository : Repository<Question>, IQuestionReposi
 
     public async Task<List<Question>> SelectForAttemptAsync(int userId, int subjectId, int? topicId, bool includePreviouslyAttempted, int count, CancellationToken ct = default)
     {
-        var pool = Db.Questions
-            .AsNoTracking()
-            .Include(q => q.Options)
-            .Where(q => q.Topic.SubjectId == subjectId);
-        if (topicId.HasValue)
-            pool = pool.Where(q => q.TopicId == topicId.Value);
-
-        if (!includePreviouslyAttempted)
-        {
-            var answeredIds = await Db.AttemptAnswers
-                .AsNoTracking()
-                .Where(a => a.Attempt.UserId == userId
-                    && a.Attempt.CompletedAt.HasValue
-                    && a.SelectedOptionId.HasValue)
-                .Select(a => a.QuestionId)
-                .Distinct()
-                .ToListAsync(ct);
-            pool = pool.Where(q => !answeredIds.Contains(q.Id));
-        }
-
-        var eligible = await pool.ToListAsync(ct);
-        if (eligible.Count == 0)
+        var selectedIds = await SelectIdsForAttemptAsync(userId, subjectId, topicId, includePreviouslyAttempted, count, ct);
+        if (selectedIds.Count == 0)
             return [];
 
-        var requested = Math.Min(Math.Max(count, 1), eligible.Count);
-        return eligible
-            .OrderBy(_ => Guid.NewGuid())
-            .Take(requested)
+        var byId = await Db.Questions
+            .AsNoTracking()
+            .Include(q => q.Options)
+            .Where(q => selectedIds.Contains(q.Id))
+            .ToDictionaryAsync(q => q.Id, ct);
+
+        return selectedIds
+            .Where(byId.ContainsKey)
+            .Select(id => byId[id])
             .ToList();
     }
 
@@ -225,4 +209,78 @@ internal sealed class QuestionRepository : Repository<Question>, IQuestionReposi
             .Where(q => q.Topic.SubjectId == subjectId)
             .AsSplitQuery()
             .ToListAsync(ct);
+
+    public Task<List<Question>> GetSiblingsByModelIdsAsync(
+        int subjectId,
+        int? topicId,
+        IReadOnlyCollection<int> modelIds,
+        CancellationToken ct = default)
+    {
+        if (modelIds.Count == 0)
+            return Task.FromResult<List<Question>>([]);
+
+        var query = Db.Questions
+            .AsNoTracking()
+            .Include(q => q.ModelInstances)
+            .Where(q => q.Topic.SubjectId == subjectId
+                && q.ModelInstances.Any(mi => modelIds.Contains(mi.QuestionModelId)));
+
+        if (topicId.HasValue)
+            query = query.Where(q => q.TopicId == topicId.Value);
+
+        return query.AsSplitQuery().ToListAsync(ct);
+    }
+
+    public async Task<Dictionary<int, List<int>>> GetIdsByTopicIdsAsync(
+        IReadOnlyCollection<int> topicIds,
+        CancellationToken ct = default)
+    {
+        if (topicIds.Count == 0)
+            return [];
+
+        var rows = await Db.Questions
+            .AsNoTracking()
+            .Where(q => topicIds.Contains(q.TopicId))
+            .OrderBy(q => q.Id)
+            .Select(q => new { q.TopicId, q.Id })
+            .ToListAsync(ct);
+
+        return rows
+            .GroupBy(r => r.TopicId)
+            .ToDictionary(g => g.Key, g => g.Select(x => x.Id).ToList());
+    }
+
+    public async Task<List<int>> SelectIdsForAttemptAsync(
+        int userId,
+        int subjectId,
+        int? topicId,
+        bool includePreviouslyAttempted,
+        int count,
+        CancellationToken ct = default)
+    {
+        var pool = Db.Questions
+            .AsNoTracking()
+            .Where(q => q.Topic.SubjectId == subjectId);
+        if (topicId.HasValue)
+            pool = pool.Where(q => q.TopicId == topicId.Value);
+
+        if (!includePreviouslyAttempted)
+        {
+            pool = pool.Where(q => !Db.AttemptAnswers.Any(a =>
+                a.QuestionId == q.Id
+                && a.Attempt.UserId == userId
+                && a.Attempt.CompletedAt.HasValue
+                && a.SelectedOptionId.HasValue));
+        }
+
+        var eligibleIds = await pool.Select(q => q.Id).ToListAsync(ct);
+        if (eligibleIds.Count == 0)
+            return [];
+
+        var requested = Math.Min(Math.Max(count, 1), eligibleIds.Count);
+        return eligibleIds
+            .OrderBy(_ => Random.Shared.Next())
+            .Take(requested)
+            .ToList();
+    }
 }

@@ -13,6 +13,6 @@ public record QuestionModelJobStatus(
 
 public interface IQuestionModelJobQueue
 {
-    QuestionModelJobStatus Enqueue(int subjectId, double similarityThreshold);
-    QuestionModelJobStatus? GetStatus(Guid jobId);
+    Task<QuestionModelJobStatus> EnqueueAsync(int subjectId, double similarityThreshold, CancellationToken ct = default);
+    Task<QuestionModelJobStatus?> GetStatusAsync(Guid jobId, CancellationToken ct = default);
 }

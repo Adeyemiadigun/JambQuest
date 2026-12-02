@@ -20,7 +20,8 @@
 - JWT key via environment variable `JWT__KEY` or user secrets
 - Connection string via `ConnectionStrings__DefaultConnection`
 - No secrets in source control
-- `.gitignore` excludes `appsettings.json`, `appsettings.Development.json`, `usersecrets`, `.env`
+- `appsettings.json` is tracked with empty secret placeholders only; `.gitignore` excludes `appsettings.Development.json`, `usersecrets`, and `.env`
+- Override `AllowedHosts` in production (do not leave `"*"` exposed directly to the public internet)
 
 ## CORS
 - Configured intentionally for frontend origin(s), not `AllowAnyOrigin` in production

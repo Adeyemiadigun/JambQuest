@@ -31,7 +31,7 @@ public sealed class MocksController : JamQuestControllerBase
             request.TimeLimitMinutes,
             request.Seed), ct);
 
-        return StatusCode(StatusCodes.Status201Created, response);
+        return CreatedAtAction(nameof(Summary), new { attemptId = response.AttemptId }, response);
     }
 
     [HttpGet("{attemptId:int}/summary")]
@@ -43,7 +43,7 @@ public sealed class MocksController : JamQuestControllerBase
         CancellationToken ct)
     {
         var summary = await _sender.Send(new GetUtmeMockSummaryQuery(CurrentUserId, attemptId), ct);
-        return summary is null ? NotFound() : Ok(summary);
+        return Ok(summary);
     }
 
     [HttpGet("history")]

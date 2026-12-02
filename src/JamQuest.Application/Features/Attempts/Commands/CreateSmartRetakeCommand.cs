@@ -37,12 +37,30 @@ public sealed class CreateSmartRetakeCommandHandler(
             !await subjectRepository.TopicBelongsToSubjectAsync(command.SubjectId, command.TopicId.Value, ct))
             throw new BusinessRuleViolationException("InvalidSmartRetakeScope", "Topic does not belong to the selected subject.");
 
-        var activeMistakes = await mistakeBankRepository.GetActiveForUserAsync(command.UserId, ct);
-        var sourceMistakes = activeMistakes
-            .Where(m => m.TopicId == command.TopicId || (!command.TopicId.HasValue && m.TopicId > 0))
+        var sourceMistakes = (await mistakeBankRepository.GetActiveForUserByScopeAsync(
+                command.UserId,
+                command.SubjectId,
+                command.TopicId,
+                ct))
             .OrderByDescending(m => m.TimesMissed)
             .ThenByDescending(m => m.LastMissedAt)
             .ToList();
+
+        var allModelIds = sourceMistakes
+            .Where(m => m.Question is not null)
+            .SelectMany(m => m.Question.ModelInstances)
+            .Select(mi => mi.QuestionModelId)
+            .Distinct()
+            .ToList();
+
+        var siblingCandidates = allModelIds.Count > 0
+            ? await questionRepository.GetSiblingsByModelIdsAsync(command.SubjectId, command.TopicId, allModelIds, ct)
+            : [];
+
+        var siblingsByModelId = siblingCandidates
+            .SelectMany(q => q.ModelInstances.Select(mi => (mi.QuestionModelId, Question: q)))
+            .GroupBy(x => x.QuestionModelId)
+            .ToDictionary(g => g.Key, g => g.Select(x => x.Question).DistinctBy(q => q.Id).ToList());
 
         var result = new List<SmartRetakeItemDto>();
         var selectedIds = new HashSet<int>();
@@ -55,25 +73,21 @@ public sealed class CreateSmartRetakeCommandHandler(
             if (selectedIds.Add(mistake.QuestionId))
                 result.Add(new SmartRetakeItemDto(mistake.QuestionId, "missed", mistake.Id, null));
 
-            var original = await questionRepository.GetByIdAsync(mistake.QuestionId, ct);
-            if (original is null)
-                continue;
-
-            var siblingIds = original.ModelInstances
+            var mistakeModelIds = mistake.Question?.ModelInstances
                 .Select(mi => mi.QuestionModelId)
                 .Distinct()
-                .ToList();
+                .ToHashSet() ?? [];
 
-            if (siblingIds.Count == 0)
+            if (mistakeModelIds.Count == 0)
                 continue;
 
-            var siblingPool = await questionRepository.GetBySubjectIdAsync(command.SubjectId, ct);
-            var siblings = siblingPool
+            var siblings = mistakeModelIds
+                .SelectMany(id => siblingsByModelId.TryGetValue(id, out var list) ? list : [])
+                .DistinctBy(q => q.Id)
                 .Where(q => q.Id != mistake.QuestionId)
                 .Where(q => !command.TopicId.HasValue || q.TopicId == command.TopicId.Value)
-                .Where(q => q.ModelInstances.Any(mi => siblingIds.Contains(mi.QuestionModelId)))
                 .OrderBy(q => q.ModelInstances
-                    .Where(mi => siblingIds.Contains(mi.QuestionModelId))
+                    .Where(mi => mistakeModelIds.Contains(mi.QuestionModelId))
                     .Select(mi => mi.VariationType)
                     .Select(v => v switch
                     {
@@ -96,7 +110,7 @@ public sealed class CreateSmartRetakeCommandHandler(
                 if (selectedIds.Add(sibling.Id))
                 {
                     var variation = sibling.ModelInstances
-                        .FirstOrDefault(mi => siblingIds.Contains(mi.QuestionModelId))?.VariationType;
+                        .FirstOrDefault(mi => mistakeModelIds.Contains(mi.QuestionModelId))?.VariationType;
                     result.Add(new SmartRetakeItemDto(sibling.Id, "sibling", mistake.Id, variation));
                 }
             }
@@ -104,20 +118,23 @@ public sealed class CreateSmartRetakeCommandHandler(
 
         if (result.Count < command.QuestionCount)
         {
-            var topicIds = sourceMistakes.Select(m => m.TopicId).Distinct().ToList();
-            if (command.TopicId.HasValue)
-                topicIds = [command.TopicId.Value];
+            var topicIds = command.TopicId.HasValue
+                ? [command.TopicId.Value]
+                : sourceMistakes.Select(m => m.TopicId).Distinct().ToList();
 
+            var topicQuestionIds = await questionRepository.GetIdsByTopicIdsAsync(topicIds, ct);
             foreach (var topicId in topicIds)
             {
-                var topicQuestions = await questionRepository.GetByTopicIdAsync(topicId, ct);
-                foreach (var fallback in topicQuestions.OrderBy(q => q.Id))
+                if (!topicQuestionIds.TryGetValue(topicId, out var ids))
+                    continue;
+
+                foreach (var fallbackId in ids)
                 {
                     if (result.Count >= command.QuestionCount)
                         break;
 
-                    if (selectedIds.Add(fallback.Id))
-                        result.Add(new SmartRetakeItemDto(fallback.Id, "fallback", null, null));
+                    if (selectedIds.Add(fallbackId))
+                        result.Add(new SmartRetakeItemDto(fallbackId, "fallback", null, null));
                 }
             }
         }
@@ -128,17 +145,21 @@ public sealed class CreateSmartRetakeCommandHandler(
         var selectedCount = result.Count;
         var attempt = new Attempt(command.UserId, command.SubjectId, command.TopicId, selectedCount, command.TimeLimitMinutes);
         attempt.MarkAsSmartRetake(command.SourceAttemptId);
-        await attemptRepository.AddAsync(attempt, ct);
-        await unitOfWork.SaveChangesAsync(ct);
 
-        attempt.AddSelectedQuestions(result.Select(i => i.QuestionId));
-        foreach (var selected in attempt.SelectedQuestions)
+        await unitOfWork.ExecuteInTransactionAsync(async token =>
         {
-            var item = result.Single(i => i.QuestionId == selected.QuestionId);
-            selected.SetSmartRetakeMetadata(item.Role, item.SourceMistakeEntryId);
-        }
+            await attemptRepository.AddAsync(attempt, token);
+            await unitOfWork.SaveChangesAsync(token);
 
-        await unitOfWork.CommitAsync(ct);
+            attempt.AddSelectedQuestions(result.Select(i => i.QuestionId));
+            foreach (var selected in attempt.SelectedQuestions)
+            {
+                var item = result.Single(i => i.QuestionId == selected.QuestionId);
+                selected.SetSmartRetakeMetadata(item.Role, item.SourceMistakeEntryId);
+            }
+
+            await unitOfWork.CommitAsync(token);
+        }, ct);
 
         return new SmartRetakeResponse(attempt.Id, selectedCount, command.TimeLimitMinutes, result);
     }
