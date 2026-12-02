@@ -58,14 +58,6 @@ public partial class _20261201212650_AddMistakeBankTier2 : Migration
             table: "AttemptQuestions",
             column: "SourceMistakeEntryId");
 
-        migrationBuilder.AddForeignKey(
-            name: "FK_AttemptQuestions_MistakeBankEntries_SourceMistakeEntryId",
-            table: "AttemptQuestions",
-            column: "SourceMistakeEntryId",
-            principalTable: "MistakeBankEntries",
-            principalColumn: "Id",
-            onDelete: ReferentialAction.SetNull);
-
         migrationBuilder.CreateTable(
             name: "MistakeBankEntries",
             columns: table => new
@@ -108,6 +100,14 @@ public partial class _20261201212650_AddMistakeBankTier2 : Migration
                     principalColumn: "Id",
                     onDelete: ReferentialAction.Cascade);
             });
+
+        migrationBuilder.AddForeignKey(
+            name: "FK_AttemptQuestions_MistakeBankEntries_SourceMistakeEntryId",
+            table: "AttemptQuestions",
+            column: "SourceMistakeEntryId",
+            principalTable: "MistakeBankEntries",
+            principalColumn: "Id",
+            onDelete: ReferentialAction.SetNull);
 
         migrationBuilder.CreateIndex(
             name: "IX_MistakeBankEntries_QuestionId",
