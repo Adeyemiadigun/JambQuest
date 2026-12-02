@@ -60,9 +60,9 @@
   --shadow-floating: 0 8px 24px rgba(13, 17, 23, 0.06);
 
   /* === TYPOGRAPHY === */
-  --font-display: var(--font-playfair), Georgia, serif;
-  --font-sans: var(--font-dm-sans), system-ui, sans-serif;
-  --font-mono: var(--font-ibm-plex-mono), ui-monospace, monospace;
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
 
   /* === MOTION === */
   --ease-atelier: cubic-bezier(0.22, 1, 0.36, 1);
