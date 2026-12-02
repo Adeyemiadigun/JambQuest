@@ -31,7 +31,7 @@ JamQuest is a topic-tagged JAMB UTME CBT practice, diagnostic mastery, and 180-q
 - Payments, leaderboards, teacher dashboards, runtime AI note generation.
 
 ### 1.4 Hard Technical & Environmental Constraints
-- **Target Device Profile:** Nigerian secondary school students frequently practice on budget Android phones (360px–412px viewports, low-brightness LCDs, intermittent 3G/4G networks).
+- **Mobile-First Design Priority:** Nigerian secondary school students primarily practice on Android smartphones (`360px–412px` portrait, down to `320px`, low-brightness LCDs, intermittent 3G/4G networks). Every screen, navigation shell, filter drawer, and CBT control is designed **mobile-first** (thumb-zone CTAs, `44px–52px` touch targets, `16px+` inputs, bottom sheets, `safe-area-inset` handling) and progressively enhanced for `md:`/`lg:`/`xl:` desktop viewports.
 - **Zero Heavy GPU Effects:** No WebGL shaders, no `backdrop-blur` on scrolling content, no looping decorative animations. Ethereal aurora visuals must be lightweight CSS/SVG or static optimized imagery.
 - **PWA Shell:** Offline-capable shell via Service Worker + Web App Manifest; active exam state persisted to `sessionStorage` to survive accidental tab reloads.
 - **Port Allocation:** Backend Docker Compose binds to `http://localhost:5173`. The Next.js frontend runs on `http://localhost:3000` to avoid port collisions.

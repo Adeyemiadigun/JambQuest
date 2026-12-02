@@ -128,9 +128,17 @@ Never write raw hex values inside components. Always consume semantic or compone
 
 ---
 
-## 5. Spacing, Radii, Icons & Motion
+## 5. Mobile-First Ergonomics, Spacing, Radii, Icons & Motion
 
-- **Spacing:** Strict `4px` scale (`4, 8, 12, 16, 20, 24, 32...`). Sidebar `248px` wide (`36px` nav rows, `4px` gap, fixed `18px` icon column). Max app content width `1440px`.
+### Mobile-First Layout & Thumb-Zone Rules (Primary Viewport: `360px–412px`)
+- **Design Mobile First, Enhance Desktop:** Every screen is designed first for one-handed portrait Android usage (`360px–412px`, minimum `320px`), then progressively enhanced at `md` (`768px`) and `lg` (`1024px+`).
+- **Thumb-Zone Priority:** Primary navigation, CBT `Previous / Flag / Next` controls, and primary form CTAs anchor in the lower reachable thumb zone (sticky bottom bar or full-width bottom-anchored buttons).
+- **Touch Targets & Inputs:** All interactive targets are at least `44×44px` (`min-h-[52px]` for CBT option rows). All form `<input>` and `<select>` elements use `text-base` (`16px`) minimum to prevent mobile browser auto-zoom.
+- **Mobile Surfaces:** Use bottom sheets (`Sheet` / drawer from bottom) for filters, question navigator grids, and secondary menus on `< 768px` instead of tiny dropdowns or side popovers. Use horizontal scroll-snap pills for subject/status selectors rather than multi-row wrapping button clusters.
+- **Safe Areas & Viewport Stability:** Always use `min-h-[100dvh]` (never `h-screen`) and respect `env(safe-area-inset-bottom)` on fixed bottom bars.
+
+### Spacing, Radii, Icons & Motion
+- **Spacing:** Strict `4px` scale (`4, 8, 12, 16, 20, 24, 32...`). Mobile page gutters `16px` (`px-4`), card padding `16px–20px` on mobile expanding to `20px–24px` on desktop; desktop sidebar `248px` (`36px` nav rows, `4px` gap, fixed `18px` icon column); max desktop content width `1440px`.
 - **Concentric Double-Bezel Radii:** Outer shell `16px` (`p-1.5` = `6px`) → inner core `10px`. Controls/buttons/inputs `8px`. CBT keycaps `6px`. Not everything is a pill.
 - **Icons:** `@phosphor-icons/react` exclusively (`size={18}` nav/buttons, `size={16}` inline meta, `weight="regular"`). Icons inherit their text role color. Zero `lucide-react` mixing. **Zero emojis anywhere in UI or copy.**
 - **Motion (`motion/react`):**
@@ -153,6 +161,7 @@ Never write raw hex values inside components. Always consume semantic or compone
 ---
 
 ## 7. Unslop Pre-Flight Checklist (Mandatory Before Merge)
+- [ ] Mobile-first verified first at `360px` and `320px` (zero horizontal overflow, `44px+` touch targets, `16px+` inputs, thumb-zone actions), then enhanced cleanly at `768px`, `1024px`, `1440px`
 - [ ] All spacing values lie on the `4px` scale; equal rows/cards share equal sizes
 - [ ] One porcelain/ink neutral ramp, 3 text roles, 1 locked accent (`#0F766E`)
 - [ ] Zero hue gradients on surfaces, zero gradient text, zero colored glows/shadows, zero color blobs
@@ -161,4 +170,3 @@ Never write raw hex values inside components. Always consume semantic or compone
 - [ ] Concentric nested radii (`16px` shell → `10px` core, `8px` controls, `6px` keycaps)
 - [ ] No exclamation marks, no greeting headlines, no unverified marketing numbers
 - [ ] Single easing curve, GPU-only transforms, `useReducedMotion` honored
-- [ ] Responsive verified at `320px`, `768px`, `1024px`, `1440px`

@@ -73,7 +73,13 @@ frontend/
     └── e2e/                # Playwright
 ```
 
-## Navigation Architecture (`(app)` Shell)
-- **Desktop (`>= 1024px`):** Fixed `248px` left sidebar with `Overview`, `Syllabus`, `Practice`, `UTME Mock`, `Mistake bank` (live quiet mono count badge), plus secondary group (`History`, `Exam trends`, `Settings`) and streak/user footer.
-- **Mobile (`< 768px`):** Fixed `56px` bottom tab bar (`Overview`, `Practice`, `Mock`, `Mistakes`, `More` sheet) with safe-area padding.
-- **Exam Shell (`(exam)`):** Sidebar and bottom nav removed completely; replaced by a `56px` top exam HUD and sticky mobile-friendly Previous/Next footer.
+## Navigation Architecture (`(app)` Shell — Mobile-First)
+- **Mobile Primary (`< 1024px`, designed for `360px–412px` portrait):**
+  - Compact `52px` top context bar (page title, contextual filter trigger or streak pill).
+  - Fixed `56px` bottom tab bar (`Overview`, `Practice`, `Mock`, `Mistakes` with live quiet count badge, `More`) with `pb-[env(safe-area-inset-bottom)]`.
+  - `More` opens a thumb-friendly bottom sheet containing `Syllabus`, `History`, `Exam trends`, `Settings`, and `Sign out`.
+  - Page content includes bottom clearance so the fixed tab bar never obscures cards or CTAs.
+- **Desktop Progressive Enhancement (`>= 1024px`):**
+  - Bottom tab bar is replaced by a fixed `248px` left sidebar (`Overview`, `Syllabus`, `Practice`, `UTME Mock`, `Mistake bank`, plus secondary group `History`, `Exam trends`, `Settings`, and streak/user footer).
+  - Fluid main column capped at `max-w-[1440px]`.
+- **Exam Shell (`(exam)`):** Bottom nav and sidebar removed completely; replaced by a compact `48px–56px` top exam HUD and sticky thumb-zone bottom bar (`Previous`, `Flag`, `Next`).

@@ -28,10 +28,10 @@
 
 ---
 
-## 4. Visual, Responsive & Unslop Verification Gates
-Before marking any UI milestone complete, verify via Playwright:
-- Screenshots inspected at **`320px`**, **`768px`**, **`1024px`**, and **`1440px`**.
-- Zero horizontal overflow at `320px`.
+## 4. Mobile-First Visual, Responsive & Unslop Verification Gates
+Before marking any UI milestone complete, verify via Playwright **starting with mobile viewports first**:
+- **Primary Mobile Audits:** **`360×800`** (standard Android portrait) and **`320×568`** (compact phone) — verify zero horizontal overflow, thumb-zone reachability, `44px+` touch targets, `16px+` inputs, and readable `tabular-nums`.
+- **Progressive Enhancement Audits:** **`768px`** (tablet), **`1024px`** (desktop sidebar switch), and **`1440px`** (wide desktop).
 - Keyboard-only `Tab` traversal with visible focus rings on every interactive control.
 - Zero console errors, zero React hydration mismatches, zero failed network assets.
 - Full pass on the **Unslop Pre-Flight Checklist** in `frontend/docs/DESIGN_SYSTEM.md`.

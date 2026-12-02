@@ -50,16 +50,23 @@ Accurate per-question timing drives two core backend diagnostics:
 
 ---
 
-## 5. Layout, Touch Ergonomics & Keyboard Shortcuts
-- **Top HUD (`56px`, fixed, hairline border):** Subject tabs (for 180-Q Mock) + `Q 14 / 40` (`tabular-nums`), global countdown clock, `Grid` toggle, `Submit`.
-- **Main Stage (`max-w-[820px]`, porcelain canvas):**
-  - Metadata row: Topic / Year / ExamReference + `Flag (F)` toggle.
-  - Question stem (`17px` Plus Jakarta Sans, `leading-[1.65]`).
-  - **Diagram Lightbox:** Renders Cloudinary `imageUrl` responsively with tap/click zoom. If image fails on slow 3G/4G, falls back to `diagramDescription` in a drafting-ruled panel with a `Retry image` button.
-  - **Options (`A` `B` `C` `D`):** `min-h-[52px]` touch targets, left `28×28px` `JetBrains Mono` keycap (`rounded-[6px]`), `--accent-tint` + `1.5px solid --accent` selected state.
-- **Sticky Bottom Bar:** `Previous (P)`, `Clear`, `Next (N)` for comfortable one-handed mobile reach.
-- **Question Navigator:** Desktop `280px` side drawer / Mobile bottom sheet showing `1..N` in `tabular-nums` with 4 non-color-only states (Unanswered, Answered, Flagged dot, Current ink ring).
-- **Desktop Keyboard Shortcuts:** `A/B/C/D` select option, `N`/`ArrowRight` next, `P`/`ArrowLeft` previous, `F` flag, `G` toggle grid.
+## 5. Mobile-First Layout, Touch Ergonomics & Desktop Shortcuts
+Designed first for **one-handed portrait Android usage (`360px–412px`)**, then progressively enhanced for tablet/desktop:
+- **Compact Top HUD (`48px` mobile / `56px` desktop, fixed, hairline border):**
+  - Left: `Q 14 / 40` (`tabular-nums`) + compact subject pill switcher (for 180-Q Mock, horizontally scrollable on mobile).
+  - Center: Global countdown clock (`JetBrains Mono`, always visible).
+  - Right: `Grid` button + `Submit` button (`min-h-[36px]`).
+- **Main Stage (`px-4 py-4` mobile → `max-w-[820px] mx-auto px-6 py-8` desktop, porcelain canvas):**
+  - Metadata row: Topic / Year / ExamReference.
+  - Question stem (`16px` mobile / `17px` desktop Plus Jakarta Sans, `leading-[1.65]`).
+  - **Diagram Lightbox:** Renders Cloudinary `imageUrl` responsively with tap-to-zoom full-screen modal (pinch/zoom friendly on mobile). If image fails on slow 3G/4G, falls back to `diagramDescription` in a drafting-ruled panel with a `Retry image` button.
+  - **Options (`A` `B` `C` `D`):** Full-width tap cards (`min-h-[52px]`, `gap-3`), left `28×28px` `JetBrains Mono` keycap (`rounded-[6px]`), `--accent-tint` + `1.5px solid --accent` selected state, tactile `active:scale-[0.99]`.
+- **Sticky Thumb-Zone Bottom Bar (fixed bottom, `pb-[env(safe-area-inset-bottom)]`):**
+  - Mobile & Desktop: `Previous`, `Flag`, `Clear`, and primary `Next` button (`min-h-[48px]`) anchored cleanly in the lower thumb zone.
+- **Question Navigator:**
+  - **Mobile Primary (`< 1024px`):** Opens as a thumb-reachable **bottom sheet** (`max-h-[70dvh]`) with `44×44px` `tabular-nums` grid cells (`1..N`) and 4 non-color-only states (Unanswered, Answered, Flagged dot, Current ink ring).
+  - **Desktop Enhancement (`>= 1024px`):** Optional pinned `280px` right side drawer.
+- **Desktop Progressive Enhancement — Keyboard Shortcuts:** `A/B/C/D` select option, `N`/`ArrowRight` next, `P`/`ArrowLeft` previous, `F` flag, `G` toggle grid. Shortcut keycap hints are hidden on touch viewports.
 
 ---
 

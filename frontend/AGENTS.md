@@ -16,12 +16,13 @@ Client application for JamQuest — a topic-tagged JAMB UTME CBT practice, diagn
 - **Unslop Discipline:** No purple gradients, no glowing chrome, no uppercase tracked eyebrows, no `transition-all`, no `animate-pulse` on non-loading chrome, no exclamation marks or greeting headlines.
 
 ## Key Engineering Conventions
+- **Mobile-First by Default:** Design and build every screen for `360px–412px` portrait Android phones first (down to `320px`), then progressively enhance for `md:` (`768px`) and `lg:` (`1024px+`). Primary actions live in the thumb zone, touch targets are `44px–52px` minimum, inputs are `>= 16px` (preventing mobile zoom), and bottom sheets replace cramped desktop popovers/drawers on small screens.
 - **Verified API Contract First:** Always target the verified C# controller routes documented in `frontend/docs/API_INTEGRATION.md`.
 - **Single-Flight Auth Refresh:** 15-minute JWT access tokens refresh silently through a single-flight mutex on `POST /api/v1/auth/refresh`.
 - **Accurate Per-Question Timing:** CBT runner must track active dwell seconds per question (pausing on `visibilitychange`) for Tier 1 Speed-Accuracy (`40s`) and Tier 3 Exam Fatigue (first/last 30 min).
 - **Paginated 180-Q Hydration:** Always paginate `GET /api/v1/attempts/{id}/questions` (`pageSize=100`) to load full UTME mocks.
 - **Answer Security:** Never request, infer, or expose answer keys or explanations before submission.
-- **Low-End Phone Ready:** Responsive down to `320px`, `44px+` touch targets, lightweight CSS/SVG aurora (never WebGL), `prefers-reduced-motion` honored, `sessionStorage` exam crash recovery.
+- **Low-End Phone Performance:** Lightweight CSS/SVG aurora (never WebGL), zero `backdrop-blur` on scrolling content, `prefers-reduced-motion` honored, `sessionStorage` exam crash recovery, and safe-area inset handling.
 
 ## When You're Unsure
 Check `frontend/docs/` before implementing:
