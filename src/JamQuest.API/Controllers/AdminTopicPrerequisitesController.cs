@@ -28,7 +28,7 @@ public class AdminTopicPrerequisitesController : ControllerBase
             new CreateTopicPrerequisiteCommand(request.TopicId, request.PrerequisiteTopicId, request.Strength),
             ct);
 
-        return Created($"/api/v1/admin/topic-prerequisites/{created.TopicId}/{created.PrerequisiteTopicId}", created);
+        return Created($"/api/v1/topic-prerequisites/{created.TopicId}", created);
     }
 
     [HttpDelete("{topicId:int}/{prerequisiteTopicId:int}")]

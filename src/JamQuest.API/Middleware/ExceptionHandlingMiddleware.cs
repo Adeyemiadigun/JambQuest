@@ -60,8 +60,11 @@ public class ExceptionHandlingMiddleware
             validationProblem.Extensions["traceId"] = context.TraceIdentifier;
 
             context.Response.StatusCode = StatusCodes.Status400BadRequest;
-            context.Response.ContentType = "application/problem+json";
-            await context.Response.WriteAsJsonAsync(validationProblem);
+            await context.Response.WriteAsJsonAsync(
+                validationProblem,
+                options: null,
+                contentType: "application/problem+json",
+                cancellationToken: context.RequestAborted);
             return;
         }
 
@@ -130,7 +133,10 @@ public class ExceptionHandlingMiddleware
         problem.Extensions["traceId"] = context.TraceIdentifier;
 
         context.Response.StatusCode = statusCode;
-        context.Response.ContentType = "application/problem+json";
-        await context.Response.WriteAsJsonAsync(problem);
+        await context.Response.WriteAsJsonAsync(
+            problem,
+            options: null,
+            contentType: "application/problem+json",
+            cancellationToken: context.RequestAborted);
     }
 }

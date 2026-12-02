@@ -11,6 +11,9 @@
   "ConnectionStrings": {
     "DefaultConnection": "Host=localhost;Port=5432;Database=jamquest;Username=jamquest;Password=jamquest"
   },
+  "Database": {
+    "AutoMigrateOnStartup": true
+  },
   "Jwt": {
     "Key": "replace-with-a-32-byte-or-longer-development-key",
     "Issuer": "jamquest",

@@ -100,42 +100,49 @@ public class ValidatorAndMiddlewareTests
     public async Task ExceptionHandlingMiddleware_MapsValidationForbiddenConflictAndUnknownToProblemDetails()
     {
         // Validation -> 400 ValidationProblemDetails
-        var (status400, body400) = await InvokeMiddlewareAsync(new DomainValidationException(
+        var (status400, contentType400, body400) = await InvokeMiddlewareAsync(new DomainValidationException(
             new Dictionary<string, string[]> { ["Email"] = ["Invalid email format."] }));
         status400.Should().Be(StatusCodes.Status400BadRequest);
+        contentType400.Should().StartWith("application/problem+json");
         body400.Should().Contain("validation-error").And.Contain("Invalid email format.").And.Contain("traceId");
 
         // Forbidden -> 403
-        var (status403, body403) = await InvokeMiddlewareAsync(new ForbiddenException("Access denied."));
+        var (status403, contentType403, body403) = await InvokeMiddlewareAsync(new ForbiddenException("Access denied."));
         status403.Should().Be(StatusCodes.Status403Forbidden);
+        contentType403.Should().StartWith("application/problem+json");
         body403.Should().Contain("forbidden");
 
         // Conflict -> 409
-        var (status409, body409) = await InvokeMiddlewareAsync(new ConflictException("Already exists."));
+        var (status409, contentType409, body409) = await InvokeMiddlewareAsync(new ConflictException("Already exists."));
         status409.Should().Be(StatusCodes.Status409Conflict);
+        contentType409.Should().StartWith("application/problem+json");
         body409.Should().Contain("conflict");
 
         // JsonException -> 400
-        var (statusJson, _) = await InvokeMiddlewareAsync(new JsonException("Unexpected token"));
+        var (statusJson, contentTypeJson, _) = await InvokeMiddlewareAsync(new JsonException("Unexpected token"));
         statusJson.Should().Be(StatusCodes.Status400BadRequest);
+        contentTypeJson.Should().StartWith("application/problem+json");
 
         // Authentication -> 401
-        var (status401, body401) = await InvokeMiddlewareAsync(new AuthenticationException("Invalid credentials."));
+        var (status401, contentType401, body401) = await InvokeMiddlewareAsync(new AuthenticationException("Invalid credentials."));
         status401.Should().Be(StatusCodes.Status401Unauthorized);
+        contentType401.Should().StartWith("application/problem+json");
         body401.Should().Contain("unauthorized");
 
         // System.UnauthorizedAccessException (non-auth IO error) -> 500 without leaking message
-        var (statusSysUnauth, bodySysUnauth) = await InvokeMiddlewareAsync(new UnauthorizedAccessException("Access to C:\\secret denied"));
+        var (statusSysUnauth, contentTypeSysUnauth, bodySysUnauth) = await InvokeMiddlewareAsync(new UnauthorizedAccessException("Access to C:\\secret denied"));
         statusSysUnauth.Should().Be(StatusCodes.Status500InternalServerError);
+        contentTypeSysUnauth.Should().StartWith("application/problem+json");
         bodySysUnauth.Should().NotContain("C:\\secret");
 
         // Unhandled -> 500 without leaking internal exception message
-        var (status500, body500) = await InvokeMiddlewareAsync(new InvalidOperationException("SECRET_DB_INTERNAL"));
+        var (status500, contentType500, body500) = await InvokeMiddlewareAsync(new InvalidOperationException("SECRET_DB_INTERNAL"));
         status500.Should().Be(StatusCodes.Status500InternalServerError);
+        contentType500.Should().StartWith("application/problem+json");
         body500.Should().NotContain("SECRET_DB_INTERNAL");
     }
 
-    private static async Task<(int StatusCode, string Body)> InvokeMiddlewareAsync(Exception exceptionToThrow)
+    private static async Task<(int StatusCode, string? ContentType, string Body)> InvokeMiddlewareAsync(Exception exceptionToThrow)
     {
         var context = new DefaultHttpContext
         {
@@ -154,6 +161,6 @@ public class ValidatorAndMiddlewareTests
         using var reader = new StreamReader(context.Response.Body);
         var body = await reader.ReadToEndAsync();
 
-        return (context.Response.StatusCode, body);
+        return (context.Response.StatusCode, context.Response.ContentType, body);
     }
 }

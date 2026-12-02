@@ -15,17 +15,20 @@ public class StartAttemptCommandHandler : IRequestHandler<StartAttemptCommand, S
     private readonly IQuestionRepository _questionRepository;
     private readonly IAttemptRepository _attemptRepository;
     private readonly IUnitOfWork _unitOfWork;
+    private readonly int _defaultQuestionCount;
 
     public StartAttemptCommandHandler(
         ISubjectRepository subjectRepository,
         IQuestionRepository questionRepository,
         IAttemptRepository attemptRepository,
-        IUnitOfWork unitOfWork)
+        IUnitOfWork unitOfWork,
+        IPracticeSettings? practiceSettings = null)
     {
         _subjectRepository = subjectRepository;
         _questionRepository = questionRepository;
         _attemptRepository = attemptRepository;
         _unitOfWork = unitOfWork;
+        _defaultQuestionCount = practiceSettings?.DefaultQuestionCount ?? 20;
     }
 
     public async Task<StartAttemptResponse> Handle(StartAttemptCommand command, CancellationToken ct)
@@ -57,7 +60,7 @@ public class StartAttemptCommandHandler : IRequestHandler<StartAttemptCommand, S
 
         var targetCount = command.AttemptAll
             ? availability.TotalQuestions
-            : command.QuestionCount ?? 20;
+            : command.QuestionCount ?? _defaultQuestionCount;
 
         var selectedIds = await _questionRepository.SelectIdsForAttemptAsync(
             command.UserId,
@@ -70,13 +73,14 @@ public class StartAttemptCommandHandler : IRequestHandler<StartAttemptCommand, S
         if (selectedIds.Count == 0)
             throw new BusinessRuleViolationException("NoQuestionsAvailable", "No questions available for this selection.");
 
-        var attempt = new Attempt(command.UserId, command.SubjectId, command.TopicId, selectedIds.Count, command.TimeLimitMinutes);
-        await _unitOfWork.ExecuteInTransactionAsync(async token =>
+        var attempt = await _unitOfWork.ExecuteInTransactionAsync(async token =>
         {
-            await _attemptRepository.AddAsync(attempt, token);
+            var newAttempt = new Attempt(command.UserId, command.SubjectId, command.TopicId, selectedIds.Count, command.TimeLimitMinutes);
+            await _attemptRepository.AddAsync(newAttempt, token);
             await _unitOfWork.SaveChangesAsync(token);
-            attempt.AddSelectedQuestions(selectedIds);
-            await _unitOfWork.CommitAsync(token);
+            newAttempt.AddSelectedQuestions(selectedIds);
+            await _unitOfWork.SaveChangesAsync(token);
+            return newAttempt;
         }, ct);
 
         return new StartAttemptResponse(attempt.Id, selectedIds.Count, command.TimeLimitMinutes);

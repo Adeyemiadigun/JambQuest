@@ -187,7 +187,10 @@ public class StartUtmeMockCommandTests
         mockRepository.Verify(
             r => r.AddSummaryAsync(It.IsAny<UtmeMockSummary>(), It.IsAny<CancellationToken>()),
             Times.Once);
-        unitOfWork.Verify(u => u.CommitAsync(It.IsAny<CancellationToken>()), Times.Once);
+        unitOfWork.Verify(
+            u => u.ExecuteInTransactionAsync(It.IsAny<Func<CancellationToken, Task<Attempt>>>(), It.IsAny<CancellationToken>()),
+            Times.Once);
+        unitOfWork.Verify(u => u.SaveChangesAsync(It.IsAny<CancellationToken>()), Times.Exactly(2));
     }
 
     [Fact]
@@ -302,8 +305,8 @@ public class StartUtmeMockCommandTests
         unitOfWork.Setup(u => u.SaveChangesAsync(It.IsAny<CancellationToken>())).ReturnsAsync(1);
         unitOfWork.Setup(u => u.CommitAsync(It.IsAny<CancellationToken>())).ReturnsAsync(1);
         unitOfWork
-            .Setup(u => u.ExecuteInTransactionAsync(It.IsAny<Func<CancellationToken, Task>>(), It.IsAny<CancellationToken>()))
-            .Returns((Func<CancellationToken, Task> op, CancellationToken ct) => op(ct));
+            .Setup(u => u.ExecuteInTransactionAsync(It.IsAny<Func<CancellationToken, Task<Attempt>>>(), It.IsAny<CancellationToken>()))
+            .Returns((Func<CancellationToken, Task<Attempt>> op, CancellationToken ct) => op(ct));
 
         var handler = new StartUtmeMockCommandHandler(
             subjectRepository.Object,

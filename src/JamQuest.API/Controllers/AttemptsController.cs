@@ -52,7 +52,7 @@ public class AttemptsController : JamQuestControllerBase
             (answers ?? []).Select(a => new SubmitAnswerDto(
                 a.QuestionId,
                 a.SelectedOptionId,
-                Math.Max(0, a.TimeTakenSeconds))).ToList()), ct));
+                a.TimeTakenSeconds)).ToList()), ct));
 
     [HttpGet("{attemptId:int}")]
     [ProducesResponseType(typeof(AttemptDetail), StatusCodes.Status200OK)]

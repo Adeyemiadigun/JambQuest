@@ -55,7 +55,7 @@ docker compose up -d postgres
 
 ### 3. Apply migrations
 
-The API applies pending EF Core migrations automatically at startup before running the optional admin seeder. The manual command is still available when you want to migrate without starting the API:
+The API applies pending EF Core migrations automatically at startup when `Database:AutoMigrateOnStartup` is `true` (enabled in `appsettings.Development.json.example`; disabled by default in `appsettings.json` for production safety) before running the optional admin seeder. The manual command is still available when you want to migrate without starting the API:
 
 ```bash
 dotnet ef database update --project src/JamQuest.Infrastructure --startup-project src/JamQuest.API

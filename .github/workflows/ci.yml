@@ -35,7 +35,15 @@ jobs:
           fi
 
       - name: Run unit and integration tests
-        run: dotnet test src/JamQuest.slnx --configuration Release --no-build --verbosity normal
+        run: dotnet test src/JamQuest.slnx --configuration Release --no-build --verbosity normal --collect:"XPlat Code Coverage" --results-directory ./TestResults
+
+      - name: Upload test coverage artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-coverage
+          path: ./TestResults/**/coverage.cobertura.xml
+          if-no-files-found: ignore
 
   docker-build:
     runs-on: ubuntu-latest

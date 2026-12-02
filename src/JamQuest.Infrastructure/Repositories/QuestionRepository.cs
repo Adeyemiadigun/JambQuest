@@ -132,14 +132,14 @@ internal sealed class QuestionRepository : Repository<Question>, IQuestionReposi
 
         if (!string.IsNullOrWhiteSpace(examReference))
         {
-            var pattern = $"%{examReference}%";
-            query = query.Where(q => EF.Functions.ILike(q.ExamReference, pattern));
+            var pattern = $"%{EscapeLikePattern(examReference)}%";
+            query = query.Where(q => EF.Functions.ILike(q.ExamReference, pattern, "\\"));
         }
 
         if (!string.IsNullOrWhiteSpace(searchText))
         {
-            var pattern = $"%{searchText}%";
-            query = query.Where(q => EF.Functions.ILike(q.QuestionText, pattern));
+            var pattern = $"%{EscapeLikePattern(searchText)}%";
+            query = query.Where(q => EF.Functions.ILike(q.QuestionText, pattern, "\\"));
         }
 
         return query
@@ -283,4 +283,10 @@ internal sealed class QuestionRepository : Repository<Question>, IQuestionReposi
             .Take(requested)
             .ToList();
     }
+
+    private static string EscapeLikePattern(string input) =>
+        input
+            .Replace("\\", "\\\\", StringComparison.Ordinal)
+            .Replace("%", "\\%", StringComparison.Ordinal)
+            .Replace("_", "\\_", StringComparison.Ordinal);
 }

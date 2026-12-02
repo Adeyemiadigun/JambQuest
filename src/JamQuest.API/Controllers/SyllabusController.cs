@@ -1,3 +1,4 @@
+using JamQuest.Application.DTOs;
 using JamQuest.Application.Features.Syllabus.Queries;
 using MediatR;
 using Microsoft.AspNetCore.Authorization;
@@ -15,6 +16,7 @@ public class SyllabusController : ControllerBase
     public SyllabusController(ISender sender) => _sender = sender;
 
     [HttpGet]
+    [ProducesResponseType(typeof(List<SubjectDto>), StatusCodes.Status200OK)]
     public async Task<IActionResult> Get(CancellationToken ct) =>
         Ok(await _sender.Send(new GetSyllabusQuery(), ct));
 }

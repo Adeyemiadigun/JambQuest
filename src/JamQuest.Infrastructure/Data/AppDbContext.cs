@@ -54,11 +54,21 @@ public class AppDbContext : DbContext
 
         // Enforce UTC across every DateTime and DateTime? property in the model.
         var utcConverter = new ValueConverter<DateTime, DateTime>(
-            v => v.Kind == DateTimeKind.Utc ? v : DateTime.SpecifyKind(v, DateTimeKind.Utc),
+            v => v.Kind == DateTimeKind.Utc
+                ? v
+                : v.Kind == DateTimeKind.Local
+                    ? v.ToUniversalTime()
+                    : DateTime.SpecifyKind(v, DateTimeKind.Utc),
             v => DateTime.SpecifyKind(v, DateTimeKind.Utc));
 
         var nullableUtcConverter = new ValueConverter<DateTime?, DateTime?>(
-            v => v.HasValue ? (v.Value.Kind == DateTimeKind.Utc ? v.Value : DateTime.SpecifyKind(v.Value, DateTimeKind.Utc)) : null,
+            v => v.HasValue
+                ? (v.Value.Kind == DateTimeKind.Utc
+                    ? v.Value
+                    : v.Value.Kind == DateTimeKind.Local
+                        ? v.Value.ToUniversalTime()
+                        : DateTime.SpecifyKind(v.Value, DateTimeKind.Utc))
+                : null,
             v => v.HasValue ? DateTime.SpecifyKind(v.Value, DateTimeKind.Utc) : null);
 
         foreach (var entityType in modelBuilder.Model.GetEntityTypes())

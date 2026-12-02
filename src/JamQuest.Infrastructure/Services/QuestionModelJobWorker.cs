@@ -75,11 +75,33 @@ public sealed class QuestionModelJobWorker(
     ILogger<QuestionModelJobWorker> logger) : BackgroundService
 {
     private static readonly TimeSpan PollInterval = TimeSpan.FromSeconds(2);
+    private static readonly TimeSpan StaleJobTimeout = TimeSpan.FromMinutes(30);
+    private static readonly TimeSpan StaleSweepInterval = TimeSpan.FromMinutes(5);
 
     protected override async Task ExecuteAsync(CancellationToken stoppingToken)
     {
+        var nextStaleSweepUtc = DateTime.MinValue;
+
         while (!stoppingToken.IsCancellationRequested)
         {
+            if (DateTime.UtcNow >= nextStaleSweepUtc)
+            {
+                try
+                {
+                    await RecoverStaleRunningJobsAsync(stoppingToken);
+                }
+                catch (OperationCanceledException) when (stoppingToken.IsCancellationRequested)
+                {
+                    break;
+                }
+                catch (Exception ex)
+                {
+                    logger.LogWarning(ex, "Failed to sweep stale running QuestionModelJobs.");
+                }
+
+                nextStaleSweepUtc = DateTime.UtcNow.Add(StaleSweepInterval);
+            }
+
             QuestionModelJobStatus? claimedJob = null;
 
             try
@@ -181,5 +203,27 @@ public sealed class QuestionModelJobWorker(
 
         mutate(entity);
         await db.SaveChangesAsync(ct);
+    }
+
+    internal async Task<int> RecoverStaleRunningJobsAsync(CancellationToken ct)
+    {
+        await using var scope = scopeFactory.CreateAsyncScope();
+        var db = scope.ServiceProvider.GetRequiredService<AppDbContext>();
+
+        var now = DateTime.UtcNow;
+        var cutoff = now - StaleJobTimeout;
+        var staleJobs = await db.QuestionModelJobs
+            .Where(j => j.Status == "running" && j.StartedAtUtc != null && j.StartedAtUtc < cutoff)
+            .ToListAsync(ct);
+
+        if (staleJobs.Count == 0)
+            return 0;
+
+        foreach (var staleJob in staleJobs)
+            staleJob.MarkFailed("Job timed out or worker terminated unexpectedly.", now);
+
+        await db.SaveChangesAsync(ct);
+        logger.LogWarning("Recovered {StaleJobCount} stale running QuestionModelJob(s).", staleJobs.Count);
+        return staleJobs.Count;
     }
 }

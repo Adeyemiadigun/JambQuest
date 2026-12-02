@@ -10,15 +10,18 @@ public record QuestionReportDto(
     string Status,
     DateTime CreatedAt);
 
-public record GetOpenQuestionReportsQuery : IRequest<List<QuestionReportDto>>;
+public record GetOpenQuestionReportsQuery(int Page = 1, int PageSize = 20) : IRequest<PagedResult<QuestionReportDto>>;
 
 public class GetOpenQuestionReportsQueryHandler(IQuestionReportRepository reportRepository)
-    : IRequestHandler<GetOpenQuestionReportsQuery, List<QuestionReportDto>>
+    : IRequestHandler<GetOpenQuestionReportsQuery, PagedResult<QuestionReportDto>>
 {
-    public async Task<List<QuestionReportDto>> Handle(GetOpenQuestionReportsQuery query, CancellationToken ct)
+    public async Task<PagedResult<QuestionReportDto>> Handle(GetOpenQuestionReportsQuery query, CancellationToken ct)
     {
-        var reports = await reportRepository.GetOpenReportsAsync(ct);
-        return reports.Select(r => new QuestionReportDto(
+        var page = Math.Max(1, query.Page);
+        var pageSize = Math.Clamp(query.PageSize, 1, 100);
+
+        var (reports, totalCount) = await reportRepository.GetOpenReportsAsync(page, pageSize, ct);
+        var items = reports.Select(r => new QuestionReportDto(
             r.Id,
             r.QuestionId,
             r.Question?.QuestionText ?? string.Empty,
@@ -27,5 +30,8 @@ public class GetOpenQuestionReportsQueryHandler(IQuestionReportRepository report
             r.Description,
             r.Status,
             r.CreatedAt)).ToList();
+
+        var totalPages = (int)Math.Ceiling(totalCount / (double)pageSize);
+        return new PagedResult<QuestionReportDto>(items, page, pageSize, totalCount, totalPages);
     }
 }

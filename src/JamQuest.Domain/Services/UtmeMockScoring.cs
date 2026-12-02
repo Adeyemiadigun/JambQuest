@@ -71,4 +71,13 @@ public static class UtmeMockScoring
                 ? null
                 : Math.Round(window.Count(a => a.IsCorrect) * 100.0 / window.Count, 1);
     }
+
+    public static string GetFatigueDiagnosis(string fatigueLevel) => fatigueLevel switch
+    {
+        "none" => "Your accuracy held steady across the mock, so fatigue is not limiting your score yet.",
+        "mild" => "Your accuracy dipped slightly in the final 30 minutes. Take short mental breaks between subjects.",
+        "moderate" => "Your accuracy dropped noticeably late in the mock. Build stamina with timed two-hour practice blocks.",
+        "severe" => "Your accuracy collapsed in the final 30 minutes. Practise full-length timed mocks and rest before exam day.",
+        _ => "Not enough timed answers were submitted to assess exam fatigue."
+    };
 }

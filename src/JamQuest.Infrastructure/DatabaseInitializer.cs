@@ -25,6 +25,7 @@ public sealed class DatabaseInitializer(
         if (!options.Value.AutoMigrateOnStartup)
         {
             logger.LogInformation("Database auto-migration on startup is disabled.");
+            await adminSeeder.SeedAsync(ct);
             return;
         }
 

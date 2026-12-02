@@ -142,7 +142,24 @@ public class SubmitAttemptAnswersCommandHandler : IRequestHandler<SubmitAttemptA
 
         var utcNow = DateTime.UtcNow;
         var utcToday = DateOnly.FromDateTime(utcNow);
-        var activeMistakes = await _mistakeBankRepository.GetActiveForUserAsync(command.UserId, ct) ?? [];
+        var correctQuestionIds = command.Answers
+            .Where(a => a.SelectedOptionId is int selectedId
+                && selectedId == correctOptions.GetValueOrDefault(a.QuestionId))
+            .Select(a => a.QuestionId)
+            .Distinct()
+            .ToList();
+        var correctModelIds = correctQuestionIds
+            .SelectMany(id => questionsById[id].ModelInstances.Select(mi => mi.QuestionModelId))
+            .Distinct()
+            .ToList();
+
+        var activeMistakes = correctQuestionIds.Count > 0
+            ? await _mistakeBankRepository.GetActiveForUserMatchingQuestionsOrModelsAsync(
+                command.UserId,
+                correctQuestionIds,
+                correctModelIds,
+                ct) ?? []
+            : [];
         var newMistakesCount = 0;
         var updatedMistakesCount = 0;
         var resolvedMistakesCount = 0;

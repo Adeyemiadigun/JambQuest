@@ -1,5 +1,6 @@
 using JamQuest.Application.Interfaces;
 using JamQuest.Domain.Entities;
+using JamQuest.Domain.Services;
 using JamQuest.Infrastructure.Data;
 using Microsoft.EntityFrameworkCore;
 
@@ -188,11 +189,11 @@ internal sealed class AttemptRepository : Repository<Attempt>, IAttemptRepositor
                 : item)
             .ToList();
 
-        var weak = topicMetrics.Where(t => t.Accuracy < 60).Select(t => t.TopicName).Distinct().ToList();
+        var weak = topicMetrics.Where(t => StudyRecommendationPolicy.IsWeakTopic(t.Accuracy)).Select(t => t.TopicName).Distinct().ToList();
         var streak = await Db.UserStreaks.AsNoTracking().SingleOrDefaultAsync(s => s.UserId == userId, ct);
         var today = DateOnly.FromDateTime(DateTime.UtcNow);
 
-        var topStudyActions = await BuildTopStudyActionsAsync(userId, mastery, topicMetrics, ct);
+        var topStudyActions = await BuildTopStudyActionsAsync(userId, masteryByTopic, topicMetrics, ct);
         var questionTypeMetrics = await BuildQuestionTypeMetricsAsync(userId, subjectId, topicId, ct);
 
         return new MetricsDto(
@@ -209,7 +210,7 @@ internal sealed class AttemptRepository : Repository<Attempt>, IAttemptRepositor
 
     private async Task<List<TopStudyActionDto>> BuildTopStudyActionsAsync(
         int userId,
-        IReadOnlyCollection<TopicMastery> mastery,
+        IReadOnlyDictionary<int, TopicMastery> masteryByTopic,
         IReadOnlyCollection<TopicMetricDto> topicMetrics,
         CancellationToken ct)
     {
@@ -218,21 +219,19 @@ internal sealed class AttemptRepository : Repository<Attempt>, IAttemptRepositor
             .Include(i => i.Topic)
             .Where(i => i.UserId == userId)
             .ToListAsync(ct);
+        var insightsByTopic = insights.ToDictionary(i => i.TopicId);
 
         var combined = topicMetrics
             .Select(metric =>
             {
-                var existingMastery = mastery.SingleOrDefault(m => m.TopicId == metric.TopicId);
-                var insight = insights.SingleOrDefault(i => i.TopicId == metric.TopicId);
+                masteryByTopic.TryGetValue(metric.TopicId, out var existingMastery);
+                insightsByTopic.TryGetValue(metric.TopicId, out var insight);
                 var masteryScore = existingMastery?.BestScore ?? metric.Accuracy;
                 var recurrence = insight?.TopicRecurrenceRate
                     ?? (metric.Accuracy > 0 ? metric.Accuracy / 100.0 : 0.5);
                 var yearsSince = insight?.YearsSinceLastAppearance ?? 0;
-                var overdueWeight = 1.0 + (Math.Min(yearsSince, 5) * 0.1);
-                var priority = Math.Round((100 - masteryScore) * recurrence * overdueWeight, 1);
-                var advice = masteryScore < 60
-                    ? $"Focus on {metric.TopicName}: {masteryScore:0}% mastery and recurring JAMB coverage."
-                    : $"Review {metric.TopicName}: {masteryScore:0}% mastery—use timed mixed-question drills.";
+                var priority = StudyRecommendationPolicy.CalculateStudyPriority(masteryScore, recurrence, yearsSince);
+                var advice = StudyRecommendationPolicy.GetTopicStudyAdvice(metric.TopicName, masteryScore);
 
                 return new
                 {
@@ -312,13 +311,7 @@ internal sealed class AttemptRepository : Repository<Attempt>, IAttemptRepositor
                 continue;
 
             var accuracy = Math.Round(correct * 100.0 / total, 1);
-            var action = accuracy < 60
-                ? skill == "Diagram Reading"
-                    ? "Practise graph interpretation and label/axis reading."
-                    : skill == "Calculations / Numbers"
-                        ? "Practise timed calculations and unit-checking."
-                        : "Review definitions and use active recall."
-                : $"Maintain {skill.ToLowerInvariant()} performance with mixed practice.";
+            var action = StudyRecommendationPolicy.GetSkillPracticeAction(skill, accuracy);
 
             result.Add(new QuestionSkillMetricDto(skill, total, correct, accuracy, action));
         }

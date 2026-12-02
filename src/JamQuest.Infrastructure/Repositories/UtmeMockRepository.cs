@@ -157,17 +157,8 @@ internal sealed class UtmeMockRepository : IUtmeMockRepository
                 b.Percentage,
                 b.ProjectedContribution)).ToList(),
             summary.CompletedAt,
-            BuildFatigueDiagnosis(summary.FatigueLevel));
+            UtmeMockScoring.GetFatigueDiagnosis(summary.FatigueLevel));
     }
-
-    private static string BuildFatigueDiagnosis(string fatigueLevel) => fatigueLevel switch
-    {
-        "none" => "Your accuracy held steady across the mock, so fatigue is not limiting your score yet.",
-        "mild" => "Your accuracy dipped slightly in the final 30 minutes. Take short mental breaks between subjects.",
-        "moderate" => "Your accuracy dropped noticeably late in the mock. Build stamina with timed two-hour practice blocks.",
-        "severe" => "Your accuracy collapsed in the final 30 minutes. Practise full-length timed mocks and rest before exam day.",
-        _ => "Not enough timed answers were submitted to assess exam fatigue."
-    };
 
     private sealed record UtmeMockSubjectBreakdownJson(
         int SubjectId,

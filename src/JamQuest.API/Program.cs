@@ -203,8 +203,11 @@ try
             problem.Extensions["traceId"] = context.HttpContext.TraceIdentifier;
 
             context.HttpContext.Response.StatusCode = StatusCodes.Status429TooManyRequests;
-            context.HttpContext.Response.ContentType = "application/problem+json";
-            await context.HttpContext.Response.WriteAsJsonAsync(problem, token);
+            await context.HttpContext.Response.WriteAsJsonAsync(
+                problem,
+                options: null,
+                contentType: "application/problem+json",
+                cancellationToken: token);
         };
 
         options.GlobalLimiter = PartitionedRateLimiter.Create<HttpContext, string>(context =>

@@ -1,6 +1,5 @@
 using JamQuest.Application.Features.Analytics.Commands;
 using JamQuest.Application.Features.Analytics.Queries;
-using JamQuest.Application.Features.Questions.Queries;
 
 namespace JamQuest.Application.Features.Analytics.Validators;
 
@@ -54,16 +53,6 @@ public class GetQuestionModelsQueryValidator : AbstractValidator<GetQuestionMode
     public GetQuestionModelsQueryValidator()
     {
         RuleFor(x => x.SubjectId).GreaterThan(0).WithMessage("Valid subject is required.");
-        RuleFor(x => x.Page).InclusiveBetween(1, 10_000).WithMessage("Page must be between 1 and 10000.");
-        RuleFor(x => x.PageSize).InclusiveBetween(1, 100).WithMessage("PageSize must be between 1 and 100.");
-    }
-}
-
-public class GetQuestionsForTopicQueryValidator : AbstractValidator<GetQuestionsForTopicQuery>
-{
-    public GetQuestionsForTopicQueryValidator()
-    {
-        RuleFor(x => x.TopicId).GreaterThan(0).WithMessage("Valid topic is required.");
         RuleFor(x => x.Page).InclusiveBetween(1, 10_000).WithMessage("Page must be between 1 and 10000.");
         RuleFor(x => x.PageSize).InclusiveBetween(1, 100).WithMessage("PageSize must be between 1 and 100.");
     }

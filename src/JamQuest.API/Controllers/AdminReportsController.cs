@@ -1,3 +1,4 @@
+using JamQuest.Application.DTOs;
 using JamQuest.Application.Features.Reports.Commands;
 using JamQuest.Application.Features.Reports.Queries;
 using MediatR;
@@ -12,9 +13,12 @@ namespace JamQuest.API.Controllers;
 public class AdminReportsController(ISender sender) : ControllerBase
 {
     [HttpGet]
-    [ProducesResponseType(typeof(List<QuestionReportDto>), StatusCodes.Status200OK)]
-    public async Task<IActionResult> GetOpen(CancellationToken ct) =>
-        Ok(await sender.Send(new GetOpenQuestionReportsQuery(), ct));
+    [ProducesResponseType(typeof(PagedResult<QuestionReportDto>), StatusCodes.Status200OK)]
+    public async Task<IActionResult> GetOpen(
+        [FromQuery] int page = 1,
+        [FromQuery] int pageSize = 20,
+        CancellationToken ct = default) =>
+        Ok(await sender.Send(new GetOpenQuestionReportsQuery(page, pageSize), ct));
 
     [HttpPost("{reportId:int}/{actionName}")]
     [ProducesResponseType(StatusCodes.Status204NoContent)]

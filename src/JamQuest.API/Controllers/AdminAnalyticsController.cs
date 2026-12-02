@@ -11,16 +11,17 @@ namespace JamQuest.API.Controllers;
 [ApiController]
 [Route("api/v1/admin/analytics")]
 [Authorize(Policy = "Admin")]
-[EnableRateLimiting("admin-compute")]
 public class AdminAnalyticsController(ISender sender) : ControllerBase
 {
     [HttpPost("compute-trends/{subjectId:int}")]
+    [EnableRateLimiting("admin-compute")]
     [ProducesResponseType(StatusCodes.Status200OK)]
     [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status400BadRequest)]
     public async Task<IActionResult> ComputeTrends([FromRoute] int subjectId, CancellationToken ct) =>
         Ok(new { Computed = await sender.Send(new ComputeTopicTrendsCommand(subjectId), ct) });
 
     [HttpPost("compute-question-models/{subjectId:int}")]
+    [EnableRateLimiting("admin-compute")]
     [ProducesResponseType(typeof(QuestionModelJobStatus), StatusCodes.Status202Accepted)]
     [ProducesResponseType(typeof(ValidationProblemDetails), StatusCodes.Status400BadRequest)]
     public async Task<IActionResult> ComputeQuestionModels(

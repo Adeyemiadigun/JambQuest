@@ -10,13 +10,38 @@ internal sealed class MistakeBankRepository : Repository<MistakeBankEntry>, IMis
 {
     public MistakeBankRepository(AppDbContext db) : base(db) { }
 
-    public Task<List<MistakeBankEntry>> GetActiveForUserAsync(int userId, CancellationToken ct = default) =>
-        Db.MistakeBankEntries
+    public Task<List<MistakeBankEntry>> GetActiveForUserMatchingQuestionsOrModelsAsync(
+        int userId,
+        IReadOnlyCollection<int> questionIds,
+        IReadOnlyCollection<int> questionModelIds,
+        CancellationToken ct = default)
+    {
+        if (questionIds.Count == 0 && questionModelIds.Count == 0)
+            return Task.FromResult<List<MistakeBankEntry>>([]);
+
+        var query = Db.MistakeBankEntries
             .Include(m => m.Question)
             .ThenInclude(q => q.ModelInstances)
             .Include(m => m.Topic)
-            .Where(m => m.UserId == userId && m.Status == MistakeStatus.Active)
-            .ToListAsync(ct);
+            .Where(m => m.UserId == userId && m.Status == MistakeStatus.Active);
+
+        if (questionIds.Count > 0 && questionModelIds.Count > 0)
+        {
+            query = query.Where(m =>
+                questionIds.Contains(m.QuestionId)
+                || m.Question.ModelInstances.Any(mi => questionModelIds.Contains(mi.QuestionModelId)));
+        }
+        else if (questionIds.Count > 0)
+        {
+            query = query.Where(m => questionIds.Contains(m.QuestionId));
+        }
+        else
+        {
+            query = query.Where(m => m.Question.ModelInstances.Any(mi => questionModelIds.Contains(mi.QuestionModelId)));
+        }
+
+        return query.AsSplitQuery().ToListAsync(ct);
+    }
 
     public Task<List<MistakeBankEntry>> GetActiveForUserByScopeAsync(
         int userId,
@@ -107,12 +132,20 @@ internal sealed class MistakeBankRepository : Repository<MistakeBankEntry>, IMis
 
     public async Task<MistakeBankCountsDto> GetCountsAsync(int userId, CancellationToken ct = default)
     {
-        var active = await Db.MistakeBankEntries.CountAsync(m => m.UserId == userId && m.Status == MistakeStatus.Active, ct);
-        var resolved = await Db.MistakeBankEntries.CountAsync(m => m.UserId == userId && m.Status == MistakeStatus.Resolved, ct);
-        var relapses = await Db.MistakeBankEntries
+        var counts = await Db.MistakeBankEntries
+            .AsNoTracking()
             .Where(m => m.UserId == userId)
-            .SumAsync(m => (int?)m.RelapseCount, ct) ?? 0;
+            .GroupBy(_ => 1)
+            .Select(g => new
+            {
+                Active = g.Count(m => m.Status == MistakeStatus.Active),
+                Resolved = g.Count(m => m.Status == MistakeStatus.Resolved),
+                Relapses = g.Sum(m => m.RelapseCount)
+            })
+            .FirstOrDefaultAsync(ct);
 
-        return new MistakeBankCountsDto(active, resolved, relapses);
+        return counts is null
+            ? new MistakeBankCountsDto(0, 0, 0)
+            : new MistakeBankCountsDto(counts.Active, counts.Resolved, counts.Relapses);
     }
 }

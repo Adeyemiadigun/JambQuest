@@ -9,11 +9,20 @@ internal sealed class QuestionReportRepository : Repository<QuestionReport>, IQu
 {
     public QuestionReportRepository(AppDbContext db) : base(db) { }
 
-    public Task<List<QuestionReport>> GetOpenReportsAsync(CancellationToken ct = default) =>
-        Db.QuestionReports
+    public async Task<(List<QuestionReport> Items, int TotalCount)> GetOpenReportsAsync(int page, int pageSize, CancellationToken ct = default)
+    {
+        var query = Db.QuestionReports
             .AsNoTracking()
+            .Where(r => r.Status == "open");
+
+        var totalCount = await query.CountAsync(ct);
+        var items = await query
             .Include(r => r.Question)
-            .Where(r => r.Status == "open")
             .OrderByDescending(r => r.CreatedAt)
+            .Skip((page - 1) * pageSize)
+            .Take(pageSize)
             .ToListAsync(ct);
+
+        return (items, totalCount);
+    }
 }
