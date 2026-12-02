@@ -265,6 +265,9 @@ public class SubmitAttemptAnswersCommandHandler : IRequestHandler<SubmitAttemptA
                     answer.SelectedOptionId.HasValue && answer.SelectedOptionId.Value == correctOptionId));
             }
 
+            if (attempt.AttemptType == "utme_mock" && timedAnswers.Count == 0)
+                throw new BusinessRuleViolationException("MockTimingUnavailable", "No timed answers were submitted for this mock attempt; fatigue diagnosis is unavailable.");
+
             var (firstAccuracy, lastAccuracy) = UtmeMockScoring.FatigueWindows(
                 timedAnswers,
                 attempt.TimeLimitMinutes);
