@@ -1,0 +1,74 @@
+namespace JamQuest.Domain.Services;
+
+public readonly record struct SubjectPerformance(int SubjectId, string SubjectName, int Correct, int Total);
+
+public readonly record struct SubjectScore(
+    int SubjectId,
+    string SubjectName,
+    int Correct,
+    int Total,
+    double Percentage,
+    double ProjectedContribution);
+
+/// <summary>
+/// UTME mock scoring rules: English carries 60 of 180 questions, each science
+/// subject carries 40, and per-subject accuracy is weighted into a projected /400.
+/// The projection is an estimate derived from mock performance.
+/// </summary>
+public static class UtmeMockScoring
+{
+    public const int TotalQuestions = EnglishQuestions + (3 * ScienceQuestions);
+    public const int EnglishQuestions = 60;
+    public const int ScienceQuestions = 40;
+    public const int MaxProjectedScore = 400;
+    public const int FatigueWindowMinutes = 30;
+
+    public static List<SubjectScore> Project(IEnumerable<SubjectPerformance> subjects)
+    {
+        return subjects
+            .Where(s => s.Total > 0)
+            .Select(s =>
+            {
+                var percentage = Math.Round(s.Correct * 100.0 / s.Total, 1);
+                var weight = (double)s.Total / TotalQuestions;
+                var contribution = Math.Round(percentage * weight * 4, 1);
+                return new SubjectScore(s.SubjectId, s.SubjectName, s.Correct, s.Total, percentage, contribution);
+            })
+            .ToList();
+    }
+
+    public static double TotalProjected(IEnumerable<SubjectScore> scores)
+    {
+        var list = scores.ToList();
+        var totalQuestions = list.Sum(s => s.Total);
+        if (totalQuestions == 0) return 0;
+
+        // Total accuracy scaled to /400 matches the subject-weighted sum for the
+        // canonical 60/40/40/40 distribution without accumulating rounding drift.
+        return Math.Round(list.Sum(s => s.Correct) * 100.0 / totalQuestions * 4, 1);
+    }
+
+    /// <summary>
+    /// Accuracy over the first and final 30-minute elapsed windows. Callers must
+    /// pass answers in the order they were finished, with cumulative elapsed seconds.
+    /// Answers without positive timing are excluded before calling this.
+    /// </summary>
+    public static (double? First30Accuracy, double? Last30Accuracy) FatigueWindows(
+        IEnumerable<(int ElapsedSeconds, bool IsCorrect)> timedAnswers,
+        int timeLimitMinutes)
+    {
+        var answers = timedAnswers.OrderBy(a => a.ElapsedSeconds).ToList();
+        var windowSeconds = FatigueWindowMinutes * 60;
+        var lastWindowStart = Math.Max(0, (timeLimitMinutes * 60) - windowSeconds);
+
+        var firstWindow = answers.Where(a => a.ElapsedSeconds <= windowSeconds).ToList();
+        var lastWindow = answers.Where(a => a.ElapsedSeconds >= lastWindowStart).ToList();
+
+        return (Accuracy(firstWindow), Accuracy(lastWindow));
+
+        static double? Accuracy(List<(int ElapsedSeconds, bool IsCorrect)> window) =>
+            window.Count == 0
+                ? null
+                : Math.Round(window.Count(a => a.IsCorrect) * 100.0 / window.Count, 1);
+    }
+}

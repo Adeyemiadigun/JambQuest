@@ -10,6 +10,13 @@ internal sealed class SubjectRepository : Repository<Subject>, ISubjectRepositor
 {
     public SubjectRepository(AppDbContext db) : base(db) { }
 
+    public Task<List<Subject>> GetByIdsAsync(IReadOnlyCollection<int> subjectIds, CancellationToken ct = default) =>
+        Db.Subjects
+            .AsNoTracking()
+            .Where(s => s.IsActive && subjectIds.Contains(s.Id))
+            .Include(s => s.Topics)
+            .ToListAsync(ct);
+
     public Task<List<Subject>> GetAllActiveAsync(CancellationToken ct = default) =>
         Db.Subjects
             .AsNoTracking()

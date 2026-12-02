@@ -9,6 +9,7 @@ public interface IQuestionRepository
     Task<int> CountBySubjectIdAsync(int subjectId, CancellationToken ct = default);
     Task<Dictionary<int, int>> GetCountsByTopicsAsync(IReadOnlyCollection<int> topicIds, CancellationToken ct = default);
     Task<List<Question>> GetByIdsForAttemptAsync(int subjectId, int? topicId, IReadOnlyCollection<int> questionIds, CancellationToken ct = default);
+    Task<List<Question>> GetByIdsForMockAttemptAsync(IReadOnlyCollection<int> questionIds, CancellationToken ct = default);
     Task<Question?> GetByIdAsync(int id, CancellationToken ct = default);
     Task<List<AdminQuestionSummaryDto>> SearchForAdminAsync(
         string? examReference,

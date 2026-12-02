@@ -13,7 +13,7 @@ public class SubmitAttemptAnswersCommandHandler : IRequestHandler<SubmitAttemptA
     private readonly ITopicMasteryRepository _masteryRepository;
     private readonly IUserStreakRepository _streakRepository;
     private readonly IMistakeBankRepository _mistakeBankRepository;
-    private readonly IQuestionRepository _questionRepositoryForModels;
+    private readonly IUtmeMockRepository _utmeMockRepository;
     private readonly IUnitOfWork _unitOfWork;
 
     public SubmitAttemptAnswersCommandHandler(
@@ -22,14 +22,15 @@ public class SubmitAttemptAnswersCommandHandler : IRequestHandler<SubmitAttemptA
         ITopicMasteryRepository masteryRepository,
         IUserStreakRepository streakRepository,
         IMistakeBankRepository mistakeBankRepository,
+        IUtmeMockRepository utmeMockRepository,
         IUnitOfWork unitOfWork)
     {
         _attemptRepository = attemptRepository;
         _questionRepository = questionRepository;
-        _questionRepositoryForModels = questionRepository;
         _masteryRepository = masteryRepository;
         _streakRepository = streakRepository;
         _mistakeBankRepository = mistakeBankRepository;
+        _utmeMockRepository = utmeMockRepository;
         _unitOfWork = unitOfWork;
     }
 
@@ -62,11 +63,17 @@ public class SubmitAttemptAnswersCommandHandler : IRequestHandler<SubmitAttemptA
         if (command.Answers.Count > attempt.TotalQuestions)
             throw new BusinessRuleViolationException("TooManyAnswers", "Submitted answers exceed the total questions for this attempt.");
 
-        var questions = await _questionRepository.GetByIdsForAttemptAsync(
-            attempt.SubjectId,
-            attempt.TopicId,
-            questionIds,
-            ct);
+        var questions = attempt.AttemptType == "utme_mock"
+            ? await _questionRepository.GetByIdsForMockAttemptAsync(questionIds, ct)
+            : await _questionRepository.GetByIdsForAttemptAsync(
+                attempt.SubjectId!.Value,
+                attempt.TopicId,
+                questionIds,
+                ct);
+
+        var mockAssignedQuestions = attempt.AttemptType == "utme_mock"
+            ? await _questionRepository.GetByIdsForMockAttemptAsync(assignedQuestionIds, ct)
+            : [];
 
         var questionsById = questions.ToDictionary(q => q.Id);
         if (questionsById.Count != questionIds.Count)
@@ -229,6 +236,58 @@ public class SubmitAttemptAnswersCommandHandler : IRequestHandler<SubmitAttemptA
         }
         streak.RecordActivity(DateOnly.FromDateTime(DateTime.UtcNow));
 
+        UtmeMockSummaryDto? mockSummary = null;
+        if (attempt.AttemptType == "utme_mock")
+        {
+            var submittedByQuestion = command.Answers.ToDictionary(a => a.QuestionId);
+            var subjectScores = UtmeMockScoring.Project(
+                mockAssignedQuestions
+                    .GroupBy(q => new { q.Topic.SubjectId, q.Topic.Subject.Name })
+                    .Select(g => new SubjectPerformance(
+                        g.Key.SubjectId,
+                        g.Key.Name,
+                        g.Count(q => submittedByQuestion.TryGetValue(q.Id, out var answer)
+                            && answer.SelectedOptionId.HasValue
+                            && q.Options.Any(option => option.IsCorrect && option.Id == answer.SelectedOptionId.Value)),
+                        g.Count())));
+
+            var elapsedSeconds = 0;
+            var timedAnswers = new List<(int ElapsedSeconds, bool IsCorrect)>();
+            foreach (var assigned in attempt.SelectedQuestions.OrderBy(q => q.OrderIndex))
+            {
+                if (!submittedByQuestion.TryGetValue(assigned.QuestionId, out var answer) || answer.TimeTakenSeconds <= 0)
+                    continue;
+
+                elapsedSeconds += answer.TimeTakenSeconds;
+                var q = mockAssignedQuestions.Single(question => question.Id == assigned.QuestionId);
+                var correctOptionId = q.Options.FirstOrDefault(option => option.IsCorrect)?.Id;
+                timedAnswers.Add((elapsedSeconds,
+                    answer.SelectedOptionId.HasValue && answer.SelectedOptionId.Value == correctOptionId));
+            }
+
+            var (firstAccuracy, lastAccuracy) = UtmeMockScoring.FatigueWindows(
+                timedAnswers,
+                attempt.TimeLimitMinutes);
+
+            mockSummary = await _utmeMockRepository.CompleteSummaryAsync(
+                attempt.Id,
+                command.UserId,
+                UtmeMockScoring.TotalProjected(subjectScores),
+                firstAccuracy,
+                lastAccuracy,
+                timedAnswers.Count,
+                System.Text.Json.JsonSerializer.Serialize(subjectScores.Select(s => new
+                {
+                    s.SubjectId,
+                    Name = s.SubjectName,
+                    s.Correct,
+                    s.Total,
+                    s.Percentage,
+                    s.ProjectedContribution
+                })),
+                ct);
+        }
+
         await _unitOfWork.CommitAsync(ct);
 
         var timingDiagnostics = BuildTimingDiagnostics(results);
@@ -247,7 +306,8 @@ public class SubmitAttemptAnswersCommandHandler : IRequestHandler<SubmitAttemptA
             !passed,
             newMistakesCount,
             updatedMistakesCount,
-            resolvedMistakesCount
+            resolvedMistakesCount,
+            mockSummary
         );
     }
 

@@ -1,5 +1,6 @@
 using JamQuest.Application.DTOs;
 using JamQuest.Application.Features.Analytics.Queries;
+using JamQuest.Application.Features.Attempts.Queries;
 using MediatR;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
@@ -9,11 +10,16 @@ namespace JamQuest.API.Controllers;
 [ApiController]
 [Route("api/v1/analytics")]
 [Authorize]
-public class AnalyticsController : ControllerBase
+public class AnalyticsController : JamQuestControllerBase
 {
     private readonly ISender _sender;
 
     public AnalyticsController(ISender sender) => _sender = sender;
+
+    [HttpGet("error-taxonomy")]
+    [ProducesResponseType(typeof(ErrorTaxonomyDto), StatusCodes.Status200OK)]
+    public async Task<IActionResult> ErrorTaxonomy(CancellationToken ct) =>
+        Ok(await _sender.Send(new GetErrorTaxonomyQuery(CurrentUserId), ct));
 
     [HttpGet("subjects/{subjectId:int}/trends")]
     [ProducesResponseType(typeof(List<TopicTrendDto>), StatusCodes.Status200OK)]

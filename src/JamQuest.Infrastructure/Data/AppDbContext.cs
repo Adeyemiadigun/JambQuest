@@ -26,6 +26,9 @@ public class AppDbContext : DbContext
     public DbSet<StudentTopicInsight> StudentTopicInsights => Set<StudentTopicInsight>();
     public DbSet<RefreshToken> RefreshTokens => Set<RefreshToken>();
     public DbSet<MistakeBankEntry> MistakeBankEntries => Set<MistakeBankEntry>();
+    public DbSet<UtmeMockSummary> UtmeMockSummaries => Set<UtmeMockSummary>();
+    public DbSet<TopicPrerequisite> TopicPrerequisites => Set<TopicPrerequisite>();
+    public DbSet<AttemptAnswerErrorTag> AttemptAnswerErrorTags => Set<AttemptAnswerErrorTag>();
 
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {

@@ -135,7 +135,19 @@ public class AnalyticsAndAttemptsTests
         masteryRepo.Setup(r => r.GetByUserIdAsync(1, It.IsAny<CancellationToken>())).ReturnsAsync([]);
 
         var subjectRepo = new Mock<ISubjectRepository>();
-        var handler = new GetDashboardQueryHandler(streakRepo.Object, attemptRepo.Object, masteryRepo.Object, subjectRepo.Object);
+        var prerequisiteRepo = new Mock<ITopicPrerequisiteRepository>();
+        prerequisiteRepo.Setup(r => r.GetWeakFoundationsAsync(1, It.IsAny<CancellationToken>())).ReturnsAsync([]);
+        var errorTagRepo = new Mock<IAttemptErrorTagRepository>();
+        errorTagRepo.Setup(r => r.GetCategoryBreakdownAsync(1, It.IsAny<CancellationToken>()))
+            .ReturnsAsync(new ErrorTaxonomyDto(0, false, null, []));
+
+        var handler = new GetDashboardQueryHandler(
+            streakRepo.Object,
+            attemptRepo.Object,
+            masteryRepo.Object,
+            subjectRepo.Object,
+            prerequisiteRepo.Object,
+            errorTagRepo.Object);
 
         var dashboard = await handler.Handle(new GetDashboardQuery(1), CancellationToken.None);
 

@@ -6,23 +6,28 @@ public class Attempt
 
     public Attempt(int userId, int subjectId, int? topicId, int totalQuestions, int timeLimitMinutes)
     {
-        if (totalQuestions <= 0) throw new ArgumentException("Total questions must be greater than zero.", nameof(totalQuestions));
-        if (timeLimitMinutes <= 0) throw new ArgumentException("Time limit must be greater than zero.", nameof(timeLimitMinutes));
+        if (subjectId <= 0) throw new ArgumentOutOfRangeException(nameof(subjectId), "A practice attempt requires a subject.");
 
-        UserId = userId;
-        SubjectId = subjectId;
-        TopicId = topicId;
-        TotalQuestions = totalQuestions;
-        TimeLimitMinutes = timeLimitMinutes;
-        Score = 0;
-        TimeSpentSeconds = 0;
-        StartedAt = DateTime.UtcNow;
-        CompletedAt = null;
+        Initialise(userId, subjectId, topicId, totalQuestions, timeLimitMinutes);
+        AttemptType = "normal";
     }
+
+    private Attempt(int userId, int totalQuestions, int timeLimitMinutes)
+    {
+        Initialise(userId, subjectId: null, topicId: null, totalQuestions, timeLimitMinutes);
+        AttemptType = "utme_mock";
+    }
+
+    /// <summary>
+    /// A UTME mock spans four subjects, so it deliberately has no single subject FK.
+    /// Per-subject performance lives on <see cref="UtmeMockSummary"/>.
+    /// </summary>
+    public static Attempt CreateUtmeMock(int userId, int totalQuestions, int timeLimitMinutes) =>
+        new(userId, totalQuestions, timeLimitMinutes);
 
     public int Id { get; private set; }
     public int UserId { get; private set; }
-    public int SubjectId { get; private set; }
+    public int? SubjectId { get; private set; }
     public int? TopicId { get; private set; }
     public int Score { get; private set; }
     public int TotalQuestions { get; private set; }
@@ -34,7 +39,7 @@ public class Attempt
     public int? SourceAttemptId { get; private set; }
 
     public User User { get; private set; } = null!;
-    public Subject Subject { get; private set; } = null!;
+    public Subject? Subject { get; private set; }
     public Topic? Topic { get; private set; }
     public Attempt? SourceAttempt { get; private set; }
     public ICollection<AttemptAnswer> Answers { get; private set; } = new List<AttemptAnswer>();
@@ -76,5 +81,22 @@ public class Attempt
         Score = score;
         TimeSpentSeconds = timeSpentSeconds;
         CompletedAt = DateTime.UtcNow;
+    }
+
+    private void Initialise(int userId, int? subjectId, int? topicId, int totalQuestions, int timeLimitMinutes)
+    {
+        if (userId <= 0) throw new ArgumentOutOfRangeException(nameof(userId));
+        if (totalQuestions <= 0) throw new ArgumentException("Total questions must be greater than zero.", nameof(totalQuestions));
+        if (timeLimitMinutes <= 0) throw new ArgumentException("Time limit must be greater than zero.", nameof(timeLimitMinutes));
+
+        UserId = userId;
+        SubjectId = subjectId;
+        TopicId = topicId;
+        TotalQuestions = totalQuestions;
+        TimeLimitMinutes = timeLimitMinutes;
+        Score = 0;
+        TimeSpentSeconds = 0;
+        StartedAt = DateTime.UtcNow;
+        CompletedAt = null;
     }
 }

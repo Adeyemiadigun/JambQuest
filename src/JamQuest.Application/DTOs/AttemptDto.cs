@@ -23,7 +23,8 @@ public record SubmitAttemptResponse(
     bool RecommendSmartRetake,
     int NewMistakesCount,
     int UpdatedMistakesCount,
-    int ResolvedMistakesCount
+    int ResolvedMistakesCount,
+    UtmeMockSummaryDto? MockSummary = null
 );
 public record QuestionResult(
     int QuestionId,
@@ -57,7 +58,9 @@ public record DashboardDto(
     List<SubjectMetricDto> Subjects,
     List<TopicMetricDto> Topics,
     List<TopStudyActionDto> TopStudyActions,
-    List<QuestionSkillMetricDto> QuestionTypeMetrics
+    List<QuestionSkillMetricDto> QuestionTypeMetrics,
+    List<WeakFoundationDto>? WeakFoundations = null,
+    ErrorTaxonomyDto? ErrorTaxonomy = null
 );
 public record StudyNoteDto(int TopicId, string Title, string Content, string? KeyConcepts, string? KeyFormulas, string? WorkedExample, string? VideoUrl);
 
@@ -84,7 +87,7 @@ public record AttemptHistoryItemDto(
     int TimeSpentSeconds);
 
 public record SubjectMetricDto(
-    int SubjectId,
+    int? SubjectId,
     string SubjectName,
     int CompletedAttempts,
     double AverageScore);

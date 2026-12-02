@@ -106,6 +106,20 @@ public class AttemptsController : JamQuestControllerBase
         return CreatedAtAction(nameof(Get), new { attemptId = response.AttemptId }, response);
     }
 
+    [HttpPost("{attemptId:int}/answers/{questionId:int}/error-tag")]
+    [ProducesResponseType(typeof(AnswerErrorTagDto), StatusCodes.Status200OK)]
+    [ProducesResponseType(typeof(ValidationProblemDetails), StatusCodes.Status400BadRequest)]
+    [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status403Forbidden)]
+    [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status404NotFound)]
+    public async Task<IActionResult> TagError(
+        [FromRoute] int attemptId,
+        [FromRoute] int questionId,
+        [FromBody] TagAnswerErrorRequest request,
+        CancellationToken ct) =>
+        Ok(await _sender.Send(
+            new TagAnswerErrorCommand(CurrentUserId, attemptId, questionId, request.Category),
+            ct));
+
     [HttpGet("history")]
     [ProducesResponseType(typeof(PagedResult<AttemptHistoryItemDto>), StatusCodes.Status200OK)]
     public async Task<IActionResult> History(

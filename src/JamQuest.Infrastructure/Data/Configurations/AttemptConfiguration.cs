@@ -17,7 +17,7 @@ public class AttemptConfiguration : IEntityTypeConfiguration<Attempt>
         builder.Property(a => a.TimeSpentSeconds).IsRequired();
         builder.Property(a => a.StartedAt).IsRequired();
         builder.Property(a => a.CompletedAt);
-        builder.Property(a => a.AttemptType).IsRequired().HasMaxLength(20);
+        builder.Property(a => a.AttemptType).IsRequired().HasMaxLength(20).HasDefaultValue("normal");
         builder.Property(a => a.SourceAttemptId);
 
         builder.HasOne(a => a.SourceAttempt)
@@ -30,6 +30,7 @@ public class AttemptConfiguration : IEntityTypeConfiguration<Attempt>
         builder.HasOne(a => a.Subject)
             .WithMany()
             .HasForeignKey(a => a.SubjectId)
+            .IsRequired(false)
             .OnDelete(DeleteBehavior.Restrict);
 
         builder.HasOne(a => a.Topic)

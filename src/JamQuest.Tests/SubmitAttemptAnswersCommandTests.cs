@@ -63,6 +63,7 @@ public class SubmitAttemptAnswersCommandTests
             masteryRepository.Object,
             streakRepository.Object,
             Mock.Of<IMistakeBankRepository>(),
+            Mock.Of<IUtmeMockRepository>(),
             unitOfWork.Object);
 
         var result = await handler.Handle(new SubmitAttemptAnswersCommand(userId, AttemptId, new List<SubmitAnswerDto>
@@ -127,6 +128,7 @@ public class SubmitAttemptAnswersCommandTests
             masteryRepository.Object,
             streakRepository.Object,
             Mock.Of<IMistakeBankRepository>(),
+            Mock.Of<IUtmeMockRepository>(),
             unitOfWork.Object);
 
         var result = await handler.Handle(new SubmitAttemptAnswersCommand(userId, AttemptId, new List<SubmitAnswerDto>
@@ -184,6 +186,7 @@ public class SubmitAttemptAnswersCommandTests
             masteryRepository.Object,
             streakRepository.Object,
             Mock.Of<IMistakeBankRepository>(),
+            Mock.Of<IUtmeMockRepository>(),
             unitOfWork.Object);
 
         var result = await handler.Handle(new SubmitAttemptAnswersCommand(
@@ -254,6 +257,7 @@ public class SubmitAttemptAnswersCommandTests
             masteryRepository.Object,
             streakRepository.Object,
             Mock.Of<IMistakeBankRepository>(),
+            Mock.Of<IUtmeMockRepository>(),
             unitOfWork.Object);
 
         var result1 = await handler.Handle(new SubmitAttemptAnswersCommand(userId, AttemptId, new List<SubmitAnswerDto>
@@ -327,6 +331,7 @@ public class SubmitAttemptAnswersCommandTests
             masteryRepository.Object,
             streakRepository.Object,
             Mock.Of<IMistakeBankRepository>(),
+            Mock.Of<IUtmeMockRepository>(),
             unitOfWork.Object);
         EntityTestHelpers.SetId(submitAttempt, AttemptId);
 

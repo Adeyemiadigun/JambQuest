@@ -19,6 +19,9 @@ internal sealed class AttemptRepository : Repository<Attempt>, IAttemptRepositor
             .ThenInclude(q => q.Topic)
             .Include(a => a.Topic)
             .Include(a => a.SelectedQuestions)
+                .ThenInclude(aq => aq.Question)
+                    .ThenInclude(q => q.Topic)
+                        .ThenInclude(t => t.Subject)
             .AsSplitQuery()
             .FirstOrDefaultAsync(a => a.Id == id, ct);
 
@@ -33,13 +36,16 @@ internal sealed class AttemptRepository : Repository<Attempt>, IAttemptRepositor
             .ThenInclude(q => q.Topic)
             .Include(a => a.Topic)
             .Include(a => a.SelectedQuestions)
+                .ThenInclude(aq => aq.Question)
+                    .ThenInclude(q => q.Topic)
+                        .ThenInclude(t => t.Subject)
             .AsSplitQuery()
             .FirstOrDefaultAsync(a => a.Id == id, ct);
 
     public Task<List<Attempt>> GetByUserIdAsync(int userId, CancellationToken ct = default) =>
         Db.Attempts
             .AsNoTracking()
-            .Where(a => a.UserId == userId && a.CompletedAt.HasValue)
+            .Where(a => a.UserId == userId && a.CompletedAt.HasValue && a.AttemptType != "utme_mock")
             .OrderByDescending(a => a.StartedAt)
             .ToListAsync(ct);
 
@@ -49,7 +55,7 @@ internal sealed class AttemptRepository : Repository<Attempt>, IAttemptRepositor
     {
         var summary = await Db.Attempts
             .AsNoTracking()
-            .Where(a => a.UserId == userId && a.CompletedAt.HasValue && a.TotalQuestions > 0)
+            .Where(a => a.UserId == userId && a.CompletedAt.HasValue && a.TotalQuestions > 0 && a.AttemptType != "utme_mock")
             .GroupBy(_ => 1)
             .Select(g => new
             {
@@ -106,18 +112,18 @@ internal sealed class AttemptRepository : Repository<Attempt>, IAttemptRepositor
             .Include(a => a.Answers)
             .ThenInclude(a => a.Question)
             .ThenInclude(q => q.Topic)
-            .Where(a => a.UserId == userId && a.CompletedAt.HasValue);
+            .Where(a => a.UserId == userId && a.CompletedAt.HasValue && a.AttemptType != "utme_mock");
 
         if (subjectId.HasValue)
-            attempts = attempts.Where(a => a.SubjectId == subjectId.Value);
+            attempts = attempts.Where(a => a.SubjectId == subjectId);
 
         var attemptList = await attempts.ToListAsync(ct);
 
         var subjectMetrics = await Db.Attempts
             .AsNoTracking()
             .Include(a => a.Subject)
-            .Where(a => a.UserId == userId && a.CompletedAt.HasValue)
-            .GroupBy(a => new { a.SubjectId, a.Subject.Name })
+            .Where(a => a.UserId == userId && a.CompletedAt.HasValue && a.AttemptType != "utme_mock" && a.SubjectId.HasValue)
+            .GroupBy(a => new { a.SubjectId, a.Subject!.Name })
             .Select(g => new SubjectMetricDto(
                 g.Key.SubjectId,
                 g.Key.Name,
@@ -150,10 +156,10 @@ internal sealed class AttemptRepository : Repository<Attempt>, IAttemptRepositor
             .ToList();
 
         var completedCount = await Db.Attempts.AsNoTracking()
-            .Where(a => a.UserId == userId && a.CompletedAt.HasValue)
+            .Where(a => a.UserId == userId && a.CompletedAt.HasValue && a.AttemptType != "utme_mock")
             .CountAsync(ct);
         var average = await Db.Attempts.AsNoTracking()
-            .Where(a => a.UserId == userId && a.CompletedAt.HasValue && a.TotalQuestions > 0)
+            .Where(a => a.UserId == userId && a.CompletedAt.HasValue && a.TotalQuestions > 0 && a.AttemptType != "utme_mock")
             .AverageAsync(a => (double?)a.Score / a.TotalQuestions * 100) ?? 0;
 
         var mastery = await Db.TopicMasteries.AsNoTracking()
@@ -258,6 +264,7 @@ internal sealed class AttemptRepository : Repository<Attempt>, IAttemptRepositor
             .ThenInclude(q => q.ModelInstances)
             .Where(a => a.Attempt.UserId == userId
                 && a.Attempt.CompletedAt.HasValue
+                && a.Attempt.AttemptType != "utme_mock"
                 && a.SelectedOptionId.HasValue);
 
         if (subjectId.HasValue)
@@ -314,7 +321,7 @@ internal sealed class AttemptRepository : Repository<Attempt>, IAttemptRepositor
             .AsNoTracking()
             .Include(a => a.Subject)
             .Include(a => a.Topic)
-            .Where(a => a.UserId == userId && a.CompletedAt.HasValue);
+            .Where(a => a.UserId == userId && a.CompletedAt.HasValue && a.AttemptType != "utme_mock");
 
         if (subjectId.HasValue)
             query = query.Where(a => a.SubjectId == subjectId.Value);
@@ -333,8 +340,8 @@ internal sealed class AttemptRepository : Repository<Attempt>, IAttemptRepositor
             .Take(pageSize)
             .Select(a => new AttemptHistoryItemDto(
                 a.Id,
-                a.SubjectId,
-                a.Subject.Name,
+                a.SubjectId!.Value,
+                a.Subject!.Name,
                 a.TopicId,
                 a.Topic != null ? a.Topic.Name : null,
                 a.TopicId.HasValue ? "topic" : "subject",

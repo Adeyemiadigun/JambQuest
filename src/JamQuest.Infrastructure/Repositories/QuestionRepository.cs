@@ -106,6 +106,15 @@ internal sealed class QuestionRepository : Repository<Question>, IQuestionReposi
         return query.ToListAsync(ct);
     }
 
+    public Task<List<Question>> GetByIdsForMockAttemptAsync(IReadOnlyCollection<int> questionIds, CancellationToken ct = default) =>
+        Db.Questions
+            .AsNoTracking()
+            .Include(q => q.Options)
+            .Include(q => q.Topic)
+            .ThenInclude(t => t.Subject)
+            .Where(q => questionIds.Contains(q.Id))
+            .ToListAsync(ct);
+
     public override Task<Question?> GetByIdAsync(int id, CancellationToken ct = default) =>
         Db.Questions
             .Include(q => q.Options)

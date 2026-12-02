@@ -16,7 +16,7 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
     // If you encounter a merge conflict in the line below, it means you need to
     // discard one of the migration branches and recreate its migrations on top of
     // the other branch. See https://aka.ms/efcore-docs-migrations-conflicts for more info.
-    public override string LastMigrationId => "20261201212650_AddMistakeBankTier2";
+    public override string LastMigrationId => "20261201215236_AddTier3ExamReadiness";
 
     protected override void BuildModel(ModelBuilder modelBuilder)
     {
@@ -35,10 +35,20 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
 
                 NpgsqlPropertyBuilderExtensions.UseIdentityByDefaultColumn(id);
 
+                b.Property<string>("AttemptType")
+                    .IsRequired()
+                    .ValueGeneratedOnAdd()
+                    .HasMaxLength(20)
+                    .HasColumnType("character varying(20)")
+                    .HasDefaultValue("normal");
+
                 b.Property<DateTime?>("CompletedAt")
                     .HasColumnType("timestamp with time zone");
 
                 b.Property<int>("Score")
+                    .HasColumnType("integer");
+
+                b.Property<int?>("SourceAttemptId")
                     .HasColumnType("integer");
 
                 b.Property<DateTime>("StartedAt")
@@ -69,6 +79,8 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
                     .HasColumnName("xmin");
 
                 b.HasKey("Id");
+
+                b.HasIndex("SourceAttemptId");
 
                 b.HasIndex("SubjectId");
 
@@ -116,6 +128,38 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
                 b.ToTable("AttemptAnswers");
             });
 
+        modelBuilder.Entity("JamQuest.Domain.Entities.AttemptAnswerErrorTag", b =>
+            {
+                var id = b.Property<int>("Id")
+                    .ValueGeneratedOnAdd()
+                    .HasColumnType("integer");
+
+                NpgsqlPropertyBuilderExtensions.UseIdentityByDefaultColumn(id);
+
+                b.Property<int>("AttemptAnswerId")
+                    .HasColumnType("integer");
+
+                b.Property<string>("Category")
+                    .IsRequired()
+                    .HasMaxLength(40)
+                    .HasColumnType("character varying(40)");
+
+                b.Property<DateTime>("TaggedAt")
+                    .HasColumnType("timestamp with time zone");
+
+                b.Property<int>("UserId")
+                    .HasColumnType("integer");
+
+                b.HasKey("Id");
+
+                b.HasIndex("UserId");
+
+                b.HasIndex("AttemptAnswerId", "UserId")
+                    .IsUnique();
+
+                b.ToTable("AttemptAnswerErrorTags");
+            });
+
         modelBuilder.Entity("JamQuest.Domain.Entities.AttemptQuestion", b =>
             {
                 b.Property<int>("AttemptId")
@@ -127,9 +171,19 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
                 b.Property<int>("OrderIndex")
                     .HasColumnType("integer");
 
+                b.Property<int?>("SourceMistakeEntryId")
+                    .HasColumnType("integer");
+
+                b.Property<string>("SourceRole")
+                    .IsRequired()
+                    .HasMaxLength(20)
+                    .HasColumnType("character varying(20)");
+
                 b.HasKey("AttemptId", "QuestionId");
 
                 b.HasIndex("QuestionId");
+
+                b.HasIndex("SourceMistakeEntryId");
 
                 b.HasIndex("AttemptId", "OrderIndex");
 
@@ -652,6 +706,33 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
                 b.ToTable("TopicMasteries");
             });
 
+        modelBuilder.Entity("JamQuest.Domain.Entities.TopicPrerequisite", b =>
+            {
+                var id = b.Property<int>("Id")
+                    .ValueGeneratedOnAdd()
+                    .HasColumnType("integer");
+
+                NpgsqlPropertyBuilderExtensions.UseIdentityByDefaultColumn(id);
+
+                b.Property<int>("PrerequisiteTopicId")
+                    .HasColumnType("integer");
+
+                b.Property<int>("Strength")
+                    .HasColumnType("integer");
+
+                b.Property<int>("TopicId")
+                    .HasColumnType("integer");
+
+                b.HasKey("Id");
+
+                b.HasIndex("PrerequisiteTopicId");
+
+                b.HasIndex("TopicId", "PrerequisiteTopicId")
+                    .IsUnique();
+
+                b.ToTable("TopicPrerequisites");
+            });
+
         modelBuilder.Entity("JamQuest.Domain.Entities.TopicTrend", b =>
             {
                 var id = b.Property<int>("Id")
@@ -760,8 +841,75 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
                 b.ToTable("UserStreaks");
             });
 
+        modelBuilder.Entity("JamQuest.Domain.Entities.UtmeMockSummary", b =>
+            {
+                var id = b.Property<int>("Id")
+                    .ValueGeneratedOnAdd()
+                    .HasColumnType("integer");
+
+                NpgsqlPropertyBuilderExtensions.UseIdentityByDefaultColumn(id);
+
+                b.Property<double?>("AccuracyDrop")
+                    .HasColumnType("double precision");
+
+                b.Property<int>("AttemptId")
+                    .HasColumnType("integer");
+
+                b.Property<DateTime?>("CompletedAt")
+                    .HasColumnType("timestamp with time zone");
+
+                b.Property<string>("CutoffStatus")
+                    .IsRequired()
+                    .HasMaxLength(20)
+                    .HasColumnType("character varying(20)");
+
+                b.Property<string>("FatigueLevel")
+                    .IsRequired()
+                    .HasMaxLength(20)
+                    .HasColumnType("character varying(20)");
+
+                b.Property<double?>("First30Accuracy")
+                    .HasColumnType("double precision");
+
+                b.Property<double>("GapToCutoff")
+                    .HasColumnType("double precision");
+
+                b.Property<double?>("Last30Accuracy")
+                    .HasColumnType("double precision");
+
+                b.Property<double>("ProjectedScore")
+                    .HasColumnType("double precision");
+
+                b.Property<string>("SubjectBreakdownJson")
+                    .IsRequired()
+                    .HasColumnType("text");
+
+                b.Property<int?>("TargetCutoff")
+                    .HasColumnType("integer");
+
+                b.Property<int>("TimedAnswerCount")
+                    .HasColumnType("integer");
+
+                b.Property<int>("UserId")
+                    .HasColumnType("integer");
+
+                b.HasKey("Id");
+
+                b.HasIndex("AttemptId")
+                    .IsUnique();
+
+                b.HasIndex("UserId", "CompletedAt");
+
+                b.ToTable("UtmeMockSummaries");
+            });
+
         modelBuilder.Entity("JamQuest.Domain.Entities.Attempt", b =>
             {
+                b.HasOne("JamQuest.Domain.Entities.Attempt", "SourceAttempt")
+                    .WithMany()
+                    .HasForeignKey("SourceAttemptId")
+                    .OnDelete(DeleteBehavior.Restrict);
+
                 b.HasOne("JamQuest.Domain.Entities.Subject", "Subject")
                     .WithMany()
                     .HasForeignKey("SubjectId")
@@ -778,6 +926,8 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
                     .HasForeignKey("UserId")
                     .OnDelete(DeleteBehavior.Cascade)
                     .IsRequired();
+
+                b.Navigation("SourceAttempt");
 
                 b.Navigation("Subject");
 
@@ -812,6 +962,25 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
                 b.Navigation("SelectedOption");
             });
 
+        modelBuilder.Entity("JamQuest.Domain.Entities.AttemptAnswerErrorTag", b =>
+            {
+                b.HasOne("JamQuest.Domain.Entities.AttemptAnswer", "AttemptAnswer")
+                    .WithMany()
+                    .HasForeignKey("AttemptAnswerId")
+                    .OnDelete(DeleteBehavior.Cascade)
+                    .IsRequired();
+
+                b.HasOne("JamQuest.Domain.Entities.User", "User")
+                    .WithMany()
+                    .HasForeignKey("UserId")
+                    .OnDelete(DeleteBehavior.Cascade)
+                    .IsRequired();
+
+                b.Navigation("AttemptAnswer");
+
+                b.Navigation("User");
+            });
+
         modelBuilder.Entity("JamQuest.Domain.Entities.AttemptQuestion", b =>
             {
                 b.HasOne("JamQuest.Domain.Entities.Attempt", "Attempt")
@@ -825,6 +994,11 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
                     .HasForeignKey("QuestionId")
                     .OnDelete(DeleteBehavior.Restrict)
                     .IsRequired();
+
+                b.HasOne("JamQuest.Domain.Entities.MistakeBankEntry", null)
+                    .WithMany()
+                    .HasForeignKey("SourceMistakeEntryId")
+                    .OnDelete(DeleteBehavior.SetNull);
 
                 b.Navigation("Attempt");
 
@@ -999,6 +1173,25 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
                 b.Navigation("User");
             });
 
+        modelBuilder.Entity("JamQuest.Domain.Entities.TopicPrerequisite", b =>
+            {
+                b.HasOne("JamQuest.Domain.Entities.Topic", "PrerequisiteTopic")
+                    .WithMany()
+                    .HasForeignKey("PrerequisiteTopicId")
+                    .OnDelete(DeleteBehavior.Restrict)
+                    .IsRequired();
+
+                b.HasOne("JamQuest.Domain.Entities.Topic", "Topic")
+                    .WithMany()
+                    .HasForeignKey("TopicId")
+                    .OnDelete(DeleteBehavior.Cascade)
+                    .IsRequired();
+
+                b.Navigation("PrerequisiteTopic");
+
+                b.Navigation("Topic");
+            });
+
         modelBuilder.Entity("JamQuest.Domain.Entities.TopicTrend", b =>
             {
                 b.HasOne("JamQuest.Domain.Entities.Subject", "Subject")
@@ -1025,6 +1218,25 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
                     .HasForeignKey("JamQuest.Domain.Entities.UserStreak", "UserId")
                     .OnDelete(DeleteBehavior.Cascade)
                     .IsRequired();
+
+                b.Navigation("User");
+            });
+
+        modelBuilder.Entity("JamQuest.Domain.Entities.UtmeMockSummary", b =>
+            {
+                b.HasOne("JamQuest.Domain.Entities.Attempt", "Attempt")
+                    .WithMany()
+                    .HasForeignKey("AttemptId")
+                    .OnDelete(DeleteBehavior.Cascade)
+                    .IsRequired();
+
+                b.HasOne("JamQuest.Domain.Entities.User", "User")
+                    .WithMany()
+                    .HasForeignKey("UserId")
+                    .OnDelete(DeleteBehavior.Cascade)
+                    .IsRequired();
+
+                b.Navigation("Attempt");
 
                 b.Navigation("User");
             });
