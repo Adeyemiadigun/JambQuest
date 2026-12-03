@@ -24,6 +24,7 @@ function LoginForm() {
   const router = useRouter();
   const searchParams = useSearchParams();
   const setSession = useAuthStore((s) => s.setSession);
+  const setProfile = useAuthStore((s) => s.setProfile);
 
   const [showPassword, setShowPassword] = useState(false);
   const [serverError, setServerError] = useState<string | null>(null);
@@ -47,11 +48,23 @@ function LoginForm() {
     try {
       const response = await authApi.login(values);
       setSession(response);
+
+      let defaultRoute = "/dashboard";
+      try {
+        const profile = await authApi.me();
+        setProfile(profile);
+        if (profile.role.toLowerCase() === "admin") {
+          defaultRoute = "/admin";
+        }
+      } catch {
+        // Fallback to student dashboard if profile fetch fails transiently.
+      }
+
       const next = searchParams.get("next");
       const safeNext =
         next && next.startsWith("/") && !next.startsWith("//")
           ? next
-          : "/dashboard";
+          : defaultRoute;
       router.replace(safeNext);
     } catch (error) {
       if (error instanceof ApiError) {

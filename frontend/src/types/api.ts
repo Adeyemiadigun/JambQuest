@@ -441,3 +441,82 @@ export interface ReportQuestionRequest {
   reason: string;
   description?: string | null;
 }
+
+/* === ADMIN PORTAL === */
+export interface QuestionModelJobStatus {
+  jobId: string;
+  subjectId: number;
+  similarityThreshold: number;
+  status: "queued" | "running" | "completed" | "failed" | "cancelled" | string;
+  computedModels: number | null;
+  error: string | null;
+  enqueuedAtUtc: string;
+  startedAtUtc: string | null;
+  completedAtUtc: string | null;
+}
+
+export interface AdminQuestionSummaryDto {
+  id: number;
+  questionText: string;
+  examReference: string;
+  year: number | null;
+  hasDiagram: boolean;
+  imageUrl: string | null;
+  subject: string;
+  topic: string;
+}
+
+export interface QuestionReportDto {
+  id: number;
+  questionId: number;
+  questionText: string;
+  userId: number | null;
+  reason: string;
+  description: string | null;
+  status: string;
+  createdAt: string;
+}
+
+export type ResolveReportAction = "reviewed" | "dismissed" | "reopen";
+
+export interface CreateTopicPrerequisiteRequest {
+  topicId: number;
+  prerequisiteTopicId: number;
+  strength?: number;
+}
+
+export interface UpsertStudyNoteRequest {
+  title: string;
+  content: string;
+  keyConcepts?: string | null;
+  keyFormulas?: string | null;
+  workedExample?: string | null;
+  videoUrl?: string | null;
+}
+
+export interface QuestionBankQuestionDto {
+  question_number: number;
+  exam_reference: string;
+  question: string;
+  has_diagram: boolean;
+  options: Record<string, string>;
+  correct_answer: string;
+  explanation: string;
+  diagram_description?: string | null;
+  image_url?: string | null;
+}
+
+export interface QuestionBankChapterDto {
+  chapter: number;
+  title: string;
+  questions: QuestionBankQuestionDto[];
+}
+
+export interface QuestionBankImportDto {
+  book: string;
+  author: string;
+  part: number;
+  part_title: string;
+  chapters: QuestionBankChapterDto[];
+  bonus_section?: QuestionBankChapterDto | null;
+}

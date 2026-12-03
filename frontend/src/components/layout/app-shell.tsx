@@ -14,6 +14,7 @@ import {
   GearSix,
   House,
   PlayCircle,
+  ShieldCheck,
   SignOut,
   WarningDiamond,
   X,
@@ -60,8 +61,10 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   const [moreOpen, setMoreOpen] = useState(false);
 
   const email = useAuthStore((s) => s.email);
+  const profile = useAuthStore((s) => s.profile);
   const refreshToken = useAuthStore((s) => s.refreshToken);
   const clearSession = useAuthStore((s) => s.clearSession);
+  const isAdmin = profile?.role?.toLowerCase() === "admin";
 
   const mistakesCountQuery = useQuery({
     queryKey: queryKeys.mistakeCounts,
@@ -166,6 +169,18 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         </nav>
 
         <div className="border-t border-[var(--color-border-hairline)] p-4">
+          {isAdmin ? (
+            <Link
+              href="/admin"
+              className="mb-3 flex h-9 items-center justify-between rounded-[4px] border border-[var(--color-accent)]/25 bg-[var(--color-accent-tint)] px-3 text-xs font-medium text-[var(--color-accent-ink)] transition-colors hover:bg-[var(--color-accent)] hover:text-white"
+            >
+              <span className="inline-flex items-center gap-2">
+                <ShieldCheck size={15} weight="regular" />
+                <span>Admin portal</span>
+              </span>
+              <span aria-hidden="true">→</span>
+            </Link>
+          ) : null}
           <div className="mb-3 flex items-center justify-between text-xs text-[var(--color-text-secondary)]">
             <span className="inline-flex items-center gap-1.5">
               <Flame size={16} weight="regular" className="text-[var(--color-accent-ink)]" />
@@ -283,6 +298,19 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         </div>
 
         <div className="space-y-1">
+          {isAdmin ? (
+            <Link
+              href="/admin"
+              onClick={() => setMoreOpen(false)}
+              className="mb-2 flex min-h-[44px] items-center justify-between rounded-[4px] border border-[var(--color-accent)]/25 bg-[var(--color-accent-tint)] px-3 text-sm font-medium text-[var(--color-accent-ink)]"
+            >
+              <span className="inline-flex items-center gap-3">
+                <ShieldCheck size={18} weight="regular" />
+                <span>Admin portal</span>
+              </span>
+              <span aria-hidden="true">→</span>
+            </Link>
+          ) : null}
           {[
             { href: "/syllabus", label: "Syllabus & notes", icon: BookOpen },
             ...SECONDARY_NAV,

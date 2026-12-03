@@ -175,7 +175,10 @@ export async function apiRequest<T>(
     headers.set("Accept", "application/json");
     headers.set("X-Correlation-ID", generateCorrelationId());
 
-    if (body !== undefined && !headers.has("Content-Type")) {
+    const isFormData =
+      typeof FormData !== "undefined" && body instanceof FormData;
+
+    if (body !== undefined && !isFormData && !headers.has("Content-Type")) {
       headers.set("Content-Type", "application/json");
     }
     if (token) {
@@ -185,7 +188,12 @@ export async function apiRequest<T>(
     return fetch(url, {
       ...rest,
       headers,
-      body: body !== undefined ? JSON.stringify(body) : undefined,
+      body:
+        body === undefined
+          ? undefined
+          : isFormData
+            ? (body as FormData)
+            : JSON.stringify(body),
     });
   };
 
