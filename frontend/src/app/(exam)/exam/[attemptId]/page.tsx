@@ -166,7 +166,9 @@ export default function ExamRunnerPage() {
         queryKey: ["prerequisites", "weak-foundations"],
       });
 
-      router.replace(`/exam/${attemptId}/review`);
+      router.replace(
+        `/exam/${attemptId}/review${meta?.mode === "mock" ? "?type=mock" : ""}`
+      );
     },
   });
 
@@ -405,6 +407,7 @@ export default function ExamRunnerPage() {
             </p>
 
             <DiagramLightbox
+              key={activeQuestion.id}
               imageUrl={activeQuestion.imageUrl}
               hasDiagram={activeQuestion.hasDiagram}
               diagramDescription={activeQuestion.diagramDescription}

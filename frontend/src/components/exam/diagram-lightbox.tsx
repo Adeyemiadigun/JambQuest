@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { ArrowClockwise, MagnifyingGlassPlus, X } from "@phosphor-icons/react";
 import { Button } from "@/components/ui/button";
 
@@ -10,20 +10,38 @@ interface DiagramLightboxProps {
   diagramDescription: string | null;
 }
 
+function normalizeImageUrl(rawUrl: string | null): string | null {
+  if (!rawUrl) return null;
+  const trimmed = rawUrl.trim();
+  if (!trimmed) return null;
+  // Upgrade http:// Cloudinary URLs to https:// so HTTPS pages never block mixed content.
+  if (trimmed.startsWith("http://res.cloudinary.com/")) {
+    return `https://${trimmed.slice("http://".length)}`;
+  }
+  return trimmed;
+}
+
 export function DiagramLightbox({
   imageUrl,
   hasDiagram,
   diagramDescription,
 }: DiagramLightboxProps) {
+  const normalizedUrl = normalizeImageUrl(imageUrl);
   const [failed, setFailed] = useState(false);
   const [retrySeed, setRetrySeed] = useState(0);
   const [zoomOpen, setZoomOpen] = useState(false);
 
-  if (!imageUrl && !hasDiagram) {
+  useEffect(() => {
+    setFailed(false);
+    setRetrySeed(0);
+    setZoomOpen(false);
+  }, [normalizedUrl]);
+
+  if (!normalizedUrl && !hasDiagram) {
     return null;
   }
 
-  if (!imageUrl || failed) {
+  if (!normalizedUrl || failed) {
     return (
       <div className="drafting-grid space-y-2 rounded-[var(--radius-control)] border border-[var(--color-border-hairline)] bg-[var(--color-surface-canvas)] p-4">
         <p className="text-xs font-medium text-[var(--color-text-secondary)]">
@@ -33,7 +51,7 @@ export function DiagramLightbox({
           {diagramDescription ||
             "Diagram unavailable right now. Check your connection to reload."}
         </p>
-        {imageUrl ? (
+        {normalizedUrl ? (
           <Button
             type="button"
             variant="secondary"
@@ -51,7 +69,11 @@ export function DiagramLightbox({
     );
   }
 
-  const src = retrySeed > 0 ? `${imageUrl}?r=${retrySeed}` : imageUrl;
+  const separator = normalizedUrl.includes("?") ? "&" : "?";
+  const src =
+    retrySeed > 0
+      ? `${normalizedUrl}${separator}r=${retrySeed}`
+      : normalizedUrl;
 
   return (
     <>
@@ -66,8 +88,10 @@ export function DiagramLightbox({
           <img
             src={src}
             alt={diagramDescription || "Question diagram"}
+            loading="eager"
+            referrerPolicy="no-referrer"
             onError={() => setFailed(true)}
-            className="mx-auto max-h-64 w-full object-contain bg-[var(--color-surface-elevated)] p-2"
+            className="mx-auto max-h-64 w-full bg-[var(--color-surface-elevated)] object-contain p-2"
           />
           <span className="absolute bottom-2 right-2 inline-flex items-center gap-1 rounded-[var(--radius-keycap)] border border-[var(--color-border-strong)] bg-[var(--color-surface-elevated)]/95 px-2 py-1 text-[11px] font-medium text-[var(--color-text-secondary)]">
             <MagnifyingGlassPlus size={14} weight="regular" />
@@ -98,6 +122,7 @@ export function DiagramLightbox({
             <img
               src={src}
               alt={diagramDescription || "Expanded question diagram"}
+              referrerPolicy="no-referrer"
               className="max-h-full max-w-full rounded-[var(--radius-control)] bg-white object-contain p-2"
             />
           </div>

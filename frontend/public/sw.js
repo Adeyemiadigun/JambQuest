@@ -1,9 +1,10 @@
-const SHELL_CACHE = "jamquest-shell-v1";
-const IMAGE_CACHE = "jamquest-diagrams-v1";
+const SHELL_CACHE = "jamquest-shell-v2";
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
-    caches.open(SHELL_CACHE).then((cache) => cache.addAll(["/", "/manifest.webmanifest"]))
+    caches
+      .open(SHELL_CACHE)
+      .then((cache) => cache.addAll(["/", "/manifest.webmanifest"]))
   );
   self.skipWaiting();
 });
@@ -13,7 +14,7 @@ self.addEventListener("activate", (event) => {
     caches.keys().then((keys) =>
       Promise.all(
         keys
-          .filter((key) => key !== SHELL_CACHE && key !== IMAGE_CACHE)
+          .filter((key) => key !== SHELL_CACHE)
           .map((key) => caches.delete(key))
       )
     )
@@ -27,42 +28,33 @@ self.addEventListener("fetch", (event) => {
 
   const url = new URL(request.url);
 
-  // Never cache API calls or authentication endpoints.
+  // Never intercept cross-origin requests (e.g., API calls or Cloudinary/CDN images).
+  // Letting the browser load cross-origin <img> tags directly avoids CSP connect-src
+  // blocks and opaque-response caching failures.
+  if (url.origin !== self.location.origin) {
+    return;
+  }
+
+  // Never cache API routes.
   if (url.pathname.startsWith("/api/")) {
     return;
   }
 
-  // Stale-while-revalidate for Cloudinary question diagrams.
-  if (url.hostname === "res.cloudinary.com") {
-    event.respondWith(
-      caches.open(IMAGE_CACHE).then(async (cache) => {
-        const cached = await cache.match(request);
-        const networkPromise = fetch(request)
-          .then((response) => {
-            if (response.ok) {
-              cache.put(request, response.clone());
-            }
-            return response;
-          })
-          .catch(() => cached);
-        return cached || networkPromise;
-      })
-    );
-    return;
-  }
-
-  // Network-first with shell cache fallback for same-origin static assets & routes.
-  if (url.origin === self.location.origin) {
+  // Network-first with shell cache fallback for same-origin static assets & root shell.
+  if (url.pathname.startsWith("/_next/static/") || url.pathname === "/") {
     event.respondWith(
       fetch(request)
         .then((response) => {
-          if (response.ok && (url.pathname.startsWith("/_next/static/") || url.pathname === "/")) {
+          if (response.ok) {
             const copy = response.clone();
             caches.open(SHELL_CACHE).then((cache) => cache.put(request, copy));
           }
           return response;
         })
-        .catch(() => caches.match(request))
+        .catch(async () => {
+          const cached = await caches.match(request);
+          return cached ?? Response.error();
+        })
     );
   }
 });
