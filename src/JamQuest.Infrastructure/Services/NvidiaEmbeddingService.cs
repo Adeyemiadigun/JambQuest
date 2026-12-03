@@ -30,7 +30,7 @@ public class NvidiaEmbeddingService : IAiEmbeddingService
         _apiKey = !string.IsNullOrWhiteSpace(config.ApiKey)
             ? config.ApiKey.Trim()
             : Environment.GetEnvironmentVariable("NVIDIA_API_KEY")?.Trim() ?? string.Empty;
-        _model = string.IsNullOrWhiteSpace(config.EmbeddingModel) ? "nvidia/llama-3.2-nv-embedqa-1b-v2" : config.EmbeddingModel.Trim();
+        _model = string.IsNullOrWhiteSpace(config.EmbeddingModel) ? "nvidia/nemotron-3.5-embed-1b" : config.EmbeddingModel.Trim();
         _baseUrl = (string.IsNullOrWhiteSpace(config.BaseUrl) ? "https://integrate.api.nvidia.com/v1" : config.BaseUrl).TrimEnd('/');
     }
 
@@ -89,7 +89,9 @@ public class NvidiaEmbeddingService : IAiEmbeddingService
         {
             input = items.Select(x => x.text).ToList(),
             model = _model,
-            input_type = "passage"
+            input_type = "passage",
+            encoding_format = "float",
+            truncate = "END"
         };
 
         var json = JsonSerializer.Serialize(payload);
