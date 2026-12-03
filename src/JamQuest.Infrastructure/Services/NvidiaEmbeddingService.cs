@@ -30,7 +30,7 @@ public class NvidiaEmbeddingService : IAiEmbeddingService
         _apiKey = !string.IsNullOrWhiteSpace(config.ApiKey)
             ? config.ApiKey.Trim()
             : Environment.GetEnvironmentVariable("NVIDIA_API_KEY")?.Trim() ?? string.Empty;
-        _model = string.IsNullOrWhiteSpace(config.EmbeddingModel) ? "nvidia/nv-embedqa-e5-v5" : config.EmbeddingModel.Trim();
+        _model = string.IsNullOrWhiteSpace(config.EmbeddingModel) ? "nvidia/llama-3.2-nv-embedqa-1b-v2" : config.EmbeddingModel.Trim();
         _baseUrl = (string.IsNullOrWhiteSpace(config.BaseUrl) ? "https://integrate.api.nvidia.com/v1" : config.BaseUrl).TrimEnd('/');
     }
 
@@ -115,7 +115,18 @@ public class NvidiaEmbeddingService : IAiEmbeddingService
                     continue;
                 }
 
-                response.EnsureSuccessStatusCode();
+                if (!response.IsSuccessStatusCode)
+                {
+                    var errorBody = await response.Content.ReadAsStringAsync(ct);
+                    var detail = string.IsNullOrWhiteSpace(errorBody)
+                        ? string.Empty
+                        : $" Detail: {(errorBody.Length > 500 ? errorBody[..500] : errorBody)}";
+
+                    throw new HttpRequestException(
+                        $"NVIDIA embeddings API returned {(int)response.StatusCode} ({response.StatusCode}) for model '{_model}'.{detail}",
+                        inner: null,
+                        statusCode: response.StatusCode);
+                }
 
                 var responseJson = await response.Content.ReadAsStringAsync(ct);
                 using var doc = JsonDocument.Parse(responseJson);
@@ -153,7 +164,8 @@ public class NvidiaEmbeddingService : IAiEmbeddingService
     }
 
     private static bool IsRetryableException(Exception ex, CancellationToken callerToken) =>
-        ex is HttpRequestException || (ex is TaskCanceledException && !callerToken.IsCancellationRequested);
+        (ex is HttpRequestException httpEx && (httpEx.StatusCode is null || IsTransientStatus(httpEx.StatusCode.Value)))
+        || (ex is TaskCanceledException && !callerToken.IsCancellationRequested);
 
     private static bool IsTransientStatus(HttpStatusCode statusCode) =>
         statusCode == HttpStatusCode.TooManyRequests ||
