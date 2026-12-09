@@ -550,7 +550,7 @@ export default function AnalyticsPage() {
         </Button>
       </BottomSheetMotion>
 
-      {metricsLoading ? (
+      {syllabusQuery.isLoading || metricsLoading ? (
         <div className="space-y-4">
           <SkeletonBlock className="h-64 w-full" />
           <SkeletonBlock className="h-48 w-full" />
@@ -847,7 +847,7 @@ export default function AnalyticsPage() {
 
       {/* Subject recurrence intelligence: derived from the whole question bank for the
           selected subject, so it must never be gated on the student's own attempts. */}
-      {trendsQuery.isLoading || hotQuery.isLoading ? (
+      {syllabusQuery.isLoading || trendsQuery.isLoading || hotQuery.isLoading ? (
         <div className="space-y-4">
           <SkeletonBlock className="h-64 w-full" />
           <SkeletonBlock className="h-48 w-full" />
