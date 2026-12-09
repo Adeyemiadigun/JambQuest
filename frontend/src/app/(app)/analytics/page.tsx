@@ -16,7 +16,13 @@ import {
   XAxis,
   YAxis,
 } from "recharts";
-import { FunnelSimple, X } from "@phosphor-icons/react";
+import {
+  ArrowRight,
+  ClockCountdown,
+  Flame,
+  FunnelSimple,
+  X,
+} from "@phosphor-icons/react";
 import { syllabusApi } from "@/lib/api/syllabus";
 import { analyticsApi, metricsApi } from "@/lib/api/learning";
 import { queryKeys } from "@/lib/query-keys";
@@ -61,6 +67,37 @@ const OUTCOMES: { value: MetricOutcome; label: string }[] = [
 
 const SELECT_CLASS =
   "min-h-[40px] rounded-[4px] border border-[var(--color-border-strong)] bg-[var(--color-surface-elevated)] px-3 text-sm text-[var(--color-text-primary)] disabled:bg-[var(--color-surface-subtle)] disabled:text-[var(--color-text-muted)]";
+
+function formatRecurrencePercent(rate: number): number {
+  if (!Number.isFinite(rate)) return 0;
+  // Backend stores recurrenceRate as 0..100 (e.g. 97.56), guard against 0..1 ratios too.
+  const pct = rate > 1 ? rate : rate * 100;
+  return Math.max(0, Math.min(100, Math.round(pct)));
+}
+
+function parseQuestionModel(modelName: string, description: string | null) {
+  let topicLabel: string | null = null;
+  let stem = modelName.trim();
+
+  const colonIdx = stem.indexOf(":");
+  if (colonIdx > 2 && colonIdx < 80) {
+    const prefix = stem.slice(0, colonIdx).trim();
+    const rest = stem.slice(colonIdx + 1).trim();
+    const letters = prefix.replace(/[^A-Za-z]/g, "");
+    const upperCount = (prefix.match(/[A-Z]/g) ?? []).length;
+    if (rest.length > 10 && letters.length > 3 && upperCount / letters.length > 0.75) {
+      topicLabel = formatTopicName(prefix);
+      stem = rest;
+    }
+  }
+
+  // Extract 4-digit exam years (1970–2039) from description if present
+  const years = description
+    ? Array.from(new Set(description.match(/\b(19[7-9]\d|20[0-3]\d)\b/g) ?? []))
+    : [];
+
+  return { topicLabel, stem, years };
+}
 
 function FilterField({
   id,
@@ -855,165 +892,284 @@ export default function AnalyticsPage() {
         />
       ) : (
         <>
-          {/* Focal Yearly Trend Line Chart */}
-          <DoubleBezel innerClassName="space-y-4 p-4 sm:p-5">
-            <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+          {/* Focal Yearly Recurrence Bar Chart */}
+          <section className="space-y-4">
+            <div className="flex flex-col gap-3 border-b border-[var(--color-border-hairline)] pb-3 sm:flex-row sm:items-end sm:justify-between">
               <div>
-                <h2 className="text-sm font-medium text-[var(--color-text-primary)]">
-                  Topic recurrence over exam years
+                <h2 className="font-display text-xl font-medium text-[var(--color-text-primary)]">
+                  Topic recurrence across JAMB years
                 </h2>
-                <p className="text-xs text-[var(--color-text-muted)]">
-                  Question count per JAMB year for the selected topic
+                <p className="mt-0.5 text-xs text-[var(--color-text-secondary)]">
+                  Exact question count per exam year for{" "}
+                  <strong className="font-medium text-[var(--color-text-primary)]">
+                    {activeTrend ? formatTopicName(activeTrend.topicName) : "selected topic"}
+                  </strong>
+                  .
                 </p>
               </div>
               {trends.length > 0 ? (
-                <select
-                  aria-label="Select topic trend"
-                  value={activeTrend?.topicId ?? ""}
-                  onChange={(e) => setSelectedTrendTopicId(Number(e.target.value))}
-                  className="min-h-[40px] rounded-[var(--radius-control)] border border-[var(--color-border-strong)] bg-[var(--color-surface-elevated)] px-3 text-base text-[var(--color-text-primary)] sm:max-w-[260px] sm:text-sm"
-                >
-                  {trends.map((t) => (
-                    <option key={t.topicId} value={t.topicId}>
-                      {t.topicName}
-                    </option>
-                  ))}
-                </select>
+                <TopicPicker
+                  topics={trends.map((t) => ({
+                    id: t.topicId,
+                    name: t.topicName,
+                    questionCount: t.yearlyTrends.reduce(
+                      (sum, y) => sum + y.questionCount,
+                      0
+                    ),
+                  }))}
+                  value={activeTrend?.topicId ?? null}
+                  onChange={(nextId) => setSelectedTrendTopicId(nextId)}
+                  allowAll={false}
+                  placeholder="Select topic..."
+                  className="w-full sm:w-[340px]"
+                />
               ) : null}
             </div>
 
-            {activeTrend && activeTrend.yearlyTrends.length > 0 ? (
-              <div className="h-60 w-full">
-                <ResponsiveContainer width="100%" height="100%">
-                  <LineChart
-                    data={activeTrend.yearlyTrends}
-                    margin={{ top: 8, right: 16, left: -12, bottom: 4 }}
-                  >
-                    <XAxis
-                      dataKey="year"
-                      tick={CHART_TICK}
-                      axisLine={false}
-                      tickLine={false}
-                    />
-                    <YAxis
-                      allowDecimals={false}
-                      tick={CHART_TICK}
-                      axisLine={false}
-                      tickLine={false}
-                    />
-                    <Tooltip contentStyle={CHART_TOOLTIP_STYLE} />
-                    <Line
-                      type="monotone"
-                      dataKey="questionCount"
-                      name="Questions"
-                      stroke="#0F766E"
-                      strokeWidth={2}
-                      dot={{ r: 3, fill: "#0F766E" }}
-                    />
-                  </LineChart>
-                </ResponsiveContainer>
+            <div className="rounded-[4px] border border-[var(--color-border-hairline)] bg-[var(--color-surface-elevated)] p-4 sm:p-5">
+              {activeTrend && activeTrend.yearlyTrends.length > 0 ? (
+                <div className="h-60 w-full">
+                  <ResponsiveContainer width="100%" height="100%">
+                    <BarChart
+                      data={activeTrend.yearlyTrends}
+                      margin={{ top: 10, right: 12, left: -16, bottom: 4 }}
+                    >
+                      <CartesianGrid
+                        vertical={false}
+                        stroke="rgba(13,17,23,0.06)"
+                      />
+                      <XAxis
+                        dataKey="year"
+                        tick={CHART_TICK}
+                        axisLine={{ stroke: "rgba(13,17,23,0.12)" }}
+                        tickLine={false}
+                      />
+                      <YAxis
+                        allowDecimals={false}
+                        tick={CHART_TICK}
+                        axisLine={false}
+                        tickLine={false}
+                      />
+                      <Tooltip
+                        cursor={{ fill: "rgba(15,118,110,0.08)" }}
+                        contentStyle={CHART_TOOLTIP_STYLE}
+                        formatter={(value: number) => [
+                          `${value} question${value === 1 ? "" : "s"}`,
+                          "Appeared",
+                        ]}
+                      />
+                      <Bar
+                        dataKey="questionCount"
+                        name="Questions"
+                        fill="#0F766E"
+                        radius={[2, 2, 0, 0]}
+                        maxBarSize={24}
+                      />
+                    </BarChart>
+                  </ResponsiveContainer>
+                </div>
+              ) : (
+                <p className="py-8 text-center text-sm text-[var(--color-text-secondary)]">
+                  No yearly trend data computed for this subject yet.
+                </p>
+              )}
+            </div>
+          </section>
+
+          {/* Hot Topics & Overdue Topics Editorial Ledgers */}
+          <section className="grid grid-cols-1 gap-8 lg:grid-cols-2">
+            {/* High-Recurrence Hot Topics */}
+            <div className="space-y-3">
+              <div className="flex items-end justify-between border-b border-[var(--color-border-hairline)] pb-3">
+                <div className="flex items-center gap-2">
+                  <Flame
+                    size={18}
+                    weight="regular"
+                    className="text-[var(--color-accent-ink)]"
+                  />
+                  <h2 className="font-display text-xl font-medium text-[var(--color-text-primary)]">
+                    High-recurrence topics
+                  </h2>
+                </div>
+                <span className="font-mono-tabular text-[11px] uppercase tracking-wider text-[var(--color-text-muted)]">
+                  Exam frequency
+                </span>
               </div>
-            ) : (
-              <p className="py-8 text-sm text-[var(--color-text-secondary)]">
-                No yearly trend data computed for this subject yet.
-              </p>
-            )}
-          </DoubleBezel>
 
-          {/* Hot Topics & Overdue Topics */}
-          <section className="grid grid-cols-1 gap-4 lg:grid-cols-2">
-            <DoubleBezel innerClassName="p-4 sm:p-5">
-              <h2 className="mb-3 text-sm font-medium text-[var(--color-text-primary)]">
-                High-recurrence hot topics
-              </h2>
               {hotQuery.data && hotQuery.data.length > 0 ? (
-                <ul className="divide-y divide-[var(--color-border-hairline)]">
-                  {hotQuery.data.map((item) => (
-                    <li
-                      key={item.topicId}
-                      className="flex items-center justify-between gap-3 py-3 first:pt-0 last:pb-0 text-sm"
-                    >
+                <div className="divide-y divide-[var(--color-border-hairline)] rounded-[4px] border border-[var(--color-border-hairline)] bg-[var(--color-surface-elevated)]">
+                  {hotQuery.data.map((item) => {
+                    const pct = formatRecurrencePercent(item.recurrenceRate);
+                    return (
                       <Link
+                        key={item.topicId}
                         href={`/practice/new?subjectId=${subjectId}&topicId=${item.topicId}`}
-                        className="font-medium text-[var(--color-text-primary)] hover:text-[var(--color-accent-ink)]"
+                        className="group block px-4 py-3.5 transition-colors hover:bg-[var(--color-surface-canvas)]"
                       >
-                        {item.topicName}
+                        <div className="flex items-start justify-between gap-3">
+                          <span className="text-sm font-medium leading-snug text-[var(--color-text-primary)] group-hover:text-[var(--color-accent-ink)]">
+                            {formatTopicName(item.topicName)}
+                          </span>
+                          <div className="flex shrink-0 items-center gap-2 pt-0.5 font-mono-tabular text-xs">
+                            <span className="font-medium text-[var(--color-accent-ink)]">
+                              {pct}%
+                            </span>
+                            <span className="text-[var(--color-text-muted)]">
+                              · {item.lastYearSeen}
+                            </span>
+                            <ArrowRight
+                              size={13}
+                              weight="regular"
+                              className="text-[var(--color-text-muted)] transition-transform group-hover:translate-x-0.5 group-hover:text-[var(--color-accent-ink)]"
+                            />
+                          </div>
+                        </div>
+                        <div className="mt-2 h-1 w-full overflow-hidden rounded-full bg-[var(--color-surface-subtle)]">
+                          <div
+                            className="h-full bg-[var(--color-accent)]"
+                            style={{ width: `${pct}%` }}
+                          />
+                        </div>
                       </Link>
-                      <span className="shrink-0 font-mono-tabular text-xs text-[var(--color-text-secondary)]">
-                        {formatPercent(item.recurrenceRate * 100)} · {item.lastYearSeen}
-                      </span>
-                    </li>
-                  ))}
-                </ul>
+                    );
+                  })}
+                </div>
               ) : (
-                <p className="text-sm text-[var(--color-text-secondary)]">
-                  No hot topics available yet.
-                </p>
+                <EmptyState
+                  title="No hot topics available yet"
+                  description="Run topic trend analysis in Admin Operations to rank high-recurrence topics."
+                />
               )}
-            </DoubleBezel>
+            </div>
 
-            <DoubleBezel innerClassName="p-4 sm:p-5">
-              <h2 className="mb-3 text-sm font-medium text-[var(--color-text-primary)]">
-                Overdue topics
-              </h2>
+            {/* Overdue Topics */}
+            <div className="space-y-3">
+              <div className="flex items-end justify-between border-b border-[var(--color-border-hairline)] pb-3">
+                <div className="flex items-center gap-2">
+                  <ClockCountdown
+                    size={18}
+                    weight="regular"
+                    className="text-[var(--color-status-warn)]"
+                  />
+                  <h2 className="font-display text-xl font-medium text-[var(--color-text-primary)]">
+                    Overdue topics
+                  </h2>
+                </div>
+                <span className="font-mono-tabular text-[11px] uppercase tracking-wider text-[var(--color-text-muted)]">
+                  Years absent
+                </span>
+              </div>
+
               {overdueQuery.data && overdueQuery.data.length > 0 ? (
-                <ul className="divide-y divide-[var(--color-border-hairline)]">
+                <div className="divide-y divide-[var(--color-border-hairline)] rounded-[4px] border border-[var(--color-border-hairline)] bg-[var(--color-surface-elevated)]">
                   {overdueQuery.data.map((item) => (
-                    <li
+                    <Link
                       key={item.topicId}
-                      className="flex items-center justify-between gap-3 py-3 first:pt-0 last:pb-0 text-sm"
+                      href={`/practice/new?subjectId=${subjectId}&topicId=${item.topicId}`}
+                      className="group flex items-center justify-between gap-3 px-4 py-3.5 transition-colors hover:bg-[var(--color-surface-canvas)]"
                     >
-                      <Link
-                        href={`/practice/new?subjectId=${subjectId}&topicId=${item.topicId}`}
-                        className="font-medium text-[var(--color-text-primary)] hover:text-[var(--color-accent-ink)]"
-                      >
-                        {item.topicName}
-                      </Link>
-                      <span className="shrink-0 font-mono-tabular text-xs text-[var(--color-status-warn)]">
-                        {item.yearsSinceLastAppearance} yrs since seen
+                      <span className="text-sm font-medium leading-snug text-[var(--color-text-primary)] group-hover:text-[var(--color-accent-ink)]">
+                        {formatTopicName(item.topicName)}
                       </span>
-                    </li>
+                      <div className="flex shrink-0 items-center gap-2">
+                        <span className="rounded-[3px] bg-[var(--color-status-warn-bg)] px-2 py-0.5 font-mono-tabular text-[11px] font-medium text-[var(--color-status-warn)]">
+                          {item.yearsSinceLastAppearance} yr
+                          {item.yearsSinceLastAppearance === 1 ? "" : "s"} ago
+                        </span>
+                        <ArrowRight
+                          size={13}
+                          weight="regular"
+                          className="text-[var(--color-text-muted)] transition-transform group-hover:translate-x-0.5 group-hover:text-[var(--color-accent-ink)]"
+                        />
+                      </div>
+                    </Link>
                   ))}
-                </ul>
+                </div>
               ) : (
-                <p className="text-sm text-[var(--color-text-secondary)]">
-                  No overdue topics flagged for this subject.
-                </p>
+                <EmptyState
+                  title="No overdue topics flagged"
+                  description="Topics that have not appeared recently in JAMB past papers will surface here."
+                />
               )}
-            </DoubleBezel>
+            </div>
           </section>
 
           {/* Recurring Question Models */}
-          <section className="space-y-3">
-            <h2 className="text-sm font-medium text-[var(--color-text-primary)]">
-              Recurring question models
-            </h2>
+          <section className="space-y-4">
+            <div className="flex items-end justify-between border-b border-[var(--color-border-hairline)] pb-3">
+              <div>
+                <h2 className="font-display text-xl font-medium text-[var(--color-text-primary)]">
+                  Recurring question models
+                </h2>
+                <p className="mt-0.5 text-xs text-[var(--color-text-secondary)]">
+                  High-probability JAMB question templates that repeat across exam years with new numbers.
+                </p>
+              </div>
+              {modelsQuery.data ? (
+                <span className="font-mono-tabular text-xs text-[var(--color-text-muted)]">
+                  {modelsQuery.data.items.length} patterns
+                </span>
+              ) : null}
+            </div>
+
             {modelsQuery.data && modelsQuery.data.items.length > 0 ? (
-              <div className="grid grid-cols-1 gap-3 md:grid-cols-2">
-                {modelsQuery.data.items.map((model) => (
-                  <div
-                    key={model.id}
-                    className="rounded-[var(--radius-core)] border border-[var(--color-border-hairline)] bg-[var(--color-surface-elevated)] p-4"
-                  >
-                    <div className="flex items-start justify-between gap-2">
-                      <p className="text-sm font-medium text-[var(--color-text-primary)]">
-                        {model.modelName}
-                      </p>
-                      <span className="shrink-0 font-mono-tabular text-xs text-[var(--color-accent-ink)]">
-                        {model.totalOccurrences}×
-                      </span>
-                    </div>
-                    {model.description ? (
-                      <p className="mt-1.5 text-xs leading-relaxed text-[var(--color-text-secondary)]">
-                        {model.description}
-                      </p>
-                    ) : null}
-                    <p className="mt-2 font-mono-tabular text-[11px] text-[var(--color-text-muted)]">
-                      {model.firstYearSeen}–{model.lastYearSeen} · avg every{" "}
-                      {model.avgYearsBetween.toFixed(1)} yrs
-                    </p>
-                  </div>
-                ))}
+              <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
+                {modelsQuery.data.items.map((model) => {
+                  const parsed = parseQuestionModel(
+                    model.modelName,
+                    model.description
+                  );
+                  return (
+                    <article
+                      key={model.id}
+                      className="flex flex-col justify-between rounded-[4px] border border-[var(--color-border-hairline)] bg-[var(--color-surface-elevated)] p-5 transition-colors hover:border-[var(--color-accent)]/40"
+                    >
+                      <div className="space-y-2.5">
+                        <div className="flex items-center justify-between gap-3">
+                          <span className="truncate font-mono-tabular text-[11px] font-medium uppercase tracking-wider text-[var(--color-accent-ink)]">
+                            {parsed.topicLabel ?? "Exam template"}
+                          </span>
+                          <span className="shrink-0 rounded-[3px] bg-[var(--color-accent-tint)] px-2 py-0.5 font-mono-tabular text-xs font-medium text-[var(--color-accent-ink)]">
+                            {model.totalOccurrences}× seen
+                          </span>
+                        </div>
+
+                        <p className="text-sm font-medium leading-relaxed text-[var(--color-text-primary)]">
+                          {parsed.stem}
+                        </p>
+                      </div>
+
+                      <div className="mt-4 space-y-2.5 border-t border-[var(--color-border-hairline)] pt-3">
+                        {parsed.years.length > 0 ? (
+                          <div className="flex flex-wrap gap-1.5">
+                            {parsed.years.slice(0, 10).map((yr) => (
+                              <span
+                                key={yr}
+                                className="rounded-[3px] bg-[var(--color-surface-subtle)] px-1.5 py-0.5 font-mono-tabular text-[10px] text-[var(--color-text-secondary)]"
+                              >
+                                {yr}
+                              </span>
+                            ))}
+                            {parsed.years.length > 10 ? (
+                              <span className="px-1 py-0.5 font-mono-tabular text-[10px] text-[var(--color-text-muted)]">
+                                +{parsed.years.length - 10} more
+                              </span>
+                            ) : null}
+                          </div>
+                        ) : null}
+
+                        <div className="flex items-center justify-between font-mono-tabular text-[11px] text-[var(--color-text-muted)]">
+                          <span>
+                            Span {model.firstYearSeen}–{model.lastYearSeen}
+                          </span>
+                          <span>
+                            Repeats every {model.avgYearsBetween.toFixed(1)} yrs
+                          </span>
+                        </div>
+                      </div>
+                    </article>
+                  );
+                })}
               </div>
             ) : (
               <EmptyState
