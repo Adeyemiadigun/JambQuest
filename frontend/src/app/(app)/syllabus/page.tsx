@@ -92,7 +92,7 @@ export default function SyllabusPage() {
   return (
     <PageReveal className="space-y-7">
       <EditorialHeader
-        eyebrow="02 / UTME Syllabus"
+        eyebrow="UTME Syllabus"
         title="Topic mastery ledger"
         description="Study concise topic notes, inspect prerequisite foundations, and drill each syllabus topic past the 60% mastery line."
         actions={
