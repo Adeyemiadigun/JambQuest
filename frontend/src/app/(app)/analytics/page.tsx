@@ -27,7 +27,8 @@ import type {
 } from "@/types/api";
 import { cn, formatDurationSeconds, formatPercent } from "@/lib/utils";
 import { DoubleBezel } from "@/components/shared/surfaces";
-import { BottomSheetMotion } from "@/components/shared/motion";
+import { EditorialHeader, FluidTabs } from "@/components/shared/atelier-ui";
+import { BottomSheetMotion, PageReveal } from "@/components/shared/motion";
 import { EmptyState, ErrorState, SkeletonBlock } from "@/components/shared/states";
 import { Button } from "@/components/ui/button";
 
@@ -58,7 +59,7 @@ const OUTCOMES: { value: MetricOutcome; label: string }[] = [
 ];
 
 const SELECT_CLASS =
-  "min-h-[44px] rounded-[var(--radius-control)] border border-[var(--color-border-strong)] bg-[var(--color-surface-elevated)] px-3 text-base text-[var(--color-text-primary)] disabled:bg-[var(--color-surface-subtle)] disabled:text-[var(--color-text-muted)]";
+  "min-h-[40px] rounded-[4px] border border-[var(--color-border-strong)] bg-[var(--color-surface-elevated)] px-3 text-sm text-[var(--color-text-primary)] disabled:bg-[var(--color-surface-subtle)] disabled:text-[var(--color-text-muted)]";
 
 function FilterPill({
   active,
@@ -75,7 +76,7 @@ function FilterPill({
       aria-pressed={active}
       onClick={onClick}
       className={cn(
-        "min-h-[44px] shrink-0 snap-start rounded-[var(--radius-control)] border px-3.5 text-sm font-medium transition-colors duration-150",
+        "min-h-[38px] shrink-0 snap-start rounded-[4px] border px-3 text-xs font-medium transition-colors duration-150",
         active
           ? "border-[var(--color-accent)] bg-[var(--color-accent-tint)] text-[var(--color-accent-ink)]"
           : "border-[var(--color-border-hairline)] bg-[var(--color-surface-elevated)] text-[var(--color-text-secondary)] hover:bg-[var(--color-surface-subtle)] hover:text-[var(--color-text-primary)]"
@@ -306,38 +307,30 @@ export default function AnalyticsPage() {
     masteryQuery.isError;
 
   return (
-    <div className="space-y-6">
-      <header className="space-y-1">
-        <h1 className="font-display text-3xl font-medium text-[var(--color-text-primary)]">
-          Analytics
-        </h1>
-        <p className="text-sm text-[var(--color-text-secondary)]">
-          Track your own performance over time, then inspect recurring JAMB
-          topics and semantic question models by subject.
-        </p>
-      </header>
+    <PageReveal className="space-y-7">
+      <EditorialHeader
+        eyebrow="07 / Exam Intelligence"
+        title="Exam trends & telemetry"
+        description="Track your score trajectory over time, then inspect recurring JAMB syllabus topics, overdue topics, and semantic question models."
+      />
 
-      {/* Mobile-first Subject Switcher */}
-      <div className="-mx-4 flex snap-x gap-2 overflow-x-auto px-4 pb-1 sm:mx-0 sm:px-0">
-        {subjects.map((subject) => (
-          <button
-            key={subject.id}
-            type="button"
-            onClick={() => {
-              setSubjectId(subject.id);
-              setSelectedTrendTopicId(null);
-            }}
-            className={cn(
-              "min-h-[44px] shrink-0 snap-start rounded-[var(--radius-control)] border px-3.5 text-sm font-medium",
-              subjectId === subject.id
-                ? "border-[var(--color-accent)] bg-[var(--color-accent-tint)] text-[var(--color-accent-ink)]"
-                : "border-[var(--color-border-hairline)] bg-[var(--color-surface-elevated)] text-[var(--color-text-secondary)]"
-            )}
-          >
-            {subject.name}
-          </button>
-        ))}
-      </div>
+      {/* Spring-Animated Subject Switcher */}
+      {subjects.length > 0 ? (
+        <FluidTabs
+          items={subjects.map((s) => ({
+            value: s.id,
+            label: s.name,
+            count: s.code,
+          }))}
+          value={subjectId ?? subjects[0]?.id ?? 0}
+          onChange={(id) => {
+            setSubjectId(id);
+            setSelectedTrendTopicId(null);
+          }}
+          layoutId="analytics-subject-tabs"
+          ariaLabel="Analytics subject"
+        />
+      ) : null}
 
       {/* Mobile: filters live in a bottom sheet */}
       <DoubleBezel className="sm:hidden" innerClassName="p-2">
@@ -1019,6 +1012,6 @@ export default function AnalyticsPage() {
           </section>
         </>
       )}
-    </div>
+    </PageReveal>
   );
 }

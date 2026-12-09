@@ -3,14 +3,21 @@
 import { Suspense, useEffect, useMemo, useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useMutation, useQuery } from "@tanstack/react-query";
-import { ArrowRight, Info, WarningCircle } from "@phosphor-icons/react";
+import {
+  ArrowRight,
+  Clock,
+  Info,
+  Stack,
+  WarningCircle,
+} from "@phosphor-icons/react";
 import { syllabusApi } from "@/lib/api/syllabus";
 import { attemptsApi } from "@/lib/api/attempts";
 import { ApiError } from "@/lib/api/client";
 import { queryKeys } from "@/lib/query-keys";
 import { cn } from "@/lib/utils";
-import { Button } from "@/components/ui/button";
-import { DoubleBezel } from "@/components/shared/surfaces";
+import { Button, KineticLabel } from "@/components/ui/button";
+import { EditorialHeader, FluidTabs } from "@/components/shared/atelier-ui";
+import { PageReveal } from "@/components/shared/motion";
 import { ErrorState, SkeletonBlock } from "@/components/shared/states";
 
 const QUESTION_PRESETS = [10, 20, 30, 50] as const;
@@ -38,10 +45,10 @@ function PracticeConfigurator() {
   const [attemptAll, setAttemptAll] = useState(false);
   const [questionCount, setQuestionCount] = useState<number>(20);
   const [timeLimitMinutes, setTimeLimitMinutes] = useState<number>(30);
-  const [includePreviouslyAttempted, setIncludePreviouslyAttempted] = useState(true);
+  const [includePreviouslyAttempted, setIncludePreviouslyAttempted] =
+    useState(true);
   const [conflictUnseenOnly, setConflictUnseenOnly] = useState(false);
 
-  // Resolve subject when only topicId was passed in URL or on initial load.
   useEffect(() => {
     if (subjects.length === 0) return;
     if (subjectId === null) {
@@ -61,7 +68,6 @@ function PracticeConfigurator() {
     [subjects, subjectId]
   );
 
-  // Ensure topicId belongs to activeSubject when switching subjects.
   useEffect(() => {
     if (!activeSubject) return;
     if (scope === "topic") {
@@ -73,6 +79,8 @@ function PracticeConfigurator() {
   }, [activeSubject, scope, topicId]);
 
   const effectiveTopicId = scope === "topic" ? topicId : null;
+  const activeTopic =
+    activeSubject?.topics.find((t) => t.id === effectiveTopicId) ?? null;
 
   const availabilityQuery = useQuery({
     queryKey: queryKeys.availability(subjectId ?? 0, effectiveTopicId),
@@ -89,7 +97,9 @@ function PracticeConfigurator() {
         questionCount: attemptAll ? null : questionCount,
         attemptAll,
         includePreviouslyAttempted:
-          overrideRepeats !== undefined ? overrideRepeats : includePreviouslyAttempted,
+          overrideRepeats !== undefined
+            ? overrideRepeats
+            : includePreviouslyAttempted,
       }),
     onSuccess: (res) => {
       setConflictUnseenOnly(false);
@@ -101,9 +111,7 @@ function PracticeConfigurator() {
             subjectId,
             subjectName: activeSubject?.name ?? "Practice",
             topicId: effectiveTopicId,
-            topicName:
-              activeSubject?.topics.find((t) => t.id === effectiveTopicId)?.name ??
-              null,
+            topicName: activeTopic?.name ?? null,
             timeLimitMinutes: res.timeLimitMinutes,
             totalQuestions: res.totalQuestions,
           })
@@ -120,9 +128,12 @@ function PracticeConfigurator() {
 
   if (syllabusQuery.isLoading) {
     return (
-      <div className="mx-auto max-w-[720px] space-y-5">
-        <SkeletonBlock className="h-9 w-52" />
-        <SkeletonBlock className="h-80 w-full" />
+      <div className="space-y-6">
+        <SkeletonBlock className="h-14 w-56" />
+        <div className="grid grid-cols-1 gap-6 lg:grid-cols-12">
+          <SkeletonBlock className="h-96 lg:col-span-8" />
+          <SkeletonBlock className="h-80 lg:col-span-4" />
+        </div>
       </div>
     );
   }
@@ -142,299 +153,311 @@ function PracticeConfigurator() {
       ? avail.totalQuestions
       : avail.unseenQuestions
     : 0;
+  const targetQuestions = attemptAll
+    ? eligibleCount
+    : Math.min(questionCount, eligibleCount || questionCount);
+  const secondsPerQuestion =
+    targetQuestions > 0 ? Math.round((timeLimitMinutes * 60) / targetQuestions) : 0;
 
   return (
-    <div className="mx-auto flex w-full max-w-[720px] flex-col gap-6">
-      <header className="space-y-1">
-        <h1 className="font-display text-3xl font-medium text-[var(--color-text-primary)]">
-          Configure practice
-        </h1>
-        <p className="text-sm text-[var(--color-text-secondary)]">
-          Choose a subject or single topic and set your timed CBT parameters.
-        </p>
-      </header>
+    <PageReveal className="space-y-7">
+      <EditorialHeader
+        eyebrow="03 / Practice Configurator"
+        title="Build a timed CBT drill"
+        description="Dial in your subject, topic scope, question volume, and countdown timer. Every question tracks active dwell time against the 40-second UTME pace benchmark."
+      />
 
-      <DoubleBezel innerClassName="space-y-6 p-4 sm:p-6">
-        {/* 1. Subject selector (mobile-first scroll pills) */}
-        <div className="space-y-2">
-          <label className="text-sm font-medium text-[var(--color-text-primary)]">
-            Subject
-          </label>
-          <div className="flex flex-wrap gap-2">
-            {subjects.map((subj) => {
-              const selected = subj.id === subjectId;
-              return (
-                <button
-                  key={subj.id}
-                  type="button"
-                  onClick={() => {
-                    setSubjectId(subj.id);
-                    setConflictUnseenOnly(false);
-                  }}
-                  className={cn(
-                    "min-h-[44px] rounded-[var(--radius-control)] border px-3.5 text-sm transition-[background-color,border-color,color] duration-150",
-                    selected
-                      ? "border-[var(--color-accent)] bg-[var(--color-accent-tint)] font-medium text-[var(--color-accent-ink)]"
-                      : "border-[var(--color-border-strong)] bg-[var(--color-surface-elevated)] text-[var(--color-text-secondary)]"
-                  )}
-                >
-                  {subj.name}
-                </button>
-              );
-            })}
-          </div>
-        </div>
-
-        {/* 2. Scope toggle */}
-        <div className="space-y-3">
-          <label className="text-sm font-medium text-[var(--color-text-primary)]">
-            Practice scope
-          </label>
-          <div className="grid grid-cols-2 gap-2">
-            {(
-              [
-                { id: "subject", label: "Whole subject" },
-                { id: "topic", label: "Single topic" },
-              ] as const
-            ).map((opt) => (
-              <button
-                key={opt.id}
-                type="button"
-                onClick={() => {
-                  setScope(opt.id);
-                  setConflictUnseenOnly(false);
-                }}
-                className={cn(
-                  "min-h-[44px] rounded-[var(--radius-control)] border px-3 text-sm font-medium transition-[background-color,border-color,color] duration-150",
-                  scope === opt.id
-                    ? "border-[var(--color-accent)] bg-[var(--color-accent-tint)] text-[var(--color-accent-ink)]"
-                    : "border-[var(--color-border-strong)] bg-[var(--color-surface-elevated)] text-[var(--color-text-secondary)]"
-                )}
-              >
-                {opt.label}
-              </button>
-            ))}
-          </div>
-
-          {scope === "topic" && activeSubject ? (
-            <div className="flex flex-col gap-2 pt-1">
-              <label
-                htmlFor="topic-select"
-                className="text-xs text-[var(--color-text-muted)]"
-              >
-                Topic
-              </label>
-              <select
-                id="topic-select"
-                value={topicId ?? ""}
-                onChange={(e) => {
-                  setTopicId(Number(e.target.value));
-                  setConflictUnseenOnly(false);
-                }}
-                className="min-h-[44px] w-full rounded-[var(--radius-control)] border border-[var(--color-border-strong)] bg-[var(--color-surface-elevated)] px-3 text-base text-[var(--color-text-primary)]"
-              >
-                {activeSubject.topics.map((t) => (
-                  <option key={t.id} value={t.id}>
-                    {t.name} ({t.questionCount} Qs)
-                  </option>
-                ))}
-              </select>
-            </div>
-          ) : null}
-        </div>
-
-        {/* 3. Live Pool Availability */}
-        <div className="rounded-[var(--radius-control)] border border-[var(--color-border-hairline)] bg-[var(--color-surface-canvas)] p-4">
-          {availabilityQuery.isLoading ? (
-            <SkeletonBlock className="h-12 w-full" />
-          ) : avail ? (
-            <div className="space-y-3">
-              <div className="grid grid-cols-3 gap-2 text-center">
-                <div>
-                  <p className="text-[11px] text-[var(--color-text-muted)]">
-                    Total
-                  </p>
-                  <p className="font-mono-tabular text-lg font-medium text-[var(--color-text-primary)]">
-                    {avail.totalQuestions}
-                  </p>
-                </div>
-                <div>
-                  <p className="text-[11px] text-[var(--color-text-muted)]">
-                    Unseen
-                  </p>
-                  <p className="font-mono-tabular text-lg font-medium text-[var(--color-accent-ink)]">
-                    {avail.unseenQuestions}
-                  </p>
-                </div>
-                <div>
-                  <p className="text-[11px] text-[var(--color-text-muted)]">
-                    Answered
-                  </p>
-                  <p className="font-mono-tabular text-lg font-medium text-[var(--color-text-secondary)]">
-                    {avail.previouslyAnsweredQuestions}
-                  </p>
-                </div>
-              </div>
-
-              {avail.allQuestionsAnswered ? (
-                <div className="flex items-start gap-2 rounded-[var(--radius-keycap)] bg-[var(--color-surface-elevated)] px-3 py-2 text-xs text-[var(--color-text-secondary)]">
-                  <Info size={16} weight="regular" className="mt-0.5 shrink-0 text-[var(--color-accent-ink)]" />
-                  <span>
-                    You have answered all available questions in this pool. Keep
-                    repeats enabled to practice again.
-                  </span>
-                </div>
+      <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-start">
+        {/* Left: Configuration Controls */}
+        <div className="divide-y divide-[var(--color-border-hairline)] rounded-[4px] border border-[var(--color-border-hairline)] bg-[var(--color-surface-elevated)] lg:col-span-8">
+          {/* 1. Subject */}
+          <section className="space-y-3 p-5 sm:p-6">
+            <div className="flex items-center justify-between">
+              <span className="font-mono-tabular text-[11px] font-medium uppercase tracking-wider text-[var(--color-text-muted)]">
+                01 / Subject
+              </span>
+              {activeSubject ? (
+                <span className="font-mono-tabular text-xs text-[var(--color-text-secondary)]">
+                  {activeSubject.questionCount} questions in bank
+                </span>
               ) : null}
             </div>
-          ) : null}
-        </div>
+            <FluidTabs
+              items={subjects.map((s) => ({
+                value: s.id,
+                label: s.name,
+                count: s.code,
+              }))}
+              value={subjectId ?? subjects[0]?.id ?? 0}
+              onChange={(id) => {
+                setSubjectId(id);
+                setConflictUnseenOnly(false);
+              }}
+              layoutId="practice-subject-tabs"
+              ariaLabel="Choose practice subject"
+            />
+          </section>
 
-        {/* 4. Repeat preference */}
-        <label className="flex min-h-[44px] cursor-pointer items-center justify-between gap-4 rounded-[var(--radius-control)] border border-[var(--color-border-hairline)] px-3.5 py-2.5">
-          <span className="space-y-0.5">
-            <span className="block text-sm font-medium text-[var(--color-text-primary)]">
-              Include previously attempted
+          {/* 2. Scope & Topic */}
+          <section className="space-y-4 p-5 sm:p-6">
+            <span className="block font-mono-tabular text-[11px] font-medium uppercase tracking-wider text-[var(--color-text-muted)]">
+              02 / Drill scope
             </span>
-            <span className="block text-xs text-[var(--color-text-muted)]">
-              Turn off to draw only unseen questions
-            </span>
-          </span>
-          <input
-            type="checkbox"
-            checked={includePreviouslyAttempted}
-            onChange={(e) => {
-              setIncludePreviouslyAttempted(e.target.checked);
-              setConflictUnseenOnly(false);
-            }}
-            className="h-5 w-5 accent-[var(--color-accent)]"
-          />
-        </label>
 
-        {/* 5. Question count */}
-        <div className="space-y-2">
-          <label className="text-sm font-medium text-[var(--color-text-primary)]">
-            Question count
-          </label>
-          <div className="grid grid-cols-5 gap-2">
-            {QUESTION_PRESETS.map((count) => {
-              const selected = !attemptAll && questionCount === count;
-              return (
-                <button
-                  key={count}
-                  type="button"
-                  onClick={() => {
-                    setAttemptAll(false);
-                    setQuestionCount(count);
-                  }}
-                  className={cn(
-                    "min-h-[44px] rounded-[var(--radius-control)] border font-mono-tabular text-sm",
-                    selected
-                      ? "border-[var(--color-accent)] bg-[var(--color-accent-tint)] font-medium text-[var(--color-accent-ink)]"
-                      : "border-[var(--color-border-strong)] bg-[var(--color-surface-elevated)] text-[var(--color-text-secondary)]"
-                  )}
+            <FluidTabs
+              items={[
+                { value: "subject", label: "Full subject mix" },
+                { value: "topic", label: "Single syllabus topic" },
+              ]}
+              value={scope}
+              onChange={(val) => {
+                setScope(val);
+                setConflictUnseenOnly(false);
+              }}
+              layoutId="practice-scope-tabs"
+              ariaLabel="Choose drill scope"
+            />
+
+            {scope === "topic" && activeSubject ? (
+              <div className="space-y-1.5 pt-1">
+                <label
+                  htmlFor="practice-topic"
+                  className="text-xs font-medium text-[var(--color-text-secondary)]"
                 >
-                  {count}
-                </button>
-              );
-            })}
-            <button
-              type="button"
-              onClick={() => setAttemptAll(true)}
-              className={cn(
-                "min-h-[44px] rounded-[var(--radius-control)] border text-xs font-medium sm:text-sm",
-                attemptAll
-                  ? "border-[var(--color-accent)] bg-[var(--color-accent-tint)] text-[var(--color-accent-ink)]"
-                  : "border-[var(--color-border-strong)] bg-[var(--color-surface-elevated)] text-[var(--color-text-secondary)]"
-              )}
-            >
-              All
-            </button>
-          </div>
-        </div>
+                  Select topic in {activeSubject.name}
+                </label>
+                <select
+                  id="practice-topic"
+                  value={topicId ?? ""}
+                  onChange={(e) => {
+                    setTopicId(Number(e.target.value));
+                    setConflictUnseenOnly(false);
+                  }}
+                  className="h-11 w-full rounded-[4px] border border-[var(--color-border-strong)] bg-[var(--color-surface-canvas)] px-3 text-sm text-[var(--color-text-primary)]"
+                >
+                  {activeSubject.topics.map((t) => (
+                    <option key={t.id} value={t.id}>
+                      {t.name} ({t.questionCount} Qs)
+                    </option>
+                  ))}
+                </select>
+              </div>
+            ) : null}
+          </section>
 
-        {/* 6. Time limit */}
-        <div className="space-y-2">
-          <label className="text-sm font-medium text-[var(--color-text-primary)]">
-            Time limit (minutes)
-          </label>
-          <div className="grid grid-cols-4 gap-2">
-            {TIME_PRESETS.map((mins) => (
+          {/* 3. Question Count */}
+          <section className="space-y-3 p-5 sm:p-6">
+            <div className="flex items-center justify-between">
+              <span className="font-mono-tabular text-[11px] font-medium uppercase tracking-wider text-[var(--color-text-muted)]">
+                03 / Question volume
+              </span>
               <button
-                key={mins}
                 type="button"
-                onClick={() => setTimeLimitMinutes(mins)}
+                onClick={() => setAttemptAll((prev) => !prev)}
                 className={cn(
-                  "min-h-[44px] rounded-[var(--radius-control)] border font-mono-tabular text-sm",
-                  timeLimitMinutes === mins
-                    ? "border-[var(--color-accent)] bg-[var(--color-accent-tint)] font-medium text-[var(--color-accent-ink)]"
-                    : "border-[var(--color-border-strong)] bg-[var(--color-surface-elevated)] text-[var(--color-text-secondary)]"
+                  "rounded-[3px] px-2 py-1 font-mono-tabular text-[11px] font-medium transition-colors",
+                  attemptAll
+                    ? "bg-[var(--color-accent)] text-white"
+                    : "border border-[var(--color-border-strong)] text-[var(--color-text-secondary)] hover:text-[var(--color-text-primary)]"
                 )}
               >
-                {mins}m
+                {attemptAll ? "All available selected" : "Attempt all available"}
               </button>
-            ))}
-          </div>
+            </div>
+
+            {!attemptAll ? (
+              <div className="grid grid-cols-4 gap-2">
+                {QUESTION_PRESETS.map((preset) => {
+                  const active = questionCount === preset;
+                  return (
+                    <button
+                      key={preset}
+                      type="button"
+                      onClick={() => setQuestionCount(preset)}
+                      className={cn(
+                        "h-11 rounded-[4px] border font-mono-tabular text-sm font-medium transition-colors",
+                        active
+                          ? "border-[var(--color-accent)] bg-[var(--color-accent-tint)] text-[var(--color-accent-ink)]"
+                          : "border-[var(--color-border-hairline)] bg-[var(--color-surface-canvas)] text-[var(--color-text-secondary)] hover:border-[var(--color-border-strong)] hover:text-[var(--color-text-primary)]"
+                      )}
+                    >
+                      {preset} Qs
+                    </button>
+                  );
+                })}
+              </div>
+            ) : (
+              <p className="text-xs text-[var(--color-text-secondary)]">
+                Will include every eligible question from the selected pool (
+                <span className="font-mono-tabular font-medium text-[var(--color-text-primary)]">
+                  {eligibleCount}
+                </span>{" "}
+                available).
+              </p>
+            )}
+          </section>
+
+          {/* 4. Time Limit & Unseen Toggle */}
+          <section className="space-y-4 p-5 sm:p-6">
+            <span className="block font-mono-tabular text-[11px] font-medium uppercase tracking-wider text-[var(--color-text-muted)]">
+              04 / Countdown & question pool
+            </span>
+
+            <div className="grid grid-cols-4 gap-2">
+              {TIME_PRESETS.map((mins) => {
+                const active = timeLimitMinutes === mins;
+                return (
+                  <button
+                    key={mins}
+                    type="button"
+                    onClick={() => setTimeLimitMinutes(mins)}
+                    className={cn(
+                      "h-11 rounded-[4px] border font-mono-tabular text-sm font-medium transition-colors",
+                      active
+                        ? "border-[var(--color-accent)] bg-[var(--color-accent-tint)] text-[var(--color-accent-ink)]"
+                        : "border-[var(--color-border-hairline)] bg-[var(--color-surface-canvas)] text-[var(--color-text-secondary)] hover:border-[var(--color-border-strong)] hover:text-[var(--color-text-primary)]"
+                    )}
+                  >
+                    {mins}m
+                  </button>
+                );
+              })}
+            </div>
+
+            <label className="flex cursor-pointer items-start gap-3 rounded-[4px] border border-[var(--color-border-hairline)] bg-[var(--color-surface-canvas)] p-3.5">
+              <input
+                type="checkbox"
+                checked={!includePreviouslyAttempted}
+                onChange={(e) => {
+                  setIncludePreviouslyAttempted(!e.target.checked);
+                  setConflictUnseenOnly(false);
+                }}
+                className="mt-0.5 h-4 w-4 accent-[var(--color-accent)]"
+              />
+              <span className="space-y-0.5 text-xs">
+                <span className="block font-medium text-[var(--color-text-primary)]">
+                  Unseen questions only
+                </span>
+                <span className="block text-[var(--color-text-secondary)]">
+                  Exclude stems you have already answered in earlier attempts.
+                </span>
+              </span>
+            </label>
+          </section>
         </div>
 
-        {/* 409 Unseen-Only Conflict Recovery */}
-        {conflictUnseenOnly ? (
-          <div
-            role="alert"
-            className="flex flex-col gap-3 rounded-[var(--radius-control)] border border-[var(--color-status-warn)]/25 bg-[var(--color-status-warn-bg)] p-4 text-xs text-[var(--color-status-warn)]"
-          >
-            <div className="flex items-start gap-2">
-              <WarningCircle size={18} weight="regular" className="shrink-0" />
-              <span>
-                No unseen questions remain in this pool. Enable repeats to start
-                a review drill with previously answered questions.
-              </span>
-            </div>
-            <Button
-              size="sm"
-              onClick={() => {
-                setIncludePreviouslyAttempted(true);
-                startMutation.mutate(true);
-              }}
-              disabled={startMutation.isPending}
-              className="w-full sm:w-auto"
-            >
-              Include repeats and start
-            </Button>
-          </div>
-        ) : startMutation.isError ? (
-          <div
-            role="alert"
-            className="rounded-[var(--radius-control)] border border-[var(--color-status-fail)]/25 bg-[var(--color-status-fail-bg)] px-3.5 py-2.5 text-xs text-[var(--color-status-fail)]"
-          >
-            {startMutation.error instanceof ApiError
-              ? startMutation.error.detail
-              : "Unable to start attempt."}
-          </div>
-        ) : null}
+        {/* Right: Deep Emerald-Teal Session Dossier Ticket */}
+        <aside className="space-y-4 lg:sticky lg:top-8 lg:col-span-4">
+          <div className="rounded-[4px] bg-gradient-to-br from-[#0F766E] to-[#0B5A54] p-6 text-white">
+            <p className="font-mono-tabular text-[11px] uppercase tracking-[0.14em] text-white/70">
+              Session brief
+            </p>
+            <h2 className="font-display mt-1 text-2xl font-medium">
+              {activeSubject?.name ?? "Select a subject"}
+            </h2>
+            <p className="mt-1 text-xs text-white/80">
+              {activeTopic ? activeTopic.name : "Full subject mixed syllabus"}
+            </p>
 
-        <Button
-          size="lg"
-          className="w-full"
-          disabled={
-            !subjectId ||
-            startMutation.isPending ||
-            (avail !== undefined && avail.totalQuestions === 0)
-          }
-          onClick={() => startMutation.mutate(undefined)}
-        >
-          {startMutation.isPending
-            ? "Preparing questions..."
-            : eligibleCount === 0 && avail && !includePreviouslyAttempted
-              ? "No unseen questions left"
-              : "Start timed practice"}
-          <ArrowRight size={18} weight="regular" />
-        </Button>
-      </DoubleBezel>
-    </div>
+            <dl className="mt-6 space-y-3 border-y border-white/15 py-4 text-xs">
+              <div className="flex items-center justify-between">
+                <dt className="inline-flex items-center gap-1.5 text-white/75">
+                  <Stack size={14} weight="regular" />
+                  <span>Eligible pool</span>
+                </dt>
+                <dd className="font-mono-tabular font-medium">
+                  {availabilityQuery.isLoading ? "…" : `${eligibleCount} Qs`}
+                </dd>
+              </div>
+              <div className="flex items-center justify-between">
+                <dt className="text-white/75">Unseen remaining</dt>
+                <dd className="font-mono-tabular font-medium">
+                  {avail ? `${avail.unseenQuestions} / ${avail.totalQuestions}` : "—"}
+                </dd>
+              </div>
+              <div className="flex items-center justify-between">
+                <dt className="inline-flex items-center gap-1.5 text-white/75">
+                  <Clock size={14} weight="regular" />
+                  <span>Target pace</span>
+                </dt>
+                <dd className="font-mono-tabular font-medium">
+                  {secondsPerQuestion > 0 ? `${secondsPerQuestion}s / Q` : "—"}
+                </dd>
+              </div>
+            </dl>
+
+            <div className="mt-5">
+              <button
+                type="button"
+                disabled={
+                  !subjectId ||
+                  startMutation.isPending ||
+                  eligibleCount === 0
+                }
+                onClick={() => startMutation.mutate(undefined)}
+                className="inline-flex h-11 w-full items-center justify-center gap-2 rounded-[4px] bg-white px-4 text-sm font-medium text-[#0B5A54] transition-colors hover:bg-white/90 disabled:cursor-not-allowed disabled:opacity-50"
+              >
+                {startMutation.isPending ? (
+                  "Starting session..."
+                ) : (
+                  <KineticLabel
+                    text={`Launch ${targetQuestions || questionCount}-Q drill`}
+                    hoverText="Enter CBT exam →"
+                  />
+                )}
+              </button>
+            </div>
+
+            {secondsPerQuestion > 0 && secondsPerQuestion <= 40 ? (
+              <p className="mt-3 flex items-center gap-1.5 text-[11px] text-white/75">
+                <Info size={14} weight="regular" className="shrink-0" />
+                <span>Matches real UTME speed-accuracy pace (≤ 40s/Q).</span>
+              </p>
+            ) : null}
+          </div>
+
+          {conflictUnseenOnly ? (
+            <div
+              role="alert"
+              className="space-y-3 rounded-[4px] border border-[var(--color-status-warn)]/30 bg-[var(--color-status-warn-bg)] p-4 text-xs text-[var(--color-status-warn)]"
+            >
+              <div className="flex items-start gap-2">
+                <WarningCircle size={16} weight="regular" className="mt-0.5 shrink-0" />
+                <p>
+                  You have already answered every question in this selection.
+                  Allow repeats to drill this pool again.
+                </p>
+              </div>
+              <Button
+                type="button"
+                size="sm"
+                variant="secondary"
+                onClick={() => {
+                  setIncludePreviouslyAttempted(true);
+                  startMutation.mutate(true);
+                }}
+              >
+                <span>Include answered questions</span>
+                <ArrowRight size={14} weight="regular" />
+              </Button>
+            </div>
+          ) : startMutation.isError ? (
+            <div
+              role="alert"
+              className="rounded-[4px] border border-[var(--color-status-fail)]/25 bg-[var(--color-status-fail-bg)] p-3.5 text-xs text-[var(--color-status-fail)]"
+            >
+              {startMutation.error instanceof ApiError
+                ? startMutation.error.detail
+                : "Could not start this practice session."}
+            </div>
+          ) : null}
+        </aside>
+      </div>
+    </PageReveal>
   );
 }
 
-export default function NewPracticePage() {
+export default function PracticeNewPage() {
   return (
     <Suspense>
       <PracticeConfigurator />

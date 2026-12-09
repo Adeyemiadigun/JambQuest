@@ -7,6 +7,10 @@ interface DoubleBezelProps {
   innerClassName?: string;
 }
 
+/**
+ * Editorial architectural sheet — razor-sharp 4px corners, single hairline border,
+ * crisp white paper surface. Replaces legacy nested grey-on-white bezel boxes.
+ */
 export function DoubleBezel({
   children,
   className,
@@ -15,18 +19,12 @@ export function DoubleBezel({
   return (
     <div
       className={cn(
-        "rounded-[var(--radius-shell)] border border-[var(--color-border-hairline)] bg-[var(--color-surface-subtle)] p-1.5",
-        className
+        "rounded-[4px] border border-[var(--color-border-hairline)] bg-[var(--color-surface-elevated)]",
+        className,
+        innerClassName
       )}
     >
-      <div
-        className={cn(
-          "rounded-[var(--radius-core)] border border-[var(--color-border-hairline)] bg-[var(--color-surface-elevated)] shadow-[var(--shadow-subtle)]",
-          innerClassName
-        )}
-      >
-        {children}
-      </div>
+      {children}
     </div>
   );
 }

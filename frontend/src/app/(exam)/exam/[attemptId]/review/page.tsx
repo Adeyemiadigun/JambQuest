@@ -22,6 +22,7 @@ import type { ErrorCategory, QuestionResult } from "@/types/api";
 import { cn, formatDurationSeconds, formatPercent } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
 import { DoubleBezel } from "@/components/shared/surfaces";
+import { FluidTabs, MasteryRing } from "@/components/shared/atelier-ui";
 import { ErrorState, SkeletonBlock } from "@/components/shared/states";
 import { MockSummaryPanel } from "@/components/review/mock-summary-panel";
 
@@ -192,53 +193,71 @@ export default function ExamReviewPage() {
       {/* UTME Mock Summary Panel (if mock) */}
       {mockSummary ? <MockSummaryPanel summary={mockSummary} /> : null}
 
-      {/* Standard Score & Mistake Summary */}
-      <DoubleBezel
-        innerClassName={cn(
-          "space-y-4 p-5 sm:p-6",
-          passed && !mockSummary && "aurora-milestone-wash"
+      {/* Editorial Verdict Dossier */}
+      <section
+        className={cn(
+          "rounded-[4px] p-6 sm:p-7",
+          passed
+            ? "bg-gradient-to-br from-[#0F766E] to-[#0B5A54] text-white"
+            : "border border-[var(--color-border-hairline)] bg-[var(--color-surface-elevated)] text-[var(--color-text-primary)]"
         )}
       >
-        <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
-          <div>
-            <p className="text-xs text-[var(--color-text-muted)]">
-              Attempt #{attemptId} result
-            </p>
-            <h1 className="font-display text-4xl font-medium text-[var(--color-text-primary)]">
-              <span className="font-mono-tabular">
-                {score} / {totalQuestions}
-              </span>{" "}
-              <span className="text-2xl text-[var(--color-text-secondary)]">
-                ({formatPercent(percentage)})
+        <div className="flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
+          <div className="flex items-center gap-5">
+            <MasteryRing
+              value={percentage}
+              size={92}
+              strokeWidth={6}
+              label={formatPercent(percentage)}
+              sublabel={passed ? "Mastered" : "Review"}
+              inverted={passed}
+            />
+            <div className="space-y-1">
+              <p
+                className={cn(
+                  "font-mono-tabular text-[11px] uppercase tracking-[0.14em]",
+                  passed ? "text-white/75" : "text-[var(--color-text-muted)]"
+                )}
+              >
+                Attempt #{attemptId} verdict
+              </p>
+              <h1 className="font-display text-3xl font-medium sm:text-4xl">
+                <span className="font-mono-tabular">
+                  {score} / {totalQuestions}
+                </span>
+              </h1>
+              <span
+                className={cn(
+                  "inline-flex items-center gap-1.5 font-mono-tabular text-xs font-medium",
+                  passed ? "text-white/90" : "text-[var(--color-status-warn)]"
+                )}
+              >
+                {passed ? (
+                  <CheckCircle size={15} weight="regular" />
+                ) : (
+                  <XCircle size={15} weight="regular" />
+                )}
+                {passed ? "Passed 60% mastery line" : "Below 60% mastery line"}
               </span>
-            </h1>
+            </div>
           </div>
 
-          <span
-            className={cn(
-              "inline-flex w-fit items-center gap-1.5 rounded-[var(--radius-keycap)] px-3 py-1.5 text-xs font-medium",
-              passed
-                ? "bg-[var(--color-status-pass-bg)] text-[var(--color-status-pass)]"
-                : "bg-[var(--color-status-fail-bg)] text-[var(--color-status-fail)]"
-            )}
-          >
-            {passed ? (
-              <CheckCircle size={16} weight="regular" />
-            ) : (
-              <XCircle size={16} weight="regular" />
-            )}
-            {passed ? "Passed (≥ 60%)" : "Below 60% mastery"}
-          </span>
+          {submitRes ? (
+            <div
+              className={cn(
+                "flex flex-wrap gap-3 border-t pt-3 font-mono-tabular text-xs sm:border-t-0 sm:pt-0",
+                passed
+                  ? "border-white/15 text-white/80"
+                  : "border-[var(--color-border-hairline)] text-[var(--color-text-secondary)]"
+              )}
+            >
+              <span>+{submitRes.newMistakesCount} new mistakes</span>
+              <span>· {submitRes.updatedMistakesCount} updated</span>
+              <span>· {submitRes.resolvedMistakesCount} resolved</span>
+            </div>
+          ) : null}
         </div>
-
-        {submitRes ? (
-          <div className="flex flex-wrap gap-3 border-t border-[var(--color-border-hairline)] pt-4 font-mono-tabular text-xs text-[var(--color-text-secondary)]">
-            <span>+{submitRes.newMistakesCount} new mistakes</span>
-            <span>· {submitRes.updatedMistakesCount} updated</span>
-            <span>· {submitRes.resolvedMistakesCount} resolved</span>
-          </div>
-        ) : null}
-      </DoubleBezel>
+      </section>
 
       {/* Tier 2 On-Demand Smart Retake Callout */}
       {submitRes?.recommendSmartRetake && cachedSnapshot?.meta.subjectId ? (
@@ -297,40 +316,31 @@ export default function ExamReviewPage() {
         </section>
       ) : null}
 
-      {/* Question Filter Pills */}
-      <div className="flex snap-x gap-2 overflow-x-auto pb-1">
-        {(
-          [
-            { id: "all", label: `All (${results.length})` },
-            {
-              id: "incorrect",
-              label: `Incorrect (${results.filter((r) => !r.isCorrect).length})`,
-            },
-            {
-              id: "correct",
-              label: `Correct (${results.filter((r) => r.isCorrect).length})`,
-            },
-            {
-              id: "slow",
-              label: `Slow ≥ 40s (${results.filter((r) => r.timeTakenSeconds >= 40).length})`,
-            },
-          ] as const
-        ).map((tab) => (
-          <button
-            key={tab.id}
-            type="button"
-            onClick={() => setFilter(tab.id)}
-            className={cn(
-              "min-h-[40px] shrink-0 snap-start rounded-[var(--radius-control)] border px-3.5 text-xs font-medium",
-              filter === tab.id
-                ? "border-[var(--color-accent)] bg-[var(--color-accent-tint)] text-[var(--color-accent-ink)]"
-                : "border-[var(--color-border-hairline)] bg-[var(--color-surface-elevated)] text-[var(--color-text-secondary)]"
-            )}
-          >
-            {tab.label}
-          </button>
-        ))}
-      </div>
+      {/* Spring-Animated Question Filter Tabs */}
+      <FluidTabs
+        items={[
+          { value: "all" as const, label: "All", count: results.length },
+          {
+            value: "incorrect" as const,
+            label: "Incorrect",
+            count: results.filter((r) => !r.isCorrect).length,
+          },
+          {
+            value: "correct" as const,
+            label: "Correct",
+            count: results.filter((r) => r.isCorrect).length,
+          },
+          {
+            value: "slow" as const,
+            label: "Slow ≥ 40s",
+            count: results.filter((r) => r.timeTakenSeconds >= 40).length,
+          },
+        ]}
+        value={filter}
+        onChange={setFilter}
+        layoutId="review-filter-tabs"
+        ariaLabel="Filter reviewed questions"
+      />
 
       {/* Question-by-Question Review */}
       <div className="space-y-4">
