@@ -14,9 +14,10 @@ import { syllabusApi } from "@/lib/api/syllabus";
 import { attemptsApi } from "@/lib/api/attempts";
 import { ApiError } from "@/lib/api/client";
 import { queryKeys } from "@/lib/query-keys";
-import { cn } from "@/lib/utils";
+import { cn, formatTopicName } from "@/lib/utils";
 import { Button, KineticLabel } from "@/components/ui/button";
 import { EditorialHeader, FluidTabs } from "@/components/shared/atelier-ui";
+import { TopicPicker } from "@/components/shared/topic-picker";
 import { PageReveal } from "@/components/shared/motion";
 import { ErrorState, SkeletonBlock } from "@/components/shared/states";
 
@@ -219,28 +220,18 @@ function PracticeConfigurator() {
             />
 
             {scope === "topic" && activeSubject ? (
-              <div className="space-y-1.5 pt-1">
-                <label
-                  htmlFor="practice-topic"
-                  className="text-xs font-medium text-[var(--color-text-secondary)]"
-                >
-                  Select topic in {activeSubject.name}
-                </label>
-                <select
-                  id="practice-topic"
-                  value={topicId ?? ""}
-                  onChange={(e) => {
-                    setTopicId(Number(e.target.value));
+              <div className="pt-1">
+                <TopicPicker
+                  label={`Topic in ${activeSubject.name}`}
+                  topics={activeSubject.topics}
+                  value={topicId}
+                  onChange={(nextId) => {
+                    setTopicId(nextId);
                     setConflictUnseenOnly(false);
                   }}
-                  className="h-11 w-full rounded-[4px] border border-[var(--color-border-strong)] bg-[var(--color-surface-canvas)] px-3 text-sm text-[var(--color-text-primary)]"
-                >
-                  {activeSubject.topics.map((t) => (
-                    <option key={t.id} value={t.id}>
-                      {t.name} ({t.questionCount} Qs)
-                    </option>
-                  ))}
-                </select>
+                  allowAll={false}
+                  placeholder={`Select a ${activeSubject.name} topic...`}
+                />
               </div>
             ) : null}
           </section>
@@ -356,7 +347,7 @@ function PracticeConfigurator() {
               {activeSubject?.name ?? "Select a subject"}
             </h2>
             <p className="mt-1 text-xs text-white/80">
-              {activeTopic ? activeTopic.name : "Full subject mixed syllabus"}
+              {activeTopic ? formatTopicName(activeTopic.name) : "Full subject mixed syllabus"}
             </p>
 
             <dl className="mt-6 space-y-3 border-y border-white/15 py-4 text-xs">
