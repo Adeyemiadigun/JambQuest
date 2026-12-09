@@ -10,7 +10,7 @@
 
 ## Global Constraints
 
-- **Backend only:** the current repository contains no frontend project.
+- **Backend + frontend:** the student frontend is present under `frontend/` (Next.js 15 App Router).
 - Subject-wide attempts have `TopicId = null`; topic attempts have a `TopicId` that belongs to the selected `SubjectId`.
 - The configured default sample size is **20** questions; an explicit count is capped at eligible questions; `AttemptAll` selects the entire eligible pool and cannot be combined with `QuestionCount`.
 - `IncludePreviouslyAttempted` defaults to `true`; prior-attempt status is based on submitted answers in completed attempts only.

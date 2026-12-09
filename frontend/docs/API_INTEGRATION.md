@@ -70,7 +70,30 @@
 | `GET` | `/analytics/subjects/{subjectId}/hot-topics` | `?limit=10` | `200` `HotTopicDto[]` |
 | `GET` | `/analytics/subjects/{subjectId}/overdue-topics` | `?limit=10` | `200` `OverdueTopicDto[]` |
 | `GET` | `/analytics/subjects/{subjectId}/question-models` | `?page=1&pageSize=20` | `PagedResult<QuestionModelDto>` |
+| `GET` | `/analytics/metrics/score-trend` | `MetricQuery` | `200` `MetricTrendResponse<ScoreTrendDto>` |
+| `GET` | `/analytics/metrics/attempt-volume` | `MetricQuery` | `200` `MetricTrendResponse<AttemptVolumeDto>` |
+| `GET` | `/analytics/metrics/accuracy-trend` | `MetricQuery` | `200` `MetricTrendResponse<AccuracyTrendDto>` |
+| `GET` | `/analytics/metrics/study-time` | `MetricQuery` | `200` `MetricTrendResponse<StudyTimeDto>` |
+| `GET` | `/analytics/metrics/mastery-by-topic` | `?subjectId&fromUtc&toUtc` | `200` `MasteryByTopicResponse` |
 | `POST` | `/reports/questions/{questionId}` | `{ reason, description? }` | `204` |
+
+#### Student metric graphs (`/analytics/metrics/*`)
+
+All five routes are user-scoped and share one filter contract (`MetricQuery` in `lib/api/learning.ts`):
+
+| Param | Values | Default | Notes |
+|---|---|---|---|
+| `subjectId` | int | — | omit for all subjects |
+| `topicId` | int | — | requires `subjectId`; `400 InvalidTopic` if the topic belongs to another subject |
+| `fromUtc` / `toUtc` | ISO UTC | last 30 days | `toUtc` is expanded to end-of-day, so a date-only value covers the whole day |
+| `granularity` | `day` \| `week` \| `month` | `day` | invalid → `400 InvalidGranularity` |
+| `attemptType` | `practice` \| `mock` \| `all` | `practice` | `practice` excludes `utme_mock` |
+| `outcome` | `passed` \| `failed` \| `all` | `all` | score-trend only |
+
+- Buckets are **zero-filled** across the requested range, so Recharts always gets a continuous series. Period keys: `yyyy-MM-dd`, `W05-2026` (ISO week + ISO year), `yyyy-MM`.
+- Pass mark is **60%** everywhere.
+- `mastery-by-topic` accepts only `subjectId` / `fromUtc` / `toUtc`, returns best score per topic ordered descending, and `404`s for an unknown subject.
+- Chart mapping on `/analytics`: score trend → line + 60% reference line, attempt volume → stacked bar (passed/failed), accuracy → line, study time → area, mastery → horizontal bars.
 
 ---
 
@@ -129,10 +152,12 @@ export const queryKeys = {
   errorTaxonomy: ['analytics', 'error-taxonomy'] as const,
   subjectAnalytics: (subjectId: number, kind: string, extra?: unknown) =>
     ['analytics', 'subject', subjectId, kind, extra ?? null] as const,
+  studentMetric: (kind: string, filters: Record<string, unknown>) =>
+    ['analytics', 'metrics', kind, filters] as const,
 };
 ```
 
 ### Mutation Invalidation Rules
-- **`submitAttempt`:** Invalidate `['dashboard']`, `['attempts', 'history']`, `['mistakes']`, `['mocks', 'history']`, `['questions', 'availability']`, `['prerequisites', 'weak-foundations']`.
+- **`submitAttempt`:** Invalidate `['dashboard']`, `['attempts', 'history']`, `['mistakes']`, `['mocks', 'history']`, `['questions', 'availability']`, `['prerequisites', 'weak-foundations']`, `['analytics', 'metrics']`.
 - **`tagAnswerError`:** Invalidate `['dashboard']`, `['analytics', 'error-taxonomy']`.
 - **`logout` / `logoutAll`:** `queryClient.clear()`.

@@ -78,9 +78,10 @@ Mastery rule: a topic is mastered at **60% or higher**. Topic-specific practice 
 - `GET /api/v1/attempts/{attemptId}` — attempt detail (review screen)
 - `GET /api/v1/study-notes/topic/{topicId}` — topic study note
 
-> **API contract note:** the start-attempt handler interprets its optional topic selector as a `TopicId`, but the current request DTO still names that JSON property `SubtopicId`. Rename that property before clients adopt the topic-based request contract.
-- `GET /api/streak` — user streak status
-- `POST /api/questions/{id}/report` — flag a bad question/answer key
+> **Authoritative endpoint list:** see [`API_ALL_ENDPOINTS.md`](API_ALL_ENDPOINTS.md). The start-attempt request uses `topicId` (nullable for subject-wide attempts).
+
+- `GET /api/v1/attempts/dashboard` — streak, mastery, weak topics and diagnostics (includes `currentStreak` / `longestStreak`)
+- `POST /api/v1/reports/questions/{questionId}` — flag a bad question/answer key
 
 ---
 

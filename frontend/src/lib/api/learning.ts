@@ -1,16 +1,25 @@
 import { apiRequest } from "./client";
 import type {
+  AccuracyTrendBucket,
+  AttemptVolumeBucket,
   ErrorTaxonomyDto,
   HotTopicDto,
+  MasteryByTopicResponse,
+  MetricAttemptType,
+  MetricGranularity,
+  MetricOutcome,
+  MetricTrendResponse,
   MistakeBankCountsDto,
   MistakeBankItemDto,
   MistakeStatusFilter,
   OverdueTopicDto,
   PagedResult,
   QuestionModelDto,
+  ScoreTrendBucket,
   StartUtmeMockRequest,
   StartUtmeMockResponse,
   StudyNoteDto,
+  StudyTimeBucket,
   TopicPrerequisiteDto,
   TopicTrendDto,
   UtmeMockSummaryDto,
@@ -98,4 +107,80 @@ export const analyticsApi = {
         query: { page, pageSize },
       }
     ),
+};
+
+interface MetricQuery {
+  subjectId?: number | null;
+  topicId?: number | null;
+  fromUtc?: string | null;
+  toUtc?: string | null;
+  granularity?: MetricGranularity;
+  attemptType?: MetricAttemptType;
+  outcome?: MetricOutcome;
+}
+
+function toMetricQuery(filters: MetricQuery) {
+  return {
+    subjectId: filters.subjectId ?? undefined,
+    topicId: filters.topicId ?? undefined,
+    fromUtc: filters.fromUtc ?? undefined,
+    toUtc: filters.toUtc ?? undefined,
+    granularity: filters.granularity ?? "day",
+    attemptType: filters.attemptType ?? "practice",
+  };
+}
+
+export const metricsApi = {
+  getScoreTrend: (filters: MetricQuery = {}) =>
+    apiRequest<MetricTrendResponse<ScoreTrendBucket>>(
+      "/analytics/metrics/score-trend",
+      {
+        method: "GET",
+        query: {
+          ...toMetricQuery(filters),
+          outcome: filters.outcome ?? "all",
+        },
+      }
+    ),
+
+  getAttemptVolume: (filters: MetricQuery = {}) =>
+    apiRequest<MetricTrendResponse<AttemptVolumeBucket>>(
+      "/analytics/metrics/attempt-volume",
+      {
+        method: "GET",
+        query: toMetricQuery(filters),
+      }
+    ),
+
+  getAccuracyTrend: (filters: MetricQuery = {}) =>
+    apiRequest<MetricTrendResponse<AccuracyTrendBucket>>(
+      "/analytics/metrics/accuracy-trend",
+      {
+        method: "GET",
+        query: toMetricQuery(filters),
+      }
+    ),
+
+  getStudyTime: (filters: MetricQuery = {}) =>
+    apiRequest<MetricTrendResponse<StudyTimeBucket>>(
+      "/analytics/metrics/study-time",
+      {
+        method: "GET",
+        query: toMetricQuery(filters),
+      }
+    ),
+
+  getMasteryByTopic: (filters: {
+    subjectId?: number | null;
+    fromUtc?: string | null;
+    toUtc?: string | null;
+  } = {}) =>
+    apiRequest<MasteryByTopicResponse>("/analytics/metrics/mastery-by-topic", {
+      method: "GET",
+      query: {
+        subjectId: filters.subjectId ?? undefined,
+        fromUtc: filters.fromUtc ?? undefined,
+        toUtc: filters.toUtc ?? undefined,
+      },
+    }),
 };

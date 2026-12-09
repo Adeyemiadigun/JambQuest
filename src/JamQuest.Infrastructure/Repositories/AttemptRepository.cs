@@ -1,3 +1,4 @@
+using System.Globalization;
 using JamQuest.Application.Interfaces;
 using JamQuest.Domain.Entities;
 using JamQuest.Domain.Services;
@@ -370,4 +371,324 @@ internal sealed class AttemptRepository : Repository<Attempt>, IAttemptRepositor
             .Where(a => a.UserId == userId && a.TopicId == topicId && a.CompletedAt.HasValue)
             .OrderByDescending(a => a.StartedAt)
             .ToListAsync(ct);
+
+    public async Task<List<ScoreTrendDto>> GetScoreTrendAsync(
+        int userId,
+        int? subjectId,
+        int? topicId,
+        DateTime fromUtc,
+        DateTime toUtc,
+        string granularity,
+        string attemptType,
+        string outcome,
+        CancellationToken ct = default)
+    {
+        var query = BuildAttemptQuery(userId, subjectId, topicId, fromUtc, toUtc, attemptType, outcome);
+
+        var attempts = await query
+            .OrderBy(a => a.CompletedAt)
+            .ToListAsync(ct);
+
+        var grouped = attempts
+            .GroupBy(a => GetBucketKey(a.CompletedAt!.Value, granularity))
+            .OrderBy(g => g.Key)
+            .Select(g => new ScoreTrendDto(
+                g.Key,
+                Math.Round(g.Average(a => (double)a.Score / a.TotalQuestions * 100.0), 1),
+                g.Count(),
+                g.Sum(a => a.TotalQuestions)))
+            .ToList();
+
+        return FillScoreBuckets(grouped, fromUtc, toUtc, granularity);
+    }
+
+    public async Task<List<AttemptVolumeDto>> GetAttemptVolumeAsync(
+        int userId,
+        int? subjectId,
+        int? topicId,
+        DateTime fromUtc,
+        DateTime toUtc,
+        string granularity,
+        string attemptType,
+        CancellationToken ct = default)
+    {
+        var query = BuildAttemptQuery(userId, subjectId, topicId, fromUtc, toUtc, attemptType, "all");
+
+        var attempts = await query
+            .OrderBy(a => a.CompletedAt)
+            .ToListAsync(ct);
+
+        var grouped = attempts
+            .GroupBy(a => GetBucketKey(a.CompletedAt!.Value, granularity))
+            .OrderBy(g => g.Key)
+            .Select(g => new AttemptVolumeDto(
+                g.Key,
+                g.Count(),
+                g.Count(a => (double)a.Score / a.TotalQuestions * 100.0 >= 60.0),
+                g.Count(a => (double)a.Score / a.TotalQuestions * 100.0 < 60.0)))
+            .ToList();
+
+        return FillVolumeBuckets(grouped, fromUtc, toUtc, granularity);
+    }
+
+    public async Task<List<AccuracyTrendDto>> GetAccuracyTrendAsync(
+        int userId,
+        int? subjectId,
+        int? topicId,
+        DateTime fromUtc,
+        DateTime toUtc,
+        string granularity,
+        string attemptType,
+        CancellationToken ct = default)
+    {
+        var query = Db.AttemptAnswers
+            .AsNoTracking()
+            .Where(a => a.Attempt.UserId == userId
+                && a.Attempt.CompletedAt.HasValue
+                && a.Attempt.CompletedAt.Value >= fromUtc
+                && a.Attempt.CompletedAt.Value <= toUtc.AddDays(1).AddTicks(-1)
+                && a.Attempt.TotalQuestions > 0
+                && a.SelectedOptionId.HasValue);
+
+        if (attemptType == "practice")
+            query = query.Where(a => a.Attempt.AttemptType != "utme_mock");
+        else if (attemptType == "mock")
+            query = query.Where(a => a.Attempt.AttemptType == "utme_mock");
+
+        if (subjectId.HasValue)
+            query = query.Where(a => a.Attempt.SubjectId == subjectId.Value);
+
+        if (topicId.HasValue)
+            query = query.Where(a => a.Question.TopicId == topicId.Value);
+
+        var answers = await query
+            .OrderBy(a => a.Attempt.CompletedAt)
+            .ToListAsync(ct);
+
+        var grouped = answers
+            .GroupBy(a => GetBucketKey(a.Attempt.CompletedAt!.Value, granularity))
+            .OrderBy(g => g.Key)
+            .Select(g => new AccuracyTrendDto(
+                g.Key,
+                g.Count() == 0 ? 0 : Math.Round(g.Count(a => a.IsCorrect) * 100.0 / g.Count(), 1),
+                g.Count(),
+                g.Count(a => a.IsCorrect)))
+            .ToList();
+
+        return FillAccuracyBuckets(grouped, fromUtc, toUtc, granularity);
+    }
+
+    public async Task<List<StudyTimeDto>> GetStudyTimeAsync(
+        int userId,
+        int? subjectId,
+        int? topicId,
+        DateTime fromUtc,
+        DateTime toUtc,
+        string granularity,
+        string attemptType,
+        CancellationToken ct = default)
+    {
+        var query = Db.Attempts
+            .AsNoTracking()
+            .Where(a => a.UserId == userId
+                && a.CompletedAt.HasValue
+                && a.CompletedAt.Value >= fromUtc
+                && a.CompletedAt.Value <= toUtc.AddDays(1).AddTicks(-1)
+                && a.TimeSpentSeconds > 0);
+
+        if (attemptType == "practice")
+            query = query.Where(a => a.AttemptType != "utme_mock");
+        else if (attemptType == "mock")
+            query = query.Where(a => a.AttemptType == "utme_mock");
+
+        if (subjectId.HasValue)
+            query = query.Where(a => a.SubjectId == subjectId.Value);
+
+        if (topicId.HasValue)
+            query = query.Where(a => a.TopicId == topicId.Value
+                || (a.TopicId == null && a.SelectedQuestions.Any(aq => aq.Question.TopicId == topicId.Value)));
+
+        var attempts = await query
+            .OrderBy(a => a.CompletedAt)
+            .ToListAsync(ct);
+
+        var grouped = attempts
+            .GroupBy(a => GetBucketKey(a.CompletedAt!.Value, granularity))
+            .OrderBy(g => g.Key)
+            .Select(g => new StudyTimeDto(
+                g.Key,
+                g.Sum(a => a.TimeSpentSeconds),
+                g.Count()))
+            .ToList();
+
+        return FillStudyTimeBuckets(grouped, fromUtc, toUtc, granularity);
+    }
+
+    public async Task<List<MasteryByTopicDto>> GetMasteryByTopicAsync(
+        int userId,
+        int? subjectId,
+        DateTime fromUtc,
+        DateTime toUtc,
+        CancellationToken ct = default)
+    {
+        var masteryQuery = Db.TopicMasteries
+            .AsNoTracking()
+            .Include(m => m.Topic)
+            .Where(m => m.UserId == userId);
+
+        if (subjectId.HasValue)
+            masteryQuery = masteryQuery.Where(m => m.Topic.SubjectId == subjectId.Value);
+
+        var masteries = await masteryQuery.ToListAsync(ct);
+
+        var attemptQuery = Db.Attempts
+            .AsNoTracking()
+            .Where(a => a.UserId == userId
+                && a.CompletedAt.HasValue
+                && a.CompletedAt.Value >= fromUtc
+                && a.CompletedAt.Value <= toUtc.AddDays(1).AddTicks(-1)
+                && a.AttemptType != "utme_mock"
+                && a.TotalQuestions > 0);
+
+        if (subjectId.HasValue)
+            attemptQuery = attemptQuery.Where(a => a.SubjectId == subjectId.Value);
+
+        var attemptCounts = await attemptQuery
+            .GroupBy(a => a.TopicId)
+            .Select(g => new { TopicId = g.Key, AttemptCount = g.Count() })
+            .ToListAsync(ct);
+
+        var attemptCountByTopic = attemptCounts.ToDictionary(g => g.TopicId ?? 0, g => g.AttemptCount);
+
+        return masteries
+            .Select(m => new MasteryByTopicDto(
+                m.TopicId,
+                m.Topic.Name,
+                m.BestScore,
+                attemptCountByTopic.TryGetValue(m.TopicId, out var attempts) ? attempts : 0,
+                m.IsMastered))
+            .OrderByDescending(t => t.BestScore)
+            .ToList();
+    }
+
+    private IQueryable<Attempt> BuildAttemptQuery(
+        int userId,
+        int? subjectId,
+        int? topicId,
+        DateTime fromUtc,
+        DateTime toUtc,
+        string attemptType,
+        string outcome)
+    {
+        var query = Db.Attempts
+            .AsNoTracking()
+            .Where(a => a.UserId == userId
+                && a.CompletedAt.HasValue
+                && a.CompletedAt.Value >= fromUtc
+                && a.CompletedAt.Value <= toUtc.AddDays(1).AddTicks(-1)
+                && a.TotalQuestions > 0);
+
+        if (attemptType == "practice")
+            query = query.Where(a => a.AttemptType != "utme_mock");
+        else if (attemptType == "mock")
+            query = query.Where(a => a.AttemptType == "utme_mock");
+
+        if (subjectId.HasValue)
+            query = query.Where(a => a.SubjectId == subjectId.Value);
+
+        if (topicId.HasValue)
+            query = query.Where(a => a.TopicId == topicId.Value
+                || (a.TopicId == null && a.SelectedQuestions.Any(aq => aq.Question.TopicId == topicId.Value)));
+
+        if (outcome == "passed")
+            query = query.Where(a => (double)a.Score / a.TotalQuestions * 100.0 >= 60.0);
+        else if (outcome == "failed")
+            query = query.Where(a => (double)a.Score / a.TotalQuestions * 100.0 < 60.0);
+
+        return query;
+    }
+
+    private static string GetBucketKey(DateTime date, string granularity) =>
+        granularity switch
+        {
+            "week" => $"W{ISOWeek.GetWeekOfYear(date):D2}-{date:yyyy}",
+            "month" => date.ToString("yyyy-MM"),
+            _ => date.ToString("yyyy-MM-dd")
+        };
+
+    private static List<string> EnumerateBuckets(DateTime from, DateTime to, string granularity)
+    {
+        var keys = new List<string>();
+        var current = from.Date;
+        var end = to.Date;
+
+        while (current <= end)
+        {
+            keys.Add(GetBucketKey(current, granularity));
+            current = granularity switch
+            {
+                "week" => current.AddDays(7),
+                "month" => current.AddMonths(1),
+                _ => current.AddDays(1)
+            };
+        }
+
+        return keys;
+    }
+
+    private static List<ScoreTrendDto> FillScoreBuckets(
+        List<ScoreTrendDto> existing,
+        DateTime from,
+        DateTime to,
+        string granularity)
+    {
+        var byPeriod = existing.ToDictionary(b => b.Period, b => b);
+        return EnumerateBuckets(from, to, granularity)
+            .Select(key => byPeriod.TryGetValue(key, out var bucket)
+                ? bucket
+                : new ScoreTrendDto(key, 0, 0, 0))
+            .ToList();
+    }
+
+    private static List<AttemptVolumeDto> FillVolumeBuckets(
+        List<AttemptVolumeDto> existing,
+        DateTime from,
+        DateTime to,
+        string granularity)
+    {
+        var byPeriod = existing.ToDictionary(b => b.Period, b => b);
+        return EnumerateBuckets(from, to, granularity)
+            .Select(key => byPeriod.TryGetValue(key, out var bucket)
+                ? bucket
+                : new AttemptVolumeDto(key, 0, 0, 0))
+            .ToList();
+    }
+
+    private static List<AccuracyTrendDto> FillAccuracyBuckets(
+        List<AccuracyTrendDto> existing,
+        DateTime from,
+        DateTime to,
+        string granularity)
+    {
+        var byPeriod = existing.ToDictionary(b => b.Period, b => b);
+        return EnumerateBuckets(from, to, granularity)
+            .Select(key => byPeriod.TryGetValue(key, out var bucket)
+                ? bucket
+                : new AccuracyTrendDto(key, 0, 0, 0))
+            .ToList();
+    }
+
+    private static List<StudyTimeDto> FillStudyTimeBuckets(
+        List<StudyTimeDto> existing,
+        DateTime from,
+        DateTime to,
+        string granularity)
+    {
+        var byPeriod = existing.ToDictionary(b => b.Period, b => b);
+        return EnumerateBuckets(from, to, granularity)
+            .Select(key => byPeriod.TryGetValue(key, out var bucket)
+                ? bucket
+                : new StudyTimeDto(key, 0, 0))
+            .ToList();
+    }
 }

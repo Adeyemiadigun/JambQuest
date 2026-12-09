@@ -1,22 +1,137 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState, type ReactNode } from "react";
 import Link from "next/link";
 import { useQuery } from "@tanstack/react-query";
 import {
+  Bar,
+  BarChart,
+  CartesianGrid,
+  Legend,
   Line,
   LineChart,
+  ReferenceLine,
   ResponsiveContainer,
   Tooltip,
   XAxis,
   YAxis,
 } from "recharts";
+import { FunnelSimple, X } from "@phosphor-icons/react";
 import { syllabusApi } from "@/lib/api/syllabus";
-import { analyticsApi } from "@/lib/api/learning";
+import { analyticsApi, metricsApi } from "@/lib/api/learning";
 import { queryKeys } from "@/lib/query-keys";
-import { cn, formatPercent } from "@/lib/utils";
+import type {
+  MetricAttemptType,
+  MetricGranularity,
+  MetricOutcome,
+} from "@/types/api";
+import { cn, formatDurationSeconds, formatPercent } from "@/lib/utils";
 import { DoubleBezel } from "@/components/shared/surfaces";
+import { BottomSheetMotion } from "@/components/shared/motion";
 import { EmptyState, ErrorState, SkeletonBlock } from "@/components/shared/states";
+import { Button } from "@/components/ui/button";
+
+const GRANULARITIES: { value: MetricGranularity; label: string }[] = [
+  { value: "day", label: "Daily" },
+  { value: "week", label: "Weekly" },
+  { value: "month", label: "Monthly" },
+];
+
+const TIMEFRAMES: { value: string; label: string; days: number | null }[] = [
+  { value: "7", label: "Last 7 days", days: 7 },
+  { value: "30", label: "Last 30 days", days: 30 },
+  { value: "90", label: "Last 90 days", days: 90 },
+  { value: "365", label: "Last 12 months", days: 365 },
+  { value: "all", label: "All time", days: null },
+];
+
+const ATTEMPT_TYPES: { value: MetricAttemptType; label: string }[] = [
+  { value: "practice", label: "Practice only" },
+  { value: "mock", label: "Mocks only" },
+  { value: "all", label: "Practice and mocks" },
+];
+
+const OUTCOMES: { value: MetricOutcome; label: string }[] = [
+  { value: "all", label: "All attempts" },
+  { value: "passed", label: "Passed only" },
+  { value: "failed", label: "Failed only" },
+];
+
+const SELECT_CLASS =
+  "min-h-[44px] rounded-[var(--radius-control)] border border-[var(--color-border-strong)] bg-[var(--color-surface-elevated)] px-3 text-base text-[var(--color-text-primary)] disabled:bg-[var(--color-surface-subtle)] disabled:text-[var(--color-text-muted)]";
+
+function FilterPill({
+  active,
+  onClick,
+  children,
+}: {
+  active: boolean;
+  onClick: () => void;
+  children: ReactNode;
+}) {
+  return (
+    <button
+      type="button"
+      aria-pressed={active}
+      onClick={onClick}
+      className={cn(
+        "min-h-[44px] shrink-0 snap-start rounded-[var(--radius-control)] border px-3.5 text-sm font-medium transition-colors duration-150",
+        active
+          ? "border-[var(--color-accent)] bg-[var(--color-accent-tint)] text-[var(--color-accent-ink)]"
+          : "border-[var(--color-border-hairline)] bg-[var(--color-surface-elevated)] text-[var(--color-text-secondary)] hover:bg-[var(--color-surface-subtle)] hover:text-[var(--color-text-primary)]"
+      )}
+    >
+      {children}
+    </button>
+  );
+}
+
+function FilterPillGroup({
+  label,
+  children,
+}: {
+  label: string;
+  children: ReactNode;
+}) {
+  return (
+    <div className="space-y-2">
+      <p className="text-xs text-[var(--color-text-muted)]">{label}</p>
+      <div className="-mx-1 flex snap-x gap-2 overflow-x-auto px-1 pb-0.5">
+        {children}
+      </div>
+    </div>
+  );
+}
+
+function FilterField({
+  id,
+  label,
+  children,
+}: {
+  id: string;
+  label: string;
+  children: ReactNode;
+}) {
+  return (
+    <div className="flex flex-col gap-1.5">
+      <label htmlFor={id} className="text-xs text-[var(--color-text-muted)]">
+        {label}
+      </label>
+      {children}
+    </div>
+  );
+}
+
+const CHART_TICK = { fontSize: 11, fill: "#667085" };
+const CHART_TOOLTIP_STYLE = {
+  borderRadius: 8,
+  border: "1px solid rgba(13,17,23,0.08)",
+  fontSize: 12,
+};
+
+function toUtcIso(date: Date): string {
+  return date.toISOString();
+}
 
 export default function AnalyticsPage() {
   const syllabusQuery = useQuery({
@@ -26,16 +141,109 @@ export default function AnalyticsPage() {
   });
 
   const subjects = syllabusQuery.data ?? [];
+
   const [subjectId, setSubjectId] = useState<number | null>(null);
-  const [selectedTrendTopicId, setSelectedTrendTopicId] = useState<number | null>(
-    null
-  );
+  const [topicId, setTopicId] = useState<number | null>(null);
+  const [timeframe, setTimeframe] = useState("30");
+  const [granularity, setGranularity] = useState<MetricGranularity>("day");
+  const [attemptType, setAttemptType] =
+    useState<MetricAttemptType>("practice");
+  const [outcome, setOutcome] = useState<MetricOutcome>("all");
+  const [selectedTrendTopicId, setSelectedTrendTopicId] = useState<
+    number | null
+  >(null);
+  const [filtersOpen, setFiltersOpen] = useState(false);
 
   useEffect(() => {
     if (subjectId === null && subjects.length > 0) {
       setSubjectId(subjects[0]!.id);
     }
   }, [subjectId, subjects]);
+
+  const activeSubject =
+    subjects.find((subject) => subject.id === subjectId) ?? null;
+
+  // A topic filter only makes sense inside the selected subject.
+  useEffect(() => {
+    setTopicId(null);
+  }, [subjectId]);
+
+  const activeFilterCount = [
+    topicId !== null,
+    timeframe !== "30",
+    granularity !== "day",
+    attemptType !== "practice",
+    outcome !== "all",
+  ].filter(Boolean).length;
+
+  const filterSummary = [
+    activeSubject && topicId !== null
+      ? activeSubject.topics.find((topic) => topic.id === topicId)?.name
+      : null,
+    TIMEFRAMES.find((option) => option.value === timeframe)?.label,
+    granularity === "day"
+      ? null
+      : GRANULARITIES.find((option) => option.value === granularity)?.label,
+  ]
+    .filter(Boolean)
+    .join(" · ");
+
+  const metricFilters = useMemo(() => {
+    const days = TIMEFRAMES.find((t) => t.value === timeframe)?.days ?? null;
+    const to = new Date();
+    const from = days === null ? null : new Date(to.getTime() - days * 86_400_000);
+
+    return {
+      subjectId,
+      topicId,
+      fromUtc: from ? toUtcIso(from) : null,
+      toUtc: days === null ? null : toUtcIso(to),
+      granularity,
+      attemptType,
+      outcome,
+    };
+  }, [subjectId, topicId, timeframe, granularity, attemptType, outcome]);
+
+  const metricsEnabled = subjectId !== null || topicId !== null;
+
+  const scoreTrendQuery = useQuery({
+    queryKey: queryKeys.studentMetric("score-trend", metricFilters),
+    queryFn: () => metricsApi.getScoreTrend(metricFilters),
+    enabled: metricsEnabled,
+  });
+
+  const attemptVolumeQuery = useQuery({
+    queryKey: queryKeys.studentMetric("attempt-volume", metricFilters),
+    queryFn: () => metricsApi.getAttemptVolume(metricFilters),
+    enabled: metricsEnabled,
+  });
+
+  const accuracyTrendQuery = useQuery({
+    queryKey: queryKeys.studentMetric("accuracy-trend", metricFilters),
+    queryFn: () => metricsApi.getAccuracyTrend(metricFilters),
+    enabled: metricsEnabled,
+  });
+
+  const studyTimeQuery = useQuery({
+    queryKey: queryKeys.studentMetric("study-time", metricFilters),
+    queryFn: () => metricsApi.getStudyTime(metricFilters),
+    enabled: metricsEnabled,
+  });
+
+  const masteryQuery = useQuery({
+    queryKey: queryKeys.studentMetric("mastery-by-topic", {
+      subjectId,
+      fromUtc: metricFilters.fromUtc,
+      toUtc: metricFilters.toUtc,
+    }),
+    queryFn: () =>
+      metricsApi.getMasteryByTopic({
+        subjectId,
+        fromUtc: metricFilters.fromUtc,
+        toUtc: metricFilters.toUtc,
+      }),
+    enabled: metricsEnabled,
+  });
 
   const hotQuery = useQuery({
     queryKey: queryKeys.subjectAnalytics(subjectId ?? 0, "hot"),
@@ -65,6 +273,38 @@ export default function AnalyticsPage() {
   const activeTrend =
     trends.find((t) => t.topicId === selectedTrendTopicId) ?? trends[0] ?? null;
 
+  const scoreBuckets = scoreTrendQuery.data?.buckets ?? [];
+  const volumeBuckets = attemptVolumeQuery.data?.buckets ?? [];
+  const accuracyBuckets = accuracyTrendQuery.data?.buckets ?? [];
+  const studyTimeBuckets = studyTimeQuery.data?.buckets ?? [];
+  const masteryTopics = masteryQuery.data?.topics ?? [];
+
+  const studyTimeMinutes = studyTimeBuckets.map((bucket) => ({
+    ...bucket,
+    totalMinutes: Math.round(bucket.totalSeconds / 60),
+  }));
+
+  const hasAnyMetric =
+    scoreBuckets.some((b) => b.attemptCount > 0) ||
+    volumeBuckets.some((b) => b.totalAttempts > 0) ||
+    accuracyBuckets.some((b) => b.questionsAnswered > 0) ||
+    studyTimeBuckets.some((b) => b.questionCount > 0) ||
+    masteryTopics.length > 0;
+
+  const metricsLoading =
+    scoreTrendQuery.isLoading ||
+    attemptVolumeQuery.isLoading ||
+    accuracyTrendQuery.isLoading ||
+    studyTimeQuery.isLoading ||
+    masteryQuery.isLoading;
+
+  const metricsError =
+    scoreTrendQuery.isError ||
+    attemptVolumeQuery.isError ||
+    accuracyTrendQuery.isError ||
+    studyTimeQuery.isError ||
+    masteryQuery.isError;
+
   return (
     <div className="space-y-6">
       <header className="space-y-1">
@@ -72,8 +312,8 @@ export default function AnalyticsPage() {
           Exam intelligence
         </h1>
         <p className="text-sm text-[var(--color-text-secondary)]">
-          Inspect recurring JAMB topics, overdue appearances, and semantic
-          question models by subject.
+          Track your own performance over time, then inspect recurring JAMB
+          topics and semantic question models by subject.
         </p>
       </header>
 
@@ -99,21 +339,517 @@ export default function AnalyticsPage() {
         ))}
       </div>
 
-      {hotQuery.isLoading || trendsQuery.isLoading ? (
+      {/* Mobile: filters live in a bottom sheet */}
+      <DoubleBezel className="sm:hidden" innerClassName="p-2">
+        <button
+          type="button"
+          onClick={() => setFiltersOpen(true)}
+          className="flex min-h-[44px] w-full items-center justify-between gap-3 rounded-[var(--radius-control)] px-2 text-left"
+        >
+          <span className="inline-flex shrink-0 items-center gap-2.5 text-sm font-medium text-[var(--color-text-primary)]">
+            <FunnelSimple
+              size={18}
+              weight="regular"
+              className="text-[var(--color-accent-ink)]"
+            />
+            Filters
+            {activeFilterCount > 0 ? (
+              <span className="rounded-full bg-[var(--color-accent-tint)] px-2 py-0.5 font-mono-tabular text-xs text-[var(--color-accent-ink)]">
+                {activeFilterCount}
+              </span>
+            ) : null}
+          </span>
+          <span className="truncate text-xs text-[var(--color-text-muted)]">
+            {filterSummary}
+          </span>
+        </button>
+      </DoubleBezel>
+
+      {/* Desktop: filter pills */}
+      <DoubleBezel className="hidden sm:block" innerClassName="space-y-4 p-4 sm:p-5">
+        <div className="grid grid-cols-1 gap-4 lg:grid-cols-2">
+          {(activeSubject?.topics ?? []).length > 0 ? (
+            <div className="lg:col-span-2">
+              <FilterPillGroup label="Topic">
+                <FilterPill
+                  active={topicId === null}
+                  onClick={() => setTopicId(null)}
+                >
+                  All topics
+                </FilterPill>
+                {(activeSubject?.topics ?? []).map((topic) => (
+                  <FilterPill
+                    key={topic.id}
+                    active={topicId === topic.id}
+                    onClick={() => setTopicId(topic.id)}
+                  >
+                    {topic.name}
+                  </FilterPill>
+                ))}
+              </FilterPillGroup>
+            </div>
+          ) : null}
+
+          <FilterPillGroup label="Time frame">
+            {TIMEFRAMES.map((option) => (
+              <FilterPill
+                key={option.value}
+                active={timeframe === option.value}
+                onClick={() => setTimeframe(option.value)}
+              >
+                {option.label}
+              </FilterPill>
+            ))}
+          </FilterPillGroup>
+
+          <FilterPillGroup label="Granularity">
+            {GRANULARITIES.map((option) => (
+              <FilterPill
+                key={option.value}
+                active={granularity === option.value}
+                onClick={() => setGranularity(option.value)}
+              >
+                {option.label}
+              </FilterPill>
+            ))}
+          </FilterPillGroup>
+
+          <FilterPillGroup label="Attempt type">
+            {ATTEMPT_TYPES.map((option) => (
+              <FilterPill
+                key={option.value}
+                active={attemptType === option.value}
+                onClick={() => setAttemptType(option.value)}
+              >
+                {option.label}
+              </FilterPill>
+            ))}
+          </FilterPillGroup>
+
+          <FilterPillGroup label="Outcome (score trend)">
+            {OUTCOMES.map((option) => (
+              <FilterPill
+                key={option.value}
+                active={outcome === option.value}
+                onClick={() => setOutcome(option.value)}
+              >
+                {option.label}
+              </FilterPill>
+            ))}
+          </FilterPillGroup>
+        </div>
+      </DoubleBezel>
+
+      <BottomSheetMotion
+        open={filtersOpen}
+        onClose={() => setFiltersOpen(false)}
+        ariaLabel="Filter performance metrics"
+        className="max-h-[85dvh] overflow-y-auto sm:hidden"
+      >
+        <div className="mb-4 flex items-center justify-between">
+          <span className="text-sm font-medium text-[var(--color-text-primary)]">
+            Filters
+          </span>
+          <button
+            type="button"
+            onClick={() => setFiltersOpen(false)}
+            aria-label="Close filters"
+            className="inline-flex h-11 w-11 items-center justify-center rounded-[var(--radius-control)] text-[var(--color-text-secondary)] hover:bg-[var(--color-surface-subtle)]"
+          >
+            <X size={18} weight="regular" />
+          </button>
+        </div>
+
+        <div className="space-y-3">
+          <FilterField id="sheet-metrics-topic" label="Topic">
+            <select
+              id="sheet-metrics-topic"
+              value={topicId ?? ""}
+              onChange={(e) =>
+                setTopicId(e.target.value ? Number(e.target.value) : null)
+              }
+              className={SELECT_CLASS}
+            >
+              <option value="">All topics in subject</option>
+              {(activeSubject?.topics ?? []).map((topic) => (
+                <option key={topic.id} value={topic.id}>
+                  {topic.name}
+                </option>
+              ))}
+            </select>
+          </FilterField>
+
+          <FilterField id="sheet-metrics-timeframe" label="Time frame">
+            <select
+              id="sheet-metrics-timeframe"
+              value={timeframe}
+              onChange={(e) => setTimeframe(e.target.value)}
+              className={SELECT_CLASS}
+            >
+              {TIMEFRAMES.map((option) => (
+                <option key={option.value} value={option.value}>
+                  {option.label}
+                </option>
+              ))}
+            </select>
+          </FilterField>
+
+          <FilterField id="sheet-metrics-granularity" label="Granularity">
+            <select
+              id="sheet-metrics-granularity"
+              value={granularity}
+              onChange={(e) =>
+                setGranularity(e.target.value as MetricGranularity)
+              }
+              className={SELECT_CLASS}
+            >
+              {GRANULARITIES.map((option) => (
+                <option key={option.value} value={option.value}>
+                  {option.label}
+                </option>
+              ))}
+            </select>
+          </FilterField>
+
+          <FilterField id="sheet-metrics-attempt-type" label="Attempt type">
+            <select
+              id="sheet-metrics-attempt-type"
+              value={attemptType}
+              onChange={(e) =>
+                setAttemptType(e.target.value as MetricAttemptType)
+              }
+              className={SELECT_CLASS}
+            >
+              {ATTEMPT_TYPES.map((option) => (
+                <option key={option.value} value={option.value}>
+                  {option.label}
+                </option>
+              ))}
+            </select>
+          </FilterField>
+
+          <FilterField
+            id="sheet-metrics-outcome"
+            label="Outcome (score trend)"
+          >
+            <select
+              id="sheet-metrics-outcome"
+              value={outcome}
+              onChange={(e) => setOutcome(e.target.value as MetricOutcome)}
+              className={SELECT_CLASS}
+            >
+              {OUTCOMES.map((option) => (
+                <option key={option.value} value={option.value}>
+                  {option.label}
+                </option>
+              ))}
+            </select>
+          </FilterField>
+        </div>
+
+        <Button
+          type="button"
+          size="md"
+          className="mt-4 w-full"
+          onClick={() => setFiltersOpen(false)}
+        >
+          Done
+        </Button>
+      </BottomSheetMotion>
+
+      {metricsLoading ? (
         <div className="space-y-4">
           <SkeletonBlock className="h-64 w-full" />
           <SkeletonBlock className="h-48 w-full" />
         </div>
-      ) : hotQuery.isError ? (
+      ) : metricsError ? (
         <ErrorState
-          message="Could not load subject analytics."
+          message="Could not load your performance metrics."
           onRetry={() => {
-            hotQuery.refetch();
-            trendsQuery.refetch();
+            scoreTrendQuery.refetch();
+            attemptVolumeQuery.refetch();
+            accuracyTrendQuery.refetch();
+            studyTimeQuery.refetch();
+            masteryQuery.refetch();
           }}
+        />
+      ) : !hasAnyMetric ? (
+        <EmptyState
+          title="No attempts in this range yet"
+          description="Complete a timed subject or topic drill to unlock score, accuracy, and study-time trends. Widen the time frame or switch the attempt type to see older activity."
         />
       ) : (
         <>
+          {/* Score trend */}
+          <DoubleBezel innerClassName="space-y-4 p-4 sm:p-5">
+            <div>
+              <h2 className="text-sm font-medium text-[var(--color-text-primary)]">
+                Score trend
+              </h2>
+              <p className="text-xs text-[var(--color-text-muted)]">
+                Average score per {granularity} with the 60% pass line
+              </p>
+            </div>
+            <div className="h-60 w-full">
+              <ResponsiveContainer width="100%" height="100%">
+                <LineChart
+                  data={scoreBuckets}
+                  margin={{ top: 8, right: 16, left: -12, bottom: 4 }}
+                >
+                  <CartesianGrid
+                    stroke="rgba(13,17,23,0.05)"
+                    vertical={false}
+                  />
+                  <XAxis
+                    dataKey="period"
+                    tick={CHART_TICK}
+                    axisLine={false}
+                    tickLine={false}
+                  />
+                  <YAxis
+                    domain={[0, 100]}
+                    tick={CHART_TICK}
+                    axisLine={false}
+                    tickLine={false}
+                  />
+                  <Tooltip contentStyle={CHART_TOOLTIP_STYLE} />
+                  <ReferenceLine
+                    y={60}
+                    stroke="#B45309"
+                    strokeDasharray="4 4"
+                    label={{
+                      value: "60% pass",
+                      position: "insideTopRight",
+                      fontSize: 10,
+                      fill: "#B45309",
+                    }}
+                  />
+                  <Line
+                    type="monotone"
+                    dataKey="averageScore"
+                    name="Average score"
+                    stroke="#0F766E"
+                    strokeWidth={2}
+                    dot={{ r: 3, fill: "#0F766E" }}
+                  />
+                </LineChart>
+              </ResponsiveContainer>
+            </div>
+          </DoubleBezel>
+
+          {/* Attempt volume + accuracy */}
+          <section className="grid grid-cols-1 gap-4 lg:grid-cols-2">
+            <DoubleBezel innerClassName="space-y-3 p-4 sm:p-5">
+              <div>
+                <h2 className="text-sm font-medium text-[var(--color-text-primary)]">
+                  Attempt volume
+                </h2>
+                <p className="text-xs text-[var(--color-text-muted)]">
+                  Passed versus failed attempts per {granularity}
+                </p>
+              </div>
+              <div className="h-56 w-full">
+                <ResponsiveContainer width="100%" height="100%">
+                  <BarChart
+                    data={volumeBuckets}
+                    margin={{ top: 8, right: 16, left: -12, bottom: 4 }}
+                  >
+                    <CartesianGrid
+                      stroke="rgba(13,17,23,0.05)"
+                      vertical={false}
+                    />
+                    <XAxis
+                      dataKey="period"
+                      tick={CHART_TICK}
+                      axisLine={false}
+                      tickLine={false}
+                    />
+                    <YAxis
+                      allowDecimals={false}
+                      tick={CHART_TICK}
+                      axisLine={false}
+                      tickLine={false}
+                    />
+                    <Tooltip contentStyle={CHART_TOOLTIP_STYLE} />
+                    <Legend
+                      iconType="circle"
+                      wrapperStyle={{ fontSize: 11 }}
+                    />
+                    <Bar
+                      dataKey="passed"
+                      name="Passed"
+                      stackId="attempts"
+                      fill="#15803D"
+                    />
+                    <Bar
+                      dataKey="failed"
+                      name="Failed"
+                      stackId="attempts"
+                      fill="#B91C1C"
+                    />
+                  </BarChart>
+                </ResponsiveContainer>
+              </div>
+            </DoubleBezel>
+
+            <DoubleBezel innerClassName="space-y-3 p-4 sm:p-5">
+              <div>
+                <h2 className="text-sm font-medium text-[var(--color-text-primary)]">
+                  Answer accuracy
+                </h2>
+                <p className="text-xs text-[var(--color-text-muted)]">
+                  Correct answers as a share of submitted answers
+                </p>
+              </div>
+              <div className="h-56 w-full">
+                <ResponsiveContainer width="100%" height="100%">
+                  <LineChart
+                    data={accuracyBuckets}
+                    margin={{ top: 8, right: 16, left: -12, bottom: 4 }}
+                  >
+                    <CartesianGrid
+                      stroke="rgba(13,17,23,0.05)"
+                      vertical={false}
+                    />
+                    <XAxis
+                      dataKey="period"
+                      tick={CHART_TICK}
+                      axisLine={false}
+                      tickLine={false}
+                    />
+                    <YAxis
+                      domain={[0, 100]}
+                      tick={CHART_TICK}
+                      axisLine={false}
+                      tickLine={false}
+                    />
+                    <Tooltip contentStyle={CHART_TOOLTIP_STYLE} />
+                    <Line
+                      type="monotone"
+                      dataKey="accuracy"
+                      name="Accuracy"
+                      stroke="#115E59"
+                      strokeWidth={2}
+                      dot={{ r: 3, fill: "#115E59" }}
+                    />
+                  </LineChart>
+                </ResponsiveContainer>
+              </div>
+            </DoubleBezel>
+          </section>
+
+          {/* Study time + mastery */}
+          <section className="grid grid-cols-1 gap-4 lg:grid-cols-2">
+            <DoubleBezel innerClassName="space-y-3 p-4 sm:p-5">
+              <div>
+                <h2 className="text-sm font-medium text-[var(--color-text-primary)]">
+                  Study time
+                </h2>
+                <p className="text-xs text-[var(--color-text-muted)]">
+                  Minutes spent per {granularity}
+                </p>
+              </div>
+              <div className="h-56 w-full">
+                <ResponsiveContainer width="100%" height="100%">
+                  <LineChart
+                    data={studyTimeMinutes}
+                    margin={{ top: 8, right: 16, left: -12, bottom: 4 }}
+                  >
+                    <CartesianGrid
+                      stroke="rgba(13,17,23,0.05)"
+                      vertical={false}
+                    />
+                    <XAxis
+                      dataKey="period"
+                      tick={CHART_TICK}
+                      axisLine={false}
+                      tickLine={false}
+                    />
+                    <YAxis
+                      allowDecimals={false}
+                      tick={CHART_TICK}
+                      axisLine={false}
+                      tickLine={false}
+                    />
+                    <Tooltip
+                      contentStyle={CHART_TOOLTIP_STYLE}
+                      formatter={(value: number) => [
+                        formatDurationSeconds(value * 60),
+                        "Study time",
+                      ]}
+                    />
+                    <Line
+                      type="monotone"
+                      dataKey="totalMinutes"
+                      name="Minutes"
+                      stroke="#475467"
+                      strokeWidth={2}
+                      dot={{ r: 3, fill: "#475467" }}
+                    />
+                  </LineChart>
+                </ResponsiveContainer>
+              </div>
+            </DoubleBezel>
+
+            <DoubleBezel innerClassName="space-y-3 p-4 sm:p-5">
+              <div>
+                <h2 className="text-sm font-medium text-[var(--color-text-primary)]">
+                  Mastery by topic
+                </h2>
+                <p className="text-xs text-[var(--color-text-muted)]">
+                  Best score per topic against the 60% mastery threshold
+                </p>
+              </div>
+              {masteryTopics.length > 0 ? (
+                <div className="h-56 w-full">
+                  <ResponsiveContainer width="100%" height="100%">
+                    <BarChart
+                      data={masteryTopics}
+                      layout="vertical"
+                      margin={{ top: 8, right: 16, left: 8, bottom: 4 }}
+                    >
+                      <CartesianGrid
+                        stroke="rgba(13,17,23,0.05)"
+                        horizontal={false}
+                      />
+                      <XAxis
+                        type="number"
+                        domain={[0, 100]}
+                        tick={CHART_TICK}
+                        axisLine={false}
+                        tickLine={false}
+                      />
+                      <YAxis
+                        type="category"
+                        dataKey="topicName"
+                        width={110}
+                        tick={CHART_TICK}
+                        axisLine={false}
+                        tickLine={false}
+                      />
+                      <Tooltip contentStyle={CHART_TOOLTIP_STYLE} />
+                      <ReferenceLine
+                        x={60}
+                        stroke="#B45309"
+                        strokeDasharray="4 4"
+                      />
+                      <Bar
+                        dataKey="bestScore"
+                        name="Best score"
+                        fill="#0F766E"
+                        radius={[0, 4, 4, 0]}
+                      />
+                    </BarChart>
+                  </ResponsiveContainer>
+                </div>
+              ) : (
+                <p className="py-8 text-sm text-[var(--color-text-secondary)]">
+                  No topic mastery recorded in this range.
+                </p>
+              )}
+            </DoubleBezel>
+          </section>
+
           {/* Focal Yearly Trend Line Chart */}
           <DoubleBezel innerClassName="space-y-4 p-4 sm:p-5">
             <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
@@ -150,23 +886,17 @@ export default function AnalyticsPage() {
                   >
                     <XAxis
                       dataKey="year"
-                      tick={{ fontSize: 11, fill: "#667085" }}
+                      tick={CHART_TICK}
                       axisLine={false}
                       tickLine={false}
                     />
                     <YAxis
                       allowDecimals={false}
-                      tick={{ fontSize: 11, fill: "#667085" }}
+                      tick={CHART_TICK}
                       axisLine={false}
                       tickLine={false}
                     />
-                    <Tooltip
-                      contentStyle={{
-                        borderRadius: 8,
-                        border: "1px solid rgba(13,17,23,0.08)",
-                        fontSize: 12,
-                      }}
-                    />
+                    <Tooltip contentStyle={CHART_TOOLTIP_STYLE} />
                     <Line
                       type="monotone"
                       dataKey="questionCount"

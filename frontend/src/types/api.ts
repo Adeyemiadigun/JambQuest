@@ -442,6 +442,67 @@ export interface ReportQuestionRequest {
   description?: string | null;
 }
 
+/* === STUDENT METRIC GRAPHS === */
+export type MetricGranularity = "day" | "week" | "month";
+export type MetricAttemptType = "practice" | "mock" | "all";
+export type MetricOutcome = "passed" | "failed" | "all";
+
+export interface StudentMetricFilters {
+  subjectId?: number | null;
+  topicId?: number | null;
+  fromUtc?: string | null;
+  toUtc?: string | null;
+  granularity?: MetricGranularity;
+  attemptType?: MetricAttemptType;
+  outcome?: MetricOutcome;
+}
+
+export interface MetricTrendResponse<T> {
+  granularity: MetricGranularity;
+  fromUtc: string;
+  toUtc: string;
+  buckets: T[];
+}
+
+export interface ScoreTrendBucket {
+  period: string;
+  averageScore: number;
+  attemptCount: number;
+  questionCount: number;
+}
+
+export interface AttemptVolumeBucket {
+  period: string;
+  totalAttempts: number;
+  passed: number;
+  failed: number;
+}
+
+export interface AccuracyTrendBucket {
+  period: string;
+  accuracy: number;
+  questionsAnswered: number;
+  correctAnswers: number;
+}
+
+export interface StudyTimeBucket {
+  period: string;
+  totalSeconds: number;
+  questionCount: number;
+}
+
+export interface MasteryByTopicItem {
+  topicId: number;
+  topicName: string;
+  bestScore: number;
+  attempts: number;
+  mastered: boolean;
+}
+
+export interface MasteryByTopicResponse {
+  topics: MasteryByTopicItem[];
+}
+
 /* === ADMIN PORTAL === */
 export interface QuestionModelJobStatus {
   jobId: string;

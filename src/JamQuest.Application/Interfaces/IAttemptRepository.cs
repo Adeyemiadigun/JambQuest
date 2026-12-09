@@ -12,4 +12,52 @@ public interface IAttemptRepository
     Task<PagedResult<QuestionDto>> GetAssignedQuestionsAsync(int attemptId, int page, int pageSize, CancellationToken ct = default);
     Task<MetricsDto> GetStudentMetricsAsync(int userId, int? subjectId, int? topicId, CancellationToken ct = default);
     Task<PagedResult<AttemptHistoryItemDto>> GetHistoryAsync(int userId, int? subjectId, int? topicId, int page, int pageSize, CancellationToken ct = default);
+
+    Task<List<ScoreTrendDto>> GetScoreTrendAsync(
+        int userId,
+        int? subjectId,
+        int? topicId,
+        DateTime fromUtc,
+        DateTime toUtc,
+        string granularity,
+        string attemptType,
+        string outcome,
+        CancellationToken ct = default);
+
+    Task<List<AttemptVolumeDto>> GetAttemptVolumeAsync(
+        int userId,
+        int? subjectId,
+        int? topicId,
+        DateTime fromUtc,
+        DateTime toUtc,
+        string granularity,
+        string attemptType,
+        CancellationToken ct = default);
+
+    Task<List<AccuracyTrendDto>> GetAccuracyTrendAsync(
+        int userId,
+        int? subjectId,
+        int? topicId,
+        DateTime fromUtc,
+        DateTime toUtc,
+        string granularity,
+        string attemptType,
+        CancellationToken ct = default);
+
+    Task<List<StudyTimeDto>> GetStudyTimeAsync(
+        int userId,
+        int? subjectId,
+        int? topicId,
+        DateTime fromUtc,
+        DateTime toUtc,
+        string granularity,
+        string attemptType,
+        CancellationToken ct = default);
+
+    Task<List<MasteryByTopicDto>> GetMasteryByTopicAsync(
+        int userId,
+        int? subjectId,
+        DateTime fromUtc,
+        DateTime toUtc,
+        CancellationToken ct = default);
 }
