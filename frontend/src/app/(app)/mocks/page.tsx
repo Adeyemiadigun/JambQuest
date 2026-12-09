@@ -112,7 +112,7 @@ export default function UtmeMocksPage() {
   return (
     <PageReveal className="space-y-8">
       <EditorialHeader
-        eyebrow="04 / Official Simulation"
+        eyebrow="Official Simulation"
         title="180-question UTME mock"
         description="Sit a full 4-subject JAMB simulation: Use of English (60 Qs) plus three science subjects (40 Qs each), weighted to a projected /400 score with endurance tracking."
       />
@@ -131,7 +131,7 @@ export default function UtmeMocksPage() {
             <section className="space-y-3 p-5 sm:p-6">
               <div className="flex items-center justify-between">
                 <span className="font-mono-tabular text-[11px] font-medium uppercase tracking-wider text-[var(--color-text-muted)]">
-                  01 / Compulsory subject
+                  Compulsory subject
                 </span>
                 <span className="font-mono-tabular text-xs text-[var(--color-accent-ink)]">
                   60 questions
@@ -157,7 +157,7 @@ export default function UtmeMocksPage() {
             <section className="space-y-3 p-5 sm:p-6">
               <div className="flex items-center justify-between">
                 <span className="font-mono-tabular text-[11px] font-medium uppercase tracking-wider text-[var(--color-text-muted)]">
-                  02 / Choose 3 science subjects
+                  Choose 3 science subjects
                 </span>
                 <span className="font-mono-tabular text-xs text-[var(--color-text-secondary)]">
                   {selectedScienceIds.length} / 3 selected

@@ -176,6 +176,7 @@ Response:
 | `npm run build` | DONE | Compiles, `/analytics` route built |
 | `npm test` | DONE | 5 tests passed |
 | API doc update (`API_ALL_ENDPOINTS.md`) | DONE | Metric endpoints documented |
+| Regression fix: subject recurrence panels always render | DONE | They were nested inside the student-metric gate, so an empty attempt window hid topic recurrence, hot/overdue topics and question models. Now independently gated. |
 
 ## Semantics Decisions
 

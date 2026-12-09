@@ -309,7 +309,7 @@ export default function AnalyticsPage() {
   return (
     <PageReveal className="space-y-7">
       <EditorialHeader
-        eyebrow="07 / Exam Intelligence"
+        eyebrow="Exam Intelligence"
         title="Exam trends & telemetry"
         description="Track your score trajectory over time, then inspect recurring JAMB syllabus topics, overdue topics, and semantic question models."
       />
@@ -550,7 +550,7 @@ export default function AnalyticsPage() {
         </Button>
       </BottomSheetMotion>
 
-      {metricsLoading ? (
+      {syllabusQuery.isLoading || metricsLoading ? (
         <div className="space-y-4">
           <SkeletonBlock className="h-64 w-full" />
           <SkeletonBlock className="h-48 w-full" />
@@ -569,7 +569,7 @@ export default function AnalyticsPage() {
       ) : !hasAnyMetric ? (
         <EmptyState
           title="No attempts in this range yet"
-          description="Complete a timed subject or topic drill to unlock score, accuracy, and study-time trends. Widen the time frame or switch the attempt type to see older activity."
+          description="Complete a timed subject or topic drill to unlock your score, accuracy, and study-time trends. Widen the time frame or switch the attempt type to see older activity. The topic recurrence panels below come from the question bank, so they stay available."
         />
       ) : (
         <>
@@ -842,7 +842,26 @@ export default function AnalyticsPage() {
               )}
             </DoubleBezel>
           </section>
+        </>
+      )}
 
+      {/* Subject recurrence intelligence: derived from the whole question bank for the
+          selected subject, so it must never be gated on the student's own attempts. */}
+      {syllabusQuery.isLoading || trendsQuery.isLoading || hotQuery.isLoading ? (
+        <div className="space-y-4">
+          <SkeletonBlock className="h-64 w-full" />
+          <SkeletonBlock className="h-48 w-full" />
+        </div>
+      ) : hotQuery.isError || trendsQuery.isError ? (
+        <ErrorState
+          message="Could not load subject analytics."
+          onRetry={() => {
+            hotQuery.refetch();
+            trendsQuery.refetch();
+          }}
+        />
+      ) : (
+        <>
           {/* Focal Yearly Trend Line Chart */}
           <DoubleBezel innerClassName="space-y-4 p-4 sm:p-5">
             <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">

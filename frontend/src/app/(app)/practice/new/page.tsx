@@ -162,7 +162,7 @@ function PracticeConfigurator() {
   return (
     <PageReveal className="space-y-7">
       <EditorialHeader
-        eyebrow="03 / Practice Configurator"
+        eyebrow="Practice Configurator"
         title="Build a timed CBT drill"
         description="Dial in your subject, topic scope, question volume, and countdown timer. Every question tracks active dwell time against the 40-second UTME pace benchmark."
       />
@@ -174,7 +174,7 @@ function PracticeConfigurator() {
           <section className="space-y-3 p-5 sm:p-6">
             <div className="flex items-center justify-between">
               <span className="font-mono-tabular text-[11px] font-medium uppercase tracking-wider text-[var(--color-text-muted)]">
-                01 / Subject
+                Subject
               </span>
               {activeSubject ? (
                 <span className="font-mono-tabular text-xs text-[var(--color-text-secondary)]">
@@ -201,7 +201,7 @@ function PracticeConfigurator() {
           {/* 2. Scope & Topic */}
           <section className="space-y-4 p-5 sm:p-6">
             <span className="block font-mono-tabular text-[11px] font-medium uppercase tracking-wider text-[var(--color-text-muted)]">
-              02 / Drill scope
+              Drill scope
             </span>
 
             <FluidTabs
@@ -249,7 +249,7 @@ function PracticeConfigurator() {
           <section className="space-y-3 p-5 sm:p-6">
             <div className="flex items-center justify-between">
               <span className="font-mono-tabular text-[11px] font-medium uppercase tracking-wider text-[var(--color-text-muted)]">
-                03 / Question volume
+                Question volume
               </span>
               <button
                 type="button"
@@ -300,7 +300,7 @@ function PracticeConfigurator() {
           {/* 4. Time Limit & Unseen Toggle */}
           <section className="space-y-4 p-5 sm:p-6">
             <span className="block font-mono-tabular text-[11px] font-medium uppercase tracking-wider text-[var(--color-text-muted)]">
-              04 / Countdown & question pool
+              Countdown & question pool
             </span>
 
             <div className="grid grid-cols-4 gap-2">

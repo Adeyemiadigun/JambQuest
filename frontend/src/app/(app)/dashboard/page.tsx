@@ -127,7 +127,7 @@ function DashboardContent() {
   return (
     <PageReveal className="space-y-8">
       <EditorialHeader
-        eyebrow="01 / Study Overview"
+        eyebrow="Study Overview"
         title="Exam readiness dossier"
         description="Track your 60% mastery line across UTME topics, clear weak prerequisite foundations, and eliminate repeat mark loss."
         actions={

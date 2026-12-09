@@ -95,7 +95,7 @@ export default function SettingsPage() {
   return (
     <PageReveal className="space-y-8">
       <EditorialHeader
-        eyebrow="08 / Account & Security"
+        eyebrow="Account & Security"
         title="Settings"
         description="Manage your JamQuest credentials and active session tokens across phone and desktop."
       />

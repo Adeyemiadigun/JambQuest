@@ -49,7 +49,7 @@ function MistakeBankContent() {
   return (
     <PageReveal className="space-y-7">
       <EditorialHeader
-        eyebrow="05 / Spaced Transfer Queue"
+        eyebrow="Spaced Transfer Queue"
         title="Mistake bank"
         description="Missed questions stay active until you answer the original stem or a linked sibling correctly on two separate UTC calendar days."
       />

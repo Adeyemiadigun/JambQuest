@@ -97,7 +97,7 @@ export default function TopicStudyNotePage() {
           <div className="divide-y divide-[var(--color-border-hairline)] rounded-[4px] border border-[var(--color-border-hairline)] bg-[var(--color-surface-elevated)]">
             <section className="space-y-2.5 p-6">
               <h2 className="font-mono-tabular text-[11px] font-medium uppercase tracking-wider text-[var(--color-text-muted)]">
-                01 / Concept summary
+                Concept summary
               </h2>
               <p className="max-w-[68ch] whitespace-pre-line text-sm leading-[1.75] text-[var(--color-text-primary)] sm:text-base">
                 {noteQuery.data.content}
@@ -107,7 +107,7 @@ export default function TopicStudyNotePage() {
             {noteQuery.data.keyConcepts ? (
               <section className="space-y-2.5 p-6">
                 <h2 className="font-mono-tabular text-[11px] font-medium uppercase tracking-wider text-[var(--color-text-muted)]">
-                  02 / Key concepts
+                  Key concepts
                 </h2>
                 <p className="max-w-[68ch] whitespace-pre-line text-sm leading-[1.75] text-[var(--color-text-secondary)]">
                   {noteQuery.data.keyConcepts}
@@ -118,7 +118,7 @@ export default function TopicStudyNotePage() {
             {noteQuery.data.keyFormulas ? (
               <section className="space-y-2.5 p-6">
                 <h2 className="font-mono-tabular text-[11px] font-medium uppercase tracking-wider text-[var(--color-accent-ink)]">
-                  03 / Key formulas
+                  Key formulas
                 </h2>
                 <pre className="overflow-x-auto rounded-[4px] border-l-2 border-[var(--color-accent)] bg-[var(--color-surface-canvas)] p-4 font-mono-tabular text-xs leading-relaxed text-[var(--color-text-primary)] sm:text-sm">
                   {noteQuery.data.keyFormulas}
@@ -129,7 +129,7 @@ export default function TopicStudyNotePage() {
             {noteQuery.data.workedExample ? (
               <section className="space-y-2.5 p-6">
                 <h2 className="font-mono-tabular text-[11px] font-medium uppercase tracking-wider text-[var(--color-text-muted)]">
-                  04 / Worked example
+                  Worked example
                 </h2>
                 <div className="rounded-[4px] border border-[var(--color-border-hairline)] bg-[var(--color-surface-canvas)] p-4">
                   <p className="max-w-[68ch] whitespace-pre-line text-sm leading-[1.75] text-[var(--color-text-secondary)]">

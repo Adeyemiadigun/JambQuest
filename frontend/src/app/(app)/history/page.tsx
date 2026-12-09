@@ -51,7 +51,7 @@ export default function HistoryPage() {
   return (
     <PageReveal className="space-y-7">
       <EditorialHeader
-        eyebrow="06 / Practice Archive"
+        eyebrow="Practice Archive"
         title="Attempt history"
         description="Inspect completed subject-wide and topic-specific drills, score progression, and elapsed CBT time."
         actions={
