@@ -24,7 +24,7 @@ import { attemptsApi } from "@/lib/api/attempts";
 import { syllabusApi } from "@/lib/api/syllabus";
 import { mistakesApi } from "@/lib/api/learning";
 import { queryKeys } from "@/lib/query-keys";
-import { cn, formatPercent } from "@/lib/utils";
+import { cn, formatPercent, formatTopicName } from "@/lib/utils";
 import { Button, KineticLabel } from "@/components/ui/button";
 import {
   EditorialHeader,
@@ -32,6 +32,7 @@ import {
   MasteryRing,
   MetricStrip,
 } from "@/components/shared/atelier-ui";
+import { TopicPicker } from "@/components/shared/topic-picker";
 import { AnimatedBar, PageReveal } from "@/components/shared/motion";
 import { EmptyState, ErrorState, SkeletonBlock } from "@/components/shared/states";
 
@@ -96,15 +97,15 @@ function DashboardContent() {
 
   const chartData =
     subjectId && data.topics.length > 0
-      ? data.topics.slice(0, 8).map((t) => ({
-          name:
-            t.topicName.length > 18
-              ? `${t.topicName.slice(0, 17)}…`
-              : t.topicName,
-          fullName: t.topicName,
-          score: Math.round(t.accuracy),
-          mastered: t.mastered,
-        }))
+      ? data.topics.slice(0, 8).map((t) => {
+          const clean = formatTopicName(t.topicName);
+          return {
+            name: clean.length > 18 ? `${clean.slice(0, 17)}…` : clean,
+            fullName: clean,
+            score: Math.round(t.accuracy),
+            mastered: t.mastered,
+          };
+        })
       : data.subjects.map((s) => ({
           name: s.subjectName,
           fullName: s.subjectName,
@@ -275,22 +276,14 @@ function DashboardContent() {
           />
 
           {selectedSubject ? (
-            <select
-              aria-label="Filter dashboard by topic"
-              value={topicId ?? ""}
-              onChange={(e) => {
-                const nextTopic = e.target.value ? Number(e.target.value) : null;
-                setFilters(subjectId, nextTopic);
-              }}
-              className="h-10 rounded-[4px] border border-[var(--color-border-strong)] bg-[var(--color-surface-elevated)] px-3 text-sm text-[var(--color-text-primary)] sm:w-[240px]"
-            >
-              <option value="">All {selectedSubject.name} topics</option>
-              {selectedSubject.topics.map((t) => (
-                <option key={t.id} value={t.id}>
-                  {t.name}
-                </option>
-              ))}
-            </select>
+            <TopicPicker
+              topics={selectedSubject.topics}
+              value={topicId}
+              onChange={(nextTopic) => setFilters(subjectId, nextTopic)}
+              allowAll
+              allLabel={`All ${selectedSubject.name} topics`}
+              className="w-full sm:w-[300px]"
+            />
           ) : null}
         </div>
       ) : null}
@@ -414,7 +407,7 @@ function DashboardContent() {
                         {String(idx + 1).padStart(2, "0")}
                       </span>
                       <span className="truncate text-sm font-medium text-[var(--color-text-primary)] group-hover:text-[var(--color-accent-ink)]">
-                        {action.topicName}
+                        {formatTopicName(action.topicName)}
                       </span>
                     </div>
                     <p className="pl-6 text-xs leading-relaxed text-[var(--color-text-secondary)]">

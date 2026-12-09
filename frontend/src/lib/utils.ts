@@ -35,3 +35,78 @@ export function formatUtcDate(isoString: string | null | undefined): string {
 export function formatPercent(value: number): string {
   return `${Math.round(value)}%`;
 }
+
+const MINOR_WORDS = new Set([
+  "a",
+  "an",
+  "and",
+  "as",
+  "at",
+  "by",
+  "for",
+  "from",
+  "in",
+  "into",
+  "of",
+  "on",
+  "or",
+  "the",
+  "to",
+  "with",
+]);
+
+const ACRONYMS = new Set([
+  "AC",
+  "ATP",
+  "DC",
+  "DNA",
+  "EM",
+  "EMF",
+  "HIV",
+  "AIDS",
+  "II",
+  "III",
+  "IV",
+  "IUPAC",
+  "JAMB",
+  "PH",
+  "RNA",
+  "SHM",
+  "SI",
+  "STP",
+  "UTME",
+]);
+
+/**
+ * Formats ALL-CAPS database topic titles (e.g. "NEWTON'S LAWS OF MOTION. LAW OF CONSERVATION")
+ * into crisp editorial Title Case while preserving scientific acronyms.
+ */
+export function formatTopicName(raw: string | null | undefined): string {
+  if (!raw) return "";
+  const trimmed = raw.trim();
+  if (!trimmed) return "";
+
+  // Only normalize if the string is predominantly uppercase.
+  const letters = trimmed.replace(/[^A-Za-z]/g, "");
+  const upperCount = (trimmed.match(/[A-Z]/g) ?? []).length;
+  const isAllCaps = letters.length > 3 && upperCount / letters.length > 0.78;
+  if (!isAllCaps) return trimmed;
+
+  return trimmed
+    .replace(/\s*\.\s+/g, " · ")
+    .split(/\s+/)
+    .map((word, index) => {
+      if (word === "·" || word === "&" || word === "-") return word;
+      const cleanUpper = word.replace(/[^A-Za-z]/g, "").toUpperCase();
+      if (cleanUpper === "PH") return word.replace(/ph/i, "pH");
+      if (ACRONYMS.has(cleanUpper)) return word.toUpperCase();
+
+      const lower = word.toLowerCase();
+      if (index > 0 && MINOR_WORDS.has(lower)) {
+        return lower;
+      }
+      // Capitalize first alphabetic char (handles leading parens or quotes)
+      return lower.replace(/[a-z]/, (c) => c.toUpperCase());
+    })
+    .join(" ");
+}

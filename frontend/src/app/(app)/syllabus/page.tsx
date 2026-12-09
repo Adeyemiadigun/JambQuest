@@ -7,7 +7,7 @@ import { BookOpenText, PlayCircle } from "@phosphor-icons/react";
 import { syllabusApi } from "@/lib/api/syllabus";
 import { attemptsApi } from "@/lib/api/attempts";
 import { queryKeys } from "@/lib/query-keys";
-import { cn } from "@/lib/utils";
+import { cn, formatTopicName } from "@/lib/utils";
 import { Button, KineticLabel } from "@/components/ui/button";
 import {
   EditorialHeader,
@@ -174,7 +174,7 @@ export default function SyllabusPage() {
                         href={`/syllabus/topics/${topic.id}?subjectId=${activeSubject.id}`}
                         className="text-sm font-medium text-[var(--color-text-primary)] hover:text-[var(--color-accent-ink)]"
                       >
-                        {topic.name}
+                        {formatTopicName(topic.name)}
                       </Link>
                       {mastered ? (
                         <span className="rounded-[3px] bg-[var(--color-accent-tint)] px-1.5 py-0.5 font-mono-tabular text-[10px] font-medium uppercase tracking-wider text-[var(--color-accent-ink)]">

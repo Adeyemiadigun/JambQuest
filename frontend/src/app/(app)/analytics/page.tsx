@@ -25,9 +25,10 @@ import type {
   MetricGranularity,
   MetricOutcome,
 } from "@/types/api";
-import { cn, formatDurationSeconds, formatPercent } from "@/lib/utils";
+import { cn, formatDurationSeconds, formatPercent, formatTopicName } from "@/lib/utils";
 import { DoubleBezel } from "@/components/shared/surfaces";
 import { EditorialHeader, FluidTabs } from "@/components/shared/atelier-ui";
+import { TopicPicker } from "@/components/shared/topic-picker";
 import { BottomSheetMotion, PageReveal } from "@/components/shared/motion";
 import { EmptyState, ErrorState, SkeletonBlock } from "@/components/shared/states";
 import { Button } from "@/components/ui/button";
@@ -60,49 +61,6 @@ const OUTCOMES: { value: MetricOutcome; label: string }[] = [
 
 const SELECT_CLASS =
   "min-h-[40px] rounded-[4px] border border-[var(--color-border-strong)] bg-[var(--color-surface-elevated)] px-3 text-sm text-[var(--color-text-primary)] disabled:bg-[var(--color-surface-subtle)] disabled:text-[var(--color-text-muted)]";
-
-function FilterPill({
-  active,
-  onClick,
-  children,
-}: {
-  active: boolean;
-  onClick: () => void;
-  children: ReactNode;
-}) {
-  return (
-    <button
-      type="button"
-      aria-pressed={active}
-      onClick={onClick}
-      className={cn(
-        "min-h-[38px] shrink-0 snap-start rounded-[4px] border px-3 text-xs font-medium transition-colors duration-150",
-        active
-          ? "border-[var(--color-accent)] bg-[var(--color-accent-tint)] text-[var(--color-accent-ink)]"
-          : "border-[var(--color-border-hairline)] bg-[var(--color-surface-elevated)] text-[var(--color-text-secondary)] hover:bg-[var(--color-surface-subtle)] hover:text-[var(--color-text-primary)]"
-      )}
-    >
-      {children}
-    </button>
-  );
-}
-
-function FilterPillGroup({
-  label,
-  children,
-}: {
-  label: string;
-  children: ReactNode;
-}) {
-  return (
-    <div className="space-y-2">
-      <p className="text-xs text-[var(--color-text-muted)]">{label}</p>
-      <div className="-mx-1 flex snap-x gap-2 overflow-x-auto px-1 pb-0.5">
-        {children}
-      </div>
-    </div>
-  );
-}
 
 function FilterField({
   id,
@@ -314,40 +272,53 @@ export default function AnalyticsPage() {
         description="Track your score trajectory over time, then inspect recurring JAMB syllabus topics, overdue topics, and semantic question models."
       />
 
-      {/* Spring-Animated Subject Switcher */}
-      {subjects.length > 0 ? (
-        <FluidTabs
-          items={subjects.map((s) => ({
-            value: s.id,
-            label: s.name,
-            count: s.code,
-          }))}
-          value={subjectId ?? subjects[0]?.id ?? 0}
-          onChange={(id) => {
-            setSubjectId(id);
-            setSelectedTrendTopicId(null);
-          }}
-          layoutId="analytics-subject-tabs"
-          ariaLabel="Analytics subject"
-        />
-      ) : null}
+      {/* Top Bar: Subject Switcher + Searchable Topic Picker */}
+      <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+        {subjects.length > 0 ? (
+          <FluidTabs
+            items={subjects.map((s) => ({
+              value: s.id,
+              label: s.name,
+              count: s.code,
+            }))}
+            value={subjectId ?? subjects[0]?.id ?? 0}
+            onChange={(id) => {
+              setSubjectId(id);
+              setSelectedTrendTopicId(null);
+            }}
+            layoutId="analytics-subject-tabs"
+            ariaLabel="Analytics subject"
+          />
+        ) : null}
+
+        {(activeSubject?.topics ?? []).length > 0 ? (
+          <TopicPicker
+            topics={activeSubject!.topics}
+            value={topicId}
+            onChange={setTopicId}
+            allowAll
+            allLabel={`All ${activeSubject!.name} topics`}
+            className="w-full sm:w-[320px]"
+          />
+        ) : null}
+      </div>
 
       {/* Mobile: filters live in a bottom sheet */}
-      <DoubleBezel className="sm:hidden" innerClassName="p-2">
+      <div className="rounded-[4px] border border-[var(--color-border-hairline)] bg-[var(--color-surface-elevated)] p-1.5 sm:hidden">
         <button
           type="button"
           onClick={() => setFiltersOpen(true)}
-          className="flex min-h-[44px] w-full items-center justify-between gap-3 rounded-[var(--radius-control)] px-2 text-left"
+          className="flex min-h-[40px] w-full items-center justify-between gap-3 rounded-[3px] px-2.5 text-left"
         >
-          <span className="inline-flex shrink-0 items-center gap-2.5 text-sm font-medium text-[var(--color-text-primary)]">
+          <span className="inline-flex shrink-0 items-center gap-2 text-sm font-medium text-[var(--color-text-primary)]">
             <FunnelSimple
-              size={18}
+              size={16}
               weight="regular"
               className="text-[var(--color-accent-ink)]"
             />
             Filters
             {activeFilterCount > 0 ? (
-              <span className="rounded-full bg-[var(--color-accent-tint)] px-2 py-0.5 font-mono-tabular text-xs text-[var(--color-accent-ink)]">
+              <span className="rounded-[3px] bg-[var(--color-accent-tint)] px-1.5 py-0.5 font-mono-tabular text-[11px] text-[var(--color-accent-ink)]">
                 {activeFilterCount}
               </span>
             ) : null}
@@ -356,82 +327,104 @@ export default function AnalyticsPage() {
             {filterSummary}
           </span>
         </button>
-      </DoubleBezel>
+      </div>
 
-      {/* Desktop: filter pills */}
-      <DoubleBezel className="hidden sm:block" innerClassName="space-y-4 p-4 sm:p-5">
-        <div className="grid grid-cols-1 gap-4 lg:grid-cols-2">
-          {(activeSubject?.topics ?? []).length > 0 ? (
-            <div className="lg:col-span-2">
-              <FilterPillGroup label="Topic">
-                <FilterPill
-                  active={topicId === null}
-                  onClick={() => setTopicId(null)}
-                >
-                  All topics
-                </FilterPill>
-                {(activeSubject?.topics ?? []).map((topic) => (
-                  <FilterPill
-                    key={topic.id}
-                    active={topicId === topic.id}
-                    onClick={() => setTopicId(topic.id)}
-                  >
-                    {topic.name}
-                  </FilterPill>
-                ))}
-              </FilterPillGroup>
-            </div>
-          ) : null}
-
-          <FilterPillGroup label="Time frame">
-            {TIMEFRAMES.map((option) => (
-              <FilterPill
-                key={option.value}
-                active={timeframe === option.value}
-                onClick={() => setTimeframe(option.value)}
+      {/* Desktop: Compact Single-Row Telemetry Toolbar (zero scrollbars) */}
+      <div className="hidden flex-wrap items-center justify-between gap-3 border-y border-[var(--color-border-hairline)] bg-[var(--color-surface-elevated)] px-4 py-3 sm:flex">
+        <div className="flex flex-wrap items-center gap-3">
+          {/* Time frame segmented strip */}
+          <div className="inline-flex items-center rounded-[4px] border border-[var(--color-border-hairline)] bg-[var(--color-surface-subtle)] p-0.5">
+            {(
+              [
+                { value: "7", label: "7d" },
+                { value: "30", label: "30d" },
+                { value: "90", label: "90d" },
+                { value: "365", label: "12m" },
+                { value: "all", label: "All" },
+              ] as const
+            ).map((opt) => (
+              <button
+                key={opt.value}
+                type="button"
+                aria-pressed={timeframe === opt.value}
+                onClick={() => setTimeframe(opt.value)}
+                className={cn(
+                  "h-8 rounded-[3px] px-2.5 font-mono-tabular text-xs font-medium transition-colors",
+                  timeframe === opt.value
+                    ? "bg-[var(--color-surface-elevated)] text-[var(--color-text-primary)] shadow-[var(--shadow-subtle)]"
+                    : "text-[var(--color-text-secondary)] hover:text-[var(--color-text-primary)]"
+                )}
               >
-                {option.label}
-              </FilterPill>
+                {opt.label}
+              </button>
             ))}
-          </FilterPillGroup>
+          </div>
 
-          <FilterPillGroup label="Granularity">
-            {GRANULARITIES.map((option) => (
-              <FilterPill
-                key={option.value}
-                active={granularity === option.value}
-                onClick={() => setGranularity(option.value)}
+          {/* Granularity segmented strip */}
+          <div className="inline-flex items-center rounded-[4px] border border-[var(--color-border-hairline)] bg-[var(--color-surface-subtle)] p-0.5">
+            {GRANULARITIES.map((opt) => (
+              <button
+                key={opt.value}
+                type="button"
+                aria-pressed={granularity === opt.value}
+                onClick={() => setGranularity(opt.value)}
+                className={cn(
+                  "h-8 rounded-[3px] px-2.5 text-xs font-medium transition-colors",
+                  granularity === opt.value
+                    ? "bg-[var(--color-surface-elevated)] text-[var(--color-text-primary)] shadow-[var(--shadow-subtle)]"
+                    : "text-[var(--color-text-secondary)] hover:text-[var(--color-text-primary)]"
+                )}
               >
-                {option.label}
-              </FilterPill>
+                {opt.label}
+              </button>
             ))}
-          </FilterPillGroup>
-
-          <FilterPillGroup label="Attempt type">
-            {ATTEMPT_TYPES.map((option) => (
-              <FilterPill
-                key={option.value}
-                active={attemptType === option.value}
-                onClick={() => setAttemptType(option.value)}
-              >
-                {option.label}
-              </FilterPill>
-            ))}
-          </FilterPillGroup>
-
-          <FilterPillGroup label="Outcome (score trend)">
-            {OUTCOMES.map((option) => (
-              <FilterPill
-                key={option.value}
-                active={outcome === option.value}
-                onClick={() => setOutcome(option.value)}
-              >
-                {option.label}
-              </FilterPill>
-            ))}
-          </FilterPillGroup>
+          </div>
         </div>
-      </DoubleBezel>
+
+        <div className="flex flex-wrap items-center gap-2.5">
+          <select
+            aria-label="Attempt type"
+            value={attemptType}
+            onChange={(e) => setAttemptType(e.target.value as MetricAttemptType)}
+            className="h-9 rounded-[4px] border border-[var(--color-border-strong)] bg-[var(--color-surface-canvas)] px-2.5 text-xs font-medium text-[var(--color-text-primary)]"
+          >
+            {ATTEMPT_TYPES.map((opt) => (
+              <option key={opt.value} value={opt.value}>
+                {opt.label}
+              </option>
+            ))}
+          </select>
+
+          <select
+            aria-label="Outcome filter"
+            value={outcome}
+            onChange={(e) => setOutcome(e.target.value as MetricOutcome)}
+            className="h-9 rounded-[4px] border border-[var(--color-border-strong)] bg-[var(--color-surface-canvas)] px-2.5 text-xs font-medium text-[var(--color-text-primary)]"
+          >
+            {OUTCOMES.map((opt) => (
+              <option key={opt.value} value={opt.value}>
+                {opt.label}
+              </option>
+            ))}
+          </select>
+
+          {activeFilterCount > 0 ? (
+            <button
+              type="button"
+              onClick={() => {
+                setTopicId(null);
+                setTimeframe("30");
+                setGranularity("day");
+                setAttemptType("practice");
+                setOutcome("all");
+              }}
+              className="h-9 rounded-[4px] px-2.5 text-xs font-medium text-[var(--color-accent-ink)] hover:bg-[var(--color-accent-tint)]"
+            >
+              Reset
+            </button>
+          ) : null}
+        </div>
+      </div>
 
       <BottomSheetMotion
         open={filtersOpen}
@@ -447,7 +440,7 @@ export default function AnalyticsPage() {
             type="button"
             onClick={() => setFiltersOpen(false)}
             aria-label="Close filters"
-            className="inline-flex h-11 w-11 items-center justify-center rounded-[var(--radius-control)] text-[var(--color-text-secondary)] hover:bg-[var(--color-surface-subtle)]"
+            className="inline-flex h-11 w-11 items-center justify-center rounded-[4px] text-[var(--color-text-secondary)] hover:bg-[var(--color-surface-subtle)]"
           >
             <X size={18} weight="regular" />
           </button>
@@ -466,7 +459,7 @@ export default function AnalyticsPage() {
               <option value="">All topics in subject</option>
               {(activeSubject?.topics ?? []).map((topic) => (
                 <option key={topic.id} value={topic.id}>
-                  {topic.name}
+                  {formatTopicName(topic.name)}
                 </option>
               ))}
             </select>

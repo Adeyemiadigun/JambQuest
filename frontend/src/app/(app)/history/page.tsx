@@ -11,10 +11,12 @@ import {
   cn,
   formatDurationSeconds,
   formatPercent,
+  formatTopicName,
   formatUtcDate,
 } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
 import { EditorialHeader, FluidTabs } from "@/components/shared/atelier-ui";
+import { TopicPicker } from "@/components/shared/topic-picker";
 import { PageReveal } from "@/components/shared/motion";
 import { EmptyState, ErrorState, SkeletonBlock } from "@/components/shared/states";
 
@@ -80,22 +82,17 @@ export default function HistoryPage() {
           />
 
           {activeSubject ? (
-            <select
-              aria-label="Filter history by topic"
-              value={topicId ?? ""}
-              onChange={(e) => {
-                setTopicId(e.target.value ? Number(e.target.value) : null);
+            <TopicPicker
+              topics={activeSubject.topics}
+              value={topicId}
+              onChange={(nextId) => {
+                setTopicId(nextId);
                 setPage(1);
               }}
-              className="h-10 rounded-[4px] border border-[var(--color-border-strong)] bg-[var(--color-surface-elevated)] px-3 text-sm text-[var(--color-text-primary)] sm:w-[240px]"
-            >
-              <option value="">All {activeSubject.name} topics</option>
-              {activeSubject.topics.map((t) => (
-                <option key={t.id} value={t.id}>
-                  {t.name}
-                </option>
-              ))}
-            </select>
+              allowAll
+              allLabel={`All ${activeSubject.name} topics`}
+              className="w-full sm:w-[300px]"
+            />
           ) : null}
         </div>
       ) : null}
@@ -141,7 +138,7 @@ export default function HistoryPage() {
                         <>
                           <span className="text-[var(--color-text-muted)]">·</span>
                           <span className="truncate text-sm text-[var(--color-text-secondary)]">
-                            {item.topicName}
+                            {formatTopicName(item.topicName)}
                           </span>
                         </>
                       ) : (

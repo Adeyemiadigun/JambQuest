@@ -78,7 +78,7 @@ export function FluidTabs<T extends string | number>({
       role="tablist"
       aria-label={ariaLabel}
       className={cn(
-        "-mx-4 flex snap-x items-center gap-1 overflow-x-auto px-4 pb-1 sm:mx-0 sm:px-0",
+        "no-scrollbar -mx-4 flex snap-x items-center gap-1 overflow-x-auto px-4 pb-1 sm:mx-0 sm:px-0",
         className
       )}
     >
