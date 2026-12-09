@@ -1,6 +1,6 @@
 # Tier 2 — Smart Retakes and Mistake Bank Design
 
-**Status:** Approved for implementation planning
+**Status:** Implemented (Tier 2 — shipped on `main`)
 **Scope:** Backend/API in the JamQuest repository
 
 ## Goal

@@ -1,6 +1,6 @@
 # Tier 3 — Exam-Day Readiness Design
 
-**Status:** Approved for implementation planning
+**Status:** Implemented (Tier 3 — shipped on `main`)
 **Scope:** Backend/API in the existing JamQuest ASP.NET Core/PostgreSQL solution
 
 ## Objective

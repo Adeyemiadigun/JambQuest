@@ -1,599 +1,903 @@
-# JamQuest API — All Endpoints Specification
-> **Generated**: Wed Dec 02 2026
-> **Branch**: `main` (commits `ccf0239` + `e8ac31c`)
-> **Build**: `dotnet build src/JamQuest.slnx --nologo` — 0 warnings, 0 errors
-> **Tests**: 135 passed, 2 skipped (Postgres integration, Docker-gated)
+# JamQuest API — Complete Endpoint Specification
+
+> **Scope**: every HTTP endpoint exposed by `src/JamQuest.API` (50 routes).
+> **Verified against**: controllers in `src/JamQuest.API/Controllers/`, DTOs in `src/JamQuest.Application/DTOs/`, and `Program.cs`.
+> **JSON casing**: camelCase (System.Text.Json default for ASP.NET Core).
+> **Date/time**: every `DateTime` is UTC and serialized as ISO 8601 (`"2026-12-02T10:30:00Z"`).
 
 ---
 
 ## Base Conventions
 
-- **API Version**: `v1` (all routes prefix with `api/v1/`)
-- **Authentication**: JWT Bearer tokens via `Authorization: Bearer <token>` header
-- **Global Authorize**: `[Authorize]` applied on most endpoints; `AllowAnonymous` on auth & public endpoints
-- **ProblemDetails**: All errors return standardized `ProblemDetails` with `type`, `title`, `status`, `detail`, `traceId`
-- **Rate Limiting**: Auth endpoints protected with named rate limits (`auth`, `mock`, etc.)
-- **UTC Timestamps**: All `DateTime` fields are UTC; ISO 8601 format in JSON
-- **Nullable IDs**: IDs in routes are `int?` or `guid?`; query params may be optional
+| Concern | Behaviour |
+|---|---|
+| Base path | `api/v1/...` |
+| Auth | JWT Bearer: `Authorization: Bearer <accessToken>` |
+| Errors | RFC 7807 `application/problem+json` with `type`, `title`, `status`, `detail`, `instance`, `traceId` |
+| Validation errors | `ValidationProblemDetails` with `errors: { field: [messages] }` |
+| Pagination | `PagedResult<T>` = `{ items, page, pageSize, totalCount, totalPages }` |
+| Rate limits | Global 120 req/min per partition; `auth` 15/min sliding per IP; `admin-compute` 5/min; `admin-upload` 30/min. `429` includes `Retry-After` seconds. |
+| Correlation | Responses carry `X-Correlation-ID`; ProblemDetails carries `traceId`. |
+| Timestamps | UTC only. |
+| Answer safety | `QuestionDto.explanation` is always `null` before submission; `QuestionOptionDto` never contains `isCorrect`. |
+
+### Endpoint inventory
+
+| # | Group | Prefix | Auth |
+|---|---|---|---|
+| 1 | Auth | `api/v1/auth` | mixed (`AllowAnonymous` on register/login/refresh) |
+| 2 | Syllabus | `api/v1/syllabus` | user |
+| 3 | Questions | `api/v1/questions` | user |
+| 4 | Attempts | `api/v1/attempts` | user |
+| 5 | Mocks | `api/v1/mocks` | user |
+| 6 | Mistakes | `api/v1/mistakes` | user |
+| 7 | Study notes | `api/v1/study-notes` | user read / admin write |
+| 8 | Topic prerequisites | `api/v1/topic-prerequisites` | user |
+| 9 | Analytics | `api/v1/analytics` | user |
+| 10 | Reports | `api/v1/reports` | user |
+| 11 | Admin analytics | `api/v1/admin/analytics` | admin |
+| 12 | Admin question bank | `api/v1/admin/question-bank` | admin (`CanUploadQuestions`) |
+| 13 | Admin questions | `api/v1/admin/questions` | admin |
+| 14 | Admin reports | `api/v1/admin/reports` | admin (`CanViewReports`) |
+| 15 | Admin topic prerequisites | `api/v1/admin/topic-prerequisites` | admin |
+
+Admin policies (`Program.cs`): `Admin`, `CanUploadQuestions`, `CanViewReports` all require role `Admin`.
 
 ---
 
-## 1. Auth Endpoints
-**Prefix**: `api/v1/auth`
+## 1. Auth — `api/v1/auth`
 
-| Method | Route | Description |
-|--------|-------|-------------|
-| `POST` | `register` | Register new user (`RegisterRequest`) — `[AllowAnonymous]` |
-| `POST` | `login` | Login (`LoginRequest`) — `[AllowAnonymous]` |
-| `POST` | `refresh` | Refresh access token (`RefreshTokenRequest`) |
-| `POST` | `revoke` | Revoke a refresh token (own refresh token only) — `[Authorize]` |
-| `GET` | `me` | Get current user profile (`UserProfileDto`) — `[Authorize]` |
-| `POST` | `change-password` | Change user password (`ChangePasswordRequest`) — `[Authorize]` |
-| `POST` | `logout-all` | Revoke all user refresh tokens — `[Authorize]` |
+| Method | Route | Auth / limit | Request | Success | Errors |
+|---|---|---|---|---|---|
+| `POST` | `/register` | anonymous, `auth` | `RegisterRequest` | `201 AuthResponse` | 400, 409 |
+| `POST` | `/login` | anonymous, `auth` | `LoginRequest` | `200 AuthResponse` | 401 |
+| `POST` | `/refresh` | anonymous, `auth` | `RefreshTokenRequest` | `200 AuthResponse` | 401 |
+| `POST` | `/revoke` | user | `RefreshTokenRequest` | `204` | 403 |
+| `GET` | `/me` | user | — | `200 UserProfileDto` | 401 |
+| `POST` | `/change-password` | user, `auth` | `ChangePasswordRequest` | `204` | 400, 401 |
+| `POST` | `/logout-all` | user | — | `204` | — |
 
-### Response DTOs
+```jsonc
+// AuthResponse
+{ "token": "...", "refreshToken": "...", "email": "a@b.com", "userId": 7, "expiresAt": "2026-12-02T10:30:00Z" }
 
-- `AuthResponse`: `{ token, refreshToken, expiresAt }`
-- `UserProfileDto`: `{ id, email, name, currentStreak, longestStreak, ... }`
-- `RegisterRequest`: `{ email, password }`
-- `LoginRequest`: `{ email, password }`
-- `RefreshTokenRequest`: `{ refreshToken }`
-- `ChangePasswordRequest`: `{ currentPassword, newPassword }`
+// UserProfileDto
+{ "id": 7, "email": "a@b.com", "role": "Student", "isActive": true, "createdAt": "2026-01-04T09:00:00Z" }
 
----
+// RegisterRequest / LoginRequest
+{ "email": "a@b.com", "password": "••••••••" }
 
-## 2. Attempts Endpoints
-**Prefix**: `api/v1/attempts` — **Auth required**
+// RefreshTokenRequest
+{ "refreshToken": "..." }
 
-| Method | Route | Description |
-|--------|-------|-------------|
-| `POST` | `start` | Start a new practice attempt (`StartAttemptRequest`) |
-| `POST` | `{attemptId}/submit` | Submit answers (`SubmitAttemptAnswersCommand`) |
-| `POST` | `{attemptId}/smart-retake` | Create smart retake (`CreateSmartRetakeCommand`) |
+// ChangePasswordRequest
+{ "currentPassword": "••••••••", "newPassword": "••••••••" }
+```
 
-### `POST /api/v1/attempts/start`
-
-- **Request**: `StartAttemptRequest`
-  - `SubjectId` (required)
-  - `TopicId` (optional)
-  - `TimeLimitMinutes` (optional, default 60)
-  - `QuestionCount` (optional, defaults to all available)
-  - `AttemptAll` (optional, default false)
-  - `IncludePreviouslyAttempted` (optional, default true)
-- **Response**: `StartAttemptResponse`
-  - `attemptId`, `totalQuestions`, `timeLimitMinutes`
-
-### `POST /api/v1/attempts/{attemptId}/submit`
-
-- **Route params**: `attemptId` (int)
-- **Body**: `List<SubmitAnswer>` — each: `{ questionId, selectedOptionId, timeTakenSeconds }`
-- **Response**: `SubmitAttemptResponse`
-  - `attemptId`, `score`, `totalQuestions`, `percentage`, `passed`
-  - `results`: per-question outcomes
-  - `weakTopics`: topics below 60%
-  - `timingDiagnostics`: first/last 30-min accuracy
-  - `mockSummary`: if UTME mock
-  - `newMistakesCount`, `updatedMistakesCount`, `resolvedMistakesCount`
-
-### `POST /api/v1/attempts/{attemptId}/smart-retake`
-
-- **Route params**: `attemptId` (int)
-- **Validation**: Source attempt must be completed and failed
-- **Response**: `SmartRetakeResponse` with new attempt ID and selected questions
+Notes:
+- `register` returns `201` with a `Location` header pointing at `GET /api/v1/auth/me`.
+- Refresh tokens rotate on every `/refresh`; `/revoke` only revokes a token owned by the caller.
+- `/logout-all` revokes every active refresh token for the user.
 
 ---
 
-## 3. Mocks Endpoints
-**Prefix**: `api/v1/mocks` — **Auth required**
+## 2. Syllabus — `api/v1/syllabus`
 
-| Method | Route | Description |
-|--------|-------|-------------|
-| `POST` | `start` | Start UTME mock (`StartUtmeMockCommand`) |
-| `GET` | `{attemptId}/summary` | Get mock summary (`UtmeMockSummaryDto`) |
-| `GET` | `history` | Paginated list of mock attempts |
+| Method | Route | Auth | Success | Errors |
+|---|---|---|---|---|
+| `GET` | `/` | user | `200 List<SubjectDto>` | 401 |
 
-### `POST /api/v1/mocks/start`
+`SubjectDto` includes its topics; this is the only syllabus endpoint (there is no `/syllabus/{subjectCode}`).
 
-- **Request**: `StartUtmeMockRequest`
-  - `SubjectIds` (required): exactly 4 — English + 3 sciences (PHY/CHM/BIO)
-  - `TargetCutoff` (optional): 0–400
-  - `TimeLimitMinutes` (optional, default 120): 60–180
-  - `Seed` (optional): deterministic seed for topic weighting
-- **Response**: `StartUtmeMockResponse`
-  - `attemptId`, `totalQuestions` (180), `timeLimitMinutes`
-  - `subjectCounts`: `[{subjectId, subjectName, questionCount}]` — English 60, each science 40
-  - `questionOrder`: 180 question IDs in assignment order
-
-### `GET /api/v1/mocks/{attemptId}/summary`
-
-- **Route params**: `attemptId` (int)
-- **Response**: `UtmeMockSummaryDto`
-  - `attemptId`, `targetCutoff`, `projectedScore`, `gapToCutoff`
-  - `cutoffStatus`: `on_track` / `at_risk` / `below_target` / `not_set`
-  - `first30Accuracy`, `last30Accuracy`, `accuracyDrop`
-  - `fatigueLevel`: `none` / `mild` / `moderate` / `severe`
-  - `fatigueDiagnosis`: human-readable advice
-  - `timedAnswerCount`: number of answers with `TimeTakenSeconds > 0`
-  - `subjectBreakdown`: per-subject correct/total/percentage/projectedContribution
-  - `disclaimer`: "Projected score is an estimate..."
-
-### `GET /api/v1/mocks/history`
-
-- **Query params**: `page` (default 1), `pageSize` (default 20, max 100)
-- **Response**: `PagedResult<UtmeMockSummaryDto>`
-  - `total`, `page`, `pageSize`, `items` (summary rows)
+```jsonc
+[
+  {
+    "id": 1,
+    "name": "English Language",
+    "code": "ENG",
+    "orderIndex": 1,
+    "questionCount": 620,
+    "topics": [
+      { "id": 11, "name": "Synonyms", "orderIndex": 1, "questionCount": 90 }
+    ]
+  }
+]
+```
 
 ---
 
-## 4. Error Tagging Endpoint
+## 3. Questions — `api/v1/questions`
 
-| Method | Route | Description |
-|--------|-------|-------------|
-| `POST` | `{attemptId}/answers/{questionId}/error-tag` | Tag a missed answer with one category |
+| Method | Route | Auth | Query | Success | Errors |
+|---|---|---|---|---|---|
+| `GET` | `/topic/{topicId:int}` | user | `page=1`, `pageSize=50` | `200 PagedResult<QuestionDto>` | 400, 401 |
+| `GET` | `/availability` | user | `subjectId` (required), `topicId?` | `200 QuestionPoolAvailabilityDto` | 400, 401 |
 
-### `POST /api/v1/attempts/{attemptId}/answers/{questionId}/error-tag`
+There is **no** `GET /questions/{topicId}`, no single-question GET, and no question `count` endpoint.
 
-- **Route params**: `attemptId` (int), `questionId` (int)
-- **Body**: `{ category: "forgot_formula" | "unit_conversion_arithmetic" | "misread_question" | "did_not_understand_concept" }`
-- **Validation**:
-  - `AttemptNotSubmitted` — attempt must be completed
-  - `CannotTagCorrectAnswer` — only incorrect answers
-  - `AttemptAnswerNotOwned` — must belong to this user/attempt
-  - `InvalidErrorCategory` — must be one of the 4 allowed
-- **Idempotent**: calling twice with same category is a no-op; different category replaces
-- **Response**: `{ attemptId, questionId, category, taggedAt, isNewTag }`
-
-### Taxonomy Aggregation (backend, triggered after ≥5 tagged misses)
-
-- `ErrorTaxonomy.Analyze()` aggregates categories across all missed answers
-- Reports `primary` category, all categories with counts, `hasSufficientData`
-- Used by dashboard for "common mistake patterns"
-
----
-
-## 5. Dashboard Endpoints
-**Prefix**: `api/v1/attempts/dashboard` — **Auth required** (or `api/v1/dashboard` depending on routing)
-
-| Method | Route | Description |
-|--------|-------|-------------|
-| `GET` | `dashboard` | Full dashboard DTO |
-
-### `GET /api/v1/dashboard` (or `api/v1/attempts/dashboard`)
-
-- **Response**: `DashboardDto`
-  - `currentStreak`, `longestStreak`, `totalAttempts`, `averageScore`
-  - `masteries`: `List<MasteryItem>` (topicId, topicName, bestScore, attempts, mastered)
-  - `weakTopics`: `List<string>`
-  - `subjects`: `List<SubjectMetricDto>` (subjectId, subjectName, completedAttempts, averageScore)
-  - `topics`: `List<TopicMetricDto>` (topicId, topicName, completedAttempts, questionsAnswered, accuracy, bestScore, mastered)
-  - `topStudyActions`: `List<TopStudyActionDto>` (ranked recommendations)
-  - `questionTypeMetrics`: `List<QuestionSkillMetricDto>` (theory/numbers/diagram)
-  - `weakFoundations`: `List<WeakFoundationDto>` (optional)
-  - `errorTaxonomy`: `ErrorTaxonomyDto` (optional)
-
----
-
-## 6. Question Endpoints
-**Prefix**: `api/v1/questions` — **Auth may be required depending on endpoint**
-
-| Method | Route | Description |
-|--------|-------|-------------|
-| `GET` | `{topicId:int}` | Get questions for a topic |
-| `GET` | `availability` | Get pool availability for selection |
-| `GET` | `count` | Get question counts by subject/topic |
-| `GET` | `subjects/{subjectId:int}/hot-topics` | Hot topics by recurrence |
-| `GET` | `subjects/{subjectId:int}/overdue-topics` | Overdue topics |
-| `GET` | `subjects/{subjectId:int}/question-models` | Question models by subject |
-| `GET` | `subjects/{subjectId:int}/trends` | Topic trends by subject |
-| `POST` | `{questionId:int}` | Get a single question by ID (with options) |
-| `POST` | `compute-question-models/{subjectId:int}` | Trigger question model computation job |
-| `POST` | `compute-trends/{subjectId:int}` | Trigger trends computation job |
-
-### `GET /api/v1/questions/{topicId:int}`
-
-- **Route params**: `topicId` (int)
-- **Query params**: `page`, `pageSize`, `subjectId` (optional, filters by subject)
-- **Response**: `PagedResult<QuestionDto>`
-  - Includes question text, options, topic, difficulty, subject
-
-### `GET /api/v1/questions/availability`
-
-- **Query params**: `subjectId`, `topicId`, `questionCount`, `previouslyAnswered`, `userId`
-- **Response**: `QuestionPoolAvailabilityDto`
-  - `totalQuestions`, `previouslyAnsweredQuestions`, `unseenQuestions`, `allQuestionsAnswered`
-
-### `GET /api/v1/questions/count`
-
-- **Query params**: `subjectId` (optional)
-- **Response**: object with counts per subject or total
-
-### `GET /api/v1/questions/subjects/{subjectId:int}/hot-topics`
-
-- **Route params**: `subjectId` (int)
-- **Response**: `List<TopicTrendDto>` ordered by recurrence rate
-
-### `GET /api/v1/questions/subjects/{subjectId:int}/overdue-topics`
-
-- **Route params**: `subjectId` (int)
-- **Response**: `List<TopicTrendDto>` overdue for review
-
-### `GET /api/v1/questions/subjects/{subjectId:int}/question-models`
-
-- **Route params**: `subjectId` (int)
-- **Response**: `List<QuestionModelDto>` — models for the subject
-
-### `GET /api/v1/questions/subjects/{subjectId:int}/trends`
-
-- **Route params**: `subjectId` (int)
-- **Response**: `List<TopicTrendDto>` — all trends for subject
-
-### `POST /api/v1/questions/{questionId:int}`
-
-- **Route params**: `questionId` (int)
-- **Response**: `QuestionDto` — full question with options and model instances
-
-### `POST /api/v1/questions/compute-question-models/{subjectId:int}`
-
-- **Route params**: `subjectId` (int)
-- **Triggers**: Background job to compute question models
-- **Response**: job ID or status
-
-### `POST /api/v1/questions/compute-trends/{subjectId:int}`
-
-- **Route params**: `subjectId` (int)
-- **Triggers**: Background job to compute topic trends
-- **Response**: job ID or status
-
-### `POST /api/v1/questions/import`
-
-- **Body**: `ImportQuestionBankRequest` (zip/JSON with questions)
-- **Validation**: Subject resolution from book names
-- **Response**: `{ imported, skipped, errors }`
-
----
-
-## 7. Topic & Prerequisite Endpoints
-**Prefix**: `api/v1/topic-prerequisites` — **Auth required**
-
-| Method | Route | Description |
-|--------|-------|-------------|
-| `GET` | `{topicId:int}` | Get prerequisites for a topic |
-| `POST` | `admin` | Add prerequisite (admin only) |
-| `DELETE` | `{topicId:int}/{prerequisiteTopicId:int}` | Delete prerequisite (admin only) |
-| `GET` | `weak-foundations/{userId:int}` | Get weak foundations for user |
-
-### `GET /api/v1/topic-prerequisites/{topicId:int}`
-
-- **Route params**: `topicId` (int)
-- **Response**: `{ topicId, topicName, prerequisites: List<PrerequisiteDto>, weakFoundationsAdvice: string? }`
-- **PrerequisiteDto**: `{ prerequisiteTopicId, prerequisiteTopicName, strength: int (1-5), mastery: int (0-100), advice: string }`
-
-### `POST /api/v1/topic-prerequisites/admin`
-
-- **Body**: `CreateTopicPrerequisiteCommand`
-  - `topicId`, `prerequisiteTopicId`, `strength` (1–5, optional)
-- **Validation**: No self-links, no cycles, no duplicates
-- **Response**: `{ success, message }`
-
-### `DELETE /api/v1/topic-prerequisites/{topicId:int}/{prerequisiteTopicId:int}`
-
-- **Route params**: `topicId`, `prerequisiteTopicId`
-- **Validation**: Must exist; cannot delete if would break referential integrity
-- **Response**: `{ success, message }`
-
-### `GET /api/v1/topic-prerequisites/weak-foundations/{userId:int}`
-
-- **Route params**: `userId` (int)
-- **Response**: `List<WeakFoundationDto>` — topics where student is weak + their prerequisites have low mastery
-
----
-
-## 8. Admin Endpoints
-**Prefix**: `api/v1/admin/` — **Admin only**
-
-| Method | Route | Description |
-|--------|-------|-------------|
-| `GET` | `question-bank` | List question bank chapters |
-| `GET` | `question-bank/{chapter}` | List questions in a chapter |
-| `POST` | `question-bank` | Import question bank |
-| `GET` | `reports` | Admin reports overview |
-| `GET` | `reports/dashboard` | Dashboard metrics for admin |
-| `GET` | `users` | List users (paged) |
-| `GET` | `users/{userId:int}` | User detail |
-
-### `GET /api/v1/admin/question-bank`
-
-- **Query params**: `page`, `pageSize`, `subjectCode` (optional)
-- **Response**: `PagedResult<QuestionBankChapterDto>`
-
-### `GET /api/v1/admin/question-bank/{chapter}`
-
-- **Route params**: `chapter` (string)
-- **Response**: `PagedResult<QuestionDto>` — questions in that chapter
-
-### `POST /api/v1/admin/question-bank`
-
-- **Body**: `ImportQuestionBankRequest`
-- **Validation**: Must contain valid subject codes (ENG, PHY, CHM, BIO, MTH)
-- **Response**: `{ imported, skipped, errors }`
-
-### `GET /api/v1/admin/reports`
-
-- **Response**: admin overview with attempt counts, active users, etc.
-
-### `GET /api/v1/admin/reports/dashboard`
-
-- **Response**: admin dashboard with system-wide metrics
-
-### `GET /api/v1/admin/users`
-
-- **Query params**: `page`, `pageSize`
-- **Response**: `PagedResult<UserDto>`
-
-### `GET /api/v1/admin/users/{userId:int}`
-
-- **Route params**: `userId` (int)
-- **Response**: `UserDetailDto` — full user profile with attempt history
-
----
-
-## 9. Reports Endpoints
-**Prefix**: `api/v1/reports` — **Auth required**
-
-| Method | Route | Description |
-|--------|-------|-------------|
-| `GET` | — | Overview dashboard metrics |
-| `GET` | `{reportId:int}/{actionName}` | Report action (resolve, update status) |
-
-### `GET /api/v1/reports`
-
-- **Response**: `ReportOverviewDto` — active reports, resolution stats, etc.
-
-### `GET /api/v1/reports/{reportId:int}/{actionName}`
-
-- **Route params**: `reportId` (int), `actionName` (string: "resolve", "reopen", "update-status")
-- **Body** (if needed): `{ newStatus, comments }`
-- **Response**: `{ success, reportId, newStatus, updatedAt }`
-
----
-
-## 10. Study Notes Endpoints
-**Prefix**: `api/v1/study-notes` — **Auth required**
-
-| Method | Route | Description |
-|--------|-------|-------------|
-| `GET` | — | List user's study notes |
-| `POST` | — | Create a new study note |
-| `GET` | `{noteId:int}` | Get a specific note |
-| `PUT` | `{noteId:int}` | Update a study note |
-| `DELETE` | `{noteId:int}` | Delete a study note |
-
-### `GET /api/v1/study-notes`
-
-- **Query params**: `page`, `pageSize`
-- **Response**: `PagedResult<StudyNoteDto>`
-
-### `POST /api/v1/study-notes`
-
-- **Body**: `StudyNoteDto` — `{ topicId, title, content, keyConcepts, keyFormulas, workedExample, videoUrl }`
-
-### `GET /api/v1/study-notes/{noteId:int}`
-
-- **Route params**: `noteId` (int)
-- **Response**: `StudyNoteDto`
-
-### `PUT /api/v1/study-notes/{noteId:int}`
-
-- **Route params**: `noteId` (int)
-- **Body**: `StudyNoteDto` (partial update allowed)
-
-### `DELETE /api/v1/study-notes/{noteId:int}`
-
-- **Route params**: `noteId` (int)
-- **Response**: `{ success }`
-
----
-
-## 11. Syllabus Endpoints
-**Prefix**: `api/v1/syllabus` — **May be AllowAnonymous**
-
-| Method | Route | Description |
-|--------|-------|-------------|
-| `GET` | — | Get all syllabus topics with subjects |
-| `GET` | `{subjectCode}` | Get syllabus for a specific subject |
-
-### `GET /api/v1/syllabus`
-
-- **Response**: `List<SyllabusTopicDto>` — all topics across all subjects with codes, names, order
-
-### `GET /api/v1/syllabus/{subjectCode}`
-
-- **Route params**: `subjectCode` (string: "ENG", "PHY", "CHM", "BIO", "MTH")
-- **Response**: `SyllabusSubjectDto` — `{ subjectCode, subjectName, topics: List<SyllabusTopicDto> }`
-
----
-
-## 12. Analytics Endpoints
-**Prefix**: `api/v1/analytics` — **Auth required**
-
-| Method | Route | Description |
-|--------|-------|-------------|
-| `GET` | — | General analytics overview |
-| `GET` | `subject-trends/{subjectId:int}` | Subject trend data |
-| `GET` | `topic-trends/{subjectId:int}/{topicId:int}` | Topic trend details |
-
-### `GET /api/v1/analytics`
-
-- **Response**: analytics overview (attempt counts, accuracy distributions, etc.)
-
-### `GET /api/v1/analytics/subject-trends/{subjectId:int}`
-
-- **Route params**: `subjectId` (int)
-- **Response**: `List<SubjectTrendDto>` — trend data over time
-
-### `GET /api/v1/analytics/topic-trends/{subjectId:int}/{topicId:int}`
-
-- **Route params**: `subjectId`, `topicId` (int)
-- **Response**: `TopicTrendDto` — detailed trend: recurrence rate, times appeared, last appeared, difficulty profile
-
----
-
-## 13. Auth & Security Middleware Notes
-
-| Situation | Behavior |
-|-----------|----------|
-| Missing/invalid JWT | `401 Unauthorized` — `ProblemDetails` with `title: "Authorization failed"` |
-| Insufficient scope/role | `403 Forbidden` — `ProblemDetails` |
-| Rate limit exceeded | `429 Too Many Requests` — retry-after header |
-| Confirm email not confirmed | `403 Forbidden` — specific message |
-| Password reset token expired | `400 Bad Request` — specific message |
-
-All `4xx` responses follow the format:
-```json
+```jsonc
+// QuestionDto (delivery shape)
 {
-  "type": "https://example.com/errors/bad-request",
-  "title": "Bad Request",
-  "status": 400,
-  "detail": "Specific error message",
-  "traceId": " correlrelation-id-from-headers"
+  "id": 101,
+  "questionText": "A body moves ...",
+  "explanation": null,            // always null before submit
+  "imageUrl": null,
+  "difficulty": "medium",
+  "year": 2023,
+  "examReference": "JAMB/PHY/2023/12",
+  "hasDiagram": false,
+  "diagramDescription": null,
+  "options": [
+    { "id": 9001, "optionLetter": "A", "optionText": "..." },
+    { "id": 9002, "optionLetter": "B", "optionText": "..." }
+  ]
+}
+
+// QuestionPoolAvailabilityDto
+{
+  "subjectId": 2, "topicId": 21,
+  "totalQuestions": 120, "previouslyAnsweredQuestions": 40,
+  "unseenQuestions": 80, "allQuestionsAnswered": false
 }
 ```
 
 ---
 
-## 14. Response DTO Summary
+## 4. Attempts — `api/v1/attempts`
 
-### Core DTOs (referenced across endpoints)
+| Method | Route | Request / query | Success | Errors |
+|---|---|---|---|---|
+| `POST` | `/start` | `StartAttemptRequest` | `201 StartAttemptResponse` | 400, 404 |
+| `POST` | `/{attemptId:int}/submit` | `List<SubmitAnswer>` | `200 SubmitAttemptResponse` | 400, 403, 404, 409 |
+| `GET` | `/{attemptId:int}` | — | `200 AttemptDetail` | 403, 404 |
+| `GET` | `/{attemptId:int}/questions` | `page=1`, `pageSize=50` | `200 PagedResult<QuestionDto>` | 403, 404 |
+| `POST` | `/smart-retake` | `CreateSmartRetakeRequest` | `201 SmartRetakeResponse` | 400, 409 |
+| `POST` | `/{attemptId:int}/answers/{questionId:int}/error-tag` | `TagAnswerErrorRequest` | `200 AnswerErrorTagDto` | 400, 403, 404 |
+| `GET` | `/history` | `subjectId?`, `topicId?`, `page=1`, `pageSize=20` | `200 PagedResult<AttemptHistoryItemDto>` | 401 |
+| `GET` | `/dashboard` | `subjectId?`, `topicId?` | `200 DashboardDto` | 401 |
 
-| DTO | Key Fields |
-|-----|------------|
-| `QuestionDto` | `id, text, topic, subject, options, difficulty, explanation` |
-| `SubjectMetricDto` | `subjectId, subjectName, completedAttempts, averageScore` |
-| `TopicMetricDto` | `topicId, topicName, completedAttempts, questionsAnswered, accuracy, bestScore, mastered` |
+> `/history` and `/dashboard` exclude UTME mock attempts (`attemptType != "utme_mock"`). Mock history lives under `/api/v1/mocks/history`.
+
+### 4.1 Start attempt
+
+```jsonc
+// StartAttemptRequest
+{
+  "subjectId": 2,
+  "topicId": 21,                  // null => whole-subject random pool
+  "timeLimitMinutes": 30,
+  "questionCount": 20,            // ignored when attemptAll = true
+  "attemptAll": false,            // true => use the entire available pool
+  "includePreviouslyAttempted": true
+}
+```
+
+Selection semantics:
+- `attemptAll = true` → the full eligible pool is used; `questionCount` **must be omitted/null** (sending both is a `400` validation error: "AttemptAll and QuestionCount are mutually exclusive").
+- `attemptAll = false` → `questionCount ?? 20` questions are drawn (`questionCount` must be 1..200).
+- `timeLimitMinutes` must be 1..240.
+- `includePreviouslyAttempted = false` → only unseen questions are eligible; if none remain, `NoUnattemptedQuestions`.
+- `topicId` must belong to `subjectId`, otherwise `InvalidTopic`.
+
+Business rules: `NoQuestionsAvailable`, `NoUnattemptedQuestions`, `InvalidTopic`.
+
+```jsonc
+// StartAttemptResponse
+{ "attemptId": 500, "totalQuestions": 20, "timeLimitMinutes": 30 }
+```
+
+### 4.2 Submit attempt
+
+Body is a JSON **array** (may be empty):
+
+```jsonc
+[
+  { "questionId": 101, "selectedOptionId": 9002, "timeTakenSeconds": 42 },
+  { "questionId": 102, "selectedOptionId": null, "timeTakenSeconds": 0 }
+]
+```
+
+```jsonc
+// SubmitAttemptResponse
+{
+  "attemptId": 500,
+  "score": 14,
+  "totalQuestions": 20,
+  "percentage": 70.0,
+  "passed": true,
+  "results": [
+    {
+      "questionId": 101,
+      "questionText": "...",
+      "selectedOptionId": 9002,
+      "correctOptionId": 9001,
+      "isCorrect": false,
+      "explanation": "Because ...",
+      "topicName": "Projectile Motion",
+      "timeTakenSeconds": 42,
+      "speedAccuracyDiagnosis": "rushed",
+      "practiceAction": "Review ..."
+    }
+  ],
+  "weakTopics": ["Projectile Motion"],
+  "timingDiagnostics": [
+    { "category": "fast_wrong", "questionCount": 3, "diagnosis": "...", "practiceAction": "..." }
+  ],
+  "topStudyActions": [ /* TopStudyActionDto */ ],
+  "questionTypeMetrics": [ /* QuestionSkillMetricDto */ ],
+  "recommendSmartRetake": true,
+  "newMistakesCount": 4,
+  "updatedMistakesCount": 2,
+  "resolvedMistakesCount": 1,
+  "mockSummary": null
+}
+```
+
+`mockSummary` is populated only when the submitted attempt is a UTME mock.
+
+### 4.3 Attempt detail
+
+```jsonc
+// AttemptDetail — explanations are available after submission
+{
+  "id": 500,
+  "score": 14,
+  "totalQuestions": 20,
+  "percentage": 70.0,
+  "passed": true,
+  "startedAt": "2026-12-02T09:00:00Z",
+  "completedAt": "2026-12-02T09:24:00Z",
+  "results": [ /* QuestionResult[] */ ]
+}
+```
+
+### 4.4 Attempt questions
+
+Returns the attempt's assigned questions in order, with `explanation: null`. Ownership is enforced (`403` for another user's attempt, `404` if missing).
+
+### 4.5 Smart retake
+
+```jsonc
+// CreateSmartRetakeRequest
+{
+  "sourceAttemptId": 500,
+  "subjectId": 2,
+  "topicId": 21,          // optional
+  "questionCount": 10,    // 5..40
+  "timeLimitMinutes": 30  // 1..240
+}
+```
+
+Pool order: missed questions → unseen `QuestionModel` siblings → topic fallback. Each item is tagged with `role` = `missed | sibling | fallback`.
+
+```jsonc
+// SmartRetakeResponse
+{
+  "attemptId": 501,
+  "totalQuestions": 10,
+  "timeLimitMinutes": 30,
+  "items": [
+    { "questionId": 101, "role": "missed", "sourceMistakeEntryId": 44, "variationType": null }
+  ]
+}
+```
+
+Rules: `SourceAttemptNotCompleted`, `SourceAttemptNotFailed`, `InvalidQuestionCount`, `InvalidTimeLimit`, `InvalidSmartRetakeScope`, `NoSmartRetakeQuestions`.
+
+### 4.6 Error tagging
+
+```jsonc
+// TagAnswerErrorRequest
+{ "category": "forgot_formula" }
+```
+
+Allowed categories: `forgot_formula`, `unit_conversion_arithmetic`, `misread_question`, `did_not_understand_concept`.
+
+```jsonc
+// AnswerErrorTagDto
+{ "attemptId": 500, "questionId": 101, "category": "forgot_formula", "taggedAt": "2026-12-02T09:30:00Z" }
+```
+
+Rules: only submitted attempts, only owned answers, only incorrect answers. Re-tagging replaces the category (upsert).
+
+### 4.7 Attempt history
+
+`AttemptHistoryItemDto`:
+
+```jsonc
+{
+  "attemptId": 500, "subjectId": 2, "subjectName": "Physics",
+  "topicId": 21, "topicName": "Projectile Motion",
+  "scope": "topic",
+  "score": 14, "totalQuestions": 20, "percentage": 70.0,
+  "startedAt": "2026-12-02T09:00:00Z", "completedAt": "2026-12-02T09:24:00Z",
+  "timeSpentSeconds": 1440
+}
+```
+
+`scope` is `subject` when `topicId` is null, otherwise `topic`.
+
+### 4.8 Dashboard
+
+```jsonc
+// DashboardDto
+{
+  "currentStreak": 4,
+  "longestStreak": 11,
+  "totalAttempts": 37,
+  "averageScore": 63.4,
+  "masteries": [
+    { "topicId": 21, "topicName": "Projectile Motion", "bestScore": 80, "attempts": 3, "mastered": true }
+  ],
+  "weakTopics": ["Thermodynamics"],
+  "subjects": [
+    { "subjectId": 2, "subjectName": "Physics", "completedAttempts": 12, "averageScore": 61.2 }
+  ],
+  "topics": [
+    {
+      "topicId": 21, "topicName": "Projectile Motion",
+      "completedAttempts": 3, "questionsAnswered": 60, "correctAnswers": 45,
+      "accuracy": 75.0, "bestScore": 80, "mastered": true
+    }
+  ],
+  "topStudyActions": [ /* TopStudyActionDto */ ],
+  "questionTypeMetrics": [ /* QuestionSkillMetricDto */ ],
+  "weakFoundations": [ /* WeakFoundationDto */ ],
+  "errorTaxonomy": { /* ErrorTaxonomyDto */ }
+}
+```
+
+`mastered` = best score ≥ 60. `weakFoundations` and `errorTaxonomy` may be `null` when there is not enough data.
+
+---
+
+## 5. Mocks — `api/v1/mocks`
+
+| Method | Route | Request / query | Success | Errors |
+|---|---|---|---|---|
+| `POST` | `/start` | `StartUtmeMockRequest` | `201 StartUtmeMockResponse` | 400, 409 |
+| `GET` | `/{attemptId:int}/summary` | — | `200 UtmeMockSummaryDto` | 403, 404 |
+| `GET` | `/history` | `page=1`, `pageSize=20` | `200 PagedResult<UtmeMockSummaryDto>` | 401 |
+
+### 5.1 Start mock
+
+```jsonc
+// StartUtmeMockRequest
+{
+  "subjectIds": [1, 2, 3, 4],
+  "targetCutoff": 240,       // optional, 0..400
+  "timeLimitMinutes": 120,   // 60..180
+  "seed": 1234               // optional, deterministic topic weighting
+}
+```
+
+Rules:
+- Exactly four distinct active subjects.
+- Exactly one English (`ENG`) plus `PHY`, `CHM`, `BIO`.
+- `targetCutoff` 0..400, `timeLimitMinutes` 60..180.
+- Distribution is fixed: English 60 + Physics 40 + Chemistry 40 + Biology 40 = 180.
+- Topic selection is recurrence-weighted (`TopicTrend.RecurrenceRate`).
+- Failure: `InvalidMockSubjectSet`, `InvalidTargetCutoff`, `InvalidMockTimeLimit`, `MockInsufficientQuestions`.
+
+```jsonc
+// StartUtmeMockResponse
+{
+  "attemptId": 900,
+  "totalQuestions": 180,
+  "timeLimitMinutes": 120,
+  "subjectCounts": [
+    { "subjectId": 1, "subjectName": "English Language", "questionCount": 60 },
+    { "subjectId": 2, "subjectName": "Physics", "questionCount": 40 }
+  ],
+  "targetCutoff": 240
+}
+```
+
+### 5.2 Mock summary
+
+```jsonc
+// UtmeMockSummaryDto
+{
+  "attemptId": 900,
+  "targetCutoff": 240,
+  "projectedScore": 226.7,
+  "gapToCutoff": 13.3,
+  "cutoffStatus": "at_risk",        // on_track | at_risk | below_target | not_set
+  "first30Accuracy": 72.5,
+  "last30Accuracy": 55.0,
+  "accuracyDrop": 17.5,
+  "fatigueLevel": "moderate",        // none | mild | moderate | severe
+  "timedAnswerCount": 178,
+  "subjectBreakdown": [
+    {
+      "subjectId": 1, "subjectName": "English Language",
+      "correct": 40, "total": 60, "percentage": 66.7, "projectedContribution": 80.0
+    }
+  ],
+  "completedAt": "2026-12-02T11:58:00Z",
+  "diagnosis": "Accuracy dropped in the final 30 minutes."
+}
+```
+
+- `projectedScore` = `totalCorrect / totalQuestions × 100 × 4`, rounded to 1 dp (max 400).
+- Per-subject weight: English 60/180, each science 40/180.
+- `cutoffStatus`: `on_track` when projected ≥ cutoff; `at_risk` when gap ≤ 20; else `below_target`; `not_set` when no cutoff.
+- `fatigueLevel` uses timed answers only, comparing first vs last 30 minutes: `none` < 5, `mild` 5–10, `moderate` 10–20, `severe` > 20. No timed answers → `MockTimingUnavailable`.
+- The projection disclaimer is a **static constant** (`UtmeMockSummaryDto.ProjectionDisclaimer`), not part of the JSON body.
+
+### 5.3 Mock history
+
+`PagedResult<UtmeMockSummaryDto>` — same summary shape per row.
+
+---
+
+## 6. Mistakes — `api/v1/mistakes`
+
+| Method | Route | Query | Success |
+|---|---|---|---|
+| `GET` | `/` | `status=active\|resolved\|all`, `page=1`, `pageSize=20` | `200 PagedResult<MistakeBankItemDto>` |
+| `GET` | `/count` | — | `200 MistakeBankCountsDto` |
+
+```jsonc
+// MistakeBankItemDto
+{
+  "id": 44, "questionId": 101, "questionText": "...",
+  "topicId": 21, "topicName": "Projectile Motion",
+  "status": "active", "consecutiveCorrect": 1,
+  "timesMissed": 2, "relapseCount": 0,
+  "firstMissedAt": "2026-11-01T08:00:00Z",
+  "lastMissedAt": "2026-11-20T18:00:00Z",
+  "lastCorrectAt": "2026-11-25T19:00:00Z",
+  "resolvedAt": null
+}
+
+// MistakeBankCountsDto
+{ "activeCount": 18, "resolvedCount": 9, "relapseCount": 3 }
+```
+
+Resolution rule: an active mistake resolves after `ConsecutiveCorrect >= 2` on a later UTC date. Any wrong answer resets the counter to 0 and increments `TimesMissed`.
+
+---
+
+## 7. Study notes — `api/v1/study-notes`
+
+| Method | Route | Auth | Request | Success | Errors |
+|---|---|---|---|---|---|
+| `GET` | `/topic/{topicId:int}` | user | — | `200 StudyNoteDto` | 404 |
+| `PUT` | `/topic/{topicId:int}` | **admin** | `UpsertStudyNoteRequest` | `200 StudyNoteDto` | 400, 403 |
+
+```jsonc
+// StudyNoteDto
+{
+  "topicId": 21, "title": "Projectile Motion",
+  "content": "Markdown body ...",
+  "keyConcepts": "...", "keyFormulas": "...",
+  "workedExample": "...", "videoUrl": "https://..."
+}
+
+// UpsertStudyNoteRequest
+{
+  "title": "Projectile Motion", "content": "Markdown body ...",
+  "keyConcepts": null, "keyFormulas": null,
+  "workedExample": null, "videoUrl": null
+}
+```
+
+There is no list/create/delete note endpoint; notes are one-per-topic and upserted by admins.
+
+---
+
+## 8. Topic prerequisites — `api/v1/topic-prerequisites`
+
+| Method | Route | Success | Errors |
+|---|---|---|---|
+| `GET` | `/weak-foundations` | `200 List<WeakFoundationDto>` | 401 |
+| `GET` | `/{topicId:int}` | `200 List<TopicPrerequisiteDto>` | 404 |
+
+```jsonc
+// TopicPrerequisiteDto
+{
+  "topicId": 21, "topicName": "Projectile Motion",
+  "prerequisiteTopicId": 14, "prerequisiteTopicName": "Vectors",
+  "strength": 4
+}
+
+// WeakFoundationDto
+{
+  "topicId": 21, "topicName": "Projectile Motion", "bestScore": 48,
+  "prerequisiteTopicId": 14, "prerequisiteTopicName": "Vectors",
+  "prerequisiteBestScore": 40, "strength": 4,
+  "advice": "Revise Vectors before retrying Projectile Motion."
+}
+```
+
+Diagnostics: a topic is weak when `BestScore < 60`; a weak foundation is surfaced when the prerequisite mastery is also `< 60`. Results are sorted by prerequisite strength descending, then prerequisite mastery ascending.
+
+---
+
+## 9. Analytics — `api/v1/analytics`
+
+| Method | Route | Query | Success |
+|---|---|---|---|
+| `GET` | `/error-taxonomy` | — | `200 ErrorTaxonomyDto` |
+| `GET` | `/subjects/{subjectId:int}/trends` | — | `200 List<TopicTrendDto>` |
+| `GET` | `/subjects/{subjectId:int}/hot-topics` | `limit=10` | `200 List<HotTopicDto>` |
+| `GET` | `/subjects/{subjectId:int}/overdue-topics` | `limit=10` | `200 List<OverdueTopicDto>` |
+| `GET` | `/subjects/{subjectId:int}/question-models` | `page=1`, `pageSize=20` | `200 PagedResult<QuestionModelDto>` |
+| `GET` | `/metrics/score-trend` | see 9.1 | `200 MetricTrendResponse<ScoreTrendDto>` |
+| `GET` | `/metrics/attempt-volume` | see 9.1 | `200 MetricTrendResponse<AttemptVolumeDto>` |
+| `GET` | `/metrics/accuracy-trend` | see 9.1 | `200 MetricTrendResponse<AccuracyTrendDto>` |
+| `GET` | `/metrics/study-time` | see 9.1 | `200 MetricTrendResponse<StudyTimeDto>` |
+| `GET` | `/metrics/mastery-by-topic` | `subjectId?`, `fromUtc?`, `toUtc?` | `200 MasteryByTopicResponse` |
+
+```jsonc
+// ErrorTaxonomyDto
+{
+  "totalTaggedMisses": 12,
+  "hasSufficientData": true,          // requires >= 5 tagged misses
+  "topCategory": {
+    "category": "forgot_formula", "label": "Forgot formula",
+    "taggedMisses": 6, "share": 50.0,
+    "advice": "Build a formula sheet and drill it daily."
+  },
+  "categories": [ /* ErrorCategoryShareDto[] */ ]
+}
+
+// TopicTrendDto
+{
+  "topicId": 21, "topicName": "Projectile Motion",
+  "yearlyTrends": [ { "year": 2023, "questionCount": 4, "recurrenceRate": 50.0 } ]
+}
+
+// HotTopicDto
+{ "topicId": 21, "topicName": "Projectile Motion", "totalQuestions": 24, "recurrenceRate": 75.0, "lastYearSeen": 2024 }
+
+// OverdueTopicDto
+{ "topicId": 31, "topicName": "Waves", "totalQuestions": 18, "yearsSinceLastAppearance": 3 }
+
+// QuestionModelDto
+{
+  "id": 8, "modelName": "Projectile launched horizontally",
+  "description": "...", "totalOccurrences": 5,
+  "firstYearSeen": 2019, "lastYearSeen": 2024,
+  "avgYearsBetween": 1.25, "difficultyProfile": "medium"
+}
+```
+
+Note: analytics are **read-only** for students. Computation jobs live under `/api/v1/admin/analytics`.
+
+### 9.1 Student metric graphs
+
+All five metric routes are user-scoped (`CurrentUserId`), return `400` `BusinessRuleViolationException` on bad filters, and never expose another student's data.
+
+Shared query parameters:
+
+| Param | Type | Default | Rules |
+|---|---|---|---|
+| `subjectId` | int? | null | Must be > 0 when supplied |
+| `topicId` | int? | null | Requires `subjectId`; topic must belong to that subject (`InvalidTopic`) |
+| `fromUtc` | DateTime? | `toUtc - 30 days` | Must be ≤ `toUtc` (validator `FromUtc`) |
+| `toUtc` | DateTime? | `DateTime.UtcNow.Date` | Expanded to end-of-day, so a date-only value includes the whole day |
+| `granularity` | `day\|week\|month` | `day` | Anything else → `InvalidGranularity` |
+| `attemptType` | `practice\|mock\|all` | `practice` | `practice` excludes `utme_mock`; anything else → `InvalidAttemptType` |
+| `outcome` | `passed\|failed\|all` | `all` | Score trend only; anything else → `InvalidOutcome` |
+
+Bucket keys: day = `yyyy-MM-dd`, week = ISO week + ISO year (`W05-2026`), month = `yyyy-MM`. Empty buckets are zero-filled across the whole requested range so charts render continuous lines. Pass threshold is 60% everywhere.
+
+```jsonc
+// MetricTrendResponse<T>
+{ "granularity": "week", "fromUtc": "2026-11-03T00:00:00Z", "toUtc": "2026-12-03T00:00:00Z", "buckets": [ /* T[] */ ] }
+
+// ScoreTrendDto  (GET /metrics/score-trend, honours `outcome`)
+{ "period": "W45-2026", "averageScore": 68.4, "attemptCount": 4, "questionCount": 80 }
+
+// AttemptVolumeDto  (GET /metrics/attempt-volume)
+{ "period": "W45-2026", "totalAttempts": 6, "passed": 4, "failed": 2 }
+
+// AccuracyTrendDto  (GET /metrics/accuracy-trend, submitted answers only)
+{ "period": "W45-2026", "accuracy": 72.0, "questionsAnswered": 120, "correctAnswers": 86 }
+
+// StudyTimeDto  (GET /metrics/study-time, attempts with TimeSpentSeconds > 0)
+{ "period": "W45-2026", "totalSeconds": 3600, "questionCount": 50 }
+
+// MasteryByTopicResponse  (GET /metrics/mastery-by-topic, best score desc)
+{
+  "topics": [
+    { "topicId": 21, "topicName": "Projectile Motion", "bestScore": 80, "attempts": 3, "mastered": true }
+  ]
+}
+```
+
+Topic filtering matches dedicated topic attempts **and** subject-wide attempts whose locked question set contains that topic — the same rule used by attempt history. `mastery-by-topic` accepts only `subjectId`, `fromUtc`, and `toUtc`, and returns `404` when the subject does not exist.
+
+---
+
+## 10. Reports — `api/v1/reports`
+
+| Method | Route | Request | Success | Errors |
+|---|---|---|---|---|
+| `POST` | `/questions/{questionId:int}` | `ReportQuestionRequest` | `204` | 400, 404 |
+
+```jsonc
+// ReportQuestionRequest
+{ "reason": "wrong_answer", "description": "The key says B but the working gives C." }
+```
+
+---
+
+## 11. Admin analytics — `api/v1/admin/analytics`
+
+Admin policy. Rate limit `admin-compute` on the two compute routes.
+
+| Method | Route | Query | Success | Errors |
+|---|---|---|---|---|
+| `POST` | `/compute-trends/{subjectId:int}` | — | `200 { "computed": <int> }` | 400 |
+| `POST` | `/compute-question-models/{subjectId:int}` | `similarityThreshold=0.82` | `202 QuestionModelJobStatus` | 400 |
+| `GET` | `/jobs/{jobId:guid}` | — | `200 QuestionModelJobStatus` | 404 |
+
+```jsonc
+// QuestionModelJobStatus
+{
+  "jobId": "3f1c...-...",
+  "subjectId": 2,
+  "similarityThreshold": 0.82,
+  "status": "queued",              // queued | running | completed | failed | cancelled
+  "computedModels": null,
+  "error": null,
+  "enqueuedAtUtc": "2026-12-02T10:00:00Z",
+  "startedAtUtc": null,
+  "completedAtUtc": null
+}
+```
+
+---
+
+## 12. Admin question bank — `api/v1/admin/question-bank`
+
+Policy `CanUploadQuestions`; rate limit `admin-upload`; 10 MB request cap.
+
+| Method | Route | Content type | Success | Errors |
+|---|---|---|---|---|
+| `POST` | `/import` | `application/json` | `200 { "imported": <int> }` | 400 |
+| `POST` | `/upload` | `multipart/form-data` field `file` (`.json`) | `200 { "imported": <int> }` | 400 |
+
+```jsonc
+// QuestionBankImportDto (snake_case keys on the wire)
+{
+  "book": "Comprehensive Physics",
+  "author": "…",
+  "part": 1,
+  "part_title": "Mechanics",
+  "chapters": [
+    {
+      "chapter": 1,
+      "title": "Motion",
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "JAMB/PHY/2023/12",
+          "question": "…",
+          "has_diagram": false,
+          "options": { "A": "…", "B": "…", "C": "…", "D": "…" },
+          "correct_answer": "B",
+          "explanation": "…",
+          "diagram_description": null,
+          "image_url": null
+        }
+      ]
+    }
+  ],
+  "bonus_section": null
+}
+```
+
+`/upload` rejects non-`.json` files and unparseable JSON with `400`.
+
+---
+
+## 13. Admin questions — `api/v1/admin/questions`
+
+Admin policy; rate limit `admin-upload`.
+
+| Method | Route | Query / form | Success | Errors |
+|---|---|---|---|---|
+| `GET` | `/lookup` | `examReference?`, `search?`, `limit=20` | `200 List<AdminQuestionSummaryDto>` | 400 |
+| `POST` | `/{questionId:int}/image` | multipart field `file` | `200 { "imageUrl": "..." }` | 400, 404 |
+| `DELETE` | `/{questionId:int}/image` | — | `204` | 404 |
+
+```jsonc
+// AdminQuestionSummaryDto
+{
+  "id": 101, "questionText": "…", "examReference": "JAMB/PHY/2023/12",
+  "year": 2023, "hasDiagram": true, "imageUrl": "https://res.cloudinary.com/…",
+  "subject": "Physics", "topic": "Projectile Motion"
+}
+```
+
+Image upload replaces any existing image; delete clears the reference but leaves the stored asset.
+
+---
+
+## 14. Admin reports — `api/v1/admin/reports`
+
+Policy `CanViewReports`.
+
+| Method | Route | Query / path | Success | Errors |
+|---|---|---|---|---|
+| `GET` | `/` | `page=1`, `pageSize=20` | `200 PagedResult<QuestionReportDto>` | 401/403 |
+| `POST` | `/{reportId:int}/{actionName}` | `actionName` = `reviewed\|dismissed\|reopen` | `204` | 400, 404 |
+
+```jsonc
+// QuestionReportDto
+{
+  "id": 12, "questionId": 101, "questionText": "…",
+  "userId": 7, "reason": "wrong_answer",
+  "description": "…", "status": "open",
+  "createdAt": "2026-12-01T14:00:00Z"
+}
+```
+
+`actionName` also accepts `review` and `dismiss` aliases; anything else → `InvalidReportAction` (400).
+
+---
+
+## 15. Admin topic prerequisites — `api/v1/admin/topic-prerequisites`
+
+Admin policy.
+
+| Method | Route | Request | Success | Errors |
+|---|---|---|---|---|
+| `POST` | `/` | `CreateTopicPrerequisiteRequest` | `201 TopicPrerequisiteDto` | 400, 404, 409 |
+| `DELETE` | `/{topicId:int}/{prerequisiteTopicId:int}` | — | `204` | 404 |
+
+```jsonc
+// CreateTopicPrerequisiteRequest
+{ "topicId": 21, "prerequisiteTopicId": 14, "strength": 3 }
+```
+
+Rules: no self-links, no cycles, no duplicates (`409 Conflict` on duplicate).
+
+---
+
+## Error Contract
+
+| Exception | HTTP | Problem `type` |
+|---|---|---|
+| `DomainValidationException` | 400 | `…/validation-error` |
+| `BusinessRuleViolationException` | 400 | `…/business-rule-violation` |
+| `JsonException` | 400 | `…/invalid-json` |
+| `AuthenticationException` | 401 | `…/unauthorized` |
+| `ForbiddenException` | 403 | `…/forbidden` |
+| `EntityNotFoundException` | 404 | `…/not-found` |
+| `ConflictException` | 409 | `…/conflict` |
+| `DbUpdateConcurrencyException` | 409 | `…/concurrency-conflict` |
+| Unique violation | 409 | `…/unique-conflict` |
+| Rate limit | 429 | `…/rate-limit-exceeded` |
+| Unhandled | 500 | `…/internal-error` |
+
+```jsonc
+{
+  "type": "https://jamquest.app/problems/business-rule-violation",
+  "title": "Bad request",
+  "status": 400,
+  "detail": "The mock requires exactly 180 questions.",
+  "instance": "/api/v1/mocks/start",
+  "traceId": "0HN7..."
+}
+```
+
+### Business rule codes
+
+| Code | Meaning |
+|---|---|
+| `NoQuestionsAvailable` | Selection has no questions |
+| `NoUnattemptedQuestions` | Unseen pool exhausted |
+| `InvalidTopic` | Topic does not belong to subject |
+| `InvalidQuestionCount` | Smart retake count outside 5..40 |
+| `InvalidTimeLimit` | Smart retake time outside 1..240 |
+| `SourceAttemptNotCompleted` | Smart retake source not submitted |
+| `SourceAttemptNotFailed` | Smart retake source passed |
+| `InvalidSmartRetakeScope` | Topic not in subject |
+| `NoSmartRetakeQuestions` | No missed/sibling/fallback questions |
+| `InvalidErrorCategory` | Unknown error tag |
+| `AttemptNotSubmitted` | Tagging a non-submitted attempt |
+| `CannotTagCorrectAnswer` | Tagging a correct answer |
+| `AttemptAnswerNotOwned` | Answer belongs to another user/attempt |
+| `InvalidMockSubjectSet` | Wrong mock subject combination |
+| `InvalidTargetCutoff` | Cutoff outside 0..400 |
+| `InvalidMockTimeLimit` | Mock time outside 60..180 |
+| `MockInsufficientQuestions` | Pool cannot supply 180 questions |
+| `MockTimingUnavailable` | No timed answers for fatigue analysis |
+| `InvalidReportAction` | Unknown admin report action |
+
+---
+
+## DTO Quick Reference
+
+| DTO | Fields |
+|---|---|
+| `AuthResponse` | `token, refreshToken, email, userId, expiresAt` |
+| `UserProfileDto` | `id, email, role, isActive, createdAt` |
+| `SubjectDto` | `id, name, code, orderIndex, questionCount, topics[]` |
+| `TopicDto` | `id, name, orderIndex, questionCount` |
+| `QuestionDto` | `id, questionText, explanation, imageUrl, difficulty, year, examReference, hasDiagram, diagramDescription, options[]` |
+| `QuestionOptionDto` | `id, optionLetter, optionText` |
+| `QuestionPoolAvailabilityDto` | `subjectId, topicId, totalQuestions, previouslyAnsweredQuestions, unseenQuestions, allQuestionsAnswered` |
+| `StartAttemptResponse` | `attemptId, totalQuestions, timeLimitMinutes` |
+| `SubmitAttemptResponse` | `attemptId, score, totalQuestions, percentage, passed, results[], weakTopics[], timingDiagnostics[], topStudyActions[], questionTypeMetrics[], recommendSmartRetake, newMistakesCount, updatedMistakesCount, resolvedMistakesCount, mockSummary?` |
+| `QuestionResult` | `questionId, questionText, selectedOptionId, correctOptionId, isCorrect, explanation, topicName, timeTakenSeconds, speedAccuracyDiagnosis, practiceAction` |
+| `AttemptDetail` | `id, score, totalQuestions, percentage, passed, startedAt, completedAt, results[]` |
+| `AttemptHistoryItemDto` | `attemptId, subjectId, subjectName, topicId, topicName, scope, score, totalQuestions, percentage, startedAt, completedAt, timeSpentSeconds` |
+| `DashboardDto` | `currentStreak, longestStreak, totalAttempts, averageScore, masteries[], weakTopics[], subjects[], topics[], topStudyActions[], questionTypeMetrics[], weakFoundations?, errorTaxonomy?` |
 | `MasteryItem` | `topicId, topicName, bestScore, attempts, mastered` |
+| `SubjectMetricDto` | `subjectId, subjectName, completedAttempts, averageScore` |
+| `TopicMetricDto` | `topicId, topicName, completedAttempts, questionsAnswered, correctAnswers, accuracy, bestScore, mastered` |
 | `TopStudyActionDto` | `rank, topicId, topicName, masteryScore, topicRecurrenceRate, yearsSinceLastAppearance, priorityScore, teacherAdvice` |
 | `QuestionSkillMetricDto` | `skillType, questionsAnswered, correctAnswers, accuracy, practiceAction` |
-| `WeakFoundationDto` | `topicId, topicName, bestScore, mastery, prerequisiteTopicId, prerequisiteTopicName, advice` |
-| `ErrorTaxonomyDto` | `totalTagged, hasSufficientData, primaryCategory, categories: List<ErrorCategoryDto>` |
-| `ErrorCategoryDto` | `category, count, percentage` |
-| `SubjectTrendDto` | `subjectId, subjectName, accuracyHistory, trendDirection` |
-| `TopicTrendDto` | `topicId, topicName, recurrenceRate, timesAttempted, lastAttempted, difficultyProfile` |
+| `AttemptTimingSummaryDto` | `category, questionCount, diagnosis, practiceAction` |
+| `SmartRetakeResponse` | `attemptId, totalQuestions, timeLimitMinutes, items[]` |
+| `SmartRetakeItemDto` | `questionId, role, sourceMistakeEntryId, variationType` |
+| `AnswerErrorTagDto` | `attemptId, questionId, category, taggedAt` |
+| `ErrorTaxonomyDto` | `totalTaggedMisses, hasSufficientData, topCategory?, categories[]` |
+| `ErrorCategoryShareDto` | `category, label, taggedMisses, share, advice` |
+| `StartUtmeMockResponse` | `attemptId, totalQuestions, timeLimitMinutes, subjectCounts[], targetCutoff` |
+| `UtmeMockSummaryDto` | `attemptId, targetCutoff, projectedScore, gapToCutoff, cutoffStatus, first30Accuracy, last30Accuracy, accuracyDrop, fatigueLevel, timedAnswerCount, subjectBreakdown[], completedAt, diagnosis` |
+| `UtmeMockSubjectBreakdownDto` | `subjectId, subjectName, correct, total, percentage, projectedContribution` |
+| `MistakeBankItemDto` | `id, questionId, questionText, topicId, topicName, status, consecutiveCorrect, timesMissed, relapseCount, firstMissedAt, lastMissedAt, lastCorrectAt, resolvedAt` |
+| `MistakeBankCountsDto` | `activeCount, resolvedCount, relapseCount` |
 | `StudyNoteDto` | `topicId, title, content, keyConcepts, keyFormulas, workedExample, videoUrl` |
-| `SyllabusTopicDto` | `topicId, topicName, orderIndex, questionCount` |
-| `SyllabusSubjectDto` | `subjectCode, subjectName, topics: List<SyllabusTopicDto>` |
-| `ReportOverviewDto` | `activeReports, resolvedReports, avgResolutionTime, totalUsers` |
+| `TopicPrerequisiteDto` | `topicId, topicName, prerequisiteTopicId, prerequisiteTopicName, strength` |
+| `WeakFoundationDto` | `topicId, topicName, bestScore, prerequisiteTopicId, prerequisiteTopicName, prerequisiteBestScore, strength, advice` |
+| `TopicTrendDto` | `topicId, topicName, yearlyTrends[]` |
+| `YearlyTrendDto` | `year, questionCount, recurrenceRate` |
+| `HotTopicDto` | `topicId, topicName, totalQuestions, recurrenceRate, lastYearSeen` |
+| `OverdueTopicDto` | `topicId, topicName, totalQuestions, yearsSinceLastAppearance` |
+| `QuestionModelDto` | `id, modelName, description, totalOccurrences, firstYearSeen, lastYearSeen, avgYearsBetween, difficultyProfile` |
+| `QuestionModelJobStatus` | `jobId, subjectId, similarityThreshold, status, computedModels, error, enqueuedAtUtc, startedAtUtc, completedAtUtc` |
+| `QuestionReportDto` | `id, questionId, questionText, userId, reason, description, status, createdAt` |
+| `AdminQuestionSummaryDto` | `id, questionText, examReference, year, hasDiagram, imageUrl, subject, topic` |
+| `PagedResult<T>` | `items, page, pageSize, totalCount, totalPages` |
 
 ---
 
-## 15. Error Code Mappings (API → HTTP)
+## Frontend Flows
 
-| Error Code (BusinessRuleViolationException) | HTTP Status | Typical Message |
-|-------------------------------------------|-------------|-----------------|
-| `MockInsufficientQuestions` | 400 | "The mock requires exactly 180 questions." |
-| `InvalidMockSubjectSet` | 400 | "A UTME mock requires exactly four distinct subjects." |
-| `InvalidTargetCutoff` | 400 | "Target cutoff must be between 0 and 400." |
-| `InvalidMockTimeLimit` | 400 | "Mock time limit must be between 60 and 180 minutes." |
-| `MockTimingUnavailable` | 400 | "No timed answers were submitted for this mock attempt; fatigue diagnosis is unavailable." |
-| `AttemptNotSubmitted` | 400 | "Attempt must be completed before tagging answers." |
-| `CannotTagCorrectAnswer` | 400 | "Cannot tag a correct answer." |
-| `AttemptAnswerNotOwned` | 400 | "The answer does not belong to this user or attempt." |
-| `InvalidErrorCategory` | 400 | "Invalid error category. Allowed: forgot_formula, unit_conversion_arithmetic, misread_question, did_not_understand_concept." |
-| `SourceAttemptNotCompleted` | 400 | "Smart Retake source attempts must be completed." |
-| `SourceAttemptNotFailed` | 400 | "Smart Retakes require a failed source attempt." |
-| `InvalidSmartRetakeScope` | 400 | "Topic does not belong to the selected subject." |
-| `NoSmartRetakeQuestions` | 400 | "No missed, sibling, or topic-fallback questions are available." |
+### Practice
+1. `GET /api/v1/syllabus` → subjects + topics.
+2. `GET /api/v1/questions/availability?subjectId=&topicId=` → confirm pool.
+3. `POST /api/v1/attempts/start` → `attemptId`.
+4. `GET /api/v1/attempts/{attemptId}/questions?page=&pageSize=` → deliver questions (no explanations).
+5. `POST /api/v1/attempts/{attemptId}/submit` → results + explanations + mistake counts.
+6. `GET /api/v1/attempts/dashboard` / `GET /api/v1/attempts/history`.
 
-All 4xx/5xx responses include `traceId` header for correlation with server logs.
+### Mock
+1. `POST /api/v1/mocks/start` → 180-question attempt.
+2. `GET /api/v1/attempts/{attemptId}/questions` → deliver in assignment order.
+3. `POST /api/v1/attempts/{attemptId}/submit` → `mockSummary` populated.
+4. `GET /api/v1/mocks/{attemptId}/summary` → projected score, fatigue, cutoff status.
+5. `POST /api/v1/attempts/{attemptId}/answers/{questionId}/error-tag` → tag misses.
+6. `GET /api/v1/mocks/history`.
 
----
+### Mistakes & analytics
+1. `GET /api/v1/mistakes?status=active|resolved|all`.
+2. `POST /api/v1/attempts/smart-retake` → targeted retake.
+3. `GET /api/v1/analytics/error-taxonomy`.
+4. `GET /api/v1/analytics/subjects/{subjectId}/trends|hot-topics|overdue-topics`.
 
-## 16. Frontend Quick Start — All Endpoints at a Glance
-
-### Authentication Flow
-1. `POST /api/v1/auth/register` — create account
-2. `POST /api/v1/auth/login` — get JWT token
-3. Include `Authorization: Bearer <token>` on all subsequent calls
-
-### Practice Flow
-1. `GET /api/v1/syllabus/{subjectCode}` — view syllabus
-2. `GET /api/v1/questions/{topicId}` — get questions
-3. `POST /api/v1/attempts/start` — start attempt
-4. `POST /api/v1/attempts/{attemptId}/submit` — submit answers
-5. `GET /api/v1/attempts/dashboard` — view results
-
-### Mock Flow
-1. `POST /api/v1/mocks/start` — start UTME mock (English + 3 sciences)
-2. Answer 180 questions with timing
-3. `GET /api/v1/mocks/{attemptId}/summary` — view results
-   - Projected `/400` score
-   - Fatigue diagnosis (first/last 30 min)
-   - Cutoff status
-   - Per-subject breakdown
-4. `POST /api/v1/attempts/{attemptId}/answers/{questionId}/error-tag` — tag mistakes
-5. `GET /api/v1/mocks/history` — view past mocks
-
-### Prerequisite Diagnostics Flow
-1. `GET /api/v1/topic-prerequisites/{topicId}` — view foundations
-2. If mastery < 60, surface prerequisites with low mastery
-3. Navigate to prerequisite topics for practice
-
-### Admin Flow (superusers only)
-1. `POST /api/v1/admin/question-bank/import` — upload question bank
-2. `GET /api/v1/admin/users` — user management
-3. `GET /api/v1/admin/reports` — system oversight
+### Admin
+1. `POST /api/v1/admin/question-bank/import` or `/upload`.
+2. `GET /api/v1/admin/questions/lookup`.
+3. `POST /api/v1/admin/questions/{questionId}/image`.
+4. `POST /api/v1/admin/analytics/compute-trends/{subjectId}`.
+5. `POST /api/v1/admin/analytics/compute-question-models/{subjectId}` → poll `GET /api/v1/admin/analytics/jobs/{jobId}`.
+6. `GET /api/v1/admin/reports` → `POST /api/v1/admin/reports/{reportId}/reviewed|dismissed|reopen`.
+7. `POST|DELETE /api/v1/admin/topic-prerequisites`.
 
 ---
 
-## 17. Implementation Notes for Frontend Agents
+## Notes
 
-### HTTP Client Patterns
-```typescript
-// Base configuration
-const api = axios.create({
-  baseURL: import.meta.env.VITE_API_BASE_URL || 'https://api.jamquest.local',
-  headers: { Authorization: `Bearer ${getToken()}` },
-  timeout: 30000,
-});
-
-// Error handling
-api.interceptors.response.use(
-  response => response,
-  error => {
-    if (error.response?.status === 401) {
-      // redirect to login
-    }
-    if (error.response?.status === 429) {
-      // handle rate limit
-    }
-    return Promise.reject(error);
-  }
-);
-```
-
-### Date/Time Handling
-- All `DateTime` fields from API are ISO 8601 UTC strings (e.g., `"2026-12-02T10:30:00Z"`)
-- Convert to local time client-side if needed: `new Date(isoString).toLocaleString()`
-- Mock fatigue windows use cumulative `TimeTakenSeconds` — ensure frontend tracks this per answer
-
-### Pagination Pattern
-```typescript
-// All list endpoints support pagination
-const getList = async (page = 1, pageSize = 20) => {
-  const response = await api.get(`/endpoint`, { page, pageSize });
-  return {
-    items: response.data.items,
-    total: response.data.total,
-    pages: Math.ceil(response.data.total / pageSize),
-  };
-};
-```
-
-### Rate Limiting
-- Auth endpoints: 10 requests/minute per IP
-- Mock endpoints: 5 requests/minute per user
-- Dashboard endpoints: 30 requests/minute per user
-- `429` responses include `retry-after` seconds header
-
----
-
-*This specification covers all HTTP endpoints in the JamQuest API as implemented in the `src/JamQuest.API` project. All endpoints are backed by MediatR handlers with validated FluentRequest/Request models, ProblemDetails error handling, and JWT authentication where required. The spec is current as of commit `e8ac31c` on `main` branch.*
+- Attempts, mocks, mistakes, dashboard, history, analytics, and study notes are all user-scoped; ownership is enforced server-side.
+- UTME mock attempts are excluded from practice history, dashboard metrics, and analytics.
+- Topic hierarchy is Subject → Topic only; `Subtopic` does not exist.
+- API errors never include stack traces; unexpected failures return a generic 500 `ProblemDetails`.

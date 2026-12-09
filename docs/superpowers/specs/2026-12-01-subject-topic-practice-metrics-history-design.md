@@ -1,6 +1,6 @@
 # Subject/Topic Practice, Metrics, and Attempt History
 
-**Status:** Proposed design for review
+**Status:** Implemented (Tier 1 — shipped on `main`)
 **Scope:** Backend/API in the JamQuest repository; the frontend is maintained elsewhere.
 
 ## Goal
@@ -14,11 +14,11 @@ Let an authenticated student:
 
 ## Current state
 
-- `StartAttemptCommand` already accepts an optional `TopicId` and can count questions for a subject or topic, but it does not persist a fixed question set.
-- Topic question counts already appear in `TopicDto`; subject totals are not currently exposed.
-- The start-attempt request DTO still calls the optional topic field `SubtopicId`.
-- Dashboard statistics are currently unfiltered aggregates, and the API has an attempt-detail endpoint but no attempt-history list endpoint.
-- No frontend project is present in this repository.
+- `StartAttemptCommand` accepts an optional `TopicId`, persists a fixed question set in `AttemptQuestions`, and supports subject-wide (`topicId: null`) and topic-specific attempts.
+- Topic question counts appear in `TopicDto`; subject totals are available through `QuestionPoolAvailabilityDto`.
+- The start-attempt request DTO uses `topicId` (nullable), replacing the stale `SubtopicId` contract name.
+- Dashboard statistics support optional subject/topic filters; the API has both attempt-detail and attempt-history list endpoints.
+- A frontend project is present under `frontend/` (Next.js 15 App Router).
 
 ## User-visible behavior
 
