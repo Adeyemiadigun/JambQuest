@@ -142,6 +142,91 @@ public class ValidatorAndMiddlewareTests
         body500.Should().NotContain("SECRET_DB_INTERNAL");
     }
 
+    [Theory]
+    [InlineData("day", "practice", "all", true)]
+    [InlineData("week", "mock", "passed", true)]
+    [InlineData("month", "all", "failed", true)]
+    [InlineData("hour", "practice", "all", false)]
+    [InlineData("day", "drill", "all", false)]
+    [InlineData("day", "practice", "perfect", false)]
+    public async Task ScoreTrendValidator_ChecksGranularityAttemptTypeAndOutcome(
+        string granularity,
+        string attemptType,
+        string outcome,
+        bool expectedValid)
+    {
+        var validator = new GetScoreTrendQueryValidator();
+
+        var result = await validator.ValidateAsync(
+            new GetScoreTrendQuery(1, null, null, null, null, granularity, attemptType, outcome));
+
+        result.IsValid.Should().Be(expectedValid);
+    }
+
+    [Fact]
+    public async Task ScoreTrendValidator_RequiresSubjectWhenTopicSuppliedAndRejectsInvertedRange()
+    {
+        var validator = new GetScoreTrendQueryValidator();
+
+        var missingSubject = await validator.ValidateAsync(
+            new GetScoreTrendQuery(1, null, 21, null, null, "day", "practice", "all"));
+        missingSubject.IsValid.Should().BeFalse();
+        missingSubject.Errors.Should().Contain(e => e.PropertyName == "SubjectId");
+
+        var invertedRange = await validator.ValidateAsync(
+            new GetScoreTrendQuery(
+                1,
+                null,
+                null,
+                new DateTime(2026, 12, 2, 0, 0, 0, DateTimeKind.Utc),
+                new DateTime(2026, 12, 1, 0, 0, 0, DateTimeKind.Utc),
+                "day",
+                "practice",
+                "all"));
+        invertedRange.IsValid.Should().BeFalse();
+        invertedRange.Errors.Should().Contain(e => e.PropertyName == "FromUtc");
+    }
+
+    [Fact]
+    public async Task AttemptVolumeAccuracyAndStudyTimeValidators_ShareTheSameFilterRules()
+    {
+        var volume = new GetAttemptVolumeQueryValidator();
+        var accuracy = new GetAccuracyTrendQueryValidator();
+        var studyTime = new GetStudyTimeQueryValidator();
+
+        (await volume.ValidateAsync(new GetAttemptVolumeQuery(1, null, 5, null, null, "day", "practice")))
+            .IsValid.Should().BeFalse();
+        (await accuracy.ValidateAsync(new GetAccuracyTrendQuery(1, null, 5, null, null, "day", "practice")))
+            .IsValid.Should().BeFalse();
+        (await studyTime.ValidateAsync(new GetStudyTimeQuery(1, null, 5, null, null, "day", "practice")))
+            .IsValid.Should().BeFalse();
+
+        (await volume.ValidateAsync(new GetAttemptVolumeQuery(1, 2, null, null, null, "week", "mock")))
+            .IsValid.Should().BeTrue();
+        (await accuracy.ValidateAsync(new GetAccuracyTrendQuery(1, 2, null, null, null, "week", "mock")))
+            .IsValid.Should().BeTrue();
+        (await studyTime.ValidateAsync(new GetStudyTimeQuery(1, 2, null, null, null, "week", "mock")))
+            .IsValid.Should().BeTrue();
+    }
+
+    [Fact]
+    public async Task MasteryByTopicValidator_RejectsInvertedRangeButAllowsUnfilteredQuery()
+    {
+        var validator = new GetMasteryByTopicQueryValidator();
+
+        (await validator.ValidateAsync(new GetMasteryByTopicQuery(1, null, null, null)))
+            .IsValid.Should().BeTrue();
+
+        var inverted = await validator.ValidateAsync(
+            new GetMasteryByTopicQuery(
+                1,
+                null,
+                new DateTime(2026, 12, 2, 0, 0, 0, DateTimeKind.Utc),
+                new DateTime(2026, 12, 1, 0, 0, 0, DateTimeKind.Utc)));
+        inverted.IsValid.Should().BeFalse();
+        inverted.Errors.Should().Contain(e => e.PropertyName == "FromUtc");
+    }
+
     private static async Task<(int StatusCode, string? ContentType, string Body)> InvokeMiddlewareAsync(Exception exceptionToThrow)
     {
         var context = new DefaultHttpContext

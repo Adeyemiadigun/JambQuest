@@ -44,4 +44,67 @@ public class AnalyticsController : JamQuestControllerBase
         [FromQuery] int pageSize = 20,
         CancellationToken ct = default) =>
         Ok(await _sender.Send(new GetQuestionModelsQuery(subjectId, page, pageSize), ct));
+
+    [HttpGet("metrics/score-trend")]
+    [ProducesResponseType(typeof(MetricTrendResponse<ScoreTrendDto>), StatusCodes.Status200OK)]
+    [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status400BadRequest)]
+    public async Task<IActionResult> ScoreTrend(
+        [FromQuery] int? subjectId,
+        [FromQuery] int? topicId,
+        [FromQuery] DateTime? fromUtc,
+        [FromQuery] DateTime? toUtc,
+        [FromQuery] string granularity = "day",
+        [FromQuery] string attemptType = "practice",
+        [FromQuery] string outcome = "all",
+        CancellationToken ct = default) =>
+        Ok(await _sender.Send(new GetScoreTrendQuery(CurrentUserId, subjectId, topicId, fromUtc, toUtc, granularity, attemptType, outcome), ct));
+
+    [HttpGet("metrics/attempt-volume")]
+    [ProducesResponseType(typeof(MetricTrendResponse<AttemptVolumeDto>), StatusCodes.Status200OK)]
+    [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status400BadRequest)]
+    public async Task<IActionResult> AttemptVolume(
+        [FromQuery] int? subjectId,
+        [FromQuery] int? topicId,
+        [FromQuery] DateTime? fromUtc,
+        [FromQuery] DateTime? toUtc,
+        [FromQuery] string granularity = "day",
+        [FromQuery] string attemptType = "practice",
+        CancellationToken ct = default) =>
+        Ok(await _sender.Send(new GetAttemptVolumeQuery(CurrentUserId, subjectId, topicId, fromUtc, toUtc, granularity, attemptType), ct));
+
+    [HttpGet("metrics/accuracy-trend")]
+    [ProducesResponseType(typeof(MetricTrendResponse<AccuracyTrendDto>), StatusCodes.Status200OK)]
+    [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status400BadRequest)]
+    public async Task<IActionResult> AccuracyTrend(
+        [FromQuery] int? subjectId,
+        [FromQuery] int? topicId,
+        [FromQuery] DateTime? fromUtc,
+        [FromQuery] DateTime? toUtc,
+        [FromQuery] string granularity = "day",
+        [FromQuery] string attemptType = "practice",
+        CancellationToken ct = default) =>
+        Ok(await _sender.Send(new GetAccuracyTrendQuery(CurrentUserId, subjectId, topicId, fromUtc, toUtc, granularity, attemptType), ct));
+
+    [HttpGet("metrics/study-time")]
+    [ProducesResponseType(typeof(MetricTrendResponse<StudyTimeDto>), StatusCodes.Status200OK)]
+    [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status400BadRequest)]
+    public async Task<IActionResult> StudyTime(
+        [FromQuery] int? subjectId,
+        [FromQuery] int? topicId,
+        [FromQuery] DateTime? fromUtc,
+        [FromQuery] DateTime? toUtc,
+        [FromQuery] string granularity = "day",
+        [FromQuery] string attemptType = "practice",
+        CancellationToken ct = default) =>
+        Ok(await _sender.Send(new GetStudyTimeQuery(CurrentUserId, subjectId, topicId, fromUtc, toUtc, granularity, attemptType), ct));
+
+    [HttpGet("metrics/mastery-by-topic")]
+    [ProducesResponseType(typeof(MasteryByTopicResponse), StatusCodes.Status200OK)]
+    [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status400BadRequest)]
+    public async Task<IActionResult> MasteryByTopic(
+        [FromQuery] int? subjectId,
+        [FromQuery] DateTime? fromUtc,
+        [FromQuery] DateTime? toUtc,
+        CancellationToken ct = default) =>
+        Ok(await _sender.Send(new GetMasteryByTopicQuery(CurrentUserId, subjectId, fromUtc, toUtc), ct));
 }
