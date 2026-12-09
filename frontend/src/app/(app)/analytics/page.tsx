@@ -309,7 +309,7 @@ export default function AnalyticsPage() {
     <div className="space-y-6">
       <header className="space-y-1">
         <h1 className="font-display text-3xl font-medium text-[var(--color-text-primary)]">
-          Exam intelligence
+          Analytics
         </h1>
         <p className="text-sm text-[var(--color-text-secondary)]">
           Track your own performance over time, then inspect recurring JAMB

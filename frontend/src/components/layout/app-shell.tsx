@@ -29,17 +29,19 @@ import { BrandLogo } from "@/components/shared/brand-logo";
 import { BottomSheetMotion } from "@/components/shared/motion";
 import { OfflineBanner } from "./offline-banner";
 
+const ANALYTICS_NAV = { href: "/analytics", label: "Analytics", icon: ChartLineUp } as const;
+
 const PRIMARY_NAV = [
   { href: "/dashboard", label: "Overview", icon: House },
   { href: "/syllabus", label: "Syllabus", icon: BookOpen },
   { href: "/practice/new", label: "Practice", icon: PlayCircle },
   { href: "/mocks", label: "UTME Mock", icon: Exam },
   { href: "/mistakes", label: "Mistake bank", icon: WarningDiamond },
+  ANALYTICS_NAV,
 ] as const;
 
 const SECONDARY_NAV = [
   { href: "/history", label: "History", icon: ClockCounterClockwise },
-  { href: "/analytics", label: "Exam trends", icon: ChartLineUp },
   { href: "/settings", label: "Settings", icon: GearSix },
 ] as const;
 
@@ -313,6 +315,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           ) : null}
           {[
             { href: "/syllabus", label: "Syllabus & notes", icon: BookOpen },
+            ANALYTICS_NAV,
             ...SECONDARY_NAV,
           ].map((item) => {
             const Icon = item.icon;
