@@ -27,6 +27,8 @@ export const queryKeys = {
   errorTaxonomy: ["analytics", "error-taxonomy"] as const,
   subjectAnalytics: (subjectId: number, kind: string, extra?: unknown) =>
     ["analytics", "subject", subjectId, kind, extra ?? null] as const,
+  studentMetric: (kind: string, filters: Record<string, unknown>) =>
+    ["analytics", "metrics", kind, filters] as const,
   adminReports: (page: number, pageSize: number) =>
     ["admin", "reports", page, pageSize] as const,
   adminQuestionLookup: (params: {
