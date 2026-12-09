@@ -12,8 +12,8 @@ import {
 import { prerequisitesApi, studyNotesApi } from "@/lib/api/learning";
 import { ApiError } from "@/lib/api/client";
 import { queryKeys } from "@/lib/query-keys";
-import { Button } from "@/components/ui/button";
-import { DoubleBezel } from "@/components/shared/surfaces";
+import { Button, KineticLabel } from "@/components/ui/button";
+import { PageReveal } from "@/components/shared/motion";
 import { EmptyState, ErrorState, SkeletonBlock } from "@/components/shared/states";
 
 export default function TopicStudyNotePage() {
@@ -44,8 +44,8 @@ export default function TopicStudyNotePage() {
     noteQuery.error.status === 404;
 
   return (
-    <div className="mx-auto flex w-full max-w-[780px] flex-col gap-6">
-      <div className="flex items-center justify-between gap-3">
+    <PageReveal className="mx-auto flex w-full max-w-[820px] flex-col gap-7">
+      <div className="flex items-center justify-between gap-3 border-b border-[var(--color-border-hairline)] pb-4">
         <Link
           href="/syllabus"
           className="inline-flex min-h-[40px] items-center gap-1.5 text-sm text-[var(--color-text-secondary)] hover:text-[var(--color-text-primary)]"
@@ -54,10 +54,10 @@ export default function TopicStudyNotePage() {
           Back to syllabus
         </Link>
 
-        <Button asChild size="sm" className="min-h-[40px]">
+        <Button asChild size="sm">
           <Link href={practiceHref}>
-            <PlayCircle size={16} weight="regular" />
-            Practice topic
+            <PlayCircle size={15} weight="regular" />
+            <KineticLabel text="Practice topic" hoverText="Start drill →" />
           </Link>
         </Button>
       </div>
@@ -84,52 +84,55 @@ export default function TopicStudyNotePage() {
           onRetry={() => noteQuery.refetch()}
         />
       ) : (
-        <article className="space-y-5">
-          <header className="space-y-1">
-            <h1 className="font-display text-3xl font-medium text-[var(--color-text-primary)] sm:text-4xl">
+        <article className="space-y-6">
+          <header className="space-y-2">
+            <p className="font-mono-tabular text-[11px] uppercase tracking-[0.14em] text-[var(--color-accent-ink)]">
+              Topic study dossier
+            </p>
+            <h1 className="font-display text-3xl font-medium tracking-tight text-[var(--color-text-primary)] sm:text-4xl">
               {noteQuery.data.title}
             </h1>
           </header>
 
-          <DoubleBezel innerClassName="space-y-6 p-5 sm:p-6">
-            <section className="space-y-2">
-              <h2 className="text-sm font-medium text-[var(--color-text-primary)]">
-                Concept summary
+          <div className="divide-y divide-[var(--color-border-hairline)] rounded-[4px] border border-[var(--color-border-hairline)] bg-[var(--color-surface-elevated)]">
+            <section className="space-y-2.5 p-6">
+              <h2 className="font-mono-tabular text-[11px] font-medium uppercase tracking-wider text-[var(--color-text-muted)]">
+                01 / Concept summary
               </h2>
-              <p className="max-w-[68ch] whitespace-pre-line text-sm leading-[1.7] text-[var(--color-text-secondary)] sm:text-base">
+              <p className="max-w-[68ch] whitespace-pre-line text-sm leading-[1.75] text-[var(--color-text-primary)] sm:text-base">
                 {noteQuery.data.content}
               </p>
             </section>
 
             {noteQuery.data.keyConcepts ? (
-              <section className="space-y-2 border-t border-[var(--color-border-hairline)] pt-5">
-                <h2 className="text-sm font-medium text-[var(--color-text-primary)]">
-                  Key concepts
+              <section className="space-y-2.5 p-6">
+                <h2 className="font-mono-tabular text-[11px] font-medium uppercase tracking-wider text-[var(--color-text-muted)]">
+                  02 / Key concepts
                 </h2>
-                <p className="max-w-[68ch] whitespace-pre-line text-sm leading-[1.7] text-[var(--color-text-secondary)]">
+                <p className="max-w-[68ch] whitespace-pre-line text-sm leading-[1.75] text-[var(--color-text-secondary)]">
                   {noteQuery.data.keyConcepts}
                 </p>
               </section>
             ) : null}
 
             {noteQuery.data.keyFormulas ? (
-              <section className="space-y-2 border-t border-[var(--color-border-hairline)] pt-5">
-                <h2 className="text-sm font-medium text-[var(--color-text-primary)]">
-                  Key formulas
+              <section className="space-y-2.5 p-6">
+                <h2 className="font-mono-tabular text-[11px] font-medium uppercase tracking-wider text-[var(--color-accent-ink)]">
+                  03 / Key formulas
                 </h2>
-                <pre className="drafting-grid overflow-x-auto rounded-[var(--radius-control)] border border-[var(--color-border-hairline)] bg-[var(--color-surface-canvas)] p-4 font-mono-tabular text-xs leading-relaxed text-[var(--color-text-primary)] sm:text-sm">
+                <pre className="overflow-x-auto rounded-[4px] border-l-2 border-[var(--color-accent)] bg-[var(--color-surface-canvas)] p-4 font-mono-tabular text-xs leading-relaxed text-[var(--color-text-primary)] sm:text-sm">
                   {noteQuery.data.keyFormulas}
                 </pre>
               </section>
             ) : null}
 
             {noteQuery.data.workedExample ? (
-              <section className="space-y-2 border-t border-[var(--color-border-hairline)] pt-5">
-                <h2 className="text-sm font-medium text-[var(--color-text-primary)]">
-                  Worked example
+              <section className="space-y-2.5 p-6">
+                <h2 className="font-mono-tabular text-[11px] font-medium uppercase tracking-wider text-[var(--color-text-muted)]">
+                  04 / Worked example
                 </h2>
-                <div className="rounded-[var(--radius-control)] border border-[var(--color-border-hairline)] bg-[var(--color-surface-canvas)] p-4">
-                  <p className="max-w-[68ch] whitespace-pre-line text-sm leading-[1.7] text-[var(--color-text-secondary)]">
+                <div className="rounded-[4px] border border-[var(--color-border-hairline)] bg-[var(--color-surface-canvas)] p-4">
+                  <p className="max-w-[68ch] whitespace-pre-line text-sm leading-[1.75] text-[var(--color-text-secondary)]">
                     {noteQuery.data.workedExample}
                   </p>
                 </div>
@@ -137,27 +140,30 @@ export default function TopicStudyNotePage() {
             ) : null}
 
             {noteQuery.data.videoUrl ? (
-              <section className="border-t border-[var(--color-border-hairline)] pt-5">
+              <section className="p-6">
                 <a
                   href={noteQuery.data.videoUrl}
                   target="_blank"
                   rel="noreferrer"
-                  className="inline-flex min-h-[44px] items-center gap-2 rounded-[var(--radius-control)] border border-[var(--color-border-strong)] px-4 text-sm font-medium text-[var(--color-accent-ink)] hover:bg-[var(--color-surface-subtle)]"
+                  className="inline-flex min-h-[44px] items-center gap-2 rounded-[4px] border border-[var(--color-border-strong)] px-4 text-sm font-medium text-[var(--color-accent-ink)] transition-colors hover:bg-[var(--color-accent-tint)]"
                 >
                   Watch walkthrough video
                   <ArrowSquareOut size={16} weight="regular" />
                 </a>
               </section>
             ) : null}
-          </DoubleBezel>
+          </div>
         </article>
       )}
 
-      {/* Foundation Prerequisites */}
       {prereqQuery.data && prereqQuery.data.length > 0 ? (
-        <DoubleBezel innerClassName="p-5">
-          <div className="mb-3 flex items-center gap-2 text-sm font-medium text-[var(--color-text-primary)]">
-            <TreeStructure size={18} weight="regular" className="text-[var(--color-accent-ink)]" />
+        <section className="rounded-[4px] border border-[var(--color-border-hairline)] bg-[var(--color-surface-elevated)] p-5">
+          <div className="mb-3 flex items-center gap-2 border-b border-[var(--color-border-hairline)] pb-3 text-sm font-medium text-[var(--color-text-primary)]">
+            <TreeStructure
+              size={18}
+              weight="regular"
+              className="text-[var(--color-accent-ink)]"
+            />
             <h2>Foundation prerequisites</h2>
           </div>
           <ul className="divide-y divide-[var(--color-border-hairline)]">
@@ -173,13 +179,13 @@ export default function TopicStudyNotePage() {
                   href={`/syllabus/topics/${item.prerequisiteTopicId}${subjectId ? `?subjectId=${subjectId}` : ""}`}
                   className="text-xs font-medium text-[var(--color-accent-ink)] hover:underline"
                 >
-                  Open notes
+                  Open notes →
                 </Link>
               </li>
             ))}
           </ul>
-        </DoubleBezel>
+        </section>
       ) : null}
-    </div>
+    </PageReveal>
   );
 }

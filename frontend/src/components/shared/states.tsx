@@ -20,12 +20,12 @@ export function EmptyState({
     <div
       role="status"
       className={cn(
-        "flex flex-col items-start gap-3 rounded-[var(--radius-core)] border border-[var(--color-border-hairline)] bg-[var(--color-surface-elevated)] p-5 sm:p-6",
+        "flex flex-col items-start gap-3.5 rounded-[4px] border border-dashed border-[var(--color-border-strong)] bg-[var(--color-surface-elevated)] p-6 sm:p-8",
         className
       )}
     >
-      <div className="space-y-1">
-        <h3 className="text-base font-medium text-[var(--color-text-primary)]">
+      <div className="space-y-1.5">
+        <h3 className="font-display text-xl font-medium text-[var(--color-text-primary)]">
           {title}
         </h3>
         <p className="max-w-[54ch] text-sm leading-relaxed text-[var(--color-text-secondary)]">
@@ -52,7 +52,7 @@ export function ErrorState({
     <div
       role="alert"
       className={cn(
-        "flex flex-col items-start gap-3 rounded-[var(--radius-core)] border border-[var(--color-status-fail)]/20 bg-[var(--color-status-fail-bg)] p-4 sm:p-5",
+        "flex flex-col items-start gap-3 rounded-[4px] border border-[var(--color-status-fail)]/25 bg-[var(--color-status-fail-bg)] p-4 sm:p-5",
         className
       )}
     >
@@ -84,7 +84,7 @@ export function SkeletonBlock({ className }: { className?: string }) {
     <div
       aria-hidden="true"
       className={cn(
-        "animate-pulse rounded-[var(--radius-control)] bg-[var(--color-surface-subtle)]",
+        "animate-pulse rounded-[4px] bg-[var(--color-surface-subtle)]",
         className
       )}
     />
