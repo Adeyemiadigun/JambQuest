@@ -12,6 +12,7 @@ public class ChemistryQuestionBankTests
     private const string PartFour = "jamb_chemistry_part_4_chapters_9_to_12.json";
     private const string PartFive = "jamb_chemistry_part_5_chapters_13_to_17.json";
     private const string PartSix = "jamb_chemistry_part_6_chapter_18.json";
+    private const string PartSeven = "jamb_chemistry_part_7_chapter_19.json";
     private const string PartEight = "jamb_chemistry_part_8_utme_2016_to_2019.json";
 
     public static TheoryData<string, int, int[], int[], int> Banks => new()
@@ -22,6 +23,9 @@ public class ChemistryQuestionBankTests
         { PartFour, 4, [9, 10, 11, 12], [81, 77, 89, 71], 17 },
         { PartFive, 5, [13, 14, 15, 16, 17], [33, 58, 19, 76, 112], 25 },
         { PartSix, 6, [18], [152], 0 },
+        { PartSeven, 7, [19], [371], 64 },
+        // Part Eight's synthetic UTME chapters also start at 19; the importer keys topics by
+        // title (not chapter number), so the duplicate number is bookkeeping only.
         { PartEight, 8, [19, 20, 21, 22], [40, 40, 40, 40], 0 }
     };
 
@@ -33,12 +37,13 @@ public class ChemistryQuestionBankTests
         { PartFour, 17 },
         { PartFive, 25 },
         { PartSix, 0 },
+        { PartSeven, 64 },
         { PartEight, 0 }
     };
 
     public static TheoryData<string> BankFiles => new()
     {
-        PartOne, PartTwo, PartThree, PartFour, PartFive, PartSix, PartEight
+        PartOne, PartTwo, PartThree, PartFour, PartFive, PartSix, PartSeven, PartEight
     };
 
     [Theory]
@@ -123,13 +128,13 @@ public class ChemistryQuestionBankTests
     [Fact]
     public void ChemistryBanks_CoverTheWholeDeliveredChemistrySet()
     {
-        var questions = new[] { PartOne, PartTwo, PartThree, PartFour, PartFive, PartSix, PartEight }
+        var questions = new[] { PartOne, PartTwo, PartThree, PartFour, PartFive, PartSix, PartSeven, PartEight }
             .SelectMany(fileName => LoadBank(fileName)!.Chapters)
             .SelectMany(chapter => chapter.Questions)
             .ToList();
 
-        questions.Should().HaveCount(1602);
-        questions.Where(question => question.HasDiagram).Should().HaveCount(91);
+        questions.Should().HaveCount(1973);
+        questions.Where(question => question.HasDiagram).Should().HaveCount(155);
         questions.Where(question => question.HasDiagram)
             .Should().OnlyContain(question => !string.IsNullOrWhiteSpace(question.DiagramDescription));
     }
