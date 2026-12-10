@@ -16,6 +16,13 @@ public class UserConfiguration : IEntityTypeConfiguration<User>
         builder.Property(u => u.CreatedAt).IsRequired();
         builder.Property(u => u.IsActive).IsRequired();
         builder.Property(u => u.Role).IsRequired().HasMaxLength(50).HasDefaultValue("Student");
+        builder.Property(u => u.LastActiveAt);
+
+        // Partial index: only students who have actually been seen are searched when
+        // computing DAU/WAU, so the null rows stay out of the index entirely.
+        builder.HasIndex(u => u.LastActiveAt)
+            .HasDatabaseName("IX_Users_LastActiveAt")
+            .HasFilter("\"LastActiveAt\" IS NOT NULL");
 
         builder.HasOne(u => u.Streak)
             .WithOne(s => s.User)

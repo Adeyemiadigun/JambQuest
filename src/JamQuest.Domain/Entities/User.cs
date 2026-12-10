@@ -41,6 +41,7 @@ public class User
     public string Email { get; private set; } = string.Empty;
     public string PasswordHash { get; private set; } = string.Empty;
     public DateTime CreatedAt { get; private set; }
+    public DateTime? LastActiveAt { get; private set; }
     public bool IsActive { get; private set; }
     public string Role { get; private set; } = UserRoles.Student;
 
@@ -58,6 +59,19 @@ public class User
     }
 
     public void SetRole(string role) => Role = UserRoles.Normalize(role);
+
+    /// <summary>
+    /// Records the most recent authenticated activity. The marker only moves forward, so a
+    /// request that reaches the server late can never move last-seen backwards.
+    /// </summary>
+    public void RecordActivity(DateTime utcNow)
+    {
+        if (utcNow.Kind != DateTimeKind.Utc)
+            throw new ArgumentException("UTC timestamp required.", nameof(utcNow));
+
+        if (LastActiveAt is null || utcNow > LastActiveAt.Value)
+            LastActiveAt = utcNow;
+    }
 
     public void Deactivate() => IsActive = false;
     public void Activate() => IsActive = true;

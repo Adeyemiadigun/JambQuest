@@ -16,7 +16,7 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
     // If you encounter a merge conflict in the line below, it means you need to
     // discard one of the migration branches and recreate its migrations on top of
     // the other branch. See https://aka.ms/efcore-docs-migrations-conflicts for more info.
-    public override string LastMigrationId => "20261202171747_AddQuestionModelJobs";
+    public override string LastMigrationId => "20261209174948_AddUserLastActiveAt";
 
     protected override void BuildModel(ModelBuilder modelBuilder)
     {
@@ -830,6 +830,9 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
                 b.Property<bool>("IsActive")
                     .HasColumnType("boolean");
 
+                b.Property<DateTime?>("LastActiveAt")
+                    .HasColumnType("timestamp with time zone");
+
                 b.Property<string>("PasswordHash")
                     .IsRequired()
                     .HasMaxLength(500)
@@ -846,6 +849,10 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
 
                 b.HasIndex("Email")
                     .IsUnique();
+
+                b.HasIndex("LastActiveAt")
+                    .HasDatabaseName("IX_Users_LastActiveAt")
+                    .HasFilter("\"LastActiveAt\" IS NOT NULL");
 
                 b.ToTable("Users");
             });

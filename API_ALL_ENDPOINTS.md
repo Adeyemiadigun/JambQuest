@@ -40,6 +40,7 @@
 | 13 | Admin questions | `api/v1/admin/questions` | admin |
 | 14 | Admin reports | `api/v1/admin/reports` | admin (`CanViewReports`) |
 | 15 | Admin topic prerequisites | `api/v1/admin/topic-prerequisites` | admin |
+| 16 | Admin students | `api/v1/admin/students` | admin |
 
 Admin policies (`Program.cs`): `Admin`, `CanUploadQuestions`, `CanViewReports` all require role `Admin`.
 
@@ -759,6 +760,66 @@ Rules: no self-links, no cycles, no duplicates (`409 Conflict` on duplicate).
 
 ---
 
+## 16. Admin students — `api/v1/admin/students`
+
+Admin policy. Read-only cohort view of student usage and performance. Aggregates are computed over **completed** attempts only; `studyMinutes` is time spent inside submitted attempts, not total app dwell time.
+
+| Method | Route | Request | Success | Errors |
+|---|---|---|---|---|
+| `GET` | `/` | `search?`, `status?`, `sort?`, `direction?`, `page?`, `pageSize?` | `200 PagedResult<AdminStudentRowDto>` | 400, 401, 403 |
+| `GET` | `/engagement` | `days?` (7–90, default 30) | `200 AdminStudentEngagementDto` | 400, 401, 403 |
+| `GET` | `/{userId:int}/summary` | `fromUtc?`, `toUtc?` (default last 30 days) | `200 AdminStudentSummaryDto` | 400, 401, 403, 404 |
+
+Roster parameters:
+
+- `status`: `all` (default), `active` (last seen ≤7d), `idle` (8–30d), `dormant` (>30d or no heartbeat but has attempts), `never_active` (signed up, no activity).
+- `sort`: `lastActive` (default), `joined`, `attempts`, `studyMinutes`, `avgScore`, `streak`.
+- `direction`: `desc` (default) or `asc`. `pageSize` is clamped to 1–100.
+
+```jsonc
+// AdminStudentRowDto (items)
+{
+  "userId": 12,
+  "email": "student@example.com",
+  "joinedAt": "2026-11-02T09:14:00Z",
+  "lastActiveAt": "2026-12-09T11:58:00Z",
+  "lastAttemptAt": "2026-12-08T20:02:00Z",
+  "isActive": true,
+  "status": "active",
+  "attemptCount": 34,
+  "practiceCount": 31,
+  "mockCount": 3,
+  "studyMinutes": 412,
+  "averageScorePercentage": 63.4,
+  "passRate": 0.58,
+  "currentStreak": 5,
+  "longestStreak": 11
+}
+
+// AdminStudentEngagementDto
+{
+  "days": 30,
+  "totalStudents": 148,
+  "activeToday": 21,
+  "activeLast7": 67,
+  "activeLast30": 112,
+  "newLast7": 9,
+  "newLast30": 34,
+  "attemptsLast7": 402,
+  "studyMinutesLast7": 3120,
+  "medianStudyMinutesPerActiveStudent": 46,
+  "inactiveOver7Days": 81,
+  "neverActive": 12,
+  "daily": [{ "date": "2026-12-09", "attemptingStudents": 21, "attempts": 63, "studyMinutes": 480 }]
+}
+```
+
+`AdminStudentSummaryDto` composes the roster profile, windowed totals, per-subject rows (`masteredTopics`/`totalTopics`), the 20 most recent attempts, UTME mock history, error taxonomy, weekly score-trend and study-time buckets.
+
+`LastActiveAt` is written by `LastSeenMiddleware`, throttled to at most one write per user per 5 minutes. It holds only the latest heartbeat, so historical daily activity comes from attempts rather than from this field.
+
+---
+
 ## Error Contract
 
 | Exception | HTTP | Problem `type` |
@@ -892,6 +953,8 @@ Rules: no self-links, no cycles, no duplicates (`409 Conflict` on duplicate).
 5. `POST /api/v1/admin/analytics/compute-question-models/{subjectId}` → poll `GET /api/v1/admin/analytics/jobs/{jobId}`.
 6. `GET /api/v1/admin/reports` → `POST /api/v1/admin/reports/{reportId}/reviewed|dismissed|reopen`.
 7. `POST|DELETE /api/v1/admin/topic-prerequisites`.
+8. `GET /api/v1/admin/students` → `GET /api/v1/admin/students/{userId}/summary`.
+9. `GET /api/v1/admin/students/engagement`.
 
 ---
 
