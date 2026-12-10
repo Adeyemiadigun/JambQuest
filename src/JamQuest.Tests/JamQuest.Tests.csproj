@@ -41,6 +41,7 @@
     <None Include="..\JamQuest.API\SeedData\jamb_chemistry_part_4_chapters_9_to_12.json" Link="SeedData\jamb_chemistry_part_4_chapters_9_to_12.json" CopyToOutputDirectory="PreserveNewest" />
     <None Include="..\JamQuest.API\SeedData\jamb_chemistry_part_5_chapters_13_to_17.json" Link="SeedData\jamb_chemistry_part_5_chapters_13_to_17.json" CopyToOutputDirectory="PreserveNewest" />
     <None Include="..\JamQuest.API\SeedData\jamb_chemistry_part_6_chapter_18.json" Link="SeedData\jamb_chemistry_part_6_chapter_18.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\JamQuest.API\SeedData\jamb_chemistry_part_8_utme_2016_to_2019.json" Link="SeedData\jamb_chemistry_part_8_utme_2016_to_2019.json" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
 
 </Project>

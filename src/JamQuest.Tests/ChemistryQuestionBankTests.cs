@@ -12,6 +12,7 @@ public class ChemistryQuestionBankTests
     private const string PartFour = "jamb_chemistry_part_4_chapters_9_to_12.json";
     private const string PartFive = "jamb_chemistry_part_5_chapters_13_to_17.json";
     private const string PartSix = "jamb_chemistry_part_6_chapter_18.json";
+    private const string PartEight = "jamb_chemistry_part_8_utme_2016_to_2019.json";
 
     public static TheoryData<string, int, int[], int[], int> Banks => new()
     {
@@ -20,7 +21,8 @@ public class ChemistryQuestionBankTests
         { PartThree, 3, [6, 7, 8], [60, 150, 74], 22 },
         { PartFour, 4, [9, 10, 11, 12], [81, 77, 89, 71], 17 },
         { PartFive, 5, [13, 14, 15, 16, 17], [33, 58, 19, 76, 112], 25 },
-        { PartSix, 6, [18], [152], 0 }
+        { PartSix, 6, [18], [152], 0 },
+        { PartEight, 8, [19, 20, 21, 22], [40, 40, 40, 40], 0 }
     };
 
     public static TheoryData<string, int> DiagramCounts => new()
@@ -30,12 +32,13 @@ public class ChemistryQuestionBankTests
         { PartThree, 22 },
         { PartFour, 17 },
         { PartFive, 25 },
-        { PartSix, 0 }
+        { PartSix, 0 },
+        { PartEight, 0 }
     };
 
     public static TheoryData<string> BankFiles => new()
     {
-        PartOne, PartTwo, PartThree, PartFour, PartFive, PartSix
+        PartOne, PartTwo, PartThree, PartFour, PartFive, PartSix, PartEight
     };
 
     [Theory]
@@ -107,7 +110,7 @@ public class ChemistryQuestionBankTests
         // The source book's diagrams were never digitised, so each one carries a text description.
         diagramQuestions.Should().HaveCount(diagramQuestionCount);
 
-        // Part 6 ships no diagram questions at all; OnlyContain would fail on an empty set.
+        // Parts 6 and 8 ship no diagram questions at all; OnlyContain would fail on an empty set.
         if (diagramQuestions.Count == 0)
         {
             return;
@@ -120,12 +123,12 @@ public class ChemistryQuestionBankTests
     [Fact]
     public void ChemistryBanks_CoverTheWholeDeliveredChemistrySet()
     {
-        var questions = new[] { PartOne, PartTwo, PartThree, PartFour, PartFive, PartSix }
+        var questions = new[] { PartOne, PartTwo, PartThree, PartFour, PartFive, PartSix, PartEight }
             .SelectMany(fileName => LoadBank(fileName)!.Chapters)
             .SelectMany(chapter => chapter.Questions)
             .ToList();
 
-        questions.Should().HaveCount(1442);
+        questions.Should().HaveCount(1602);
         questions.Where(question => question.HasDiagram).Should().HaveCount(91);
         questions.Where(question => question.HasDiagram)
             .Should().OnlyContain(question => !string.IsNullOrWhiteSpace(question.DiagramDescription));
