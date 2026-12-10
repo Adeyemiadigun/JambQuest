@@ -92,7 +92,7 @@ The API container is published at `http://localhost:5173` and waits for Postgres
 
 ## Question Bank Import
 
-Six owned Physics banks are available (1,876 questions total):
+Six owned Physics banks (1,876 questions) and one Chemistry bank (113 questions) are available:
 
 - `src/JamQuest.API/SeedData/jamb_physics_part_1_chapters_1_to_6.json` — 292 questions, chapters 1–6
 - `src/JamQuest.API/SeedData/jamb_physics_part_2_chapters_7_to_12.json` — 266 questions, chapters 7–12
@@ -100,6 +100,7 @@ Six owned Physics banks are available (1,876 questions total):
 - `src/JamQuest.API/SeedData/jamb_physics_part_4_chapters_18_to_24.json` — 405 questions, chapters 18–24
 - `src/JamQuest.API/SeedData/jamb_physics_part_5_chapters_25_to_29.json` — 397 questions, chapters 25–29
 - `src/JamQuest.API/SeedData/jamb_physics_part_6_chapters_30_to_32.json` — 240 questions: 200 in chapters 30–32 plus 40 2019 Post-UTME bonus questions imported as their own topic
+- `src/JamQuest.API/SeedData/jamb_chemistry_part_1_chapters_1_to_2.json` — 113 questions, chapters 1–2 (3 diagram questions carry a text `diagram_description` because the source book's diagrams were not delivered)
 
 Import requires an authenticated user with `Role = "Admin"`. Configure `SeedAdmin:Email` and `SeedAdmin:Password` before starting the API to create the first admin automatically. If that email already exists, the seeder leaves it unchanged; promote an existing account manually in Postgres if needed.
 
@@ -109,7 +110,7 @@ curl -X POST http://localhost:5173/api/v1/admin/question-bank/upload \
   -F "file=@src/JamQuest.API/SeedData/jamb_physics_part_1_chapters_1_to_6.json"
 ```
 
-Replace the `file` path with any of the part 2–6 seed files to import chapters 7–32. Upload all six files once; re-uploads are safe.
+Replace the `file` path with any of the other seed files to import the remaining chapters. Upload each file once; re-uploads are safe.
 
 Repeated JAMB stems are kept as separate questions. Re-uploading the same file is idempotent: a question is only skipped when its exam reference and text already exist in that chapter.
 
