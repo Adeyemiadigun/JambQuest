@@ -1,0 +1,4024 @@
+{
+  "book": "Jamb Series Remix - Past Questions and Answers on Chemistry",
+  "author": "Sam O. Adedara",
+  "part": 2,
+  "part_title": "Atomic Structure, Chemical Bonding & Gas Laws",
+  "chapters_included": [
+    3,
+    4,
+    5
+  ],
+  "total_chapters": 3,
+  "total_questions": 277,
+  "chapters": [
+    {
+      "chapter": 3,
+      "title": "THE ATOMIC STRUCTURE, ELECTRONIC CONFIGURATION, PERIODICITY OF ELEMENTS",
+      "total_questions": 82,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "1978:Q5",
+          "question": "The periodic classification of the elements is an arrangement of the elements in order of their",
+          "has_diagram": false,
+          "options": {
+            "A": "atomic weights",
+            "B": "isotopic weights",
+            "C": "molecular weights",
+            "D": "atomic numbers",
+            "E": "atomic masses"
+          },
+          "correct_answer": "D",
+          "explanation": "Modern periodic law arranges elements in order of increasing atomic number."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "1978:Q28",
+          "question": "The nucleus of an atom contains",
+          "has_diagram": false,
+          "options": {
+            "A": "protons only",
+            "B": "neutrons only",
+            "C": "protons and electrons",
+            "D": "neutrons and electrons",
+            "E": "protons and neutrons"
+          },
+          "correct_answer": "E",
+          "explanation": "Protons and neutrons reside in the nucleus while electrons orbit in shells."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "1978:Q50",
+          "question": "The sizes (diameters) of five atoms are in the order R < T < W < X < Y, Y being the largest. If each has an electron situated on its circumference, and neglecting other factors, which of the atoms will lose its electron most reluctantly?",
+          "has_diagram": false,
+          "options": {
+            "A": "R",
+            "B": "T",
+            "C": "W",
+            "D": "X",
+            "E": "Y"
+          },
+          "correct_answer": "A",
+          "explanation": "Electrostatic attraction is strongest in the smallest atom R (F ∝ 1/d²), so R holds its outer electron most tightly."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "1979:Q23",
+          "question": "Indicate which of the following statements is not true as we move from left to right along the Periodic Table:",
+          "has_diagram": false,
+          "options": {
+            "A": "atomic number of elements increases",
+            "B": "atomic mass of elements increases",
+            "C": "electropositive character of elements increases",
+            "D": "electronegative character of elements increases",
+            "E": "number of electrons in the outermost orbits of elements increases."
+          },
+          "correct_answer": "C",
+          "explanation": "Electropositive (metallic) character decreases from left to right across a period (e.g. Na > Mg > Al)."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "1980:Q18",
+          "question": "The following is an arrangement of elements in order of decreasing number of outer electrons; one of the elements is wrongly placed. Which is it? ALUMINIUM, CHLORINE, SILICON, MAGNESIUM, SODIUM",
+          "has_diagram": false,
+          "options": {
+            "A": "Chlorine",
+            "B": "Aluminium",
+            "C": "Silicon",
+            "D": "Magnesium",
+            "E": "Sodium"
+          },
+          "correct_answer": "B",
+          "explanation": "Correct decreasing order of outer electrons: Cl(7) > Si(4) > Al(3) > Mg(2) > Na(1). Aluminium is wrongly placed."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "1980:Q19",
+          "question": "Element X has a total of 19 electrons and can react with oxygen to form oxides of the element. Which of the following statements is NOT true of the oxide of the element?",
+          "has_diagram": false,
+          "options": {
+            "A": "When exposed to air it slowly changes to liquid",
+            "B": "Its solution in water conducts electricity",
+            "C": "Its solution in water, on evaporation, gives a white solid",
+            "D": "Its solution in water liberates hydrogen when in contact with Aluminium metal",
+            "E": "Its oxide, when strongly heated, generates the element X"
+          },
+          "correct_answer": "E",
+          "explanation": "X is potassium (2,8,8,1). K₂O is thermally stable and does not decompose on heating to give K."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "1980:Q25",
+          "question": "Given the mean atomic mass of chlorine prepared in the laboratory to be 35.5 and assuming that chlorine contains two isotopes of mass numbers 35 and 37, what is the percentage composition of the isotope of mass number 35?",
+          "has_diagram": false,
+          "options": {
+            "A": "20",
+            "B": "25",
+            "C": "50",
+            "D": "75",
+            "E": "90"
+          },
+          "correct_answer": "D",
+          "explanation": "[35x + 37(100 - x)] / 100 = 35.5 => 3700 - 2x = 3550 => x = 75%."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "1981:Q1",
+          "question": "An element X has 127 neutrons and 82 electrons. Its atomic number is",
+          "has_diagram": false,
+          "options": {
+            "A": "209",
+            "B": "105",
+            "C": "45",
+            "D": "82",
+            "E": "127"
+          },
+          "correct_answer": "D",
+          "explanation": "In a neutral atom, atomic number Z = number of protons = number of electrons = 82."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "1981:Q3",
+          "question": "Which of the following is the electronic configuration of sodium?",
+          "has_diagram": false,
+          "options": {
+            "A": "1s²2s²2p⁶3s²",
+            "B": "1s²2s²2p⁶3s²3p¹",
+            "C": "1s²2s²2p⁶3s¹",
+            "D": "1s²2s²2p⁶3s⁰",
+            "E": "1s²2s²2p⁶3s²3p⁶4s¹"
+          },
+          "correct_answer": "C",
+          "explanation": "Sodium (Z = 11) has configuration 1s²2s²2p⁶3s¹."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "1981:Q9",
+          "question": "The mass number of an atom is",
+          "has_diagram": false,
+          "options": {
+            "A": "the number of electrons in the atom",
+            "B": "the number of protons in the nucleus of the atom",
+            "C": "the number of neutrons in the nucleus of the atom",
+            "D": "the sum of numbers of electrons and protons in the nucleus of the atom",
+            "E": "the sum of numbers of protons and neutrons in the nucleus of the atom"
+          },
+          "correct_answer": "E",
+          "explanation": "Mass number A = number of protons + number of neutrons."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "1981:Q10",
+          "question": "Sodium and Potassium belong to the same group of the periodic table. This is because",
+          "has_diagram": false,
+          "options": {
+            "A": "both are metals",
+            "B": "both are soft and lighter than water",
+            "C": "both form cations by losing electrons",
+            "D": "both have identical valence electronic configuration",
+            "E": "both react with water vigorously"
+          },
+          "correct_answer": "D",
+          "explanation": "Na (2,8,1) and K (2,8,8,1) both have 1 valence electron in their outermost shell."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "1982:Q6",
+          "question": "An element has two isotopes ²⁰X and ²²X present in the ratio 1:3. The relative atomic mass of X would be",
+          "has_diagram": false,
+          "options": {
+            "A": "20.5",
+            "B": "21.0",
+            "C": "21.5",
+            "D": "22.0",
+            "E": "22.5"
+          },
+          "correct_answer": "C",
+          "explanation": "RAM = [1(20) + 3(22)] / (1 + 3) = 86 / 4 = 21.5."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "1983:Q5",
+          "question": "If an element has the electronic configuration 1s²2s²2p⁶3s²3p⁴, it is",
+          "has_diagram": false,
+          "options": {
+            "A": "a metal",
+            "B": "an alkaline earth metal",
+            "C": "an s-block element",
+            "D": "a p-block element",
+            "E": "a transition element"
+          },
+          "correct_answer": "D",
+          "explanation": "Its last electron enters a p-orbital (3p⁴), so it is a p-block element (Group 6, sulphur)."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "1983:Q25",
+          "question": "An element is electronegative if",
+          "has_diagram": false,
+          "options": {
+            "A": "it has a tendency to exist in the gaseous form",
+            "B": "its ions dissolve readily in water",
+            "C": "it has a tendency to lose electrons",
+            "D": "it has a tendency to gain electrons",
+            "E": "it readily forms covalent bonds"
+          },
+          "correct_answer": "D",
+          "explanation": "Electronegative elements tend to attract/gain electrons."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "1983:Q41",
+          "question": "The mass of an atom is determined by",
+          "has_diagram": false,
+          "options": {
+            "A": "its ionization potential",
+            "B": "its electrochemical potential",
+            "C": "the number of protons and electrons",
+            "D": "the number of neutrons and protons",
+            "E": "the number of neutrons and electrons"
+          },
+          "correct_answer": "D",
+          "explanation": "Electrons have negligible mass; atomic mass is determined by protons and neutrons."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "1985:Q1",
+          "question": "Figure 1 above shows part of the Periodic Table. Which of the elements belong to the p-block?",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Part of the Periodic Table with the lettered elements P, Q, R, S, T, U, V, W and X; P, Q and R stand in the p-block.",
+          "options": {
+            "A": "S, T and U",
+            "B": "V, W and X",
+            "C": "S and T only",
+            "D": "P, Q and R",
+            "E": "V, W, X and S"
+          },
+          "correct_answer": "D",
+          "explanation": "Groups 3–7 and 0 (right block: P, Q, R) constitute the p-block."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "1986:Q9",
+          "question": "Which of the following groups of physical properties increases from left to right of the periodic table? 1. Ionization energy 2. Atomic radius 3. Electronegativity 4. Electron affinity",
+          "has_diagram": false,
+          "options": {
+            "A": "1 and 2",
+            "B": "1, 2 and 3",
+            "C": "3 and 4",
+            "D": "1, 2, 3 and 4"
+          },
+          "correct_answer": "C",
+          "explanation": "Ionization energy, electronegativity, and electron affinity (1, 3, and 4) increase across a period while atomic radius (2) decreases. (Book notes no exact 1,3,4 option; 3 and 4 is the only subset without 2)."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "1987:Q8",
+          "question": "An isotope has an atomic number of 17 and a mass number of 36. Which of the following gives the correct number of neutrons and protons in an atom of the isotope?",
+          "has_diagram": false,
+          "options": {
+            "A": "Neutrons: 53, Protons: 17",
+            "B": "Neutrons: 17, Protons: 36",
+            "C": "Neutrons: 19, Protons: 17",
+            "D": "Neutrons: 36, Protons: 17"
+          },
+          "correct_answer": "C",
+          "explanation": "Protons = Z = 17; Neutrons = A - Z = 36 - 17 = 19."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "1987:Q10",
+          "question": "An element Z contains 90% of ¹⁶Z and 10% of ¹⁸Z. Its relative atomic mass is",
+          "has_diagram": false,
+          "options": {
+            "A": "16.0",
+            "B": "16.2",
+            "C": "17.0",
+            "D": "17.8"
+          },
+          "correct_answer": "B",
+          "explanation": "RAM = [90(16) + 10(18)] / 100 = 16.2."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "1987:Q36",
+          "question": "Which of the following elements will form an oxide which will dissolve in both dilute HNO₃ and NaOH solutions to form salt?",
+          "has_diagram": false,
+          "options": {
+            "A": "Al",
+            "B": "Mg",
+            "C": "Ag",
+            "D": "Mn"
+          },
+          "correct_answer": "A",
+          "explanation": "Aluminium forms an amphoteric oxide (Al₂O₃) that reacts with both acids and alkalis."
+        },
+        {
+          "question_number": 21,
+          "exam_reference": "1988:Q10",
+          "question": "Which of the following physical properties decreases across the Periodic Table?",
+          "has_diagram": false,
+          "options": {
+            "A": "Ionization potential",
+            "B": "Electron affinity",
+            "C": "Electronegativity",
+            "D": "Atomic radius"
+          },
+          "correct_answer": "D",
+          "explanation": "Atomic radius decreases across a period due to increasing nuclear charge pulling electrons closer."
+        },
+        {
+          "question_number": 22,
+          "exam_reference": "1988:Q12",
+          "question": "The energy change accompanying the addition of an electron to a gaseous atom is called",
+          "has_diagram": false,
+          "options": {
+            "A": "first ionization energy",
+            "B": "second ionization energy",
+            "C": "electron affinity",
+            "D": "electronegativity"
+          },
+          "correct_answer": "C",
+          "explanation": "Electron affinity is the energy change when a gaseous atom gains an electron."
+        },
+        {
+          "question_number": 23,
+          "exam_reference": "1989:Q10",
+          "question": "The atomic number of caesium is 55 and its atomic mass is 133. The nucleus of caesium atom therefore contains",
+          "has_diagram": false,
+          "options": {
+            "A": "78 protons and 55 electrons",
+            "B": "55 protons and 78 neutrons",
+            "C": "55 protons and 78 electrons",
+            "D": "78 protons and 55 neutrons"
+          },
+          "correct_answer": "B",
+          "explanation": "Protons = 55; Neutrons = 133 - 55 = 78."
+        },
+        {
+          "question_number": 24,
+          "exam_reference": "1989:Q11",
+          "question": "Four elements P, Q, R and S have atomic numbers of 4, 10, 12, and 14 respectively. Which of these elements is a noble gas?",
+          "has_diagram": false,
+          "options": {
+            "A": "P",
+            "B": "Q",
+            "C": "R",
+            "D": "S"
+          },
+          "correct_answer": "B",
+          "explanation": "Q (Z = 10) has configuration 2,8 (complete octet -> neon, a noble gas)."
+        },
+        {
+          "question_number": 25,
+          "exam_reference": "1989:Q12",
+          "question": "How many valence electrons are contained in the element represented by ³¹₁₅P?",
+          "has_diagram": false,
+          "options": {
+            "A": "3",
+            "B": "5",
+            "C": "15",
+            "D": "31"
+          },
+          "correct_answer": "B",
+          "explanation": "₁₅P = 2,8,5 -> 5 valence electrons."
+        },
+        {
+          "question_number": 26,
+          "exam_reference": "1990:Q9",
+          "question": "Data for atoms P, Q, R, S — Protons: P=13, Q=16, R=17, S=19; Electrons: P=13, Q=16, R=17, S=19; Neutrons: P=14, Q=16, R=35, S=20. Which of the four atoms can be described by: relative atomic mass > 30 but < 40, odd atomic number, and forms a unipositive ion in solution?",
+          "has_diagram": false,
+          "options": {
+            "A": "P",
+            "B": "Q",
+            "C": "R",
+            "D": "S"
+          },
+          "correct_answer": "D",
+          "explanation": "S has Z = 19 (odd), A = 19 + 20 = 39 (between 30 and 40), and configuration 2,8,8,1 (forms S⁺)."
+        },
+        {
+          "question_number": 27,
+          "exam_reference": "1990:Q10",
+          "question": "Which of the following terms indicates the number of bonds that can be formed by an atom?",
+          "has_diagram": false,
+          "options": {
+            "A": "Oxidation number",
+            "B": "Valence",
+            "C": "Atomic number",
+            "D": "Electronegativity"
+          },
+          "correct_answer": "B",
+          "explanation": "Valence (valency) is the combining power / number of bonds an atom can form."
+        },
+        {
+          "question_number": 28,
+          "exam_reference": "1990:Q11",
+          "question": "X(g) + e⁻ -> X⁻(g). The type of energy involved in the above transformation is",
+          "has_diagram": false,
+          "options": {
+            "A": "ionization energy",
+            "B": "sublimation energy",
+            "C": "lattice energy",
+            "D": "electron affinity"
+          },
+          "correct_answer": "D",
+          "explanation": "Adding an electron to a gaseous atom to form a negative ion corresponds to electron affinity."
+        },
+        {
+          "question_number": 29,
+          "exam_reference": "1991:Q11",
+          "question": "The electronic configuration of an element is 1s²2s²2p⁶3s²3p³. How many unpaired electrons are there in the element?",
+          "has_diagram": false,
+          "options": {
+            "A": "5",
+            "B": "4",
+            "C": "3",
+            "D": "2"
+          },
+          "correct_answer": "C",
+          "explanation": "By Hund's rule, the 3 electrons in the three 3p sub-orbitals occupy them singly -> 3 unpaired electrons."
+        },
+        {
+          "question_number": 30,
+          "exam_reference": "1991:Q13",
+          "question": "Which of the following is arranged in order of increasing electronegativity?",
+          "has_diagram": false,
+          "options": {
+            "A": "Chlorine, aluminium, magnesium, phosphorus, sodium",
+            "B": "Sodium, magnesium, aluminium, phosphorus, chlorine",
+            "C": "Chlorine, phosphorus, aluminium, magnesium, sodium",
+            "D": "Sodium, chlorine, phosphorus, magnesium, aluminium"
+          },
+          "correct_answer": "B",
+          "explanation": "Electronegativity increases across Period 3: Na < Mg < Al < P < Cl."
+        },
+        {
+          "question_number": 31,
+          "exam_reference": "1993:Q10",
+          "question": "Two atoms represented as ²³⁵₉₂U and ²³⁸₉₂U are",
+          "has_diagram": false,
+          "options": {
+            "A": "isomers",
+            "B": "allotropes",
+            "C": "isotopes",
+            "D": "anomers"
+          },
+          "correct_answer": "C",
+          "explanation": "Same atomic number (92) but different mass numbers (235 and 238) -> isotopes."
+        },
+        {
+          "question_number": 32,
+          "exam_reference": "1994:Q10",
+          "question": "The number of electrons in the valence shell of an element of atomic number 14 is",
+          "has_diagram": false,
+          "options": {
+            "A": "1",
+            "B": "2",
+            "C": "3",
+            "D": "4"
+          },
+          "correct_answer": "D",
+          "explanation": "Z = 14 -> 2,8,4 -> 4 valence electrons."
+        },
+        {
+          "question_number": 33,
+          "exam_reference": "1994:Q11",
+          "question": "Which of the following physical properties decreases down a group in the periodic table?",
+          "has_diagram": false,
+          "options": {
+            "A": "Atomic radius",
+            "B": "Ionic radius",
+            "C": "Electropositivity",
+            "D": "Electronegativity"
+          },
+          "correct_answer": "D",
+          "explanation": "Electronegativity decreases down a group as atomic radius and shielding increase."
+        },
+        {
+          "question_number": 34,
+          "exam_reference": "1994:Q12",
+          "question": "The diagram above represents an atom of",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Shell diagram of an atom with three occupied shells, holding 2, 8 and 2 electrons.",
+          "options": {
+            "A": "magnesium",
+            "B": "helium",
+            "C": "chlorine",
+            "D": "neon"
+          },
+          "correct_answer": "A",
+          "explanation": "2,8,2 = 12 electrons -> Magnesium (₁₂Mg)."
+        },
+        {
+          "question_number": 35,
+          "exam_reference": "1995:Q9",
+          "question": "Use the section of the periodic table below (elements 1 to 18 with letters) to answer questions 35 and 36. Which of the letters indicate an alkali metal and a noble gas respectively?",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Section of the Periodic Table for the elements of atomic number 1 to 18, with lettered positions; G marks the element with electronic configuration 2,1 and L marks the element with a complete duplet (2).",
+          "options": {
+            "A": "M and E",
+            "B": "G and E",
+            "C": "R and L",
+            "D": "G and L"
+          },
+          "correct_answer": "D",
+          "explanation": "G (Z = 3, 2,1) is an alkali metal; L (Z = 2, duplet) is a noble gas."
+        },
+        {
+          "question_number": 36,
+          "exam_reference": "1995:Q10",
+          "question": "From the periodic table section above, which letter represents a non-metal that is a solid at room temperature?",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "The same section of the Periodic Table of elements 1 to 18; T marks the element with electronic configuration 2,8,6.",
+          "options": {
+            "A": "T",
+            "B": "R",
+            "C": "J",
+            "D": "X"
+          },
+          "correct_answer": "A",
+          "explanation": "T (Z = 16, sulphur) is a solid non-metal at room temperature."
+        },
+        {
+          "question_number": 37,
+          "exam_reference": "1995:Q11",
+          "question": "In the oil drop experiment, Millikan determined the",
+          "has_diagram": false,
+          "options": {
+            "A": "charge to mass ratio of the electron",
+            "B": "mass of the electron",
+            "C": "charge of the electron",
+            "D": "mass of the proton"
+          },
+          "correct_answer": "C",
+          "explanation": "Millikan's oil-drop experiment measured the elementary charge on an electron (-1.6 x 10⁻¹⁹ C)."
+        },
+        {
+          "question_number": 38,
+          "exam_reference": "1995:Q13",
+          "question": "Which of the following statements is FALSE about isotopes of the same element?",
+          "has_diagram": false,
+          "options": {
+            "A": "They have the same number of electrons in their outermost shells",
+            "B": "They have different atomic masses",
+            "C": "They have the same atomic number and the same number of electrons",
+            "D": "They have the same atomic number but different number of electrons"
+          },
+          "correct_answer": "D",
+          "explanation": "Neutral isotopes have the same atomic number and the same number of electrons (they differ only in neutrons)."
+        },
+        {
+          "question_number": 39,
+          "exam_reference": "1997:Q9",
+          "question": "The electron configurations of 2 elements with similar chemical properties are represented by",
+          "has_diagram": false,
+          "options": {
+            "A": "1s²2s²2p⁵ and 1s²2s²2p⁴",
+            "B": "1s²2s²2p⁶ and 1s²2s²2p⁶3s¹",
+            "C": "1s²2s²2p⁶3s¹ and 1s²2s¹",
+            "D": "1s²2s²2p¹ and 1s²2s¹"
+          },
+          "correct_answer": "C",
+          "explanation": "Both 1s²2s²2p⁶3s¹ (Na) and 1s²2s¹ (Li) have 1 valence electron (Group 1) and similar chemical properties."
+        },
+        {
+          "question_number": 40,
+          "exam_reference": "1997:Q10",
+          "question": "In the periodic table, what is the property that decreases along the period and increases down the group?",
+          "has_diagram": false,
+          "options": {
+            "A": "Atomic number",
+            "B": "Electron affinity",
+            "C": "Ionization potential",
+            "D": "Atomic radius"
+          },
+          "correct_answer": "D",
+          "explanation": "Atomic radius decreases across a period and increases down a group."
+        },
+        {
+          "question_number": 41,
+          "exam_reference": "1997:Q12",
+          "question": "Oxygen is a mixture of two isotopes ¹⁶O and ¹⁸O with relative abundance of 90% and 10% respectively. The relative atomic mass of oxygen is",
+          "has_diagram": false,
+          "options": {
+            "A": "16.0",
+            "B": "16.2",
+            "C": "17.0",
+            "D": "18.0"
+          },
+          "correct_answer": "B",
+          "explanation": "RAM = (90 x 16 + 10 x 18) / 100 = 16.2."
+        },
+        {
+          "question_number": 42,
+          "exam_reference": "1998:Q10",
+          "question": "Which of the following electron configurations indicates an atom with the highest ionization energy?",
+          "has_diagram": false,
+          "options": {
+            "A": "2,8,7",
+            "B": "2,8,8,1",
+            "C": "2,8,8,2",
+            "D": "2,8,8,7"
+          },
+          "correct_answer": "A",
+          "explanation": "2,8,7 (Cl) has fewer shells than 2,8,8,7 (Br) and higher nuclear pull than Group 1/2 metals -> highest ionization energy."
+        },
+        {
+          "question_number": 43,
+          "exam_reference": "1998:Q11",
+          "question": "The lines observed in the simple hydrogen spectrum are due to emission of",
+          "has_diagram": false,
+          "options": {
+            "A": "electrons from the atom",
+            "B": "energy by proton transition",
+            "C": "energy by electron transition",
+            "D": "neutrons from the atom"
+          },
+          "correct_answer": "C",
+          "explanation": "When excited electrons drop to lower energy levels, they emit photons of specific wavelengths (line spectra)."
+        },
+        {
+          "question_number": 44,
+          "exam_reference": "1999:Q10",
+          "question": "1s²2s²2p⁶3s²3p⁶3d⁷4s². An element with the electron configuration above is a",
+          "has_diagram": false,
+          "options": {
+            "A": "non-metal",
+            "B": "metal",
+            "C": "transition element",
+            "D": "group two element"
+          },
+          "correct_answer": "C",
+          "explanation": "A partially filled d-orbital (3d⁷) characterizes a transition element (Cobalt)."
+        },
+        {
+          "question_number": 45,
+          "exam_reference": "1999:Q13",
+          "question": "In order to remove one electron from the 3s-orbital of a gaseous sodium atom, about 496 kJ mol⁻¹ of energy is required. This energy is referred to as",
+          "has_diagram": false,
+          "options": {
+            "A": "electron affinity",
+            "B": "ionization energy",
+            "C": "activation energy",
+            "D": "electronegativity"
+          },
+          "correct_answer": "B",
+          "explanation": "Energy required to remove an electron from a gaseous atom is ionization energy."
+        },
+        {
+          "question_number": 46,
+          "exam_reference": "2000:Q9",
+          "question": "The distance between the nuclei of chlorine atoms in a chlorine molecule is 0.194 nm. The atomic radius of chlorine atom is",
+          "has_diagram": false,
+          "options": {
+            "A": "0.097 nm",
+            "B": "0.194 nm",
+            "C": "0.388 nm",
+            "D": "2.388 nm"
+          },
+          "correct_answer": "A",
+          "explanation": "Atomic radius = half the internuclear distance = 0.194 / 2 = 0.097 nm. (Note: Book answer key says 46D by typo while calculating 0.097nm)."
+        },
+        {
+          "question_number": 47,
+          "exam_reference": "2000:Q15",
+          "question": "Which of the following statements is correct about the periodic table?",
+          "has_diagram": false,
+          "options": {
+            "A": "The valence electrons of the elements in the same period increase progressively across the period",
+            "B": "Elements in the same period have the same number of valence electrons",
+            "C": "Elements in the same group have the same number of electron shells",
+            "D": "The non-metallic properties of the elements tend to decrease across each period."
+          },
+          "correct_answer": "A",
+          "explanation": "Valence electrons increase progressively from left to right across a period."
+        },
+        {
+          "question_number": 48,
+          "exam_reference": "2001:Q8",
+          "question": "Millikan's contribution to the development of atomic theory is the determination of",
+          "has_diagram": false,
+          "options": {
+            "A": "charge on electron",
+            "B": "positive rays",
+            "C": "charge to mass ratio",
+            "D": "cathode rays"
+          },
+          "correct_answer": "A",
+          "explanation": "See Q37. Millikan determined the charge on the electron."
+        },
+        {
+          "question_number": 49,
+          "exam_reference": "2001:Q9",
+          "question": "Four elements W, X, Y and Z have atomic numbers 2, 6, 16 and 20 respectively. Which of these elements is a metal?",
+          "has_diagram": false,
+          "options": {
+            "A": "X",
+            "B": "W",
+            "C": "Z",
+            "D": "Y"
+          },
+          "correct_answer": "C",
+          "explanation": "Z (Z = 20, Calcium) = 2,8,8,2 -> loses 2 electrons to form Z²⁺ (metal)."
+        },
+        {
+          "question_number": 50,
+          "exam_reference": "2001:Q10",
+          "question": "The diagram above represents the formation of",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Diagram of two atoms: a metal atom loses its outermost electron, the electron is transferred to a non-metal atom, and the two resulting ions are held together by electrostatic attraction.",
+          "options": {
+            "A": "a metallic bond",
+            "B": "an electrovalent bond",
+            "C": "a covalent bond",
+            "D": "a coordinate covalent bond"
+          },
+          "correct_answer": "B",
+          "explanation": "Book answer key: B (electrovalent/ionic bond)."
+        },
+        {
+          "question_number": 51,
+          "exam_reference": "2002:Q19",
+          "question": "Which of the following statements is true of a proton?",
+          "has_diagram": false,
+          "options": {
+            "A": "The total mass of the protons in a particular nucleus is always half the nuclear mass",
+            "B": "The mass of a proton is 1840 times the mass of an electron",
+            "C": "The mass of a proton is 1.0008 g",
+            "D": "The mass of a proton is one twelfth the molar mass of carbon"
+          },
+          "correct_answer": "B",
+          "explanation": "A proton is approximately 1840 times heavier than an electron."
+        },
+        {
+          "question_number": 52,
+          "exam_reference": "2004:Q9",
+          "question": "The shape of the s-orbital is",
+          "has_diagram": false,
+          "options": {
+            "A": "spherical",
+            "B": "elliptical",
+            "C": "spiral",
+            "D": "circular"
+          },
+          "correct_answer": "A",
+          "explanation": "s-orbitals are spherical; p-orbitals are dumb-bell shaped."
+        },
+        {
+          "question_number": 53,
+          "exam_reference": "2004:Q12",
+          "question": "Chlorine consisting of two isotopes of mass numbers 35 and 37 in the ratio 3:1 has an atomic mass of 35.5. Calculate the relative abundance of the isotope of mass number 37.",
+          "has_diagram": false,
+          "options": {
+            "A": "20",
+            "B": "25",
+            "C": "60",
+            "D": "75"
+          },
+          "correct_answer": "B",
+          "explanation": "Ratio 3:1 -> abundance of ³⁷Cl = [1 / (3 + 1)] x 100 = 25%."
+        },
+        {
+          "question_number": 54,
+          "exam_reference": "2005:Q24",
+          "question": "The component of an atom that contributes least to its mass is the",
+          "has_diagram": false,
+          "options": {
+            "A": "nucleus",
+            "B": "neutron",
+            "C": "electron",
+            "D": "proton"
+          },
+          "correct_answer": "C",
+          "explanation": "Electrons are ~1840 times lighter than protons and neutrons."
+        },
+        {
+          "question_number": 55,
+          "exam_reference": "2006:Q17",
+          "question": "The element with the electronic configuration 1s²2s²2p³ is",
+          "has_diagram": false,
+          "options": {
+            "A": "oxygen",
+            "B": "chlorine",
+            "C": "nitrogen",
+            "D": "calcium"
+          },
+          "correct_answer": "C",
+          "explanation": "Total electrons = 7 -> Nitrogen (Z = 7)."
+        },
+        {
+          "question_number": 56,
+          "exam_reference": "2006:Q19",
+          "question": "A decrease in atomic size and an increase in nuclear charge across a period lead to",
+          "has_diagram": false,
+          "options": {
+            "A": "a decrease in covalency in bond formation",
+            "B": "an increase in chemical reactivity",
+            "C": "an increase in the tendency to lose electrons",
+            "D": "a decrease in electropositivity"
+          },
+          "correct_answer": "D",
+          "explanation": "Stronger nuclear pull makes it harder to lose electrons, decreasing electropositivity."
+        },
+        {
+          "question_number": 57,
+          "exam_reference": "2006:Q20",
+          "question": "The idea of planetary electrons was that of",
+          "has_diagram": false,
+          "options": {
+            "A": "Bohr",
+            "B": "Thomson",
+            "C": "Rutherford",
+            "D": "Dalton"
+          },
+          "correct_answer": "C",
+          "explanation": "Rutherford proposed the nuclear/planetary model of the atom."
+        },
+        {
+          "question_number": 58,
+          "exam_reference": "2007:Q7",
+          "question": "How many electrons are in the L shell of ³¹₁₅P?",
+          "has_diagram": false,
+          "options": {
+            "A": "2",
+            "B": "5",
+            "C": "8",
+            "D": "18"
+          },
+          "correct_answer": "C",
+          "explanation": "₁₅P = K² L⁸ M⁵ -> 8 electrons in the L shell."
+        },
+        {
+          "question_number": 59,
+          "exam_reference": "2007:Q8",
+          "question": "Which experiment led to the measurement of the charge on an electron?",
+          "has_diagram": false,
+          "options": {
+            "A": "scattering α-particles",
+            "B": "discharge-tube experiment",
+            "C": "oil-drop experiment",
+            "D": "mass spectrometric experiment"
+          },
+          "correct_answer": "C",
+          "explanation": "Millikan's oil-drop experiment measured the electron charge."
+        },
+        {
+          "question_number": 60,
+          "exam_reference": "2007:Q9",
+          "question": "If the electronic configuration of an element is 1s²2s²2p⁵, how many unpaired electrons are there?",
+          "has_diagram": false,
+          "options": {
+            "A": "1",
+            "B": "2",
+            "C": "4",
+            "D": "5"
+          },
+          "correct_answer": "A",
+          "explanation": "2p⁵ has two paired sub-orbitals and 1 unpaired electron."
+        },
+        {
+          "question_number": 61,
+          "exam_reference": "2007:Q10",
+          "question": "The elements that belong to the third period of the periodic table are",
+          "has_diagram": false,
+          "options": {
+            "A": "Li, Be, N and O",
+            "B": "Na, Mg, S and Ar",
+            "C": "Li, Be, Al and P",
+            "D": "Na, P, O and Cl"
+          },
+          "correct_answer": "B",
+          "explanation": "Na, Mg, S, and Ar all have 3 electron shells (Period 3)."
+        },
+        {
+          "question_number": 62,
+          "exam_reference": "2008:Q7",
+          "question": "The experiment that showed that atoms have a tiny positively charged nucleus was first carried out by",
+          "has_diagram": false,
+          "options": {
+            "A": "Moseley",
+            "B": "Rutherford",
+            "C": "Millikan",
+            "D": "Dalton"
+          },
+          "correct_answer": "B",
+          "explanation": "Rutherford's α-particle scattering experiment discovered the positively charged nucleus."
+        },
+        {
+          "question_number": 63,
+          "exam_reference": "2008:Q8",
+          "question": "The atom of an element X is represented as ʸ_zX. The basic chemical properties of X depend on the value of",
+          "has_diagram": false,
+          "options": {
+            "A": "Y",
+            "B": "Z",
+            "C": "Y - Z",
+            "D": "Z - Y"
+          },
+          "correct_answer": "B",
+          "explanation": "Atomic number Z determines the element's identity and chemical properties."
+        },
+        {
+          "question_number": 64,
+          "exam_reference": "2008:Q9",
+          "question": "The diagram above represents the electron sub-level for",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Shell diagram of an atom with 8 electrons arranged 2,6 in two shells.",
+          "options": {
+            "A": "carbon",
+            "B": "nitrogen",
+            "C": "oxygen",
+            "D": "fluorine"
+          },
+          "correct_answer": "C",
+          "explanation": "8 electrons (Z = 8) corresponds to oxygen."
+        },
+        {
+          "question_number": 65,
+          "exam_reference": "2008:Q10",
+          "question": "In the periodic table, electrical and thermal conductivities are properties of elements that",
+          "has_diagram": false,
+          "options": {
+            "A": "decrease across the period and increase down the group",
+            "B": "increase across the period and decrease down the group",
+            "C": "decrease across the period and down the group",
+            "D": "increase across the period and down the group"
+          },
+          "correct_answer": "A",
+          "explanation": "Metallic properties (including electrical/thermal conductivity) decrease across a period and increase down a group."
+        },
+        {
+          "question_number": 66,
+          "exam_reference": "2009:Q8",
+          "question": "If the relative atomic mass of an element is not a whole number, it can be deduced that the element is",
+          "has_diagram": false,
+          "options": {
+            "A": "naturally radioactive",
+            "B": "abundant in nature",
+            "C": "a transition metal",
+            "D": "an isotopic mixture"
+          },
+          "correct_answer": "D",
+          "explanation": "Non-integer RAM arises from the weighted average of naturally occurring isotopes."
+        },
+        {
+          "question_number": 67,
+          "exam_reference": "2009:Q10",
+          "question": "Which quantum number divides a shell into orbitals?",
+          "has_diagram": false,
+          "options": {
+            "A": "principal",
+            "B": "azimuthal",
+            "C": "magnetic",
+            "D": "spin"
+          },
+          "correct_answer": "B",
+          "explanation": "The azimuthal (subsidiary) quantum number l divides shells into sub-levels/orbitals (s, p, d, f)."
+        },
+        {
+          "question_number": 68,
+          "exam_reference": "2010:Q6",
+          "question": "Moving from left to right across a period, the general rise in the first ionization energy can be attributed to the",
+          "has_diagram": false,
+          "options": {
+            "A": "increase in nuclear charge",
+            "B": "decrease in screening effect",
+            "C": "increase in screening effect",
+            "D": "decrease in nuclear charge"
+          },
+          "correct_answer": "A",
+          "explanation": "Increasing nuclear charge across a period holds valence electrons more tightly."
+        },
+        {
+          "question_number": 69,
+          "exam_reference": "2010:Q7",
+          "question": "How many unpaired electrons are there in the nitrogen sub-levels?",
+          "has_diagram": false,
+          "options": {
+            "A": "2",
+            "B": "1",
+            "C": "0",
+            "D": "3"
+          },
+          "correct_answer": "D",
+          "explanation": "₇N = 1s²2s²2p³ -> 3 unpaired electrons in the 2p sub-level."
+        },
+        {
+          "question_number": 70,
+          "exam_reference": "2010:Q9",
+          "question": "The maximum number of electrons in the L shell of an atom is",
+          "has_diagram": false,
+          "options": {
+            "A": "8",
+            "B": "18",
+            "C": "32",
+            "D": "2"
+          },
+          "correct_answer": "A",
+          "explanation": "For L shell (n = 2), maximum electrons = 2n² = 2(2)² = 8."
+        },
+        {
+          "question_number": 71,
+          "exam_reference": "2010:Q10",
+          "question": "Elements in the same period in the periodic table have the same",
+          "has_diagram": false,
+          "options": {
+            "A": "atomic number",
+            "B": "chemical properties",
+            "C": "physical properties",
+            "D": "number of shells"
+          },
+          "correct_answer": "D",
+          "explanation": "Period number equals the number of electron shells."
+        },
+        {
+          "question_number": 72,
+          "exam_reference": "2011:Q2",
+          "question": "Which of the following statements is correct about the periodic table?",
+          "has_diagram": false,
+          "options": {
+            "A": "The valence electrons of the elements increase progressively across the period",
+            "B": "Elements in the same group have the same number of electrons",
+            "C": "Elements in the same period have the same number of valence electrons",
+            "D": "The non-metallic properties of the elements tend to decrease across each period."
+          },
+          "correct_answer": "A",
+          "explanation": "See Q47. Valence electrons increase progressively across a period."
+        },
+        {
+          "question_number": 73,
+          "exam_reference": "2011:Q4",
+          "question": "An isotope has an atomic number of 15 and mass number of 31. The number of protons it contains is",
+          "has_diagram": false,
+          "options": {
+            "A": "15",
+            "B": "46",
+            "C": "31",
+            "D": "16"
+          },
+          "correct_answer": "A",
+          "explanation": "Number of protons = atomic number Z = 15."
+        },
+        {
+          "question_number": 74,
+          "exam_reference": "2011:Q5",
+          "question": "The relative atomic mass of a naturally occurring lithium consisting of 90% ⁷Li and 10% ⁶Li is",
+          "has_diagram": false,
+          "options": {
+            "A": "7.1",
+            "B": "6.2",
+            "C": "6.8",
+            "D": "6.9"
+          },
+          "correct_answer": "D",
+          "explanation": "RAM = [90(7) + 10(6)] / 100 = 6.9."
+        },
+        {
+          "question_number": 75,
+          "exam_reference": "2012:Q11",
+          "question": "Group VII elements are",
+          "has_diagram": false,
+          "options": {
+            "A": "monoatomic",
+            "B": "good oxidizing agents",
+            "C": "highly electropositive",
+            "D": "electron donors"
+          },
+          "correct_answer": "B",
+          "explanation": "Halogens (Group VII) readily accept electrons and are strong oxidizing agents."
+        },
+        {
+          "question_number": 76,
+          "exam_reference": "2013:Q7",
+          "question": "How many unpaired electrons are in the p-orbitals of a fluorine atom?",
+          "has_diagram": false,
+          "options": {
+            "A": "2",
+            "B": "3",
+            "C": "0",
+            "D": "1"
+          },
+          "correct_answer": "D",
+          "explanation": "₉F = 1s²2s²2p⁵ -> 1 unpaired electron in 2p."
+        },
+        {
+          "question_number": 77,
+          "exam_reference": "2014:Q6",
+          "question": "An element X has electron configuration 1s²2s²2p⁶3s²3p⁵. Which of the following statements is correct about the element?",
+          "has_diagram": false,
+          "options": {
+            "A": "It has 5 electrons in its outer shell",
+            "B": "It belongs to group II on the periodic table",
+            "C": "It is a halogen",
+            "D": "It has a completely filled p-orbital"
+          },
+          "correct_answer": "C",
+          "explanation": "7 valence electrons (3s²3p⁵) -> Group 7 (a halogen, chlorine)."
+        },
+        {
+          "question_number": 78,
+          "exam_reference": "2014:Q7",
+          "question": "Beryllium and Aluminium have similar properties because they",
+          "has_diagram": false,
+          "options": {
+            "A": "belong to the same group",
+            "B": "belong to the same period",
+            "C": "are positioned diagonally to each other",
+            "D": "are both metals"
+          },
+          "correct_answer": "C",
+          "explanation": "Be and Al exhibit a diagonal relationship in the periodic table. (Note: Book key prints 78D)."
+        },
+        {
+          "question_number": 79,
+          "exam_reference": "2014:Q9",
+          "question": "How many protons, neutrons and electrons respectively are present in the element ⁶⁰₂₇Co?",
+          "has_diagram": false,
+          "options": {
+            "A": "33, 27, and 27",
+            "B": "27, 33, and 27",
+            "C": "60, 33, and 60",
+            "D": "27, 33, and 33"
+          },
+          "correct_answer": "B",
+          "explanation": "Protons = 27, Neutrons = 60 - 27 = 33, Electrons = 27."
+        },
+        {
+          "question_number": 80,
+          "exam_reference": "2014:Q11",
+          "question": "A silicon-containing ore has 92% ²⁸Si, 5% ²⁹Si, and 3% ³⁰Si. Calculate the relative atomic mass of the silicon.",
+          "has_diagram": false,
+          "options": {
+            "A": "29.00",
+            "B": "28.11",
+            "C": "28.00",
+            "D": "14.00"
+          },
+          "correct_answer": "B",
+          "explanation": "RAM = [92(28) + 5(29) + 3(30)] / 100 = 28.11."
+        },
+        {
+          "question_number": 81,
+          "exam_reference": "2015:Q8",
+          "question": "The discovery that protons and neutrons are concentrated at the nucleus of an atom was postulated by",
+          "has_diagram": false,
+          "options": {
+            "A": "E. Rutherford",
+            "B": "J. Dalton",
+            "C": "J.J. Thomson",
+            "D": "N. Bohr"
+          },
+          "correct_answer": "A",
+          "explanation": "Rutherford discovered the dense central atomic nucleus."
+        },
+        {
+          "question_number": 82,
+          "exam_reference": "2015:Q21",
+          "question": "Which of the quantum numbers determines the energy sub-level in an orbital?",
+          "has_diagram": false,
+          "options": {
+            "A": "magnetic",
+            "B": "principal",
+            "C": "Azimuthal",
+            "D": "Spin"
+          },
+          "correct_answer": "C",
+          "explanation": "See Q67. Azimuthal quantum number defines energy sub-levels."
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "title": "CHEMICAL BONDINGS, SHAPES OF MOLECULES",
+      "total_questions": 56,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "1978:Q26",
+          "question": "When ammonia and hydrogen ion bond together to form ammonium ion, the bond formed is called",
+          "has_diagram": false,
+          "options": {
+            "A": "ionic bond",
+            "B": "electrovalent bond",
+            "C": "covalent bond",
+            "D": "co-ordinate bond",
+            "E": "hydrogen bond"
+          },
+          "correct_answer": "D",
+          "explanation": "Nitrogen donates a lone pair of electrons to H⁺ to form a coordinate (dative) covalent bond."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "1979:Q11",
+          "question": "Which of the following statements is true? When the potassium atom forms its ion,",
+          "has_diagram": false,
+          "options": {
+            "A": "it gains one electron and becomes neutral",
+            "B": "its atomic number decreases",
+            "C": "it achieves electronic configuration of argon",
+            "D": "it loses one proton",
+            "E": "it loses one neutron"
+          },
+          "correct_answer": "C",
+          "explanation": "K (2,8,8,1) loses 1 electron to form K⁺ (2,8,8), the configuration of Argon."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "1979:Q13",
+          "question": "Helium atoms are chemically unreactive because",
+          "has_diagram": false,
+          "options": {
+            "A": "there are no electrons around the nucleus",
+            "B": "the number of protons equals the number of electrons",
+            "C": "there are equal numbers of protons and neutrons in the nucleus",
+            "D": "the outer electron shell is completely filled",
+            "E": "the atoms contain only protons"
+          },
+          "correct_answer": "D",
+          "explanation": "Helium has a completely filled outer shell (duplet configuration, 1s²)."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "1980:Q16",
+          "question": "The boiling point of water is higher than methanol because",
+          "has_diagram": false,
+          "options": {
+            "A": "water is an oxide while methanol is an alcohol",
+            "B": "intermolecular forces in water are stronger than in methanol",
+            "C": "water is an inorganic compound while methanol is organic",
+            "D": "water is an ionic compound while methanol is a covalent compound",
+            "E": "water is more reactive than methanol."
+          },
+          "correct_answer": "B",
+          "explanation": "Hydrogen bonding (intermolecular forces) is stronger and more extensive in water than in methanol."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "1981:Q14",
+          "question": "Which of the following is NOT true of electrovalent compounds?",
+          "has_diagram": false,
+          "options": {
+            "A": "They are solids",
+            "B": "They do not vaporize easily",
+            "C": "They usually dissolve in water",
+            "D": "The elements forming the compounds normally have their valence electrons in a shared state",
+            "E": "They conduct electricity in molten or aqueous state"
+          },
+          "correct_answer": "D",
+          "explanation": "Electrovalent (ionic) compounds involve electron transfer, not sharing."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "1981:Q35",
+          "question": "The electronic configurations of elements X and Y are X = 2,8,6; Y = 2,8,7. The bond in the compound formed by X and Y is expected to be",
+          "has_diagram": false,
+          "options": {
+            "A": "ionic",
+            "B": "covalent",
+            "C": "dative covalent",
+            "D": "metallic",
+            "E": "none of the above"
+          },
+          "correct_answer": "B",
+          "explanation": "Both X and Y are non-metals, so they share electrons to form a covalent bond."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "1982:Q5",
+          "question": "Which of the following bonds exist in crystalline ammonium chloride (NH₄Cl)?",
+          "has_diagram": false,
+          "options": {
+            "A": "ionic and covalent",
+            "B": "ionic and co-ordinate",
+            "C": "ionic, covalent and co-ordinate",
+            "D": "covalent, co-ordinate and metallic",
+            "E": "ionic, covalent and metallic"
+          },
+          "correct_answer": "C",
+          "explanation": "NH₄Cl has covalent bonds (N-H), a coordinate bond (NH₃ -> H⁺), and an ionic bond (NH₄⁺ Cl⁻)."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "1982:Q26",
+          "question": "If atom X with six electrons in its outermost shell combines with atom Y with only one electron in its outermost shell to form an ionic compound, then",
+          "has_diagram": false,
+          "options": {
+            "A": "six atoms of X would combine with one of Y",
+            "B": "two atoms of X would combine with six of Y",
+            "C": "one atom of X would combine with two of Y",
+            "D": "two atoms of X would combine with two atoms of Y",
+            "E": "two atoms of X would combine with six atoms of Y"
+          },
+          "correct_answer": "C",
+          "explanation": "Valency of X = 2, valency of Y = 1 -> formula Y₂X (1 atom of X with 2 atoms of Y)."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "1983:Q7",
+          "question": "The three-dimensional shape of methane is",
+          "has_diagram": false,
+          "options": {
+            "A": "hexagonal",
+            "B": "trigonal",
+            "C": "linear",
+            "D": "tetrahedral",
+            "E": "cubical"
+          },
+          "correct_answer": "D",
+          "explanation": "Methane (CH₄) is tetrahedral."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "1984:Q38",
+          "question": "Given ²₁R, ¹⁶₈U, ²⁴₁₂S, ²⁰₁₀T, ¹⁸₈Y. Which of the following statements is NOT true of the elements R, U, S, T, Y?",
+          "has_diagram": false,
+          "options": {
+            "A": "R is an isotope of hydrogen",
+            "B": "U and Y are isotopes",
+            "C": "R, U, S and T are metals",
+            "D": "T is a noble gas",
+            "E": "S will react with oxygen to form SO"
+          },
+          "correct_answer": "C",
+          "explanation": "Only S (Mg) is a metal; R, U, and T are non-metals."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "1986:Q8",
+          "question": "An element with atomic number twelve is likely to be",
+          "has_diagram": false,
+          "options": {
+            "A": "electrovalent with a valency of 1",
+            "B": "electrovalent with a valency of 2",
+            "C": "covalent with a valency of 2",
+            "D": "covalent with a valency of 4"
+          },
+          "correct_answer": "B",
+          "explanation": "Z = 12 (2,8,2) is a metal that loses 2 electrons -> electrovalent with valency 2."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "1987:Q9",
+          "question": "The atomic numbers of two elements X and Y are 12 and 9 respectively. The bond in the compound formed between the atoms of these two elements is",
+          "has_diagram": false,
+          "options": {
+            "A": "ionic",
+            "B": "covalent",
+            "C": "neutral",
+            "D": "co-ordinate"
+          },
+          "correct_answer": "A",
+          "explanation": "X (2,8,2, metal) + Y (2,7, non-metal) -> ionic bond."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "1987:Q11",
+          "question": "The greater the difference in electronegativity between bonded atoms, the",
+          "has_diagram": false,
+          "options": {
+            "A": "lower the polarity of the bond",
+            "B": "higher the polarity of the bond",
+            "C": "weaker the bond",
+            "D": "higher the possibility of the substance formed being a molecule"
+          },
+          "correct_answer": "B",
+          "explanation": "Larger electronegativity difference produces greater bond polarity."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "1988:Q8",
+          "question": "The forces holding naphthalene crystals together can be overcome when naphthalene is heated to a temperature of 354K resulting in the crystals melting. These forces are known as",
+          "has_diagram": false,
+          "options": {
+            "A": "coulombic",
+            "B": "ionic",
+            "C": "covalent",
+            "D": "van der Waals"
+          },
+          "correct_answer": "D",
+          "explanation": "Molecular crystals like naphthalene and iodine are held together by weak van der Waals forces."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "1988:Q9",
+          "question": "A metallic ion X²⁺ with an inert gas structure contains 18 electrons. How many protons are there in this ion?",
+          "has_diagram": false,
+          "options": {
+            "A": "20",
+            "B": "18",
+            "C": "16",
+            "D": "2"
+          },
+          "correct_answer": "A",
+          "explanation": "X²⁺ lost 2 electrons, so neutral X had 18 + 2 = 20 electrons = 20 protons."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "1988:Q11",
+          "question": "What are the possible oxidation numbers for an element if its atomic number is 17?",
+          "has_diagram": false,
+          "options": {
+            "A": "-1 and +7",
+            "B": "-1 and +6",
+            "C": "-3 and +5",
+            "D": "-2 and +6"
+          },
+          "correct_answer": "A",
+          "explanation": "Z = 17 (2,8,7) has 7 valence electrons -> possible oxidation states from -1 to +7."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "1989:Q9",
+          "question": "Elements X and Y have electronic configurations 1s²2s²2p⁴ and 1s²2s²2p⁶3s²3p¹ respectively. When they combine, the formula of the compound formed is",
+          "has_diagram": false,
+          "options": {
+            "A": "XY",
+            "B": "YX",
+            "C": "X₂Y₃",
+            "D": "Y₂X₃"
+          },
+          "correct_answer": "D",
+          "explanation": "X (valency 2) + Y (valency 3) -> Y₂X₃."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "1990:Q10",
+          "question": "Which of the following terms indicates the number of bonds that can be formed by an atom?",
+          "has_diagram": false,
+          "options": {
+            "A": "Oxidation number",
+            "B": "Valence",
+            "C": "Atomic number",
+            "D": "Electronegativity"
+          },
+          "correct_answer": "B",
+          "explanation": "Valence determines the number of bonds formed."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "1991:Q9",
+          "question": "Atoms of element X (with 2 electrons in the outer shell) combine with atoms of Y (with 7 electrons in the outer shell). Which of the following statements is FALSE? The compound formed",
+          "has_diagram": false,
+          "options": {
+            "A": "has formula XY",
+            "B": "is likely to be ionic",
+            "C": "contains X²⁺ ions",
+            "D": "contains Y⁻ ions"
+          },
+          "correct_answer": "A",
+          "explanation": "The formula is XY₂, not XY."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "1991:Q10",
+          "question": "The ions X⁻ and Y⁺ are isoelectronic, each containing a total of 10 electrons. How many protons are in the nuclei of the neutral atoms of X and Y respectively?",
+          "has_diagram": false,
+          "options": {
+            "A": "10 and 10",
+            "B": "9 and 9",
+            "C": "11 and 9",
+            "D": "9 and 11"
+          },
+          "correct_answer": "D",
+          "explanation": "X⁻ gained 1e⁻ -> 9 protons; Y⁺ lost 1e⁻ -> 11 protons."
+        },
+        {
+          "question_number": 21,
+          "exam_reference": "1991:Q12",
+          "question": "Which of the following represents the type of bonding present in ammonium chloride molecule?",
+          "has_diagram": false,
+          "options": {
+            "A": "Ionic only",
+            "B": "Covalent only",
+            "C": "Ionic and dative covalent",
+            "D": "Dative covalent only"
+          },
+          "correct_answer": "C",
+          "explanation": "NH₄Cl contains ionic, covalent, and dative covalent bonds (closest option: C)."
+        },
+        {
+          "question_number": 22,
+          "exam_reference": "1991:Q15",
+          "question": "The electrons of two atoms of Y and Z are arranged in shells as shown above. The bond formed between the atoms of Y and Z is",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Shell diagrams of two atoms placed side by side: Y has the arrangement 2,8,4 and Z has the arrangement 2,8,7.",
+          "options": {
+            "A": "ionic",
+            "B": "covalent",
+            "C": "dative",
+            "D": "metallic"
+          },
+          "correct_answer": "B",
+          "explanation": "Both Y (2,8,4) and Z (2,8,7) are non-metals -> covalent bond."
+        },
+        {
+          "question_number": 23,
+          "exam_reference": "1992:Q10",
+          "question": "How many lone pairs of electrons are there on the central atom of the H₂O molecule?",
+          "has_diagram": false,
+          "options": {
+            "A": "1",
+            "B": "2",
+            "C": "3",
+            "D": "4"
+          },
+          "correct_answer": "B",
+          "explanation": "Oxygen has 6 valence electrons: 2 form bonds with H, leaving 2 lone pairs."
+        },
+        {
+          "question_number": 24,
+          "exam_reference": "1993:Q9",
+          "question": "An element, E, has the electronic configuration 1s²2s²2p⁶3s²3p³. The reaction of E with a halogen X can give",
+          "has_diagram": false,
+          "options": {
+            "A": "EX₃ and EX₅",
+            "B": "EX₃ only",
+            "C": "EX₅ only",
+            "D": "EX₂ and EX₃"
+          },
+          "correct_answer": "A",
+          "explanation": "E (Phosphorus, 2,8,5) exhibits valencies of 3 and 5 -> EX₃ and EX₅."
+        },
+        {
+          "question_number": 25,
+          "exam_reference": "1993:Q11",
+          "question": "As the difference in electronegativity between bonded atoms increases, polarity of the bond",
+          "has_diagram": false,
+          "options": {
+            "A": "decreases",
+            "B": "increases",
+            "C": "remains unchanged",
+            "D": "reduces to zero"
+          },
+          "correct_answer": "B",
+          "explanation": "See Q13. Greater electronegativity difference increases bond polarity."
+        },
+        {
+          "question_number": 26,
+          "exam_reference": "1993:Q12",
+          "question": "Which group of elements forms hydrides that are pyramidal in structure?",
+          "has_diagram": false,
+          "options": {
+            "A": "III",
+            "B": "IV",
+            "C": "V",
+            "D": "VI"
+          },
+          "correct_answer": "C",
+          "explanation": "Group V hydrides (e.g. NH₃) have a trigonal pyramidal shape."
+        },
+        {
+          "question_number": 27,
+          "exam_reference": "1993:Q13",
+          "question": "Water has a rather high boiling point despite its low molecular mass because of the presence of",
+          "has_diagram": false,
+          "options": {
+            "A": "hydrogen bonding",
+            "B": "covalent bonding",
+            "C": "ionic bonding",
+            "D": "metallic bonding"
+          },
+          "correct_answer": "A",
+          "explanation": "Strong intermolecular hydrogen bonding raises water's boiling point to 100°C."
+        },
+        {
+          "question_number": 28,
+          "exam_reference": "1994:Q9",
+          "question": "The shape of ammonia molecule is",
+          "has_diagram": false,
+          "options": {
+            "A": "trigonal planar",
+            "B": "octahedral",
+            "C": "square planar",
+            "D": "tetrahedral"
+          },
+          "correct_answer": "A",
+          "explanation": "Ammonia is trigonal pyramidal (book notes option A 'trigonal planar' was printed in place of trigonal pyramidal)."
+        },
+        {
+          "question_number": 29,
+          "exam_reference": "1994:Q13",
+          "question": "Elements X, Y and Z belong to groups I, V and VII respectively. Which of the following is TRUE about the bond types of XZ and YZ₃?",
+          "has_diagram": false,
+          "options": {
+            "A": "Both are electrovalent",
+            "B": "Both are covalent",
+            "C": "XZ is electrovalent and YZ₃ is covalent",
+            "D": "XZ is covalent and YZ₃ is electrovalent"
+          },
+          "correct_answer": "C",
+          "explanation": "XZ (metal + non-metal) is electrovalent; YZ₃ (non-metal + non-metal) is covalent."
+        },
+        {
+          "question_number": 30,
+          "exam_reference": "1995:Q8",
+          "question": "A particle that contains 8 protons, 9 neutrons and 7 electrons could be written as",
+          "has_diagram": false,
+          "options": {
+            "A": "¹⁶₈O",
+            "B": "¹⁷₈O⁺",
+            "C": "¹⁷₈O",
+            "D": "¹⁷₈O⁻"
+          },
+          "correct_answer": "B",
+          "explanation": "A = 8 + 9 = 17, Z = 8, charge = +8 - 7 = +1 -> ¹⁷₈O⁺."
+        },
+        {
+          "question_number": 31,
+          "exam_reference": "1997:Q11",
+          "question": "Two elements, P and Q with atomic numbers 11 and 8 respectively, combine chemically to form PₓQᵧ. The values of x and y are",
+          "has_diagram": false,
+          "options": {
+            "A": "1 and 1",
+            "B": "1 and 2",
+            "C": "2 and 1",
+            "D": "3 and 1"
+          },
+          "correct_answer": "C",
+          "explanation": "P (2,8,1, valency 1) and Q (2,6, valency 2) form P₂Q -> x=2, y=1."
+        },
+        {
+          "question_number": 32,
+          "exam_reference": "1998:Q9",
+          "question": "The diagram above represents an atom that can combine with chlorine to form",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Shell diagram of a metal atom with a small number of electrons in its outermost shell.",
+          "options": {
+            "A": "a covalent bond",
+            "B": "an electrovalent bond",
+            "C": "a hydrogen bond",
+            "D": "a co-ordinate bond"
+          },
+          "correct_answer": "B",
+          "explanation": "A metal combining with chlorine (non-metal) forms an electrovalent (ionic) bond."
+        },
+        {
+          "question_number": 33,
+          "exam_reference": "1999:Q12",
+          "question": "Given that electronegativity increases across a period and decreases down a group in the periodic table, in which of the following compounds will the molecules be held together by the strongest hydrogen bond?",
+          "has_diagram": false,
+          "options": {
+            "A": "HF(g)",
+            "B": "NH₃(g)",
+            "C": "H₂O(l)",
+            "D": "HCl(g)"
+          },
+          "correct_answer": "A",
+          "explanation": "Fluorine is the most electronegative element, so HF has the strongest individual hydrogen bond."
+        },
+        {
+          "question_number": 34,
+          "exam_reference": "1999:Q15",
+          "question": "From the periodic table diagram above (showing W, X, Y, Z), the element likely to participate in covalent bonding rather than ionic bonding is",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Section of the Periodic Table with four lettered elements W, X, Y and Z; X stands in Group IV and Z in Group 0.",
+          "options": {
+            "A": "Z",
+            "B": "Y",
+            "C": "X",
+            "D": "W"
+          },
+          "correct_answer": "C",
+          "explanation": "X (Group IV) participates primarily in covalent bonding by sharing electron pairs."
+        },
+        {
+          "question_number": 35,
+          "exam_reference": "1999:Q16",
+          "question": "From the same diagram above, the least reactive element is",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "The same Periodic Table section: W, X (Group IV), Y and Z (Group 0).",
+          "options": {
+            "A": "W",
+            "B": "X",
+            "C": "Y",
+            "D": "Z"
+          },
+          "correct_answer": "D",
+          "explanation": "Z is in Group 0 (noble gas), hence practically inert."
+        },
+        {
+          "question_number": 36,
+          "exam_reference": "2000:Q13",
+          "question": "The electronic configuration of ₂₂X²⁺ ion is",
+          "has_diagram": false,
+          "options": {
+            "A": "1s²2s²2p⁶3s²3p⁶4s²3d²",
+            "B": "1s²2s²2p⁶3s²3p⁶4s²3d¹",
+            "C": "1s²2s²2p⁶3s²3p⁶4s²",
+            "D": "1s²2s²2p⁶3s²3p⁶3d²"
+          },
+          "correct_answer": "D",
+          "explanation": "₂₂X = [Ar]3d²4s². Removing 2 electrons from 4s leaves 1s²2s²2p⁶3s²3p⁶3d² (Note: book key lists C as closest printed option)."
+        },
+        {
+          "question_number": 37,
+          "exam_reference": "2000:Q16",
+          "question": "Which of the following types of bonding does not involve the formation of new substances?",
+          "has_diagram": false,
+          "options": {
+            "A": "Covalent",
+            "B": "Metallic",
+            "C": "Co-ordinate",
+            "D": "Electrovalent"
+          },
+          "correct_answer": "B",
+          "explanation": "Metallic bonding holds atoms of the same metal together in a sea of electrons without forming a new compound."
+        },
+        {
+          "question_number": 38,
+          "exam_reference": "2000:Q17",
+          "question": "The shapes of CO₂, H₂O, and CH₄ respectively are",
+          "has_diagram": false,
+          "options": {
+            "A": "bent, linear, and tetrahedral",
+            "B": "bent, tetrahedral, and linear",
+            "C": "tetrahedral, linear, and bent",
+            "D": "linear, bent, and tetrahedral"
+          },
+          "correct_answer": "D",
+          "explanation": "CO₂ is linear, H₂O is bent (V-shaped), and CH₄ is tetrahedral."
+        },
+        {
+          "question_number": 39,
+          "exam_reference": "2001:Q5",
+          "question": "A particle that contains 9 protons, 10 neutrons and 10 electrons is a",
+          "has_diagram": false,
+          "options": {
+            "A": "positive ion",
+            "B": "neutral atom of a metal",
+            "C": "neutral atom of a non-metal",
+            "D": "negative ion"
+          },
+          "correct_answer": "D",
+          "explanation": "Net charge = +9 - 10 = -1 (negative ion). (Note: Book key prints 39A by typo while computing -1)."
+        },
+        {
+          "question_number": 40,
+          "exam_reference": "2001:Q11",
+          "question": "The diagram above represents the formation of",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Diagram of two chlorine atoms, each with seven outer electrons, sharing one pair of electrons between them.",
+          "options": {
+            "A": "a metallic bond",
+            "B": "a covalent bond",
+            "C": "an electrovalent bond",
+            "D": "a coordinate covalent bond"
+          },
+          "correct_answer": "B",
+          "explanation": "Sharing of an electron pair between two chlorine atoms is a covalent bond. (Note: Book key prints 40C while explaining shared electron pair)."
+        },
+        {
+          "question_number": 41,
+          "exam_reference": "2002:Q16",
+          "question": "Which of the following chlorides would exhibit the least ionic character?",
+          "has_diagram": false,
+          "options": {
+            "A": "LiCl",
+            "B": "MgCl₂",
+            "C": "CaCl₂",
+            "D": "AlCl₃"
+          },
+          "correct_answer": "D",
+          "explanation": "Al³⁺ has the highest charge density and smallest electronegativity difference with Cl -> AlCl₃ is largely covalent (least ionic)."
+        },
+        {
+          "question_number": 42,
+          "exam_reference": "2003:Q6",
+          "question": "Neutral atoms of neon with atomic number 10 have the same number of electrons as",
+          "has_diagram": false,
+          "options": {
+            "A": "O²⁻",
+            "B": "Ca²⁺",
+            "C": "K⁺",
+            "D": "Mg²⁺"
+          },
+          "correct_answer": "D",
+          "explanation": "Both Mg²⁺ (12 - 2 = 10) and O²⁻ (8 + 2 = 10) have 10 electrons (book key lists D)."
+        },
+        {
+          "question_number": 43,
+          "exam_reference": "2003:Q7",
+          "question": "The noble gases owe their inactivity to",
+          "has_diagram": false,
+          "options": {
+            "A": "octet configuration",
+            "B": "cyclic shape",
+            "C": "hexagonal shape",
+            "D": "obtuse configuration"
+          },
+          "correct_answer": "A",
+          "explanation": "Completely filled outer shells (duplet in He, octet in others) make noble gases unreactive."
+        },
+        {
+          "question_number": 44,
+          "exam_reference": "2003:Q12",
+          "question": "The weakest attractive forces that can be observed between two molecules is",
+          "has_diagram": false,
+          "options": {
+            "A": "ionic",
+            "B": "covalent",
+            "C": "coordinate covalent",
+            "D": "Van der Waals"
+          },
+          "correct_answer": "D",
+          "explanation": "Van der Waals forces are the weakest intermolecular attractions."
+        },
+        {
+          "question_number": 45,
+          "exam_reference": "2004:Q8",
+          "question": "An electron can be added to a halogen atom to form a halide ion with",
+          "has_diagram": false,
+          "options": {
+            "A": "8 valence electrons",
+            "B": "7 valence electrons",
+            "C": "2 valence electrons",
+            "D": "3 valence electrons"
+          },
+          "correct_answer": "A",
+          "explanation": "Halogens (7 valence e⁻) gain 1 electron to achieve an octet (8 valence electrons)."
+        },
+        {
+          "question_number": 46,
+          "exam_reference": "2004:Q11",
+          "question": "The property of chlorine which causes hydrogen chloride to be more ionic than the chlorine molecule is its",
+          "has_diagram": false,
+          "options": {
+            "A": "electronegativity",
+            "B": "electropositivity",
+            "C": "electron affinity",
+            "D": "electrovalency"
+          },
+          "correct_answer": "A",
+          "explanation": "Chlorine's high electronegativity creates a polar dipole (Hδ⁺—Clδ⁻) in HCl."
+        },
+        {
+          "question_number": 47,
+          "exam_reference": "2005:Q16",
+          "question": "What is the valence shell electron configuration of the element with atomic number 17?",
+          "has_diagram": false,
+          "options": {
+            "A": "1s²2s²2p⁶3s²3p⁴",
+            "B": "1s²2s²2p⁶3s²3p⁵",
+            "C": "3s²3p⁵",
+            "D": "2s²2p⁶"
+          },
+          "correct_answer": "C",
+          "explanation": "The valence (outermost) shell of ₁₇Cl is 3s²3p⁵."
+        },
+        {
+          "question_number": 48,
+          "exam_reference": "2005:Q20",
+          "question": "An element will readily form an electrovalent compound if its electron configuration is",
+          "has_diagram": false,
+          "options": {
+            "A": "2,8,8",
+            "B": "2,8,4",
+            "C": "2,8,5",
+            "D": "2,8,1"
+          },
+          "correct_answer": "D",
+          "explanation": "2,8,1 (Na) is a reactive alkali metal that readily loses 1 electron to form ionic compounds."
+        },
+        {
+          "question_number": 49,
+          "exam_reference": "2005:Q22",
+          "question": "The shape of the hydrocarbon compound CH₄ is",
+          "has_diagram": false,
+          "options": {
+            "A": "square planar",
+            "B": "tetrahedral",
+            "C": "planar",
+            "D": "linear"
+          },
+          "correct_answer": "B",
+          "explanation": "CH₄ is tetrahedral."
+        },
+        {
+          "question_number": 50,
+          "exam_reference": "2005:Q23",
+          "question": "Which of these properties gives a solid its definite shape?",
+          "has_diagram": false,
+          "options": {
+            "A": "Weak intermolecular attraction",
+            "B": "High boiling point",
+            "C": "High melting point",
+            "D": "Strong intermolecular attraction"
+          },
+          "correct_answer": "D",
+          "explanation": "Strong intermolecular forces hold solid particles in fixed positions."
+        },
+        {
+          "question_number": 51,
+          "exam_reference": "2006:Q16",
+          "question": "A particle that contains 11 protons, 12 neutrons and 10 electrons is probably a",
+          "has_diagram": false,
+          "options": {
+            "A": "metallic ion",
+            "B": "non-metallic ion",
+            "C": "neutral atom",
+            "D": "neutral non-metal"
+          },
+          "correct_answer": "A",
+          "explanation": "11 protons (Na) and 10 electrons -> Na⁺, a metallic ion."
+        },
+        {
+          "question_number": 52,
+          "exam_reference": "2007:Q6",
+          "question": "A metal X forms two bromides with the formulae XBr₂ and XBr₃. What type of bonding exists between X and bromine in the bromides?",
+          "has_diagram": false,
+          "options": {
+            "A": "Metallic bonding",
+            "B": "Ionic bonding",
+            "C": "Covalent bonding",
+            "D": "Dative bonding"
+          },
+          "correct_answer": "B",
+          "explanation": "Metal + non-metal (bromine) forms ionic bonding."
+        },
+        {
+          "question_number": 53,
+          "exam_reference": "2009:Q7",
+          "question": "If an atom is represented as ²³₁₁X, which of the following deductions is correct?",
+          "has_diagram": false,
+          "options": {
+            "A": "It contains 12 protons",
+            "B": "It forms a covalent chloride",
+            "C": "Its atomic number is 23",
+            "D": "It is an alkali metal"
+          },
+          "correct_answer": "D",
+          "explanation": "Z = 11 (2,8,1) is sodium, an alkali metal."
+        },
+        {
+          "question_number": 54,
+          "exam_reference": "2009:Q11",
+          "question": "The type of bonding in [Cu(NH₃)₄]²⁺ is",
+          "has_diagram": false,
+          "options": {
+            "A": "coordinate",
+            "B": "electrovalent",
+            "C": "metallic",
+            "D": "covalent"
+          },
+          "correct_answer": "A",
+          "explanation": "NH₃ ligands donate lone pairs to Cu²⁺ via coordinate (dative) covalent bonds."
+        },
+        {
+          "question_number": 55,
+          "exam_reference": "2015:Q25",
+          "question": "Hydrogen bond can be found in",
+          "has_diagram": false,
+          "options": {
+            "A": "hydrogen sulphide",
+            "B": "hydrogen bromide",
+            "C": "hydrogen fluoride",
+            "D": "hydrogen chloride"
+          },
+          "correct_answer": "C",
+          "explanation": "Hydrogen bonding occurs when H is bonded to F, O, or N (e.g. HF)."
+        },
+        {
+          "question_number": 56,
+          "exam_reference": "2015:Q30",
+          "question": "The number of lone pairs of electrons in a water molecule is",
+          "has_diagram": false,
+          "options": {
+            "A": "2",
+            "B": "4",
+            "C": "3",
+            "D": "1"
+          },
+          "correct_answer": "A",
+          "explanation": "See Q23. Water has 2 lone pairs on the oxygen atom."
+        }
+      ]
+    },
+    {
+      "chapter": 5,
+      "title": "THE KINETIC THEORY OF MATTER, GAS LAWS",
+      "total_questions": 139,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "1978:Q1",
+          "question": "Which of the following is correct?",
+          "has_diagram": false,
+          "options": {
+            "A": "The average kinetic energy of a gas is directly proportional to its temperature",
+            "B": "At constant temperature, the volume of a gas increases as the pressure increases",
+            "C": "Pressure of a gas is inversely proportional to its volume",
+            "D": "The temperature of a gas is directly proportional to its volume",
+            "E": "The collisions of molecules with each other are inelastic"
+          },
+          "correct_answer": "A",
+          "explanation": "A basic postulate of the kinetic theory of gases is that average kinetic energy is directly proportional to absolute temperature."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "1978:Q21",
+          "question": "30cm³ of oxygen diffuses through a porous pot in 7 seconds. How long will it take 60cm³ of chlorine to diffuse through the same pot, if the vapour densities of oxygen and chlorine are 16 and 36 respectively?",
+          "has_diagram": false,
+          "options": {
+            "A": "9.3 sec",
+            "B": "14 sec",
+            "C": "21 sec",
+            "D": "28 sec",
+            "E": "30.3 sec"
+          },
+          "correct_answer": "C",
+          "explanation": "(30/7) / (60/t) = √(36/16) = 6/4 = 1.5 => t/14 = 1.5 => t = 21 s."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "1978:Q30",
+          "question": "The normal boiling point of a liquid is defined as",
+          "has_diagram": false,
+          "options": {
+            "A": "the temperature at which its vapour pressure equals the atmospheric pressure",
+            "B": "the temperature at which bubbles begin to form",
+            "C": "the temperature at which the vapour pressure equals 1 atmosphere",
+            "D": "the temperature at which the rate of condensation of vapour equals the rate of vaporization of the liquid",
+            "E": "the temperature at which the space above the liquid is saturated."
+          },
+          "correct_answer": "C",
+          "explanation": "Normal boiling point is specifically at standard atmospheric pressure (1 atm / 760 mmHg)."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "1979:Q14",
+          "question": "50cm³ of hydrogen are sparked with 20cm³ of oxygen at 100°C and 1 atmosphere. The total volume of the residual gases is",
+          "has_diagram": false,
+          "options": {
+            "A": "50cm³",
+            "B": "10cm³",
+            "C": "40cm³",
+            "D": "30cm³",
+            "E": "70cm³"
+          },
+          "correct_answer": "A",
+          "explanation": "2H₂ + O₂ -> 2H₂O(g). 40cm³ H₂ reacts with 20cm³ O₂ -> 40cm³ steam + 10cm³ excess H₂ = 50cm³."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "1979:Q35",
+          "question": "Which of the following statements is true?",
+          "has_diagram": false,
+          "options": {
+            "A": "An increase in the temperature of a given mass of a gas increases the number of gas molecules",
+            "B": "An increase in the temperature of the gas does not affect the kinetic energy",
+            "C": "An increase in the pressure of the gas is proportional to the increase in volume",
+            "D": "A decrease in the pressure of the gas is proportional to the increase in volume at constant temperature",
+            "E": "A decrease in the pressure of the gas decreases the number of gas molecules present"
+          },
+          "correct_answer": "D",
+          "explanation": "Boyle's law: pressure and volume are inversely related at constant temperature."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "1979:Q36",
+          "question": "The vapour density of a gas may be defined as",
+          "has_diagram": false,
+          "options": {
+            "A": "the mass of a unit volume of water vapour",
+            "B": "the mass of a unit volume of the gas compared to an equal volume of hydrogen",
+            "C": "the mass of a unit volume of the gas compared to an equal volume of oxygen",
+            "D": "the mass of a unit volume of the gas minus the vapour pressure of water",
+            "E": "two times the relative molecular mass of the gas."
+          },
+          "correct_answer": "B",
+          "explanation": "Vapour density = mass of a given volume of gas / mass of an equal volume of hydrogen at the same T and P."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "1979:Q45",
+          "question": "A gas occupies 30.0dm³ at s.t.p. What volume would it occupy at 91°C and 380mmHg?",
+          "has_diagram": false,
+          "options": {
+            "A": "20.0dm³",
+            "B": "40.0dm³",
+            "C": "60.0dm³",
+            "D": "80.0dm³",
+            "E": "100.0dm³"
+          },
+          "correct_answer": "D",
+          "explanation": "V₂ = (760 × 30 × 364) / (380 × 273) = 80.0dm³."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "1980:Q4",
+          "question": "10cm³ of CO is mixed and sparked with 100cm³ of air containing 21% O₂. If all the volumes are measured at s.t.p., the volume of resulting gases would be",
+          "has_diagram": false,
+          "options": {
+            "A": "90cm³",
+            "B": "100cm³",
+            "C": "105cm³",
+            "D": "110cm³",
+            "E": "115cm³"
+          },
+          "correct_answer": "C",
+          "explanation": "2CO + O₂ -> 2CO₂. 10cm³ CO uses 5cm³ O₂ to form 10cm³ CO₂. Left: 16cm³ O₂ + 10cm³ CO₂ + 79cm³ N₂ = 105cm³."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "1980:Q6",
+          "question": "On heating, under suitable conditions, 1 litre of a monoatomic gas, X, combines with 1.5 litres of oxygen to form an oxide. What is the formula of the oxide?",
+          "has_diagram": false,
+          "options": {
+            "A": "XO₃",
+            "B": "X₂O₃",
+            "C": "X₃O₂",
+            "D": "XO₂",
+            "E": "none of the above"
+          },
+          "correct_answer": "A",
+          "explanation": "2X + 3O₂ -> 2XO₃ (1 L : 1.5 L -> XO₃)."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "1980:Q11",
+          "question": "Under high pressure, real gases do not obey gas laws because their molecules",
+          "has_diagram": false,
+          "options": {
+            "A": "have become more energetic",
+            "B": "have become less energetic",
+            "C": "have become smaller in size",
+            "D": "decompose into atoms",
+            "E": "start repelling each other"
+          },
+          "correct_answer": "E",
+          "explanation": "At high pressure, intermolecular forces (repulsion/attraction) and finite molecular volume become significant. (Book key: B; standard chemistry: E)."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "1980:Q12",
+          "question": "500cm³ of oxygen was collected over water at 30°C and 752mmHg pressure. What is the volume of dry oxygen at s.t.p.? (Vapour pressure of water at 30°C = 32mmHg)",
+          "has_diagram": false,
+          "options": {
+            "A": "475cm³",
+            "B": "415cm³",
+            "C": "586cm³",
+            "D": "500cm³",
+            "E": "427cm³"
+          },
+          "correct_answer": "E",
+          "explanation": "P₁ = 752 - 32 = 720mmHg; V₂ = (720 × 500 × 273) / (760 × 303) = 426.7 ≈ 427cm³."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "1980:Q13",
+          "question": "Which of the following statements is an exception in the assumptions of kinetic theory of gases?",
+          "has_diagram": false,
+          "options": {
+            "A": "Gases are composed of many elastic particles",
+            "B": "the particles are of negligible size",
+            "C": "the particles are in constant random motion",
+            "D": "the particles are of negligible mass",
+            "E": "the particles collide with each other"
+          },
+          "correct_answer": "D",
+          "explanation": "Gas particles have finite mass (not negligible mass); their volume/size is assumed negligible."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "1980:Q40",
+          "question": "The best way of collecting chlorine is",
+          "has_diagram": false,
+          "options": {
+            "A": "by downward displacement of air",
+            "B": "by upward displacement of air",
+            "C": "over water",
+            "D": "under water",
+            "E": "over mercury"
+          },
+          "correct_answer": "B",
+          "explanation": "Chlorine (VD = 35.5) is denser than air (VD = 14.4), so it is collected by upward displacement of air (downward delivery)."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "1981:Q26",
+          "question": "When air is compressed",
+          "has_diagram": false,
+          "options": {
+            "A": "its density decreases",
+            "B": "it solidifies",
+            "C": "its temperature decreases",
+            "D": "its temperature increases",
+            "E": "its temperature remains unchanged"
+          },
+          "correct_answer": "D",
+          "explanation": "Compressing a gas increases its pressure and temperature."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "1981:Q30",
+          "question": "28.8cm³ of nitrogen at 15°C is cooled to 0°C at constant pressure. The new volume of nitrogen is",
+          "has_diagram": false,
+          "options": {
+            "A": "17.4cm³",
+            "B": "14.7cm³",
+            "C": "27.3cm³",
+            "D": "31.7cm³",
+            "E": "34.7cm³"
+          },
+          "correct_answer": "C",
+          "explanation": "V₂ = 28.8 × (273 / 288) = 27.3cm³."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "1981:Q33",
+          "question": "Compounds with boiling points: I = 14°C, II = 24°C, III = 0°C, IV = 120°C, V = -2°C. From the above information, which of the following is correct?",
+          "has_diagram": false,
+          "options": {
+            "A": "all the compounds are gaseous at 20°C",
+            "B": "one of the compounds is gaseous at 20°C",
+            "C": "two of the compounds are gaseous at 20°C",
+            "D": "three of the compounds are gaseous at 20°C",
+            "E": "none of the compounds is gaseous at 20°C"
+          },
+          "correct_answer": "D",
+          "explanation": "A substance is gaseous above its boiling point: I (14°C), III (0°C), and V (-2°C) are gases at 20°C."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "1981:Q34",
+          "question": "Which of the following is not a true statement of kinetic theory of gases?",
+          "has_diagram": false,
+          "options": {
+            "A": "The molecules move at random",
+            "B": "The size of the molecule is negligible compared to the volume of the gas",
+            "C": "The molecular collisions are perfectly elastic",
+            "D": "Every molecule has the same kinetic energy at a particular temperature",
+            "E": "The average kinetic energy is proportional to the absolute temperature of the gas"
+          },
+          "correct_answer": "D",
+          "explanation": "Molecules move at different speeds; only their average kinetic energy is fixed at a given temperature."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "1982:Q1",
+          "question": "A mixture contains 20cm³ of H₂, 35cm³ of oxygen, 15cm³ of carbon monoxide and 10cm³ of nitrogen. Which of the following gives the mole fraction of hydrogen in this mixture?",
+          "has_diagram": false,
+          "options": {
+            "A": "0.02",
+            "B": "0.16",
+            "C": "0.20",
+            "D": "0.25",
+            "E": "20"
+          },
+          "correct_answer": "D",
+          "explanation": "Total volume = 20 + 35 + 15 + 10 = 80cm³. Mole fraction of H₂ = 20 / 80 = 0.25."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "1982:Q2",
+          "question": "0.07g of a hydride of carbon occupies 56.0cm³ at s.t.p. when vaporized and contains 14.29% by mass of hydrogen. The formula of the hydrocarbon is [C = 12, H = 1]",
+          "has_diagram": false,
+          "options": {
+            "A": "CH₄",
+            "B": "C₂H₂",
+            "C": "C₂H₄",
+            "D": "C₂H₆",
+            "E": "C₃H₆"
+          },
+          "correct_answer": "C",
+          "explanation": "Empirical formula = CH₂. Molar mass = (0.07 × 22400) / 56 = 28 -> C₂H₄."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "1982:Q3",
+          "question": "The pressure on 100cm³ of oxygen gas at 35°C is 750mmHg. What would be the volume of the gas if the pressure is increased to 1000mmHg without changing the temperature?",
+          "has_diagram": false,
+          "options": {
+            "A": "133.3cm³",
+            "B": "85cm³",
+            "C": "75cm³",
+            "D": "65cm³",
+            "E": "58.3cm³"
+          },
+          "correct_answer": "C",
+          "explanation": "V₂ = (750 × 100) / 1000 = 75cm³."
+        },
+        {
+          "question_number": 21,
+          "exam_reference": "1982:Q4",
+          "question": "When a pressure cooker is half filled with water and heated to boiling point, then the pressure inside the cooker will",
+          "has_diagram": false,
+          "options": {
+            "A": "decrease, since only a fraction of the water molecules has changed to vapour",
+            "B": "remain constant because the total number of water molecules has not changed",
+            "C": "increase, because the water molecules can now reach every part of the sealed tube",
+            "D": "decrease since water boils under reduced pressure",
+            "E": "increase because the water vapour molecules now strike the walls of the cooker more frequently because of their increased velocity"
+          },
+          "correct_answer": "E",
+          "explanation": "Higher velocity leads to more frequent and energetic collisions with the container walls."
+        },
+        {
+          "question_number": 22,
+          "exam_reference": "1982:Q21",
+          "question": "60cm³ of Hydrogen are sparked with 20cm³ of Oxygen at 100°C and 1 atmosphere. The total volume of the residual gases is",
+          "has_diagram": false,
+          "options": {
+            "A": "60cm³",
+            "B": "10cm³",
+            "C": "40cm³",
+            "D": "30cm³",
+            "E": "70cm³"
+          },
+          "correct_answer": "A",
+          "explanation": "40cm³ H₂ + 20cm³ O₂ -> 40cm³ steam. Residual = 20cm³ excess H₂ + 40cm³ steam = 60cm³."
+        },
+        {
+          "question_number": 23,
+          "exam_reference": "1982:Q23",
+          "question": "If the rate of diffusion of oxygen gas is taken as 1, what will be the rate of diffusion of methane whose relative molar mass is 16?",
+          "has_diagram": false,
+          "options": {
+            "A": "2.0",
+            "B": "1.8",
+            "C": "1.4",
+            "D": "1.0",
+            "E": "0.5"
+          },
+          "correct_answer": "C",
+          "explanation": "R_CH4 / R_O2 = √(32/16) = √2 ≈ 1.4."
+        },
+        {
+          "question_number": 24,
+          "exam_reference": "1982:Q24",
+          "question": "If the temperature of a gas is increased",
+          "has_diagram": false,
+          "options": {
+            "A": "the kinetic energy of the molecules will decrease",
+            "B": "the pressure will decrease if the volume is constant",
+            "C": "the gas will occupy a greater volume if the pressure is constant",
+            "D": "the mass of the gas will decrease",
+            "E": "the pressure and the volume will decrease"
+          },
+          "correct_answer": "C",
+          "explanation": "Charles' law: volume increases with temperature at constant pressure."
+        },
+        {
+          "question_number": 25,
+          "exam_reference": "1982:Q30",
+          "question": "100cm³ of oxygen are made to react with 50cm³ of hydrogen, and the whole reaction mixture was then passed through anhydrous calcium chloride. What is the volume of the gas left?",
+          "has_diagram": false,
+          "options": {
+            "A": "5cm³",
+            "B": "25cm³",
+            "C": "50cm³",
+            "D": "75cm³",
+            "E": "100cm³"
+          },
+          "correct_answer": "D",
+          "explanation": "50cm³ H₂ reacts with 25cm³ O₂; CaCl₂ absorbs the water vapour, leaving 100 - 25 = 75cm³ of O₂."
+        },
+        {
+          "question_number": 26,
+          "exam_reference": "1983:Q12",
+          "question": "Which of the following relationships between the pressure P, the volume V, and the temperature T, represents an ideal gas behaviour?",
+          "has_diagram": false,
+          "options": {
+            "A": "P ∝ VT",
+            "B": "P ∝ T/V",
+            "C": "PT ∝ V",
+            "D": "PV ∝ 1/T",
+            "E": "P ∝ V/T"
+          },
+          "correct_answer": "B",
+          "explanation": "From PV = nRT, P ∝ T/V."
+        },
+        {
+          "question_number": 27,
+          "exam_reference": "1983:Q13",
+          "question": "In the above experiment (fig 1) [heating NH₄Cl with damp neutral litmus paper], the litmus paper will initially",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "A long glass tube in which ammonium chloride is heated; the ammonia and hydrogen chloride produced diffuse along the tube towards a piece of damp neutral litmus paper.",
+          "options": {
+            "A": "be bleached",
+            "B": "turn green",
+            "C": "turn red",
+            "D": "turn blue",
+            "E": "turn yellow"
+          },
+          "correct_answer": "D",
+          "explanation": "NH₃ (M=17) diffuses faster than HCl (M=36.5), reaching the litmus paper first and turning it blue."
+        },
+        {
+          "question_number": 28,
+          "exam_reference": "1983:Q35",
+          "question": "Increasing the pressure of a gas",
+          "has_diagram": false,
+          "options": {
+            "A": "lowers the average kinetic energy of the molecules",
+            "B": "decreases the density of the gas",
+            "C": "decreases the temperature of the gas",
+            "D": "increases the density of the gas",
+            "E": "increases the volume of the gas"
+          },
+          "correct_answer": "D",
+          "explanation": "Higher pressure compresses the gas into a smaller volume, increasing density (mass/volume)."
+        },
+        {
+          "question_number": 29,
+          "exam_reference": "1984:Q2",
+          "question": "20cm³ of hydrogen gas are sparked with 20cm³ of oxygen gas in a eudiometer at 373K (100°C) and at 1 atmosphere. The resulting mixture is cooled to 298K (25°C) and passed over calcium chloride. The volume of the residual gas is",
+          "has_diagram": false,
+          "options": {
+            "A": "40cm³",
+            "B": "20cm³",
+            "C": "30cm³",
+            "D": "10cm³",
+            "E": "5cm³"
+          },
+          "correct_answer": "D",
+          "explanation": "20cm³ H₂ reacts with 10cm³ O₂; steam condenses and is absorbed by CaCl₂, leaving 10cm³ of excess O₂."
+        },
+        {
+          "question_number": 30,
+          "exam_reference": "1984:Q7",
+          "question": "Which of the curves shown in fig 1 represents the relationship between the volume (V) and pressure (P) of an ideal gas at constant temperature?",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Graph of volume V against pressure P showing four numbered curves; curve 3 falls steeply as the pressure rises, the shape expected when V is inversely proportional to P.",
+          "options": {
+            "A": "1",
+            "B": "2",
+            "C": "3",
+            "D": "4",
+            "E": "1 & 3"
+          },
+          "correct_answer": "C",
+          "explanation": "At constant T, V is directly proportional to 1/P (straight line through the origin, curve 3)."
+        },
+        {
+          "question_number": 31,
+          "exam_reference": "1984:Q8",
+          "question": "Naphthalene when heated melts at 354K (81°C). At this temperature the molecules of naphthalene",
+          "has_diagram": false,
+          "options": {
+            "A": "decompose into smaller molecules",
+            "B": "change their shape",
+            "C": "are oxidized by atmospheric oxygen",
+            "D": "contract",
+            "E": "become mobile as the intermolecular forces are broken."
+          },
+          "correct_answer": "E",
+          "explanation": "Melting overcomes intermolecular forces so molecules become mobile."
+        },
+        {
+          "question_number": 32,
+          "exam_reference": "1984:Q28",
+          "question": "An organic compound with a vapour density of 56.5 has the following percentage composition: C = 53.1%, N = 12.4%, O = 28.3%, H = 6.2%. The molecular formula of the compound is [N = 14, O = 16, C = 12, H = 1]",
+          "has_diagram": false,
+          "options": {
+            "A": "C₃H₆O₂N",
+            "B": "C₅H₇O₂N₂",
+            "C": "(C₅H₇O₂N)₂",
+            "D": "C₅H₇O₂N",
+            "E": "(C₅H₇ON)₂"
+          },
+          "correct_answer": "D",
+          "explanation": "Empirical formula = C₅H₇O₂N (mass 113). Molar mass = 2 × 56.5 = 113 -> C₅H₇O₂N."
+        },
+        {
+          "question_number": 33,
+          "exam_reference": "1985:Q6",
+          "question": "Hydrogen diffuses through a porous plug",
+          "has_diagram": false,
+          "options": {
+            "A": "at the same rate as oxygen",
+            "B": "at a slower rate than oxygen",
+            "C": "twice as fast as oxygen",
+            "D": "three times as fast as oxygen",
+            "E": "four times as fast as oxygen."
+          },
+          "correct_answer": "E",
+          "explanation": "R_H2 / R_O2 = √(32/2) = √16 = 4."
+        },
+        {
+          "question_number": 34,
+          "exam_reference": "1985:Q13",
+          "question": "A certain volume of a gas at 298K is heated such that its volume and pressure are now four times the original values. What is the new temperature?",
+          "has_diagram": false,
+          "options": {
+            "A": "18.6 K",
+            "B": "100.0 K",
+            "C": "298.0 K",
+            "D": "1192.0 K",
+            "E": "4768.0 K"
+          },
+          "correct_answer": "E",
+          "explanation": "T₂ = 298 × 4 × 4 = 4768.0 K."
+        },
+        {
+          "question_number": 35,
+          "exam_reference": "1985:Q15",
+          "question": "The boiling points of water, ethanol, toluene and butan-2-ol are 373.0K, 351.3K, 383.6K and 372.5K respectively. Which liquid has the highest vapour pressure at 323.0K?",
+          "has_diagram": false,
+          "options": {
+            "A": "Water",
+            "B": "Toluene",
+            "C": "Ethanol",
+            "D": "Butan-2-ol",
+            "E": "None"
+          },
+          "correct_answer": "C",
+          "explanation": "The liquid with the lowest boiling point (ethanol, 351.3K) is most volatile and has the highest vapour pressure."
+        },
+        {
+          "question_number": 36,
+          "exam_reference": "1985:Q29",
+          "question": "When pollen grains are suspended in water and viewed through a microscope, they appear to be in a state of constant but erratic motion. This is due to",
+          "has_diagram": false,
+          "options": {
+            "A": "convection currents",
+            "B": "small changes in pressure",
+            "C": "small changes in temperature",
+            "D": "a chemical reaction between the pollen grains and water",
+            "E": "the bombardment of the pollen grains by molecules of water"
+          },
+          "correct_answer": "E",
+          "explanation": "Brownian motion is caused by random bombardment by moving water molecules."
+        },
+        {
+          "question_number": 37,
+          "exam_reference": "1986:Q1",
+          "question": "The movement of liquid molecules from the surface of the liquid to the gaseous phase above it is known as",
+          "has_diagram": false,
+          "options": {
+            "A": "Brownian movement",
+            "B": "Condensation",
+            "C": "Evaporation",
+            "D": "Liquefaction"
+          },
+          "correct_answer": "C",
+          "explanation": "Surface escape of liquid molecules into vapour is evaporation."
+        },
+        {
+          "question_number": 38,
+          "exam_reference": "1986:Q3",
+          "question": "10cm³ of hydrogen fluoride gas reacts with 5cm³ of dinitrogen difluoride gas (N₂F₂) to form 10cm³ of a single gas. Which of the following is the most likely equation for the reaction?",
+          "has_diagram": false,
+          "options": {
+            "A": "HF + N₂F₂ -> N₂HF₃",
+            "B": "2HF + N₂F₂ -> 2NHF₂",
+            "C": "2HF + N₂F₂ -> N₂H₂F₄",
+            "D": "HF + 2N₂F₂ -> N₄HF₅"
+          },
+          "correct_answer": "B",
+          "explanation": "Volume ratio 10:5:10 = 2:1:2 -> 2HF + N₂F₂ -> 2NHF₂."
+        },
+        {
+          "question_number": 39,
+          "exam_reference": "1986:Q6",
+          "question": "200cm³ of oxygen diffuses through a porous plug in 50 sec. How long will 80cm³ of methane (CH₄) take to diffuse through the same porous plug under the same conditions? [C = 12, O = 16, H = 1]",
+          "has_diagram": false,
+          "options": {
+            "A": "40 sec",
+            "B": "20 sec",
+            "C": "14 sec",
+            "D": "7 sec"
+          },
+          "correct_answer": "C",
+          "explanation": "(200/50) / (80/t) = √(16/32) = 1/√2 => t/20 = 1/√2 => t = 14.14 ≈ 14 s."
+        },
+        {
+          "question_number": 40,
+          "exam_reference": "1986:Q7",
+          "question": "The relationship between the velocity (U) of gas molecules and their relative molecular mass (M) is shown by the equation",
+          "has_diagram": false,
+          "options": {
+            "A": "U = (kM)^(1/2)",
+            "B": "U = (kM)²",
+            "C": "U = k/M",
+            "D": "U = (k/M)^(1/2)"
+          },
+          "correct_answer": "D",
+          "explanation": "Graham's law: U ∝ 1/√M -> U = (k/M)^(1/2). (Book key prints 40A while writing U=(k/M)^1/2)."
+        },
+        {
+          "question_number": 41,
+          "exam_reference": "1987:Q5",
+          "question": "If the quantity of oxygen occupying a 2.76 litre container at a pressure of 0.825 atmospheres and 300K is reduced by one-half, what is the pressure exerted by the remaining gas?",
+          "has_diagram": false,
+          "options": {
+            "A": "1.650 atm",
+            "B": "0.825 atm",
+            "C": "0.413 atm",
+            "D": "0.275 atm"
+          },
+          "correct_answer": "C",
+          "explanation": "At constant V and T, P ∝ n -> 0.825 / 2 = 0.413 atm."
+        },
+        {
+          "question_number": 42,
+          "exam_reference": "1987:Q6",
+          "question": "Which of the following substances has the lowest vapour density? [O = 16, Cl = 35.5, H = 1, C = 12]",
+          "has_diagram": false,
+          "options": {
+            "A": "Ethanoic acid",
+            "B": "Propanol",
+            "C": "Dichloromethane",
+            "D": "Ethanal"
+          },
+          "correct_answer": "D",
+          "explanation": "Ethanal (CH₃CHO, M=44, VD=22) has the lowest molar mass/VD among the options."
+        },
+        {
+          "question_number": 43,
+          "exam_reference": "1987:Q7",
+          "question": "If d represents the density of a gas and k is a constant, the rate of gaseous diffusion r is related to d by the equation",
+          "has_diagram": false,
+          "options": {
+            "A": "r = k/√d",
+            "B": "r = kd",
+            "C": "r = k/d",
+            "D": "r = k√d"
+          },
+          "correct_answer": "A",
+          "explanation": "Graham's law of diffusion: r = k/√d."
+        },
+        {
+          "question_number": 44,
+          "exam_reference": "1988:Q4",
+          "question": "One mole of propane is mixed with five moles of oxygen. The mixture is ignited and the propane burns completely. What is the volume of the gaseous products at s.t.p.? [G.M.V = 22.4dm³mol⁻¹]",
+          "has_diagram": false,
+          "options": {
+            "A": "112.0dm³",
+            "B": "67.2dm³",
+            "C": "56.0dm³",
+            "D": "44.8dm³"
+          },
+          "correct_answer": "B",
+          "explanation": "C₃H₈ + 5O₂ -> 3CO₂(g) + 4H₂O(l). At s.t.p., water is liquid; 3 mol CO₂ = 3 × 22.4 = 67.2dm³."
+        },
+        {
+          "question_number": 45,
+          "exam_reference": "1988:Q5",
+          "question": "9.0dm³ [printed 0.9dm³] of a gas at s.t.p. was subjected by means of a movable piston to two times the original pressure with the temperature being kept at 273K [or 364K]. What is the volume of the gas in dm³ at this pressure?",
+          "has_diagram": false,
+          "options": {
+            "A": "2.0",
+            "B": "4.5",
+            "C": "6.0",
+            "D": "8.36"
+          },
+          "correct_answer": "B",
+          "explanation": "Doubling the pressure halves the volume: 9.0 / 2 = 4.5dm³ (book key: B)."
+        },
+        {
+          "question_number": 46,
+          "exam_reference": "1988:Q6",
+          "question": "Which of the gas laws does the above graph illustrate?",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Graph of the volume V of a gas against its absolute temperature T; the plot is a straight line passing through the origin.",
+          "options": {
+            "A": "Boyle",
+            "B": "Charles",
+            "C": "Graham",
+            "D": "Gay-Lussac"
+          },
+          "correct_answer": "B",
+          "explanation": "V ∝ T (straight line through 0 K) illustrates Charles' law."
+        },
+        {
+          "question_number": 47,
+          "exam_reference": "1988:Q7",
+          "question": "An increase in temperature causes an increase in the pressure of a gas because there is an increase in the",
+          "has_diagram": false,
+          "options": {
+            "A": "average velocity of the molecules",
+            "B": "number of collisions between the molecules",
+            "C": "density of the molecules",
+            "D": "free mean path between each molecule and the others"
+          },
+          "correct_answer": "A",
+          "explanation": "Higher temperature increases average molecular velocity, increasing collision frequency and force on walls."
+        },
+        {
+          "question_number": 48,
+          "exam_reference": "1989:Q2",
+          "question": "The molar ratio of carbon to hydrogen of a volatile liquid compound is 1:2. 0.12g of the liquid on evaporation at s.t.p. gave 32cm³ of vapour. The molecular formula of the liquid is [G.M.V = 22.4dm³, C = 12, H = 1]",
+          "has_diagram": false,
+          "options": {
+            "A": "C₃H₆",
+            "B": "C₄H₈",
+            "C": "C₅H₁₀",
+            "D": "C₆H₁₂"
+          },
+          "correct_answer": "D",
+          "explanation": "M = (0.12 × 22400) / 32 = 84. (CH₂)ₙ = 84 => n = 6 -> C₆H₁₂."
+        },
+        {
+          "question_number": 49,
+          "exam_reference": "1989:Q3",
+          "question": "It can be deduced from the vapour pressure curves above that",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Vapour-pressure curves of three liquids I, II and III plotted against temperature; curve III reaches atmospheric pressure at the highest temperature.",
+          "options": {
+            "A": "liquid I has the highest boiling point",
+            "B": "liquid II has the highest boiling point",
+            "C": "liquid III has the highest boiling point",
+            "D": "liquid III has the lowest boiling point"
+          },
+          "correct_answer": "C",
+          "explanation": "Liquid III requires the highest temperature to reach atmospheric vapour pressure -> highest boiling point."
+        },
+        {
+          "question_number": 50,
+          "exam_reference": "1989:Q5",
+          "question": "The minimum volume of oxygen required for the complete combustion of a mixture of 10cm³ of CO and 15cm³ of H₂ is",
+          "has_diagram": false,
+          "options": {
+            "A": "25.0cm³",
+            "B": "12.5cm³",
+            "C": "10.0cm³",
+            "D": "5.0cm³"
+          },
+          "correct_answer": "B",
+          "explanation": "10cm³ CO needs 5cm³ O₂; 15cm³ H₂ needs 7.5cm³ O₂ -> total = 12.5cm³."
+        },
+        {
+          "question_number": 51,
+          "exam_reference": "1989:Q8",
+          "question": "Which of the curves in the above graph illustrates the behaviour of an ideal gas?",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Graph of the product PV against pressure P for four curves W, X, Y and Z; curve Y is a horizontal line.",
+          "options": {
+            "A": "W",
+            "B": "X",
+            "C": "Y",
+            "D": "Z"
+          },
+          "correct_answer": "C",
+          "explanation": "For an ideal gas, PV is constant (horizontal line parallel to the P-axis, curve Y)."
+        },
+        {
+          "question_number": 52,
+          "exam_reference": "1989:Q6",
+          "question": "What is the partial pressure of hydrogen gas collected over water at standard atmospheric pressure and 25°C if the saturation vapour pressure of water is 23mmHg at that temperature?",
+          "has_diagram": false,
+          "options": {
+            "A": "737mmHg",
+            "B": "763mmHg",
+            "C": "777mmHg",
+            "D": "783mmHg"
+          },
+          "correct_answer": "A",
+          "explanation": "P_H2 = 760 - 23 = 737mmHg."
+        },
+        {
+          "question_number": 53,
+          "exam_reference": "1990:Q5",
+          "question": "If a gas occupies a container of volume 146cm³ at 18°C and 0.971 atm, its volume in cm³ at s.t.p. is",
+          "has_diagram": false,
+          "options": {
+            "A": "133",
+            "B": "146",
+            "C": "266",
+            "D": "292"
+          },
+          "correct_answer": "A",
+          "explanation": "V₂ = (0.971 × 146 × 273) / (1 × 291) = 133cm³."
+        },
+        {
+          "question_number": 54,
+          "exam_reference": "1990:Q6",
+          "question": "The volume occupied by 1.58g of a gas at s.t.p. is 500cm³. What is the relative molecular mass of the gas? [G.M.V at s.t.p. = 22.40dm³]",
+          "has_diagram": false,
+          "options": {
+            "A": "28",
+            "B": "32",
+            "C": "44",
+            "D": "71"
+          },
+          "correct_answer": "D",
+          "explanation": "M = (1.58 × 22400) / 500 = 70.78 ≈ 71."
+        },
+        {
+          "question_number": 55,
+          "exam_reference": "1990:Q7",
+          "question": "Equal volumes of CO, SO₂, NO₂ and H₂S were released into a room at the same point and time. Which of the following gives the order of diffusion of the gases to the opposite corner of the room? [S = 32, C = 12, O = 16, N = 14, H = 1]",
+          "has_diagram": false,
+          "options": {
+            "A": "CO, SO₂, NO₂, H₂S",
+            "B": "SO₂, NO₂, H₂S, CO",
+            "C": "CO, H₂S, SO₂, NO₂",
+            "D": "CO, H₂S, NO₂, SO₂"
+          },
+          "correct_answer": "D",
+          "explanation": "Lightest diffuses fastest: CO (28) > H₂S (34) > NO₂ (46) > SO₂ (64)."
+        },
+        {
+          "question_number": 56,
+          "exam_reference": "1990:Q8",
+          "question": "A basic postulate of the kinetic theory of gases is that the molecules of a gas move in straight lines between collisions. This implies that",
+          "has_diagram": false,
+          "options": {
+            "A": "collisions are perfectly elastic",
+            "B": "forces of repulsion exist",
+            "C": "forces of repulsion and attraction are in equilibrium",
+            "D": "collisions are inelastic"
+          },
+          "correct_answer": "A",
+          "explanation": "Book answer key: A (elastic collisions with negligible intermolecular forces)."
+        },
+        {
+          "question_number": 57,
+          "exam_reference": "1990:Q30",
+          "question": "Which of the following gases can be collected by the upward displacement of air?",
+          "has_diagram": false,
+          "options": {
+            "A": "NO",
+            "B": "H₂",
+            "C": "NH₃",
+            "D": "Cl₂"
+          },
+          "correct_answer": "D",
+          "explanation": "Cl₂ (VD = 35.5) is much denser than air (VD = 14.4)."
+        },
+        {
+          "question_number": 58,
+          "exam_reference": "1991:Q5",
+          "question": "30dm³ of oxygen at 10 atmosphere pressure is placed in a 20dm³ container. Calculate the new pressure if temperature is kept constant.",
+          "has_diagram": false,
+          "options": {
+            "A": "6.7 atm",
+            "B": "15.0 atm",
+            "C": "60.0 atm",
+            "D": "66.0 atm"
+          },
+          "correct_answer": "B",
+          "explanation": "P₂ = (10 × 30) / 20 = 15.0 atm."
+        },
+        {
+          "question_number": 59,
+          "exam_reference": "1991:Q6",
+          "question": "A given quantity of gas occupies a volume of 228cm³ at a pressure of 750mmHg. What will be its volume at atmospheric pressure (760mmHg)?",
+          "has_diagram": false,
+          "options": {
+            "A": "200cm³",
+            "B": "225cm³",
+            "C": "230cm³",
+            "D": "235cm³"
+          },
+          "correct_answer": "B",
+          "explanation": "V₂ = (750 × 228) / 760 = 225cm³."
+        },
+        {
+          "question_number": 60,
+          "exam_reference": "1991:Q8",
+          "question": "A sample of a gas exerts a pressure of 8.2 atm when confined in a 2.93dm³ container at 20°C. The number of moles of gas in the sample is [R = 0.082 litre atm/deg.mole]",
+          "has_diagram": false,
+          "options": {
+            "A": "1.00",
+            "B": "2.00",
+            "C": "3.00",
+            "D": "4.00"
+          },
+          "correct_answer": "A",
+          "explanation": "n = PV / RT = (8.2 × 2.93) / (0.082 × 293) = 1.00 mol."
+        },
+        {
+          "question_number": 61,
+          "exam_reference": "1992:Q5",
+          "question": "A given mass of gas occupies 2dm³ at 300K. At what temperature will its volume be doubled keeping the pressure constant?",
+          "has_diagram": false,
+          "options": {
+            "A": "400K",
+            "B": "480K",
+            "C": "550K",
+            "D": "600K"
+          },
+          "correct_answer": "D",
+          "explanation": "Charles' law: doubling V doubles T -> 2 × 300 = 600K."
+        },
+        {
+          "question_number": 62,
+          "exam_reference": "1992:Q6",
+          "question": "If 100cm³ of oxygen pass through a porous plug in 50 seconds, the time taken for the same volume of hydrogen to pass through the same porous plug is [O = 16, H = 1]",
+          "has_diagram": false,
+          "options": {
+            "A": "10.0 s",
+            "B": "12.5 s",
+            "C": "17.7 s",
+            "D": "32.0 s"
+          },
+          "correct_answer": "B",
+          "explanation": "t_H2 / 50 = √(2/32) = 1/4 => t_H2 = 12.5 s."
+        },
+        {
+          "question_number": 63,
+          "exam_reference": "1992:Q7",
+          "question": "Which of the following is a measure of the average kinetic energy of the molecules of a substance?",
+          "has_diagram": false,
+          "options": {
+            "A": "Volume",
+            "B": "Mass",
+            "C": "Pressure",
+            "D": "Temperature"
+          },
+          "correct_answer": "D",
+          "explanation": "Temperature is directly proportional to the average kinetic energy of molecules."
+        },
+        {
+          "question_number": 64,
+          "exam_reference": "1992:Q8",
+          "question": "An increase in temperature causes an increase in the pressure of a gas in a fixed volume due to an increase in the",
+          "has_diagram": false,
+          "options": {
+            "A": "number of molecules of the gas",
+            "B": "density of the gas molecules",
+            "C": "number of collisions between the gas molecules",
+            "D": "number of collisions between the gas molecules and the walls of the container."
+          },
+          "correct_answer": "D",
+          "explanation": "Gas pressure arises from collisions of molecules with the walls of the container."
+        },
+        {
+          "question_number": 65,
+          "exam_reference": "1993:Q5",
+          "question": "At 25°C and 1 atm, a gas occupies a volume of 1.50dm³. What volume will it occupy at 100°C at 1 atm?",
+          "has_diagram": false,
+          "options": {
+            "A": "1.88dm³",
+            "B": "6.00dm³",
+            "C": "18.80dm³",
+            "D": "60.00dm³"
+          },
+          "correct_answer": "A",
+          "explanation": "V₂ = 1.50 × (373 / 298) = 1.88dm³."
+        },
+        {
+          "question_number": 66,
+          "exam_reference": "1993:Q6",
+          "question": "A gaseous mixture of 80.0g of oxygen and 56.0g of nitrogen has a total pressure of 1.8 atm. The partial pressure of oxygen in the mixture is [O = 16, N = 14]",
+          "has_diagram": false,
+          "options": {
+            "A": "0.8 atm",
+            "B": "1.0 atm",
+            "C": "1.2 atm",
+            "D": "1.4 atm"
+          },
+          "correct_answer": "B",
+          "explanation": "n(O₂) = 80/32 = 2.5; n(N₂) = 56/28 = 2.0. P_O2 = (2.5 / 4.5) × 1.8 = 1.0 atm."
+        },
+        {
+          "question_number": 67,
+          "exam_reference": "1993:Q7",
+          "question": "Which of the curves above represents the behaviour of 1 mole of an ideal gas?",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Graph of PV/RT against pressure P showing four curves; curve IV is a horizontal line at the value 1.",
+          "options": {
+            "A": "I",
+            "B": "II",
+            "C": "III",
+            "D": "IV"
+          },
+          "correct_answer": "D",
+          "explanation": "For 1 mole of an ideal gas, PV/RT = 1 (constant horizontal line, curve IV)."
+        },
+        {
+          "question_number": 68,
+          "exam_reference": "1993:Q8",
+          "question": "For iodine crystals to sublime on heating, the molecules must acquire energy that is",
+          "has_diagram": false,
+          "options": {
+            "A": "less than the forces of attraction in the solid",
+            "B": "equal to the forces of attraction in the solid",
+            "C": "necessary to melt the solid",
+            "D": "greater than the forces of attraction in both solid and the liquid phases"
+          },
+          "correct_answer": "D",
+          "explanation": "Sublimation requires overcoming intermolecular forces of both solid and liquid states directly."
+        },
+        {
+          "question_number": 69,
+          "exam_reference": "1994:Q3",
+          "question": "At the same temperature and pressure, 50cm³ of nitrogen gas contains the same number of molecules as",
+          "has_diagram": false,
+          "options": {
+            "A": "25cm³ of methane",
+            "B": "40cm³ of hydrogen",
+            "C": "50cm³ of ammonia",
+            "D": "100cm³ of chlorine"
+          },
+          "correct_answer": "C",
+          "explanation": "Avogadro's hypothesis: equal volumes of gases at the same T and P contain equal numbers of molecules."
+        },
+        {
+          "question_number": 70,
+          "exam_reference": "1994:Q4",
+          "question": "8g CH₄ occupies 11.2dm³ at s.t.p. What volume would 22g of CH₃CH₂CH₃ occupy under the same condition? [C = 12, H = 1]",
+          "has_diagram": false,
+          "options": {
+            "A": "3.7dm³",
+            "B": "11.2dm³",
+            "C": "22.4dm³",
+            "D": "33.6dm³"
+          },
+          "correct_answer": "B",
+          "explanation": "8g CH₄ = 0.5 mol; 22g C₃H₈ = 22/44 = 0.5 mol -> same volume = 11.2dm³."
+        },
+        {
+          "question_number": 71,
+          "exam_reference": "1994:Q5",
+          "question": "To what temperature must a gas at 273K be heated in order to double both its volume and pressure?",
+          "has_diagram": false,
+          "options": {
+            "A": "298K",
+            "B": "546K",
+            "C": "819K",
+            "D": "1092K"
+          },
+          "correct_answer": "D",
+          "explanation": "T₂ = 273 × 2 × 2 = 1092K."
+        },
+        {
+          "question_number": 72,
+          "exam_reference": "1994:Q6",
+          "question": "For a gas, the relative molecular mass is equal to 2Y. What is Y?",
+          "has_diagram": false,
+          "options": {
+            "A": "The mass of the gas",
+            "B": "The vapour density of the gas",
+            "C": "The volume of the gas",
+            "D": "The temperature of the gas"
+          },
+          "correct_answer": "B",
+          "explanation": "RMM = 2 × Vapour Density."
+        },
+        {
+          "question_number": 73,
+          "exam_reference": "1994:Q7",
+          "question": "The densities of two gases, X and Y, are 0.5gdm⁻³ and 2.0gdm⁻³ respectively. What is the rate of diffusion of X relative to Y?",
+          "has_diagram": false,
+          "options": {
+            "A": "0.1",
+            "B": "0.5",
+            "C": "2.0",
+            "D": "4.0"
+          },
+          "correct_answer": "C",
+          "explanation": "R_X / R_Y = √(2.0 / 0.5) = √4 = 2.0."
+        },
+        {
+          "question_number": 74,
+          "exam_reference": "1994:Q8",
+          "question": "An increase in temperature causes an increase in the pressure of a gas because",
+          "has_diagram": false,
+          "options": {
+            "A": "it decreases the number of collisions between the molecules",
+            "B": "the molecules of the gas bombard the walls of the container more frequently",
+            "C": "it increases the number of collisions between the molecules",
+            "D": "it causes the molecules to combine"
+          },
+          "correct_answer": "B",
+          "explanation": "See Q64. More frequent bombardment of the container walls increases pressure."
+        },
+        {
+          "question_number": 75,
+          "exam_reference": "1995:Q4",
+          "question": "What volume of oxygen will remain after reacting 8cm³ of hydrogen with 20cm³ of oxygen?",
+          "has_diagram": false,
+          "options": {
+            "A": "10cm³",
+            "B": "12cm³",
+            "C": "14cm³",
+            "D": "16cm³"
+          },
+          "correct_answer": "D",
+          "explanation": "8cm³ H₂ reacts with 4cm³ O₂ -> 20 - 4 = 16cm³ O₂ remains."
+        },
+        {
+          "question_number": 76,
+          "exam_reference": "1995:Q5",
+          "question": "A gas sample with initial volume of 3.25dm³ is heated and allowed to expand to 9.75dm³ at constant pressure. What is the ratio of the final absolute temperature to the initial absolute temperature?",
+          "has_diagram": false,
+          "options": {
+            "A": "3:1",
+            "B": "5:2",
+            "C": "5:4",
+            "D": "8:3"
+          },
+          "correct_answer": "A",
+          "explanation": "T₂/T₁ = V₂/V₁ = 9.75 / 3.25 = 3:1."
+        },
+        {
+          "question_number": 77,
+          "exam_reference": "1995:Q6",
+          "question": "Two cylinders A and B each contain 30cm³ of oxygen and nitrogen respectively at the same temperature and pressure. If there are 5.0 moles of nitrogen, then the mass of oxygen is",
+          "has_diagram": false,
+          "options": {
+            "A": "3.2g",
+            "B": "6.4g",
+            "C": "80.0g",
+            "D": "160.0g"
+          },
+          "correct_answer": "D",
+          "explanation": "Equal volumes -> 5.0 moles O₂ = 5.0 × 32 = 160.0g. (Note: Book key prints 77C while writing 5×32=80g by arithmetic typo)."
+        },
+        {
+          "question_number": 78,
+          "exam_reference": "1995:Q7",
+          "question": "A liquid begins to boil when",
+          "has_diagram": false,
+          "options": {
+            "A": "its vapour pressure is equal to the vapour pressure of its solid at the given temperature",
+            "B": "molecules start escaping from its surface",
+            "C": "its vapour pressure equals the atmospheric pressure",
+            "D": "its volume is slightly increased."
+          },
+          "correct_answer": "C",
+          "explanation": "Boiling occurs when saturated vapour pressure equals external atmospheric pressure."
+        },
+        {
+          "question_number": 79,
+          "exam_reference": "1997:Q1",
+          "question": "35cm³ of hydrogen was sparked with 12cm³ of oxygen at 110°C and 760mmHg to produce steam. What percentage of the total volume of gas left after the reaction is hydrogen?",
+          "has_diagram": false,
+          "options": {
+            "A": "11%",
+            "B": "31%",
+            "C": "35%",
+            "D": "69%"
+          },
+          "correct_answer": "B",
+          "explanation": "12cm³ O₂ uses 24cm³ H₂ -> 24cm³ steam + 11cm³ excess H₂ = 35cm³ total. %H₂ = (11/35) × 100 = 31%."
+        },
+        {
+          "question_number": 80,
+          "exam_reference": "1995:Q31",
+          "question": "The arrangement above can be used for the collection of",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Gas jar inverted over a trough of water, with gas led into the jar through a delivery tube from a generating flask.",
+          "options": {
+            "A": "sulphur(IV) oxide",
+            "B": "ammonia",
+            "C": "nitrogen",
+            "D": "hydrogen chloride"
+          },
+          "correct_answer": "C",
+          "explanation": "Nitrogen is insoluble in water and can be collected over water."
+        },
+        {
+          "question_number": 81,
+          "exam_reference": "1997:Q3",
+          "question": "Use the cooling curve OPQR above to answer questions 81 and 82. A sample X, solid at room temperature, was melted, heated to 358K and allowed to cool as shown in OPQR. The section PQ indicates that X is",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Cooling curve for sample X: the temperature falls along OP, stays constant along PQ, and falls again along QR.",
+          "options": {
+            "A": "a mixture of salts",
+            "B": "a hydrated salt",
+            "C": "an ionic salt",
+            "D": "a pure compound"
+          },
+          "correct_answer": "D",
+          "explanation": "A flat horizontal freezing plateau (fixed freezing point) indicates a pure compound."
+        },
+        {
+          "question_number": 82,
+          "exam_reference": "1997:Q4",
+          "question": "From the cooling curve OPQR above, the section OP suggests that X is in the",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "The same cooling curve OPQR; OP shows the temperature falling while X is still molten, PQ is the constant-temperature plateau at the freezing point, and QR falls again.",
+          "options": {
+            "A": "Liquid state",
+            "B": "Solid/liquid state",
+            "C": "Solid state",
+            "D": "Gaseous state"
+          },
+          "correct_answer": "A",
+          "explanation": "OP is cooling of the molten liquid before freezing begins at P."
+        },
+        {
+          "question_number": 83,
+          "exam_reference": "1997:Q5",
+          "question": "An element, X, forms a volatile hydride XH₃ with a vapour density of 17.0. The relative atomic mass of X is",
+          "has_diagram": false,
+          "options": {
+            "A": "34.0",
+            "B": "31.0",
+            "C": "20.0",
+            "D": "14.0"
+          },
+          "correct_answer": "B",
+          "explanation": "M = 2 × 17 = 34. X + 3(1) = 34 => X = 31.0."
+        },
+        {
+          "question_number": 84,
+          "exam_reference": "1997:Q6",
+          "question": "A mixture of 0.20 mole of Ar, 0.20 mole of N₂ and 0.30 mole of He exerts a total pressure of 2.1 atm. The partial pressure of He in the mixture is",
+          "has_diagram": false,
+          "options": {
+            "A": "0.90 atm",
+            "B": "0.80 atm",
+            "C": "0.70 atm",
+            "D": "0.60 atm"
+          },
+          "correct_answer": "A",
+          "explanation": "P_He = (0.30 / 0.70) × 2.1 = 0.90 atm."
+        },
+        {
+          "question_number": 85,
+          "exam_reference": "1997:Q7",
+          "question": "If 30cm³ of oxygen diffuses through a porous plug in 7s, how long will it take 60cm³ of chlorine to diffuse through the same plug?",
+          "has_diagram": false,
+          "options": {
+            "A": "12s",
+            "B": "14s",
+            "C": "21s",
+            "D": "30s"
+          },
+          "correct_answer": "C",
+          "explanation": "See Q2. t = 21 s."
+        },
+        {
+          "question_number": 86,
+          "exam_reference": "1997:Q8",
+          "question": "The temperature of a body decreases when drops of liquid placed on it evaporate because",
+          "has_diagram": false,
+          "options": {
+            "A": "the atmospheric vapour pressure has a cooling effect on the body",
+            "B": "a temperature gradient exists between the drops of liquid and the body causing the latter to evaporate",
+            "C": "the heat of vaporization is drawn from the body causing it to cool",
+            "D": "the random motion of the liquid molecules causes a cooling effect on the body"
+          },
+          "correct_answer": "C",
+          "explanation": "Evaporation absorbs latent heat of vaporization from the body, cooling it."
+        },
+        {
+          "question_number": 87,
+          "exam_reference": "1998:Q4",
+          "question": "C₃H₈(g) + 5O₂(g) -> 4H₂O(g) + 3CO₂(g). From the equation above, the volume of oxygen at s.t.p. required to burn 50cm³ of propane is",
+          "has_diagram": false,
+          "options": {
+            "A": "250cm³",
+            "B": "150cm³",
+            "C": "100cm³",
+            "D": "50cm³"
+          },
+          "correct_answer": "A",
+          "explanation": "5 × 50 = 250cm³."
+        },
+        {
+          "question_number": 88,
+          "exam_reference": "1998:Q5",
+          "question": "30cm³ of hydrogen was collected over water at 27°C and 780mmHg. If the vapour pressure of water at the temperature of the experiment was 10mmHg, calculate the volume of the gas at 760mmHg and 7°C.",
+          "has_diagram": false,
+          "options": {
+            "A": "40.0cm³",
+            "B": "35.7cm³",
+            "C": "28.4cm³",
+            "D": "25.2cm³"
+          },
+          "correct_answer": "C",
+          "explanation": "P₁ = 770mmHg, T₁ = 300K, T₂ = 280K -> V₂ = (770 × 30 × 280) / (760 × 300) = 28.4cm³."
+        },
+        {
+          "question_number": 89,
+          "exam_reference": "1998:Q6",
+          "question": "A given amount of gas occupies 10.0dm³ at 4 atm and 273°C. The number of moles of the gas present is [Molar volume of gas at s.t.p. = 22.4dm³]",
+          "has_diagram": false,
+          "options": {
+            "A": "0.89 mol",
+            "B": "1.90 mol",
+            "C": "3.80 mol",
+            "D": "5.70 mol"
+          },
+          "correct_answer": "A",
+          "explanation": "V_stp = (4 × 10 × 273) / (1 × 546) = 20dm³ -> n = 20 / 22.4 = 0.89 mol."
+        },
+        {
+          "question_number": 90,
+          "exam_reference": "1999:Q7",
+          "question": "If sulphur(IV) oxide and methane are released simultaneously at the opposite ends of a narrow tube, the rates of diffusion R_SO2 and R_CH4 will be in the ratio [S = 32, O = 16, C = 12, H = 1]",
+          "has_diagram": false,
+          "options": {
+            "A": "4:1",
+            "B": "2:1",
+            "C": "1:2",
+            "D": "1:4"
+          },
+          "correct_answer": "C",
+          "explanation": "R_SO2 : R_CH4 = √16 : √64 = 4:8 = 1:2."
+        },
+        {
+          "question_number": 91,
+          "exam_reference": "1998:Q8",
+          "question": "A solid begins to melt when",
+          "has_diagram": false,
+          "options": {
+            "A": "constituent particles acquire a greater kinetic energy",
+            "B": "energy of vibration of particles of the solid is less than the intermolecular forces",
+            "C": "constituent particles acquire energy above the average kinetic energy",
+            "D": "energy of vibration of particles of the solid equals the intermolecular forces"
+          },
+          "correct_answer": "D",
+          "explanation": "Melting begins when vibrational energy overcomes/equals the intermolecular binding forces."
+        },
+        {
+          "question_number": 92,
+          "exam_reference": "1999:Q1",
+          "question": "Which of the following gases will diffuse fastest when passed through a porous plug? [H = 1, C = 12, N = 14, O = 16]",
+          "has_diagram": false,
+          "options": {
+            "A": "Propane",
+            "B": "Oxygen",
+            "C": "Methane",
+            "D": "Ammonia"
+          },
+          "correct_answer": "C",
+          "explanation": "Methane (M = 16) is the lightest and diffuses fastest."
+        },
+        {
+          "question_number": 93,
+          "exam_reference": "1999:Q3",
+          "question": "What is the temperature of a given mass of a gas initially at 0°C and 9 atm, if the pressure is reduced to 3 atm at constant volume?",
+          "has_diagram": false,
+          "options": {
+            "A": "91 K",
+            "B": "182 K",
+            "C": "273 K",
+            "D": "819 K"
+          },
+          "correct_answer": "A",
+          "explanation": "T₂ = 273 × (3 / 9) = 91 K."
+        },
+        {
+          "question_number": 94,
+          "exam_reference": "1999:Q4",
+          "question": "56.00cm³ of a gas at s.t.p. weighed 0.11g. What is the vapour density of the gas? [Molar volume of a gas at s.t.p. = 22.4dm³]",
+          "has_diagram": false,
+          "options": {
+            "A": "11.00",
+            "B": "22.00",
+            "C": "33.00",
+            "D": "44.00"
+          },
+          "correct_answer": "B",
+          "explanation": "M = (0.11 × 22400) / 56 = 44 -> VD = 44 / 2 = 22.00."
+        },
+        {
+          "question_number": 95,
+          "exam_reference": "1999:Q14",
+          "question": "In which of the following are water molecules in the most disorderly arrangement?",
+          "has_diagram": false,
+          "options": {
+            "A": "ice at -10°C",
+            "B": "ice at 0°C",
+            "C": "water at 100°C",
+            "D": "steam at 100°C"
+          },
+          "correct_answer": "D",
+          "explanation": "Gases (steam) have the highest randomness/disorder."
+        },
+        {
+          "question_number": 96,
+          "exam_reference": "2000:Q1",
+          "question": "The fundamental difference between the three states of matter is the",
+          "has_diagram": false,
+          "options": {
+            "A": "degree of movement of their particles",
+            "B": "number of particles in each state",
+            "C": "shape of the container they occupy",
+            "D": "shape of their particles"
+          },
+          "correct_answer": "A",
+          "explanation": "Solids, liquids, and gases differ fundamentally in particle mobility/degree of movement."
+        },
+        {
+          "question_number": 97,
+          "exam_reference": "2000:Q2",
+          "question": "50cm³ of carbon(II) oxide was exploded with 150cm³ of air containing 20% oxygen by volume. Which of the reactants was in excess?",
+          "has_diagram": false,
+          "options": {
+            "A": "Carbon(II) oxide",
+            "B": "Oxygen",
+            "C": "Carbon(IV) oxide",
+            "D": "Nitrogen"
+          },
+          "correct_answer": "B",
+          "explanation": "O₂ available = 20% of 150 = 30cm³; 50cm³ CO needs only 25cm³ O₂ -> Oxygen is in excess."
+        },
+        {
+          "question_number": 98,
+          "exam_reference": "2000:Q3",
+          "question": "The ratio of the initial to the final pressure of a given mass of gas is 1:1.5. Calculate the final volume of the gas if the initial volume was 300cm³ at the same temperature.",
+          "has_diagram": false,
+          "options": {
+            "A": "750cm³",
+            "B": "450cm³",
+            "C": "200cm³",
+            "D": "120cm³"
+          },
+          "correct_answer": "C",
+          "explanation": "V₂ = 300 × (1 / 1.5) = 200cm³."
+        },
+        {
+          "question_number": 99,
+          "exam_reference": "2000:Q5",
+          "question": "The partial pressure of oxygen in a sample of air is 452mmHg and the total pressure is 780mmHg. What is the mole fraction of oxygen?",
+          "has_diagram": false,
+          "options": {
+            "A": "0.203",
+            "B": "0.579",
+            "C": "2.030",
+            "D": "5.790"
+          },
+          "correct_answer": "B",
+          "explanation": "Mole fraction = 452 / 780 = 0.579."
+        },
+        {
+          "question_number": 100,
+          "exam_reference": "2001:Q1",
+          "question": "Use the heating curve above to answer questions 100 and 101. If the gas is cooled, at what temperature will it start to condense?",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Heating curve of a substance: the temperature rises, stays level at 150 °C for a time, then rises again to a second plateau.",
+          "options": {
+            "A": "125°C",
+            "B": "150°C",
+            "C": "175°C",
+            "D": "250°C"
+          },
+          "correct_answer": "B",
+          "explanation": "The boiling/condensation plateau lies at 150°C."
+        },
+        {
+          "question_number": 101,
+          "exam_reference": "2001:Q2",
+          "question": "From the heating curve above, how long does it take all the solid to melt?",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "The same heating curve; the first constant-temperature plateau runs from 1.0 min to 2.5 min.",
+          "options": {
+            "A": "2.5 mins",
+            "B": "6.0 mins",
+            "C": "1.0 min",
+            "D": "3.0 mins"
+          },
+          "correct_answer": "A",
+          "explanation": "Melting completes at t = 2.5 mins (duration 1.5 mins from 1.0 to 2.5 mins; book key: A)."
+        },
+        {
+          "question_number": 102,
+          "exam_reference": "2001:Q3",
+          "question": "25cm³ of a gas X contains Z molecules at 15°C and 75mmHg. How many molecules will 25cm³ of another gas Y contain at the same temperature and pressure?",
+          "has_diagram": false,
+          "options": {
+            "A": "2Y",
+            "B": "2Z",
+            "C": "Z",
+            "D": "Y"
+          },
+          "correct_answer": "C",
+          "explanation": "Avogadro's law: equal volumes at the same T and P contain the same number of molecules (Z)."
+        },
+        {
+          "question_number": 103,
+          "exam_reference": "2001:Q7",
+          "question": "An oxide XO₂ has a vapour density of 32. What is the atomic mass of X?",
+          "has_diagram": false,
+          "options": {
+            "A": "32",
+            "B": "20",
+            "C": "14",
+            "D": "12"
+          },
+          "correct_answer": "A",
+          "explanation": "M = 2 × 32 = 64. X + 2(16) = 64 => X = 32. (Book key prints 103C by typo while computing x = 32)."
+        },
+        {
+          "question_number": 104,
+          "exam_reference": "2001:Q12",
+          "question": "Which of the following statements is correct about the average kinetic energy of the molecules of a gas?",
+          "has_diagram": false,
+          "options": {
+            "A": "It increases with increase in pressure",
+            "B": "It increases at constant pressure",
+            "C": "It increases with increase in temperature",
+            "D": "It increases in volume"
+          },
+          "correct_answer": "C",
+          "explanation": "Average kinetic energy increases with temperature."
+        },
+        {
+          "question_number": 105,
+          "exam_reference": "2002:Q17",
+          "question": "If 0.75 mole of cyclopropane and 0.66 mole of oxygen are mixed in a vessel with a total pressure of 0.7 atmosphere, what is the partial pressure of oxygen in the mixture?",
+          "has_diagram": false,
+          "options": {
+            "A": "0.55 atm",
+            "B": "0.44 atm",
+            "C": "0.33 atm",
+            "D": "0.22 atm"
+          },
+          "correct_answer": "C",
+          "explanation": "P_O2 = [0.66 / (0.66 + 0.75)] × 0.7 = 0.33 atm."
+        },
+        {
+          "question_number": 106,
+          "exam_reference": "2002:Q20",
+          "question": "A gas X diffuses twice as fast as gas Y under the same conditions. If the relative molecular mass of X is 28, calculate the relative molecular mass of Y.",
+          "has_diagram": false,
+          "options": {
+            "A": "120",
+            "B": "14",
+            "C": "56",
+            "D": "112"
+          },
+          "correct_answer": "D",
+          "explanation": "2 = √(M_Y / 28) => M_Y = 4 × 28 = 112."
+        },
+        {
+          "question_number": 107,
+          "exam_reference": "2002:Q22",
+          "question": "A fixed mass of gas has a volume of 92cm³ at 3°C. What will be its volume at 18°C if the pressure remains constant?",
+          "has_diagram": false,
+          "options": {
+            "A": "552.0cm³",
+            "B": "97.0cm³",
+            "C": "87.3cm³",
+            "D": "15.3cm³"
+          },
+          "correct_answer": "B",
+          "explanation": "V₂ = 92 × (291 / 276) = 97.0cm³."
+        },
+        {
+          "question_number": 108,
+          "exam_reference": "2003:Q8",
+          "question": "According to the kinetic theory, an increase in temperature causes the kinetic energy of particles to",
+          "has_diagram": false,
+          "options": {
+            "A": "decrease",
+            "B": "increase",
+            "C": "remain constant",
+            "D": "be zero"
+          },
+          "correct_answer": "B",
+          "explanation": "Kinetic energy increases with temperature."
+        },
+        {
+          "question_number": 109,
+          "exam_reference": "2003:Q10",
+          "question": "A gas exerts pressure on its container because",
+          "has_diagram": false,
+          "options": {
+            "A": "some of its molecules are moving faster than others",
+            "B": "of the collision of the molecules with each other",
+            "C": "of the mass of the molecules of gas",
+            "D": "the molecules of a gas collide with walls of the container."
+          },
+          "correct_answer": "D",
+          "explanation": "Pressure is caused by molecular collisions against container walls."
+        },
+        {
+          "question_number": 110,
+          "exam_reference": "2004:Q5",
+          "question": "According to Charles' law, the volume of a gas becomes zero at",
+          "has_diagram": false,
+          "options": {
+            "A": "0°C",
+            "B": "-100°C",
+            "C": "-273°C",
+            "D": "-373°C"
+          },
+          "correct_answer": "C",
+          "explanation": "Absolute zero (-273°C / 0 K) is the theoretical temperature of zero gas volume."
+        },
+        {
+          "question_number": 111,
+          "exam_reference": "2004:Q6",
+          "question": "It is difficult to achieve an orderly arrangement of the molecules of a gas because they",
+          "has_diagram": false,
+          "options": {
+            "A": "have no definite shape",
+            "B": "have little force of attraction between them",
+            "C": "can collide with one another in the container",
+            "D": "are too small in size"
+          },
+          "correct_answer": "B",
+          "explanation": "Negligible intermolecular forces allow gas molecules to move freely and randomly."
+        },
+        {
+          "question_number": 112,
+          "exam_reference": "2004:Q7",
+          "question": "A given volume of methane diffuses in 20s. How long will it take the same volume of sulphur(IV) oxide to diffuse under the same conditions? [C = 12, H = 1, S = 32, O = 16]",
+          "has_diagram": false,
+          "options": {
+            "A": "5s",
+            "B": "20s",
+            "C": "40s",
+            "D": "60s"
+          },
+          "correct_answer": "C",
+          "explanation": "t_SO2 / 20 = √(64/16) = 2 => t_SO2 = 40s."
+        },
+        {
+          "question_number": 113,
+          "exam_reference": "2004:Q32",
+          "question": "Which of the following gases can be collected by the method of downward delivery?",
+          "has_diagram": false,
+          "options": {
+            "A": "Chlorine",
+            "B": "Oxygen",
+            "C": "Ammonia",
+            "D": "Hydrogen"
+          },
+          "correct_answer": "A",
+          "explanation": "Chlorine is denser than air and collected by downward delivery (upward displacement of air)."
+        },
+        {
+          "question_number": 114,
+          "exam_reference": "2005:Q15",
+          "question": "The pressure of 100cm³ of oxygen at 35°C is 750mmHg. What will be the volume of the gas if the pressure is reduced to 100mmHg without changing the temperature?",
+          "has_diagram": false,
+          "options": {
+            "A": "850cm³",
+            "B": "750cm³",
+            "C": "650cm³",
+            "D": "580cm³"
+          },
+          "correct_answer": "B",
+          "explanation": "V₂ = (750 × 100) / 100 = 750cm³."
+        },
+        {
+          "question_number": 115,
+          "exam_reference": "2005:Q18",
+          "question": "The density of a certain gas is 1.98gdm⁻³ at s.t.p. What is the molecular mass of the gas? [Molar volume of a gas at s.t.p. = 22.4dm³]",
+          "has_diagram": false,
+          "options": {
+            "A": "26.0g",
+            "B": "31.0g",
+            "C": "54.0g",
+            "D": "44.0g"
+          },
+          "correct_answer": "D",
+          "explanation": "M = 1.98 × 22.4 = 44.35 ≈ 44.0g."
+        },
+        {
+          "question_number": 116,
+          "exam_reference": "2005:Q23",
+          "question": "Which of these properties gives a solid its definite shape?",
+          "has_diagram": false,
+          "options": {
+            "A": "weak intermolecular attraction",
+            "B": "high boiling point",
+            "C": "high melting point",
+            "D": "strong intermolecular attraction"
+          },
+          "correct_answer": "D",
+          "explanation": "Strong intermolecular forces fix solid particles in position."
+        },
+        {
+          "question_number": 117,
+          "exam_reference": "2006:Q13",
+          "question": "The volume of 2.5 moles of oxygen at s.t.p. is",
+          "has_diagram": false,
+          "options": {
+            "A": "56.0dm³",
+            "B": "84.0dm³",
+            "C": "50.0dm³",
+            "D": "20.0dm³"
+          },
+          "correct_answer": "A",
+          "explanation": "2.5 × 22.4 = 56.0dm³."
+        },
+        {
+          "question_number": 118,
+          "exam_reference": "2006:Q21",
+          "question": "If 30cm³ of a gas at 50°C is warmed to 80°C at a fixed pressure, the fractional increase in volume is",
+          "has_diagram": false,
+          "options": {
+            "A": "0.910",
+            "B": "0.009",
+            "C": "1.090",
+            "D": "0.093"
+          },
+          "correct_answer": "D",
+          "explanation": "Fractional increase = (353 - 323) / 323 = 30 / 323 = 0.093."
+        },
+        {
+          "question_number": 119,
+          "exam_reference": "2007:Q3",
+          "question": "What is the volume of oxygen required to burn completely 45cm³ of methane at s.t.p.?",
+          "has_diagram": false,
+          "options": {
+            "A": "45.0cm³",
+            "B": "90.0cm³",
+            "C": "135.0cm³",
+            "D": "180.0cm³"
+          },
+          "correct_answer": "B",
+          "explanation": "CH₄ + 2O₂ -> CO₂ + 2H₂O -> 2 × 45 = 90.0cm³."
+        },
+        {
+          "question_number": 120,
+          "exam_reference": "2007:Q4",
+          "question": "Which of the following decreases when a given mass of a gas is compressed to half its initial volume?",
+          "has_diagram": false,
+          "options": {
+            "A": "average intermolecular distance",
+            "B": "frequency of collision",
+            "C": "number of molecules present",
+            "D": "atomic radius of each particle"
+          },
+          "correct_answer": "A",
+          "explanation": "Compressing a gas brings molecules closer, decreasing average intermolecular distance."
+        },
+        {
+          "question_number": 121,
+          "exam_reference": "2007:Q5",
+          "question": "Calculate the mass of chlorine gas which occupies a volume of 1.12dm³ at s.t.p. [Cl = 35.5, Molar volume of a gas at s.t.p. = 22.4dm³]",
+          "has_diagram": false,
+          "options": {
+            "A": "1.80g",
+            "B": "3.55g",
+            "C": "7.10g",
+            "D": "15.50g"
+          },
+          "correct_answer": "B",
+          "explanation": "n = 1.12 / 22.4 = 0.05 mol -> 0.05 × 71 = 3.55g."
+        },
+        {
+          "question_number": 122,
+          "exam_reference": "2008:Q5",
+          "question": "300cm³ of a gas has a pressure of 800mmHg. If the pressure is reduced to 650mmHg, find its volume.",
+          "has_diagram": false,
+          "options": {
+            "A": "243.75cm³",
+            "B": "369.23cm³",
+            "C": "738.46cm³",
+            "D": "1733.36cm³"
+          },
+          "correct_answer": "B",
+          "explanation": "V₂ = (800 × 300) / 650 = 369.23cm³."
+        },
+        {
+          "question_number": 123,
+          "exam_reference": "2008:Q6",
+          "question": "Diffusion is slowest in solid particles than in particles of liquids and gases because",
+          "has_diagram": false,
+          "options": {
+            "A": "solid particles have more kinetic energy than the particles of liquids and gases",
+            "B": "solid particles have less kinetic energy than the particles of liquids and gases",
+            "C": "solid particles have less restriction in their movement than liquids and gas particles",
+            "D": "the particles in solids are far apart and the cohesive forces between them are negligible"
+          },
+          "correct_answer": "B",
+          "explanation": "Solid particles have the least kinetic energy and strongest cohesive restrictions."
+        },
+        {
+          "question_number": 124,
+          "exam_reference": "2009:Q5",
+          "question": "A gas exerts pressure on its container because",
+          "has_diagram": false,
+          "options": {
+            "A": "the molecules of a gas collide with the walls of the container",
+            "B": "some of the molecules are moving faster than others",
+            "C": "of the collisions of the molecules with each other",
+            "D": "of the mass of the molecules of the gas"
+          },
+          "correct_answer": "A",
+          "explanation": "See Q109. Collisions with container walls create gas pressure."
+        },
+        {
+          "question_number": 125,
+          "exam_reference": "2009:Q6",
+          "question": "The basic assumption in the kinetic theory of gases that collisions of the gaseous molecules are perfectly elastic implies that the",
+          "has_diagram": false,
+          "options": {
+            "A": "forces of attraction and repulsion are in equilibrium",
+            "B": "gaseous molecules can occupy any available spaces",
+            "C": "gaseous molecules will continue their motion indefinitely",
+            "D": "gases can be compressed"
+          },
+          "correct_answer": "C",
+          "explanation": "No kinetic energy is lost in elastic collisions, so molecular motion continues indefinitely."
+        },
+        {
+          "question_number": 126,
+          "exam_reference": "2010:Q4",
+          "question": "The droplets of water observed around a bottle of milk taken out of the refrigerator is due to the fact that the",
+          "has_diagram": false,
+          "options": {
+            "A": "temperature of the milk drops as it loses heat into the surroundings",
+            "B": "saturated vapour pressure of the milk is equal to the atmospheric pressure",
+            "C": "water vapour in the air around the bottle loses some of its energy to the bottle",
+            "D": "water vapour in the air around the bottle gains some energy from the bottle."
+          },
+          "correct_answer": "C",
+          "explanation": "Water vapour in air loses heat to the cold bottle and condenses into liquid droplets."
+        },
+        {
+          "question_number": 127,
+          "exam_reference": "2010:Q5",
+          "question": "The volume of a given gas is V cm³ at P mmHg. What is the new volume of the gas if the pressure is reduced to half at constant temperature?",
+          "has_diagram": false,
+          "options": {
+            "A": "2V cm³",
+            "B": "V/2 cm³",
+            "C": "V cm³",
+            "D": "4V cm³"
+          },
+          "correct_answer": "A",
+          "explanation": "Halving pressure doubles volume (2V)."
+        },
+        {
+          "question_number": 128,
+          "exam_reference": "2011:Q5",
+          "question": "From the diagram above, an ideal gas can be represented by",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Graph of PV against P with four labelled curves; curve N is a horizontal line.",
+          "options": {
+            "A": "N",
+            "B": "K",
+            "C": "L",
+            "D": "M"
+          },
+          "correct_answer": "A",
+          "explanation": "The horizontal line (N) represents an ideal gas where PV is constant."
+        },
+        {
+          "question_number": 129,
+          "exam_reference": "2011:Q6",
+          "question": "Which of the following properties is NOT peculiar to matter?",
+          "has_diagram": false,
+          "options": {
+            "A": "random motion of particles increases from liquid to gas",
+            "B": "orderliness of particles increases from gas to liquid",
+            "C": "random motion of particles increases from gas to liquid",
+            "D": "kinetic energy of particles increases from solid to gas"
+          },
+          "correct_answer": "C",
+          "explanation": "Random motion decreases (not increases) from gas to liquid."
+        },
+        {
+          "question_number": 130,
+          "exam_reference": "2012:Q4",
+          "question": "50cm³ of a gas was collected over water at 10°C and 765mmHg. Calculate the volume of the gas at s.t.p. if the saturated vapour pressure of water at 10°C is 5mmHg.",
+          "has_diagram": false,
+          "options": {
+            "A": "49.19cm³",
+            "B": "48.87cm³",
+            "C": "48.55cm³",
+            "D": "48.23cm³"
+          },
+          "correct_answer": "D",
+          "explanation": "P₁ = 765 - 5 = 760mmHg; V₂ = 50 × (273 / 283) = 48.23cm³."
+        },
+        {
+          "question_number": 131,
+          "exam_reference": "2012:Q5",
+          "question": "An increase in the pressure exerted on a gas at a constant temperature results in",
+          "has_diagram": false,
+          "options": {
+            "A": "a decrease in the number of effective collisions",
+            "B": "a decrease in volume",
+            "C": "an increase in the average intermolecular distance",
+            "D": "an increase in volume"
+          },
+          "correct_answer": "B",
+          "explanation": "Boyle's law: increasing pressure decreases volume."
+        },
+        {
+          "question_number": 132,
+          "exam_reference": "2012:Q6",
+          "question": "2H₂ + O₂ -> 2H₂O. In the reaction above, what volume of hydrogen would be left over when 300cm³ of oxygen and 1000cm³ of hydrogen are exploded in a sealed tube?",
+          "has_diagram": false,
+          "options": {
+            "A": "200cm³",
+            "B": "400cm³",
+            "C": "600cm³",
+            "D": "700cm³"
+          },
+          "correct_answer": "B",
+          "explanation": "300cm³ O₂ reacts with 600cm³ H₂ -> 1000 - 600 = 400cm³ H₂ left over."
+        },
+        {
+          "question_number": 133,
+          "exam_reference": "2012:Q7",
+          "question": "I. Evaporation II. Sublimation III. Diffusion IV. Brownian motion. Which of the above can correctly be listed as evidences for the particulate nature of matter?",
+          "has_diagram": false,
+          "options": {
+            "A": "I and III",
+            "B": "II and IV",
+            "C": "I, II and III",
+            "D": "I, II, III and IV"
+          },
+          "correct_answer": "D",
+          "explanation": "All four phenomena demonstrate that matter consists of discrete moving particles."
+        },
+        {
+          "question_number": 134,
+          "exam_reference": "2013:Q3",
+          "question": "What volume of CO is produced by reacting excess carbon with 10dm³ of oxygen?",
+          "has_diagram": false,
+          "options": {
+            "A": "10dm³",
+            "B": "5dm³",
+            "C": "20dm³",
+            "D": "15dm³"
+          },
+          "correct_answer": "C",
+          "explanation": "2C + O₂ -> 2CO. 10dm³ O₂ produces 20dm³ CO."
+        },
+        {
+          "question_number": 135,
+          "exam_reference": "2013:Q4",
+          "question": "From the diagram above, an ideal gas is represented by",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Graph of PV against P with four labelled curves; curve Z is a horizontal line.",
+          "options": {
+            "A": "Y",
+            "B": "Z",
+            "C": "W",
+            "D": "X"
+          },
+          "correct_answer": "B",
+          "explanation": "The horizontal line Z represents an ideal gas."
+        },
+        {
+          "question_number": 136,
+          "exam_reference": "2013:Q5",
+          "question": "The rate of diffusion of a gas Y is twice that of Z. If the relative molecular mass of Y is 64 and the two gases diffuse under the same conditions, find the relative molecular mass of Z.",
+          "has_diagram": false,
+          "options": {
+            "A": "16",
+            "B": "32",
+            "C": "4",
+            "D": "8"
+          },
+          "correct_answer": "A",
+          "explanation": "If R_Y / R_Z = 2, M_Z = 4 × 64 = 256 (not in options; book notes JAMB reversed the ratio to give 64/4 = 16 -> A)."
+        },
+        {
+          "question_number": 137,
+          "exam_reference": "2014:Q4",
+          "question": "A gas X diffuses twice as fast as gas Y. If the relative molecular mass of X is 32, calculate the relative molecular mass of Y.",
+          "has_diagram": false,
+          "options": {
+            "A": "8",
+            "B": "16",
+            "C": "64",
+            "D": "128"
+          },
+          "correct_answer": "D",
+          "explanation": "2 = √(M_Y / 32) => M_Y = 4 × 32 = 128."
+        },
+        {
+          "question_number": 138,
+          "exam_reference": "2014:Q5",
+          "question": "200cm³ of a gas at 25°C exerts a pressure of 700mmHg. Calculate its pressure if its volume increases to 350cm³ at 75°C.",
+          "has_diagram": false,
+          "options": {
+            "A": "1430.54mmHg",
+            "B": "467.11mmHg",
+            "C": "400.00mmHg",
+            "D": "342.53mmHg"
+          },
+          "correct_answer": "B",
+          "explanation": "P₂ = (700 × 200 × 348) / (350 × 298) = 467.11mmHg."
+        },
+        {
+          "question_number": 139,
+          "exam_reference": "2015:Q44",
+          "question": "1050cm³ of helium gas was produced at -33°C and 700mmHg. What volume would the gas occupy at 23°C and 750mmHg?",
+          "has_diagram": false,
+          "options": {
+            "A": "1208.67cm³",
+            "B": "794.59cm³",
+            "C": "912.16cm³",
+            "D": "1387.50cm³"
+          },
+          "correct_answer": "A",
+          "explanation": "V₂ = (700 × 1050 × 296) / (750 × 240) = 1208.67cm³. (Numbered 140 in the booklet)."
+        }
+      ]
+    }
+  ]
+}

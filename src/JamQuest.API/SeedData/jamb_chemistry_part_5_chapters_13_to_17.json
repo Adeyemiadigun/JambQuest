@@ -1,0 +1,4340 @@
+{
+  "book": "Jamb Series Remix - Past Questions and Answers on Chemistry",
+  "author": "Sam O. Adedara",
+  "part": 5,
+  "part_title": "Kinetics, Equilibrium, Nuclear & Non-metals",
+  "chapters_included": [
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
+  "total_chapters": 5,
+  "total_questions": 298,
+  "chapters": [
+    {
+      "chapter": 13,
+      "title": "RATE OF CHEMICAL REACTIONS",
+      "total_questions": 33,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "1980:Q47",
+          "question": "The following graph demonstrates the rate of reaction between calcium carbonate (marble) and dilute hydrochloric acid. The graph shows that the rate of reaction is initially greatest when",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Graph of the rate of reaction between calcium carbonate (marble) and dilute hydrochloric acid against time; each curve climbs to a maximum and then falls away.",
+          "options": {
+            "A": "the initial slope of the curve is the steepest and this occurs when small pieces of marble are used and is due to small surface area of reactant",
+            "B": "the initial slope of the curve is least steep and this occurs when large pieces of marble are used and is due to small surface area of the reactant",
+            "C": "the initial slope of the curve is steepest and this occurs when small pieces of marble are used and is due to large surface area of reactant",
+            "D": "the initial slope of the curve is steepest and this occurs when large pieces of marble are used and is due to a large surface area of reactant",
+            "E": "the initial slope of the curve is least steep and this occurs when small pieces of marble are used due to the increased surface area of the reactant"
+          },
+          "correct_answer": "C",
+          "explanation": "Small pieces of marble provide a larger surface area of contact, giving the steepest initial slope (highest initial rate)."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "1982:Q15",
+          "question": "Which of the following combinations of conditions may increase the rate of a chemical reaction?",
+          "has_diagram": false,
+          "options": {
+            "A": "decrease in temperature, increase in concentration of reactants",
+            "B": "increase in temperature, addition of a catalyst, decrease in surface area of the reactants",
+            "C": "increase in temperature, increase in concentration, addition of catalyst, and increase in surface area of the reactants",
+            "D": "decrease in temperature, concentration and surface area of reactants",
+            "E": "addition of catalyst and in the absence of light"
+          },
+          "correct_answer": "C",
+          "explanation": "Higher temperature, higher concentration, a catalyst, and larger surface area all increase reaction rate."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "1983:Q48",
+          "question": "Zn + 2HCl -> ZnCl₂ + H₂ [printed Zn + H₂SO₄ -> ZnCl₂ + H₂]. The rate of the above reaction will be greatly increased if",
+          "has_diagram": false,
+          "options": {
+            "A": "the zinc is in the powdered form",
+            "B": "a greater volume of the acid is used",
+            "C": "a smaller volume of the acid is used",
+            "D": "the reaction vessel is immersed in an ice-bath",
+            "E": "the zinc is in the form of pellets"
+          },
+          "correct_answer": "A",
+          "explanation": "Powdered zinc has a much larger surface area than pellets."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "1987:Q28",
+          "question": "The times taken for iodine to be liberated in the reaction between sodium thiosulphate and hydrochloric acid at various temperatures are: 25°C -> 72s, 35°C -> 36s, 45°C -> 18s. These results suggest that",
+          "has_diagram": false,
+          "options": {
+            "A": "for a 10° rise in temperature rate of reaction is doubled",
+            "B": "for a 10° rise in temperature rate of reaction is halved",
+            "C": "time taken for iodine to appear does not depend on temperature",
+            "D": "for a 10° rise in temperature, rate of reaction is tripled"
+          },
+          "correct_answer": "A",
+          "explanation": "Time halves for every 10°C rise, meaning rate (∝ 1/t) doubles."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "1988:Q28",
+          "question": "Which of the following will produce the greatest increase in the rate of the chemical reaction: Na₂S₂O₃(aq) + 2HCl(aq) -> 2NaCl(aq) + H₂O(l) + SO₂(g) + S(s)?",
+          "has_diagram": false,
+          "options": {
+            "A": "A decrease in temperature and an increase in the concentration of the reactants",
+            "B": "An increase in the temperature and a decrease in the concentration of the reactants",
+            "C": "An increase in the temperature and an increase in the concentrations of the reactants",
+            "D": "A decrease in the temperature and a decrease in the concentrations of the reactants"
+          },
+          "correct_answer": "C",
+          "explanation": "Increasing both temperature and concentration gives the greatest rate increase."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "1990:Q28",
+          "question": "Which of the following samples will react fastest with dilute trioxonitrate(V) acid?",
+          "has_diagram": false,
+          "options": {
+            "A": "5g of lumps of CaCO₃ at 25°C",
+            "B": "5g of powdered CaCO₃ at 25°C",
+            "C": "5g of lumps of CaCO₃ at 50°C",
+            "D": "5g of powdered CaCO₃ at 50°C"
+          },
+          "correct_answer": "D",
+          "explanation": "Powdered CaCO₃ (largest surface area) at 50°C (highest temperature) reacts fastest."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "1991:Q27",
+          "question": "Manganese(IV) oxide is known to hasten the decomposition of hydrogen peroxide. Its main action is to",
+          "has_diagram": false,
+          "options": {
+            "A": "increase the surface area of the reactants",
+            "B": "increase the concentration of the reactants",
+            "C": "lower the activation energy for the reaction",
+            "D": "lower the heat of reaction, ΔH, for the reaction"
+          },
+          "correct_answer": "C",
+          "explanation": "MnO₂ is a catalyst that lowers the activation energy pathway."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "1991:Q31",
+          "question": "Initial conc of NO: 0.001 mol -> initial rate 3.0 × 10⁻⁵ mol/s; 0.002 mol -> initial rate 1.2 × 10⁻⁴ mol/s. It can be concluded that doubling the initial concentration of NO increases the rate of reaction by a factor of",
+          "has_diagram": false,
+          "options": {
+            "A": "two",
+            "B": "three",
+            "C": "four",
+            "D": "five"
+          },
+          "correct_answer": "C",
+          "explanation": "(1.2 × 10⁻⁴) / (3.0 × 10⁻⁵) = 4."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "1993:Q29",
+          "question": "In the diagram above, curve X represents the energy profile for a homogeneous gaseous reaction. Which of the following conditions would produce curve Y for the same reaction?",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Energy profile for a homogeneous gaseous reaction drawn as two curves: curve X has the higher activation peak, curve Y the lower peak.",
+          "options": {
+            "A": "Increase in temperature",
+            "B": "Increase in the concentration of a reactant",
+            "C": "Addition of a catalyst",
+            "D": "Increase in pressure"
+          },
+          "correct_answer": "C",
+          "explanation": "Adding a catalyst lowers the activation energy peak from X to Y."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "1997:Q27",
+          "question": "If the rate law obtained for a given reaction is rate = k[X]ⁿ[Y]ᵐ, what is the overall order of the reaction?",
+          "has_diagram": false,
+          "options": {
+            "A": "nm",
+            "B": "n/m",
+            "C": "n + m",
+            "D": "n - m"
+          },
+          "correct_answer": "C",
+          "explanation": "Overall order is the sum of the exponents: n + m."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "1998:Q30",
+          "question": "2X(g) + Y(g) -> Z(g). In the equation above, the rate of formation of Z is found to be independent of the concentration of Y and to quadruple when the concentration of X is doubled. The correct rate equation for the reaction is",
+          "has_diagram": false,
+          "options": {
+            "A": "R = k[X][Y]",
+            "B": "R = k[X]²[Y]",
+            "C": "R = k[X]⁰[Y]²",
+            "D": "R = k[X]²[Y]⁰"
+          },
+          "correct_answer": "D",
+          "explanation": "Quadrupling when [X] doubles => 2nd order in X; independent of [Y] => 0th order in Y -> R = k[X]²[Y]⁰."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "1999:Q26",
+          "question": "X + Y -> Z. The rate equation for the chemical reaction above is -d[X]/dt = k[X]²[Y]. The overall order of reaction is",
+          "has_diagram": false,
+          "options": {
+            "A": "0",
+            "B": "1",
+            "C": "2",
+            "D": "3"
+          },
+          "correct_answer": "D",
+          "explanation": "2 + 1 = 3rd order."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "2000:Q29",
+          "question": "Powdered marble reacts faster with hydrochloric acid solution than the granular form because the powdered form has",
+          "has_diagram": false,
+          "options": {
+            "A": "more molecules",
+            "B": "more atoms",
+            "C": "larger surface area",
+            "D": "relatively large mass"
+          },
+          "correct_answer": "C",
+          "explanation": "Powdered marble has a larger surface area. (Book key prints 13B by typo)."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "2000:Q30",
+          "question": "The graph that describes a zero order reaction is",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Four graphs of rate constant against reactant concentration; graph B is a horizontal line.",
+          "options": {
+            "A": "Graph A",
+            "B": "Graph B (horizontal line: Rate constant as Conc increases)",
+            "C": "Graph C",
+            "D": "Graph D"
+          },
+          "correct_answer": "B",
+          "explanation": "In a zero-order reaction, rate is independent of concentration (horizontal line)."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "2001:Q25",
+          "question": "Which of the following best explains the increase in the rate of a chemical reaction as the temperature rises?",
+          "has_diagram": false,
+          "options": {
+            "A": "The bonds in the reacting molecules are more readily broken",
+            "B": "The molecular collisions become more violent",
+            "C": "A lower proportion of the molecules has the necessary minimum energy to react",
+            "D": "The collision frequency of the molecules increases"
+          },
+          "correct_answer": "D",
+          "explanation": "Higher temperature increases kinetic energy and collision frequency (and fraction of effective collisions)."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "2002:Q41",
+          "question": "The Arrhenius equation expresses the relationship between the speed of a reaction and its",
+          "has_diagram": false,
+          "options": {
+            "A": "activation energy",
+            "B": "molecular collisions",
+            "C": "heat of reaction",
+            "D": "catalyst"
+          },
+          "correct_answer": "A",
+          "explanation": "k = A e^(-Ea/RT) relates rate constant to activation energy Ea and temperature."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "2003:Q22",
+          "question": "2HCl + CaCO₃ -> CaCl₂ + CO₂ + H₂O. From the reaction, which of the curves in the diagram represents the production of carbon(IV) oxide as dilute hydrochloric acid is added?",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Four curves L, M, N and P of the volume of carbon(IV) oxide produced against time as dilute hydrochloric acid is added to calcium carbonate; curve N rises from zero and then levels off.",
+          "options": {
+            "A": "L",
+            "B": "M",
+            "C": "N",
+            "D": "P"
+          },
+          "correct_answer": "C",
+          "explanation": "Curve N rises from zero and levels off as product (CO₂) is formed."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "2003:Q24",
+          "question": "Which of the following will change when a catalyst is added to a chemical reaction?",
+          "has_diagram": false,
+          "options": {
+            "A": "the activation energy",
+            "B": "the potential energy of the reactants",
+            "C": "the heat of reaction",
+            "D": "the potential energy of the products"
+          },
+          "correct_answer": "A",
+          "explanation": "A catalyst alters only the activation energy."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "2006:Q42",
+          "question": "The efficiency of a solid catalyst to increase reaction rate depends on its",
+          "has_diagram": false,
+          "options": {
+            "A": "concentration",
+            "B": "solubility",
+            "C": "quantity",
+            "D": "surface area"
+          },
+          "correct_answer": "D",
+          "explanation": "Larger surface area provides more active sites on a solid catalyst."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "2006:Q46",
+          "question": "Which of the following typically represents a photochemical reaction?",
+          "has_diagram": false,
+          "options": {
+            "A": "Conversion of dinitrogen(IV) oxide to nitrogen(IV) oxide",
+            "B": "Conversion of silver halide to grey metallic silver",
+            "C": "Decomposition of calcium hydroxide to its oxide",
+            "D": "Formation of water from hydrogen and oxygen molecules"
+          },
+          "correct_answer": "B",
+          "explanation": "Decomposition of silver halides by light (2AgX -> 2Ag + X₂) is a photochemical reaction used in photography."
+        },
+        {
+          "question_number": 21,
+          "exam_reference": "2007:Q27",
+          "question": "Na₂S₂O₃(aq) + 2HCl(aq) -> 2NaCl(aq) + H₂O(l) + SO₂(g) + S(s). Which of the following will introduce the greatest increase in the rate of the chemical reaction above?",
+          "has_diagram": false,
+          "options": {
+            "A": "A decrease in temperature and increase in the concentration of the reactants",
+            "B": "An increase in temperature and a decrease in the concentration of the reactants",
+            "C": "An increase in temperature and an increase in the concentration of the reactants",
+            "D": "A decrease in volume and an increase in the pressure of the reactants"
+          },
+          "correct_answer": "C",
+          "explanation": "See Q5. Increasing both temperature and reactant concentration."
+        },
+        {
+          "question_number": 22,
+          "exam_reference": "2008:Q28",
+          "question": "A catalyst speeds up the rate of a chemical reaction by",
+          "has_diagram": false,
+          "options": {
+            "A": "taking part in the reaction",
+            "B": "increasing the activation energy of the reaction",
+            "C": "lowering the activation energy of the reaction",
+            "D": "increasing the heat content"
+          },
+          "correct_answer": "C",
+          "explanation": "A catalyst provides an alternative pathway with lower activation energy."
+        },
+        {
+          "question_number": 23,
+          "exam_reference": "2008:Q29",
+          "question": "The rate of reaction usually decreases with a decrease in the concentration of the reactants because",
+          "has_diagram": false,
+          "options": {
+            "A": "kinetic energy decreases",
+            "B": "temperature increases",
+            "C": "speed increases",
+            "D": "reactant collision decreases"
+          },
+          "correct_answer": "D",
+          "explanation": "Lower concentration means fewer particles per unit volume, reducing collision frequency."
+        },
+        {
+          "question_number": 24,
+          "exam_reference": "2009:Q27",
+          "question": "In the diagram above, which of the curves represents the evolution of oxygen with time in the equation 2KClO₃(s) -> 2KCl(s) + 3O₂(g)?",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Four curves X, Y, Z and R of the volume of oxygen evolved against time in the decomposition of potassium trioxochlorate(V); curve R starts at zero and rises to a plateau.",
+          "options": {
+            "A": "X",
+            "B": "Y",
+            "C": "Z",
+            "D": "R"
+          },
+          "correct_answer": "D",
+          "explanation": "Curve R starts from 0 and rises to a plateau as O₂ product is evolved."
+        },
+        {
+          "question_number": 25,
+          "exam_reference": "2009:Q28",
+          "question": "A catalyst increases the rate of a chemical reaction by providing a path that",
+          "has_diagram": false,
+          "options": {
+            "A": "raises the activation energy",
+            "B": "increases the temperature",
+            "C": "lowers the activation energy",
+            "D": "increases the concentration"
+          },
+          "correct_answer": "C",
+          "explanation": "Lowers the activation energy."
+        },
+        {
+          "question_number": 26,
+          "exam_reference": "2010:Q28",
+          "question": "In the preparation of oxygen by heating KClO₃ in the presence of MnO₂, only moderate heat is needed because the catalyst acts by",
+          "has_diagram": false,
+          "options": {
+            "A": "increasing the surface area of the reactant",
+            "B": "increasing the rate of reaction",
+            "C": "lowering the energy barrier of the reaction",
+            "D": "lowering the pressure of the reaction"
+          },
+          "correct_answer": "C",
+          "explanation": "Energy barrier = activation energy."
+        },
+        {
+          "question_number": 27,
+          "exam_reference": "2010:Q29",
+          "question": "The graph above [Mass of CO₂ produced vs Time for powdered marble and marble chips] demonstrates the effect of",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Graph of the mass of carbon(IV) oxide produced against time for powdered marble and for marble chips; the powdered-marble curve is steeper and both level off at the same mass.",
+          "options": {
+            "A": "Catalyst on the rate of reaction",
+            "B": "Pressure on the rate of reaction",
+            "C": "Concentration on the rate of reaction",
+            "D": "Surface area on the rate of reaction"
+          },
+          "correct_answer": "D",
+          "explanation": "Powdered marble vs marble chips demonstrates the effect of surface area."
+        },
+        {
+          "question_number": 28,
+          "exam_reference": "2011:Q22",
+          "question": "CH₄(g) + Cl₂(g) -> CH₃Cl(g) + HCl(g). The major factor that influences the rate of the reaction above is",
+          "has_diagram": false,
+          "options": {
+            "A": "temperature",
+            "B": "concentration",
+            "C": "light",
+            "D": "catalyst"
+          },
+          "correct_answer": "C",
+          "explanation": "Chlorination of alkanes is a photochemical reaction initiated by UV light."
+        },
+        {
+          "question_number": 29,
+          "exam_reference": "2011:Q28",
+          "question": "The diagram above [Rate of reaction decreasing with reaction time] best illustrates the effect of decrease in",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Graph of the rate of reaction against time: the curve starts at its highest value and falls steadily as the reaction proceeds.",
+          "options": {
+            "A": "temperature",
+            "B": "surface area",
+            "C": "pressure",
+            "D": "concentration"
+          },
+          "correct_answer": "D",
+          "explanation": "As reactants are consumed over time, their concentration decreases, lowering the reaction rate."
+        },
+        {
+          "question_number": 30,
+          "exam_reference": "2012:Q29",
+          "question": "The highest rate of production of carbon(IV) oxide can be achieved by using",
+          "has_diagram": false,
+          "options": {
+            "A": "0.05 mol dm⁻³ HCl and 5g of powdered CaCO₃",
+            "B": "0.05 mol dm⁻³ HCl and 5g lump CaCO₃",
+            "C": "0.10 mol dm⁻³ HCl and 5g powdered CaCO₃",
+            "D": "0.025 mol dm⁻³ HCl and 5g powdered CaCO₃"
+          },
+          "correct_answer": "C",
+          "explanation": "Highest acid concentration (0.10M) combined with powdered CaCO₃ (largest surface area)."
+        },
+        {
+          "question_number": 31,
+          "exam_reference": "2014:Q29",
+          "question": "In a chemical reaction, the change in concentration of a reactant with time is",
+          "has_diagram": false,
+          "options": {
+            "A": "enthalpy of reaction",
+            "B": "rate of reaction",
+            "C": "order of reaction",
+            "D": "entropy of reaction"
+          },
+          "correct_answer": "B",
+          "explanation": "Definition of rate of reaction."
+        },
+        {
+          "question_number": 32,
+          "exam_reference": "2015:Q10",
+          "question": "In a chemical reaction, when the energy of the colliding reactant particles is less than the activation energy, the reaction will",
+          "has_diagram": false,
+          "options": {
+            "A": "be spontaneous",
+            "B": "not occur",
+            "C": "occur",
+            "D": "be slow"
+          },
+          "correct_answer": "B",
+          "explanation": "Collisions with energy below activation energy are ineffective, so no reaction occurs."
+        },
+        {
+          "question_number": 33,
+          "exam_reference": "2015:Q39",
+          "question": "The preference in the usage of asbestos support to platinum block as a catalyst can be attributed to its",
+          "has_diagram": false,
+          "options": {
+            "A": "increased surface area",
+            "B": "high concentration",
+            "C": "low concentration",
+            "D": "decreased surface area"
+          },
+          "correct_answer": "A",
+          "explanation": "Platinized asbestos exposes a much larger surface area of platinum than a solid block."
+        }
+      ]
+    },
+    {
+      "chapter": 14,
+      "title": "CHEMICAL EQUILIBRIUM, EQUILIBRIUM CONSTANT",
+      "total_questions": 58,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "1978:Q33",
+          "question": "Consider the following exothermic reaction: 2SO₂(g) + O₂(g) ⇌ 2SO₃(g). If the temperature of the reaction is reduced from 800°C to 500°C and no other changes take place, then",
+          "has_diagram": false,
+          "options": {
+            "A": "the reaction rate increases",
+            "B": "concentration of SO₃ decreases",
+            "C": "concentration of SO₃ increases",
+            "D": "SO₂ gas becomes unreactive",
+            "E": "O₂ gas becomes unreactive"
+          },
+          "correct_answer": "C",
+          "explanation": "Lowering temperature favours the exothermic forward reaction, increasing [SO₃]."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "1979:Q7",
+          "question": "I. N₂(g) + 3H₂(g) ⇌ 2NH₃(g), ΔH = -ve; II. 2SO₂(g) + O₂(g) ⇌ 2SO₃(g), ΔH = -ve; III. N₂(g) + O₂(g) ⇌ 2NO(g), ΔH = +ve. Which of the above forward reactions is favoured by (i) a decrease in the concentration of the product and (ii) an increase in temperature?",
+          "has_diagram": false,
+          "options": {
+            "A": "I",
+            "B": "II",
+            "C": "III",
+            "D": "I and II",
+            "E": "I and III"
+          },
+          "correct_answer": "C",
+          "explanation": "Only III is endothermic (+ΔH) and therefore favoured by increasing temperature."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "1980:Q20",
+          "question": "The reaction between hydrogen and iodine may be represented by H₂(g) + I₂(g) ⇌ 2HI(g) and is exothermic. Therefore",
+          "has_diagram": false,
+          "options": {
+            "A": "an increase in temperature favours the forward reaction",
+            "B": "an increase in pressure favours the backward reaction",
+            "C": "both pressure and temperature must be increased to favour the forward reaction",
+            "D": "a decrease in temperature will favour the forward reaction",
+            "E": "a decrease in pressure and an increase in temperature will favour the forward reaction"
+          },
+          "correct_answer": "D",
+          "explanation": "Exothermic forward reaction is favoured by lowering temperature; pressure has no effect (2 mol = 2 mol)."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "1981:Q15",
+          "question": "Consider the following exothermic reaction: 2SO₂(g) + O₂(g) ⇌ 2SO₃(g). If the temperature of the reaction is reduced from 800°C to 500°C, and no other change takes place, then",
+          "has_diagram": false,
+          "options": {
+            "A": "the reaction rate increases",
+            "B": "concentration of SO₃ decreases",
+            "C": "concentration of SO₃ increases",
+            "D": "SO₂ gas becomes unreactive"
+          },
+          "correct_answer": "C",
+          "explanation": "See Q1."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "1981:Q25",
+          "question": "The synthesis of sulphuric acid by the contact process employs 2SO₂(g) + O₂(g) ⇌ 2SO₃(g); -ΔH. Which of the following conditions promote the backward reaction?",
+          "has_diagram": false,
+          "options": {
+            "A": "Increased pressure and decreased temperature",
+            "B": "Increased pressure, increased temperature and the presence of catalyst",
+            "C": "Decreased pressure, decreased concentration of oxygen and increased temperature",
+            "D": "Decreased pressure, increased concentration of oxygen and increased temperature",
+            "E": "Decreased pressure, decreased concentration of oxygen and decreased temperature"
+          },
+          "correct_answer": "C",
+          "explanation": "Backward reaction is endothermic (favoured by higher T), increases gas moles from 2 to 3 (favoured by lower P), and is favoured by removing O₂."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "1981:Q37",
+          "question": "In the manufacture of ammonia by N₂(g) + 3H₂(g) ⇌ 2NH₃(g); ΔH = -92.37 kJ, the amount of ammonia formed at equilibrium will increase if",
+          "has_diagram": false,
+          "options": {
+            "A": "the pressure decreases",
+            "B": "the temperature increases",
+            "C": "the temperature decreases",
+            "D": "a catalyst is used",
+            "E": "the physical states of the reactants are changed"
+          },
+          "correct_answer": "C",
+          "explanation": "Lowering temperature favours the exothermic forward reaction."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "1982:Q19",
+          "question": "In the reaction N₂(g) + O₂(g) ⇌ 2NO(g), an increase in the total pressure will",
+          "has_diagram": false,
+          "options": {
+            "A": "cause less nitrogen to be produced in the equilibrium mixture",
+            "B": "cause less nitric oxide to be produced in the equilibrium mixture",
+            "C": "cause more nitric oxide to be produced in the equilibrium mixture",
+            "D": "cause more oxygen to be produced in the equilibrium mixture",
+            "E": "have no effect"
+          },
+          "correct_answer": "E",
+          "explanation": "Equal moles of gas on both sides (2 mol = 2 mol), so pressure has no effect."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "1982:Q25",
+          "question": "In the chemical reaction A + B ⇌ C + D, more of D is formed",
+          "has_diagram": false,
+          "options": {
+            "A": "if the concentration of A is reduced",
+            "B": "if the concentration of B is reduced",
+            "C": "if the concentration of C is reduced",
+            "D": "if the concentration of C is increased",
+            "E": "if D is continuously removed from the reaction mixture"
+          },
+          "correct_answer": "E",
+          "explanation": "Continuously removing product D shifts equilibrium to the right to produce more D."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "1983:Q10",
+          "question": "The production of ammonia by the Haber process may be represented by N₂(g) + 3H₂(g) ⇌ 2NH₃(g); ΔH = -ve. Therefore the production of ammonia will be favoured by",
+          "has_diagram": false,
+          "options": {
+            "A": "only high pressure",
+            "B": "only high temperature",
+            "C": "a combination of high temperature and low pressure",
+            "D": "a combination of low temperature and high pressure",
+            "E": "low pressure"
+          },
+          "correct_answer": "D",
+          "explanation": "Exothermic and 4 mol gas -> 2 mol gas: favoured by low temperature and high pressure."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "1983:Q15",
+          "question": "In the reaction M + N ⇌ P; ΔH = +Q kJ, which of the following would increase the concentration of the product?",
+          "has_diagram": false,
+          "options": {
+            "A": "decreasing the concentration of N",
+            "B": "increasing the concentration of P",
+            "C": "adding a suitable catalyst",
+            "D": "decreasing the temperature",
+            "E": "increasing the temperature"
+          },
+          "correct_answer": "E",
+          "explanation": "Endothermic forward reaction (+Q) is favoured by increasing temperature."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "1983:Q47",
+          "question": "The equilibrium reaction between copper(I) chloride and chlorine is 2CuCl + Cl₂ ⇌ 2CuCl₂; ΔH = -166 kJ. Which statement is TRUE, pressure remaining constant?",
+          "has_diagram": false,
+          "options": {
+            "A": "More CuCl₂ is formed at 40°C",
+            "B": "More CuCl₂ is formed at 10°C",
+            "C": "Less CuCl₂ is formed at 10°C",
+            "D": "There is no change in the amount of CuCl₂ formed at 40°C and 10°C",
+            "E": "More CuCl is consumed at 40°C"
+          },
+          "correct_answer": "B",
+          "explanation": "Exothermic reaction produces more product (CuCl₂) at lower temperature (10°C)."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "1984:Q10",
+          "question": "Which combination of the following statements increases reaction rate? 1. lowering the activation energy 2. conducting the reaction in a gaseous state 3. increasing the temperature 4. removing the products as soon as they are formed 5. powdering the reactant if solid",
+          "has_diagram": false,
+          "options": {
+            "A": "1, 2 and 3",
+            "B": "1, 3 and 5",
+            "C": "2, 3 and 5",
+            "D": "3 and 4",
+            "E": "3 and 5"
+          },
+          "correct_answer": "B",
+          "explanation": "Catalyst (1), higher temperature (3), and larger surface area (5) increase reaction rate."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "1984:Q18",
+          "question": "For the reactions: I. Melon oil + NaOH -> Soap + Glycerol; II. 3Fe + 4H₂O ⇌ Fe₃O₄ + 4H₂; III. N₂O₄ ⇌ 2NO₂. Which of the following statements is true?",
+          "has_diagram": false,
+          "options": {
+            "A": "Each of the three reactions requires a catalyst",
+            "B": "All the reactions demonstrate Le Chatelier's principle",
+            "C": "The presence of a catalyst will increase the yield of products",
+            "D": "Increase in pressure will result in higher yields of the products in I and II only",
+            "E": "Increase in pressure will result in higher yields of the products in III only"
+          },
+          "correct_answer": "B",
+          "explanation": "Book key: B (noting saponification is not strictly reversible, but all other options are clearly false)."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "1985:Q18",
+          "question": "X + Y ⇌ Z is an equilibrium reaction. The addition of a catalyst",
+          "has_diagram": false,
+          "options": {
+            "A": "increases the amount of Z produced in a given time",
+            "B": "increases the rate of change in concentrations of X, Y and Z",
+            "C": "increases the rate of disappearance of X and Y only",
+            "D": "increases the rate of the forward reaction only",
+            "E": "decreases the amounts of X and Y left after the attainment of equilibrium"
+          },
+          "correct_answer": "B",
+          "explanation": "A catalyst speeds up both forward and reverse reactions equally, reaching equilibrium faster."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "1985:Q22",
+          "question": "A certain industrial process is represented by 2A(g) + B(g) ⇌ C(g) + 3D(g); ΔH = +X kJ mol⁻¹. Which conditions will favour the yield of the products?",
+          "has_diagram": false,
+          "options": {
+            "A": "Increase in temperature, decrease in pressure",
+            "B": "Increase in temperature, increase in pressure",
+            "C": "Decrease in temperature, increase in pressure",
+            "D": "Decrease in temperature, decrease in pressure",
+            "E": "Constant temperature, increase in pressure"
+          },
+          "correct_answer": "A",
+          "explanation": "Endothermic (+X -> increase T) and 3 mol -> 4 mol gas (decrease P)."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "1985:Q24",
+          "question": "In the reaction H₂O(g) ⇌ H₂(g) + ½O₂(g); ΔH = +243,600 J, which of the following has no effect on the equilibrium position?",
+          "has_diagram": false,
+          "options": {
+            "A": "Adding argon to the system",
+            "B": "Lowering the temperature",
+            "C": "Adding hydrogen to the system",
+            "D": "Decreasing the pressure",
+            "E": "Increasing the temperature"
+          },
+          "correct_answer": "A",
+          "explanation": "Adding an inert gas (argon) at constant volume does not affect equilibrium position."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "1986:Q20",
+          "question": "What is the consequence of increasing pressure on the equilibrium reaction: ZnO(s) + H₂(g) ⇌ Zn(s) + H₂O(l)?",
+          "has_diagram": false,
+          "options": {
+            "A": "The equilibrium is driven to the left",
+            "B": "The equilibrium is driven to the right",
+            "C": "There is no effect",
+            "D": "More ZnO(s) is produced"
+          },
+          "correct_answer": "B",
+          "explanation": "1 mole of gas on LHS goes to 0 moles of gas on RHS, so higher pressure drives equilibrium right."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "1987:Q29",
+          "question": "2SO₂(g) + O₂(g) ⇌ 2SO₃(g); ΔH = -196 kJ. What factor would influence increased production of SO₃(g)?",
+          "has_diagram": false,
+          "options": {
+            "A": "Addition of a suitable catalyst",
+            "B": "Increase in the temperature of the reaction",
+            "C": "Decrease in the temperature of the reaction",
+            "D": "Decrease in the concentration of SO₂(g)"
+          },
+          "correct_answer": "C",
+          "explanation": "Lowering temperature favours the exothermic forward reaction."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "1988:Q29",
+          "question": "Which property of a reversible reaction is affected by a catalyst?",
+          "has_diagram": false,
+          "options": {
+            "A": "heat content (enthalpy)",
+            "B": "energy of activation",
+            "C": "free energy change",
+            "D": "equilibrium position"
+          },
+          "correct_answer": "B",
+          "explanation": "A catalyst lowers activation energy for both forward and reverse reactions."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "1989:Q28",
+          "question": "CO(g) + H₂O(g) ⇌ CO₂(g) + H₂(g); ΔH = -41,000 J. Which factors favour the formation of hydrogen? I. high pressure II. low pressure III. high temperature IV. use of excess steam",
+          "has_diagram": false,
+          "options": {
+            "A": "I, III and IV",
+            "B": "III only",
+            "C": "II, III and IV",
+            "D": "IV only"
+          },
+          "correct_answer": "D",
+          "explanation": "Equal gas moles (pressure has no effect), exothermic (high T opposes forward), so only excess steam (IV) favours H₂."
+        },
+        {
+          "question_number": 21,
+          "exam_reference": "1990:Q29",
+          "question": "In the reaction 2HI(g) ⇌ H₂(g) + I₂(g); ΔH = +10 kJ, the concentration of iodine in the equilibrium mixture can be increased by",
+          "has_diagram": false,
+          "options": {
+            "A": "raising the pressure",
+            "B": "raising the temperature",
+            "C": "adding a catalyst",
+            "D": "lowering the pressure"
+          },
+          "correct_answer": "B",
+          "explanation": "Endothermic forward reaction (+10 kJ) is favoured by raising temperature."
+        },
+        {
+          "question_number": 22,
+          "exam_reference": "1991:Q29",
+          "question": "NO(g) + CO(g) ⇌ ½N₂(g) + CO₂(g); ΔH = -89.3 kJ. What conditions would favour maximum conversion of nitrogen(II) oxide and carbon(II) oxide?",
+          "has_diagram": false,
+          "options": {
+            "A": "low temperature and high pressure",
+            "B": "high temperature and low pressure",
+            "C": "high temperature and high pressure",
+            "D": "low temperature and low pressure"
+          },
+          "correct_answer": "A",
+          "explanation": "Exothermic (low T) and 2 mol gas -> 1.5 mol gas (high P)."
+        },
+        {
+          "question_number": 23,
+          "exam_reference": "1991:Q30",
+          "question": "Which of the following equilibria is unaffected by a pressure change?",
+          "has_diagram": false,
+          "options": {
+            "A": "2NaCl ⇌ 2Na + Cl₂",
+            "B": "H₂(g) + I₂(g) ⇌ 2HI(g)",
+            "C": "2O₃(g) ⇌ 3O₂(g)",
+            "D": "2NO₂(g) ⇌ N₂O₄(g)"
+          },
+          "correct_answer": "B",
+          "explanation": "2 mol gas on LHS = 2 mol gas on RHS."
+        },
+        {
+          "question_number": 24,
+          "exam_reference": "1992:Q27",
+          "question": "In what way is the equilibrium constant for the forward reaction related to that of the reverse reaction?",
+          "has_diagram": false,
+          "options": {
+            "A": "The addition of the two is expected to be one",
+            "B": "The product of the two is expected to be one",
+            "C": "The two equilibrium constants are identical",
+            "D": "The product of the two is always greater than one"
+          },
+          "correct_answer": "B",
+          "explanation": "K_reverse = 1 / K_forward, so K_forward × K_reverse = 1."
+        },
+        {
+          "question_number": 25,
+          "exam_reference": "1992:Q28",
+          "question": "Which of the following equilibria shows little or no net reaction when the volume of the system is decreased?",
+          "has_diagram": false,
+          "options": {
+            "A": "H₂(g) + I₂(g) ⇌ 2HI(g)",
+            "B": "2NO₂(g) ⇌ N₂O₄(g)",
+            "C": "PCl₅(g) ⇌ PCl₃(g) + Cl₂(g)",
+            "D": "ZnO(s) + CO₂(g) ⇌ ZnCO₃(s)"
+          },
+          "correct_answer": "A",
+          "explanation": "Decreasing volume increases pressure; A has equal moles of gas on both sides."
+        },
+        {
+          "question_number": 26,
+          "exam_reference": "1992:Q29",
+          "question": "For a general equation xP + yQ ⇌ mR + nS, the expression for the equilibrium constant is",
+          "has_diagram": false,
+          "options": {
+            "A": "K = [P]ˣ[Q]ʸ / ([R]ᵐ[S]ⁿ)",
+            "B": "K = [P]ᵐ[Q]ⁿ / ([R]ˣ[S]ʸ)",
+            "C": "K = [R]ᵐ[S]ⁿ / ([P]ˣ[Q]ʸ)",
+            "D": "K = m[R]n[S] / (x[P]y[Q])"
+          },
+          "correct_answer": "C",
+          "explanation": "K = products^coefficients / reactants^coefficients."
+        },
+        {
+          "question_number": 27,
+          "exam_reference": "1994:Q30",
+          "question": "Which of the following is TRUE of Le Chatelier's principle for an exothermic reaction?",
+          "has_diagram": false,
+          "options": {
+            "A": "Increase in temperature will cause an increase in equilibrium constant",
+            "B": "Increase in temperature will cause a decrease in the equilibrium constant",
+            "C": "Addition of catalyst will cause an increase in the equilibrium constant",
+            "D": "Addition of catalyst will cause a decrease in the equilibrium constant"
+          },
+          "correct_answer": "B",
+          "explanation": "For an exothermic reaction, higher temperature shifts equilibrium left, decreasing K."
+        },
+        {
+          "question_number": 28,
+          "exam_reference": "1995:Q28",
+          "question": "If an equilibrium reaction has ΔH < 0, the reaction will proceed favourably in the forward direction at",
+          "has_diagram": false,
+          "options": {
+            "A": "low temperature",
+            "B": "high temperatures",
+            "C": "all temperatures",
+            "D": "all pressures"
+          },
+          "correct_answer": "A",
+          "explanation": "Exothermic (ΔH < 0) forward reactions are favoured by low temperature."
+        },
+        {
+          "question_number": 29,
+          "exam_reference": "1995:Q30",
+          "question": "Which of the following equilibria is shifted to the right as a result of an increase in pressure?",
+          "has_diagram": false,
+          "options": {
+            "A": "H₂(g) + I₂(g) ⇌ 2HI(g)",
+            "B": "2NO₂(g) ⇌ N₂O₄(g)",
+            "C": "PCl₅(g) ⇌ PCl₃(g) + Cl₂(g)",
+            "D": "2O₃(g) ⇌ 3O₂(g)"
+          },
+          "correct_answer": "B",
+          "explanation": "2 mol gas -> 1 mol gas (decrease in volume), so higher pressure shifts right."
+        },
+        {
+          "question_number": 30,
+          "exam_reference": "1997:Q28",
+          "question": "One method of driving the position of equilibrium of an endothermic reaction forward is to",
+          "has_diagram": false,
+          "options": {
+            "A": "increase temperature at constant pressure",
+            "B": "decrease pressure at constant temperature",
+            "C": "cool down the apparatus with water",
+            "D": "decrease temperature at constant pressure"
+          },
+          "correct_answer": "A",
+          "explanation": "Increasing temperature favours endothermic reactions."
+        },
+        {
+          "question_number": 31,
+          "exam_reference": "1997:Q30",
+          "question": "mE + nF ⇌ pG + qH. In the equation above, the equilibrium constant is given by",
+          "has_diagram": false,
+          "options": {
+            "A": "[E]ᵐ[F]ⁿ / ([G]ᵖ[H]ᵠ)",
+            "B": "[E]ᵖ[F]ᵠ / ([G]ᵐ[H]ⁿ)",
+            "C": "[G]ᵖ[H]ᵠ / ([E]ᵐ[F]ⁿ)",
+            "D": "[G]ᵐ[H]ⁿ / ([E]ᵖ[F]ᵠ)"
+          },
+          "correct_answer": "C",
+          "explanation": "K = [G]ᵖ[H]ᵠ / ([E]ᵐ[F]ⁿ)."
+        },
+        {
+          "question_number": 32,
+          "exam_reference": "1998:Q31",
+          "question": "2Cl₂(g) + 2H₂O(g) ⇌ 4HCl(g) + O₂(g); ΔH° = +115 kJ mol⁻¹. In the above equilibrium reaction, a decrease in temperature will",
+          "has_diagram": false,
+          "options": {
+            "A": "favour the reverse reaction",
+            "B": "favour the forward reaction",
+            "C": "have no effect on the equilibrium state",
+            "D": "double the rate of the reverse reaction"
+          },
+          "correct_answer": "A",
+          "explanation": "Cooling favours the exothermic reverse reaction."
+        },
+        {
+          "question_number": 33,
+          "exam_reference": "1999:Q24",
+          "question": "N₂O₄(g) ⇌ 2NO₂(g). Increase in total pressure of the equilibrium reaction above will",
+          "has_diagram": false,
+          "options": {
+            "A": "produce more of NO₂(g) in the mixture",
+            "B": "convert all of N₂O₄(g) to NO₂(g)",
+            "C": "have no effect on the concentrations of NO₂ and N₂O₄",
+            "D": "produce more of N₂O₄(g) in the mixture"
+          },
+          "correct_answer": "D",
+          "explanation": "Higher pressure favours the side with fewer moles of gas (1 mol N₂O₄ vs 2 mol NO₂). (Book key prints 33A by typo)."
+        },
+        {
+          "question_number": 34,
+          "exam_reference": "2000:Q28",
+          "question": "N₂(g) + O₂(g) ⇌ 2NO(g); ΔH = +180.6 kJ. In the above reaction, increase in temperature will",
+          "has_diagram": false,
+          "options": {
+            "A": "increase the quantity of N₂",
+            "B": "decrease the quantity of O₂ only",
+            "C": "decrease the yield of NO",
+            "D": "increase the yield of NO"
+          },
+          "correct_answer": "D",
+          "explanation": "Endothermic forward reaction -> higher T increases yield of NO."
+        },
+        {
+          "question_number": 35,
+          "exam_reference": "2000:Q34",
+          "question": "In a reaction in equilibrium, the species involved in the equilibrium constant expression are",
+          "has_diagram": false,
+          "options": {
+            "A": "gaseous and solid species",
+            "B": "gaseous and dissolved species",
+            "C": "solid and dissolved species",
+            "D": "liquid and solid species"
+          },
+          "correct_answer": "B",
+          "explanation": "Only gases (g) and dissolved species (aq) appear in K expressions; pure solids and liquids have constant activity (1)."
+        },
+        {
+          "question_number": 36,
+          "exam_reference": "2001:Q23",
+          "question": "P(g) + Q(g) ⇌ 3R(s) + S(g); ΔH is negative. Which of the following will increase the yield of R?",
+          "has_diagram": false,
+          "options": {
+            "A": "Using a larger closed vessel",
+            "B": "Increasing the temperature",
+            "C": "Removing some S",
+            "D": "Adding a positive catalyst"
+          },
+          "correct_answer": "C",
+          "explanation": "Removing product S shifts equilibrium to the right, producing more R."
+        },
+        {
+          "question_number": 37,
+          "exam_reference": "2001:Q29",
+          "question": "2SO₂(g) + O₂(g) ⇌ 2SO₃(g). The equilibrium constant for the reaction above is changed/affected only by",
+          "has_diagram": false,
+          "options": {
+            "A": "changing/increasing the temperature of the system",
+            "B": "increasing the pressure of the system",
+            "C": "the addition of a catalyst to the system",
+            "D": "increasing the surface area of the vessel"
+          },
+          "correct_answer": "A",
+          "explanation": "Temperature is the only factor that changes the equilibrium constant K."
+        },
+        {
+          "question_number": 38,
+          "exam_reference": "2002:Q43",
+          "question": "PCl₅(g) ⇌ PCl₃(g) + Cl₂(g). In the reaction above, a decrease in pressure will",
+          "has_diagram": false,
+          "options": {
+            "A": "increase the yield of PCl₅",
+            "B": "decelerate the reaction",
+            "C": "increase the yield of PCl₃",
+            "D": "accelerate the reaction"
+          },
+          "correct_answer": "C",
+          "explanation": "Lower pressure favours the side with more gas moles (RHS -> more PCl₃)."
+        },
+        {
+          "question_number": 39,
+          "exam_reference": "2002:Q47",
+          "question": "In the reaction E + F ⇌ G + H, the backward reaction is favoured if the concentration of",
+          "has_diagram": false,
+          "options": {
+            "A": "F is increased",
+            "B": "E is increased",
+            "C": "G is reduced",
+            "D": "E is reduced"
+          },
+          "correct_answer": "D",
+          "explanation": "Reducing reactant E shifts equilibrium to the left (backward)."
+        },
+        {
+          "question_number": 40,
+          "exam_reference": "2003:Q21",
+          "question": "If an equilibrium reaction has ΔH > 0, the reaction will proceed favourably in the forward direction at",
+          "has_diagram": false,
+          "options": {
+            "A": "high temperature",
+            "B": "any temperature",
+            "C": "low temperature",
+            "D": "minimum temperature"
+          },
+          "correct_answer": "A",
+          "explanation": "Endothermic (ΔH > 0) reactions are favoured by high temperature."
+        },
+        {
+          "question_number": 41,
+          "exam_reference": "2003:Q26",
+          "question": "When at equilibrium, which of the reactions below will shift to the right if the pressure is increased and the temperature is kept constant?",
+          "has_diagram": false,
+          "options": {
+            "A": "2SO₃(g) ⇌ 2SO₂(g) + O₂(g)",
+            "B": "2CO₂(g) ⇌ 2CO(g) + O₂(g)",
+            "C": "2H₂(g) + O₂(g) ⇌ 2H₂O(g)",
+            "D": "2NO(g) ⇌ N₂(g) + O₂(g)"
+          },
+          "correct_answer": "C",
+          "explanation": "3 mol gas -> 2 mol gas (fewer moles on RHS), so higher pressure shifts right."
+        },
+        {
+          "question_number": 42,
+          "exam_reference": "2004:Q29",
+          "question": "N₂O₄(g) ⇌ 2NO₂(g). In the endothermic reaction above, more product formation will be favoured by",
+          "has_diagram": false,
+          "options": {
+            "A": "a constant volume",
+            "B": "an increase in pressure",
+            "C": "a decrease in pressure",
+            "D": "a decrease in volume"
+          },
+          "correct_answer": "C",
+          "explanation": "1 mol -> 2 mol gas: a decrease in pressure shifts equilibrium right."
+        },
+        {
+          "question_number": 43,
+          "exam_reference": "2004:Q30",
+          "question": "Which of the following shows little or no net reaction when the volume of the system is decreased?",
+          "has_diagram": false,
+          "options": {
+            "A": "H₂(g) + I₂(g) ⇌ 2HI(g)",
+            "B": "2NO₂(g) ⇌ N₂O₄(g)",
+            "C": "PCl₅(g) ⇌ PCl₃(g) + Cl₂(g)",
+            "D": "2O₃(g) ⇌ 3O₂(g)"
+          },
+          "correct_answer": "A",
+          "explanation": "See Q25. Equal moles of gas on both sides."
+        },
+        {
+          "question_number": 44,
+          "exam_reference": "2005:Q8",
+          "question": "N₂(g) + 3H₂(g) ⇌ 2NH₃(g); ΔH = -90 kJ. In the equation above, the yield of ammonia can be decreased by",
+          "has_diagram": false,
+          "options": {
+            "A": "adding a catalyst",
+            "B": "removing ammonia as it is formed",
+            "C": "increasing the pressure",
+            "D": "increasing the temperature"
+          },
+          "correct_answer": "D",
+          "explanation": "Increasing temperature shifts the exothermic equilibrium to the left, reducing NH₃ yield."
+        },
+        {
+          "question_number": 45,
+          "exam_reference": "2005:Q12",
+          "question": "NH₄Cl(s) ⇌ NH₃(g) + HCl(g). The reaction above can only attain equilibrium if",
+          "has_diagram": false,
+          "options": {
+            "A": "it is in a closed system",
+            "B": "it is in an open system",
+            "C": "one of the products is removed",
+            "D": "a gaseous reactant is added"
+          },
+          "correct_answer": "A",
+          "explanation": "Equilibrium involving gases can only be established in a closed system."
+        },
+        {
+          "question_number": 46,
+          "exam_reference": "2006:Q38",
+          "question": "Dynamic equilibrium describes a situation where",
+          "has_diagram": false,
+          "options": {
+            "A": "a reaction gives back the reactants",
+            "B": "reactants are converted to products",
+            "C": "the concentration of reactants and products is equal",
+            "D": "both forward and reverse reactions proceed at the same rate"
+          },
+          "correct_answer": "D",
+          "explanation": "At dynamic equilibrium, forward rate equals reverse rate."
+        },
+        {
+          "question_number": 47,
+          "exam_reference": "2007:Q28",
+          "question": "H₃PO₄(aq) + H₂O(l) ⇌ H₂PO₄⁻(aq) + H₃O⁺(aq); ΔH = -13 kJ at 298K. In the reaction above, an increase in temperature would",
+          "has_diagram": false,
+          "options": {
+            "A": "favour the forward reaction",
+            "B": "favour the reverse reaction",
+            "C": "have no effect on the reaction",
+            "D": "slow down the reverse reaction"
+          },
+          "correct_answer": "B",
+          "explanation": "Exothermic forward reaction -> higher T favours the reverse reaction."
+        },
+        {
+          "question_number": 48,
+          "exam_reference": "2007:Q29",
+          "question": "Cu²⁺(aq) + 4NH₃(g) ⇌ [Cu(NH₃)₄]²⁺(aq). In the reaction above, what is the effect of precipitating Cu²⁺ as CuS(s)?",
+          "has_diagram": false,
+          "options": {
+            "A": "there will be no effect",
+            "B": "the equilibrium will shift to the right",
+            "C": "more NH₃(g) will be generated",
+            "D": "NH₃(g) concentration will decrease"
+          },
+          "correct_answer": "C",
+          "explanation": "Removing reactant Cu²⁺ shifts equilibrium left, generating more NH₃."
+        },
+        {
+          "question_number": 49,
+          "exam_reference": "2008:Q30",
+          "question": "N₂O₄(g) ⇌ 2NO₂(g). In the reaction above, the equilibrium constant is",
+          "has_diagram": false,
+          "options": {
+            "A": "[NO₂] / [N₂O₄]",
+            "B": "[2NO₂] / [N₂O₄]",
+            "C": "[N₂O₄] / [NO₂]²",
+            "D": "[NO₂]² / [N₂O₄]"
+          },
+          "correct_answer": "D",
+          "explanation": "K = [NO₂]² / [N₂O₄]."
+        },
+        {
+          "question_number": 50,
+          "exam_reference": "2009:Q29",
+          "question": "CuO(s) + H₂(g) ⇌ Cu(s) + H₂O(l). What is the effect of increasing the pressure on the equilibrium reaction above?",
+          "has_diagram": false,
+          "options": {
+            "A": "the equilibrium is shifted to the left",
+            "B": "the equilibrium is shifted to the right",
+            "C": "there is no effect",
+            "D": "more H₂ is produced"
+          },
+          "correct_answer": "B",
+          "explanation": "1 mol gas (H₂) on LHS vs 0 mol gas on RHS -> higher pressure shifts right."
+        },
+        {
+          "question_number": 51,
+          "exam_reference": "2009:Q30",
+          "question": "The equilibrium of an endothermic reaction which proceeds with an increase in volume can be shifted in the reverse direction by",
+          "has_diagram": false,
+          "options": {
+            "A": "increasing the temperature and decreasing the pressure",
+            "B": "increasing the pressure and increasing the temperature",
+            "C": "decreasing the temperature and increasing the pressure",
+            "D": "decreasing the pressure and decreasing the temperature"
+          },
+          "correct_answer": "C",
+          "explanation": "Reverse direction is exothermic (favoured by decreasing T) and decreases volume (favoured by increasing P). (Book key prints 51A for forward direction)."
+        },
+        {
+          "question_number": 52,
+          "exam_reference": "2010:Q30",
+          "question": "2H₂(g) + O₂(g) ⇌ 2H₂O(g); ΔH = -ve. What happens to the equilibrium constant of the reaction above if the temperature is increased?",
+          "has_diagram": false,
+          "options": {
+            "A": "it becomes zero",
+            "B": "it decreases",
+            "C": "it increases",
+            "D": "it is unaffected"
+          },
+          "correct_answer": "B",
+          "explanation": "Higher T shifts exothermic equilibrium left, decreasing K."
+        },
+        {
+          "question_number": 53,
+          "exam_reference": "2011:Q30",
+          "question": "N₂O₄(g) ⇌ 2NO₂(g); ΔH = +ve. In the reaction above, an increase in temperature will",
+          "has_diagram": false,
+          "options": {
+            "A": "decrease the value of the equilibrium constant",
+            "B": "increase the reactant production",
+            "C": "shift the equilibrium to the left",
+            "D": "increase the value of the equilibrium constant"
+          },
+          "correct_answer": "D",
+          "explanation": "Higher T shifts endothermic equilibrium right, increasing K."
+        },
+        {
+          "question_number": 54,
+          "exam_reference": "2012:Q30",
+          "question": "2CO(g) + O₂(g) ⇌ 2CO₂(g). In the reaction above, high pressure will favour the forward reaction because",
+          "has_diagram": false,
+          "options": {
+            "A": "high pressure favours gas formation",
+            "B": "the reaction is in dynamic equilibrium",
+            "C": "the reaction is exothermic",
+            "D": "the process occurs with a decrease in volume"
+          },
+          "correct_answer": "D",
+          "explanation": "3 volumes of gas decrease to 2 volumes -> high pressure favours the forward reaction."
+        },
+        {
+          "question_number": 55,
+          "exam_reference": "2013:Q30",
+          "question": "2SO₂(g) + O₂(g) ⇌ 2SO₃(g); ΔH = -395.7 kJ mol⁻¹. In the reaction above, the concentration of SO₃ can be increased by",
+          "has_diagram": false,
+          "options": {
+            "A": "the addition of catalyst",
+            "B": "decreasing the pressure",
+            "C": "decreasing the temperature",
+            "D": "increasing the temperature"
+          },
+          "correct_answer": "C",
+          "explanation": "Decreasing temperature favours the exothermic forward reaction."
+        },
+        {
+          "question_number": 56,
+          "exam_reference": "2013:Q31",
+          "question": "3Fe(s) + 4H₂O(g) ⇌ Fe₃O₄(s) + 4H₂(g). The equilibrium constant K of the reaction above is represented as",
+          "has_diagram": false,
+          "options": {
+            "A": "[Fe]³[H₂O]⁴ / ([Fe₃O₄][H₂]⁴)",
+            "B": "[Fe₃O₄][H₂]⁴ / ([Fe]³[H₂O]⁴)",
+            "C": "[H₂O]⁴ / [H₂]⁴",
+            "D": "[H₂]⁴ / [H₂O]⁴"
+          },
+          "correct_answer": "D",
+          "explanation": "Pure solids (Fe, Fe₃O₄) are omitted -> K = [H₂]⁴ / [H₂O]⁴."
+        },
+        {
+          "question_number": 57,
+          "exam_reference": "2014:Q30",
+          "question": "In an equilibrium reaction, which of the following conditions indicates that maximum yield of the product will be obtained?",
+          "has_diagram": false,
+          "options": {
+            "A": "ΔH = TΔS",
+            "B": "ΔH > TΔS",
+            "C": "equilibrium constant is less than zero",
+            "D": "equilibrium constant is very large"
+          },
+          "correct_answer": "D",
+          "explanation": "A very large K means [products] >> [reactants]."
+        },
+        {
+          "question_number": 58,
+          "exam_reference": "2014:Q31",
+          "question": "Cr₂O₇²⁻(aq) + H₂O(l) ⇌ 2CrO₄²⁻(aq) + 2H⁺(aq). What happens to the reaction above when the hydrogen ion concentration is increased?",
+          "has_diagram": false,
+          "options": {
+            "A": "the reaction will not proceed",
+            "B": "the equilibrium position will shift to the right",
+            "C": "the equilibrium position will shift to the left",
+            "D": "more of the products will be formed"
+          },
+          "correct_answer": "C",
+          "explanation": "Adding product H⁺ shifts equilibrium to the left."
+        }
+      ]
+    },
+    {
+      "chapter": 15,
+      "title": "NUCLEAR CHEMISTRY, RADIOACTIVITY, NUCLEAR REACTIONS",
+      "total_questions": 19,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "1992:Q11",
+          "question": "¹⁴₇N + X -> ¹⁷₈O + ¹₁H. In the above reaction, X is a",
+          "has_diagram": false,
+          "options": {
+            "A": "Neutron",
+            "B": "Helium atom (α-particle)",
+            "C": "Lithium atom",
+            "D": "Deuterium atom"
+          },
+          "correct_answer": "B",
+          "explanation": "Mass: 14 + a = 18 => a = 4; Atomic no: 7 + b = 9 => b = 2 -> ⁴₂He."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "1998:Q12",
+          "question": "If an element X of atomic number Z and mass number Y is irradiated by an intense concentration of neutrons, the relevant nuclear equation is",
+          "has_diagram": false,
+          "options": {
+            "A": "ʸ_zX + ¹₀n -> ʸ⁺¹_z⁺¹X",
+            "B": "ʸ_zX + ¹₀n -> ʸ⁺¹_zX",
+            "C": "ʸ_zX + ¹₀n -> ʸ_z⁺¹X",
+            "D": "ʸ_zX + 2¹₀n -> ʸ⁺¹_zX"
+          },
+          "correct_answer": "B",
+          "explanation": "Capturing a neutron (¹₀n) increases mass number by 1 while atomic number Z remains unchanged."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "2000:Q10",
+          "question": "The knowledge of half-life can be used to",
+          "has_diagram": false,
+          "options": {
+            "A": "create an element",
+            "B": "split an element",
+            "C": "detect an element",
+            "D": "irradiate an element"
+          },
+          "correct_answer": "C",
+          "explanation": "Each radioisotope has a unique characteristic half-life used to identify/detect it."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "2001:Q6",
+          "question": "Cancerous growths are cured by exposure to",
+          "has_diagram": false,
+          "options": {
+            "A": "γ-rays",
+            "B": "β-rays",
+            "C": "α-rays",
+            "D": "X-rays"
+          },
+          "correct_answer": "A",
+          "explanation": "Gamma rays from Cobalt-60 are used in radiotherapy to destroy cancer cells."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "2002:Q21",
+          "question": "¹⁴₆C -> X + β. X in the equation above represents",
+          "has_diagram": false,
+          "options": {
+            "A": "¹⁴₆C",
+            "B": "¹⁴₇N",
+            "C": "¹⁴₅B",
+            "D": "¹³₆C"
+          },
+          "correct_answer": "B",
+          "explanation": "Beta decay (⁰₋₁e) increases atomic number by 1: 6 -> 7 (¹⁴₇N)."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "2003:Q11",
+          "question": "When cathode rays are deflected onto the electrode of an electrometer, the instrument becomes",
+          "has_diagram": false,
+          "options": {
+            "A": "negatively charged",
+            "B": "positively charged",
+            "C": "neutral",
+            "D": "bipolar"
+          },
+          "correct_answer": "A",
+          "explanation": "Cathode rays are streams of negatively charged electrons."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "2004:Q10",
+          "question": "²²⁶₈₈Ra -> ˣ₈₆Rn + α-particle. What is the value of x in the nuclear reaction above?",
+          "has_diagram": false,
+          "options": {
+            "A": "220",
+            "B": "222",
+            "C": "226",
+            "D": "227"
+          },
+          "correct_answer": "B",
+          "explanation": "x + 4 = 226 => x = 222."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "2005:Q19",
+          "question": "I. Treatment of cancer II. Detection of leakages in water mains III. Detection of ages of ancient tools IV. Preparation of drugs. Which combination refers to the uses of radioactive isotopes?",
+          "has_diagram": false,
+          "options": {
+            "A": "I, II, and III",
+            "B": "I, II, III, and IV",
+            "C": "II and IV",
+            "D": "I and II"
+          },
+          "correct_answer": "A",
+          "explanation": "Radioisotopes are used in cancer therapy, leak detection, and carbon dating, not drug preparation."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "2006:Q14",
+          "question": "Nuclear fission involves the splitting of a heavy element into two nuclei of",
+          "has_diagram": false,
+          "options": {
+            "A": "equal masses with a release of energy",
+            "B": "nearly equal masses with a release of energy and radiation",
+            "C": "equal masses with a release of energy and radiation",
+            "D": "unequal masses without any release of energy"
+          },
+          "correct_answer": "B",
+          "explanation": "Fission splits a heavy nucleus into two lighter nuclei of nearly equal masses plus neutrons, energy, and radiation."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "2008:Q11",
+          "question": "²³₁₁Na + ¹₀n -> ²⁴₁₁Na. The reaction above is an example of",
+          "has_diagram": false,
+          "options": {
+            "A": "nuclear fission",
+            "B": "nuclear fusion",
+            "C": "artificial transmutation",
+            "D": "beta decay"
+          },
+          "correct_answer": "C",
+          "explanation": "Bombarding stable ²³Na with neutrons to form radioactive ²⁴Na is artificial transmutation."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "2009:Q9",
+          "question": "Cathode rays cause an object placed behind a perforated anode to cast a shadow on the screen. This observation shows that the rays",
+          "has_diagram": false,
+          "options": {
+            "A": "are positively charged",
+            "B": "are negatively charged",
+            "C": "have mass",
+            "D": "travel in straight lines"
+          },
+          "correct_answer": "D",
+          "explanation": "Casting a sharp shadow proves rectilinear propagation (travel in straight lines)."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "2010:Q11",
+          "question": "²₁D + ³₁T -> ⁴₂He + ¹₀n + energy. The reaction above illustrates",
+          "has_diagram": false,
+          "options": {
+            "A": "artificial transmutation",
+            "B": "nuclear fusion",
+            "C": "nuclear fission",
+            "D": "alpha decay"
+          },
+          "correct_answer": "B",
+          "explanation": "Two light nuclei (deuterium and tritium) combine into a heavier nucleus (helium) -> nuclear fusion."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "2011:Q12",
+          "question": "The arrangement of particles in crystal lattices can be studied using",
+          "has_diagram": false,
+          "options": {
+            "A": "α-ray",
+            "B": "γ-ray",
+            "C": "β-ray",
+            "D": "X-ray"
+          },
+          "correct_answer": "D",
+          "explanation": "X-ray diffraction is used to study crystal lattice structures."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "2012:Q12",
+          "question": "Which of the following is used to study the arrangement of particles in crystal lattices?",
+          "has_diagram": false,
+          "options": {
+            "A": "alpha-particles",
+            "B": "beta-particles",
+            "C": "gamma-ray",
+            "D": "X-ray"
+          },
+          "correct_answer": "D",
+          "explanation": "See Q13. X-ray."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "2013:Q6",
+          "question": "The radioisotope used in industrial radiography for the rapid checking of faults in welds and castings is",
+          "has_diagram": false,
+          "options": {
+            "A": "iodine-131",
+            "B": "carbon-14",
+            "C": "phosphorus-32",
+            "D": "cobalt-60"
+          },
+          "correct_answer": "D",
+          "explanation": "Cobalt-60 emits penetrating gamma rays used in industrial radiography."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "2013:Q8",
+          "question": "The radioactive emission with the least ionization power is",
+          "has_diagram": false,
+          "options": {
+            "A": "β-particles",
+            "B": "α-particles",
+            "C": "X-rays",
+            "D": "γ-rays"
+          },
+          "correct_answer": "D",
+          "explanation": "γ-rays have the lowest ionizing power and highest penetrating power."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "2014:Q10",
+          "question": "The radiation used in studying the arrangement of particles in giant organic molecules is",
+          "has_diagram": false,
+          "options": {
+            "A": "α-particles",
+            "B": "X-rays",
+            "C": "β-particles",
+            "D": "γ-rays"
+          },
+          "correct_answer": "B",
+          "explanation": "X-ray crystallography/diffraction."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "2015:Q34",
+          "question": "²³⁴₉₀Th -> ˣ_yPa + ⁰₋₁e. In the reaction above, x and y respectively are",
+          "has_diagram": false,
+          "options": {
+            "A": "234 and 91",
+            "B": "235 and 90",
+            "C": "233 and 89",
+            "D": "230 and 86"
+          },
+          "correct_answer": "A",
+          "explanation": "Beta decay: mass stays 234, atomic number increases 90 -> 91."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "2015:Q45",
+          "question": "¹⁴₇N + X -> ¹⁷₈O + ¹₁H. In the reaction above, X is a",
+          "has_diagram": false,
+          "options": {
+            "A": "lithium atom",
+            "B": "neutron",
+            "C": "helium atom",
+            "D": "deuterium atom"
+          },
+          "correct_answer": "C",
+          "explanation": "See Q1. Helium nucleus (⁴₂He)."
+        }
+      ]
+    },
+    {
+      "chapter": 16,
+      "title": "NON-METALS I: HYDROGEN, OXYGEN, CARBON, PHOSPHORUS",
+      "total_questions": 76,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "1978:Q3",
+          "question": "Zinc oxide is a",
+          "has_diagram": false,
+          "options": {
+            "A": "basic oxide",
+            "B": "acidic oxide",
+            "C": "amphoteric oxide",
+            "D": "neutral oxide",
+            "E": "reactive oxide"
+          },
+          "correct_answer": "C",
+          "explanation": "ZnO reacts with both acids and bases to form salts -> amphoteric oxide."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "1978:Q16",
+          "question": "Which of the following metals cannot replace hydrogen from water or steam?",
+          "has_diagram": false,
+          "options": {
+            "A": "sodium",
+            "B": "magnesium",
+            "C": "iron",
+            "D": "calcium",
+            "E": "copper"
+          },
+          "correct_answer": "E",
+          "explanation": "Copper is below hydrogen in the electrochemical series."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "1979:Q6",
+          "question": "When carbon dioxide is bubbled into limewater a white precipitate is formed. If the passage of the gas is continued the precipitate disappears. The reason for this is",
+          "has_diagram": false,
+          "options": {
+            "A": "calcium carbonate is formed which gradually dissolves",
+            "B": "calcium hydrogen carbonate is precipitated and then dissolves",
+            "C": "calcium carbonate is formed which on reaction with further carbon dioxide forms soluble calcium hydrogen carbonate",
+            "D": "concentration of the solution has occurred with the deposition of calcium hydroxide",
+            "E": "the solution has become saturated and solid carbon dioxide has been deposited"
+          },
+          "correct_answer": "C",
+          "explanation": "CaCO₃(s) + H₂O(l) + CO₂(g) -> Ca(HCO₃)₂(aq) (soluble)."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "1979:Q12",
+          "question": "Which of the following contains two amphoteric oxides?",
+          "has_diagram": false,
+          "options": {
+            "A": "sodium oxide, zinc oxide, magnesium oxide",
+            "B": "aluminium oxide, calcium oxide, zinc oxide",
+            "C": "potassium oxide, lithium oxide, carbon dioxide",
+            "D": "silver oxide, lead oxide, sodium oxide",
+            "E": "sulphur dioxide, aluminium oxide, carbon monoxide"
+          },
+          "correct_answer": "B",
+          "explanation": "Al₂O₃ and ZnO are both amphoteric oxides."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "1979:Q16",
+          "question": "When ammonium, potassium and calcium carbonates are separately heated,",
+          "has_diagram": false,
+          "options": {
+            "A": "none of them will decompose",
+            "B": "each of them will decompose to give carbon dioxide and the respective oxide",
+            "C": "ammonium carbonate and potassium carbonate will not decompose",
+            "D": "only ammonium carbonate and calcium carbonate will decompose to carbon dioxide and the respective oxide",
+            "E": "ammonium carbonate will decompose to give carbon dioxide, water and ammonia"
+          },
+          "correct_answer": "E",
+          "explanation": "(NH₄)₂CO₃ -> 2NH₃ + H₂O + CO₂."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "1979:Q25",
+          "question": "Which of these compounds will NOT give oxygen gas on heating?",
+          "has_diagram": false,
+          "options": {
+            "A": "manganese dioxide",
+            "B": "hydrogen peroxide",
+            "C": "zinc nitrate",
+            "D": "sodium nitrate",
+            "E": "ammonium nitrate"
+          },
+          "correct_answer": "E",
+          "explanation": "NH₄NO₃ decomposes to N₂O and H₂O (no O₂). (Note: Book key prints 6A, as MnO₂ is only a catalyst at lab temperatures)."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "1981:Q2",
+          "question": "When a bottle of coca-cola is opened, bubbles of gas evolve. The gas is",
+          "has_diagram": false,
+          "options": {
+            "A": "hydrogen",
+            "B": "carbon monoxide",
+            "C": "carbon dioxide",
+            "D": "sulphur dioxide",
+            "E": "chlorine"
+          },
+          "correct_answer": "C",
+          "explanation": "Carbonated drinks contain dissolved CO₂ under pressure."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "1981:Q5",
+          "question": "When a glowing splint is inserted in the mouth of a jar containing a gas, the splint is extinguished. The gas gives a white precipitate when passed into barium hydroxide. The gas is",
+          "has_diagram": false,
+          "options": {
+            "A": "methane",
+            "B": "hydrogen chloride",
+            "C": "hydrogen",
+            "D": "nitrogen",
+            "E": "carbon dioxide"
+          },
+          "correct_answer": "E",
+          "explanation": "CO₂ extinguishes a glowing splint and forms white BaCO₃ with Ba(OH)₂."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "1982:Q9",
+          "question": "In the preparation of carbon monoxide by heating ethanedioic acid with concentrated sulphuric acid, the concentrated sulphuric acid acts as",
+          "has_diagram": false,
+          "options": {
+            "A": "an oxidizing agent",
+            "B": "a reducing agent",
+            "C": "a dehydrating agent",
+            "D": "a reaction medium",
+            "E": "a catalyst"
+          },
+          "correct_answer": "C",
+          "explanation": "Conc. H₂SO₄ removes H₂O from H₂C₂O₄ to yield CO and CO₂."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "1982:Q33",
+          "question": "An amphoteric oxide is an",
+          "has_diagram": false,
+          "options": {
+            "A": "amorphous oxide of a metal",
+            "B": "amorphous oxide of a non-metal",
+            "C": "oxide that is insoluble in water",
+            "D": "oxide that behaves both as a base as well as an acid",
+            "E": "oxide that loses its oxygen on sublimation"
+          },
+          "correct_answer": "D",
+          "explanation": "Amphoteric oxides react with both acids and bases."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "1983:Q31",
+          "question": "Which of the following pairs of gases will NOT react further with oxygen at a temperature between 30°C and 400°C?",
+          "has_diagram": false,
+          "options": {
+            "A": "SO₂ and NH₃",
+            "B": "CO₂ and H₂",
+            "C": "NO₂ and SO₃",
+            "D": "SO₃ and NO",
+            "E": "CO and H₂"
+          },
+          "correct_answer": "C",
+          "explanation": "NO₂ and SO₃ are already in their highest common oxidation states and do not react further with O₂."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "1983:Q44",
+          "question": "Liquid X reacts with sodium trioxocarbonate(IV) (Na₂CO₃) to give a gas which turns lime water [printed calcium chloride] milky. X is",
+          "has_diagram": false,
+          "options": {
+            "A": "Na₂SO₄",
+            "B": "KI",
+            "C": "an alkali",
+            "D": "an acid",
+            "E": "a hydrocarbon"
+          },
+          "correct_answer": "D",
+          "explanation": "Acids react with carbonates to liberate CO₂."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "1983:Q45",
+          "question": "Which of the following statements is FALSE?",
+          "has_diagram": false,
+          "options": {
+            "A": "Copper(II) ion can be reduced to copper(I) ion by hydrochloric acid and zinc",
+            "B": "Sodium metal dissolves in water giving oxygen",
+            "C": "Nitrogen is insoluble in water",
+            "D": "Carbon dioxide is soluble in water",
+            "E": "Lead has a higher atomic weight than copper"
+          },
+          "correct_answer": "B",
+          "explanation": "Sodium reacts with water to liberate hydrogen (H₂), not oxygen."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "1984:Q20",
+          "question": "Lime-water, which is used in the laboratory for the detection of carbon(IV) oxide, is an aqueous solution of",
+          "has_diagram": false,
+          "options": {
+            "A": "Ca(OH)₂",
+            "B": "CaCO₃",
+            "C": "Ca(HCO₃)₂",
+            "D": "CaSO₄",
+            "E": "Na₂CO₃"
+          },
+          "correct_answer": "A",
+          "explanation": "Lime-water is aqueous calcium hydroxide, Ca(OH)₂."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "1984:Q23",
+          "question": "Which of the following statements is NOT true of carbon monoxide?",
+          "has_diagram": false,
+          "options": {
+            "A": "CO is poisonous",
+            "B": "CO is readily oxidized at room temperature by air to form CO₂",
+            "C": "CO may be prepared by reducing CO₂ with coke heated to about 1000°C",
+            "D": "CO may be prepared by heating charcoal with a limited amount of O₂",
+            "E": "CO is a good reducing agent"
+          },
+          "correct_answer": "B",
+          "explanation": "CO requires ignition/high temperature to burn in air to CO₂; it is not oxidized at room temperature."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "1984:Q24",
+          "question": "From the reactions: ZnO + Na₂O -> Na₂ZnO₂; ZnO + CO₂ -> ZnCO₃, it may be concluded that zinc oxide is",
+          "has_diagram": false,
+          "options": {
+            "A": "neutral",
+            "B": "basic",
+            "C": "acidic",
+            "D": "amphoteric",
+            "E": "a mixture"
+          },
+          "correct_answer": "D",
+          "explanation": "ZnO reacts with both a basic oxide (Na₂O) and an acidic oxide (CO₂) -> amphoteric."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "1984:Q25",
+          "question": "An example of a neutral oxide is",
+          "has_diagram": false,
+          "options": {
+            "A": "Al₂O₃",
+            "B": "NO₂",
+            "C": "CO₂",
+            "D": "CO",
+            "E": "SO₂"
+          },
+          "correct_answer": "D",
+          "explanation": "CO, H₂O, NO, and N₂O are neutral oxides."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "1984:Q39",
+          "question": "Nitrogen can best be obtained from a mixture of oxygen and nitrogen by passing the mixture over",
+          "has_diagram": false,
+          "options": {
+            "A": "potassium hydroxide",
+            "B": "heated gold",
+            "C": "heated magnesium",
+            "D": "heated phosphorus",
+            "E": "calcium chloride"
+          },
+          "correct_answer": "D",
+          "explanation": "Heated phosphorus removes O₂ as P₄O₁₀ without reacting with N₂ (unlike Mg which forms Mg₃N₂)."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "1984:Q46",
+          "question": "A piece of sea shell, when dropped into a dilute solution of hydrochloric acid, produces a colourless, odourless gas, which turns clear limewater milky. The shell contains",
+          "has_diagram": false,
+          "options": {
+            "A": "sodium chloride",
+            "B": "ammonium nitrate",
+            "C": "calcium carbonate",
+            "D": "calcium chloride",
+            "E": "magnesium chloride"
+          },
+          "correct_answer": "C",
+          "explanation": "CaCO₃ + 2HCl -> CaCl₂ + H₂O + CO₂."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "1985:Q2",
+          "question": "Which of the following conducts electricity?",
+          "has_diagram": false,
+          "options": {
+            "A": "Sulphur",
+            "B": "Graphite",
+            "C": "Diamond",
+            "D": "Red phosphorus",
+            "E": "Yellow phosphorus"
+          },
+          "correct_answer": "B",
+          "explanation": "Graphite has delocalized mobile electrons and conducts electricity."
+        },
+        {
+          "question_number": 21,
+          "exam_reference": "1985:Q32",
+          "question": "The neutralization reaction between NaOH solution and nitrogen(IV) oxide (NO₂) produces water and",
+          "has_diagram": false,
+          "options": {
+            "A": "NaNO₂ and NaNO₃",
+            "B": "NaNO₃ and HNO₃",
+            "C": "NaNO₂",
+            "D": "NaNO₃",
+            "E": "Na₂N₂O₂"
+          },
+          "correct_answer": "A",
+          "explanation": "NO₂ is a mixed acid anhydride: 2NO₂ + 2NaOH -> NaNO₂ + NaNO₃ + H₂O."
+        },
+        {
+          "question_number": 22,
+          "exam_reference": "1985:Q40",
+          "question": "Which of the following substances is the most abundant in the universe?",
+          "has_diagram": false,
+          "options": {
+            "A": "Carbon",
+            "B": "Air",
+            "C": "Water",
+            "D": "Oxygen",
+            "E": "Hydrogen"
+          },
+          "correct_answer": "E",
+          "explanation": "Hydrogen is the most abundant element in the universe (note: book key says D for Earth's crust)."
+        },
+        {
+          "question_number": 23,
+          "exam_reference": "1985:Q45",
+          "question": "When marble is heated to 1473K, another white solid is obtained which reacts vigorously with water to give an alkaline solution. The solution contains",
+          "has_diagram": false,
+          "options": {
+            "A": "NaOH",
+            "B": "KOH",
+            "C": "Mg(OH)₂",
+            "D": "Zn(OH)₂",
+            "E": "Ca(OH)₂"
+          },
+          "correct_answer": "E",
+          "explanation": "CaCO₃ -> CaO + CO₂; CaO + H₂O -> Ca(OH)₂."
+        },
+        {
+          "question_number": 24,
+          "exam_reference": "1986:Q23",
+          "question": "When steam is passed through red hot carbon, which of the following are produced?",
+          "has_diagram": false,
+          "options": {
+            "A": "Hydrogen, oxygen and carbon(IV) oxide",
+            "B": "Hydrogen and carbon(IV) oxide",
+            "C": "Hydrogen and carbon(II) oxide",
+            "D": "Hydrogen and trioxocarbonate(IV) acid"
+          },
+          "correct_answer": "C",
+          "explanation": "C(s) + H₂O(g) -> CO(g) + H₂(g) (water gas)."
+        },
+        {
+          "question_number": 25,
+          "exam_reference": "1986:Q28",
+          "question": "Which of the following will react further with oxygen to form a higher oxide?",
+          "has_diagram": false,
+          "options": {
+            "A": "NO and H₂O",
+            "B": "CO and CO₂",
+            "C": "SO₂ and NO",
+            "D": "CO₂ and H₂O"
+          },
+          "correct_answer": "C",
+          "explanation": "SO₂ -> SO₃ and NO -> NO₂."
+        },
+        {
+          "question_number": 26,
+          "exam_reference": "1988:Q30",
+          "question": "Which of the following is used in fire extinguishers?",
+          "has_diagram": false,
+          "options": {
+            "A": "Carbon(II) oxide",
+            "B": "Carbon(IV) oxide",
+            "C": "Sulphur(IV) oxide",
+            "D": "Ammonia"
+          },
+          "correct_answer": "B",
+          "explanation": "CO₂ is denser than air and does not support combustion."
+        },
+        {
+          "question_number": 27,
+          "exam_reference": "1988:Q32",
+          "question": "Carbon(II) oxide may be collected as shown above [over water] because it",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Gas jar inverted over water, with carbon(II) oxide led into it through a delivery tube from a generating flask.",
+          "options": {
+            "A": "is heavier than air",
+            "B": "is less dense than air",
+            "C": "is insoluble in water",
+            "D": "burns in oxygen to form carbon(IV) oxide"
+          },
+          "correct_answer": "C",
+          "explanation": "CO is practically insoluble in water and has almost the same density as air."
+        },
+        {
+          "question_number": 28,
+          "exam_reference": "1988:Q50",
+          "question": "What process would coal undergo to give coal gas, coal tar, ammoniacal liquor and coke?",
+          "has_diagram": false,
+          "options": {
+            "A": "Steam distillation",
+            "B": "Destructive distillation",
+            "C": "Liquefaction",
+            "D": "Hydrolysis"
+          },
+          "correct_answer": "B",
+          "explanation": "Heating coal strongly in the absence of air is destructive distillation."
+        },
+        {
+          "question_number": 29,
+          "exam_reference": "1989:Q20",
+          "question": "ZnO dissolves in sodium hydroxide solution and mineral acid solution to give soluble products in each case. ZnO is therefore referred to as",
+          "has_diagram": false,
+          "options": {
+            "A": "an allotropic acid",
+            "B": "an amphoteric oxide",
+            "C": "a peroxide",
+            "D": "a dioxide"
+          },
+          "correct_answer": "B",
+          "explanation": "Amphoteric oxide."
+        },
+        {
+          "question_number": 30,
+          "exam_reference": "1989:Q32",
+          "question": "Some products of destructive distillation of coal are",
+          "has_diagram": false,
+          "options": {
+            "A": "carbon(IV) oxide and ethanoic acid",
+            "B": "trioxocarbonate(IV) acid and methanoic acid",
+            "C": "producer gas and water gas",
+            "D": "coke and ammoniacal liquor"
+          },
+          "correct_answer": "D",
+          "explanation": "See Q28. Coke, coal tar, coal gas, and ammoniacal liquor."
+        },
+        {
+          "question_number": 31,
+          "exam_reference": "1990:Q34",
+          "question": "A metallic oxide which reacts with both HCl and NaOH to give salt and water only can be classified as",
+          "has_diagram": false,
+          "options": {
+            "A": "an acidic oxide",
+            "B": "a basic oxide",
+            "C": "a neutral oxide",
+            "D": "an amphoteric oxide"
+          },
+          "correct_answer": "D",
+          "explanation": "Amphoteric oxide."
+        },
+        {
+          "question_number": 32,
+          "exam_reference": "1990:Q36",
+          "question": "Coal fire should not be used in poorly ventilated rooms because",
+          "has_diagram": false,
+          "options": {
+            "A": "of the accumulation of CO₂ which causes deep sleep",
+            "B": "it is usually too hot",
+            "C": "of the accumulation of CO which causes suffocation",
+            "D": "it removes most of the gases in the room"
+          },
+          "correct_answer": "C",
+          "explanation": "Incomplete combustion produces toxic CO which binds to haemoglobin, causing suffocation."
+        },
+        {
+          "question_number": 33,
+          "exam_reference": "1991:Q33",
+          "question": "Which of the following salts can be melted without decomposition?",
+          "has_diagram": false,
+          "options": {
+            "A": "Na₂CO₃",
+            "B": "CaCO₃",
+            "C": "MgCO₃",
+            "D": "ZnCO₃"
+          },
+          "correct_answer": "A",
+          "explanation": "Na₂CO₃ and K₂CO₃ are thermally stable and do not decompose on heating."
+        },
+        {
+          "question_number": 34,
+          "exam_reference": "1991:Q34",
+          "question": "Oxygen gas can be prepared by heating",
+          "has_diagram": false,
+          "options": {
+            "A": "ammonium trioxonitrate(V)",
+            "B": "ammonium dioxonitrate(III)",
+            "C": "potassium trioxonitrate(V)",
+            "D": "manganese(IV) oxide"
+          },
+          "correct_answer": "C",
+          "explanation": "2KNO₃ -> 2KNO₂ + O₂."
+        },
+        {
+          "question_number": 35,
+          "exam_reference": "1991:Q37",
+          "question": "Which of the following, in clear solution, forms a white precipitate when carbon(IV) oxide is bubbled into it for a short time?",
+          "has_diagram": false,
+          "options": {
+            "A": "KOH",
+            "B": "NaOH",
+            "C": "Ca(OH)₂",
+            "D": "Al(OH)₃"
+          },
+          "correct_answer": "C",
+          "explanation": "Lime water, Ca(OH)₂, forms white insoluble CaCO₃."
+        },
+        {
+          "question_number": 36,
+          "exam_reference": "1992:Q9",
+          "question": "The nucleus of the isotope tritium contains",
+          "has_diagram": false,
+          "options": {
+            "A": "two neutrons with no protons",
+            "B": "one neutron and one proton",
+            "C": "two neutrons and one proton",
+            "D": "two neutrons, one proton, and one electron"
+          },
+          "correct_answer": "C",
+          "explanation": "Tritium (³₁H) has 1 proton and 2 neutrons in its nucleus."
+        },
+        {
+          "question_number": 37,
+          "exam_reference": "1992:Q30",
+          "question": "Which of these statements is TRUE about carbon(IV) oxide?",
+          "has_diagram": false,
+          "options": {
+            "A": "It supports combustion",
+            "B": "It is strongly acidic in water",
+            "C": "It is very soluble in water",
+            "D": "It supports the burning of magnesium to produce magnesium oxide"
+          },
+          "correct_answer": "D",
+          "explanation": "Burning Mg is hot enough to decompose CO₂: 2Mg + CO₂ -> 2MgO + C."
+        },
+        {
+          "question_number": 38,
+          "exam_reference": "1993:Q33",
+          "question": "An experiment produces a gaseous mixture of carbon(IV) oxide and carbon(II) oxide. In order to obtain pure carbon(II) oxide, the gas mixture should be",
+          "has_diagram": false,
+          "options": {
+            "A": "passed over heated copper(II) oxide",
+            "B": "bubbled through concentrated tetraoxosulphate(VI) acid",
+            "C": "bubbled through sodium hydroxide solution",
+            "D": "bubbled through water"
+          },
+          "correct_answer": "C",
+          "explanation": "NaOH absorbs acidic CO₂, leaving neutral CO pure."
+        },
+        {
+          "question_number": 39,
+          "exam_reference": "1993:Q39",
+          "question": "Al₂O₃(s) + 3H₂SO₄(aq) -> Al₂(SO₄)₃(aq) + 3H₂O(l); Al₂O₃(s) + 2NaOH(aq) + 3H₂O(l) -> 2NaAl(OH)₄(aq). We can conclude from the equations above that Al₂O₃(s) is",
+          "has_diagram": false,
+          "options": {
+            "A": "an acidic oxide",
+            "B": "an amphoteric oxide",
+            "C": "a basic oxide",
+            "D": "a neutral oxide"
+          },
+          "correct_answer": "B",
+          "explanation": "Al₂O₃ reacts with both acid and alkali -> amphoteric oxide."
+        },
+        {
+          "question_number": 40,
+          "exam_reference": "1994:Q14",
+          "question": "Which of the following atoms represents deuterium? (Protons, Neutrons, Electrons)",
+          "has_diagram": false,
+          "options": {
+            "A": "1, 0, 0",
+            "B": "1, 0, 1",
+            "C": "1, 1, 1",
+            "D": "1, 2, 1"
+          },
+          "correct_answer": "C",
+          "explanation": "Deuterium (²₁H) has 1 proton, 1 neutron, and 1 electron."
+        },
+        {
+          "question_number": 41,
+          "exam_reference": "1994:Q27",
+          "question": "An acid anhydride is an oxide of a non-metal",
+          "has_diagram": false,
+          "options": {
+            "A": "which will not dissolve in water",
+            "B": "whose solution in water has pH greater than 7",
+            "C": "whose solution in water has a pH less than 7",
+            "D": "whose solution in water has a pH of 7"
+          },
+          "correct_answer": "C",
+          "explanation": "Dissolves in water to form an acid (pH < 7)."
+        },
+        {
+          "question_number": 42,
+          "exam_reference": "1994:Q34",
+          "question": "Which of these metals CANNOT replace hydrogen from alkaline solutions?",
+          "has_diagram": false,
+          "options": {
+            "A": "Aluminium",
+            "B": "Zinc",
+            "C": "Tin",
+            "D": "Iron"
+          },
+          "correct_answer": "D",
+          "explanation": "Al, Zn, and Sn are amphoteric and liberate H₂ from hot alkalis; Fe is not amphoteric."
+        },
+        {
+          "question_number": 43,
+          "exam_reference": "1995:Q34",
+          "question": "In the industrial production of hydrogen from natural gas, carbon(IV) oxide produced along with the hydrogen is removed by",
+          "has_diagram": false,
+          "options": {
+            "A": "washing under pressure",
+            "B": "passing the mixture into lime water",
+            "C": "using ammoniacal copper(I) chloride",
+            "D": "drying over phosphorus(V) oxide"
+          },
+          "correct_answer": "A",
+          "explanation": "CO₂ is removed industrially by washing with water under pressure (or alkali). (Book key: B)."
+        },
+        {
+          "question_number": 44,
+          "exam_reference": "1997:Q13",
+          "question": "200cm³ of air was passed over heated copper in a syringe several times to produce copper(II) oxide. When cooled, the final volume of air recorded was 158cm³. Estimate the percentage of oxygen in the air.",
+          "has_diagram": false,
+          "options": {
+            "A": "31%",
+            "B": "27%",
+            "C": "21%",
+            "D": "19%"
+          },
+          "correct_answer": "C",
+          "explanation": "[(200 - 158) / 200] × 100 = 21%."
+        },
+        {
+          "question_number": 45,
+          "exam_reference": "1997:Q31",
+          "question": "A compound that will NOT produce oxygen on heating is",
+          "has_diagram": false,
+          "options": {
+            "A": "potassium dioxonitrate(III)",
+            "B": "lead(IV) oxide",
+            "C": "potassium trioxochlorate(V)",
+            "D": "potassium trioxonitrate(V)"
+          },
+          "correct_answer": "A",
+          "explanation": "KNO₂ is already the stable decomposition product of KNO₃ and does not decompose further to yield O₂."
+        },
+        {
+          "question_number": 46,
+          "exam_reference": "1997:Q32",
+          "question": "Coal gas is made up of carbon(II) oxide, hydrogen and",
+          "has_diagram": false,
+          "options": {
+            "A": "nitrogen",
+            "B": "air",
+            "C": "argon",
+            "D": "methane"
+          },
+          "correct_answer": "D",
+          "explanation": "Coal gas consists mainly of H₂ (~50%), CH₄ (~30%), and CO (~10%)."
+        },
+        {
+          "question_number": 47,
+          "exam_reference": "1998:Q36",
+          "question": "The oxide that remains unchanged when heated in hydrogen is",
+          "has_diagram": false,
+          "options": {
+            "A": "CuO",
+            "B": "Fe₂O₃",
+            "C": "PbO₂",
+            "D": "ZnO"
+          },
+          "correct_answer": "D",
+          "explanation": "Zn is too high in the reactivity series for ZnO to be reduced by H₂."
+        },
+        {
+          "question_number": 48,
+          "exam_reference": "1999:Q32",
+          "question": "Hydrogen is used in oxy-hydrogen flames for melting metals because it",
+          "has_diagram": false,
+          "options": {
+            "A": "evolves a lot of heat when burnt",
+            "B": "combines explosively with oxygen",
+            "C": "is a very light gas",
+            "D": "is a rocket fuel"
+          },
+          "correct_answer": "A",
+          "explanation": "Combustion of H₂ in O₂ is highly exothermic (>2000°C)."
+        },
+        {
+          "question_number": 49,
+          "exam_reference": "2000:Q26",
+          "question": "Synthesis gas is a mixture of",
+          "has_diagram": false,
+          "options": {
+            "A": "CH₄ and H₂O",
+            "B": "CO and H₂",
+            "C": "CO₂ and H₂",
+            "D": "CH₄ and H₂"
+          },
+          "correct_answer": "B",
+          "explanation": "Synthesis gas (water gas) is a mixture of CO and H₂."
+        },
+        {
+          "question_number": 50,
+          "exam_reference": "2000:Q27",
+          "question": "A form of carbon used for absorbing poisonous gases and purification of noble gases is",
+          "has_diagram": false,
+          "options": {
+            "A": "carbon fibres",
+            "B": "animal charcoal",
+            "C": "wood charcoal",
+            "D": "carbon black"
+          },
+          "correct_answer": "C",
+          "explanation": "Wood charcoal is a strong adsorbent for poisonous gases (gas masks)."
+        },
+        {
+          "question_number": 51,
+          "exam_reference": "2000:Q38",
+          "question": "The refreshing and characteristic taste of soda water and other soft drinks is as a result of the presence in them of",
+          "has_diagram": false,
+          "options": {
+            "A": "soda",
+            "B": "carbon(II) oxide",
+            "C": "carbon(IV) oxide",
+            "D": "glucose"
+          },
+          "correct_answer": "C",
+          "explanation": "Dissolved CO₂ gives soft drinks their sharp refreshing taste."
+        },
+        {
+          "question_number": 52,
+          "exam_reference": "2001:Q24",
+          "question": "A metal M displaces zinc from zinc chloride solution. This shows that",
+          "has_diagram": false,
+          "options": {
+            "A": "M is more electronegative than zinc",
+            "B": "Zinc is above hydrogen in the series",
+            "C": "M is more electropositive than zinc",
+            "D": "Electrons flow from zinc to M"
+          },
+          "correct_answer": "C",
+          "explanation": "A more electropositive metal displaces a less electropositive one from its salt solution."
+        },
+        {
+          "question_number": 53,
+          "exam_reference": "2002:Q18",
+          "question": "The processes which return carbon(IV) oxide to the atmosphere include",
+          "has_diagram": false,
+          "options": {
+            "A": "Photosynthesis, decay and respiration",
+            "B": "Photosynthesis, respiration and transpiration",
+            "C": "Respiration, decay and combustion",
+            "D": "Ozone depletion, combustion and decay"
+          },
+          "correct_answer": "C",
+          "explanation": "Respiration, decay, and combustion all release CO₂ into the atmosphere."
+        },
+        {
+          "question_number": 54,
+          "exam_reference": "2002:Q26",
+          "question": "Hydrogen is readily released when dilute hydrochloric acid reacts with",
+          "has_diagram": false,
+          "options": {
+            "A": "Au",
+            "B": "Cu",
+            "C": "Na",
+            "D": "Ag"
+          },
+          "correct_answer": "C",
+          "explanation": "Only Na is above hydrogen in the activity series."
+        },
+        {
+          "question_number": 55,
+          "exam_reference": "2002:Q27",
+          "question": "The most important use of hydrogen is in the",
+          "has_diagram": false,
+          "options": {
+            "A": "hydrogenation of oils",
+            "B": "manufacture of methyl alcohol",
+            "C": "manufacture of ammonia",
+            "D": "manufacture of ethyl alcohol"
+          },
+          "correct_answer": "C",
+          "explanation": "Industrial manufacture of ammonia via the Haber process."
+        },
+        {
+          "question_number": 56,
+          "exam_reference": "2004:Q31",
+          "question": "The allotrope of carbon used in the decolourization of sugar is",
+          "has_diagram": false,
+          "options": {
+            "A": "graphite",
+            "B": "soot",
+            "C": "charcoal",
+            "D": "lampblack"
+          },
+          "correct_answer": "C",
+          "explanation": "Animal charcoal adsorbs brown colouring matter from crude sugar."
+        },
+        {
+          "question_number": 57,
+          "exam_reference": "2004:Q33",
+          "question": "When steam is passed over red-hot carbon, the substances produced are",
+          "has_diagram": false,
+          "options": {
+            "A": "hydrogen and trioxocarbonate(IV) acid",
+            "B": "hydrogen, oxygen and carbon(IV) oxide",
+            "C": "hydrogen and carbon(II) oxide",
+            "D": "hydrogen and carbon(IV) oxide"
+          },
+          "correct_answer": "C",
+          "explanation": "See Q24. Water gas (CO + H₂)."
+        },
+        {
+          "question_number": 58,
+          "exam_reference": "2005:Q7",
+          "question": "To obtain pure carbon(II) oxide from its mixture with carbon(IV) oxide, the mixture should be",
+          "has_diagram": false,
+          "options": {
+            "A": "bubbled through concentrated tetraoxosulphate(VI) acid",
+            "B": "bubbled through sodium hydroxide",
+            "C": "passed over heated copper(II) oxide",
+            "D": "bubbled through water"
+          },
+          "correct_answer": "B",
+          "explanation": "See Q38. NaOH absorbs CO₂."
+        },
+        {
+          "question_number": 59,
+          "exam_reference": "2005:Q14",
+          "question": "The most abundant element on earth's crust is",
+          "has_diagram": false,
+          "options": {
+            "A": "Oxygen",
+            "B": "Fluorine",
+            "C": "Hydrogen",
+            "D": "Nitrogen"
+          },
+          "correct_answer": "A",
+          "explanation": "Oxygen (~46% by mass) is the most abundant element in the Earth's crust, followed by silicon."
+        },
+        {
+          "question_number": 60,
+          "exam_reference": "2006:Q40",
+          "question": "Carbon exists naturally in the combined state as",
+          "has_diagram": false,
+          "options": {
+            "A": "diamond",
+            "B": "coal",
+            "C": "wood",
+            "D": "graphite"
+          },
+          "correct_answer": "C",
+          "explanation": "Wood consists of cellulose and organic compounds (combined carbon)."
+        },
+        {
+          "question_number": 61,
+          "exam_reference": "2006:Q43",
+          "question": "In the industrial production of H₂ from natural gas, the CO₂ produced along with the H₂ is removed by",
+          "has_diagram": false,
+          "options": {
+            "A": "passing the mixture into lime water",
+            "B": "washing under pressure",
+            "C": "drying over phosphorus(V) oxide",
+            "D": "using ammoniacal copper(I) chloride"
+          },
+          "correct_answer": "B",
+          "explanation": "CO₂ is dissolved out by washing with water under pressure (book key: A)."
+        },
+        {
+          "question_number": 62,
+          "exam_reference": "2006:Q50",
+          "question": "Which of the following pairs of substances will react further with oxygen to form a higher oxide?",
+          "has_diagram": false,
+          "options": {
+            "A": "SO₂ and NO",
+            "B": "CO₂ and H₂O",
+            "C": "CO and CO₂",
+            "D": "NO and H₂O"
+          },
+          "correct_answer": "A",
+          "explanation": "See Q25. SO₂ -> SO₃ and NO -> NO₂."
+        },
+        {
+          "question_number": 63,
+          "exam_reference": "2007:Q30",
+          "question": "A solution which on treatment with HCl acid produces a colourless, odourless gas which turns lime water milky is most likely to be a",
+          "has_diagram": false,
+          "options": {
+            "A": "chloride",
+            "B": "hydroxide",
+            "C": "trioxonitrate(V)",
+            "D": "trioxocarbonate(IV)"
+          },
+          "correct_answer": "D",
+          "explanation": "Trioxocarbonates(IV) react with HCl to liberate CO₂."
+        },
+        {
+          "question_number": 64,
+          "exam_reference": "2007:Q32",
+          "question": "Use the diagram above (Coke + Air -> Producer gas; Coke + M -> L) to answer questions 64 and 65. The fuel labelled L is",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Flow diagram: coke burned in air gives producer gas, and coke heated with another raw material M gives the fuel L.",
+          "options": {
+            "A": "hydrogen",
+            "B": "water gas",
+            "C": "nitrogen",
+            "D": "aluminium"
+          },
+          "correct_answer": "B",
+          "explanation": "Coke + steam (M) produces water gas (L)."
+        },
+        {
+          "question_number": 65,
+          "exam_reference": "2007:Q33",
+          "question": "From the diagram above, the alternative raw material labelled M is",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "The same flow diagram: coke burned in air forms producer gas, while coke reacted with M gives the fuel L.",
+          "options": {
+            "A": "natural gas",
+            "B": "oxygen",
+            "C": "carbon",
+            "D": "steam"
+          },
+          "correct_answer": "D",
+          "explanation": "Steam reacts with red-hot coke to produce water gas."
+        },
+        {
+          "question_number": 66,
+          "exam_reference": "2009:Q33",
+          "question": "The gasification of coke is used for the manufacture of",
+          "has_diagram": false,
+          "options": {
+            "A": "producer gas",
+            "B": "natural gas",
+            "C": "synthetic gas",
+            "D": "industrial gas"
+          },
+          "correct_answer": "A",
+          "explanation": "Passing air over red-hot coke manufactures producer gas (CO + N₂)."
+        },
+        {
+          "question_number": 67,
+          "exam_reference": "2009:Q34",
+          "question": "The gas that is most useful in protecting humans against solar radiation is",
+          "has_diagram": false,
+          "options": {
+            "A": "chlorine",
+            "B": "ozone",
+            "C": "carbon(IV) oxide",
+            "D": "hydrogen sulphide"
+          },
+          "correct_answer": "B",
+          "explanation": "The ozone (O₃) layer absorbs harmful UV solar radiation."
+        },
+        {
+          "question_number": 68,
+          "exam_reference": "2009:Q35",
+          "question": "Which of the allotropes of carbon is a constituent of a lead pencil?",
+          "has_diagram": false,
+          "options": {
+            "A": "graphite",
+            "B": "diamond",
+            "C": "lampblack",
+            "D": "soot"
+          },
+          "correct_answer": "A",
+          "explanation": "Pencil 'lead' is a mixture of graphite and clay."
+        },
+        {
+          "question_number": 69,
+          "exam_reference": "2010:Q17",
+          "question": "Carbon(II) oxide is considered dangerous if inhaled mainly because it",
+          "has_diagram": false,
+          "options": {
+            "A": "competes with oxygen in the blood",
+            "B": "competes with carbon(IV) oxide in the blood",
+            "C": "can cause lung cancer",
+            "D": "can cause injury to the nervous system"
+          },
+          "correct_answer": "A",
+          "explanation": "CO binds irreversibly to haemoglobin, competing with oxygen."
+        },
+        {
+          "question_number": 70,
+          "exam_reference": "2011:Q31",
+          "question": "In the laboratory preparation of oxygen, dried oxygen is usually collected over",
+          "has_diagram": false,
+          "options": {
+            "A": "mercury",
+            "B": "calcium chloride",
+            "C": "tetraoxosulphate(VI) acid",
+            "D": "hydrochloric acid"
+          },
+          "correct_answer": "A",
+          "explanation": "Dry oxygen is collected over mercury to keep it moisture-free."
+        },
+        {
+          "question_number": 71,
+          "exam_reference": "2011:Q43",
+          "question": "The constituent of baking powder that makes the dough rise is",
+          "has_diagram": false,
+          "options": {
+            "A": "NaOH",
+            "B": "Na₂CO₃",
+            "C": "NaCl",
+            "D": "NaHCO₃"
+          },
+          "correct_answer": "D",
+          "explanation": "NaHCO₃ decomposes on heating to evolve CO₂ gas, which makes dough rise."
+        },
+        {
+          "question_number": 72,
+          "exam_reference": "2012:Q9",
+          "question": "A hydrogen atom which has lost an electron contains",
+          "has_diagram": false,
+          "options": {
+            "A": "one proton only",
+            "B": "one neutron only",
+            "C": "one proton and one neutron",
+            "D": "one proton, one electron and one neutron"
+          },
+          "correct_answer": "A",
+          "explanation": "Protium (¹₁H) has 1 proton, 0 neutrons, 1 electron; losing the electron leaves 1 proton (H⁺)."
+        },
+        {
+          "question_number": 73,
+          "exam_reference": "2012:Q35",
+          "question": "Mineral acids are usually added to commercial hydrogen peroxide to",
+          "has_diagram": false,
+          "options": {
+            "A": "oxidize it",
+            "B": "decompose it",
+            "C": "minimize its decomposition",
+            "D": "reduce it to water and oxygen"
+          },
+          "correct_answer": "C",
+          "explanation": "Mineral acids (e.g. H₃PO₄) act as negative catalysts (stabilizers) to retard H₂O₂ decomposition."
+        },
+        {
+          "question_number": 74,
+          "exam_reference": "2013:Q31",
+          "question": "Which of the following compounds is a neutral oxide?",
+          "has_diagram": false,
+          "options": {
+            "A": "Carbon(II) oxide",
+            "B": "Carbon(IV) oxide",
+            "C": "Sulphur(VI) oxide",
+            "D": "Sulphur(IV) oxide"
+          },
+          "correct_answer": "A",
+          "explanation": "CO is a neutral oxide."
+        },
+        {
+          "question_number": 75,
+          "exam_reference": "2014:Q31",
+          "question": "Which of the following will liberate hydrogen from dilute tetraoxosulphate(VI) acid?",
+          "has_diagram": false,
+          "options": {
+            "A": "Magnesium",
+            "B": "Copper",
+            "C": "Gold",
+            "D": "Lead"
+          },
+          "correct_answer": "A",
+          "explanation": "Mg is well above hydrogen in the reactivity series (Pb forms an insoluble PbSO₄ layer)."
+        },
+        {
+          "question_number": 76,
+          "exam_reference": "2015:Q6",
+          "question": "Diamond is used in making jewellery due to its",
+          "has_diagram": false,
+          "options": {
+            "A": "high refractive index",
+            "B": "transparency",
+            "C": "hardness",
+            "D": "high melting point"
+          },
+          "correct_answer": "A",
+          "explanation": "Diamond's high refractive index makes it sparkle brilliantly when cut and polished."
+        }
+      ]
+    },
+    {
+      "chapter": 17,
+      "title": "NON-METALS II: CHLORINE, NITROGEN, SULPHUR, SILICON",
+      "total_questions": 112,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "1978:Q15",
+          "question": "When each of the nitrates of potassium, magnesium and iron is heated,",
+          "has_diagram": false,
+          "options": {
+            "A": "all the nitrates decompose to the oxide",
+            "B": "the nitrate of magnesium gives the nitrite and oxygen",
+            "C": "the nitrates of magnesium and iron give the oxides",
+            "D": "the nitrate of iron gives the nitrite and oxygen",
+            "E": "the nitrate of magnesium is not decomposed"
+          },
+          "correct_answer": "C",
+          "explanation": "KNO₃ gives KNO₂ + O₂; Mg(NO₃)₂ and Fe(NO₃)₃ decompose to their respective oxides, NO₂, and O₂."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "1978:Q29",
+          "question": "Hypochlorous acid is used as a bleach because",
+          "has_diagram": false,
+          "options": {
+            "A": "it is a strong acid",
+            "B": "it yields chlorine readily in pure water",
+            "C": "it is an oxidizing agent",
+            "D": "it is a weak acid",
+            "E": "it is a reducing agent"
+          },
+          "correct_answer": "C",
+          "explanation": "HOCl decomposes to release nascent oxygen [O], which oxidizes coloured dyes to colourless compounds."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "1979:Q18",
+          "question": "If chlorine gas is bubbled into water and then this yellowish-green coloured solution is exposed to bright sunlight for a while,",
+          "has_diagram": false,
+          "options": {
+            "A": "the solution will give out chlorine gas and hydrogen chloride gas",
+            "B": "the solution will produce chlorine gas and oxygen",
+            "C": "the solution will give out oxygen thereby producing hypochlorous acid",
+            "D": "the solution will give out oxygen gas leaving behind aqueous hydrochloric acid",
+            "E": "the solution is decomposed, giving out oxygen, hydrogen, and chlorine"
+          },
+          "correct_answer": "D",
+          "explanation": "Cl₂ + H₂O -> HCl + HOCl; in sunlight, 2HOCl -> 2HCl + O₂(g)."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "1979:Q38",
+          "question": "The solution of a sample in a tube will be identified as a chloride if it gives",
+          "has_diagram": false,
+          "options": {
+            "A": "a white precipitate on addition of AgNO₃ and barium chloride solution",
+            "B": "a white precipitate when acidified with dilute HCl and then AgNO₃ solution added",
+            "C": "a white precipitate when acidified with dilute HNO₃ and then AgNO₃ solution added",
+            "D": "a white precipitate when acidified with dilute H₂SO₄ and then barium nitrate solution added",
+            "E": "a pungent smell of chlorine gas when dilute HCl and MnO₂ are added"
+          },
+          "correct_answer": "C",
+          "explanation": "Acidifying with dilute HNO₃ followed by AgNO₃ gives a white precipitate of AgCl."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "1980:Q17",
+          "question": "Chlorine, bromine, and iodine resemble each other in that all",
+          "has_diagram": false,
+          "options": {
+            "A": "dissolve in alkalis",
+            "B": "react violently with hydrogen without heating",
+            "C": "displace each other from solutions of their salts",
+            "D": "are gases",
+            "E": "are liquids"
+          },
+          "correct_answer": "A",
+          "explanation": "All halogens dissolve/react with alkalis. (Note: Book key prints 5C, though only a more reactive halogen displaces a less reactive one)."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "1980:Q26",
+          "question": "When dilute hydrochloric acid is added to iron(II) sulphide, the gas evolved will",
+          "has_diagram": false,
+          "options": {
+            "A": "turn moist red litmus paper blue",
+            "B": "turn lime water milky",
+            "C": "blacken lead acetate paper",
+            "D": "rekindle a glowing splint",
+            "E": "burn with a squeaky pop"
+          },
+          "correct_answer": "C",
+          "explanation": "FeS + 2HCl -> FeCl₂ + H₂S; H₂S turns lead(II) ethanoate paper black (PbS)."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "1980:Q28",
+          "question": "Which of the following silver halides is readily soluble in ammonium hydroxide?",
+          "has_diagram": false,
+          "options": {
+            "A": "AgI",
+            "B": "AgBr",
+            "C": "AgCl",
+            "D": "AgF",
+            "E": "none of the above"
+          },
+          "correct_answer": "C",
+          "explanation": "AgCl dissolves readily in aqueous NH₃; AgBr is sparingly soluble; AgI is insoluble."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "1980:Q35",
+          "question": "Which of the following tests would confirm unequivocally that a solution X contains a sulphate ion? It gives with",
+          "has_diagram": false,
+          "options": {
+            "A": "silver nitrate solution, a white precipitate in dilute HNO₃",
+            "B": "barium chloride solution, a white precipitate insoluble in dilute H₂SO₄",
+            "C": "barium chloride solution, a white precipitate soluble in dilute HCl",
+            "D": "barium chloride solution, a white precipitate soluble in dilute ammonia",
+            "E": "barium chloride solution, a white precipitate insoluble in dilute HCl"
+          },
+          "correct_answer": "E",
+          "explanation": "BaSO₄ is a white precipitate insoluble in dilute HCl."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "1980:Q36",
+          "question": "When chlorine gas is passed into a solution of sulphur dioxide,",
+          "has_diagram": false,
+          "options": {
+            "A": "sulphur dioxide is reduced to sulphur",
+            "B": "the chlorine is oxidized to hydrochloric acid",
+            "C": "dilute sulphuric acid and hydrochloric acid are produced",
+            "D": "hydrochloric acid and sulphur are produced",
+            "E": "sulphur trioxide is the only product"
+          },
+          "correct_answer": "C",
+          "explanation": "SO₂ + 2H₂O + Cl₂ -> H₂SO₄ + 2HCl."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "1980:Q44",
+          "question": "Which of the following derivatives of nitrogen affords an aqueous solution having a pH of less than 7?",
+          "has_diagram": false,
+          "options": {
+            "A": "N₂O",
+            "B": "NO",
+            "C": "NO₂",
+            "D": "NaNO₂",
+            "E": "NH₃"
+          },
+          "correct_answer": "C",
+          "explanation": "NO₂ is an acidic oxide: 2NO₂ + H₂O -> HNO₂ + HNO₃ (pH < 7)."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "1981:Q17",
+          "question": "The brown colouration in nitric acid prepared in the laboratory can be removed by",
+          "has_diagram": false,
+          "options": {
+            "A": "heating the acid",
+            "B": "bubbling air through the acid",
+            "C": "cooling the acid",
+            "D": "adding a decolourizing agent",
+            "E": "adding a base"
+          },
+          "correct_answer": "B",
+          "explanation": "Bubbling air oxidizes dissolved brown NO₂ back into colourless HNO₃."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "1981:Q21",
+          "question": "Allotropes are elements having",
+          "has_diagram": false,
+          "options": {
+            "A": "different physical but the same chemical properties",
+            "B": "different chemical but the same physical properties",
+            "C": "the same chemical and physical properties",
+            "D": "different atomic structures",
+            "E": "same position in the periodic table"
+          },
+          "correct_answer": "A",
+          "explanation": "Allotropes are different structural forms of the same element in the same physical state with different physical properties but the same chemical properties."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "1981:Q28",
+          "question": "Which of the following statements about phosphorus is not correct?",
+          "has_diagram": false,
+          "options": {
+            "A": "phosphorus is a solid mineral",
+            "B": "phosphorus is obtained by the oxidation of phosphates",
+            "C": "phosphorus exists in two allotropic forms",
+            "D": "both forms of phosphorus are inter-convertible",
+            "E": "yellow phosphorus ignites when rubbed on a rough surface"
+          },
+          "correct_answer": "B",
+          "explanation": "Phosphorus is extracted by reduction (not oxidation) of calcium phosphate with coke and silica."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "1981:Q32",
+          "question": "The products of the reaction between dilute sulphuric acid and sodium thiosulphate crystals are",
+          "has_diagram": false,
+          "options": {
+            "A": "Na₂SO₄ + SO₂ + O₂ + H₂O",
+            "B": "Na₂SO₃ + SO₃ + O₂ + H₂O",
+            "C": "Na₂SO₄ + SO₂ + S + H₂O",
+            "D": "Na₂SO₄ + SO₃ + S + H₂O",
+            "E": "Na₂SO₄ + SO₂ + H₂O only"
+          },
+          "correct_answer": "C",
+          "explanation": "H₂SO₄ + Na₂S₂O₃ -> Na₂SO₄ + H₂O + SO₂ + S."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "1981:Q41",
+          "question": "When hydrogen sulphide and sulphur dioxide are each passed into a solution of acidified potassium dichromate,",
+          "has_diagram": false,
+          "options": {
+            "A": "both gases change the colour of the solution from yellow to colourless",
+            "B": "both gases cause sulphur to be deposited",
+            "C": "only hydrogen sulphide decolourizes the dichromate",
+            "D": "only sulphur dioxide deposits sulphur",
+            "E": "only hydrogen sulphide deposits sulphur"
+          },
+          "correct_answer": "E",
+          "explanation": "Both turn orange K₂Cr₂O₇ green, but only H₂S deposits a yellow precipitate of sulphur."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "1981:Q46",
+          "question": "What happens when the nitrates of potassium, calcium, zinc, and copper are separately heated?",
+          "has_diagram": false,
+          "options": {
+            "A": "all the nitrates will decompose to their respective metals",
+            "B": "the nitrates of calcium and potassium will decompose to their nitrites",
+            "C": "only copper nitrate decomposes to the metal",
+            "D": "only the nitrates of zinc and copper will decompose to their oxides",
+            "E": "the nitrates of calcium, zinc, and copper decompose to their oxides"
+          },
+          "correct_answer": "E",
+          "explanation": "KNO₃ gives KNO₂ + O₂; Ca, Zn, and Cu nitrates decompose to their oxides + NO₂ + O₂."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "1982:Q48",
+          "question": "When a solution of silver nitrate is saturated with hydrogen sulphide, a black precipitate forms which is",
+          "has_diagram": false,
+          "options": {
+            "A": "H₂S",
+            "B": "Ag₂S",
+            "C": "PbS",
+            "D": "HNO₃",
+            "E": "S"
+          },
+          "correct_answer": "B",
+          "explanation": "2AgNO₃ + H₂S -> Ag₂S(black ppt) + 2HNO₃."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "1983:Q21",
+          "question": "A piece of burning sulphur will continue to burn in a gas jar of oxygen to give misty fumes which readily dissolve in water. The resulting liquid is",
+          "has_diagram": false,
+          "options": {
+            "A": "sulphur(IV) trioxide",
+            "B": "tetraoxosulphate(VI) acid",
+            "C": "trioxosulphate(IV) acid",
+            "D": "dioxosulphate(II) acid",
+            "E": "hydrogen sulphide"
+          },
+          "correct_answer": "C",
+          "explanation": "S + O₂ -> SO₂; SO₂ + H₂O -> H₂SO₃ (trioxosulphate(IV) acid)."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "1984:Q19",
+          "question": "Which of the following methods may be used to prepare trioxonitrate(V) acid (nitric acid) in the laboratory?",
+          "has_diagram": false,
+          "options": {
+            "A": "Heating ammonia gas with tetraoxosulphate(VI) acid",
+            "B": "Heating ammonium trioxonitrate(V) with tetraoxosulphate(VI) acid",
+            "C": "Heating sodium trioxonitrate(V) with tetraoxosulphate(VI) acid",
+            "D": "Heating potassium trioxonitrate(V) with calcium hydroxide",
+            "E": "Heating a mixture of ammonia gas and oxygen"
+          },
+          "correct_answer": "C",
+          "explanation": "NaNO₃ + H₂SO₄ -> NaHSO₄ + HNO₃."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "1984:Q21",
+          "question": "An element that can exist in two or more different structural forms which possess the same chemical properties is said to exhibit",
+          "has_diagram": false,
+          "options": {
+            "A": "polymerism",
+            "B": "isotropy",
+            "C": "isomorphism",
+            "D": "isomerism",
+            "E": "allotropy"
+          },
+          "correct_answer": "E",
+          "explanation": "Definition of allotropy."
+        },
+        {
+          "question_number": 21,
+          "exam_reference": "1984:Q22",
+          "question": "Sulphur",
+          "has_diagram": false,
+          "options": {
+            "A": "forms two alkaline oxides",
+            "B": "is spontaneously flammable",
+            "C": "burns with a blue flame",
+            "D": "conducts electricity in the molten state",
+            "E": "is usually stored in the form of sticks in water"
+          },
+          "correct_answer": "C",
+          "explanation": "Sulphur burns in air/oxygen with a bright blue flame to form SO₂."
+        },
+        {
+          "question_number": 22,
+          "exam_reference": "1984:Q27",
+          "question": "In the Haber process for the manufacture of ammonia, finely divided iron is used as",
+          "has_diagram": false,
+          "options": {
+            "A": "an ionizing agent",
+            "B": "a reducing agent",
+            "C": "a catalyst",
+            "D": "a dehydrating agent",
+            "E": "an oxidizing agent"
+          },
+          "correct_answer": "C",
+          "explanation": "Finely divided iron catalyzes N₂ + 3H₂ ⇌ 2NH₃."
+        },
+        {
+          "question_number": 23,
+          "exam_reference": "1985:Q14",
+          "question": "Hydrogen is not liberated when trioxonitrate(V) acid reacts with zinc because",
+          "has_diagram": false,
+          "options": {
+            "A": "zinc is rendered passive by the acid",
+            "B": "hydrogen produced is oxidized to water",
+            "C": "oxides of nitrogen are produced",
+            "D": "all nitrates are soluble in water",
+            "E": "trioxonitrate(V) acid is a strong acid"
+          },
+          "correct_answer": "B",
+          "explanation": "HNO₃ is a strong oxidizing agent that immediately oxidizes any nascent H₂ to H₂O."
+        },
+        {
+          "question_number": 24,
+          "exam_reference": "1985:Q27",
+          "question": "Which of the following is used in the manufacture of bleaching powder?",
+          "has_diagram": false,
+          "options": {
+            "A": "sulphur dioxide",
+            "B": "chlorine",
+            "C": "hydrogen tetraoxosulphate(VI)",
+            "D": "hydrogen sulphide",
+            "E": "nitrogen dioxide"
+          },
+          "correct_answer": "B",
+          "explanation": "Ca(OH)₂ + Cl₂ -> CaOCl₂·H₂O (bleaching powder)."
+        },
+        {
+          "question_number": 25,
+          "exam_reference": "1985:Q34",
+          "question": "Tetraoxosulphate(VI) ions are usually tested using",
+          "has_diagram": false,
+          "options": {
+            "A": "acidified silver nitrate",
+            "B": "acidified barium chloride",
+            "C": "lime-water",
+            "D": "dilute hydrochloric acid",
+            "E": "acidified lead nitrate"
+          },
+          "correct_answer": "B",
+          "explanation": "Acidified BaCl₂ produces a white precipitate of BaSO₄."
+        },
+        {
+          "question_number": 26,
+          "exam_reference": "1986:Q30",
+          "question": "Which of the following sulphides is insoluble in dilute HCl?",
+          "has_diagram": false,
+          "options": {
+            "A": "Na₂S",
+            "B": "ZnS",
+            "C": "CuS",
+            "D": "FeS"
+          },
+          "correct_answer": "C",
+          "explanation": "CuS (and sulphides of metals below Fe in the activity series) is insoluble in dilute HCl."
+        },
+        {
+          "question_number": 27,
+          "exam_reference": "1986:Q31",
+          "question": "When chlorine is passed into water and subsequently exposed to sunlight, the gas evolved is",
+          "has_diagram": false,
+          "options": {
+            "A": "HCl",
+            "B": "HOCl",
+            "C": "O₂",
+            "D": "Cl₂O"
+          },
+          "correct_answer": "C",
+          "explanation": "2HOCl -> 2HCl + O₂(g)."
+        },
+        {
+          "question_number": 28,
+          "exam_reference": "1986:Q33",
+          "question": "A substance Z reacts with NaOH to give salt and water only. When Z is treated with dilute HCl, a gas is evolved which gives a yellow suspension on passing into concentrated H₂SO₄. Substance Z is",
+          "has_diagram": false,
+          "options": {
+            "A": "NaHS",
+            "B": "Na₂SO₃",
+            "C": "Na₂S",
+            "D": "NaHSO₃"
+          },
+          "correct_answer": "A",
+          "explanation": "NaHS is an acid salt (neutralizes NaOH to salt + water) and evolves H₂S with HCl, which conc. H₂SO₄ oxidizes to yellow S."
+        },
+        {
+          "question_number": 29,
+          "exam_reference": "1986:Q34",
+          "question": "Ammonia gas is normally dried with",
+          "has_diagram": false,
+          "options": {
+            "A": "concentrated sulphuric acid",
+            "B": "quicklime",
+            "C": "anhydrous calcium chloride",
+            "D": "magnesium sulphate"
+          },
+          "correct_answer": "B",
+          "explanation": "Quicklime (CaO) dries alkaline NH₃ without reacting with it."
+        },
+        {
+          "question_number": 30,
+          "exam_reference": "1987:Q30",
+          "question": "Which of the following equations correctly represents the action of hot concentrated alkaline solution on chlorine?",
+          "has_diagram": false,
+          "options": {
+            "A": "Cl₂(g) + 2OH⁻(aq) -> OCl⁻(aq) + Cl⁻(aq) + H₂O(l)",
+            "B": "3Cl₂(g) + 6OH⁻(aq) -> ClO₃⁻(aq) + 5Cl⁻(aq) + 3H₂O(l)",
+            "C": "3Cl₂(g) + 6OH⁻(aq) -> ClO₃⁻(s) + 5Cl⁻(aq) + 3H₂O(l)",
+            "D": "3Cl₂(g) + 6OH⁻(aq) -> 5ClO₃⁻(aq) + Cl⁻(aq) + 3H₂O(l)"
+          },
+          "correct_answer": "B",
+          "explanation": "Hot conc. alkali + Cl₂ gives trioxochlorate(V) (ClO₃⁻), chloride (Cl⁻), and water."
+        },
+        {
+          "question_number": 31,
+          "exam_reference": "1987:Q33",
+          "question": "In which of the following pairs of elements is allotropy exhibited by each element?",
+          "has_diagram": false,
+          "options": {
+            "A": "Phosphorus and hydrogen",
+            "B": "Oxygen and chlorine",
+            "C": "Sulphur and nitrogen",
+            "D": "Oxygen and sulphur"
+          },
+          "correct_answer": "D",
+          "explanation": "Oxygen (O₂, O₃) and sulphur (rhombic, monoclinic, plastic) both exhibit allotropy."
+        },
+        {
+          "question_number": 32,
+          "exam_reference": "1987:Q34",
+          "question": "Which of the following gases can best be used for demonstrating the fountain experiment? i. Nitrogen ii. Ammonia iii. Nitrogen(I) oxide iv. Hydrogen chloride",
+          "has_diagram": false,
+          "options": {
+            "A": "(ii) and (iii)",
+            "B": "(i) and (iii)",
+            "C": "(ii) and (iv)",
+            "D": "(ii) only"
+          },
+          "correct_answer": "C",
+          "explanation": "Ammonia and hydrogen chloride are extremely soluble in water."
+        },
+        {
+          "question_number": 33,
+          "exam_reference": "1987:Q35",
+          "question": "When calcium hydroxide is heated with ammonium tetraoxosulphate(VI), the gas given off may be dried and collected by",
+          "has_diagram": false,
+          "options": {
+            "A": "bubbling it through concentrated H₂SO₄",
+            "B": "bubbling it through water and then passing it through calcium oxide",
+            "C": "passing it directly through calcium oxide",
+            "D": "passing it directly through calcium chloride"
+          },
+          "correct_answer": "C",
+          "explanation": "NH₃ is dried by passing directly through CaO."
+        },
+        {
+          "question_number": 34,
+          "exam_reference": "1988:Q14",
+          "question": "An eruption polluted an environment with a gas suspected to be H₂S, a poisonous gas. A rescue team should spray the environment with",
+          "has_diagram": false,
+          "options": {
+            "A": "water",
+            "B": "moist SO₂",
+            "C": "acidified KMnO₄ and water",
+            "D": "water, acidified KMnO₄ and oxygen"
+          },
+          "correct_answer": "B",
+          "explanation": "2H₂S + SO₂ -> 2H₂O + 3S (neutralizes toxic H₂S into harmless solid sulphur)."
+        },
+        {
+          "question_number": 35,
+          "exam_reference": "1988:Q34",
+          "question": "Suitable reagents for the laboratory preparation of nitrogen are",
+          "has_diagram": false,
+          "options": {
+            "A": "sodium dioxonitrate(III) and ammonium chloride",
+            "B": "sodium trioxonitrate(V) and ammonium chloride",
+            "C": "sodium chloride and ammonium trioxonitrate(V)",
+            "D": "sodium chloride and ammonium dioxonitrate(III)"
+          },
+          "correct_answer": "A",
+          "explanation": "NaNO₂ + NH₄Cl -> NH₄NO₂ + NaCl; NH₄NO₂ -> N₂ + 2H₂O. (Book key prints 35B by typo while writing NaNO₂ + NH₄Cl)."
+        },
+        {
+          "question_number": 36,
+          "exam_reference": "1988:Q36",
+          "question": "Chlorine is produced commercially by",
+          "has_diagram": false,
+          "options": {
+            "A": "electrolysis of dilute HCl",
+            "B": "electrolysis of brine",
+            "C": "neutralization of hydrogen chloride",
+            "D": "heating potassium trioxochlorate(V)"
+          },
+          "correct_answer": "B",
+          "explanation": "Industrial electrolysis of concentrated NaCl (brine) or molten chlorides produces Cl₂."
+        },
+        {
+          "question_number": 37,
+          "exam_reference": "1989:Q31",
+          "question": "The catalyst used in the contact process for the manufacture of tetraoxosulphate(VI) acid is",
+          "has_diagram": false,
+          "options": {
+            "A": "Manganese(IV) oxide",
+            "B": "Manganese(II) tetraoxosulphate(VI)",
+            "C": "Vanadium(V) oxide",
+            "D": "Iron metal"
+          },
+          "correct_answer": "C",
+          "explanation": "V₂O₅ catalyzes 2SO₂ + O₂ ⇌ 2SO₃ in the Contact Process."
+        },
+        {
+          "question_number": 38,
+          "exam_reference": "1989:Q33",
+          "question": "Gunpowder is made from charcoal, sulphur and potassium trioxonitrate(V). The salt in the mixture performs the function of",
+          "has_diagram": false,
+          "options": {
+            "A": "an oxidant",
+            "B": "a reductant",
+            "C": "a solvent",
+            "D": "a catalyst"
+          },
+          "correct_answer": "A",
+          "explanation": "KNO₃ supplies oxygen on heating (oxidant)."
+        },
+        {
+          "question_number": 39,
+          "exam_reference": "1989:Q34",
+          "question": "Which of the following reactions is/are feasible? I. Br₂ + 2Cl⁻ -> 2Br⁻ + Cl₂ II. 2I⁻ + Br₂ -> 2Br⁻ + I₂ III. 2F⁻ + Cl₂ -> 2Cl⁻ + F₂ IV. 2F⁻ + Br₂ -> 2Br⁻ + F₂",
+          "has_diagram": false,
+          "options": {
+            "A": "I",
+            "B": "II",
+            "C": "I and III",
+            "D": "III and IV"
+          },
+          "correct_answer": "B",
+          "explanation": "Reactivity: F₂ > Cl₂ > Br₂ > I₂; only Br₂ displacing I⁻ (II) is feasible."
+        },
+        {
+          "question_number": 40,
+          "exam_reference": "1989:Q35",
+          "question": "Bleaching powder, CaOCl₂·H₂O, deteriorates on exposure to air because",
+          "has_diagram": false,
+          "options": {
+            "A": "it loses its water of crystallization",
+            "B": "atmospheric nitrogen displaces chlorine from it",
+            "C": "carbon(IV) oxide of the atmosphere displaces chlorine from it",
+            "D": "bleaching agents should be stored in solution"
+          },
+          "correct_answer": "C",
+          "explanation": "CaOCl₂·H₂O + CO₂ -> CaCO₃ + H₂O + Cl₂."
+        },
+        {
+          "question_number": 41,
+          "exam_reference": "1989:Q36",
+          "question": "The products of the thermal decomposition of ammonium trioxonitrate(V) are",
+          "has_diagram": false,
+          "options": {
+            "A": "NO₂ and oxygen",
+            "B": "NH₃ and oxygen",
+            "C": "nitrogen and water",
+            "D": "N₂O and water"
+          },
+          "correct_answer": "D",
+          "explanation": "NH₄NO₃ -> N₂O + 2H₂O."
+        },
+        {
+          "question_number": 42,
+          "exam_reference": "1990:Q31",
+          "question": "The brown fumes given off when trioxonitrate(V) acid is heated consist of",
+          "has_diagram": false,
+          "options": {
+            "A": "NO₂ and O₂",
+            "B": "H₂O and NO₂",
+            "C": "NO₂, O₂ and H₂O",
+            "D": "NO, NO₂ and H₂O"
+          },
+          "correct_answer": "A",
+          "explanation": "4HNO₃ -> 2H₂O(l) + 4NO₂(g) + O₂(g)."
+        },
+        {
+          "question_number": 43,
+          "exam_reference": "1990:Q33",
+          "question": "In the Haber process for the manufacture of ammonia, the catalyst commonly used is finely divided",
+          "has_diagram": false,
+          "options": {
+            "A": "vanadium",
+            "B": "platinum",
+            "C": "iron",
+            "D": "copper"
+          },
+          "correct_answer": "C",
+          "explanation": "Finely divided iron."
+        },
+        {
+          "question_number": 44,
+          "exam_reference": "1991:Q32",
+          "question": "Which of the following gases will rekindle a brightly glowing splint?",
+          "has_diagram": false,
+          "options": {
+            "A": "NO₂",
+            "B": "NO",
+            "C": "N₂O",
+            "D": "Cl₂"
+          },
+          "correct_answer": "C",
+          "explanation": "N₂O decomposes on hot surfaces to release O₂, rekindling a glowing splint."
+        },
+        {
+          "question_number": 45,
+          "exam_reference": "1991:Q35",
+          "question": "The appropriate test paper to use in the above experiment [HCl + FeS] is moist",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "A flask of dilute hydrochloric acid with iron(II) sulphide added to it; the gas produced is led out of the flask and tested with a moist test paper.",
+          "options": {
+            "A": "litmus paper",
+            "B": "potassium heptaoxodichromate(VI) paper",
+            "C": "lead(II) trioxonitrate(V) paper",
+            "D": "universal indicator paper"
+          },
+          "correct_answer": "C",
+          "explanation": "H₂S turns moist lead(II) trioxonitrate(V) or lead(II) ethanoate paper black (PbS)."
+        },
+        {
+          "question_number": 46,
+          "exam_reference": "1992:Q31",
+          "question": "In the experiment above [heating solution Z to collect N₂ over water], Z can be",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "A flask of solution Z heated gently, the gas produced collected over water in an inverted jar.",
+          "options": {
+            "A": "a solution of sodium dioxonitrate(III) and ammonium chloride",
+            "B": "a solution of lead trioxonitrate(V)",
+            "C": "a solution of sodium trioxonitrate(V) and ammonium chloride",
+            "D": "concentrated tetraoxosulphate(VI) acid and sodium trioxonitrate(V)"
+          },
+          "correct_answer": "A",
+          "explanation": "NaNO₂ + NH₄Cl yields N₂ (book key prints C by typo)."
+        },
+        {
+          "question_number": 47,
+          "exam_reference": "1992:Q33",
+          "question": "Which of the following oxides of nitrogen is unstable in air?",
+          "has_diagram": false,
+          "options": {
+            "A": "NO₂",
+            "B": "NO",
+            "C": "N₂O₄",
+            "D": "N₂O₅"
+          },
+          "correct_answer": "B",
+          "explanation": "NO immediately oxidizes in air to reddish-brown NO₂: 2NO + O₂ -> 2NO₂."
+        },
+        {
+          "question_number": 48,
+          "exam_reference": "1992:Q34",
+          "question": "The gas formed when ammonium trioxonitrate(V) is heated with sodium hydroxide is",
+          "has_diagram": false,
+          "options": {
+            "A": "hydrogen",
+            "B": "nitrogen(IV) oxide",
+            "C": "oxygen",
+            "D": "ammonia"
+          },
+          "correct_answer": "D",
+          "explanation": "Any ammonium salt heated with an alkali liberates NH₃ gas."
+        },
+        {
+          "question_number": 49,
+          "exam_reference": "1992:Q35",
+          "question": "Safety matches contain sulphur and",
+          "has_diagram": false,
+          "options": {
+            "A": "Potassium trioxochlorate(V)",
+            "B": "Potassium trioxonitrate(V)",
+            "C": "Charcoal",
+            "D": "Phosphorus sulphide"
+          },
+          "correct_answer": "A",
+          "explanation": "Match heads contain KClO₃ and sulphur (sides of box have red phosphorus and Sb₂S₃)."
+        },
+        {
+          "question_number": 50,
+          "exam_reference": "1993:Q32",
+          "question": "Which of these salts will produce its metal, oxygen and nitrogen(IV) oxide on heating?",
+          "has_diagram": false,
+          "options": {
+            "A": "Silver trioxonitrate(V)",
+            "B": "Sodium trioxonitrate(V)",
+            "C": "Calcium trioxonitrate(V)",
+            "D": "Lithium trioxonitrate(V)"
+          },
+          "correct_answer": "A",
+          "explanation": "2AgNO₃ -> 2Ag + 2NO₂ + O₂."
+        },
+        {
+          "question_number": 51,
+          "exam_reference": "1993:Q34",
+          "question": "Which of the following is a property of ionic chlorides?",
+          "has_diagram": false,
+          "options": {
+            "A": "They can be decomposed by heat",
+            "B": "They react with aqueous AgNO₃ to give a white precipitate which is soluble in excess ammonia",
+            "C": "They explode when in contact with dry ammonia gas",
+            "D": "They react with concentrated tetraoxosulphate(VI) acid to give white fumes of chlorine gas"
+          },
+          "correct_answer": "B",
+          "explanation": "Ionic chlorides yield Cl⁻, forming AgCl ppt soluble in excess NH₃."
+        },
+        {
+          "question_number": 52,
+          "exam_reference": "1994:Q31",
+          "question": "Which of the following are produced when ammonium trioxonitrate(V) crystals are cautiously heated in a hard glass round-bottomed flask?",
+          "has_diagram": false,
+          "options": {
+            "A": "N₂O and steam",
+            "B": "NO₂ and ammonia",
+            "C": "N₂O₄ and NO",
+            "D": "NO and NO₂"
+          },
+          "correct_answer": "A",
+          "explanation": "NH₄NO₃ -> N₂O + 2H₂O(g)."
+        },
+        {
+          "question_number": 53,
+          "exam_reference": "1994:Q33",
+          "question": "In the diagram above [cold preparation of dry chlorine using water and conc. H₂SO₄], R is a mixture of",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Cold preparation of chlorine: gases from flask R pass through water and then through concentrated tetraoxosulphate(VI) acid before the dry gas is collected.",
+          "options": {
+            "A": "potassium tetraoxochlorate(VII) and concentrated H₂SO₄",
+            "B": "potassium trioxochlorate(V) and concentrated H₂SO₄",
+            "C": "potassium tetraoxomanganate(VII) and concentrated HCl",
+            "D": "manganese(IV) oxide and concentrated HCl"
+          },
+          "correct_answer": "C",
+          "explanation": "KMnO₄ oxidizes conc. HCl to Cl₂ in the cold (no heating needed, unlike MnO₂ + HCl)."
+        },
+        {
+          "question_number": 54,
+          "exam_reference": "1994:Q35",
+          "question": "Clothes should be properly rinsed with water after bleaching because",
+          "has_diagram": false,
+          "options": {
+            "A": "the bleach decolourizes the clothes",
+            "B": "chlorine reacts with fabrics during bleaching",
+            "C": "the clothes are sterilized during bleaching",
+            "D": "hydrogen chloride solution is produced during bleaching"
+          },
+          "correct_answer": "D",
+          "explanation": "HOCl decomposes to HCl, which will rot/damage fabrics if not rinsed out."
+        },
+        {
+          "question_number": 55,
+          "exam_reference": "1994:Q37",
+          "question": "SO₃ is NOT directly dissolved in water in the preparation of H₂SO₄ by the contact process because",
+          "has_diagram": false,
+          "options": {
+            "A": "the reaction between SO₃ and water is violently exothermic",
+            "B": "acid is usually added to water and never water to acid",
+            "C": "SO₃ does not dissolve in water readily",
+            "D": "SO₃ is an acid gas"
+          },
+          "correct_answer": "A",
+          "explanation": "The reaction is violently exothermic and forms a dense mist of H₂SO₄ droplets."
+        },
+        {
+          "question_number": 56,
+          "exam_reference": "1995:Q35",
+          "question": "Sulphur exists in six forms in the solid state. This property is known as",
+          "has_diagram": false,
+          "options": {
+            "A": "isomerism",
+            "B": "allotropy",
+            "C": "isotropy",
+            "D": "isomorphism"
+          },
+          "correct_answer": "B",
+          "explanation": "Allotropy."
+        },
+        {
+          "question_number": 57,
+          "exam_reference": "1995:Q36",
+          "question": "A gas that will turn orange potassium heptaoxodichromate(VI) solution to clear green is",
+          "has_diagram": false,
+          "options": {
+            "A": "sulphur(VI) oxide",
+            "B": "hydrogen sulphide",
+            "C": "sulphur(IV) oxide",
+            "D": "hydrogen chloride"
+          },
+          "correct_answer": "C",
+          "explanation": "SO₂ turns orange K₂Cr₂O₇ to clear green (H₂S gives a cloudy green solution with yellow S precipitate)."
+        },
+        {
+          "question_number": 58,
+          "exam_reference": "1997:Q29",
+          "question": "Oxidation of concentrated hydrochloric acid with manganese(IV) oxide liberates a gas used in the",
+          "has_diagram": false,
+          "options": {
+            "A": "manufacture of toothpastes",
+            "B": "treatment of simple goitre",
+            "C": "vulcanization of rubber",
+            "D": "sterilization of water"
+          },
+          "correct_answer": "D",
+          "explanation": "The gas is chlorine (Cl₂), used as a disinfectant/germicide to sterilize water."
+        },
+        {
+          "question_number": 59,
+          "exam_reference": "1997:Q33",
+          "question": "In the diagram above [fountain/collection diagram], the gas Y could be",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Fountain experiment: a flask full of gas Y is connected by a jet to water, and the water rises into the flask.",
+          "options": {
+            "A": "hydrogen chloride",
+            "B": "oxygen",
+            "C": "carbon(IV) oxide",
+            "D": "chlorine"
+          },
+          "correct_answer": "A",
+          "explanation": "HCl is extremely soluble in water (book key: D, though HCl is the classic fountain gas)."
+        },
+        {
+          "question_number": 60,
+          "exam_reference": "1997:Q34",
+          "question": "2X⁻(aq) + MnO₂(s) + 4H⁺(aq) -> X₂(g) + Mn²⁺(aq) + 2H₂O(l). The reaction above can be used for the laboratory preparation of all halogens except fluorine because it is",
+          "has_diagram": false,
+          "options": {
+            "A": "a poisonous gas",
+            "B": "an oxidizing agent",
+            "C": "electronegative in nature",
+            "D": "highly reactive"
+          },
+          "correct_answer": "D",
+          "explanation": "Fluorine is too reactive / strongest oxidizing agent and cannot be displaced chemically by MnO₂. (Book key prints 60A while stating it is the most reactive element)."
+        },
+        {
+          "question_number": 61,
+          "exam_reference": "1998:Q33",
+          "question": "A gas that turns a filter paper previously soaked in lead ethanoate solution black is",
+          "has_diagram": false,
+          "options": {
+            "A": "hydrogen chloride",
+            "B": "hydrogen sulphide",
+            "C": "sulphur(IV) oxide",
+            "D": "sulphur(VI) oxide"
+          },
+          "correct_answer": "B",
+          "explanation": "H₂S forms black PbS."
+        },
+        {
+          "question_number": 62,
+          "exam_reference": "1998:Q35",
+          "question": "In the experiment above [heating X to collect N₂ over water], X could be a solution of",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "A flask of solution X heated, the gas produced collected over water in an inverted jar.",
+          "options": {
+            "A": "Sodium trioxonitrate(V) and ammonium chloride",
+            "B": "Sodium dioxonitrate(III) and ammonium chloride",
+            "C": "Lead(II) trioxonitrate(V) and copper turnings",
+            "D": "Potassium trioxonitrate(V) and copper turnings"
+          },
+          "correct_answer": "B",
+          "explanation": "NaNO₂ + NH₄Cl yields N₂."
+        },
+        {
+          "question_number": 63,
+          "exam_reference": "1999:Q27",
+          "question": "2SO₂(g) + O₂(g) -> 2SO₃(g). In the chemical reaction above, the substance that will increase the rate of production of sulphur(VI) oxide is",
+          "has_diagram": false,
+          "options": {
+            "A": "manganese(IV) oxide",
+            "B": "finely divided iron",
+            "C": "vanadium(V) oxide",
+            "D": "nickel"
+          },
+          "correct_answer": "C",
+          "explanation": "V₂O₅ is the Contact Process catalyst."
+        },
+        {
+          "question_number": 64,
+          "exam_reference": "1999:Q34",
+          "question": "The gas that will form a white precipitate with acidified silver trioxonitrate(V) is",
+          "has_diagram": false,
+          "options": {
+            "A": "NH₃",
+            "B": "SO₂",
+            "C": "CO₂",
+            "D": "HCl"
+          },
+          "correct_answer": "D",
+          "explanation": "HCl + AgNO₃ -> AgCl(white ppt) + HNO₃."
+        },
+        {
+          "question_number": 65,
+          "exam_reference": "1999:Q35",
+          "question": "In the diagram above [slanting flask heated, drying tower with quicklime, collecting ammonia gas], Y is a mixture of",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Preparation of ammonia: a hard-glass test tube holding mixture Y is heated, the gas passes through a drying tower of quicklime and is collected in a gas jar.",
+          "options": {
+            "A": "Calcium hydroxide and ammonium chloride",
+            "B": "Calcium hydroxide and sodium chloride",
+            "C": "Sodium chloride and ammonium trioxonitrate(V)",
+            "D": "Sodium dioxonitrate(III) and ammonium chloride"
+          },
+          "correct_answer": "A",
+          "explanation": "Ca(OH)₂ + 2NH₄Cl -> CaCl₂ + 2H₂O + 2NH₃."
+        },
+        {
+          "question_number": 66,
+          "exam_reference": "1999:Q36",
+          "question": "Chlorine, bromine and iodine resemble one another in that they",
+          "has_diagram": false,
+          "options": {
+            "A": "dissolve in alkalis",
+            "B": "react violently with hydrogen without heating",
+            "C": "are liquids",
+            "D": "displace one another from solutions of their salts"
+          },
+          "correct_answer": "A",
+          "explanation": "All three react with/dissolve in alkalis. (Book key: D)."
+        },
+        {
+          "question_number": 67,
+          "exam_reference": "1999:Q37",
+          "question": "The salt that reacts with dilute hydrochloric acid to produce a pungent smelling gas which decolourizes acidified purple potassium tetraoxomanganate(VII) solution is",
+          "has_diagram": false,
+          "options": {
+            "A": "Na₂SO₄",
+            "B": "Na₂SO₃",
+            "C": "Na₂S",
+            "D": "Na₂CO₃"
+          },
+          "correct_answer": "B",
+          "explanation": "Na₂SO₃ + 2HCl -> SO₂ (pungent choking smell, decolourizes KMnO₄); Na₂S gives rotten-egg H₂S (book key: C)."
+        },
+        {
+          "question_number": 68,
+          "exam_reference": "2000:Q21",
+          "question": "In which order are the following salts sensitive to light?",
+          "has_diagram": false,
+          "options": {
+            "A": "AgI > AgCl > AgBr",
+            "B": "AgCl > AgI > AgBr",
+            "C": "AgCl > AgBr > AgI",
+            "D": "AgBr > AgCl > AgI"
+          },
+          "correct_answer": "C",
+          "explanation": "Book key: C (AgCl > AgBr > AgI)."
+        },
+        {
+          "question_number": 69,
+          "exam_reference": "2000:Q29",
+          "question": "A phenomenon where an element exists in different forms in the same physical state is known as",
+          "has_diagram": false,
+          "options": {
+            "A": "allotropy",
+            "B": "amorphism",
+            "C": "isomerism",
+            "D": "isotopy"
+          },
+          "correct_answer": "A",
+          "explanation": "Allotropy."
+        },
+        {
+          "question_number": 70,
+          "exam_reference": "2001:Q41",
+          "question": "When chlorine is passed into water and the resulting solution exposed to sunlight, the products formed are",
+          "has_diagram": false,
+          "options": {
+            "A": "Chlorine gas and hydrogen",
+            "B": "Oxygen and oxochlorate(I) acid",
+            "C": "Chlorine gas and oxochlorate(I) acid",
+            "D": "Hydrochloric acid and oxygen"
+          },
+          "correct_answer": "D",
+          "explanation": "2Cl₂ + 2H₂O --(sunlight)--> 4HCl + O₂."
+        },
+        {
+          "question_number": 71,
+          "exam_reference": "2002:Q24",
+          "question": "Ordinary glass is manufactured from silica, CaCO₃ and",
+          "has_diagram": false,
+          "options": {
+            "A": "K₂CO₃",
+            "B": "NaHCO₃",
+            "C": "Na₂CO₃",
+            "D": "K₂SO₄"
+          },
+          "correct_answer": "C",
+          "explanation": "Soda-lime (ordinary) glass is made from SiO₂, CaCO₃, and Na₂CO₃."
+        },
+        {
+          "question_number": 72,
+          "exam_reference": "2002:Q25",
+          "question": "A rock sample was added to cold dilute HNO₃. The gas evolved was passed into a solution of acidified K₂Cr₂O₇ and the solution turned green. The rock sample contains",
+          "has_diagram": false,
+          "options": {
+            "A": "NO₃⁻",
+            "B": "Cl⁻",
+            "C": "SO₄²⁻",
+            "D": "SO₃²⁻"
+          },
+          "correct_answer": "D",
+          "explanation": "SO₃²⁻ reacts with dilute acid to evolve SO₂, which turns orange K₂Cr₂O₇ green."
+        },
+        {
+          "question_number": 73,
+          "exam_reference": "2002:Q31",
+          "question": "The gas that gives brown colouration in the brown ring test is",
+          "has_diagram": false,
+          "options": {
+            "A": "CO₂",
+            "B": "NO₂",
+            "C": "NO",
+            "D": "CO"
+          },
+          "correct_answer": "C",
+          "explanation": "NO combines with FeSO₄ to form the brown nitrosoiron(II) complex FeSO₄·NO."
+        },
+        {
+          "question_number": 74,
+          "exam_reference": "2002:Q50",
+          "question": "When H₂S is passed into a solution of iron(III) chloride, the solution turns",
+          "has_diagram": false,
+          "options": {
+            "A": "pale red",
+            "B": "brown",
+            "C": "pale green",
+            "D": "colourless"
+          },
+          "correct_answer": "C",
+          "explanation": "FeCl₃ (yellow-brown) is reduced to FeCl₂ (pale green)."
+        },
+        {
+          "question_number": 75,
+          "exam_reference": "2003:Q31",
+          "question": "Chlorine gas is prepared in the laboratory by",
+          "has_diagram": false,
+          "options": {
+            "A": "heating concentrated hydrochloric acid with solid manganese(IV) oxide",
+            "B": "adding concentrated tetraoxosulphate(VI) acid to solid sodium chloride",
+            "C": "dropping concentrated hydrochloric acid onto potassium tetraoxomanganate(VII) crystals",
+            "D": "oxidizing concentrated hydrochloric acid using potassium heptaoxodichromate(VI) crystals"
+          },
+          "correct_answer": "A",
+          "explanation": "Standard lab prep: MnO₂ + 4HCl -> MnCl₂ + 2H₂O + Cl₂ (also C works in the cold; book key: A)."
+        },
+        {
+          "question_number": 76,
+          "exam_reference": "2003:Q34",
+          "question": "Which of the following statements is true of sulphur(IV) oxide?",
+          "has_diagram": false,
+          "options": {
+            "A": "It forms tetraoxosulphate(VI) acid with water",
+            "B": "It is an odourless gas",
+            "C": "It is an acid anhydride",
+            "D": "It forms white precipitate with acidified barium chloride"
+          },
+          "correct_answer": "C",
+          "explanation": "SO₂ dissolves in water to form H₂SO₃ -> acid anhydride."
+        },
+        {
+          "question_number": 77,
+          "exam_reference": "2003:Q37",
+          "question": "Chlorine gas turns a damp starch-iodide paper",
+          "has_diagram": false,
+          "options": {
+            "A": "pink",
+            "B": "colourless",
+            "C": "red",
+            "D": "dark blue"
+          },
+          "correct_answer": "D",
+          "explanation": "Cl₂ displaces I₂ from KI, and I₂ turns starch dark blue (blue-black)."
+        },
+        {
+          "question_number": 78,
+          "exam_reference": "2003:Q39",
+          "question": "In the diagram above [heating Pb(NO₃)₂ crystals with a freezing mixture U-tube], Y [condensed liquid] is",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Lead(II) trioxonitrate(V) crystals heated in a hard-glass tube; the gases pass into a U-tube surrounded by a freezing mixture, where liquid Y collects.",
+          "options": {
+            "A": "NO",
+            "B": "NO₂",
+            "C": "N₂O₄",
+            "D": "N₂O"
+          },
+          "correct_answer": "B",
+          "explanation": "NO₂ condenses in the freezing mixture (as liquid NO₂/N₂O₄) while O₂ escapes."
+        },
+        {
+          "question_number": 79,
+          "exam_reference": "2004:Q34",
+          "question": "Sulphur(IV) oxide bleaches by",
+          "has_diagram": false,
+          "options": {
+            "A": "reduction",
+            "B": "oxidation",
+            "C": "hydration",
+            "D": "adsorption"
+          },
+          "correct_answer": "A",
+          "explanation": "SO₂ bleaches reversibly by reduction; Cl₂ bleaches permanently by oxidation."
+        },
+        {
+          "question_number": 80,
+          "exam_reference": "2005:Q4",
+          "question": "A dense white fume is formed when ammonia gas reacts with",
+          "has_diagram": false,
+          "options": {
+            "A": "H₂(g)",
+            "B": "O₂(g)",
+            "C": "HCl(g)",
+            "D": "Cl₂(g)"
+          },
+          "correct_answer": "C",
+          "explanation": "NH₃(g) + HCl(g) -> NH₄Cl(s) (dense white fumes)."
+        },
+        {
+          "question_number": 81,
+          "exam_reference": "2005:Q45",
+          "question": "When sulphur(IV) oxide is passed into a solution of sodium hydroxide for a long time, it eventually produces a solution of",
+          "has_diagram": false,
+          "options": {
+            "A": "Na₂SO₄",
+            "B": "NaHSO₄",
+            "C": "Na₂SO₃",
+            "D": "NaHSO₃"
+          },
+          "correct_answer": "D",
+          "explanation": "Excess SO₂ converts Na₂SO₃ into the acid salt NaHSO₃."
+        },
+        {
+          "question_number": 82,
+          "exam_reference": "2005:Q46",
+          "question": "What is the correct IUPAC name for NO₂⁻?",
+          "has_diagram": false,
+          "options": {
+            "A": "Dioxonitrate(III) ion",
+            "B": "Dioxonitrate(IV) ion",
+            "C": "Trioxonitrate(III) ion",
+            "D": "Trioxonitrate(IV) ion"
+          },
+          "correct_answer": "A",
+          "explanation": "x + 2(-2) = -1 => x = +3 -> dioxonitrate(III) ion."
+        },
+        {
+          "question_number": 83,
+          "exam_reference": "2006:Q5",
+          "question": "Trioxonitrate(V) acid is not used for preparing hydrogen gas from metals because it",
+          "has_diagram": false,
+          "options": {
+            "A": "renders the metal passive",
+            "B": "is strongly oxidizing",
+            "C": "is volatile",
+            "D": "forms a layer of oxide on the metal"
+          },
+          "correct_answer": "B",
+          "explanation": "HNO₃ is strongly oxidizing and oxidizes nascent H₂ to H₂O."
+        },
+        {
+          "question_number": 84,
+          "exam_reference": "2006:Q37",
+          "question": "On heating, which of the following compounds will decompose to the free metal, nitrogen(IV) oxide and oxygen?",
+          "has_diagram": false,
+          "options": {
+            "A": "Cu(NO₃)₂",
+            "B": "AgNO₃",
+            "C": "Ca(NO₃)₂",
+            "D": "NaNO₃"
+          },
+          "correct_answer": "B",
+          "explanation": "2AgNO₃ -> 2Ag + 2NO₂ + O₂."
+        },
+        {
+          "question_number": 85,
+          "exam_reference": "2006:Q41",
+          "question": "The sulphide which is insoluble in dilute hydrochloric acid is",
+          "has_diagram": false,
+          "options": {
+            "A": "CuS",
+            "B": "Na₂S",
+            "C": "FeS",
+            "D": "ZnS"
+          },
+          "correct_answer": "A",
+          "explanation": "See Q26. CuS."
+        },
+        {
+          "question_number": 86,
+          "exam_reference": "2006:Q44",
+          "question": "In the diagram above [preparation of ammonia gas], mixture Y is",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Preparation of ammonia: a hard-glass test tube holding mixture Y is heated and the gas is led into a gas jar.",
+          "options": {
+            "A": "NH₄NO₃(s) + CaSO₄(s)",
+            "B": "NH₄Cl(s) + NaNO₂(s)",
+            "C": "NH₄Cl(s) + Ca(OH)₂(s)",
+            "D": "NH₄NO₃(s) + Na₂SO₄(s)"
+          },
+          "correct_answer": "C",
+          "explanation": "NH₄Cl + Ca(OH)₂ generates NH₃."
+        },
+        {
+          "question_number": 87,
+          "exam_reference": "2006:Q45",
+          "question": "In the diagram above [sunlight shining on inverted funnel/tube of chlorine water], gas X is",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Chlorine water in an inverted funnel or boiling tube exposed to sunlight, with gas X collecting at the top.",
+          "options": {
+            "A": "oxygen",
+            "B": "hydrogen chloride",
+            "C": "hydrogen",
+            "D": "chlorine"
+          },
+          "correct_answer": "A",
+          "explanation": "2HOCl --(sunlight)--> 2HCl + O₂(g)."
+        },
+        {
+          "question_number": 88,
+          "exam_reference": "2007:Q31",
+          "question": "An element used in the production of matches is",
+          "has_diagram": false,
+          "options": {
+            "A": "sulphur",
+            "B": "copper",
+            "C": "nitrogen",
+            "D": "aluminium"
+          },
+          "correct_answer": "A",
+          "explanation": "Sulphur (and red phosphorus/Sb₂S₃) is used in making matches."
+        },
+        {
+          "question_number": 89,
+          "exam_reference": "2007:Q35",
+          "question": "If chlorine is bubbled into water and the resulting yellowish-green solution is exposed to bright sunlight for a while, the solution will decompose giving out",
+          "has_diagram": false,
+          "options": {
+            "A": "oxygen, hydrogen and chlorine",
+            "B": "oxygen and leaving behind aqueous hydrochloric acid",
+            "C": "oxygen, thereby producing hypochlorous acid",
+            "D": "chlorine and oxygen"
+          },
+          "correct_answer": "B",
+          "explanation": "See Q3. Evolves O₂ leaving aqueous HCl."
+        },
+        {
+          "question_number": 90,
+          "exam_reference": "2008:Q32",
+          "question": "Which of the following compounds of trioxonitrate(V) will decompose to give dinitrogen(I) oxide and water when heated?",
+          "has_diagram": false,
+          "options": {
+            "A": "NaNO₃",
+            "B": "Zn(NO₃)₂",
+            "C": "Cu(NO₃)₂",
+            "D": "NH₄NO₃"
+          },
+          "correct_answer": "D",
+          "explanation": "NH₄NO₃ -> N₂O + 2H₂O."
+        },
+        {
+          "question_number": 91,
+          "exam_reference": "2008:Q33",
+          "question": "Use the fountain experiment diagram above to answer questions 91 and 92. The gas that can be used to demonstrate the experiment is",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Fountain experiment: a round-bottom flask full of a gas is connected by a jet to a beaker of water containing blue litmus, and water is forced up into the flask.",
+          "options": {
+            "A": "hydrogen chloride",
+            "B": "hydrogen sulphide",
+            "C": "nitrogen(II) oxide",
+            "D": "dinitrogen(I) oxide"
+          },
+          "correct_answer": "A",
+          "explanation": "HCl is extremely soluble in water."
+        },
+        {
+          "question_number": 92,
+          "exam_reference": "2008:Q34",
+          "question": "From the diagram above, the colour of the fountain water is",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "The same fountain experiment, with the blue litmus water rising into the flask that holds the gas.",
+          "options": {
+            "A": "blue",
+            "B": "orange",
+            "C": "red",
+            "D": "yellow"
+          },
+          "correct_answer": "C",
+          "explanation": "Acidic HCl turns blue litmus red."
+        },
+        {
+          "question_number": 93,
+          "exam_reference": "2009:Q31",
+          "question": "The catalytic oxidation of ammonia in excess air produces",
+          "has_diagram": false,
+          "options": {
+            "A": "NO",
+            "B": "N₂O",
+            "C": "NO₂",
+            "D": "N₂O₄"
+          },
+          "correct_answer": "A",
+          "explanation": "4NH₃ + 5O₂ --(Pt)--> 4NO + 6H₂O (Ostwald process)."
+        },
+        {
+          "question_number": 94,
+          "exam_reference": "2009:Q32",
+          "question": "Hydrogen sulphide gas can act as",
+          "has_diagram": false,
+          "options": {
+            "A": "an oxidizing agent",
+            "B": "a dehydrating agent",
+            "C": "a bleaching agent",
+            "D": "a precipitating agent"
+          },
+          "correct_answer": "D",
+          "explanation": "H₂S precipitates metallic ions as characteristic coloured sulphides (e.g. CuS, PbS, ZnS)."
+        },
+        {
+          "question_number": 95,
+          "exam_reference": "2009:Q40",
+          "question": "One of the products of thermal decomposition of sodium trioxonitrate(V) is",
+          "has_diagram": false,
+          "options": {
+            "A": "sodium",
+            "B": "nitrogen",
+            "C": "sodium dioxonitrate(III)",
+            "D": "sodium oxide"
+          },
+          "correct_answer": "C",
+          "explanation": "2NaNO₃ -> 2NaNO₂ + O₂."
+        },
+        {
+          "question_number": 96,
+          "exam_reference": "2010:Q31",
+          "question": "To a solution of an unknown compound, a little dilute tetraoxosulphate(VI) acid was added with some freshly prepared iron(II) tetraoxosulphate(VI) solution. The brown ring observed after the addition of a stream of concentrated tetraoxosulphate(VI) acid confirmed the presence of",
+          "has_diagram": false,
+          "options": {
+            "A": "Cl⁻",
+            "B": "SO₄²⁻",
+            "C": "NO₃⁻",
+            "D": "CO₃²⁻"
+          },
+          "correct_answer": "C",
+          "explanation": "Brown ring test confirms trioxonitrate(V) ion, NO₃⁻."
+        },
+        {
+          "question_number": 97,
+          "exam_reference": "2010:Q32",
+          "question": "In the diagram above [Copper + 50% trioxonitrate(V) acid], the gas produced is",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Copper turnings in a flask with 50% trioxonitrate(V) acid; the colourless gas produced is led out and collected over water.",
+          "options": {
+            "A": "NO₂",
+            "B": "N₂O",
+            "C": "N₂O₄",
+            "D": "NO"
+          },
+          "correct_answer": "D",
+          "explanation": "3Cu + 8HNO₃ (50%/dilute) -> 3Cu(NO₃)₂ + 4H₂O + 2NO(g)."
+        },
+        {
+          "question_number": 98,
+          "exam_reference": "2010:Q34",
+          "question": "In the diagram above [SO₂ + O₂ passed over heated platinized asbestos to give SO₃], the purpose of the platinized asbestos is to",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Sulphur(IV) oxide and oxygen passed over heated platinized asbestos in a hard-glass tube to give sulphur(VI) oxide.",
+          "options": {
+            "A": "catalyze the reaction",
+            "B": "solidify the gas",
+            "C": "dry the gas",
+            "D": "absorb impurities"
+          },
+          "correct_answer": "A",
+          "explanation": "Platinized asbestos acts as a catalyst for oxidizing SO₂ to SO₃."
+        },
+        {
+          "question_number": 99,
+          "exam_reference": "2011:Q29",
+          "question": "The bleaching action of chlorine gas is effective due to the presence of",
+          "has_diagram": false,
+          "options": {
+            "A": "water",
+            "B": "air",
+            "C": "oxygen",
+            "D": "hydrogen chloride"
+          },
+          "correct_answer": "A",
+          "explanation": "Water is required to form HOCl, the active bleaching agent."
+        },
+        {
+          "question_number": 100,
+          "exam_reference": "2011:Q33",
+          "question": "The property of concentrated H₂SO₄ that makes it suitable for preparing HNO₃ is its",
+          "has_diagram": false,
+          "options": {
+            "A": "density",
+            "B": "oxidizing property",
+            "C": "dehydrating property",
+            "D": "boiling point"
+          },
+          "correct_answer": "D",
+          "explanation": "H₂SO₄ has a much higher boiling point (less volatile) than HNO₃, allowing HNO₃ to distill off."
+        },
+        {
+          "question_number": 101,
+          "exam_reference": "2011:Q35",
+          "question": "The impurity formed during the laboratory preparation of chlorine gas is removed by",
+          "has_diagram": false,
+          "options": {
+            "A": "NH₃",
+            "B": "H₂SO₄",
+            "C": "HCl",
+            "D": "H₂O"
+          },
+          "correct_answer": "D",
+          "explanation": "HCl gas impurity is absorbed by passing the gas through water (H₂O)."
+        },
+        {
+          "question_number": 102,
+          "exam_reference": "2012:Q32",
+          "question": "A piece of filter paper moistened with lead(II) ethanoate solution turns black when dropped into a gas jar containing an unknown gas. The gas is likely to be",
+          "has_diagram": false,
+          "options": {
+            "A": "sulphur(IV) oxide",
+            "B": "hydrogen chloride",
+            "C": "sulphur(VI) oxide",
+            "D": "hydrogen sulphide"
+          },
+          "correct_answer": "D",
+          "explanation": "H₂S forms black PbS."
+        },
+        {
+          "question_number": 103,
+          "exam_reference": "2012:Q33",
+          "question": "Which of the following gases has a characteristic pungent smell, turns red litmus paper blue and forms dense white fumes with hydrogen chloride gas?",
+          "has_diagram": false,
+          "options": {
+            "A": "N₂",
+            "B": "N₂O",
+            "C": "Cl₂",
+            "D": "NH₃"
+          },
+          "correct_answer": "D",
+          "explanation": "Ammonia (NH₃) is the only common alkaline gas."
+        },
+        {
+          "question_number": 104,
+          "exam_reference": "2012:Q34",
+          "question": "Commercial bleaching can be carried out using",
+          "has_diagram": false,
+          "options": {
+            "A": "sulphur(IV) oxide and ammonia",
+            "B": "hydrogen sulphide and chlorine",
+            "C": "chlorine and sulphur(IV) oxide",
+            "D": "ammonia and chlorine"
+          },
+          "correct_answer": "C",
+          "explanation": "Both Cl₂ and SO₂ are commercial bleaching agents."
+        },
+        {
+          "question_number": 105,
+          "exam_reference": "2013:Q32",
+          "question": "In the laboratory preparation of ammonia, the flask is placed in a slanting position so as to",
+          "has_diagram": false,
+          "options": {
+            "A": "prevent formation of precipitate",
+            "B": "prevent condensed water from breaking the reaction flask",
+            "C": "enable the proper mixing of the reactants in the flask",
+            "D": "enhance the speed of the reaction"
+          },
+          "correct_answer": "B",
+          "explanation": "Slanting prevents condensed water from running back onto the hot glass and cracking the flask."
+        },
+        {
+          "question_number": 106,
+          "exam_reference": "2013:Q33",
+          "question": "Which of the following gases is employed as an anaesthetic?",
+          "has_diagram": false,
+          "options": {
+            "A": "NO",
+            "B": "N₂O",
+            "C": "NO₂",
+            "D": "NH₃"
+          },
+          "correct_answer": "B",
+          "explanation": "Dinitrogen(I) oxide (N₂O, laughing gas) is used as a mild anaesthetic. (Book key prints 106A by typo while naming N₂O)."
+        },
+        {
+          "question_number": 107,
+          "exam_reference": "2013:Q34",
+          "question": "Sulphur(IV) oxide is a strong reducing agent in the presence of water due to the formation of",
+          "has_diagram": false,
+          "options": {
+            "A": "trioxosulphate(IV) ion",
+            "B": "hydroxide ion",
+            "C": "sulphur(VI) oxide",
+            "D": "hydrogen sulphide"
+          },
+          "correct_answer": "A",
+          "explanation": "SO₂ + H₂O -> H₂SO₃ -> 2H⁺ + SO₃²⁻ (trioxosulphate(IV) ion)."
+        },
+        {
+          "question_number": 108,
+          "exam_reference": "2014:Q32",
+          "question": "Use the diagram above [conc. HCl + KMnO₄ -> H₂O -> conc. H₂SO₄ -> chlorine] to answer questions 108 and 109. The function of the concentrated H₂SO₄ is to",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Chlorine generator: concentrated hydrochloric acid dropped onto potassium tetraoxomanganate(VII), with the gas then passed through water and through concentrated tetraoxosulphate(VI) acid before collection.",
+          "options": {
+            "A": "dry the gas",
+            "B": "liquefy the gas",
+            "C": "remove odour",
+            "D": "purify the gas"
+          },
+          "correct_answer": "A",
+          "explanation": "Conc. H₂SO₄ dries the moist chlorine gas."
+        },
+        {
+          "question_number": 109,
+          "exam_reference": "2014:Q33",
+          "question": "From the diagram above, the gas that is removed by the water in the flask is",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "The same chlorine generator train, showing a wash bottle of water between the generator and the drying tower.",
+          "options": {
+            "A": "SO₂",
+            "B": "HCl",
+            "C": "H₂",
+            "D": "O₂"
+          },
+          "correct_answer": "B",
+          "explanation": "Water absorbs hydrogen chloride (HCl) vapour impurity."
+        },
+        {
+          "question_number": 110,
+          "exam_reference": "2014:Q34",
+          "question": "Fluorine does not occur in the free state in nature because",
+          "has_diagram": false,
+          "options": {
+            "A": "it belongs to halogen family",
+            "B": "it is inert",
+            "C": "of its high reactivity",
+            "D": "it is a poisonous gas"
+          },
+          "correct_answer": "C",
+          "explanation": "Fluorine is the most reactive element and combines readily with almost all elements."
+        },
+        {
+          "question_number": 111,
+          "exam_reference": "2015:Q14",
+          "question": "Which of the following halogens is the most reactive?",
+          "has_diagram": false,
+          "options": {
+            "A": "Cl₂",
+            "B": "I₂",
+            "C": "Br₂",
+            "D": "F₂"
+          },
+          "correct_answer": "D",
+          "explanation": "Fluorine (F₂) is the most reactive halogen."
+        },
+        {
+          "question_number": 112,
+          "exam_reference": "2015:Q15",
+          "question": "A gas that forms a black precipitate with lead(II) ethanoate is",
+          "has_diagram": false,
+          "options": {
+            "A": "Cl₂",
+            "B": "NH₃",
+            "C": "H₂",
+            "D": "H₂S"
+          },
+          "correct_answer": "D",
+          "explanation": "H₂S precipitates black PbS."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4105 @@
+{
+  "book": "Jamb Series Remix - Past Questions and Answers on Chemistry",
+  "author": "Sam O. Adedara",
+  "part": 3,
+  "part_title": "Air, Water, Solutions & Salts",
+  "chapters_included": [
+    6,
+    7,
+    8
+  ],
+  "total_chapters": 3,
+  "total_questions": 284,
+  "chapters": [
+    {
+      "chapter": 6,
+      "title": "AIR, COMPOSITION OF AIR, ENVIRONMENTAL POLLUTION",
+      "total_questions": 60,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "1978:Q11",
+          "question": "When air which contains the gases oxygen, nitrogen, carbon dioxide, water vapour and the rare gases is passed through alkaline pyrogallol and then over quicklime, the only gases left are",
+          "has_diagram": false,
+          "options": {
+            "A": "nitrogen and carbon dioxide",
+            "B": "the rare gases",
+            "C": "nitrogen and oxygen",
+            "D": "nitrogen and the rare gases",
+            "E": "nitrogen, carbon dioxide and the rare gases"
+          },
+          "correct_answer": "E",
+          "explanation": "Alkaline pyrogallol absorbs O₂ and quicklime (CaO) absorbs water vapour (and some CO₂, though book key specifies E: nitrogen, carbon dioxide and the rare gases)."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "1978:Q46",
+          "question": "A gas jar was inverted over burning yellow phosphorus floating over water in a beaker. After burning, the water level was found to rise in the gas jar. The water level rises because",
+          "has_diagram": false,
+          "options": {
+            "A": "pressure inside the gas jar is greater than pressure outside it",
+            "B": "the air in the gas jar had been used up by burning",
+            "C": "oxygen in the gas jar had been used up by burning",
+            "D": "nitrogen in the gas jar had been used up by burning",
+            "E": "the temperature in the jar had risen considerably"
+          },
+          "correct_answer": "C",
+          "explanation": "Burning phosphorus consumes oxygen in the jar, reducing internal pressure so water rises to replace it."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "1979:Q22",
+          "question": "When a piece of charcoal enclosed in a cylinder containing air is ignited",
+          "has_diagram": false,
+          "options": {
+            "A": "the total volume of air is increased",
+            "B": "the relative amount of oxygen present is increased",
+            "C": "the relative amount of nitrogen present is decreased",
+            "D": "the relative amount of carbon dioxide present is increased",
+            "E": "the ratio of oxygen to nitrogen in the system is increased"
+          },
+          "correct_answer": "D",
+          "explanation": "C + O₂ -> CO₂: oxygen is consumed and the relative amount of CO₂ increases."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "1980:Q24",
+          "question": "In the above experiment [Air -> Alkaline pyrogallol -> CaCl₂ -> X], X is",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Air is passed first through alkaline pyrogallol and then through anhydrous calcium chloride, and the remaining gas X is collected at the outlet.",
+          "options": {
+            "A": "pure nitrogen",
+            "B": "a mixture of nitrogen and oxygen",
+            "C": "a mixture of nitrogen and carbon dioxide",
+            "D": "a mixture of oxygen and inert gases",
+            "E": "a mixture of nitrogen and inert gases"
+          },
+          "correct_answer": "E",
+          "explanation": "Alkaline pyrogallol removes O₂ (and CO₂ due to alkali) and CaCl₂ removes water vapour, leaving nitrogen and inert gases."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "1981:Q8",
+          "question": "For iron to rust, there should be present",
+          "has_diagram": false,
+          "options": {
+            "A": "oxygen",
+            "B": "moisture",
+            "C": "carbon dioxide",
+            "D": "oxygen and moisture",
+            "E": "oxygen, moisture and carbon dioxide"
+          },
+          "correct_answer": "D",
+          "explanation": "Rusting requires both oxygen and water (moisture)."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "1982:Q27",
+          "question": "The nitrogen gas obtained by burning an excess of phosphorus in air has a density higher than the nitrogen from nitrogen compounds because the nitrogen from air is contaminated with",
+          "has_diagram": false,
+          "options": {
+            "A": "some unburnt phosphorus",
+            "B": "P₂O₅ vapour",
+            "C": "some oxygen",
+            "D": "rare gases",
+            "E": "carbon dioxide"
+          },
+          "correct_answer": "D",
+          "explanation": "Atmospheric nitrogen contains denser rare/noble gases (chiefly argon)."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "1982:Q28",
+          "question": "When air is passed through alkaline pyrogallol and then over quicklime, the only gases left are",
+          "has_diagram": false,
+          "options": {
+            "A": "nitrogen and carbon dioxide",
+            "B": "the rare gases",
+            "C": "nitrogen and oxygen",
+            "D": "nitrogen and the rare gases",
+            "E": "nitrogen, carbon dioxide and the rare gases"
+          },
+          "correct_answer": "E",
+          "explanation": "See Q1."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "1985:Q16",
+          "question": "In what respect will two dry samples of nitrogen gas differ from each other if sample 1 is prepared by completely removing CO₂ and O₂ from air and sample 2 is prepared by passing purified nitrogen(I) oxide over heated copper? Sample 1 is",
+          "has_diagram": false,
+          "options": {
+            "A": "purer than sample 2",
+            "B": "slightly denser than sample 2",
+            "C": "in all respects the same as sample 2",
+            "D": "colourless but sample 2 has a light brown colour",
+            "E": "slightly less reactive than sample 2"
+          },
+          "correct_answer": "B",
+          "explanation": "Sample 1 (from air) contains rare gases (argon), making it slightly denser than pure chemical nitrogen."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "1986:Q21",
+          "question": "The approximate volume of air containing 10cm³ of oxygen is",
+          "has_diagram": false,
+          "options": {
+            "A": "20cm³",
+            "B": "25cm³",
+            "C": "50cm³",
+            "D": "100cm³"
+          },
+          "correct_answer": "C",
+          "explanation": "Oxygen is ~20% of air -> volume of air = (100/20) × 10 = 50cm³."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "1986:Q26",
+          "question": "The exhaust fumes from a garage in a place that uses petrol of high sulphur content are bound to contain",
+          "has_diagram": false,
+          "options": {
+            "A": "CO and SO₃",
+            "B": "CO and SO₂",
+            "C": "CO, SO₂ and SO₃",
+            "D": "CO and H₂S"
+          },
+          "correct_answer": "C",
+          "explanation": "Incomplete combustion yields CO; sulphur in petrol oxidizes to SO₂ and SO₃."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "1987:Q12",
+          "question": "A stream of air was successively passed through three tubes X, Y, and Z containing a concentrated aqueous solution of KOH, red hot copper powder and fused calcium chloride respectively. What was the composition of gas emanating from tube Z?",
+          "has_diagram": false,
+          "options": {
+            "A": "CO₂ and the inert gases",
+            "B": "N₂, CO₂ and the inert gases",
+            "C": "N₂ and the inert gases",
+            "D": "Water vapour, N₂ and the inert gases"
+          },
+          "correct_answer": "C",
+          "explanation": "KOH removes CO₂, hot Cu removes O₂, and fused CaCl₂ removes water vapour, leaving N₂ and inert gases. (Book key prints 11D by typo)."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "1987:Q39",
+          "question": "Corrosion is exhibited by",
+          "has_diagram": false,
+          "options": {
+            "A": "iron only",
+            "B": "electropositive metals",
+            "C": "metals below hydrogen in the electrochemical series",
+            "D": "all metals"
+          },
+          "correct_answer": "D",
+          "explanation": "Corrosion is exhibited by metals generally (rusting is specifically the corrosion of iron)."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "1989:Q13",
+          "question": "In the above set-up [moist air -> X (removes CO₂) -> Y (removes O₂) -> drying agent -> dry atmospheric nitrogen], substances X and Y are respectively",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Moist air is drawn through tube X, then tube Y, then a drying agent, to give dry atmospheric nitrogen.",
+          "options": {
+            "A": "Lime water and copper(II) tetraoxosulphate(VI)",
+            "B": "Potassium trioxocarbonate(IV) and alkaline pyrogallol",
+            "C": "Potassium hydroxide and alkaline pyrogallol",
+            "D": "Potassium trioxocarbonate(IV) and concentrated tetraoxosulphate(VI) acid"
+          },
+          "correct_answer": "C",
+          "explanation": "KOH absorbs CO₂ and alkaline pyrogallol absorbs O₂."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "1988:Q13",
+          "question": "The molar ratio of oxygen to nitrogen in dissolved air is 1:2 [printed 2:1] whereas the ratio is 1:4 [printed 4:1] in atmospheric air because",
+          "has_diagram": false,
+          "options": {
+            "A": "nitrogen is less soluble than oxygen",
+            "B": "oxygen is heavier than nitrogen",
+            "C": "nitrogen has a higher partial pressure in air",
+            "D": "gases are hydrated in water"
+          },
+          "correct_answer": "A",
+          "explanation": "Oxygen is more soluble in water than nitrogen, so dissolved air is richer in oxygen."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "1991:Q14",
+          "question": "A quantity of air was passed through a weighed amount of alkaline pyrogallol. An increase in the weight of the pyrogallol would result from the absorption of",
+          "has_diagram": false,
+          "options": {
+            "A": "nitrogen",
+            "B": "neon",
+            "C": "argon",
+            "D": "oxygen"
+          },
+          "correct_answer": "D",
+          "explanation": "Alkaline pyrogallol strongly absorbs oxygen."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "1992:Q13",
+          "question": "The pollutants that are likely to be present in an industrial environment are",
+          "has_diagram": false,
+          "options": {
+            "A": "H₂S, SO₂ and oxides of nitrogen",
+            "B": "NH₃, HCl and CO",
+            "C": "CO₂, NH₃ and H₂S",
+            "D": "Dust, NO and Cl₂"
+          },
+          "correct_answer": "A",
+          "explanation": "H₂S, SO₂, and oxides of nitrogen are classic industrial air pollutants."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "1992:Q14",
+          "question": "Which of the following gases dissolves in water vapour to produce acid rain during rainfall?",
+          "has_diagram": false,
+          "options": {
+            "A": "Oxygen",
+            "B": "Carbon(II) oxide",
+            "C": "Nitrogen",
+            "D": "Sulphur(IV) oxide"
+          },
+          "correct_answer": "D",
+          "explanation": "SO₂ dissolves in rainwater to form H₂SO₃ (and H₂SO₄), causing acid rain."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "1993:Q14",
+          "question": "Argon is used in gas-filled electric lamps because it helps to",
+          "has_diagram": false,
+          "options": {
+            "A": "prevent the reduction of the lamp filament",
+            "B": "prevent oxidation of the lamp filament",
+            "C": "make lamp filaments glow brightly",
+            "D": "keep the atmosphere in the lamp inert"
+          },
+          "correct_answer": "B",
+          "explanation": "Argon prevents oxidation/evaporation of the hot tungsten filament."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "1993:Q15",
+          "question": "The air around a petroleum refinery is most likely to contain",
+          "has_diagram": false,
+          "options": {
+            "A": "CO₂, SO₃ and N₂O",
+            "B": "CO₂, CO and N₂O",
+            "C": "SO₂, CO and NO₂",
+            "D": "PH₃, H₂O and CO₂"
+          },
+          "correct_answer": "C",
+          "explanation": "Refineries emit SO₂, CO, and NO₂ from combustion and sulphur/nitrogen impurities."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "1994:Q15",
+          "question": "The set-up above [known volume of air passed over anhydrous calcium chloride] would be useful for determining the amount of",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "A known volume of air is drawn through a tube packed with anhydrous calcium chloride, and the tube is weighed before and after.",
+          "options": {
+            "A": "Oxygen in air",
+            "B": "Water vapour in air",
+            "C": "CO₂ in air",
+            "D": "Argon in air"
+          },
+          "correct_answer": "B",
+          "explanation": "Anhydrous CaCl₂ is a drying agent that absorbs water vapour."
+        },
+        {
+          "question_number": 21,
+          "exam_reference": "1995:Q14",
+          "question": "Helium is often used in observation balloons because it is",
+          "has_diagram": false,
+          "options": {
+            "A": "light and combustible",
+            "B": "light and non-combustible",
+            "C": "heavy and combustible",
+            "D": "heavy and non-combustible"
+          },
+          "correct_answer": "B",
+          "explanation": "Helium is very light and non-flammable (safer than hydrogen)."
+        },
+        {
+          "question_number": 22,
+          "exam_reference": "1995:Q15",
+          "question": "When plastics and packaging materials made from chloroethene are burnt in the open, the mixture of gases released into the atmosphere is most likely to contain",
+          "has_diagram": false,
+          "options": {
+            "A": "ethane",
+            "B": "chlorine",
+            "C": "hydrogen chloride",
+            "D": "ethene"
+          },
+          "correct_answer": "C",
+          "explanation": "Burning PVC (polychloroethene) releases toxic HCl gas along with CO₂ and H₂O."
+        },
+        {
+          "question_number": 23,
+          "exam_reference": "1997:Q14",
+          "question": "Which of the following gases is the most dangerous pollutant?",
+          "has_diagram": false,
+          "options": {
+            "A": "Hydrogen sulphide",
+            "B": "Carbon(IV) oxide",
+            "C": "Sulphur(IV) oxide",
+            "D": "Carbon(II) oxide"
+          },
+          "correct_answer": "D",
+          "explanation": "CO is colourless, odourless, and binds irreversibly to haemoglobin, causing suffocation/brain damage."
+        },
+        {
+          "question_number": 24,
+          "exam_reference": "1998:Q13",
+          "question": "The property used in obtaining oxygen and nitrogen industrially from air is the",
+          "has_diagram": false,
+          "options": {
+            "A": "boiling point",
+            "B": "density",
+            "C": "rate of diffusion",
+            "D": "solubility"
+          },
+          "correct_answer": "A",
+          "explanation": "Fractional distillation of liquid air uses the difference in boiling points (-196°C vs -183°C)."
+        },
+        {
+          "question_number": 25,
+          "exam_reference": "1998:Q14",
+          "question": "Excess phosphorus was burnt in a gas jar and the residual gas passed successively over concentrated KOH solution and concentrated H₂SO₄ before being collected in a flask. The gases collected are",
+          "has_diagram": false,
+          "options": {
+            "A": "carbon(IV) oxide, nitrogen and the rare gases",
+            "B": "nitrogen(IV) oxide and the rare gases",
+            "C": "nitrogen and the rare gases",
+            "D": "carbon(IV) oxide, nitrogen(IV) oxide and the rare gases"
+          },
+          "correct_answer": "C",
+          "explanation": "Phosphorus removes O₂, KOH removes CO₂, and H₂SO₄ removes water vapour, leaving N₂ and rare gases."
+        },
+        {
+          "question_number": 26,
+          "exam_reference": "1999:Q6",
+          "question": "Which of the following will have its mass increased when heated in air?",
+          "has_diagram": false,
+          "options": {
+            "A": "helium",
+            "B": "magnesium",
+            "C": "copper pyrites",
+            "D": "glass"
+          },
+          "correct_answer": "B",
+          "explanation": "2Mg + O₂ -> 2MgO: magnesium combines with oxygen, gaining mass."
+        },
+        {
+          "question_number": 27,
+          "exam_reference": "1999:Q9",
+          "question": "Nitrogen obtained from the liquefaction of air has a higher density than that obtained from nitrogen-containing compounds because the former contains",
+          "has_diagram": false,
+          "options": {
+            "A": "Water vapour",
+            "B": "Oxygen",
+            "C": "Carbon(IV) oxide",
+            "D": "Rare gases"
+          },
+          "correct_answer": "D",
+          "explanation": "Atmospheric nitrogen is contaminated with denser rare gases (argon)."
+        },
+        {
+          "question_number": 28,
+          "exam_reference": "1999:Q22",
+          "question": "The set of pollutants that is most likely to be produced when petrol is accidentally spilled on plastic materials and ignited is",
+          "has_diagram": false,
+          "options": {
+            "A": "CO, CO₂ and SO₂",
+            "B": "CO, HCl and SO₂",
+            "C": "CO, CO₂ and HCl",
+            "D": "SO₂, CO₂ and HCl"
+          },
+          "correct_answer": "C",
+          "explanation": "Combustion of petrol and PVC plastics yields CO, CO₂, and HCl."
+        },
+        {
+          "question_number": 29,
+          "exam_reference": "2000:Q12",
+          "question": "The noble gas, argon, is used for",
+          "has_diagram": false,
+          "options": {
+            "A": "steel welding",
+            "B": "brass welding",
+            "C": "underwater welding",
+            "D": "electric arc welding"
+          },
+          "correct_answer": "D",
+          "explanation": "Argon provides an inert shield in electric arc welding."
+        },
+        {
+          "question_number": 30,
+          "exam_reference": "2000:Q23",
+          "question": "The air pollutant unknown in nature is",
+          "has_diagram": false,
+          "options": {
+            "A": "DDT",
+            "B": "CO",
+            "C": "HCHO",
+            "D": "NO"
+          },
+          "correct_answer": "A",
+          "explanation": "DDT is a synthetic pesticide not found naturally."
+        },
+        {
+          "question_number": 31,
+          "exam_reference": "2000:Q30",
+          "question": "A gas that is not associated with global warming is",
+          "has_diagram": false,
+          "options": {
+            "A": "CO₂",
+            "B": "SO₃",
+            "C": "CH₄",
+            "D": "H₂"
+          },
+          "correct_answer": "D",
+          "explanation": "H₂ is not a greenhouse gas (book key prints C, though H₂ is not a greenhouse gas; CO₂ and CH₄ are)."
+        },
+        {
+          "question_number": 32,
+          "exam_reference": "2001:Q13",
+          "question": "The pollution from petroleum spillage in rivers and lakes can best be dispersed by",
+          "has_diagram": false,
+          "options": {
+            "A": "pouring detergents",
+            "B": "passing of ships through the area",
+            "C": "pouring organic solvents",
+            "D": "evaporation"
+          },
+          "correct_answer": "A",
+          "explanation": "Detergents emulsify and disperse oil slicks."
+        },
+        {
+          "question_number": 33,
+          "exam_reference": "2001:Q18",
+          "question": "What is the decrease in volume of air when pyrogallol is shaken with 30.00cm³ of air?",
+          "has_diagram": false,
+          "options": {
+            "A": "15.00cm³",
+            "B": "6.30cm³",
+            "C": "0.63cm³",
+            "D": "0.06cm³"
+          },
+          "correct_answer": "B",
+          "explanation": "Oxygen is ~21% of air -> 0.21 × 30 = 6.30cm³ (printed 6.00cm³ in options)."
+        },
+        {
+          "question_number": 34,
+          "exam_reference": "2001:Q19",
+          "question": "Environmental pollution is worsened by the release from automobile exhausts of",
+          "has_diagram": false,
+          "options": {
+            "A": "water vapour",
+            "B": "steam",
+            "C": "smoke",
+            "D": "heavy metals"
+          },
+          "correct_answer": "D",
+          "explanation": "Heavy metals such as lead (from leaded petrol) cause severe toxicity."
+        },
+        {
+          "question_number": 35,
+          "exam_reference": "2001:Q21",
+          "question": "Phosphorus is stored under water to prevent it from",
+          "has_diagram": false,
+          "options": {
+            "A": "dehydrating",
+            "B": "becoming inert",
+            "C": "smelling",
+            "D": "catching fire"
+          },
+          "correct_answer": "D",
+          "explanation": "White phosphorus ignites spontaneously in air."
+        },
+        {
+          "question_number": 36,
+          "exam_reference": "2002:Q8",
+          "question": "The substance least considered as a source of environmental pollution is",
+          "has_diagram": false,
+          "options": {
+            "A": "silicate minerals",
+            "B": "uranium",
+            "C": "lead compounds",
+            "D": "organophosphorus compounds"
+          },
+          "correct_answer": "A",
+          "explanation": "Silicate minerals (sand, clay, mica) are naturally abundant and harmless."
+        },
+        {
+          "question_number": 37,
+          "exam_reference": "2003:Q13",
+          "question": "A consequence of global warming is",
+          "has_diagram": false,
+          "options": {
+            "A": "air pollution",
+            "B": "water pollution",
+            "C": "increased humidity",
+            "D": "flooding"
+          },
+          "correct_answer": "D",
+          "explanation": "Melting polar ice caps raise sea levels, causing flooding."
+        },
+        {
+          "question_number": 38,
+          "exam_reference": "2004:Q13",
+          "question": "Which of the following mixtures of gases is likely to burn in flame?",
+          "has_diagram": false,
+          "options": {
+            "A": "Neon and hydrogen",
+            "B": "Nitrogen and helium",
+            "C": "Helium and neon",
+            "D": "Neon and nitrogen"
+          },
+          "correct_answer": "A",
+          "explanation": "Hydrogen is combustible; the other pairs contain only non-combustible gases."
+        },
+        {
+          "question_number": 39,
+          "exam_reference": "2004:Q14",
+          "question": "In the experiment above [Air -> Alkaline pyrogallol -> Anhydrous CaCl₂ -> X], X is a mixture of nitrogen, carbon dioxide and",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Air is passed through alkaline pyrogallol, then through anhydrous calcium chloride, and the remaining gas X is collected.",
+          "options": {
+            "A": "water",
+            "B": "impurities",
+            "C": "inert gas",
+            "D": "oxygen"
+          },
+          "correct_answer": "C",
+          "explanation": "Inert (noble) gases remain unabsorbed along with nitrogen."
+        },
+        {
+          "question_number": 40,
+          "exam_reference": "2004:Q17",
+          "question": "A carcinogenic substance is",
+          "has_diagram": false,
+          "options": {
+            "A": "asbestos dust",
+            "B": "sawdust",
+            "C": "nitrogen(II) oxide",
+            "D": "carbon(II) oxide"
+          },
+          "correct_answer": "A",
+          "explanation": "Asbestos dust is a known carcinogen (causes cancer)."
+        },
+        {
+          "question_number": 41,
+          "exam_reference": "2005:Q36",
+          "question": "25cm³ of a mixture of noble gases was obtained from air after the removal of other constituents. What was the original volume of air?",
+          "has_diagram": false,
+          "options": {
+            "A": "125cm³",
+            "B": "1250cm³",
+            "C": "2500cm³",
+            "D": "80cm³"
+          },
+          "correct_answer": "C",
+          "explanation": "Noble gases are ~1% of air -> (100/1) × 25 = 2500cm³."
+        },
+        {
+          "question_number": 42,
+          "exam_reference": "2005:Q40",
+          "question": "The gas that is the most dangerous pollutant to humans is",
+          "has_diagram": false,
+          "options": {
+            "A": "Carbon(IV) oxide",
+            "B": "Nitrogen(II) oxide",
+            "C": "Hydrogen sulphide",
+            "D": "Sulphur(IV) oxide"
+          },
+          "correct_answer": "C",
+          "explanation": "Book notes JAMB likely meant CO instead of CO₂; among the printed options H₂S is acutely toxic."
+        },
+        {
+          "question_number": 43,
+          "exam_reference": "2006:Q32",
+          "question": "The products of the combustion of candle wax are",
+          "has_diagram": false,
+          "options": {
+            "A": "Carbon(IV) oxide and water",
+            "B": "Oxygen and water",
+            "C": "Hydrogen and water",
+            "D": "Carbon(II) oxide and water"
+          },
+          "correct_answer": "A",
+          "explanation": "Complete combustion of hydrocarbons (candle wax) yields CO₂ and H₂O."
+        },
+        {
+          "question_number": 44,
+          "exam_reference": "2006:Q34",
+          "question": "Which of the following results in the fall of acid rain?",
+          "has_diagram": false,
+          "options": {
+            "A": "gaseous hydrocarbons",
+            "B": "oxides of lead",
+            "C": "particulate matter",
+            "D": "oxides of sulphur"
+          },
+          "correct_answer": "D",
+          "explanation": "Oxides of sulphur (SO₂, SO₃) and nitrogen dissolve in rainwater to form acid rain."
+        },
+        {
+          "question_number": 45,
+          "exam_reference": "2007:Q11",
+          "question": "The presence of nitrogen in air is to slow down",
+          "has_diagram": false,
+          "options": {
+            "A": "respiration and transpiration",
+            "B": "corrosion and respiration",
+            "C": "combustion and corrosion",
+            "D": "respiration and combustion"
+          },
+          "correct_answer": "C",
+          "explanation": "Nitrogen acts as a diluent slowing down combustion and corrosion."
+        },
+        {
+          "question_number": 46,
+          "exam_reference": "2007:Q16",
+          "question": "Smog usually occurs over cities which",
+          "has_diagram": false,
+          "options": {
+            "A": "are surrounded by water",
+            "B": "are overpopulated",
+            "C": "have very few plants",
+            "D": "burn a lot of fossil fuels"
+          },
+          "correct_answer": "D",
+          "explanation": "Heavy burning of fossil fuels produces smoke and oxides that form smog."
+        },
+        {
+          "question_number": 47,
+          "exam_reference": "2008:Q12",
+          "question": "Air boiled out of water as steam is richer in",
+          "has_diagram": false,
+          "options": {
+            "A": "nitrogen and oxygen",
+            "B": "carbon(IV) oxide and oxygen",
+            "C": "noble gases and carbon(IV) oxide",
+            "D": "oxygen and noble gases"
+          },
+          "correct_answer": "B",
+          "explanation": "CO₂ and O₂ are more soluble in water than N₂, so dissolved air is richer in CO₂ and O₂."
+        },
+        {
+          "question_number": 48,
+          "exam_reference": "2008:Q17",
+          "question": "The uncovered raw food that is sold along major roads is likely to contain some amounts of",
+          "has_diagram": false,
+          "options": {
+            "A": "Pb",
+            "B": "Cu",
+            "C": "Ag",
+            "D": "Na"
+          },
+          "correct_answer": "A",
+          "explanation": "Vehicle exhausts from leaded fuel deposit lead (Pb) along roadsides."
+        },
+        {
+          "question_number": 49,
+          "exam_reference": "2009:Q12",
+          "question": "The noble gases used in the photographer's flash tube are",
+          "has_diagram": false,
+          "options": {
+            "A": "argon and krypton",
+            "B": "krypton and xenon",
+            "C": "helium and argon",
+            "D": "argon and xenon"
+          },
+          "correct_answer": "B",
+          "explanation": "Krypton and xenon are used in high-intensity photographic flash lamps."
+        },
+        {
+          "question_number": 50,
+          "exam_reference": "2009:Q17",
+          "question": "The major source of oxides of nitrogen is from the burning of",
+          "has_diagram": false,
+          "options": {
+            "A": "coal",
+            "B": "wood",
+            "C": "fuels",
+            "D": "chlorofluorocarbons"
+          },
+          "correct_answer": "C",
+          "explanation": "High-temperature burning of fuels in engines causes N₂ and O₂ in air to combine into nitrogen oxides."
+        },
+        {
+          "question_number": 51,
+          "exam_reference": "2010:Q12",
+          "question": "A noble gas with a high power of fog penetration used in aerodrome beacons is",
+          "has_diagram": false,
+          "options": {
+            "A": "argon",
+            "B": "helium",
+            "C": "neon",
+            "D": "krypton"
+          },
+          "correct_answer": "C",
+          "explanation": "Neon emits bright red-orange light with high fog-penetrating power."
+        },
+        {
+          "question_number": 52,
+          "exam_reference": "2010:Q24",
+          "question": "Iron can be protected from corrosion by coating the surface with",
+          "has_diagram": false,
+          "options": {
+            "A": "silver",
+            "B": "copper",
+            "C": "zinc",
+            "D": "gold"
+          },
+          "correct_answer": "C",
+          "explanation": "Galvanizing (coating with zinc) provides sacrificial protection against rusting."
+        },
+        {
+          "question_number": 53,
+          "exam_reference": "2011:Q15",
+          "question": "Which of the following noble gases is commonly found in the atmosphere?",
+          "has_diagram": false,
+          "options": {
+            "A": "neon",
+            "B": "helium",
+            "C": "argon",
+            "D": "xenon"
+          },
+          "correct_answer": "C",
+          "explanation": "Argon (~0.93%) is the most abundant noble gas in the atmosphere."
+        },
+        {
+          "question_number": 54,
+          "exam_reference": "2011:Q23",
+          "question": "The condition required for corrosion to take place is the presence of",
+          "has_diagram": false,
+          "options": {
+            "A": "water, carbon(IV) oxide, and oxygen",
+            "B": "oxygen and carbon(IV) oxide",
+            "C": "water and oxygen",
+            "D": "water and carbon(IV) oxide"
+          },
+          "correct_answer": "C",
+          "explanation": "Water and oxygen are required for rusting/corrosion."
+        },
+        {
+          "question_number": 55,
+          "exam_reference": "2012:Q13",
+          "question": "I. It has a varied composition from one place to another II. Its constituents can be separated by physical means III. It contains unreactive noble gases. Which of the above show that air is a mixture?",
+          "has_diagram": false,
+          "options": {
+            "A": "I and II",
+            "B": "II and III",
+            "C": "I and III",
+            "D": "I, II and III"
+          },
+          "correct_answer": "D",
+          "explanation": "All three support that air is a mixture (book key: D)."
+        },
+        {
+          "question_number": 56,
+          "exam_reference": "2012:Q18",
+          "question": "Which of the following pollutants is associated with brain damage?",
+          "has_diagram": false,
+          "options": {
+            "A": "Carbon(II) oxide",
+            "B": "radioactive fallout",
+            "C": "biodegradable waste",
+            "D": "Sulphur(IV) oxide"
+          },
+          "correct_answer": "A",
+          "explanation": "Carbon(II) oxide deprives the brain of oxygen, causing brain damage."
+        },
+        {
+          "question_number": 57,
+          "exam_reference": "2013:Q12",
+          "question": "The constituent of air that acts as a diluent is",
+          "has_diagram": false,
+          "options": {
+            "A": "O₂",
+            "B": "N₂",
+            "C": "CO₂",
+            "D": "noble gases"
+          },
+          "correct_answer": "B",
+          "explanation": "Nitrogen dilutes oxygen in air."
+        },
+        {
+          "question_number": 58,
+          "exam_reference": "2014:Q12",
+          "question": "The nitrogen obtained from air has a density higher than the one from nitrogen-containing compounds because the one from air is contaminated with",
+          "has_diagram": false,
+          "options": {
+            "A": "oxygen",
+            "B": "rare gases",
+            "C": "carbon(IV) oxide",
+            "D": "water vapour"
+          },
+          "correct_answer": "B",
+          "explanation": "See Q6 & Q27. Contaminated with rare gases."
+        },
+        {
+          "question_number": 59,
+          "exam_reference": "2014:Q17",
+          "question": "The major and most effective way of controlling pollution is to",
+          "has_diagram": false,
+          "options": {
+            "A": "pass strict laws against it by individuals and companies",
+            "B": "educate people on the causes and effects of pollution",
+            "C": "convert chemical waste to harmless substances before releasing them into the environment",
+            "D": "improve machinery so that the substances released from combustion are less harmful"
+          },
+          "correct_answer": "C",
+          "explanation": "Treating/converting chemical wastes to harmless substances before discharge is the most effective control."
+        },
+        {
+          "question_number": 60,
+          "exam_reference": "2014:Q3",
+          "question": "Oxygen in air can be removed using",
+          "has_diagram": false,
+          "options": {
+            "A": "lime water",
+            "B": "caustic soda solution",
+            "C": "pyrogallol solution",
+            "D": "slaked lime"
+          },
+          "correct_answer": "C",
+          "explanation": "Alkaline pyrogallol solution absorbs oxygen from air. (Note: Booklet had two Q32s, shifting total to 60)."
+        }
+      ]
+    },
+    {
+      "chapter": 7,
+      "title": "WATER, SOLUTIONS, SOLUBILITY",
+      "total_questions": 150,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "1978:Q17",
+          "question": "A sample of hard water contains some calcium sulphate and calcium hydrogen carbonate. The total hardness may therefore be removed by",
+          "has_diagram": false,
+          "options": {
+            "A": "boiling the water",
+            "B": "adding excess calcium hydroxide",
+            "C": "adding a calculated amount of calcium hydroxide",
+            "D": "adding sodium carbonate",
+            "E": "adding magnesium hydroxide"
+          },
+          "correct_answer": "D",
+          "explanation": "Washing soda (Na₂CO₃) precipitates Ca²⁺ from both temporary and permanent hardness as insoluble CaCO₃."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "1978:Q23",
+          "question": "Which of these gases may not be dried with concentrated sulphuric acid?",
+          "has_diagram": false,
+          "options": {
+            "A": "HCl",
+            "B": "N₂",
+            "C": "Cl₂",
+            "D": "SO₂",
+            "E": "NH₃"
+          },
+          "correct_answer": "E",
+          "explanation": "NH₃ is alkaline and reacts with H₂SO₄ to form (NH₄)₂SO₄."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "1978:Q31",
+          "question": "Which of the following compounds will form a solution if exposed to the air?",
+          "has_diagram": false,
+          "options": {
+            "A": "Na₂CO₃·10H₂O",
+            "B": "NaNO₃",
+            "C": "CuSO₄",
+            "D": "CaCl₂",
+            "E": "Na₂SO₄·10H₂O"
+          },
+          "correct_answer": "D",
+          "explanation": "CaCl₂ is deliquescent: it absorbs moisture from air and dissolves in it to form a solution."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "1978:Q43",
+          "question": "Consider the solubility curves of three salts X, Y, and Z given in the diagram. If each solution of the salts contains 200g and is heated to 100°C, which solution or solutions will deposit more than 100g of the solute when suddenly cooled to 0°C?",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Solubility curves of salts X, Y and Z from 100 °C down to 0 °C; on cooling, Y deposits about 145 g and Z about 175 g from 200 g of solute, while X deposits about 70 g.",
+          "options": {
+            "A": "X only",
+            "B": "Y only",
+            "C": "Z only",
+            "D": "X & Z",
+            "E": "Y & Z"
+          },
+          "correct_answer": "E",
+          "explanation": "On cooling from 100°C to 0°C, Y deposits ~145g and Z deposits ~175g (both > 100g), while X deposits ~70g."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "1979:Q19",
+          "question": "12g of solid potassium chlorate (KClO₃) were added to 40g of water and heated to dissolve all the solid. As the solution cools, crystals of KClO₃ started forming at 66°C. The solubility of KClO₃ at 66°C [in g per 100g water] is therefore",
+          "has_diagram": false,
+          "options": {
+            "A": "66",
+            "B": "33",
+            "C": "10",
+            "D": "20",
+            "E": "30"
+          },
+          "correct_answer": "E",
+          "explanation": "12g in 40g water = (12/40) × 100 = 30g per 100g water (or 300 g dm⁻³)."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "1979:Q30",
+          "question": "Calcium hydroxide and ammonium chloride when heated together will give an important product. This compound may be obtained dry by",
+          "has_diagram": false,
+          "options": {
+            "A": "dissolving it in water, recrystallizing it, and drying in the oven",
+            "B": "passing it through a concentrated aqueous solution of sodium hydroxide",
+            "C": "passing it through a solution of concentrated sulphuric acid",
+            "D": "passing it through calcium oxide",
+            "E": "passing it through anhydrous calcium chloride"
+          },
+          "correct_answer": "D",
+          "explanation": "The product is ammonia (NH₃), which is dried using quicklime (CaO)."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "1979:Q33",
+          "question": "Weighed salts Y and Z were left exposed in the laboratory overnight. In the morning Y had gained weight, and Z had become liquid. What conclusion could be drawn about the nature of the two salts?",
+          "has_diagram": false,
+          "options": {
+            "A": "Z is efflorescent",
+            "B": "Y & Z are efflorescent",
+            "C": "Y & Z are deliquescent",
+            "D": "Y & Z are hygroscopic",
+            "E": "Y is deliquescent"
+          },
+          "correct_answer": "D",
+          "explanation": "Both absorb moisture from air (hygroscopic); Z additionally forms a solution (deliquescent)."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "1979:Q40",
+          "question": "Two metallic ions associated with hard water are",
+          "has_diagram": false,
+          "options": {
+            "A": "Copper and zinc",
+            "B": "Magnesium and silver",
+            "C": "Calcium and magnesium",
+            "D": "Potassium and tin",
+            "E": "Sodium and lead"
+          },
+          "correct_answer": "C",
+          "explanation": "Hardness of water is caused by dissolved Ca²⁺ and Mg²⁺ ions."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "1980:Q15",
+          "question": "5.00g of a hydrated salt of barium when heated to a constant weight gave 4.26g of an anhydrous salt with a molecular weight of 208g. The number of molecules of water of crystallization in the hydrated salt is",
+          "has_diagram": false,
+          "options": {
+            "A": "10",
+            "B": "7",
+            "C": "5",
+            "D": "2",
+            "E": "1"
+          },
+          "correct_answer": "D",
+          "explanation": "(208 + 18y) / 208 = 5.00 / 4.26 => y = 2."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "1980:Q45",
+          "question": "Detergents are more advantageous than soaps in hard water districts because",
+          "has_diagram": false,
+          "options": {
+            "A": "on treatment with hard water they either form soluble calcium salts or do not react with calcium ions",
+            "B": "on treatment with hard water they form insoluble calcium salts",
+            "C": "on treatment with hard water they form soluble sodium salts",
+            "D": "on treatment with hard water they are converted to soaps",
+            "E": "on treatment with hard water they form more lather than soap does"
+          },
+          "correct_answer": "A",
+          "explanation": "Detergents form soluble calcium/magnesium salts and do not form insoluble scum."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "1981:Q19",
+          "question": "In the preparation of ammonia, which of the following is used as a drying agent?",
+          "has_diagram": false,
+          "options": {
+            "A": "CaO",
+            "B": "CaCl₂",
+            "C": "conc. H₂SO₄",
+            "D": "P₂O₅",
+            "E": "H₃PO₄"
+          },
+          "correct_answer": "A",
+          "explanation": "Quicklime (CaO) dries ammonia without reacting with it."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "1981:Q36",
+          "question": "5cm³ of saturated solution of sodium chloride at 30°C gives, on careful evaporation, 1.95g of solid salt. The solubility of sodium chloride at 30°C is [Na = 23, Cl = 35.5]",
+          "has_diagram": false,
+          "options": {
+            "A": "5.00 mol dm⁻³",
+            "B": "5.67 mol dm⁻³",
+            "C": "6.00 mol dm⁻³",
+            "D": "6.67 mol dm⁻³",
+            "E": "7.00 mol dm⁻³"
+          },
+          "correct_answer": "D",
+          "explanation": "S = (1000 × 1.95) / (58.5 × 5) = 6.67 mol dm⁻³."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "1981:Q47",
+          "question": "The scale formation in a kettle used for boiling water is caused by the presence of",
+          "has_diagram": false,
+          "options": {
+            "A": "CaSO₄",
+            "B": "CaCO₃",
+            "C": "Ca(HCO₃)₂",
+            "D": "Ca(OH)₂",
+            "E": "MgSO₄"
+          },
+          "correct_answer": "B",
+          "explanation": "Boiling temporary hard water decomposes Ca(HCO₃)₂ to deposit insoluble CaCO₃ scale."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "1981:Q48",
+          "question": "An efflorescent compound is a compound that",
+          "has_diagram": false,
+          "options": {
+            "A": "absorbs water from the air without dissolving in it",
+            "B": "is capable of giving off coloured luminosity",
+            "C": "gives out water to the atmosphere",
+            "D": "absorbs water from the air and dissolves in it",
+            "E": "gives out its water of crystallization on heating"
+          },
+          "correct_answer": "C",
+          "explanation": "Efflorescent salts lose their water of crystallization spontaneously to the atmosphere."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "1982:Q29",
+          "question": "9.8g of solid potassium chlorate (KClO₃) was added to 40cm³ of water and heated to dissolve all the solid. As the solution cooled, crystals of KClO₃ started forming at 66°C. The solubility of KClO₃ at 66°C is therefore",
+          "has_diagram": false,
+          "options": {
+            "A": "24.5 mol dm⁻³",
+            "B": "0.2 mol dm⁻³",
+            "C": "10.0 mol dm⁻³",
+            "D": "20.0 mol dm⁻³",
+            "E": "2.0 mol dm⁻³"
+          },
+          "correct_answer": "E",
+          "explanation": "S = (1000 × 9.8) / (122.5 × 40) = 2.0 mol dm⁻³."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "1982:Q34",
+          "question": "The solubility curve of a solid X (molecular mass = 160) is as shown above. 1000cm³ of a saturated solution of X at 80°C is cooled to 40°C. The weight of X crystallized out would be",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Solubility curve of solid X (molar mass 160); a saturated solution contains 0.4 mol per dm³ at 80 °C and 0.3 mol per dm³ at 40 °C.",
+          "options": {
+            "A": "10g",
+            "B": "12g",
+            "C": "14g",
+            "D": "16g",
+            "E": "18g"
+          },
+          "correct_answer": "D",
+          "explanation": "Moles crystallized = 0.4 - 0.3 = 0.1 mol -> mass = 0.1 × 160 = 16g."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "1982:Q40",
+          "question": "Sodium carbonate crystals on exposure to a dry atmosphere changed to white powder. This phenomenon is known as",
+          "has_diagram": false,
+          "options": {
+            "A": "deliquescence",
+            "B": "hygroscopy",
+            "C": "oxidation",
+            "D": "efflorescence",
+            "E": "sublimation"
+          },
+          "correct_answer": "D",
+          "explanation": "Na₂CO₃·10H₂O loses water of crystallization to air -> efflorescence."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "1983:Q6",
+          "question": "Some copper(II) sulphate pentahydrate (CuSO₄·5H₂O) was heated at 120°C: Wt of crucible = 10.00g; Wt of crucible + CuSO₄·5H₂O = 14.98g; Wt of crucible + residue = 13.54g. How many molecules of water of crystallization were lost? [H = 1, Cu = 63.5, O = 16, S = 32]",
+          "has_diagram": false,
+          "options": {
+            "A": "1",
+            "B": "2",
+            "C": "3",
+            "D": "4",
+            "E": "5"
+          },
+          "correct_answer": "D",
+          "explanation": "(159.5 + 18x)/249.5 = 3.54/4.98 => x = 1 remaining -> 5 - 1 = 4 molecules lost."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "1983:Q22",
+          "question": "Sodium sulphate decahydrate (Na₂SO₄·10H₂O) on exposure to air loses all its water of crystallization. The process of loss is known as",
+          "has_diagram": false,
+          "options": {
+            "A": "Efflorescence",
+            "B": "Hygroscopy",
+            "C": "Deliquescence",
+            "D": "Effervescence",
+            "E": "Dehydration"
+          },
+          "correct_answer": "A",
+          "explanation": "Loss of water of crystallization on exposure to air is efflorescence."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "1983:Q24",
+          "question": "Crude petroleum pollutant usually seen on some Nigerian creeks and waterways can be dispersed or removed by",
+          "has_diagram": false,
+          "options": {
+            "A": "heating the affected parts in order to boil off the petroleum",
+            "B": "mechanically stirring to dissolve the petroleum in water",
+            "C": "pouring organic solvents to dissolve the petroleum",
+            "D": "spraying the water with detergents",
+            "E": "cooling to freeze out the petroleum"
+          },
+          "correct_answer": "D",
+          "explanation": "Detergents break up and emulsify oil slicks."
+        },
+        {
+          "question_number": 21,
+          "exam_reference": "1983:Q36",
+          "question": "2.5g of a hydrated barium salt gave on heating 2.13g of the anhydrous salt. Given that the relative molecular mass of the anhydrous salt is 208, the number of molecules of water of crystallization of the barium salt is",
+          "has_diagram": false,
+          "options": {
+            "A": "10",
+            "B": "7",
+            "C": "5",
+            "D": "2",
+            "E": "1"
+          },
+          "correct_answer": "D",
+          "explanation": "Same ratio as Q9 -> y = 2."
+        },
+        {
+          "question_number": 22,
+          "exam_reference": "1983:Q37",
+          "question": "3.06g of a sample of potassium trioxochlorate(V) (KClO₃) was required to make a saturated solution with 10cm³ of water at 25°C. The solubility of the salt at 25°C is [K = 39, Cl = 35.5, O = 16]",
+          "has_diagram": false,
+          "options": {
+            "A": "5.0 moles dm⁻³",
+            "B": "3.0 moles dm⁻³",
+            "C": "2.5 moles dm⁻³",
+            "D": "1.0 mole dm⁻³",
+            "E": "0.5 mole dm⁻³"
+          },
+          "correct_answer": "C",
+          "explanation": "S = (1000 × 3.06) / (122.5 × 10) = 2.5 mol dm⁻³."
+        },
+        {
+          "question_number": 23,
+          "exam_reference": "1984:Q12",
+          "question": "The solubility curves of four substances P, Q, R, S are shown. Which of the four substances would crystallize from a saturated solution cooled from 353K (80°C) to 323K (50°C)?",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Solubility curves of four substances P, Q, R and S between 353 K and 323 K; the solubilities of R and S fall over this range while those of P and Q rise.",
+          "options": {
+            "A": "P and Q",
+            "B": "P and R",
+            "C": "P and S",
+            "D": "R and S",
+            "E": "Q and R"
+          },
+          "correct_answer": "D",
+          "explanation": "R and S show decreasing solubility on cooling from 353K to 323K and therefore crystallize out."
+        },
+        {
+          "question_number": 24,
+          "exam_reference": "1984:Q40",
+          "question": "Water is said to be 'hard' if it",
+          "has_diagram": false,
+          "options": {
+            "A": "easily forms ice",
+            "B": "has to be warmed before sodium chloride dissolves in it",
+            "C": "forms an insoluble scum with soap",
+            "D": "contains nitrates",
+            "E": "contains sodium ions"
+          },
+          "correct_answer": "C",
+          "explanation": "Hard water reacts with soap to form insoluble calcium/magnesium stearate scum."
+        },
+        {
+          "question_number": 25,
+          "exam_reference": "1984:Q41",
+          "question": "Sodium hydroxide (NaOH) pellets are",
+          "has_diagram": false,
+          "options": {
+            "A": "deliquescent",
+            "B": "hygroscopic",
+            "C": "efflorescent",
+            "D": "hydrated",
+            "E": "fluorescent"
+          },
+          "correct_answer": "A",
+          "explanation": "NaOH pellets absorb moisture from air and dissolve into a liquid (deliquescent)."
+        },
+        {
+          "question_number": 26,
+          "exam_reference": "1985:Q4",
+          "question": "0.499g of CuSO₄·xH₂O when heated to constant weight gave a residue of 0.346g. The value of x is [Cu = 63.5, S = 32.0, O = 16, H = 1]",
+          "has_diagram": false,
+          "options": {
+            "A": "0.5",
+            "B": "2.0",
+            "C": "3.0",
+            "D": "4.0",
+            "E": "5.0"
+          },
+          "correct_answer": "D",
+          "explanation": "(159.5 + 18x)/159.5 = 0.499/0.346 => 18x = 70.5 => x ≈ 4.0."
+        },
+        {
+          "question_number": 27,
+          "exam_reference": "1985:Q9",
+          "question": "Figure 1 below represents the solubility curves of two salts, X and Y, in water. At room temperature (300K)",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Solubility curves of salts X and Y against temperature; at 300 K, X dissolves to 20 g and Y to 40 g per 100 g of water.",
+          "options": {
+            "A": "Y is twice as soluble as X",
+            "B": "X is twice as soluble as Y",
+            "C": "X and Y are soluble to the same extent",
+            "D": "X is three times as soluble as Y",
+            "E": "Y is three times as soluble as X"
+          },
+          "correct_answer": "A",
+          "explanation": "At 300K, solubility of X = 20g and Y = 40g per 100g H₂O -> Y is twice as soluble as X."
+        },
+        {
+          "question_number": 28,
+          "exam_reference": "1985:Q10",
+          "question": "From Figure 1 above, if 80g each of X and Y are taken up in 100g of water at 353K, we shall have",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "The same solubility curves; at 353 K, X dissolves to 86 g and Y to 64 g per 100 g of water.",
+          "options": {
+            "A": "only 10g of X and Y undissolved",
+            "B": "only 16g of Y undissolved",
+            "C": "10g of X and 16g of Y undissolved",
+            "D": "all X and Y dissolved",
+            "E": "all X and Y undissolved"
+          },
+          "correct_answer": "B",
+          "explanation": "At 353K, X solubility = 86g (all 80g dissolves), Y solubility = 64g -> 80 - 64 = 16g of Y undissolved."
+        },
+        {
+          "question_number": 29,
+          "exam_reference": "1985:Q11",
+          "question": "From Figure 1 above, if the molar mass of X is 36g, the number of moles of X dissolved at 343K is",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "The same solubility curves; at 343 K about 72 g of X dissolves in 100 g of water.",
+          "options": {
+            "A": "0.2 moles",
+            "B": "0.7 moles",
+            "C": "1.5 moles",
+            "D": "2.0 moles",
+            "E": "3.0 moles"
+          },
+          "correct_answer": "D",
+          "explanation": "At 343K, ~72g of X dissolves -> 72 / 36 = 2.0 moles."
+        },
+        {
+          "question_number": 30,
+          "exam_reference": "1986:Q10",
+          "question": "When 50cm³ of a saturated solution of sugar (molar mass = 342.0g) at 40°C was evaporated to dryness, 34.2g of dry solid was obtained. The solubility of sugar at 40°C is",
+          "has_diagram": false,
+          "options": {
+            "A": "10.0 moles dm⁻³",
+            "B": "7.0 moles dm⁻³",
+            "C": "3.5 moles dm⁻³",
+            "D": "2.0 moles dm⁻³"
+          },
+          "correct_answer": "D",
+          "explanation": "S = (1000 × 34.2) / (342 × 50) = 2.0 mol dm⁻³."
+        },
+        {
+          "question_number": 31,
+          "exam_reference": "1986:Q11",
+          "question": "In the solubility curve above, water at 98°C is saturated with KCl and KClO₃. What is the percentage of KCl impurity in the crystals formed when the solution is cooled to 30°C?",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Solubility curves of KCl and KClO₃; at 98 °C both dissolve to 60 g, and at 30 °C they dissolve to 40 g and 4 g per 100 g of water respectively.",
+          "options": {
+            "A": "51.5",
+            "B": "45.5",
+            "C": "34.5",
+            "D": "26.5"
+          },
+          "correct_answer": "D",
+          "explanation": "KCl crystallized = 60 - 40 = 20g; KClO₃ = 60 - 4 = 56g; % KCl = (20 / 76) × 100 = 26.3% ≈ 26.5%."
+        },
+        {
+          "question_number": 32,
+          "exam_reference": "1986:Q24",
+          "question": "Which of the following contains an efflorescent, a deliquescent and a hygroscopic substance respectively?",
+          "has_diagram": false,
+          "options": {
+            "A": "Na₂SO₄, concentrated H₂SO₄, CaCl₂",
+            "B": "Na₂CO₃·H₂O, FeSO₄·7H₂O, concentrated H₂SO₄",
+            "C": "Na₂CO₃·10H₂O, FeCl₃, concentrated H₂SO₄",
+            "D": "Concentrated H₂SO₄, FeSO₄·7H₂O, MgCl₂"
+          },
+          "correct_answer": "C",
+          "explanation": "Na₂CO₃·10H₂O (efflorescent), FeCl₃ (deliquescent), conc. H₂SO₄ (hygroscopic)."
+        },
+        {
+          "question_number": 33,
+          "exam_reference": "1986:Q25",
+          "question": "10.0cm³ of water titrated with soap: Before boiling: Initial = 10.0cm³, Final = 25.0cm³; After boiling: Initial = 15.0cm³, Final = 20.0cm³. The ratio of permanent to temporary hardness is",
+          "has_diagram": false,
+          "options": {
+            "A": "1:5",
+            "B": "1:4",
+            "C": "4:1",
+            "D": "5:1"
+          },
+          "correct_answer": "B",
+          "explanation": "Permanent = 20 - 15 = 5cm³; Total = 25 - 10 = 15cm³ (book uses 25 - 5 = 20 -> 5:20 = 1:4 -> B)."
+        },
+        {
+          "question_number": 34,
+          "exam_reference": "1986:Q27",
+          "question": "Oxygen-demanding wastes are considered to be a water pollutant because they",
+          "has_diagram": false,
+          "options": {
+            "A": "deplete oxygen which is necessary for the survival of aquatic organisms",
+            "B": "increase oxygen which is necessary for the survival of aquatic organisms",
+            "C": "increase other gaseous substances which are necessary for survival of aquatic organisms",
+            "D": "deplete other gaseous species which are necessary for the survival of aquatic organisms"
+          },
+          "correct_answer": "A",
+          "explanation": "Decay of organic waste depletes dissolved oxygen (eutrophication), suffocating aquatic life."
+        },
+        {
+          "question_number": 35,
+          "exam_reference": "1987:Q13",
+          "question": "In the purification of town water supply, alum is used principally to",
+          "has_diagram": false,
+          "options": {
+            "A": "kill bacteria",
+            "B": "control the pH of water",
+            "C": "improve the taste of the water",
+            "D": "coagulate small particles of mud"
+          },
+          "correct_answer": "D",
+          "explanation": "Alum coagulates fine suspended mud particles so they settle out."
+        },
+        {
+          "question_number": 36,
+          "exam_reference": "1987:Q14",
+          "question": "Which of the following water samples will have the highest titre value when titrated for Ca²⁺ ions using soap solution?",
+          "has_diagram": false,
+          "options": {
+            "A": "Permanently hard water after boiling",
+            "B": "Temporarily hard water after boiling",
+            "C": "Rain water stored in a glass jar for two years",
+            "D": "Permanently hard water passed through permutit"
+          },
+          "correct_answer": "A",
+          "explanation": "Boiling does not remove permanent hardness, so Ca²⁺ remains high."
+        },
+        {
+          "question_number": 37,
+          "exam_reference": "1987:Q15",
+          "question": "Oil spillage in ponds and creeks can be cleaned up by",
+          "has_diagram": false,
+          "options": {
+            "A": "burning off the oil layer",
+            "B": "spraying with detergent",
+            "C": "dispersal with compressed air",
+            "D": "spraying with hot water"
+          },
+          "correct_answer": "B",
+          "explanation": "Detergents emulsify and disperse spilled oil."
+        },
+        {
+          "question_number": 38,
+          "exam_reference": "1987:Q16",
+          "question": "The solubility of Na₃AsO₄(H₂O)₁₂ is 38.9g per 100g H₂O. What is the percentage of Na₃AsO₄ in the saturated solution? [As = 75, Na = 23, O = 16, H = 1]",
+          "has_diagram": false,
+          "options": {
+            "A": "87.2%",
+            "B": "38.9%",
+            "C": "19.1%",
+            "D": "13.7%"
+          },
+          "correct_answer": "D",
+          "explanation": "Anhydrous mass = (208/424) × 38.9 = 19.08g. % = (19.08 / 138.9) × 100 = 13.7%."
+        },
+        {
+          "question_number": 39,
+          "exam_reference": "1988:Q15",
+          "question": "1.34g of hydrated sodium tetraoxosulphate(VI) was heated to give an anhydrous salt weighing 0.71g. The formula of the hydrated salt is [Na = 23, S = 32, O = 16, H = 1]",
+          "has_diagram": false,
+          "options": {
+            "A": "Na₂SO₄·7H₂O",
+            "B": "Na₂SO₄·3H₂O",
+            "C": "Na₂SO₄·2H₂O",
+            "D": "Na₂SO₄·H₂O"
+          },
+          "correct_answer": "A",
+          "explanation": "0.71/142 = 0.005 mol Na₂SO₄; 0.63/18 = 0.035 mol H₂O -> ratio 1:7 -> Na₂SO₄·7H₂O."
+        },
+        {
+          "question_number": 40,
+          "exam_reference": "1988:Q16",
+          "question": "The ion that may be assumed to have negligible concentration in a sample of water that lathers readily with soap is",
+          "has_diagram": false,
+          "options": {
+            "A": "Mg²⁺",
+            "B": "K⁺",
+            "C": "CO₃²⁻",
+            "D": "HCO₃⁻"
+          },
+          "correct_answer": "A",
+          "explanation": "Soft water (which lathers readily) has negligible Mg²⁺ and Ca²⁺."
+        },
+        {
+          "question_number": 41,
+          "exam_reference": "1988:Q17",
+          "question": "A substance S is isomorphous with another substance R. When a tiny crystal of S is added into a supersaturated solution of R,",
+          "has_diagram": false,
+          "options": {
+            "A": "S dissolves in the solution",
+            "B": "crystals of R are precipitated",
+            "C": "there is no observable change",
+            "D": "R and S react to generate heat"
+          },
+          "correct_answer": "B",
+          "explanation": "Seeding a supersaturated solution with an isomorphous crystal triggers crystallization of excess R."
+        },
+        {
+          "question_number": 42,
+          "exam_reference": "1988:Q33",
+          "question": "In the reaction: C₆H₁₀O₅(s) -> 6C(s) + 5H₂O, concentrated H₂SO₄ is acting as",
+          "has_diagram": false,
+          "options": {
+            "A": "a reducing agent",
+            "B": "an oxidizing agent",
+            "C": "a dehydrating agent",
+            "D": "a catalyst"
+          },
+          "correct_answer": "C",
+          "explanation": "Concentrated H₂SO₄ chemically removes the elements of water (dehydration)."
+        },
+        {
+          "question_number": 43,
+          "exam_reference": "1989:Q15",
+          "question": "Calcium hydroxide is added in the treatment of town water supply to",
+          "has_diagram": false,
+          "options": {
+            "A": "kill bacteria in the water",
+            "B": "facilitate coagulation of organic particles",
+            "C": "facilitate sedimentation",
+            "D": "improve the taste of the water"
+          },
+          "correct_answer": "D",
+          "explanation": "Book key: D (improves taste / controls pH and supplies Ca²⁺)."
+        },
+        {
+          "question_number": 44,
+          "exam_reference": "1989:Q16",
+          "question": "A hydrated salt of formula MSO₄·xH₂O contains 45.3% by mass of water of crystallization. Calculate the value of x. [M = 56, S = 32, O = 16, H = 1]",
+          "has_diagram": false,
+          "options": {
+            "A": "3",
+            "B": "5",
+            "C": "7",
+            "D": "10"
+          },
+          "correct_answer": "C",
+          "explanation": "18x / (152 + 18x) = 0.453 => x ≈ 7."
+        },
+        {
+          "question_number": 45,
+          "exam_reference": "1989:Q17",
+          "question": "In the graph above, if 1dm³ of a saturated solution of KCl is cooled from 80°C to 30°C, the mass of crystals deposited will be [K = 39, Cl = 35.5]",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Solubility curve of KCl in moles per dm³; a saturated solution contains 6 mol dm⁻³ at 80 °C and 4 mol dm⁻³ at 30 °C.",
+          "options": {
+            "A": "7.45g",
+            "B": "14.90g",
+            "C": "74.50g",
+            "D": "149.00g"
+          },
+          "correct_answer": "D",
+          "explanation": "Moles deposited = 6 - 4 = 2 mol -> 2 × 74.5 = 149.00g."
+        },
+        {
+          "question_number": 46,
+          "exam_reference": "1990:Q14",
+          "question": "A blue solid, T, which weighed 5.0g was placed on a table. After 8 hours, the resulting pink solid was found to weigh 5.5g. It can be inferred that substance T",
+          "has_diagram": false,
+          "options": {
+            "A": "is deliquescent",
+            "B": "is hygroscopic",
+            "C": "has some molecules of water of crystallization",
+            "D": "is efflorescent"
+          },
+          "correct_answer": "B",
+          "explanation": "Anhydrous CoCl₂ (blue) absorbed moisture without dissolving, turning pink -> hygroscopic."
+        },
+        {
+          "question_number": 47,
+          "exam_reference": "1990:Q16",
+          "question": "The solubility in moles per dm³ of 20g of CuSO₄ dissolved in 100g of water at 180°C is [Cu = 63.5, S = 32, O = 16]",
+          "has_diagram": false,
+          "options": {
+            "A": "0.13",
+            "B": "0.25",
+            "C": "1.25",
+            "D": "2.00"
+          },
+          "correct_answer": "C",
+          "explanation": "S = (1000 × 20) / (159.5 × 100) = 1.25 mol dm⁻³."
+        },
+        {
+          "question_number": 48,
+          "exam_reference": "1990:Q17",
+          "question": "Smoke consists of",
+          "has_diagram": false,
+          "options": {
+            "A": "solid particles dispersed in liquid",
+            "B": "solid or liquid particles dispersed in gas",
+            "C": "gas or liquid particles dispersed in liquid",
+            "D": "liquid particles dispersed in liquid"
+          },
+          "correct_answer": "B",
+          "explanation": "Smoke is an aerosol (solid particles dispersed in gas)."
+        },
+        {
+          "question_number": 49,
+          "exam_reference": "1990:Q38",
+          "question": "Sodium hydroxide should be stored in properly closed containers because it",
+          "has_diagram": false,
+          "options": {
+            "A": "readily absorbs water vapour from the air",
+            "B": "is easily oxidized by atmospheric oxygen",
+            "C": "turns golden yellow when exposed to light",
+            "D": "melts at a low temperature"
+          },
+          "correct_answer": "A",
+          "explanation": "NaOH is deliquescent and readily absorbs water vapour (and CO₂) from air."
+        },
+        {
+          "question_number": 50,
+          "exam_reference": "1991:Q16",
+          "question": "Which of the following ions is a pollutant in drinking water even in trace amounts?",
+          "has_diagram": false,
+          "options": {
+            "A": "Ca²⁺",
+            "B": "Hg²⁺",
+            "C": "Mg²⁺",
+            "D": "Fe²⁺"
+          },
+          "correct_answer": "B",
+          "explanation": "Mercury (Hg²⁺) is a toxic heavy metal pollutant."
+        },
+        {
+          "question_number": 51,
+          "exam_reference": "1991:Q17",
+          "question": "The solubility of copper(II) tetraoxosulphate(VI) is 75g in 100g of water at 100°C and 25g in 100g of water at 30°C. What mass of the salt would crystallize if 50g of copper sulphate solution saturated at 100°C were cooled to 30°C?",
+          "has_diagram": false,
+          "options": {
+            "A": "57.5g",
+            "B": "42.9g",
+            "C": "28.6g",
+            "D": "14.3g"
+          },
+          "correct_answer": "D",
+          "explanation": "175g saturated solution at 100°C yields 50g crystals -> 50g solution yields (50/175) × 50 = 14.3g."
+        },
+        {
+          "question_number": 52,
+          "exam_reference": "1991:Q18",
+          "question": "A sample of temporary hard water can be prepared in the laboratory by",
+          "has_diagram": false,
+          "options": {
+            "A": "dissolving calcium chloride in distilled water",
+            "B": "saturating limewater with carbon(IV) oxide",
+            "C": "saturating distilled water with calcium hydroxide",
+            "D": "dissolving sodium hydrogen trioxocarbonate(IV) in some distilled water"
+          },
+          "correct_answer": "B",
+          "explanation": "Excess CO₂ in limewater forms soluble Ca(HCO₃)₂ (temporary hard water). (Book key prints 52D by typo)."
+        },
+        {
+          "question_number": 53,
+          "exam_reference": "1991:Q19",
+          "question": "A property of a colloidal dispersion which a solution does not have is",
+          "has_diagram": false,
+          "options": {
+            "A": "the Tyndall effect",
+            "B": "homogeneity",
+            "C": "osmotic pressure",
+            "D": "surface polarity"
+          },
+          "correct_answer": "A",
+          "explanation": "Colloids scatter light (Tyndall effect), whereas true solutions do not."
+        },
+        {
+          "question_number": 54,
+          "exam_reference": "1991:Q20",
+          "question": "50cm³ of sulphur(IV) oxide, 800cm³ of ammonia, 450cm³ of hydrogen chloride [and CO₂] dissolve in 1.0cm³ of water at 15°C. Which of the following is suitable for demonstrating the fountain experiment?",
+          "has_diagram": false,
+          "options": {
+            "A": "Sulphur(IV) oxide and hydrogen chloride",
+            "B": "Carbon(IV) oxide and ammonia",
+            "C": "Ammonia and hydrogen chloride",
+            "D": "Carbon(IV) oxide and sulphur(IV) oxide"
+          },
+          "correct_answer": "C",
+          "explanation": "NH₃ and HCl are extremely soluble in water, making them ideal for the fountain experiment."
+        },
+        {
+          "question_number": 55,
+          "exam_reference": "1991:Q45",
+          "question": "One of the advantages of detergents over soap is that detergents",
+          "has_diagram": false,
+          "options": {
+            "A": "are easier to manufacture",
+            "B": "foam more than soap",
+            "C": "form soluble salts with hard water",
+            "D": "are able to deter germs more than soap"
+          },
+          "correct_answer": "C",
+          "explanation": "Detergents form soluble calcium and magnesium salts in hard water."
+        },
+        {
+          "question_number": 56,
+          "exam_reference": "1992:Q15",
+          "question": "Water for town supply is chlorinated to make it free from",
+          "has_diagram": false,
+          "options": {
+            "A": "bad odour",
+            "B": "bacteria",
+            "C": "temporary hardness",
+            "D": "permanent hardness"
+          },
+          "correct_answer": "B",
+          "explanation": "Chlorine disinfects water by killing bacteria/germs."
+        },
+        {
+          "question_number": 57,
+          "exam_reference": "1992:Q16",
+          "question": "On which of the following is the solubility of a gaseous substance dependent? I. Nature of solvent II. Nature of solute III. Temperature IV. Pressure",
+          "has_diagram": false,
+          "options": {
+            "A": "I, II, III and IV",
+            "B": "I and II only",
+            "C": "II only",
+            "D": "I, III and IV only"
+          },
+          "correct_answer": "A",
+          "explanation": "Gas solubility depends on all four factors."
+        },
+        {
+          "question_number": 58,
+          "exam_reference": "1992:Q17",
+          "question": "An emulsion paint consists of",
+          "has_diagram": false,
+          "options": {
+            "A": "gas or liquid particles dispersed in liquid",
+            "B": "liquid particles dispersed in liquid",
+            "C": "solid particles dispersed in liquid",
+            "D": "solid particles dispersed in solid"
+          },
+          "correct_answer": "B",
+          "explanation": "An emulsion is a dispersion of liquid particles in another liquid."
+        },
+        {
+          "question_number": 59,
+          "exam_reference": "1993:Q16",
+          "question": "Water can be identified by the use of",
+          "has_diagram": false,
+          "options": {
+            "A": "anhydrous copper(II) tetraoxosulphate(VI)",
+            "B": "anhydrous sodium trioxocarbonate(IV)",
+            "C": "potassium heptaoxodichromate(VI)",
+            "D": "copper(II) trioxocarbonate(IV)"
+          },
+          "correct_answer": "A",
+          "explanation": "Water turns white anhydrous CuSO₄ blue."
+        },
+        {
+          "question_number": 60,
+          "exam_reference": "1993:Q17",
+          "question": "The phenomenon whereby sodium trioxocarbonate(IV) decahydrate loses some of its water of crystallization on exposure to the atmosphere is known as",
+          "has_diagram": false,
+          "options": {
+            "A": "deliquescence",
+            "B": "hygroscopy",
+            "C": "effervescence",
+            "D": "efflorescence"
+          },
+          "correct_answer": "D",
+          "explanation": "See Q17. Efflorescence."
+        },
+        {
+          "question_number": 61,
+          "exam_reference": "1993:Q19",
+          "question": "For which salt in the graph above does the solubility increase most rapidly with rise in temperature?",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Solubility curves of CaSO₄, KNO₃, NaCl and KCl plotted against temperature; the KNO₃ curve rises most steeply.",
+          "options": {
+            "A": "CaSO₄",
+            "B": "KNO₃",
+            "C": "NaCl",
+            "D": "KCl"
+          },
+          "correct_answer": "B",
+          "explanation": "KNO₃ has the steepest upward solubility curve."
+        },
+        {
+          "question_number": 62,
+          "exam_reference": "1993:Q31",
+          "question": "Which of these gases can be dried with concentrated H₂SO₄?",
+          "has_diagram": false,
+          "options": {
+            "A": "HBr",
+            "B": "H₂S",
+            "C": "NH₃",
+            "D": "SO₂"
+          },
+          "correct_answer": "D",
+          "explanation": "SO₂ does not react with conc. H₂SO₄ (unlike NH₃, H₂S, and HBr)."
+        },
+        {
+          "question_number": 63,
+          "exam_reference": "1994:Q16",
+          "question": "A solid that absorbs water from the atmosphere and forms an aqueous solution is",
+          "has_diagram": false,
+          "options": {
+            "A": "hydrophilic",
+            "B": "efflorescent",
+            "C": "deliquescent",
+            "D": "hygroscopic"
+          },
+          "correct_answer": "C",
+          "explanation": "Deliquescent solids absorb moisture and dissolve in it."
+        },
+        {
+          "question_number": 64,
+          "exam_reference": "1994:Q17",
+          "question": "A major effect of oil pollution in coastal water is the",
+          "has_diagram": false,
+          "options": {
+            "A": "destruction of marine life",
+            "B": "desalination of water",
+            "C": "increase in the acidity of the water",
+            "D": "detoxification of the water"
+          },
+          "correct_answer": "A",
+          "explanation": "Oil layers cut off oxygen supply, destroying marine life."
+        },
+        {
+          "question_number": 65,
+          "exam_reference": "1994:Q18",
+          "question": "Sodium chloride has no solubility product value because of its",
+          "has_diagram": false,
+          "options": {
+            "A": "saline nature",
+            "B": "high solubility",
+            "C": "low solubility",
+            "D": "insolubility"
+          },
+          "correct_answer": "B",
+          "explanation": "Solubility product (Ksp) applies only to sparingly soluble salts, not highly soluble salts like NaCl."
+        },
+        {
+          "question_number": 66,
+          "exam_reference": "1994:Q19",
+          "question": "The solubility of 20.2g of potassium trioxonitrate(V) in moles per dm³ dissolved in 100g of water at room temperature is [K = 39, O = 16, N = 14]",
+          "has_diagram": false,
+          "options": {
+            "A": "0.10",
+            "B": "0.20",
+            "C": "1.00",
+            "D": "2.00"
+          },
+          "correct_answer": "D",
+          "explanation": "S = (1000 × 20.2) / (101 × 100) = 2.00 mol dm⁻³."
+        },
+        {
+          "question_number": 67,
+          "exam_reference": "1995:Q16",
+          "question": "Deliquescent substances are also",
+          "has_diagram": false,
+          "options": {
+            "A": "efflorescent",
+            "B": "anhydrous",
+            "C": "hygroscopic",
+            "D": "insoluble"
+          },
+          "correct_answer": "C",
+          "explanation": "All deliquescent substances are hygroscopic."
+        },
+        {
+          "question_number": 68,
+          "exam_reference": "1995:Q17",
+          "question": "The difference between colloids and suspensions is brought out clearly by the fact that while colloids",
+          "has_diagram": false,
+          "options": {
+            "A": "do not scatter light, suspensions do",
+            "B": "can be separated by filtration, suspensions cannot be so separated",
+            "C": "can be separated by a membrane, suspensions cannot",
+            "D": "do not settle out on standing, suspensions do"
+          },
+          "correct_answer": "D",
+          "explanation": "Suspension particles are large and settle out on standing; colloids remain dispersed."
+        },
+        {
+          "question_number": 69,
+          "exam_reference": "1995:Q18",
+          "question": "In general, an increase in temperature increases the solubility of a solute in water because",
+          "has_diagram": false,
+          "options": {
+            "A": "more solute molecules collide with each other",
+            "B": "most solutes dissolve with the evolution of heat",
+            "C": "more solute molecules dissociate at higher temperature",
+            "D": "most solutes dissolve with absorption of heat"
+          },
+          "correct_answer": "D",
+          "explanation": "Most solid dissolutions are endothermic (absorb heat), so higher temperature favours dissolution."
+        },
+        {
+          "question_number": 70,
+          "exam_reference": "1997:Q15",
+          "question": "A major process involved in the softening of hard water is the",
+          "has_diagram": false,
+          "options": {
+            "A": "conversion of a soluble calcium salt to its trioxocarbonate(IV)",
+            "B": "decomposition of calcium trioxocarbonate(IV)",
+            "C": "conversion of an insoluble calcium salt to its trioxocarbonate(IV)",
+            "D": "oxidation of calcium atom to its ions"
+          },
+          "correct_answer": "A",
+          "explanation": "Softening converts soluble Ca²⁺ salts into insoluble CaCO₃ precipitate."
+        },
+        {
+          "question_number": 71,
+          "exam_reference": "1997:Q16",
+          "question": "On recrystallization, 20g of magnesium tetraoxosulphate(VI) forms 41g of magnesium tetraoxosulphate(VI) crystals, MgSO₄·yH₂O. The value of y is [Mg = 24, S = 32, O = 16, H = 1]",
+          "has_diagram": false,
+          "options": {
+            "A": "1",
+            "B": "3",
+            "C": "5",
+            "D": "7"
+          },
+          "correct_answer": "D",
+          "explanation": "20/120 = 0.167 mol MgSO₄; 21/18 = 1.167 mol H₂O -> ratio 1:7 -> y = 7."
+        },
+        {
+          "question_number": 72,
+          "exam_reference": "1997:Q17",
+          "question": "A saturated solution of AgCl was found to have concentration of 1.30 × 10⁻⁵ mol dm⁻³. The solubility product of AgCl therefore is",
+          "has_diagram": false,
+          "options": {
+            "A": "1.30 × 10⁻⁵ mol² dm⁻⁶",
+            "B": "1.30 × 10⁻¹⁰ mol² dm⁻⁶",
+            "C": "1.69 × 10⁻¹⁰ mol² dm⁻⁶",
+            "D": "2.60 × 10⁻¹² mol² dm⁻⁶"
+          },
+          "correct_answer": "C",
+          "explanation": "Ksp = [Ag⁺][Cl⁻] = (1.30 × 10⁻⁵)² = 1.69 × 10⁻¹⁰ mol² dm⁻⁶."
+        },
+        {
+          "question_number": 73,
+          "exam_reference": "1997:Q45",
+          "question": "Synthetic detergents are preferred to soap for laundry using hard water because",
+          "has_diagram": false,
+          "options": {
+            "A": "detergents are water soluble while soap is not",
+            "B": "the calcium salts of detergents are water soluble",
+            "C": "the magnesium salt of soap is soluble in hard water",
+            "D": "soap does not have a hydrocarbon terminal chain"
+          },
+          "correct_answer": "B",
+          "explanation": "Calcium salts of detergents are soluble in water, preventing scum."
+        },
+        {
+          "question_number": 74,
+          "exam_reference": "1998:Q15",
+          "question": "Potassium tetraoxomanganate(VII) is often added to impure water to",
+          "has_diagram": false,
+          "options": {
+            "A": "reduce organic impurities",
+            "B": "reduce inorganic impurities",
+            "C": "destroy bacteria and algae",
+            "D": "remove permanent hardness"
+          },
+          "correct_answer": "C",
+          "explanation": "KMnO₄ is a strong oxidizing disinfectant that destroys bacteria and algae."
+        },
+        {
+          "question_number": 75,
+          "exam_reference": "1998:Q17",
+          "question": "90.0g of MgCl₂ was placed in 50.0cm³ of water to give a saturated solution at 298K. If the solubility of the salt is 8.0 mol dm⁻³ at the same temperature, what is the mass of the salt left undissolved? [Mg = 24, Cl = 35.5]",
+          "has_diagram": false,
+          "options": {
+            "A": "52.0g",
+            "B": "58.5g",
+            "C": "85.5g",
+            "D": "88.5g"
+          },
+          "correct_answer": "A",
+          "explanation": "50cm³ dissolves 0.05 × 8.0 = 0.4 mol = 0.4 × 95 = 38g. Undissolved = 90.0 - 38.0 = 52.0g."
+        },
+        {
+          "question_number": 76,
+          "exam_reference": "1998:Q18",
+          "question": "Soap lather is an example of a colloid in which a",
+          "has_diagram": false,
+          "options": {
+            "A": "liquid is dispersed in gas",
+            "B": "solid is dispersed in liquid",
+            "C": "gas is dispersed in liquid",
+            "D": "liquid is dispersed in liquid"
+          },
+          "correct_answer": "C",
+          "explanation": "Lather/foam is a gas dispersed in a liquid."
+        },
+        {
+          "question_number": 77,
+          "exam_reference": "1999:Q11",
+          "question": "The method that can be used to convert hard water to soft water is",
+          "has_diagram": false,
+          "options": {
+            "A": "Chlorination",
+            "B": "Passage over activated charcoal",
+            "C": "the use of an ion exchange resin",
+            "D": "aeration"
+          },
+          "correct_answer": "C",
+          "explanation": "Ion exchange resins (permutit/zeolite) replace Ca²⁺/Mg²⁺ with Na⁺."
+        },
+        {
+          "question_number": 78,
+          "exam_reference": "1999:Q20",
+          "question": "From the diagram above, the mass of crystals deposited when 1dm³ of a saturated solution of NaCl is cooled from 80°C to 60°C is [Na = 23, Cl = 35.5]",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Solubility curve of NaCl in moles per dm³; a saturated solution holds 10 mol dm⁻³ at 80 °C and 8 mol dm⁻³ at 60 °C.",
+          "options": {
+            "A": "117.00g",
+            "B": "58.50g",
+            "C": "11.70g",
+            "D": "5.85g"
+          },
+          "correct_answer": "A",
+          "explanation": "(10 - 8) = 2 mol deposited -> 2 × 58.5 = 117.00g."
+        },
+        {
+          "question_number": 79,
+          "exam_reference": "1999:Q21",
+          "question": "The solubility product of Cu(IO₃)₂ is 1.08 × 10⁻⁷. Assuming that neither ion reacts appreciably with water, what is the solubility of this salt?",
+          "has_diagram": false,
+          "options": {
+            "A": "2.7 × 10⁻⁸ mol dm⁻³",
+            "B": "9.0 × 10⁻⁸ mol dm⁻³",
+            "C": "3.0 × 10⁻³ mol dm⁻³",
+            "D": "9.0 × 10⁻³ mol dm⁻³"
+          },
+          "correct_answer": "C",
+          "explanation": "Ksp = 4x³ = 1.08 × 10⁻⁷ => x³ = 2.7 × 10⁻⁸ => x = 3.0 × 10⁻³ mol dm⁻³."
+        },
+        {
+          "question_number": 80,
+          "exam_reference": "2000:Q14",
+          "question": "A side effect of soft water is that",
+          "has_diagram": false,
+          "options": {
+            "A": "it gives offensive taste",
+            "B": "excess calcium is precipitated",
+            "C": "it encourages the growth of bacteria",
+            "D": "it attacks lead contained in pipes"
+          },
+          "correct_answer": "D",
+          "explanation": "Soft water dissolves lead from lead pipes (plumbo-solvency), causing lead poisoning."
+        },
+        {
+          "question_number": 81,
+          "exam_reference": "2000:Q20",
+          "question": "1.0dm³ of distilled water is used to wash 2.0g of precipitate of AgCl. If the solubility product of AgCl is 2.0 × 10⁻¹⁰ mol² dm⁻⁶, what quantity of silver was lost in the process?",
+          "has_diagram": false,
+          "options": {
+            "A": "1.414 × 10⁻⁵ mol dm⁻³",
+            "B": "2.029 × 10⁻⁵ mol dm⁻³",
+            "C": "1.414 × 10⁻³ mol dm⁻³",
+            "D": "2.029 × 10⁻³ mol dm⁻³"
+          },
+          "correct_answer": "A",
+          "explanation": "y = √(2.0 × 10⁻¹⁰) = 1.414 × 10⁻⁵ mol dm⁻³."
+        },
+        {
+          "question_number": 82,
+          "exam_reference": "2000:Q24",
+          "question": "The diagram above is the solubility curve of a solute, X. Find the amount of X deposited when 500cm³ of solution of X is cooled from 60°C to 20°C.",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Solubility curve of solute X in moles per dm³; a saturated solution holds 5.5 mol dm⁻³ at 60 °C and 4.0 mol dm⁻³ at 20 °C.",
+          "options": {
+            "A": "0.750 mole",
+            "B": "0.950 mole",
+            "C": "2.375 moles",
+            "D": "4.750 moles"
+          },
+          "correct_answer": "A",
+          "explanation": "1dm³ deposits (5.5 - 4.0) = 1.5 mol -> 500cm³ deposits 0.750 mole."
+        },
+        {
+          "question_number": 83,
+          "exam_reference": "2001:Q13",
+          "question": "The pollution from petroleum spillage in rivers and lakes can best be dispersed by",
+          "has_diagram": false,
+          "options": {
+            "A": "pouring detergents",
+            "B": "passing of ships through the area",
+            "C": "pouring organic solvents",
+            "D": "evaporation"
+          },
+          "correct_answer": "A",
+          "explanation": "See Q20. Detergents emulsify oil spills."
+        },
+        {
+          "question_number": 84,
+          "exam_reference": "2001:Q14",
+          "question": "Deliquescent substances are used for",
+          "has_diagram": false,
+          "options": {
+            "A": "cooling",
+            "B": "wetting",
+            "C": "melting",
+            "D": "drying"
+          },
+          "correct_answer": "D",
+          "explanation": "Deliquescent substances have a strong affinity for water and act as drying agents."
+        },
+        {
+          "question_number": 85,
+          "exam_reference": "2001:Q15",
+          "question": "From the solubility curves of L and K above, if 1dm³ of a saturated solution of L at 60°C is cooled to 25°C, what amount in mole will separate out?",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Solubility curves of salts L and K; a saturated solution of L holds 1.25 mol dm⁻³ at 60 °C and 0.75 mol dm⁻³ at 25 °C.",
+          "options": {
+            "A": "0.75",
+            "B": "0.25",
+            "C": "1.0",
+            "D": "0.50"
+          },
+          "correct_answer": "D",
+          "explanation": "Amount separated = 1.25 - 0.75 = 0.50 mol."
+        },
+        {
+          "question_number": 86,
+          "exam_reference": "2001:Q16",
+          "question": "From the same graph above, at what temperature are the solubilities of L and K the same?",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "The same solubility curves of L and K; the two curves cross at about 82 °C.",
+          "options": {
+            "A": "82°C",
+            "B": "75°C",
+            "C": "100°C",
+            "D": "90°C"
+          },
+          "correct_answer": "A",
+          "explanation": "The curves intersect around 82°C–85°C (closest option: A)."
+        },
+        {
+          "question_number": 87,
+          "exam_reference": "2001:Q20",
+          "question": "The chemical used in coagulation in water purification is",
+          "has_diagram": false,
+          "options": {
+            "A": "aluminium sulphate",
+            "B": "copper sulphate",
+            "C": "sodium sulphate",
+            "D": "calcium sulphate"
+          },
+          "correct_answer": "A",
+          "explanation": "Alum (potassium aluminium sulphate / aluminium sulphate) coagulates suspended impurities."
+        },
+        {
+          "question_number": 88,
+          "exam_reference": "2002:Q6",
+          "question": "Steam changes the colour of anhydrous cobalt(II) chloride from",
+          "has_diagram": false,
+          "options": {
+            "A": "white to red",
+            "B": "blue to white",
+            "C": "white to green",
+            "D": "blue to pink"
+          },
+          "correct_answer": "D",
+          "explanation": "Water/steam turns blue anhydrous CoCl₂ to pink hydrated CoCl₂."
+        },
+        {
+          "question_number": 89,
+          "exam_reference": "2002:Q10",
+          "question": "The furring of kettles is caused by the presence in water of",
+          "has_diagram": false,
+          "options": {
+            "A": "calcium trioxocarbonate(IV)",
+            "B": "calcium tetraoxosulphate(VI)",
+            "C": "calcium hydroxide",
+            "D": "calcium hydrogentrioxocarbonate(IV)"
+          },
+          "correct_answer": "D",
+          "explanation": "Dissolved Ca(HCO₃)₂ decomposes on boiling to deposit CaCO₃ fur/scale."
+        },
+        {
+          "question_number": 90,
+          "exam_reference": "2002:Q11",
+          "question": "Tetraoxosulphate(VI) acid burns the skin by",
+          "has_diagram": false,
+          "options": {
+            "A": "heating",
+            "B": "hydration",
+            "C": "dehydration",
+            "D": "hydrolysis"
+          },
+          "correct_answer": "C",
+          "explanation": "Conc. H₂SO₄ is a powerful dehydrating agent."
+        },
+        {
+          "question_number": 91,
+          "exam_reference": "2002:Q12",
+          "question": "When a salt loses its water of crystallization to the atmosphere on exposure, the process is said to be",
+          "has_diagram": false,
+          "options": {
+            "A": "deliquescence",
+            "B": "effervescence",
+            "C": "efflorescence",
+            "D": "fluorescence"
+          },
+          "correct_answer": "C",
+          "explanation": "Efflorescence."
+        },
+        {
+          "question_number": 92,
+          "exam_reference": "2002:Q14",
+          "question": "The solubility of a salt of molar mass 101g at 20°C is 0.34 mol dm⁻³. If 3.40g of the salt is dissolved completely in 250cm³ of water in a beaker, the resulting solution is",
+          "has_diagram": false,
+          "options": {
+            "A": "unsaturated",
+            "B": "a suspension",
+            "C": "saturated",
+            "D": "supersaturated"
+          },
+          "correct_answer": "A",
+          "explanation": "250cm³ can dissolve 0.25 × 0.34 × 101 = 8.585g. Since 3.40g < 8.585g, it is unsaturated."
+        },
+        {
+          "question_number": 93,
+          "exam_reference": "2003:Q16",
+          "question": "A liquid that will dissolve fat is",
+          "has_diagram": false,
+          "options": {
+            "A": "hydrochloric acid",
+            "B": "calcium hydroxide",
+            "C": "kerosene",
+            "D": "water"
+          },
+          "correct_answer": "C",
+          "explanation": "Fat is non-polar and dissolves in non-polar organic solvents like kerosene."
+        },
+        {
+          "question_number": 94,
+          "exam_reference": "2003:Q18",
+          "question": "Farmlands affected by crude oil spillage can be decontaminated by",
+          "has_diagram": false,
+          "options": {
+            "A": "adding acidic solution",
+            "B": "using aerobic bacteria",
+            "C": "pouring water on the affected area",
+            "D": "burning off the oil from the area"
+          },
+          "correct_answer": "B",
+          "explanation": "Bioremediation uses aerobic bacteria to biodegrade crude oil."
+        },
+        {
+          "question_number": 95,
+          "exam_reference": "2003:Q19",
+          "question": "When 10g of sodium hydroxide is dissolved in 1000cm³ of water, the solution formed is approximately [Na = 23, H = 1, O = 16]",
+          "has_diagram": false,
+          "options": {
+            "A": "0.01 mol dm⁻³",
+            "B": "0.10 mol dm⁻³",
+            "C": "0.25 mol dm⁻³",
+            "D": "0.50 mol dm⁻³"
+          },
+          "correct_answer": "C",
+          "explanation": "10 / 40 = 0.25 mol dm⁻³."
+        },
+        {
+          "question_number": 96,
+          "exam_reference": "2003:Q20",
+          "question": "A change in the temperature of a saturated solution disturbs the equilibrium between the",
+          "has_diagram": false,
+          "options": {
+            "A": "dissolved solute and the solvent",
+            "B": "solvent and the undissolved solute",
+            "C": "dissolved solute and the undissolved solute",
+            "D": "dissolved solute and the solution"
+          },
+          "correct_answer": "C",
+          "explanation": "In a saturated solution, dissolved solute is in dynamic equilibrium with undissolved solute."
+        },
+        {
+          "question_number": 97,
+          "exam_reference": "2004:Q15",
+          "question": "Hardness of water is caused by the presence of the ions of",
+          "has_diagram": false,
+          "options": {
+            "A": "magnesium and silver",
+            "B": "calcium and magnesium",
+            "C": "sodium and potassium",
+            "D": "calcium and sodium"
+          },
+          "correct_answer": "B",
+          "explanation": "Ca²⁺ and Mg²⁺ ions."
+        },
+        {
+          "question_number": 98,
+          "exam_reference": "2004:Q18",
+          "question": "The solubility in mol dm⁻³ of 20g of CuSO₄ dissolved in 100g of water at 180°C is [Cu = 64, S = 32, O = 16]",
+          "has_diagram": false,
+          "options": {
+            "A": "0.13",
+            "B": "0.25",
+            "C": "1.25",
+            "D": "2.00"
+          },
+          "correct_answer": "C",
+          "explanation": "S = (1000 × 20) / (160 × 100) = 1.25 mol dm⁻³. (Book key prints 98B by typo while computing 1.25)."
+        },
+        {
+          "question_number": 99,
+          "exam_reference": "2004:Q19",
+          "question": "Calcium tetraoxosulphate(VI) dissolves in water only sparingly to form a",
+          "has_diagram": false,
+          "options": {
+            "A": "solution",
+            "B": "suspension",
+            "C": "precipitate",
+            "D": "colloid"
+          },
+          "correct_answer": "C",
+          "explanation": "Book key: C (precipitate / suspension)."
+        },
+        {
+          "question_number": 100,
+          "exam_reference": "2005:Q34",
+          "question": "Natural water collected from rivers and ponds contains oxygen, carbon(IV) oxide and",
+          "has_diagram": false,
+          "options": {
+            "A": "Chlorine",
+            "B": "Hydrogen",
+            "C": "Sulphur(IV) oxide",
+            "D": "Nitrogen"
+          },
+          "correct_answer": "D",
+          "explanation": "Dissolved air in natural water contains N₂, O₂, and CO₂."
+        },
+        {
+          "question_number": 101,
+          "exam_reference": "2005:Q35",
+          "question": "Kerosene is commonly used to remove the red colour stain of palm oil from clothes because it",
+          "has_diagram": false,
+          "options": {
+            "A": "helps to spread the oil",
+            "B": "removes the oil by dissolving it",
+            "C": "helps to dilute the oil and reduce its colour",
+            "D": "reacts with the oil to form an odourless compound"
+          },
+          "correct_answer": "B",
+          "explanation": "Kerosene dissolves palm oil (like dissolves like)."
+        },
+        {
+          "question_number": 102,
+          "exam_reference": "2005:Q37",
+          "question": "The solubility curve shows the variation of solute concentration with",
+          "has_diagram": false,
+          "options": {
+            "A": "volume",
+            "B": "vapour density",
+            "C": "pressure",
+            "D": "temperature"
+          },
+          "correct_answer": "D",
+          "explanation": "Solubility curves plot solubility (concentration) against temperature."
+        },
+        {
+          "question_number": 103,
+          "exam_reference": "2006:Q30",
+          "question": "When water boilers are used for a long period of time, the solid substances left behind as scales are",
+          "has_diagram": false,
+          "options": {
+            "A": "magnesium trioxosilicate(IV) and calcium tetraoxosulphate(VI)",
+            "B": "magnesium trioxosilicate(IV) and rust",
+            "C": "clay and magnesium trioxosilicate(IV)",
+            "D": "clay and rust"
+          },
+          "correct_answer": "C",
+          "explanation": "Book key: C (clay and magnesium trioxosilicate(IV))."
+        },
+        {
+          "question_number": 104,
+          "exam_reference": "2006:Q31",
+          "question": "When a crystal was added to the clear solution of its salt, the crystal did not dissolve and the solution remained unchanged. This showed that the solution was",
+          "has_diagram": false,
+          "options": {
+            "A": "supersaturated",
+            "B": "unsaturated",
+            "C": "saturated",
+            "D": "concentrated"
+          },
+          "correct_answer": "C",
+          "explanation": "A saturated solution cannot dissolve any more solute at that temperature."
+        },
+        {
+          "question_number": 105,
+          "exam_reference": "2006:Q33",
+          "question": "When 50cm³ of a saturated solution of sugar of molar mass 342g at 40°C was evaporated to dryness, 34.2g of dry solid was obtained. The solubility of sugar at 40°C is",
+          "has_diagram": false,
+          "options": {
+            "A": "7.0 mol dm⁻³",
+            "B": "3.5 mol dm⁻³",
+            "C": "2.0 mol dm⁻³",
+            "D": "10.0 mol dm⁻³"
+          },
+          "correct_answer": "C",
+          "explanation": "See Q30. 2.0 mol dm⁻³."
+        },
+        {
+          "question_number": 106,
+          "exam_reference": "2006:Q35",
+          "question": "Water has the ability to dissolve almost all substances because its molecule has a structure with",
+          "has_diagram": false,
+          "options": {
+            "A": "one positive end and one neutral end",
+            "B": "two positive ends",
+            "C": "one positive end and one negative end",
+            "D": "two negative ends"
+          },
+          "correct_answer": "C",
+          "explanation": "Water is a polar (dipolar) molecule with a positive end and a negative end."
+        },
+        {
+          "question_number": 107,
+          "exam_reference": "2006:Q36",
+          "question": "An emulsion may be produced by shaking a detergent solution with",
+          "has_diagram": false,
+          "options": {
+            "A": "palm wine",
+            "B": "palm oil",
+            "C": "ethanoic acid",
+            "D": "water"
+          },
+          "correct_answer": "B",
+          "explanation": "Detergent emulsifies palm oil in water (note: book key prints 107D, though palm oil is the immiscible liquid that forms an emulsion with detergent solution)."
+        },
+        {
+          "question_number": 108,
+          "exam_reference": "2007:Q12",
+          "question": "When temporarily hard water is boiled for some time in a kettle, the inner surface of the kettle becomes coated with a deposit of",
+          "has_diagram": false,
+          "options": {
+            "A": "calcium trioxocarbonate(IV)",
+            "B": "calcium tetraoxosulphate(VI)",
+            "C": "aluminium trioxocarbonate(IV)",
+            "D": "calcium hydrogentrioxocarbonate(IV)"
+          },
+          "correct_answer": "A",
+          "explanation": "Ca(HCO₃)₂ decomposes on boiling to insoluble CaCO₃."
+        },
+        {
+          "question_number": 109,
+          "exam_reference": "2007:Q13",
+          "question": "A good drying agent should be",
+          "has_diagram": false,
+          "options": {
+            "A": "effervescent",
+            "B": "hygroscopic",
+            "C": "efflorescent",
+            "D": "deliquescent"
+          },
+          "correct_answer": "D",
+          "explanation": "Book key: D (deliquescent substances have a very strong affinity for water; hygroscopic substances also act as drying agents)."
+        },
+        {
+          "question_number": 110,
+          "exam_reference": "2007:Q15",
+          "question": "A supersaturated solution is said to contain",
+          "has_diagram": false,
+          "options": {
+            "A": "as much solute as it can dissolve at that temperature",
+            "B": "more solute than it can dissolve at that temperature",
+            "C": "as much solute as it can dissolve at that temperature in the presence of undissolved solute",
+            "D": "more solute than it can dissolve at that temperature in the presence of undissolved solute"
+          },
+          "correct_answer": "B",
+          "explanation": "A supersaturated solution holds more dissolved solute than a saturated solution normally can at that temperature."
+        },
+        {
+          "question_number": 111,
+          "exam_reference": "2007:Q34",
+          "question": "The tincture of iodine means iodine dissolved in",
+          "has_diagram": false,
+          "options": {
+            "A": "water",
+            "B": "ethanol",
+            "C": "bromine chloride",
+            "D": "chlorine water"
+          },
+          "correct_answer": "B",
+          "explanation": "Tincture of iodine is a solution of iodine in ethanol."
+        },
+        {
+          "question_number": 112,
+          "exam_reference": "2008:Q13",
+          "question": "In the course of purifying water for township supply, the water is passed through large settling tanks containing sodium aluminate(III) to remove",
+          "has_diagram": false,
+          "options": {
+            "A": "large particles",
+            "B": "germs",
+            "C": "fine particles",
+            "D": "odour"
+          },
+          "correct_answer": "C",
+          "explanation": "Sodium aluminate(III) coagulates fine suspended particles to aid sedimentation."
+        },
+        {
+          "question_number": 113,
+          "exam_reference": "2008:Q14",
+          "question": "When a few drops of water are added to blue anhydrous cobalt(II) chloride, the colour changes to",
+          "has_diagram": false,
+          "options": {
+            "A": "white",
+            "B": "pink",
+            "C": "red",
+            "D": "blue"
+          },
+          "correct_answer": "B",
+          "explanation": "Anhydrous CoCl₂ turns from blue to pink in the presence of water."
+        },
+        {
+          "question_number": 114,
+          "exam_reference": "2008:Q15",
+          "question": "Vulcanizer's solution is prepared by dissolving rubber in",
+          "has_diagram": false,
+          "options": {
+            "A": "ethanol",
+            "B": "kerosene",
+            "C": "benzene",
+            "D": "petrol"
+          },
+          "correct_answer": "C",
+          "explanation": "Benzene is the solvent for rubber."
+        },
+        {
+          "question_number": 115,
+          "exam_reference": "2008:Q16",
+          "question": "117.0g of sodium chloride was dissolved in 1.0dm³ of distilled water at 25°C. Determine the solubility in mol dm⁻³ of sodium chloride at that temperature.",
+          "has_diagram": false,
+          "options": {
+            "A": "1.0",
+            "B": "2.0",
+            "C": "3.0",
+            "D": "4.0"
+          },
+          "correct_answer": "B",
+          "explanation": "117.0 / 58.5 = 2.0 mol dm⁻³."
+        },
+        {
+          "question_number": 116,
+          "exam_reference": "2008:Q33",
+          "question": "In the fountain experiment diagram above (water with blue litmus), the gas that can be used to demonstrate the experiment is",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Fountain experiment: a round-bottom flask full of a gas is connected by a jet to a beaker of water containing blue litmus, and water is forced up into the flask as a fountain.",
+          "options": {
+            "A": "hydrogen chloride",
+            "B": "hydrogen sulphide",
+            "C": "nitrogen(II) oxide",
+            "D": "dinitrogen(I) oxide"
+          },
+          "correct_answer": "A",
+          "explanation": "HCl is extremely soluble in water and acidic."
+        },
+        {
+          "question_number": 117,
+          "exam_reference": "2008:Q34",
+          "question": "In the fountain experiment above, the colour of the fountain water is",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "The same fountain experiment, with the blue litmus water rising into the flask that holds the gas.",
+          "options": {
+            "A": "blue",
+            "B": "orange",
+            "C": "red",
+            "D": "yellow"
+          },
+          "correct_answer": "C",
+          "explanation": "HCl dissolves to form hydrochloric acid, turning blue litmus red."
+        },
+        {
+          "question_number": 118,
+          "exam_reference": "2009:Q3",
+          "question": "The percentage of water of crystallization in ZnSO₄·7H₂O is",
+          "has_diagram": false,
+          "options": {
+            "A": "33%",
+            "B": "44%",
+            "C": "55%",
+            "D": "87%"
+          },
+          "correct_answer": "B",
+          "explanation": "(7 × 18) / 287 × 100 = 126 / 287 × 100 = 43.9% ≈ 44%."
+        },
+        {
+          "question_number": 119,
+          "exam_reference": "2009:Q13",
+          "question": "When sodium trioxocarbonate(IV) decahydrate loses its water of crystallization to the atmosphere, the process is",
+          "has_diagram": false,
+          "options": {
+            "A": "deliquescence",
+            "B": "efflorescence",
+            "C": "hygroscopy",
+            "D": "effervescence"
+          },
+          "correct_answer": "B",
+          "explanation": "Efflorescence."
+        },
+        {
+          "question_number": 120,
+          "exam_reference": "2009:Q14",
+          "question": "Water can be obtained as the only product during the",
+          "has_diagram": false,
+          "options": {
+            "A": "combustion of hydrocarbons",
+            "B": "neutralization of an acid by a base",
+            "C": "combustion of hydrogen",
+            "D": "electrolysis of brine"
+          },
+          "correct_answer": "C",
+          "explanation": "2H₂ + O₂ -> 2H₂O (water is the sole product)."
+        },
+        {
+          "question_number": 121,
+          "exam_reference": "2009:Q15",
+          "question": "If 10.5g of lead(II) trioxonitrate(V) is dissolved in 20cm³ of distilled water at 18°C, the solubility of the solute in mol dm⁻³ is [Pb = 207, N = 14, O = 16]",
+          "has_diagram": false,
+          "options": {
+            "A": "1.60",
+            "B": "5.52",
+            "C": "16.00",
+            "D": "525.00"
+          },
+          "correct_answer": "A",
+          "explanation": "S = (1000 × 10.5) / (331 × 20) = 1.59 ≈ 1.60 mol dm⁻³."
+        },
+        {
+          "question_number": 122,
+          "exam_reference": "2009:Q16",
+          "question": "For a given solute, the concentrations of its saturated solution in different solvents are",
+          "has_diagram": false,
+          "options": {
+            "A": "the same at the same temperature",
+            "B": "different at the same temperature",
+            "C": "the same at different temperatures",
+            "D": "constant"
+          },
+          "correct_answer": "B",
+          "explanation": "Solubility depends on the nature of the solvent."
+        },
+        {
+          "question_number": 123,
+          "exam_reference": "2010:Q13",
+          "question": "Permanent hardness of water can be removed by",
+          "has_diagram": false,
+          "options": {
+            "A": "adding slaked lime",
+            "B": "adding caustic soda",
+            "C": "boiling",
+            "D": "filtration"
+          },
+          "correct_answer": "B",
+          "explanation": "Caustic soda (NaOH) precipitates Ca²⁺/Mg²⁺ as insoluble hydroxides."
+        },
+        {
+          "question_number": 124,
+          "exam_reference": "2010:Q14",
+          "question": "Substances employed as drying agents are usually",
+          "has_diagram": false,
+          "options": {
+            "A": "hygroscopic",
+            "B": "efflorescent",
+            "C": "acidic",
+            "D": "amphoteric"
+          },
+          "correct_answer": "A",
+          "explanation": "Drying agents are hygroscopic or deliquescent."
+        },
+        {
+          "question_number": 125,
+          "exam_reference": "2010:Q15",
+          "question": "Calculate the solubility in mol dm⁻³ of 40g of CuSO₄ dissolved in 100g of water at 120°C. [Cu = 64, S = 32, O = 16]",
+          "has_diagram": false,
+          "options": {
+            "A": "2.50",
+            "B": "0.40",
+            "C": "0.25",
+            "D": "4.00"
+          },
+          "correct_answer": "A",
+          "explanation": "S = (1000 × 40) / (160 × 100) = 2.50 mol dm⁻³."
+        },
+        {
+          "question_number": 126,
+          "exam_reference": "2010:Q16",
+          "question": "Coffee stains can best be removed by",
+          "has_diagram": false,
+          "options": {
+            "A": "turpentine",
+            "B": "a solution of borax in water",
+            "C": "ammonia solution",
+            "D": "kerosene"
+          },
+          "correct_answer": "B",
+          "explanation": "Borax solution in water removes coffee and tea stains."
+        },
+        {
+          "question_number": 127,
+          "exam_reference": "2011:Q10",
+          "question": "The importance of sodium aluminate(III) in the treatment of water is to",
+          "has_diagram": false,
+          "options": {
+            "A": "neutralize acidity",
+            "B": "prevent goitre and tooth decay",
+            "C": "kill germs",
+            "D": "cause coagulation"
+          },
+          "correct_answer": "D",
+          "explanation": "Sodium aluminate(III) acts as a coagulant."
+        },
+        {
+          "question_number": 128,
+          "exam_reference": "2011:Q11",
+          "question": "Hardness of water is mainly due to the presence of",
+          "has_diagram": false,
+          "options": {
+            "A": "calcium hydrogentrioxocarbonate(IV) or calcium tetraoxosulphate(VI)",
+            "B": "sodium hydroxide or magnesium hydroxide",
+            "C": "calcium chloride or sodium chloride salt",
+            "D": "potassium carbonate"
+          },
+          "correct_answer": "A",
+          "explanation": "Dissolved Ca(HCO₃)₂ and CaSO₄ cause temporary and permanent hardness."
+        },
+        {
+          "question_number": 129,
+          "exam_reference": "2011:Q16",
+          "question": "A suitable solvent for iodine and naphthalene is",
+          "has_diagram": false,
+          "options": {
+            "A": "ethanol",
+            "B": "water",
+            "C": "benzene",
+            "D": "carbon(IV) sulphide"
+          },
+          "correct_answer": "A",
+          "explanation": "Ethanol dissolves both iodine and naphthalene."
+        },
+        {
+          "question_number": 130,
+          "exam_reference": "2011:Q17",
+          "question": "From the diagram above, find the amount of solute deposited when 200cm³ of the solution is cooled from 55°C to 40°C.",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Solubility curve of a solute in moles per dm³; a saturated solution holds 7 mol dm⁻³ at 55 °C and 6 mol dm⁻³ at 40 °C.",
+          "options": {
+            "A": "0.20 mol",
+            "B": "0.01 mol",
+            "C": "0.02 mol",
+            "D": "0.10 mol"
+          },
+          "correct_answer": "A",
+          "explanation": "1000cm³ deposits (7 - 6) = 1 mol -> 200cm³ deposits 0.20 mol."
+        },
+        {
+          "question_number": 131,
+          "exam_reference": "2011:Q18",
+          "question": "Which of the following is a deliquescent substance?",
+          "has_diagram": false,
+          "options": {
+            "A": "CaCl₂",
+            "B": "CuO",
+            "C": "Na₂CO₃·10H₂O",
+            "D": "Na₂CO₃"
+          },
+          "correct_answer": "A",
+          "explanation": "CaCl₂ is deliquescent."
+        },
+        {
+          "question_number": 132,
+          "exam_reference": "2011:Q24",
+          "question": "An effect of thermal pollution on water bodies is that the",
+          "has_diagram": false,
+          "options": {
+            "A": "volume of chemical waste increases",
+            "B": "level of the oxides of nitrogen increases",
+            "C": "level of oxygen reduces",
+            "D": "volume of water reduces"
+          },
+          "correct_answer": "C",
+          "explanation": "Gas solubility decreases with rising temperature, reducing dissolved oxygen levels."
+        },
+        {
+          "question_number": 133,
+          "exam_reference": "2012:Q14",
+          "question": "The chemicals used to soften hard water involve the addition of",
+          "has_diagram": false,
+          "options": {
+            "A": "insoluble sodium compounds which form soluble solutions of calcium and magnesium ions",
+            "B": "soluble sodium compounds which form soluble solutions of calcium and magnesium ions",
+            "C": "soluble sodium compounds which form insoluble precipitates of calcium and magnesium ions",
+            "D": "insoluble sodium compounds which form insoluble precipitates of calcium and magnesium ions"
+          },
+          "correct_answer": "C",
+          "explanation": "Soluble Na₂CO₃ or NaOH precipitates Ca²⁺ and Mg²⁺ out of solution."
+        },
+        {
+          "question_number": 134,
+          "exam_reference": "2012:Q15",
+          "question": "Chlorination of water for town supply is carried out to",
+          "has_diagram": false,
+          "options": {
+            "A": "make the water colourless",
+            "B": "remove germs from the water",
+            "C": "make the water tasteful",
+            "D": "remove odour from the water"
+          },
+          "correct_answer": "B",
+          "explanation": "Chlorine kills germs/bacteria."
+        },
+        {
+          "question_number": 135,
+          "exam_reference": "2012:Q16",
+          "question": "The solubilities of different solutes in a given solvent can be compared by",
+          "has_diagram": false,
+          "options": {
+            "A": "plotting their solubility curves on separate axes",
+            "B": "plotting their solubility curves on the same axes",
+            "C": "plotting some of the solubility curves on the x-axis and others on the y-axis",
+            "D": "plotting their solubility curves on the x-axis only"
+          },
+          "correct_answer": "B",
+          "explanation": "Plotting on the same axes allows direct visual comparison."
+        },
+        {
+          "question_number": 136,
+          "exam_reference": "2012:Q17",
+          "question": "Potassium trioxochlorate(V) has a solubility of 1.5 mol dm⁻³ at 45°C. On cooling this solution to a temperature of 20°C, the solubility was found to be 0.5 mol dm⁻³. What mass of KClO₃ was crystallized out? [K = 39, Cl = 35.5, O = 16]",
+          "has_diagram": false,
+          "options": {
+            "A": "1.00g",
+            "B": "10.00g",
+            "C": "12.25g",
+            "D": "122.50g"
+          },
+          "correct_answer": "D",
+          "explanation": "(1.5 - 0.5) = 1.0 mol = 122.50g."
+        },
+        {
+          "question_number": 137,
+          "exam_reference": "2013:Q13",
+          "question": "Steam changes the colour of anhydrous cobalt(II) chloride from",
+          "has_diagram": false,
+          "options": {
+            "A": "white to blue",
+            "B": "white to red",
+            "C": "blue to white",
+            "D": "blue to pink"
+          },
+          "correct_answer": "D",
+          "explanation": "See Q88. Blue to pink."
+        },
+        {
+          "question_number": 138,
+          "exam_reference": "2013:Q14",
+          "question": "An example of a hygroscopic substance is",
+          "has_diagram": false,
+          "options": {
+            "A": "NaOH(s)",
+            "B": "CuO(s)",
+            "C": "MgCl₂(s)",
+            "D": "CaCl₂(s)"
+          },
+          "correct_answer": "B",
+          "explanation": "CuO is hygroscopic (absorbs moisture without dissolving); the others are deliquescent."
+        },
+        {
+          "question_number": 139,
+          "exam_reference": "2013:Q15",
+          "question": "If 24.4g of lead(II) trioxonitrate(V) were dissolved in 42g of distilled water at 20°C, calculate the solubility of the solute in g dm⁻³.",
+          "has_diagram": false,
+          "options": {
+            "A": "58.100",
+            "B": "581.000",
+            "C": "0.581",
+            "D": "5.810"
+          },
+          "correct_answer": "B",
+          "explanation": "(1000 × 24.4) / 42 = 580.95 ≈ 581.000 g dm⁻³."
+        },
+        {
+          "question_number": 140,
+          "exam_reference": "2013:Q16",
+          "question": "The solvent used for removing grease stain is",
+          "has_diagram": false,
+          "options": {
+            "A": "solution of borax in water",
+            "B": "turpentine",
+            "C": "ammonia solution",
+            "D": "ethanol"
+          },
+          "correct_answer": "C",
+          "explanation": "Ammonia solution (or petrol) removes grease stains."
+        },
+        {
+          "question_number": 141,
+          "exam_reference": "2013:Q17",
+          "question": "In a water body, too much sewage leads to",
+          "has_diagram": false,
+          "options": {
+            "A": "a decrease in the bacterial population which increases the level of oxygen in the water",
+            "B": "a decrease in the temperature of the water which causes death of aquatic animals",
+            "C": "an increase in the number of aquatic animals in the water",
+            "D": "an increase [printed decrease] in the bacterial population which reduces the level of oxygen in the water"
+          },
+          "correct_answer": "D",
+          "explanation": "Sewage promotes bacterial growth (eutrophication), depleting dissolved oxygen."
+        },
+        {
+          "question_number": 142,
+          "exam_reference": "2014:Q13",
+          "question": "Water is said to be temporarily hard when it contains",
+          "has_diagram": false,
+          "options": {
+            "A": "Ca(HCO₃)₂ and CaCO₃ salts",
+            "B": "Mg(HCO₃)₂ and CaSO₄ salts",
+            "C": "CaSO₄ and Ca(HCO₃)₂ salts",
+            "D": "Ca(HCO₃)₂ and Mg(HCO₃)₂"
+          },
+          "correct_answer": "D",
+          "explanation": "Temporary hardness is caused by dissolved Ca(HCO₃)₂ and Mg(HCO₃)₂. (Book key prints 142A)."
+        },
+        {
+          "question_number": 143,
+          "exam_reference": "2014:Q14",
+          "question": "On exposure to the atmosphere, a hydrated salt loses its water of crystallization to become anhydrous. This phenomenon is referred to as",
+          "has_diagram": false,
+          "options": {
+            "A": "deliquescence",
+            "B": "hygroscopy",
+            "C": "hydrolysis",
+            "D": "efflorescence"
+          },
+          "correct_answer": "D",
+          "explanation": "Efflorescence."
+        },
+        {
+          "question_number": 144,
+          "exam_reference": "2014:Q15",
+          "question": "16.55g of lead(II) trioxonitrate(V) was dissolved in 100g of distilled water at 20°C. Calculate the solubility of the solute in mol dm⁻³. [Pb = 207, N = 14, O = 16]",
+          "has_diagram": false,
+          "options": {
+            "A": "2.00",
+            "B": "1.00",
+            "C": "0.50",
+            "D": "0.05"
+          },
+          "correct_answer": "C",
+          "explanation": "S = (1000 × 16.55) / (331 × 100) = 0.50 mol dm⁻³."
+        },
+        {
+          "question_number": 145,
+          "exam_reference": "2014:Q16",
+          "question": "The dispersion of a liquid in a liquid medium will give",
+          "has_diagram": false,
+          "options": {
+            "A": "a fog",
+            "B": "a gel",
+            "C": "an aerosol",
+            "D": "an emulsion"
+          },
+          "correct_answer": "D",
+          "explanation": "Liquid dispersed in liquid is an emulsion."
+        },
+        {
+          "question_number": 146,
+          "exam_reference": "2015:Q1",
+          "question": "Pollution of water by crude oil can lead to",
+          "has_diagram": false,
+          "options": {
+            "A": "a decrease in carbon(IV) oxide content",
+            "B": "an increase in oxygen content",
+            "C": "a decrease in oxygen content",
+            "D": "an increase in growth of aquatic organisms"
+          },
+          "correct_answer": "C",
+          "explanation": "Oil slicks block atmospheric oxygen dissolution, decreasing dissolved oxygen."
+        },
+        {
+          "question_number": 147,
+          "exam_reference": "2015:Q5",
+          "question": "Which of the following drying agents is NOT suitable for drying hydrogen sulphide?",
+          "has_diagram": false,
+          "options": {
+            "A": "CaO",
+            "B": "P₄O₁₀",
+            "C": "CaCl₂",
+            "D": "H₂SO₄"
+          },
+          "correct_answer": "D",
+          "explanation": "Conc. H₂SO₄ oxidizes H₂S to sulphur."
+        },
+        {
+          "question_number": 148,
+          "exam_reference": "2015:Q9",
+          "question": "Which of the following is a hygroscopic substance?",
+          "has_diagram": false,
+          "options": {
+            "A": "NaNO₃",
+            "B": "MgCl₂",
+            "C": "FeCl₃",
+            "D": "CaCl₂"
+          },
+          "correct_answer": "A",
+          "explanation": "NaNO₃ is hygroscopic; MgCl₂, FeCl₃, and CaCl₂ are deliquescent."
+        },
+        {
+          "question_number": 149,
+          "exam_reference": "2015:Q42",
+          "question": "A salt that loses moisture on exposure to the atmosphere is said to be",
+          "has_diagram": false,
+          "options": {
+            "A": "efflorescent",
+            "B": "hygroscopic",
+            "C": "deliquescent",
+            "D": "fluorescent"
+          },
+          "correct_answer": "A",
+          "explanation": "Efflorescent (printed 'effervescent' in option A of booklet)."
+        },
+        {
+          "question_number": 150,
+          "exam_reference": "2015:Q43",
+          "question": "In the graph above, at what temperature is the solubility of KHCO₃ and NaCl the same?",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Solubility curves of KHCO₃ and NaCl; the two curves intersect at 37 °C.",
+          "options": {
+            "A": "35°C",
+            "B": "42°C",
+            "C": "37°C",
+            "D": "18°C"
+          },
+          "correct_answer": "C",
+          "explanation": "The curves intersect at 37°C."
+        }
+      ]
+    },
+    {
+      "chapter": 8,
+      "title": "ACIDS, BASES, SALTS: HYDROLYSIS OF SALTS",
+      "total_questions": 74,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "1978:Q14",
+          "question": "The pH of four solutions W, X, Y, Z are 4, 6, 8, 10 respectively, therefore",
+          "has_diagram": false,
+          "options": {
+            "A": "none of these solutions is acidic",
+            "B": "the pH of Y is made more acidic by addition of distilled water",
+            "C": "Z is the most acidic solution",
+            "D": "W is the most acidic solution",
+            "E": "X is neutral"
+          },
+          "correct_answer": "D",
+          "explanation": "Lower pH means higher acidity; W (pH 4) is the most acidic."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "1978:Q48",
+          "question": "Which of the following substances would you use as an indicator in the titration of sodium carbonate solution against hydrochloric acid (complete neutralization)?",
+          "has_diagram": false,
+          "options": {
+            "A": "litmus paper",
+            "B": "phenolphthalein",
+            "C": "methyl orange",
+            "D": "universal indicator",
+            "E": "none of these"
+          },
+          "correct_answer": "C",
+          "explanation": "Strong acid (HCl) vs weak base (Na₂CO₃) uses methyl orange."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "1979:Q28",
+          "question": "An acid anhydride is",
+          "has_diagram": false,
+          "options": {
+            "A": "a compound which has no water of crystallization",
+            "B": "an oxide whose solution in water has a pH greater than 7",
+            "C": "an oxide whose solution in water has a pH less than 7",
+            "D": "an oxide that has hydrogen atoms",
+            "E": "amphoteric oxides"
+          },
+          "correct_answer": "C",
+          "explanation": "An acid anhydride is a non-metallic oxide that dissolves in water to give an acidic solution (pH < 7)."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "1980:Q39",
+          "question": "Which of the following statements is false?",
+          "has_diagram": false,
+          "options": {
+            "A": "acids react with some metals, liberating hydrogen",
+            "B": "acids react with carbonates, liberating carbon dioxide",
+            "C": "acids conduct electricity and are decomposed by the current liberating hydrogen at the anode",
+            "D": "acids have a sour taste",
+            "E": "acids change colour of indicators"
+          },
+          "correct_answer": "C",
+          "explanation": "Hydrogen (H⁺) is discharged at the cathode, not the anode."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "1982:Q7",
+          "question": "Which of the following is a neutralization reaction? Addition of",
+          "has_diagram": false,
+          "options": {
+            "A": "nitric acid to hydrochloric acid",
+            "B": "nitric acid to sulphuric acid",
+            "C": "nitric acid to distilled water",
+            "D": "nitric acid to sodium hydroxide",
+            "E": "sodium chloride to distilled water"
+          },
+          "correct_answer": "D",
+          "explanation": "Acid (HNO₃) + Base (NaOH) -> Salt + Water is neutralization."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "1982:Q31",
+          "question": "An acid is said to be weak if",
+          "has_diagram": false,
+          "options": {
+            "A": "its ions are so completely dissociated that they easily drift apart",
+            "B": "the acid is not corrosive",
+            "C": "the acid has low specific gravity",
+            "D": "its ions move very slowly when in solution",
+            "E": "its ions are incompletely dissociated"
+          },
+          "correct_answer": "E",
+          "explanation": "Weak acids undergo partial (incomplete) ionization in water."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "1983:Q26",
+          "question": "Solutions X, Y, and Z have pH values 3.0, 5.0 and 9.0 respectively. Which of the following statements is correct?",
+          "has_diagram": false,
+          "options": {
+            "A": "All the solutions are acidic",
+            "B": "All solutions are basic",
+            "C": "Y and Z are more acidic than water",
+            "D": "Y is more acidic than X",
+            "E": "Z is the least acidic"
+          },
+          "correct_answer": "E",
+          "explanation": "Higher pH means lower acidity; Z (pH 9.0) is alkaline (least acidic)."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "1983:Q42",
+          "question": "Which of the following is a neutralization reaction?",
+          "has_diagram": false,
+          "options": {
+            "A": "Addition of sodium chloride solution to potassium chloride solution",
+            "B": "Addition of trioxonitrate(V) acid to distilled water",
+            "C": "Addition of trioxonitrate(V) acid to tetraoxosulphate(VI) acid",
+            "D": "Addition of trioxonitrate(V) acid to potassium trioxonitrate(V) solution",
+            "E": "Addition of trioxonitrate(V) acid to potassium hydroxide solution"
+          },
+          "correct_answer": "E",
+          "explanation": "HNO₃ + KOH -> KNO₃ + H₂O."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "1983:Q44",
+          "question": "Liquid X reacts with sodium trioxocarbonate(IV) (Na₂CO₃) to give a gas which turns calcium hydroxide solution milky. X is",
+          "has_diagram": false,
+          "options": {
+            "A": "Na₂SO₄(aq)",
+            "B": "KI(aq)",
+            "C": "An alkali",
+            "D": "An acid",
+            "E": "A hydrocarbon"
+          },
+          "correct_answer": "D",
+          "explanation": "Acids react with carbonates to liberate CO₂, which turns lime water milky."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "1984:Q35",
+          "question": "Which of the following statements is NOT correct about all four of the acids HBr, HNO₃, H₂CO₃ and H₂SO₄? They",
+          "has_diagram": false,
+          "options": {
+            "A": "dissolve marble to liberate CO₂",
+            "B": "have a pH less than 7",
+            "C": "turn blue litmus red",
+            "D": "neutralize alkalis to form salt",
+            "E": "react with magnesium to liberate hydrogen"
+          },
+          "correct_answer": "A",
+          "explanation": "H₂CO₃ does not liberate CO₂ from marble (CaCO₃); it dissolves CaCO₃ to form Ca(HCO₃)₂."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "1984:Q46",
+          "question": "A piece of sea shell, when dropped into a dilute solution of hydrochloric acid produces a colourless odourless gas, which turns clear lime-water milky. The shell contains",
+          "has_diagram": false,
+          "options": {
+            "A": "sodium chloride",
+            "B": "ammonium nitrate",
+            "C": "calcium carbonate",
+            "D": "calcium chloride",
+            "E": "magnesium chloride"
+          },
+          "correct_answer": "C",
+          "explanation": "Sea shells are made of CaCO₃, which reacts with HCl to release CO₂."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "1985:Q12",
+          "question": "Some properties of chemical substances are: (i) sour taste (ii) slippery to touch (iii) yields alkaline gas with ammonium salts (iv) has pH less than 7 (v) turns phenolphthalein pink. Which of the above are NOT typical properties of alkalis?",
+          "has_diagram": false,
+          "options": {
+            "A": "i, iv and v",
+            "B": "iv and v",
+            "C": "i and iv",
+            "D": "ii and v",
+            "E": "ii, iii and v"
+          },
+          "correct_answer": "C",
+          "explanation": "Sour taste (i) and pH < 7 (iv) are properties of acids, not alkalis."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "1986:Q12",
+          "question": "Which of the following salts when dissolved in water will NOT give the corresponding pH value?",
+          "has_diagram": false,
+          "options": {
+            "A": "NaHSO₄, pH < 5",
+            "B": "Na₂CO₃, pH > 8",
+            "C": "NaCl, pH = 7",
+            "D": "NaHCO₃, pH < 6"
+          },
+          "correct_answer": "D",
+          "explanation": "NaHCO₃ (from weak acid H₂CO₃ + strong base NaOH) hydrolyses to give an alkaline solution (pH > 7), not pH < 6."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "1986:Q13",
+          "question": "Which of the following is an acid salt?",
+          "has_diagram": false,
+          "options": {
+            "A": "NaHSO₄",
+            "B": "Na₂SO₄",
+            "C": "CH₃CO₂Na",
+            "D": "Na₂S"
+          },
+          "correct_answer": "A",
+          "explanation": "NaHSO₄ still contains an ionizable H atom."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "1987:Q18",
+          "question": "In which of the following are the aqueous solutions of each of the substances correctly arranged in order of decreasing acidity?",
+          "has_diagram": false,
+          "options": {
+            "A": "Ethanoic acid, milk of magnesia, sodium chloride, hydrochloric acid and sodium hydroxide",
+            "B": "Ethanoic acid, hydrochloric acid, milk of magnesia, sodium chloride and sodium hydroxide",
+            "C": "Hydrochloric acid, ethanoic acid, sodium chloride, milk of magnesia and sodium hydroxide",
+            "D": "Hydrochloric acid, sodium hydroxide, sodium chloride, ethanoic acid and milk of magnesia"
+          },
+          "correct_answer": "C",
+          "explanation": "HCl (strong acid) > CH₃COOH (weak acid) > NaCl (neutral) > Mg(OH)₂ (weak base) > NaOH (strong base)."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "1987:Q19",
+          "question": "The basicity of tetraoxophosphate(V) acid is",
+          "has_diagram": false,
+          "options": {
+            "A": "7",
+            "B": "5",
+            "C": "4",
+            "D": "3"
+          },
+          "correct_answer": "D",
+          "explanation": "H₃PO₄ has 3 replaceable hydrogen ions -> tribasic (basicity = 3)."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "1987:Q32",
+          "question": "The best treatment for a student who accidentally poured concentrated tetraoxosulphate(VI) acid on his skin in the laboratory is to wash his skin with",
+          "has_diagram": false,
+          "options": {
+            "A": "cold water",
+            "B": "sodium hydroxide solution",
+            "C": "iodine solution",
+            "D": "sodium trioxocarbonate(IV) solution"
+          },
+          "correct_answer": "A",
+          "explanation": "Flush immediately with plenty of cold water to dilute and wash away the acid."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "1988:Q18",
+          "question": "Which of the following dilute solutions has the lowest pH value?",
+          "has_diagram": false,
+          "options": {
+            "A": "Calcium trioxocarbonate(IV)",
+            "B": "Sodium trioxocarbonate(IV)",
+            "C": "Hydrochloric acid",
+            "D": "Ethanoic acid"
+          },
+          "correct_answer": "C",
+          "explanation": "HCl is a strong acid and has the lowest pH."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "1988:Q19",
+          "question": "Which of the following in aqueous solution is neutral to litmus?",
+          "has_diagram": false,
+          "options": {
+            "A": "NH₄Cl",
+            "B": "Na₂CO₃",
+            "C": "FeCl₃",
+            "D": "NaCl"
+          },
+          "correct_answer": "D",
+          "explanation": "NaCl is formed from a strong acid (HCl) and strong base (NaOH), so its solution is neutral (pH 7)."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "1988:Q21",
+          "question": "Which of the following substances is a basic salt?",
+          "has_diagram": false,
+          "options": {
+            "A": "Na₂CO₃",
+            "B": "Mg(OH)Cl",
+            "C": "NaHCO₃",
+            "D": "K₂SO₄·Al₂(SO₄)₃·24H₂O"
+          },
+          "correct_answer": "B",
+          "explanation": "Mg(OH)Cl contains a replaceable hydroxyl group (OH⁻) -> basic salt."
+        },
+        {
+          "question_number": 21,
+          "exam_reference": "1989:Q21",
+          "question": "An acid and its conjugate base",
+          "has_diagram": false,
+          "options": {
+            "A": "can neutralize each other to form a salt",
+            "B": "differ only by a proton",
+            "C": "differ only by the opposite charges they carry",
+            "D": "are always neutral substances"
+          },
+          "correct_answer": "B",
+          "explanation": "A conjugate acid-base pair differs by one proton (H⁺)."
+        },
+        {
+          "question_number": 22,
+          "exam_reference": "1989:Q44",
+          "question": "The reaction between ethanoic acid and sodium hydroxide is an example of",
+          "has_diagram": false,
+          "options": {
+            "A": "esterification",
+            "B": "neutralization",
+            "C": "hydroxylation",
+            "D": "hydrolysis"
+          },
+          "correct_answer": "B",
+          "explanation": "CH₃COOH + NaOH -> CH₃COONa + H₂O (neutralization)."
+        },
+        {
+          "question_number": 23,
+          "exam_reference": "1990:Q20",
+          "question": "What is the concentration of H⁺ ions in moles per dm³ of a solution of pH 4.398?",
+          "has_diagram": false,
+          "options": {
+            "A": "4.0 × 10⁻⁵",
+            "B": "0.4 × 10⁻⁵",
+            "C": "4.0 × 10⁻³",
+            "D": "0.4 × 10⁻³"
+          },
+          "correct_answer": "A",
+          "explanation": "[H⁺] = 10^(-4.398) = 4.0 × 10⁻⁵ mol dm⁻³."
+        },
+        {
+          "question_number": 24,
+          "exam_reference": "1991:Q24",
+          "question": "Which of the following equimolar solutions: Na₂CO₃, Na₂SO₄, FeCl₃, NH₄Cl, CH₃COONa, have pH greater than 7?",
+          "has_diagram": false,
+          "options": {
+            "A": "FeCl₃ and NH₄Cl",
+            "B": "Na₂CO₃, CH₃COONa and Na₂SO₄",
+            "C": "Na₂CO₃ and CH₃COONa",
+            "D": "FeCl₃, CH₃COONa and NH₄Cl"
+          },
+          "correct_answer": "C",
+          "explanation": "Salts of weak acids and strong bases (Na₂CO₃ and CH₃COONa) hydrolyse to give pH > 7."
+        },
+        {
+          "question_number": 25,
+          "exam_reference": "1992:Q18",
+          "question": "A sample of orange juice is found to have a pH of 3.80. What is the concentration of the hydroxide ion in the juice?",
+          "has_diagram": false,
+          "options": {
+            "A": "1.6 × 10⁻⁴",
+            "B": "6.3 × 10⁻¹¹",
+            "C": "6.3 × 10⁻⁴",
+            "D": "1.6 × 10⁻¹¹"
+          },
+          "correct_answer": "B",
+          "explanation": "pOH = 14 - 3.80 = 10.2 -> [OH⁻] = 10^(-10.2) = 6.3 × 10⁻¹¹ mol dm⁻³."
+        },
+        {
+          "question_number": 26,
+          "exam_reference": "1992:Q19",
+          "question": "Arrange HCl, CH₃COOH, C₆H₅CH₃ in order of increasing conductivity.",
+          "has_diagram": false,
+          "options": {
+            "A": "HCl, CH₃COOH, C₆H₅CH₃",
+            "B": "C₆H₅CH₃, HCl, CH₃COOH",
+            "C": "C₆H₅CH₃, CH₃COOH, HCl",
+            "D": "CH₃COOH, C₆H₅CH₃, HCl"
+          },
+          "correct_answer": "C",
+          "explanation": "Non-electrolyte (C₆H₅CH₃) < weak electrolyte (CH₃COOH) < strong electrolyte (HCl)."
+        },
+        {
+          "question_number": 27,
+          "exam_reference": "1992:Q20",
+          "question": "Which of these is an acid salt?",
+          "has_diagram": false,
+          "options": {
+            "A": "K₂SO₄·Al₂(SO₄)₃·24H₂O",
+            "B": "CuCO₃·Cu(OH)₂",
+            "C": "NaHS",
+            "D": "CaOCl₂"
+          },
+          "correct_answer": "C",
+          "explanation": "NaHS is an acid salt of H₂S."
+        },
+        {
+          "question_number": 28,
+          "exam_reference": "1993:Q18",
+          "question": "A student prepares 0.5 M solutions each of hydrochloric and ethanoic acid and then measures their pH. The result would show that",
+          "has_diagram": false,
+          "options": {
+            "A": "the pH values are equal",
+            "B": "HCl solution has a higher pH",
+            "C": "the sum of the pH values is 14",
+            "D": "ethanoic acid solution has a higher pH"
+          },
+          "correct_answer": "D",
+          "explanation": "HCl is stronger (lower pH), so weak ethanoic acid has a higher pH."
+        },
+        {
+          "question_number": 29,
+          "exam_reference": "1993:Q30",
+          "question": "NaCl(s) + H₂SO₄(l) -> HCl(g) + NaHSO₄(s). In the reaction above, H₂SO₄ behaves as",
+          "has_diagram": false,
+          "options": {
+            "A": "a strong acid",
+            "B": "an oxidizing agent",
+            "C": "a good solvent",
+            "D": "a dehydrating agent"
+          },
+          "correct_answer": "A",
+          "explanation": "Non-volatile strong acid H₂SO₄ displaces volatile HCl from its salt."
+        },
+        {
+          "question_number": 30,
+          "exam_reference": "1994:Q20",
+          "question": "A few drops of concentrated HCl are added to about 10cm³ of a solution of pH 3.4. The pH of the resulting mixture is",
+          "has_diagram": false,
+          "options": {
+            "A": "less than 3.4",
+            "B": "greater than 3.4",
+            "C": "unaltered",
+            "D": "the same as that of pure water"
+          },
+          "correct_answer": "A",
+          "explanation": "Adding strong acid increases [H⁺], lowering the pH below 3.4."
+        },
+        {
+          "question_number": 31,
+          "exam_reference": "1994:Q21",
+          "question": "Which of the following compounds is a base?",
+          "has_diagram": false,
+          "options": {
+            "A": "CO₂",
+            "B": "CaO",
+            "C": "H₃PO₃",
+            "D": "CH₃COOCH₃"
+          },
+          "correct_answer": "B",
+          "explanation": "CaO is a basic metallic oxide."
+        },
+        {
+          "question_number": 32,
+          "exam_reference": "1995:Q19",
+          "question": "Neutralization involves a reaction between H₃O⁺ and",
+          "has_diagram": false,
+          "options": {
+            "A": "Cl⁻",
+            "B": "OH⁻",
+            "C": "NO₃⁻",
+            "D": "CO₃²⁻"
+          },
+          "correct_answer": "B",
+          "explanation": "H₃O⁺ + OH⁻ -> 2H₂O."
+        },
+        {
+          "question_number": 33,
+          "exam_reference": "1995:Q20",
+          "question": "Which of the following solutions will have a pH < 7?",
+          "has_diagram": false,
+          "options": {
+            "A": "Na₂SO₄(aq)",
+            "B": "NaCl(aq)",
+            "C": "Na₂CO₃(aq)",
+            "D": "NH₄Cl(aq)"
+          },
+          "correct_answer": "D",
+          "explanation": "NH₄Cl (strong acid + weak base) hydrolyses to give an acidic solution (pH < 7)."
+        },
+        {
+          "question_number": 34,
+          "exam_reference": "1995:Q21",
+          "question": "What is the pH of a 2.50 × 10⁻⁵ M solution of sodium hydroxide?",
+          "has_diagram": false,
+          "options": {
+            "A": "3.6",
+            "B": "5.0",
+            "C": "9.4",
+            "D": "12.0"
+          },
+          "correct_answer": "C",
+          "explanation": "pOH = -log(2.5 × 10⁻⁵) = 4.6 -> pH = 14 - 4.6 = 9.4."
+        },
+        {
+          "question_number": 35,
+          "exam_reference": "1995:Q22",
+          "question": "The graph above shows the pH changes for the titration of a",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Titration curve of pH against the volume of base added: it starts at a moderately acidic pH, rises steeply through an equivalence point above pH 7, and levels off in the alkaline region.",
+          "options": {
+            "A": "strong acid versus strong base",
+            "B": "weak acid versus strong base",
+            "C": "strong acid versus weak base",
+            "D": "weak acid versus weak base"
+          },
+          "correct_answer": "B",
+          "explanation": "The curve starts at moderate acidic pH and has its equivalence point above pH 7 -> weak acid vs strong base."
+        },
+        {
+          "question_number": 36,
+          "exam_reference": "1997:Q18",
+          "question": "The hydroxyl ion concentration, [OH⁻], in a solution of sodium hydroxide of pH 10.0 is",
+          "has_diagram": false,
+          "options": {
+            "A": "10⁻¹⁰ mol dm⁻³",
+            "B": "10⁻⁶ mol dm⁻³",
+            "C": "10⁻⁴ mol dm⁻³",
+            "D": "10⁻² mol dm⁻³"
+          },
+          "correct_answer": "C",
+          "explanation": "pOH = 14 - 10 = 4 -> [OH⁻] = 10⁻⁴ mol dm⁻³."
+        },
+        {
+          "question_number": 37,
+          "exam_reference": "1997:Q19",
+          "question": "Which of the aqueous solutions with the pH values below will liberate hydrogen when it reacts with magnesium metal?",
+          "has_diagram": false,
+          "options": {
+            "A": "13.0",
+            "B": "7.0",
+            "C": "6.5",
+            "D": "3.0"
+          },
+          "correct_answer": "D",
+          "explanation": "pH 3.0 is the most acidic solution and readily liberates H₂ with Mg."
+        },
+        {
+          "question_number": 38,
+          "exam_reference": "1999:Q18",
+          "question": "The solution with the lowest pH value is",
+          "has_diagram": false,
+          "options": {
+            "A": "5ml of M/10 HCl",
+            "B": "10ml of M/10 HCl",
+            "C": "15ml of M/5 HCl",
+            "D": "20ml of M/8 HCl"
+          },
+          "correct_answer": "C",
+          "explanation": "M/5 (0.2M) is the highest concentration of HCl, hence the lowest pH (volume does not affect pH)."
+        },
+        {
+          "question_number": 39,
+          "exam_reference": "2000:Q18",
+          "question": "HCl(aq) + H₂O(l) -> H₃O⁺(aq) + Cl⁻(aq). In the reaction above, Cl⁻ is the",
+          "has_diagram": false,
+          "options": {
+            "A": "conjugate base",
+            "B": "acid",
+            "C": "conjugate acid",
+            "D": "base"
+          },
+          "correct_answer": "A",
+          "explanation": "Cl⁻ is formed when HCl donates a proton, so Cl⁻ is its conjugate base."
+        },
+        {
+          "question_number": 40,
+          "exam_reference": "2000:Q25",
+          "question": "The pOH of a solution of 0.25 mol dm⁻³ of hydrochloric acid is",
+          "has_diagram": false,
+          "options": {
+            "A": "12.40",
+            "B": "13.40",
+            "C": "14.40",
+            "D": "14.60"
+          },
+          "correct_answer": "B",
+          "explanation": "pH = -log(0.25) = 0.60 -> pOH = 14 - 0.60 = 13.40."
+        },
+        {
+          "question_number": 41,
+          "exam_reference": "2001:Q27",
+          "question": "Ethanoic acid is",
+          "has_diagram": false,
+          "options": {
+            "A": "tribasic",
+            "B": "unionizable",
+            "C": "monobasic",
+            "D": "dibasic"
+          },
+          "correct_answer": "C",
+          "explanation": "CH₃COOH has only 1 ionizable hydrogen atom -> monobasic."
+        },
+        {
+          "question_number": 42,
+          "exam_reference": "2002:Q7",
+          "question": "Which of the following solutions with the given hydroxyl ion concentrations will liberate hydrogen gas when reacted with magnesium metal?",
+          "has_diagram": false,
+          "options": {
+            "A": "1.0 × 10⁻² mol dm⁻³",
+            "B": "1.0 × 10⁻⁴ mol dm⁻³",
+            "C": "1.0 × 10⁻⁶ mol dm⁻³",
+            "D": "1.0 × 10⁻¹² mol dm⁻³"
+          },
+          "correct_answer": "D",
+          "explanation": "[OH⁻] = 10⁻¹² -> pOH = 12 -> pH = 2 (strongly acidic, liberates H₂ with Mg)."
+        },
+        {
+          "question_number": 43,
+          "exam_reference": "2002:Q13",
+          "question": "Three drops of 1.0 mol dm⁻³ solution of NaOH are added to 20cm³ of a solution of pH 8.4. The pH of the resulting solution will be",
+          "has_diagram": false,
+          "options": {
+            "A": "greater than 8.4",
+            "B": "unaltered",
+            "C": "close to that of pure water",
+            "D": "less than 8.4"
+          },
+          "correct_answer": "A",
+          "explanation": "Adding a strong base (NaOH) increases pH above 8.4. (Book key prints 43D by typo)."
+        },
+        {
+          "question_number": 44,
+          "exam_reference": "2003:Q14",
+          "question": "Which of the following ions is acidic?",
+          "has_diagram": false,
+          "options": {
+            "A": "K⁺",
+            "B": "NO₃⁻",
+            "C": "S²⁻",
+            "D": "H₃O⁺"
+          },
+          "correct_answer": "D",
+          "explanation": "Oxonium ion (H₃O⁺) is responsible for acidity."
+        },
+        {
+          "question_number": 45,
+          "exam_reference": "2004:Q16",
+          "question": "Pollution of underground water by metal ions is very likely in a soil that has high",
+          "has_diagram": false,
+          "options": {
+            "A": "acidity",
+            "B": "alkalinity",
+            "C": "chloride content",
+            "D": "nitrate content"
+          },
+          "correct_answer": "A",
+          "explanation": "High acidity dissolves/leaches metal ions into underground water."
+        },
+        {
+          "question_number": 46,
+          "exam_reference": "2004:Q20",
+          "question": "Which of these compounds is a normal salt?",
+          "has_diagram": false,
+          "options": {
+            "A": "NaHS",
+            "B": "NaHSO₄",
+            "C": "NaHCO₃",
+            "D": "Na₂CO₃"
+          },
+          "correct_answer": "D",
+          "explanation": "All replaceable H⁺ ions have been replaced in Na₂CO₃."
+        },
+        {
+          "question_number": 47,
+          "exam_reference": "2005:Q43",
+          "question": "Phenolphthalein in acidic solution is",
+          "has_diagram": false,
+          "options": {
+            "A": "colourless",
+            "B": "yellow",
+            "C": "red",
+            "D": "orange"
+          },
+          "correct_answer": "A",
+          "explanation": "Phenolphthalein is colourless in acid and pink in alkali."
+        },
+        {
+          "question_number": 48,
+          "exam_reference": "2005:Q48",
+          "question": "Which of the following equimolar solutions will have the highest pH?",
+          "has_diagram": false,
+          "options": {
+            "A": "NH₄OH",
+            "B": "CH₃COONa",
+            "C": "HCl",
+            "D": "NaOH"
+          },
+          "correct_answer": "D",
+          "explanation": "NaOH is a strong base and has the highest pH."
+        },
+        {
+          "question_number": 49,
+          "exam_reference": "2006:Q10",
+          "question": "The solution that will conduct the highest amount of electricity is",
+          "has_diagram": false,
+          "options": {
+            "A": "2.0 mol dm⁻³ ethanoic acid",
+            "B": "0.5 mol dm⁻³ ethanoic acid",
+            "C": "2.0 mol dm⁻³ hydrochloric acid",
+            "D": "0.5 mol dm⁻³ hydrochloric acid"
+          },
+          "correct_answer": "C",
+          "explanation": "HCl is a strong electrolyte, and 2.0M has the highest ion concentration."
+        },
+        {
+          "question_number": 50,
+          "exam_reference": "2007:Q17",
+          "question": "Tartaric acid is used industrially to",
+          "has_diagram": false,
+          "options": {
+            "A": "dry substances",
+            "B": "make baking powder",
+            "C": "make fruit juices",
+            "D": "remove rust"
+          },
+          "correct_answer": "B",
+          "explanation": "Tartaric acid is used in making baking powder, soft drinks, and health salts."
+        },
+        {
+          "question_number": 51,
+          "exam_reference": "2007:Q19",
+          "question": "The salt formed from a strong acid and a strong base is",
+          "has_diagram": false,
+          "options": {
+            "A": "acidic",
+            "B": "basic",
+            "C": "complex",
+            "D": "neutral"
+          },
+          "correct_answer": "D",
+          "explanation": "Strong acid + strong base yields a neutral salt (pH 7)."
+        },
+        {
+          "question_number": 52,
+          "exam_reference": "2008:Q18",
+          "question": "What is the pH of a 0.001 mol dm⁻³ solution of sodium hydroxide?",
+          "has_diagram": false,
+          "options": {
+            "A": "14",
+            "B": "13",
+            "C": "12",
+            "D": "11"
+          },
+          "correct_answer": "D",
+          "explanation": "pOH = -log(10⁻³) = 3 -> pH = 14 - 3 = 11."
+        },
+        {
+          "question_number": 53,
+          "exam_reference": "2008:Q19",
+          "question": "The basicity of CH₃COOH is",
+          "has_diagram": false,
+          "options": {
+            "A": "1",
+            "B": "2",
+            "C": "3",
+            "D": "4"
+          },
+          "correct_answer": "A",
+          "explanation": "Only the H in -COOH is ionizable -> basicity = 1."
+        },
+        {
+          "question_number": 54,
+          "exam_reference": "2008:Q21",
+          "question": "Insoluble salts can be prepared by",
+          "has_diagram": false,
+          "options": {
+            "A": "titrating an alkali against an appropriate acid",
+            "B": "reacting an acid with trioxocarbonate(IV) salt",
+            "C": "direct combination of the elements which make up the salt",
+            "D": "mixing two soluble compounds containing the metallic radical and the acidic radical"
+          },
+          "correct_answer": "D",
+          "explanation": "Double decomposition (mixing two soluble salts) or direct combination prepares insoluble salts (book key: C/D)."
+        },
+        {
+          "question_number": 55,
+          "exam_reference": "2009:Q20",
+          "question": "The salt formed from a reaction between citric acid and sodium hydroxide in solution will be",
+          "has_diagram": false,
+          "options": {
+            "A": "acidic",
+            "B": "basic",
+            "C": "complex",
+            "D": "neutral"
+          },
+          "correct_answer": "B",
+          "explanation": "Weak acid (citric acid) + strong base (NaOH) -> basic salt solution."
+        },
+        {
+          "question_number": 56,
+          "exam_reference": "2010:Q18",
+          "question": "The acid that is used to remove rust is",
+          "has_diagram": false,
+          "options": {
+            "A": "hydrochloric",
+            "B": "trioxonitrate(V)",
+            "C": "tetraoxosulphate(VI)",
+            "D": "boric"
+          },
+          "correct_answer": "A",
+          "explanation": "Hydrochloric acid is used to remove rust (pickling of steel)."
+        },
+        {
+          "question_number": 57,
+          "exam_reference": "2010:Q20",
+          "question": "The colour of methyl orange in alkaline medium is",
+          "has_diagram": false,
+          "options": {
+            "A": "pink",
+            "B": "orange",
+            "C": "red",
+            "D": "yellow"
+          },
+          "correct_answer": "D",
+          "explanation": "Methyl orange is red in acid, orange in neutral, and yellow in alkali."
+        },
+        {
+          "question_number": 58,
+          "exam_reference": "2010:Q21",
+          "question": "Which of the following salts is slightly soluble in water?",
+          "has_diagram": false,
+          "options": {
+            "A": "CaSO₄",
+            "B": "Na₂CO₃",
+            "C": "PbCl₂",
+            "D": "AgCl"
+          },
+          "correct_answer": "A",
+          "explanation": "CaSO₄ is slightly (sparingly) soluble in water."
+        },
+        {
+          "question_number": 59,
+          "exam_reference": "2011:Q20",
+          "question": "Which of the following is NOT an alkali?",
+          "has_diagram": false,
+          "options": {
+            "A": "Mg(OH)₂",
+            "B": "Ca(OH)₂",
+            "C": "NaOH",
+            "D": "NH₃"
+          },
+          "correct_answer": "A",
+          "explanation": "Mg(OH)₂ is practically insoluble in water (not a true alkali)."
+        },
+        {
+          "question_number": 60,
+          "exam_reference": "2011:Q25",
+          "question": "CH₃COOH(aq) + OH⁻ -> CH₃COO⁻(aq) + H₂O(l). In the reaction above, CH₃COO⁻(aq) is the",
+          "has_diagram": false,
+          "options": {
+            "A": "acid",
+            "B": "base",
+            "C": "conjugate acid",
+            "D": "conjugate base"
+          },
+          "correct_answer": "D",
+          "explanation": "CH₃COO⁻ is formed by loss of a proton from CH₃COOH -> conjugate base."
+        },
+        {
+          "question_number": 61,
+          "exam_reference": "2011:Q27",
+          "question": "How many types of cations will be produced from a solution of potassium aluminium tetraoxosulphate(VI)?",
+          "has_diagram": false,
+          "options": {
+            "A": "4",
+            "B": "1",
+            "C": "2",
+            "D": "3"
+          },
+          "correct_answer": "C",
+          "explanation": "KAl(SO₄)₂ is a double salt yielding 2 cations (K⁺ and Al³⁺) and 1 anion (SO₄²⁻)."
+        },
+        {
+          "question_number": 62,
+          "exam_reference": "2012:Q19",
+          "question": "Which of the following will produce a solution with pH less than 7 at equivalence point?",
+          "has_diagram": false,
+          "options": {
+            "A": "HNO₃ + NaOH",
+            "B": "H₂SO₄ + KOH",
+            "C": "HCl + Mg(OH)₂",
+            "D": "HNO₃ + KOH"
+          },
+          "correct_answer": "C",
+          "explanation": "Strong acid (HCl) + weak base (Mg(OH)₂) gives an acidic salt solution (pH < 7)."
+        },
+        {
+          "question_number": 63,
+          "exam_reference": "2012:Q20",
+          "question": "The number of hydroxonium ions produced by one molecule of an acid in aqueous solution is its",
+          "has_diagram": false,
+          "options": {
+            "A": "basicity",
+            "B": "acid strength",
+            "C": "pH",
+            "D": "concentration"
+          },
+          "correct_answer": "A",
+          "explanation": "Basicity is the number of replaceable H⁺ (or H₃O⁺ produced) per acid molecule."
+        },
+        {
+          "question_number": 64,
+          "exam_reference": "2012:Q22",
+          "question": "A major factor considered in selecting a suitable method for preparing a simple salt is its",
+          "has_diagram": false,
+          "options": {
+            "A": "crystalline form",
+            "B": "melting point",
+            "C": "reactivity with dilute acids",
+            "D": "solubility in water"
+          },
+          "correct_answer": "D",
+          "explanation": "Solubility in water (and thermal stability) determines the preparation method."
+        },
+        {
+          "question_number": 65,
+          "exam_reference": "2013:Q19",
+          "question": "Three drops of a 1.0 mol dm⁻³ solution of HCl were added to 20cm³ of a solution of pH 6.4. The pH of the resulting solution will be",
+          "has_diagram": false,
+          "options": {
+            "A": "unaltered",
+            "B": "close to that of pure water",
+            "C": "less than 6.4",
+            "D": "greater than 6.4"
+          },
+          "correct_answer": "C",
+          "explanation": "Adding HCl lowers the pH below 6.4."
+        },
+        {
+          "question_number": 66,
+          "exam_reference": "2013:Q20",
+          "question": "Which of the following substances is not a salt?",
+          "has_diagram": false,
+          "options": {
+            "A": "Zinc chloride",
+            "B": "Aluminium oxide",
+            "C": "Sodium hydrogentetraoxosulphate(VI)",
+            "D": "Sodium trioxocarbonate(IV)"
+          },
+          "correct_answer": "B",
+          "explanation": "Al₂O₃ is an amphoteric oxide, not a salt."
+        },
+        {
+          "question_number": 67,
+          "exam_reference": "2013:Q21",
+          "question": "An insoluble salt can be prepared by",
+          "has_diagram": false,
+          "options": {
+            "A": "the reaction of metals with acid",
+            "B": "the reaction of trioxocarbonate(IV) with an acid",
+            "C": "double decomposition",
+            "D": "the action of dilute acid on an insoluble base"
+          },
+          "correct_answer": "C",
+          "explanation": "Double decomposition precipitates insoluble salts."
+        },
+        {
+          "question_number": 68,
+          "exam_reference": "2014:Q18",
+          "question": "The basicity of CH₃COOH is",
+          "has_diagram": false,
+          "options": {
+            "A": "1",
+            "B": "2",
+            "C": "3",
+            "D": "4"
+          },
+          "correct_answer": "A",
+          "explanation": "See Q53. Monobasic (1)."
+        },
+        {
+          "question_number": 69,
+          "exam_reference": "2014:Q19",
+          "question": "The colour of litmus in a neutral medium is",
+          "has_diagram": false,
+          "options": {
+            "A": "pink",
+            "B": "yellow",
+            "C": "orange",
+            "D": "purple"
+          },
+          "correct_answer": "D",
+          "explanation": "Litmus is red in acid, purple in neutral, and blue in alkali."
+        },
+        {
+          "question_number": 70,
+          "exam_reference": "2014:Q20",
+          "question": "The mathematical expression of pH is",
+          "has_diagram": false,
+          "options": {
+            "A": "log₁₀(1/[H₃O⁺])",
+            "B": "log₁₀[H₃O⁺]",
+            "C": "log₁₀(1/[OH⁻])",
+            "D": "log₁₀[OH⁻]"
+          },
+          "correct_answer": "A",
+          "explanation": "pH = -log₁₀[H₃O⁺] = log₁₀(1/[H₃O⁺])."
+        },
+        {
+          "question_number": 71,
+          "exam_reference": "2014:Q21",
+          "question": "Which of the following salts will turn blue litmus red?",
+          "has_diagram": false,
+          "options": {
+            "A": "potassium hydrogentetraoxosulphate(VI)",
+            "B": "sodium trioxocarbonate(IV)",
+            "C": "zinc chloride hydroxide",
+            "D": "sodium tetrahydroxozincate(II)"
+          },
+          "correct_answer": "A",
+          "explanation": "KHSO₄ is an acid salt and turns blue litmus red."
+        },
+        {
+          "question_number": 72,
+          "exam_reference": "2015:Q4",
+          "question": "Calculate the pH of a solution of 0.0001 mol dm⁻³ hydrochloric acid.",
+          "has_diagram": false,
+          "options": {
+            "A": "2",
+            "B": "4",
+            "C": "3",
+            "D": "1"
+          },
+          "correct_answer": "B",
+          "explanation": "pH = -log(10⁻⁴) = 4."
+        },
+        {
+          "question_number": 73,
+          "exam_reference": "2015:Q18",
+          "question": "The type of salt that ionizes to produce three different ions in solution is",
+          "has_diagram": false,
+          "options": {
+            "A": "acidic",
+            "B": "complex",
+            "C": "double",
+            "D": "basic"
+          },
+          "correct_answer": "C",
+          "explanation": "Double salts (e.g. alums) ionize to yield 2 cations and 1 anion (3 different ions)."
+        },
+        {
+          "question_number": 74,
+          "exam_reference": "2015:Q45",
+          "question": "The colour of phenolphthalein in an alkaline medium is",
+          "has_diagram": false,
+          "options": {
+            "A": "yellow",
+            "B": "colourless",
+            "C": "pink",
+            "D": "orange"
+          },
+          "correct_answer": "C",
+          "explanation": "Phenolphthalein turns pink in alkaline medium."
+        }
+      ]
+    }
+  ]
+}

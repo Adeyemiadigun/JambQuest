@@ -1,0 +1,4610 @@
+{
+  "book": "Jamb Series Remix - Past Questions and Answers on Chemistry",
+  "author": "Sam O. Adedara",
+  "part": 4,
+  "part_title": "Stoichiometry, Redox, Electrochemistry & Energy",
+  "chapters_included": [
+    9,
+    10,
+    11,
+    12
+  ],
+  "total_chapters": 4,
+  "total_questions": 318,
+  "chapters": [
+    {
+      "chapter": 9,
+      "title": "STOICHIOMETRY, QUANTITATIVE AND QUALITATIVE ANALYSIS",
+      "total_questions": 81,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "1978:Q2",
+          "question": "The molality of 2% by weight of aqueous solution of H₂SO₄ (molecular weight = 98) is",
+          "has_diagram": false,
+          "options": {
+            "A": "4.55",
+            "B": "3.55",
+            "C": "2.55",
+            "D": "1.55",
+            "E": "0.55"
+          },
+          "correct_answer": "E",
+          "explanation": "2g H₂SO₄ in 98g water = (2/98) / 0.098 kg = 0.208 mol/kg (book notes no exact option; 0.208 is closest to E)."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "1978:Q6",
+          "question": "In the reaction between sodium hydroxide and sulphuric acid solutions, what volume of 0.5 molar sodium hydroxide would exactly neutralize 10cm³ of 1.25 molar sulphuric acid?",
+          "has_diagram": false,
+          "options": {
+            "A": "5cm³",
+            "B": "10cm³",
+            "C": "20cm³",
+            "D": "25cm³",
+            "E": "50cm³"
+          },
+          "correct_answer": "E",
+          "explanation": "H₂SO₄ + 2NaOH -> Na₂SO₄ + 2H₂O. (1.25 × 10) / (0.5 × V_B) = 1/2 => V_B = 50cm³."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "1978:Q35",
+          "question": "Three solutions contain carbonate, sulphate and sulphide ions respectively. One test that will identify just ONE of them completely is by addition to each of them of",
+          "has_diagram": false,
+          "options": {
+            "A": "barium chloride solution",
+            "B": "dilute hydrochloric acid",
+            "C": "lead nitrate solution",
+            "D": "calcium chloride solution",
+            "E": "sodium hydroxide solution"
+          },
+          "correct_answer": "B",
+          "explanation": "Dilute HCl gives H₂S (rotten egg smell) with sulphide, odourless CO₂ with carbonate, and no reaction with sulphate."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "1978:Q38",
+          "question": "If hydrogen sulphide gas is passed into a solution of a pure iron chloride, a yellow deposit appears. If the deposit is filtered, a pale green solution is left behind. The pale green solution is",
+          "has_diagram": false,
+          "options": {
+            "A": "dilute sulphuric acid",
+            "B": "dilute hydrochloric acid",
+            "C": "unreacted hydrogen sulphide in water",
+            "D": "iron(III) chloride",
+            "E": "iron(II) chloride"
+          },
+          "correct_answer": "E",
+          "explanation": "H₂S reduces yellow FeCl₃ to pale green FeCl₂, depositing yellow sulphur."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "1978:Q45",
+          "question": "In a titration involving sodium hydroxide solution and dilute hydrochloric acid, where would you place the base?",
+          "has_diagram": false,
+          "options": {
+            "A": "in the beaker",
+            "B": "in the conical flask",
+            "C": "in the burette",
+            "D": "in the standard flask",
+            "E": "in the measuring cylinder"
+          },
+          "correct_answer": "B",
+          "explanation": "A measured volume of base is pipetted into the conical flask while the acid is placed in the burette."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "1979:Q38",
+          "question": "The solution of a sample in a tube will be identified as a chloride if it gives",
+          "has_diagram": false,
+          "options": {
+            "A": "a white precipitate on addition of AgNO₃ and barium chloride solutions",
+            "B": "a white precipitate when acidified with dilute HCl and then AgNO₃ added",
+            "C": "a white precipitate when acidified with dilute HNO₃ and then AgNO₃ solution added",
+            "D": "a white precipitate when acidified with dilute H₂SO₄ and then barium nitrate solution added",
+            "E": "a pungent smell of chlorine gas when dilute HCl and MnO₂ are added"
+          },
+          "correct_answer": "C",
+          "explanation": "Acidifying with dilute HNO₃ prevents other precipitates; adding AgNO₃ gives a white precipitate of AgCl."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "1979:Q48",
+          "question": "A piece of metal (M) is dissolved in nitric acid and the resulting solution is treated with a small quantity of sodium hydroxide to produce a white precipitate (B) which redissolves on the addition of excess alkali. The precipitate (B) when ignited in a crucible produces the oxide of the metal (M). The metal M is",
+          "has_diagram": false,
+          "options": {
+            "A": "Zn",
+            "B": "Cu",
+            "C": "Al",
+            "D": "Au",
+            "E": "Ca"
+          },
+          "correct_answer": "A",
+          "explanation": "Zn dissolves in HNO₃ and forms amphoteric Zn(OH)₂ soluble in excess NaOH; Al is rendered passive by HNO₃."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "1980:Q3",
+          "question": "A solution X gives a white precipitate with AgNO₃ soluble in NH₃. A solution Y when added to X also gives a white precipitate which is soluble on boiling. Solution Y contains",
+          "has_diagram": false,
+          "options": {
+            "A": "Ag⁺ ion",
+            "B": "Pb²⁺ ion",
+            "C": "Pb⁴⁺ ion",
+            "D": "Zn²⁺ ion",
+            "E": "Al³⁺ ion"
+          },
+          "correct_answer": "B",
+          "explanation": "X is a chloride; Pb²⁺ reacts with Cl⁻ to form white PbCl₂, which dissolves on boiling and reappears on cooling."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "1980:Q7",
+          "question": "If 1 litre of 2.2M sulphuric acid is poured into a bucket containing 10 litres of water, and the resulting solution mixed thoroughly, the resulting sulphuric acid concentration will be",
+          "has_diagram": false,
+          "options": {
+            "A": "2.2M",
+            "B": "1.1M",
+            "C": "0.22M",
+            "D": "0.11M",
+            "E": "0.2M"
+          },
+          "correct_answer": "E",
+          "explanation": "Total volume = 1 + 10 = 11 L. C₂ = (2.2 × 1) / 11 = 0.2M."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "1980:Q8",
+          "question": "1.0g of CaCO₃ was treated with excess 0.1M HCl. At the end of the reaction, the acid still left unreacted required 25cm³ of 0.1M Na₂CO₃ to neutralize it. What was the original volume of the acid? [Na = 23, Ca = 40, C = 12, O = 16, Cl = 35.5]",
+          "has_diagram": false,
+          "options": {
+            "A": "220cm³",
+            "B": "230cm³",
+            "C": "240cm³",
+            "D": "250cm³",
+            "E": "260cm³"
+          },
+          "correct_answer": "D",
+          "explanation": "1.0g CaCO₃ (0.01 mol) uses 0.02 mol HCl = 200cm³ of 0.1M HCl. Excess HCl neutralized by 25cm³ of 0.1M Na₂CO₃ = 50cm³. Total = 250cm³."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "1980:Q9",
+          "question": "Which of the following reactions is correct as written?",
+          "has_diagram": false,
+          "options": {
+            "A": "FeCl₂ + 3NH₄OH -> Fe(OH)₃ + 3NH₄Cl",
+            "B": "Pb₂O₃ + 4HCl -> PbCl₂ + 2H₂O",
+            "C": "PbNO₃ + H₂S -> PbS + 2HNO₃",
+            "D": "NaOH + H₂SO₄ -> NaHSO₄ + H₂O",
+            "E": "2NH₄NO₃ -> N₂ + 2H₂O"
+          },
+          "correct_answer": "D",
+          "explanation": "Only D is stoichiometrically balanced and chemically correct."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "1980:Q10",
+          "question": "How many grams of hydrogen gas will be liberated when 6g of magnesium ribbon dissolves in 500cm³ of 6M HCl? [Mg = 24, H = 1, Cl = 35.5]",
+          "has_diagram": false,
+          "options": {
+            "A": "1.2g",
+            "B": "0.7g",
+            "C": "0.5g",
+            "D": "0.3g",
+            "E": "0.12g"
+          },
+          "correct_answer": "C",
+          "explanation": "n(Mg) = 6/24 = 0.25 mol (limiting); n(HCl) = 3 mol (excess). 0.25 mol H₂ = 0.25 × 2 = 0.5g."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "1980:Q22",
+          "question": "20cm³ of 1M H₂SO₄ is mixed with 20cm³ of 1M NaOH. The resulting solution is",
+          "has_diagram": false,
+          "options": {
+            "A": "acidic with a molarity of 0.50M H₂SO₄",
+            "B": "acidic with a molarity of 0.25M H₂SO₄",
+            "C": "neutral",
+            "D": "alkaline with a molarity of 0.25M NaOH",
+            "E": "alkaline with a molarity of 0.50M NaOH"
+          },
+          "correct_answer": "B",
+          "explanation": "0.02 mol NaOH neutralizes 0.01 mol H₂SO₄, leaving 0.01 mol H₂SO₄ in 40cm³ -> 0.01 / 0.04 = 0.25M H₂SO₄ (acidic)."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "1981:Q23",
+          "question": "Na₂CO₃ + 2HCl -> 2NaCl + H₂O + CO₂. Using the above equation, what volume of carbon dioxide, measured at s.t.p., is liberated when 53g of sodium carbonate is dissolved in hydrochloric acid? [1 mole of gas occupies 22.4dm³ at s.t.p., Na = 23, C = 12, O = 16]",
+          "has_diagram": false,
+          "options": {
+            "A": "44.8dm³",
+            "B": "11.2dm³",
+            "C": "3.0dm³",
+            "D": "100.1dm³",
+            "E": "22.4dm³"
+          },
+          "correct_answer": "B",
+          "explanation": "53g Na₂CO₃ = 53/106 = 0.5 mol -> 0.5 × 22.4 = 11.2dm³ CO₂."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "1981:Q38",
+          "question": "Pure sulphuric acid is a liquid of 1.84 g/cm³ density. What volume of it would be required to prepare 250cm³ of 0.2M solution? [H = 1, S = 32, O = 16]",
+          "has_diagram": false,
+          "options": {
+            "A": "2.00cm³",
+            "B": "2.66cm³",
+            "C": "3.00cm³",
+            "D": "3.66cm³",
+            "E": "4.00cm³"
+          },
+          "correct_answer": "B",
+          "explanation": "n = 0.2 × 0.25 = 0.05 mol -> mass = 0.05 × 98 = 4.9g -> V = 4.9 / 1.84 = 2.66cm³."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "1981:Q39",
+          "question": "What mass of sodium carbonate is in 500cm³ of 0.1 molar sodium carbonate solution? [Na = 23, C = 12, O = 16]",
+          "has_diagram": false,
+          "options": {
+            "A": "10.6g",
+            "B": "5.3g",
+            "C": "500g",
+            "D": "10g",
+            "E": "20g"
+          },
+          "correct_answer": "B",
+          "explanation": "n = 0.1 × 0.5 = 0.05 mol -> mass = 0.05 × 106 = 5.3g."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "1982:Q14",
+          "question": "What weight of sodium hydroxide is required to make 500cm³ of 0.2M solution? [Na = 23, O = 16, H = 1]",
+          "has_diagram": false,
+          "options": {
+            "A": "40g",
+            "B": "20g",
+            "C": "10g",
+            "D": "4g",
+            "E": "2g"
+          },
+          "correct_answer": "D",
+          "explanation": "n = 0.2 × 0.5 = 0.1 mol -> mass = 0.1 × 40 = 4g."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "1982:Q20",
+          "question": "The number of grams of potassium hydroxide in 250cm³ of one molar solution is [K = 39, O = 16, H = 1]",
+          "has_diagram": false,
+          "options": {
+            "A": "40g",
+            "B": "52g",
+            "C": "100g",
+            "D": "26g",
+            "E": "14g"
+          },
+          "correct_answer": "E",
+          "explanation": "n = 1 × 0.25 = 0.25 mol -> mass = 0.25 × 56 = 14g."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "1983:Q1",
+          "question": "X is a crystalline salt of sodium. A solution of X in water turns litmus red and produces a gas which turns lime water milky when added to sodium carbonate. With barium chloride solution, X gives a white precipitate which is insoluble in dilute hydrochloric acid. X is",
+          "has_diagram": false,
+          "options": {
+            "A": "Na₂CO₃",
+            "B": "NaHCO₃",
+            "C": "NaHSO₄",
+            "D": "Na₂SO₃",
+            "E": "Na₂SO₄"
+          },
+          "correct_answer": "C",
+          "explanation": "NaHSO₄ is an acid salt (turns litmus red, liberates CO₂ from Na₂CO₃) and contains SO₄²⁻ (white BaSO₄ ppt insoluble in HCl)."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "1983:Q30",
+          "question": "What volume of 0.50M H₂SO₄ will exactly neutralize 20cm³ of 0.1M NaOH solution?",
+          "has_diagram": false,
+          "options": {
+            "A": "2.0cm³",
+            "B": "5.0cm³",
+            "C": "6.8cm³",
+            "D": "8.3cm³",
+            "E": "10.4cm³"
+          },
+          "correct_answer": "A",
+          "explanation": "(0.50 × V_A) / (0.1 × 20) = 1/2 => V_A = 2.0cm³."
+        },
+        {
+          "question_number": 21,
+          "exam_reference": "1983:Q40",
+          "question": "Which of the following solutions will give a white precipitate with barium chloride solution and a green flame test?",
+          "has_diagram": false,
+          "options": {
+            "A": "Na₂SO₄",
+            "B": "CuSO₄",
+            "C": "CaSO₄",
+            "D": "CaCl₂",
+            "E": "(NH₄)₂SO₄"
+          },
+          "correct_answer": "B",
+          "explanation": "Cu²⁺ gives a green flame test and SO₄²⁻ gives a white precipitate with BaCl₂."
+        },
+        {
+          "question_number": 22,
+          "exam_reference": "1983:Q49",
+          "question": "Zn + H₂SO₄ -> ZnSO₄ + H₂. In the above reaction, how much zinc will be left undissolved if 2.00g of zinc is treated with 10cm³ of 1.0M H₂SO₄? [Zn = 65, S = 32, O = 16, H = 1]",
+          "has_diagram": false,
+          "options": {
+            "A": "1.35g",
+            "B": "1.00g",
+            "C": "0.70g",
+            "D": "0.65g",
+            "E": "0.06g"
+          },
+          "correct_answer": "A",
+          "explanation": "n(H₂SO₄) = 0.01 mol -> dissolves 0.01 × 65 = 0.65g Zn -> left = 2.00 - 0.65 = 1.35g."
+        },
+        {
+          "question_number": 23,
+          "exam_reference": "1983:Q50",
+          "question": "30cm³ of 0.1M Al(NO₃)₃ solution is reacted with 100cm³ of 0.15M NaOH solution. Which is in excess and by how much?",
+          "has_diagram": false,
+          "options": {
+            "A": "NaOH solution, by 70cm³",
+            "B": "NaOH solution, by 60cm³",
+            "C": "NaOH solution, by 40cm³",
+            "D": "Al(NO₃)₃ solution, by 20cm³",
+            "E": "Al(NO₃)₃ solution, by 10cm³"
+          },
+          "correct_answer": "C",
+          "explanation": "n(Al) = 0.003 mol needs 0.009 mol NaOH (= 60cm³ of 0.15M). NaOH is in excess by 100 - 60 = 40cm³."
+        },
+        {
+          "question_number": 24,
+          "exam_reference": "1984:Q3",
+          "question": "For the reaction NH₄NO₂ -> N₂ + 2H₂O, calculate the volume of nitrogen that would be produced at s.t.p. from 3.20g of the dioxonitrate(III) salt. [N = 14, O = 16, H = 1]",
+          "has_diagram": false,
+          "options": {
+            "A": "2.24dm³",
+            "B": "2.24cm³",
+            "C": "1.12cm³",
+            "D": "1.12dm³",
+            "E": "4.48dm³"
+          },
+          "correct_answer": "D",
+          "explanation": "NH₄NO₂ = 64g/mol -> 3.20/64 = 0.05 mol -> 0.05 × 22.4 = 1.12dm³."
+        },
+        {
+          "question_number": 25,
+          "exam_reference": "1984:Q4",
+          "question": "Manganese(IV) oxide reacts with concentrated hydrochloric acid according to the equation: MnO₂ + xHCl -> MnCl₂ + Cl₂ + yH₂O. x and y are",
+          "has_diagram": false,
+          "options": {
+            "A": "2 and 5 respectively",
+            "B": "2 and 4 respectively",
+            "C": "1 and 2 respectively",
+            "D": "4 and 2 respectively",
+            "E": "4 and 1 respectively"
+          },
+          "correct_answer": "D",
+          "explanation": "MnO₂ + 4HCl -> MnCl₂ + Cl₂ + 2H₂O -> x = 4, y = 2."
+        },
+        {
+          "question_number": 26,
+          "exam_reference": "1984:Q5",
+          "question": "A molar solution of caustic soda is prepared by dissolving",
+          "has_diagram": false,
+          "options": {
+            "A": "40g NaOH in 100g of water",
+            "B": "40g NaOH in 1000g of water",
+            "C": "20g NaOH in 500cm³ of solution",
+            "D": "20g NaOH in 1000g of solution",
+            "E": "20g NaOH in 80g of solution"
+          },
+          "correct_answer": "C",
+          "explanation": "1M NaOH = 40g in 1000cm³ solution = 20g in 500cm³ solution."
+        },
+        {
+          "question_number": 27,
+          "exam_reference": "1984:Q13",
+          "question": "Which of the following mixtures would result in a solution of pH greater than 7?",
+          "has_diagram": false,
+          "options": {
+            "A": "25.00cm³ of 0.05M H₂SO₄ and 25.00cm³ of 0.50M Na₂CO₃",
+            "B": "25.00cm³ of 0.50M H₂SO₄ and 25.00cm³ of 0.10M NaHCO₃",
+            "C": "25.00cm³ of 0.11M H₂SO₄ and 25.00cm³ of 0.10M NaOH",
+            "D": "25.00cm³ of 0.11M H₂SO₄ and 50.00cm³ of 0.05M NaOH",
+            "E": "25.00cm³ of 0.25M H₂SO₄ and 50.00cm³ of 0.20M NaOH"
+          },
+          "correct_answer": "A",
+          "explanation": "In A, Na₂CO₃ (0.50M) is in large excess over H₂SO₄ (0.05M), leaving an alkaline solution (pH > 7)."
+        },
+        {
+          "question_number": 28,
+          "exam_reference": "1985:Q8",
+          "question": "3.0g of a mixture of potassium carbonate and potassium chloride were dissolved in a 250cm³ standard flask. 25cm³ of this solution required 40.00cm³ of 0.1M HCl for neutralization. What is the percentage by weight of K₂CO₃ in the mixture? [K = 39, O = 16, C = 12]",
+          "has_diagram": false,
+          "options": {
+            "A": "60",
+            "B": "72",
+            "C": "82",
+            "D": "89",
+            "E": "92"
+          },
+          "correct_answer": "E",
+          "explanation": "C(K₂CO₃) = (0.1 × 40 × 1)/(25 × 2) = 0.08M. In 250cm³: 0.02 mol = 0.02 × 138 = 2.76g -> (2.76/3.0) × 100 = 92%."
+        },
+        {
+          "question_number": 29,
+          "exam_reference": "1985:Q46",
+          "question": "Addition of dilute hydrochloric acid to an aqueous solution of a crystalline salt yielded a yellow precipitate and a gas which turned dichromate paper green. The crystalline salt was probably",
+          "has_diagram": false,
+          "options": {
+            "A": "Na₂SO₃",
+            "B": "Na₂S",
+            "C": "Na₂S₂O₃·5H₂O",
+            "D": "Na₂CO₃",
+            "E": "NaHCO₃"
+          },
+          "correct_answer": "C",
+          "explanation": "Na₂S₂O₃ + 2HCl -> 2NaCl + H₂O + S(yellow ppt) + SO₂(turns dichromate green)."
+        },
+        {
+          "question_number": 30,
+          "exam_reference": "1985:Q48",
+          "question": "An aqueous solution of an inorganic salt gave a white precipitate (i) soluble in excess aqueous NaOH (ii) insoluble in excess aqueous NH₃ (iii) with dilute HCl. The cation present in the inorganic salt is",
+          "has_diagram": false,
+          "options": {
+            "A": "NH₄⁺",
+            "B": "Ca²⁺",
+            "C": "Zn²⁺",
+            "D": "Al³⁺",
+            "E": "Pb²⁺"
+          },
+          "correct_answer": "E",
+          "explanation": "White ppt with HCl (PbCl₂) confirms Pb²⁺."
+        },
+        {
+          "question_number": 31,
+          "exam_reference": "1986:Q2",
+          "question": "What mass of a divalent metal M (atomic mass = 40) would react with excess hydrochloric acid to liberate 224cm³ of dry hydrogen gas measured at s.t.p.? [G.M.V = 22.4dm³]",
+          "has_diagram": false,
+          "options": {
+            "A": "8.0g",
+            "B": "4.0g",
+            "C": "0.8g",
+            "D": "0.4g"
+          },
+          "correct_answer": "D",
+          "explanation": "224cm³ H₂ = 0.01 mol -> needs 0.01 mol M = 0.01 × 40 = 0.4g."
+        },
+        {
+          "question_number": 32,
+          "exam_reference": "1986:Q5",
+          "question": "How much magnesium is required to react with 250cm³ of 0.5M HCl? [Mg = 24]",
+          "has_diagram": false,
+          "options": {
+            "A": "0.3g",
+            "B": "1.5g",
+            "C": "2.4g",
+            "D": "3.0g"
+          },
+          "correct_answer": "B",
+          "explanation": "n(HCl) = 0.5 × 0.25 = 0.125 mol -> n(Mg) = 0.0625 mol -> 0.0625 × 24 = 1.5g."
+        },
+        {
+          "question_number": 33,
+          "exam_reference": "1986:Q29",
+          "question": "In the course of an experiment, two gases X and Y were produced. X turned wet lead ethanoate paper black and Y bleached moist litmus paper. What are the gases X and Y respectively?",
+          "has_diagram": false,
+          "options": {
+            "A": "H₂S and Cl₂",
+            "B": "H₂O and Cl₂",
+            "C": "H₂S and CO₂",
+            "D": "HCl and SO₂"
+          },
+          "correct_answer": "A",
+          "explanation": "H₂S forms black PbS with lead ethanoate; Cl₂ bleaches moist litmus."
+        },
+        {
+          "question_number": 34,
+          "exam_reference": "1986:Q38",
+          "question": "A white solid suspected to be lead trioxonitrate(V), zinc trioxocarbonate(IV) or calcium trioxocarbonate(IV) was heated strongly. Its residue, which was yellow when hot and white when cold, is",
+          "has_diagram": false,
+          "options": {
+            "A": "lead(II) oxide",
+            "B": "calcium oxide",
+            "C": "zinc oxide",
+            "D": "lead nitrite"
+          },
+          "correct_answer": "C",
+          "explanation": "ZnO is characteristically yellow when hot and white when cold."
+        },
+        {
+          "question_number": 35,
+          "exam_reference": "1987:Q3",
+          "question": "The number of molecules of carbon(IV) oxide produced when 10.0g CaCO₃ is treated with 0.2dm³ of 1M HCl in the equation CaCO₃ + 2HCl -> CaCl₂ + H₂O + CO₂ is [Ca = 40, O = 16, C = 12, N_A = 6.02 × 10²³, H = 1, Cl = 35.5]",
+          "has_diagram": false,
+          "options": {
+            "A": "1.00 × 10²³",
+            "B": "6.02 × 10²³",
+            "C": "6.02 × 10²²",
+            "D": "6.02 × 10²⁴"
+          },
+          "correct_answer": "C",
+          "explanation": "0.1 mol CaCO₃ + 0.2 mol HCl -> 0.1 mol CO₂ = 6.02 × 10²² molecules."
+        },
+        {
+          "question_number": 36,
+          "exam_reference": "1987:Q4",
+          "question": "In the reaction: CaC₂(s) + 2H₂O -> Ca(OH)₂(s) + C₂H₂(g), what is the mass of solid calcium carbide needed to produce 1000cm³ of acetylene gas at s.t.p.? [C = 12, Ca = 40, G.M.V = 22400cm³]",
+          "has_diagram": false,
+          "options": {
+            "A": "3.8g",
+            "B": "2.9g",
+            "C": "2.0g",
+            "D": "1.0g"
+          },
+          "correct_answer": "B",
+          "explanation": "(1000 / 22400) × 64 = 2.86 ≈ 2.9g."
+        },
+        {
+          "question_number": 37,
+          "exam_reference": "1987:Q20",
+          "question": "If 24.83cm³ of 0.15M NaOH is titrated to its end point with 39.45cm³ of HCl, what is the molarity of the HCl?",
+          "has_diagram": false,
+          "options": {
+            "A": "0.094M",
+            "B": "0.150M",
+            "C": "0.940M",
+            "D": "1.500M"
+          },
+          "correct_answer": "A",
+          "explanation": "C_A = (0.15 × 24.83) / 39.45 = 0.094M."
+        },
+        {
+          "question_number": 38,
+          "exam_reference": "1988:Q20",
+          "question": "What volume of a 0.1M H₃PO₄ will be required to neutralize 45.0cm³ of a 0.2M NaOH?",
+          "has_diagram": false,
+          "options": {
+            "A": "10.0cm³",
+            "B": "20.0cm³",
+            "C": "27.0cm³",
+            "D": "30.0cm³"
+          },
+          "correct_answer": "D",
+          "explanation": "H₃PO₄ + 3NaOH -> Na₃PO₄ + 3H₂O. (0.1 × V_A) / (0.2 × 45) = 1/3 => V_A = 30.0cm³."
+        },
+        {
+          "question_number": 39,
+          "exam_reference": "1989:Q4",
+          "question": "20.00cm³ of a solution containing 0.53g of anhydrous Na₂CO₃ in 100cm³ requires 25.00cm³ of H₂SO₄ for complete neutralization. The concentration of the acid solution in moles per dm³ is [H = 1, C = 12, O = 16, Na = 23, S = 32]",
+          "has_diagram": false,
+          "options": {
+            "A": "0.02",
+            "B": "0.04",
+            "C": "0.06",
+            "D": "0.08"
+          },
+          "correct_answer": "B",
+          "explanation": "C_B = (0.53/106) × 10 = 0.05M. C_A × 25 = 0.05 × 20 => C_A = 0.04M."
+        },
+        {
+          "question_number": 40,
+          "exam_reference": "1989:Q18",
+          "question": "Using 50cm³ of 1M potassium hydroxide and 100cm³ of 1M tetraoxosulphate(VI) acid, calculate the respective volumes in cm³ of base and acid that would be required to produce the maximum amount of potassium tetraoxosulphate(VI).",
+          "has_diagram": false,
+          "options": {
+            "A": "50, 50",
+            "B": "25, 50",
+            "C": "50, 25",
+            "D": "25, 25"
+          },
+          "correct_answer": "C",
+          "explanation": "2KOH + H₂SO₄ -> K₂SO₄ + 2H₂O. All 50cm³ of 1M KOH reacts with 25cm³ of 1M H₂SO₄ -> 50, 25."
+        },
+        {
+          "question_number": 41,
+          "exam_reference": "1989:Q19",
+          "question": "A solution of calcium bromide contains 20g dm⁻³. What is the molarity of the solution with respect to calcium bromide and bromide ions? [Ca = 40, Br = 80]",
+          "has_diagram": false,
+          "options": {
+            "A": "0.1, 0.1",
+            "B": "0.1, 0.2",
+            "C": "0.1, 0.05",
+            "D": "0.05, 0.1"
+          },
+          "correct_answer": "B",
+          "explanation": "CaBr₂ = 200 -> 20/200 = 0.1M CaBr₂ -> 0.2M Br⁻."
+        },
+        {
+          "question_number": 42,
+          "exam_reference": "1990:Q13",
+          "question": "10.0dm³ of air containing H₂S as an impurity was passed through a solution of Pb(NO₃)₂ until all the H₂S had reacted. The precipitate of PbS was found to weigh 5.02g. According to the equation: Pb(NO₃)₂ + H₂S -> PbS + 2HNO₃, the percentage by volume of hydrogen sulphide in the air is [Pb = 207, S = 32, GMV at s.t.p. = 22.4dm³]",
+          "has_diagram": false,
+          "options": {
+            "A": "50.2",
+            "B": "47.0",
+            "C": "4.70",
+            "D": "0.47"
+          },
+          "correct_answer": "C",
+          "explanation": "V(H₂S) = (5.02/239) × 22.4 = 0.47dm³ -> (0.47/10) × 100 = 4.70%."
+        },
+        {
+          "question_number": 43,
+          "exam_reference": "1990:Q18",
+          "question": "Na₂C₂O₄ + CaCl₂ -> CaC₂O₄ + 2NaCl. Given a solution of 1.9g of sodium oxalate in 50g of water at room temperature, calculate the minimum volume of 0.1M calcium chloride required to produce maximum calcium oxalate.",
+          "has_diagram": false,
+          "options": {
+            "A": "1.40 × 10² dm³",
+            "B": "1.40 × 10² cm³",
+            "C": "1.40 × 10⁻² dm³",
+            "D": "1.40 × 10³ cm³"
+          },
+          "correct_answer": "B",
+          "explanation": "n = 1.9 / 134 = 0.0142 mol -> V = 0.0142 / 0.1 = 0.142 dm³ = 1.40 × 10² cm³."
+        },
+        {
+          "question_number": 44,
+          "exam_reference": "1990:Q19",
+          "question": "2.0g of a monobasic acid was made up to 250cm³ with distilled water. 25.00cm³ of this solution required 20.00cm³ of 0.1M NaOH solution for complete neutralization. The molar mass of the acid is",
+          "has_diagram": false,
+          "options": {
+            "A": "200g",
+            "B": "160g",
+            "C": "100g",
+            "D": "50g"
+          },
+          "correct_answer": "C",
+          "explanation": "C_A = (0.1 × 20)/25 = 0.08M; mass conc = 2.0 × 4 = 8g/dm³ -> M = 8 / 0.08 = 100g/mol."
+        },
+        {
+          "question_number": 45,
+          "exam_reference": "1990:Q21",
+          "question": "What volume of 11.0M hydrochloric acid must be diluted to obtain 1dm³ of 0.05M acid?",
+          "has_diagram": false,
+          "options": {
+            "A": "0.05dm³",
+            "B": "0.10dm³",
+            "C": "0.55dm³",
+            "D": "11.0dm³"
+          },
+          "correct_answer": "A",
+          "explanation": "V₁ = (1 × 0.05) / 11 = 0.0045dm³ (book notes no exact option; closest is A)."
+        },
+        {
+          "question_number": 46,
+          "exam_reference": "1990:Q32",
+          "question": "Which of the following tests will completely identify any one of sulphur(IV) oxide, hydrogen, carbon(IV) oxide and nitrogen(II) oxide?",
+          "has_diagram": false,
+          "options": {
+            "A": "pass each gas into water and test with blue litmus paper",
+            "B": "pass each gas into lime water",
+            "C": "expose each gas to atmospheric air",
+            "D": "pass each gas into concentrated tetraoxosulphate(VI) acid"
+          },
+          "correct_answer": "C",
+          "explanation": "Exposing to air uniquely turns NO brown (NO₂); note book key says B (CO₂ turns lime water milky, though SO₂ also turns lime water milky)."
+        },
+        {
+          "question_number": 47,
+          "exam_reference": "1991:Q7",
+          "question": "Calculate the volume of carbon(IV) oxide measured at s.t.p. produced when 1kg of potassium hydrogen trioxocarbonate(IV) is totally decomposed by heat. [G.M.V at s.t.p. = 22.4dm³, K = 39, O = 16, C = 12, H = 1]",
+          "has_diagram": false,
+          "options": {
+            "A": "28dm³",
+            "B": "56dm³",
+            "C": "112dm³",
+            "D": "196dm³"
+          },
+          "correct_answer": "C",
+          "explanation": "2KHCO₃ (200g) -> K₂CO₃ + H₂O + CO₂ (22.4dm³). 1000g gives (1000/200) × 22.4 = 112dm³."
+        },
+        {
+          "question_number": 48,
+          "exam_reference": "1991:Q22",
+          "question": "What volume of CO₂ at s.t.p. would be obtained by reacting 10cm³ of 0.1M solution of anhydrous sodium trioxocarbonate(IV) with excess acid? [G.M.V at s.t.p. = 22.4dm³]",
+          "has_diagram": false,
+          "options": {
+            "A": "2.240cm³",
+            "B": "22.40cm³",
+            "C": "224.0cm³",
+            "D": "2240cm³"
+          },
+          "correct_answer": "B",
+          "explanation": "n = 0.1 × 0.01 = 0.001 mol -> V = 0.001 × 22400 = 22.40cm³."
+        },
+        {
+          "question_number": 49,
+          "exam_reference": "1992:Q3",
+          "question": "How many moles of [H⁺] are there in 1dm³ of 0.5M solution of H₂SO₄?",
+          "has_diagram": false,
+          "options": {
+            "A": "2.0 moles",
+            "B": "1.0 mole",
+            "C": "0.5 mole",
+            "D": "0.25 mole"
+          },
+          "correct_answer": "B",
+          "explanation": "0.5 mol H₂SO₄ yields 2 × 0.5 = 1.0 mole of H⁺."
+        },
+        {
+          "question_number": 50,
+          "exam_reference": "1992:Q21",
+          "question": "How many grams of H₂SO₄ are necessary for the preparation of 0.175dm³ of 6.00M H₂SO₄? [S = 32.06, O = 16.00, H = 1.00]",
+          "has_diagram": false,
+          "options": {
+            "A": "206.0g",
+            "B": "103.0g",
+            "C": "98.1g",
+            "D": "51.5g"
+          },
+          "correct_answer": "B",
+          "explanation": "n = 6.00 × 0.175 = 1.05 mol -> mass = 1.05 × 98.06 = 103.0g."
+        },
+        {
+          "question_number": 51,
+          "exam_reference": "1993:Q21",
+          "question": "4.0g of sodium hydroxide in 250cm³ of solution contains",
+          "has_diagram": false,
+          "options": {
+            "A": "0.40 moles per dm³",
+            "B": "0.10 moles per dm³",
+            "C": "0.04 moles per dm³",
+            "D": "0.02 moles per dm³"
+          },
+          "correct_answer": "A",
+          "explanation": "(4.0 / 40) / 0.25 = 0.40 mol dm⁻³."
+        },
+        {
+          "question_number": 52,
+          "exam_reference": "1993:Q35",
+          "question": "When dilute aqueous solutions of lead(II) nitrate and potassium bromide are mixed, a precipitate is observed. The products of this reaction are",
+          "has_diagram": false,
+          "options": {
+            "A": "PbO(s) + Br₂(aq) + KNO₃(aq)",
+            "B": "Br₂ + NO₂(g) + PbBr₂(s)",
+            "C": "PbO + K⁺ + Br⁻ + NO₃⁻",
+            "D": "PbBr₂(s) + K⁺(aq) + NO₃⁻(aq)"
+          },
+          "correct_answer": "D",
+          "explanation": "Pb(NO₃)₂ + 2KBr -> PbBr₂(s) + 2K⁺(aq) + 2NO₃⁻(aq)."
+        },
+        {
+          "question_number": 53,
+          "exam_reference": "1994:Q22",
+          "question": "20cm³ of a 2.0M solution of ethanoic acid was added to excess of 0.05M sodium hydroxide. The mass of the salt produced is [Na = 23, C = 12, O = 16, H = 1]",
+          "has_diagram": false,
+          "options": {
+            "A": "2.50g",
+            "B": "2.73g",
+            "C": "3.28g",
+            "D": "4.54g"
+          },
+          "correct_answer": "C",
+          "explanation": "n(CH₃COOH) = 2.0 × 0.02 = 0.04 mol -> 0.04 × 82 (CH₃COONa) = 3.28g."
+        },
+        {
+          "question_number": 54,
+          "exam_reference": "1994:Q36",
+          "question": "Which of these solutions will give a white precipitate with a solution of barium chloride acidified with hydrochloric acid?",
+          "has_diagram": false,
+          "options": {
+            "A": "Sodium trioxocarbonate(IV)",
+            "B": "Sodium tetraoxosulphate(VI)",
+            "C": "Sodium trioxosulphate(IV)",
+            "D": "Sodium sulphide"
+          },
+          "correct_answer": "B",
+          "explanation": "Only SO₄²⁻ forms white BaSO₄ insoluble in dilute HCl."
+        },
+        {
+          "question_number": 55,
+          "exam_reference": "1997:Q20",
+          "question": "Given that 15.00cm³ of H₂SO₄ was required to completely neutralize 25.00cm³ of 0.125 mol dm⁻³ NaOH, calculate the molar concentration of the acid solution.",
+          "has_diagram": false,
+          "options": {
+            "A": "0.925 mol dm⁻³",
+            "B": "0.156 mol dm⁻³",
+            "C": "0.104 mol dm⁻³",
+            "D": "0.023 mol dm⁻³"
+          },
+          "correct_answer": "C",
+          "explanation": "C_A = (0.125 × 25) / (15 × 2) = 0.104 mol dm⁻³."
+        },
+        {
+          "question_number": 56,
+          "exam_reference": "1997:Q35",
+          "question": "The reaction that occurs during the laboratory test for the presence of tetraoxosulphate(VI) ion is",
+          "has_diagram": false,
+          "options": {
+            "A": "SO₄²⁻(aq) + Ba²⁺(aq) --(dilute HCl/HNO₃)--> BaSO₄(s)",
+            "B": "Cu(s) + 4H⁺(aq) + 2SO₄²⁻(aq) -> CuSO₄(aq) + 2H₂O(l) + SO₂(g)",
+            "C": "4H⁺(aq) + 2SO₄²⁻(aq) + 2e⁻ -> SO₄²⁻ + 2H₂O(l) + SO₂(g)",
+            "D": "CuO(s) + 2H⁺(aq) + SO₄²⁻(aq) -> CuSO₄(aq) + H₂O(l)"
+          },
+          "correct_answer": "A",
+          "explanation": "Ba²⁺ precipitates SO₄²⁻ as insoluble white BaSO₄ in acid medium."
+        },
+        {
+          "question_number": 57,
+          "exam_reference": "1997:Q47",
+          "question": "25cm³ of 0.02M KOH neutralized 0.03g of a monobasic organic acid having the general formula CₙH₂ₙ₊₁COOH. The molecular formula of the acid is [C = 12, H = 1, O = 16]",
+          "has_diagram": false,
+          "options": {
+            "A": "HCOOH",
+            "B": "C₂H₅COOH",
+            "C": "CH₃COOH",
+            "D": "C₃H₇COOH"
+          },
+          "correct_answer": "C",
+          "explanation": "n = 0.02 × 0.025 = 0.0005 mol -> M = 0.03 / 0.0005 = 60 -> CH₃COOH."
+        },
+        {
+          "question_number": 58,
+          "exam_reference": "1998:Q19",
+          "question": "The pH of a solution obtained by mixing 100cm³ of a 0.1M HCl solution with 100cm³ of a 0.2M solution of NaOH is",
+          "has_diagram": false,
+          "options": {
+            "A": "1.3",
+            "B": "7.0",
+            "C": "9.7",
+            "D": "12.7"
+          },
+          "correct_answer": "D",
+          "explanation": "Excess NaOH = 0.02 - 0.01 = 0.01 mol in 200cm³ = 0.05M. pOH = -log(0.05) = 1.3 -> pH = 12.7."
+        },
+        {
+          "question_number": 59,
+          "exam_reference": "1998:Q21",
+          "question": "What volume of 0.1 mol dm⁻³ solution of tetraoxosulphate(VI) acid would be needed to dissolve 2.86g of sodium trioxocarbonate(IV) decahydrate crystals? [H = 1, C = 12, O = 16, S = 32, Na = 23]",
+          "has_diagram": false,
+          "options": {
+            "A": "20cm³",
+            "B": "40cm³",
+            "C": "80cm³",
+            "D": "100cm³"
+          },
+          "correct_answer": "D",
+          "explanation": "2.86 / 286 = 0.01 mol -> V = 0.01 / 0.1 = 0.1dm³ = 100cm³."
+        },
+        {
+          "question_number": 60,
+          "exam_reference": "1998:Q34",
+          "question": "A solution containing chloride ions gives a white precipitate with silver trioxonitrate(V) solution. The precipitate will be insoluble in dilute",
+          "has_diagram": false,
+          "options": {
+            "A": "HNO₃ but soluble in ammonia solution",
+            "B": "HNO₃ and in ammonia solution",
+            "C": "HCl but soluble in ammonia solution",
+            "D": "HCl and in ammonia solution"
+          },
+          "correct_answer": "A",
+          "explanation": "AgCl is insoluble in dilute HNO₃ but dissolves in aqueous NH₃ forming [Ag(NH₃)₂]⁺."
+        },
+        {
+          "question_number": 61,
+          "exam_reference": "1998:Q37",
+          "question": "Which of the following is observed when a solution of iron(III) chloride is mixed with a solution of sodium hydroxide?",
+          "has_diagram": false,
+          "options": {
+            "A": "A gas is evolved",
+            "B": "A deep blue precipitate is formed",
+            "C": "The resultant solution turns green",
+            "D": "A brown precipitate is formed"
+          },
+          "correct_answer": "D",
+          "explanation": "Fe³⁺ reacts with OH⁻ to form a reddish-brown precipitate of Fe(OH)₃."
+        },
+        {
+          "question_number": 62,
+          "exam_reference": "1999:Q2",
+          "question": "Mg(s) + 2HCl(aq) -> MgCl₂(aq) + H₂(g). From the equation above, the mass of magnesium required to react with 250cm³ of 0.5M HCl is [Mg = 24, Cl = 35.5]",
+          "has_diagram": false,
+          "options": {
+            "A": "0.3g",
+            "B": "1.5g",
+            "C": "2.4g",
+            "D": "3.0g"
+          },
+          "correct_answer": "B",
+          "explanation": "See Q32. 0.0625 × 24 = 1.5g. (Book key prints 62A using 0.025 instead of 0.125)."
+        },
+        {
+          "question_number": 63,
+          "exam_reference": "1999:Q23",
+          "question": "0.25 mole of hydrogen chloride was dissolved in distilled water and the volume made up to 0.50dm³. If 15.00cm³ of the solution requires 12.50cm³ of aqueous sodium trioxocarbonate(IV) for neutralization, calculate the concentration of the alkaline solution.",
+          "has_diagram": false,
+          "options": {
+            "A": "0.30 mol dm⁻³",
+            "B": "0.40 mol dm⁻³",
+            "C": "0.50 mol dm⁻³",
+            "D": "0.60 mol dm⁻³"
+          },
+          "correct_answer": "A",
+          "explanation": "C_A = 0.25 / 0.50 = 0.5M. (0.5 × 15) / (C_B × 12.5) = 2/1 => C_B = 0.30 mol dm⁻³."
+        },
+        {
+          "question_number": 64,
+          "exam_reference": "2002:Q15",
+          "question": "25cm³ of a 0.2 mol dm⁻³ solution of Na₂CO₃ requires 20cm³ of a solution of HCl for neutralization. The concentration of the HCl solution is",
+          "has_diagram": false,
+          "options": {
+            "A": "0.6 mol dm⁻³",
+            "B": "0.5 mol dm⁻³",
+            "C": "0.4 mol dm⁻³",
+            "D": "0.2 mol dm⁻³"
+          },
+          "correct_answer": "B",
+          "explanation": "C_A = (2 × 0.2 × 25) / 20 = 0.5 mol dm⁻³."
+        },
+        {
+          "question_number": 65,
+          "exam_reference": "2003:Q17",
+          "question": "What mass of K₂CrO₄ is required to prepare 250cm³ of 0.020 mol dm⁻³ solution? [K₂CrO₄ = 194.2 g mol⁻¹]",
+          "has_diagram": false,
+          "options": {
+            "A": "0.97g",
+            "B": "9.70g",
+            "C": "19.42g",
+            "D": "97.10g"
+          },
+          "correct_answer": "A",
+          "explanation": "0.020 × 0.25 × 194.2 = 0.971g ≈ 0.97g."
+        },
+        {
+          "question_number": 66,
+          "exam_reference": "2003:Q35",
+          "question": "The salt that will form a precipitate soluble in excess ammonia solution is",
+          "has_diagram": false,
+          "options": {
+            "A": "Ca(NO₃)₂",
+            "B": "Cu(NO₃)₂",
+            "C": "Mg(NO₃)₂",
+            "D": "Al(NO₃)₃"
+          },
+          "correct_answer": "B",
+          "explanation": "Cu(OH)₂ dissolves in excess NH₃ to form deep blue [Cu(NH₃)₄]²⁺."
+        },
+        {
+          "question_number": 67,
+          "exam_reference": "2004:Q4",
+          "question": "What volume of gas is evolved at s.t.p. if 2g of calcium trioxocarbonate(IV) is added to a solution of hydrochloric acid? [Ca = 40, C = 12, O = 16, Molar volume at s.t.p. = 22.4dm³]",
+          "has_diagram": false,
+          "options": {
+            "A": "112cm³",
+            "B": "224cm³",
+            "C": "448cm³",
+            "D": "2240cm³"
+          },
+          "correct_answer": "C",
+          "explanation": "(2 / 100) × 22400 = 448cm³."
+        },
+        {
+          "question_number": 68,
+          "exam_reference": "2004:Q21",
+          "question": "What volume of 0.5 mol dm⁻³ H₂SO₄ will exactly neutralize 20cm³ of 0.1 mol dm⁻³ NaOH solution?",
+          "has_diagram": false,
+          "options": {
+            "A": "2.0cm³",
+            "B": "5.0cm³",
+            "C": "6.8cm³",
+            "D": "8.3cm³"
+          },
+          "correct_answer": "A",
+          "explanation": "See Q20. 2.0cm³."
+        },
+        {
+          "question_number": 69,
+          "exam_reference": "2006:Q2",
+          "question": "Na₂CO₃ + 2HCl -> 2NaCl + H₂O + CO₂. How many moles of sodium trioxocarbonate(IV) are there in a 25cm³ [printed 14cm³] solution which required 10cm³ of 0.05 mol dm⁻³ hydrochloric acid solution to neutralize it?",
+          "has_diagram": false,
+          "options": {
+            "A": "0.100 mole",
+            "B": "0.001 mole",
+            "C": "1.000 mole",
+            "D": "0.010 mole"
+          },
+          "correct_answer": "D",
+          "explanation": "Molarity of Na₂CO₃ = (0.05 × 10) / (2 × 25) = 0.010 mol dm⁻³ (moles in 25cm³ = 0.00025 mol; book notes no exact option for moles, 0.010 is molarity)."
+        },
+        {
+          "question_number": 70,
+          "exam_reference": "2006:Q49",
+          "question": "The ion that will give a white precipitate with aqueous NaOH and soluble in excess of the base is",
+          "has_diagram": false,
+          "options": {
+            "A": "Zn²⁺",
+            "B": "Mg²⁺",
+            "C": "Ca²⁺",
+            "D": "Cu²⁺"
+          },
+          "correct_answer": "A",
+          "explanation": "Zn(OH)₂ is amphoteric and dissolves in excess NaOH."
+        },
+        {
+          "question_number": 71,
+          "exam_reference": "2007:Q14",
+          "question": "What weight of NaCl is needed to make 2.0dm³ of a 1.5M solution?",
+          "has_diagram": false,
+          "options": {
+            "A": "58g",
+            "B": "87g",
+            "C": "116g",
+            "D": "175.5g"
+          },
+          "correct_answer": "D",
+          "explanation": "2.0 × 1.5 × 58.5 = 175.5g (printed 174g in option D)."
+        },
+        {
+          "question_number": 72,
+          "exam_reference": "2007:Q18",
+          "question": "Calculate the number of moles of HCl present in 20cm³ of a 0.75M solution of the acid.",
+          "has_diagram": false,
+          "options": {
+            "A": "3.800 moles",
+            "B": "1.500 moles",
+            "C": "0.038 moles",
+            "D": "0.015 moles"
+          },
+          "correct_answer": "D",
+          "explanation": "0.75 × (20/1000) = 0.015 moles."
+        },
+        {
+          "question_number": 73,
+          "exam_reference": "2008:Q4",
+          "question": "16.8g [printed 18.8g] of sodium hydrogentrioxocarbonate(IV) is completely decomposed by heat. Calculate the volume of carbon(IV) oxide given off at s.t.p.",
+          "has_diagram": false,
+          "options": {
+            "A": "22.40dm³",
+            "B": "11.20dm³",
+            "C": "2.24dm³",
+            "D": "1.22dm³"
+          },
+          "correct_answer": "C",
+          "explanation": "2NaHCO₃ (168g) -> Na₂CO₃ + H₂O + CO₂ (22.4dm³). 16.8g -> 2.24dm³."
+        },
+        {
+          "question_number": 74,
+          "exam_reference": "2009:Q4",
+          "question": "0.0075 mole of calcium trioxocarbonate(IV) is added to 0.015 mole of a solution of hydrochloric acid. The volume of gas evolved at s.t.p. is",
+          "has_diagram": false,
+          "options": {
+            "A": "224cm³",
+            "B": "168cm³",
+            "C": "112cm³",
+            "D": "100cm³"
+          },
+          "correct_answer": "B",
+          "explanation": "0.0075 mol CO₂ = 0.0075 × 22400 = 168cm³."
+        },
+        {
+          "question_number": 75,
+          "exam_reference": "2009:Q19",
+          "question": "What volume of 1.5M solution of KOH would contain 0.045 moles?",
+          "has_diagram": false,
+          "options": {
+            "A": "67.50cm³",
+            "B": "30.00cm³",
+            "C": "6.75cm³",
+            "D": "3.00cm³"
+          },
+          "correct_answer": "B",
+          "explanation": "V = 0.045 / 1.5 = 0.03dm³ = 30.00cm³."
+        },
+        {
+          "question_number": 76,
+          "exam_reference": "2010:Q19",
+          "question": "Calculate the volume of 0.5 mol dm⁻³ H₂SO₄ that is neutralized by 25cm³ of 0.1 mol dm⁻³ NaOH.",
+          "has_diagram": false,
+          "options": {
+            "A": "2.5cm³",
+            "B": "0.4cm³",
+            "C": "0.1cm³",
+            "D": "5.0cm³"
+          },
+          "correct_answer": "A",
+          "explanation": "V_A = (0.1 × 25) / (2 × 0.5) = 2.5cm³."
+        },
+        {
+          "question_number": 77,
+          "exam_reference": "2011:Q8",
+          "question": "What is the concentration of a solution containing 2g of NaOH in 100cm³ of solution?",
+          "has_diagram": false,
+          "options": {
+            "A": "0.50 mol dm⁻³",
+            "B": "0.05 mol dm⁻³",
+            "C": "0.30 mol dm⁻³",
+            "D": "0.40 mol dm⁻³"
+          },
+          "correct_answer": "A",
+          "explanation": "20g/dm³ / 40g/mol = 0.50 mol dm⁻³."
+        },
+        {
+          "question_number": 78,
+          "exam_reference": "2012:Q21",
+          "question": "During a titration experiment, 0.05 moles of carbon(IV) oxide is liberated. What is the volume of gas liberated?",
+          "has_diagram": false,
+          "options": {
+            "A": "22.40dm³",
+            "B": "11.20dm³",
+            "C": "2.24dm³",
+            "D": "1.12dm³"
+          },
+          "correct_answer": "D",
+          "explanation": "0.05 × 22.4 = 1.12dm³."
+        },
+        {
+          "question_number": 79,
+          "exam_reference": "2013:Q18",
+          "question": "10.0dm³ of water was added to 2.0 mol dm⁻³ of 2.5dm³ solution of HCl. What is the concentration of the final solution in mol dm⁻³?",
+          "has_diagram": false,
+          "options": {
+            "A": "0.5",
+            "B": "0.4",
+            "C": "8.0",
+            "D": "2.0"
+          },
+          "correct_answer": "B",
+          "explanation": "V₂ = 2.5 + 10.0 = 12.5dm³ -> C₂ = (2.0 × 2.5) / 12.5 = 0.4M."
+        },
+        {
+          "question_number": 80,
+          "exam_reference": "2015:Q2",
+          "question": "When a few drops of barium chloride is added to an unknown sample acidified with hydrochloric acid, a white precipitate insoluble in excess of the acid was obtained. The likely anion in the sample is",
+          "has_diagram": false,
+          "options": {
+            "A": "SO₄²⁻",
+            "B": "Cl⁻",
+            "C": "S²⁻",
+            "D": "CO₃²⁻"
+          },
+          "correct_answer": "A",
+          "explanation": "Test for tetraoxosulphate(VI) ion (SO₄²⁻)."
+        },
+        {
+          "question_number": 81,
+          "exam_reference": "2015:Q41",
+          "question": "A sample of a salt was heated on a Bunsen flame. If the colour of the flame turned bluish-green, the metal present is likely to be",
+          "has_diagram": false,
+          "options": {
+            "A": "potassium",
+            "B": "copper",
+            "C": "sodium",
+            "D": "iron"
+          },
+          "correct_answer": "B",
+          "explanation": "Copper salts impart a bluish-green colour to a Bunsen flame."
+        }
+      ]
+    },
+    {
+      "chapter": 10,
+      "title": "TYPES OF REACTION, OXIDATION AND REDUCTION",
+      "total_questions": 77,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "1978:Q10",
+          "question": "The oxidation state of chlorine in potassium chlorate (KClO₃) is",
+          "has_diagram": false,
+          "options": {
+            "A": "+1",
+            "B": "+2",
+            "C": "+3",
+            "D": "+5",
+            "E": "+7"
+          },
+          "correct_answer": "D",
+          "explanation": "+1 + x + 3(-2) = 0 => x = +5."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "1978:Q37",
+          "question": "Consider the equation: H₂O + 2Fe²⁺ + Cl₂ -> 2Fe³⁺ + 2Cl⁻ + H₂O. The only ion which behaves as an oxidizing agent [in the reverse/forward pair] is",
+          "has_diagram": false,
+          "options": {
+            "A": "Fe²⁺",
+            "B": "Cl₂",
+            "C": "Fe³⁺",
+            "D": "Cl⁻"
+          },
+          "correct_answer": "C",
+          "explanation": "Among the ions, Fe³⁺ is an oxidizing agent (Cl₂ is a molecule, not an ion)."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "1979:Q4",
+          "question": "The reaction of zinc with copper(II) ions in aqueous solution can be represented as follows: Cu²⁺(aq) + Zn(s) -> Cu(s) + Zn²⁺(aq). In this reaction,",
+          "has_diagram": false,
+          "options": {
+            "A": "copper(II) ions are being oxidized",
+            "B": "zinc is being reduced",
+            "C": "copper(II) ions are being reduced only",
+            "D": "copper(II) ions and zinc are oxidized",
+            "E": "copper(II) ions are being reduced and zinc oxidized"
+          },
+          "correct_answer": "E",
+          "explanation": "Cu²⁺ gains electrons (reduced) while Zn loses electrons (oxidized)."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "1979:Q5",
+          "question": "The oxidation state of manganese in potassium permanganate (KMnO₄) is",
+          "has_diagram": false,
+          "options": {
+            "A": "+7",
+            "B": "+5",
+            "C": "+3",
+            "D": "+2",
+            "E": "+1"
+          },
+          "correct_answer": "A",
+          "explanation": "+1 + x + 4(-2) = 0 => x = +7."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "1979:Q27",
+          "question": "In the redox reaction 2Fe²⁺ + Cl₂ -> 2Fe³⁺ + 2Cl⁻,",
+          "has_diagram": false,
+          "options": {
+            "A": "Cl₂ is reduced because it has lost electrons",
+            "B": "Cl₂ is reduced because its oxidation number has decreased",
+            "C": "Cl₂ is reduced because its molecule is changed to two ions",
+            "D": "Fe²⁺ is reduced because it has lost electrons",
+            "E": "Fe²⁺ is reduced because it has gained electrons"
+          },
+          "correct_answer": "B",
+          "explanation": "Cl₂ goes from 0 to -1 (decrease in oxidation number = reduction)."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "1979:Q29",
+          "question": "In which of the following reactions is sulphur dioxide acting as an oxidizing agent?",
+          "has_diagram": false,
+          "options": {
+            "A": "SO₂ + 2HNO₃ -> H₂SO₄ + 2NO₂",
+            "B": "2SO₂ + 2H₂O + O₂ -> 2H₂SO₄",
+            "C": "SO₂ + 2H₂O + Cl₂ -> H₂SO₄ + 2HCl",
+            "D": "SO₂ + 2H₂S -> 3S + 2H₂O",
+            "E": "SO₂ + H₂O -> H₂SO₃"
+          },
+          "correct_answer": "D",
+          "explanation": "In SO₂ + 2H₂S -> 3S + 2H₂O, S in SO₂ is reduced from +4 to 0, so SO₂ acts as an oxidizing agent."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "1980:Q27",
+          "question": "In which of the following is the oxidation state of oxygen different from its value in water?",
+          "has_diagram": false,
+          "options": {
+            "A": "OH⁻",
+            "B": "H₃O⁺",
+            "C": "O²⁻",
+            "D": "H₂O₂",
+            "E": "SO₂"
+          },
+          "correct_answer": "D",
+          "explanation": "Oxygen is -2 in water and normal oxides, but -1 in peroxides like H₂O₂."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "1980:Q30",
+          "question": "Which of the following does NOT happen when a zinc rod is introduced into a solution of copper(II) sulphate?",
+          "has_diagram": false,
+          "options": {
+            "A": "Electrons flow towards the zinc rod",
+            "B": "The zinc rod dissolves",
+            "C": "The temperature of the solution changes",
+            "D": "The blue colour of the solution gradually disappears",
+            "E": "Copper metal is deposited"
+          },
+          "correct_answer": "A",
+          "explanation": "Zinc loses electrons (electrons flow from zinc to Cu²⁺ ions, not towards zinc)."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "1980:Q36",
+          "question": "When chlorine gas is passed into a solution of sulphur dioxide,",
+          "has_diagram": false,
+          "options": {
+            "A": "sulphur dioxide is reduced to sulphur",
+            "B": "the chlorine is oxidized to hydrochloric acid",
+            "C": "dilute sulphuric acid and hydrochloric acid are produced",
+            "D": "hydrochloric acid and sulphur are produced",
+            "E": "sulphur trioxide is the only product"
+          },
+          "correct_answer": "C",
+          "explanation": "Cl₂ + SO₂ + 2H₂O -> H₂SO₄ + 2HCl."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "1981:Q7",
+          "question": "The oxidation state of manganese in KMnO₄ is",
+          "has_diagram": false,
+          "options": {
+            "A": "+1",
+            "B": "+3",
+            "C": "+5",
+            "D": "+7",
+            "E": "+2"
+          },
+          "correct_answer": "D",
+          "explanation": "See Q4. +7."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "1981:Q12",
+          "question": "Oxidation is the process of",
+          "has_diagram": false,
+          "options": {
+            "A": "Gain of electrons",
+            "B": "Loss of electrons",
+            "C": "Gain of hydrogen",
+            "D": "Loss of oxygen",
+            "E": "Addition of electropositive elements to a substance"
+          },
+          "correct_answer": "B",
+          "explanation": "Oxidation is loss of electrons (OIL RIG)."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "1981:Q16",
+          "question": "In the reaction C + 2HNO₃ -> CO₂ + NO₂ + NO + H₂O, nitric acid is acting as",
+          "has_diagram": false,
+          "options": {
+            "A": "a reducing agent",
+            "B": "a nitrating agent",
+            "C": "an oxidizing agent",
+            "D": "a catalytic agent",
+            "E": "a neutralizing agent"
+          },
+          "correct_answer": "C",
+          "explanation": "HNO₃ oxidizes carbon (0 -> +4) to CO₂."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "1982:Q13",
+          "question": "Which of the following is NOT a redox reaction?",
+          "has_diagram": false,
+          "options": {
+            "A": "2HNO₂ + 2HI -> 2H₂O + 2NO + I₂",
+            "B": "Zn + H₂SO₄ -> ZnSO₄ + H₂",
+            "C": "Ca(HCO₃)₂ -> CaCO₃ + H₂O + CO₂",
+            "D": "4FeO + O₂ -> 2Fe₂O₃",
+            "E": "2Na + Cl₂ -> 2NaCl"
+          },
+          "correct_answer": "C",
+          "explanation": "Thermal decomposition of Ca(HCO₃)₂ involves no change in oxidation numbers."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "1982:Q20",
+          "question": "The number of grammes of potassium hydroxide in 250cm³ of one molar solution is [K = 39, O = 16, H = 1]",
+          "has_diagram": false,
+          "options": {
+            "A": "40g",
+            "B": "52g",
+            "C": "100g",
+            "D": "26g",
+            "E": "14g"
+          },
+          "correct_answer": "E",
+          "explanation": "0.25 × 56 = 14g."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "1983:Q16",
+          "question": "In which of the following processes is iron being oxidized? 1. Fe + H₂SO₄ -> H₂ + FeSO₄; 2. FeSO₄ + H₂S -> FeS + H₂SO₄; 3. 2FeCl₂ + Cl₂ -> 2FeCl₃; 4. 2FeCl₃ + SnCl₂ -> 2FeCl₂ + SnCl₄",
+          "has_diagram": false,
+          "options": {
+            "A": "1 only",
+            "B": "2 only",
+            "C": "3 only",
+            "D": "1 and 3",
+            "E": "2 and 4"
+          },
+          "correct_answer": "D",
+          "explanation": "In 1 (Fe: 0 -> +2) and 3 (Fe: +2 -> +3), iron's oxidation state increases."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "1983:Q39",
+          "question": "A gas that can behave as a reducing agent towards chlorine and as an oxidizing agent towards hydrogen sulphide is",
+          "has_diagram": false,
+          "options": {
+            "A": "O₂",
+            "B": "NO",
+            "C": "SO₂",
+            "D": "NH₃",
+            "E": "CO₂"
+          },
+          "correct_answer": "C",
+          "explanation": "SO₂ reduces Cl₂ to HCl and oxidizes H₂S to S."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "1984:Q14",
+          "question": "In which of the following reactions does hydrogen peroxide act as a reducing agent?",
+          "has_diagram": false,
+          "options": {
+            "A": "H₂S + H₂O₂ -> S + 2H₂O",
+            "B": "PbSO₃ + H₂O₂ -> PbSO₄ + H₂O",
+            "C": "2I⁻ + 2H⁺ + H₂O₂ -> I₂ + 2H₂O",
+            "D": "PbO₂ + 2HNO₃ + H₂O₂ -> Pb(NO₃)₂ + 2H₂O + O₂",
+            "E": "SO₂ + H₂O₂ -> H₂SO₄"
+          },
+          "correct_answer": "D",
+          "explanation": "H₂O₂ reduces PbO₂ (+4) to Pb(NO₃)₂ (+2) while itself being oxidized to O₂."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "1984:Q15",
+          "question": "For the reaction 2Fe³⁺ + 2I⁻ -> 2Fe²⁺ + I₂, which of the following statements is TRUE?",
+          "has_diagram": false,
+          "options": {
+            "A": "Fe³⁺ is oxidized to Fe²⁺",
+            "B": "Fe²⁺ is oxidized to Fe³⁺",
+            "C": "I⁻ is oxidized to I₂",
+            "D": "I⁻ is reduced to I₂",
+            "E": "I⁻ is displacing an electron from Fe³⁺"
+          },
+          "correct_answer": "C",
+          "explanation": "I⁻ (-1) loses electrons to become I₂ (0) -> oxidized. (Numbered 19 in booklet)."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "1984:Q26",
+          "question": "3Cl₂ + 2NH₃ -> N₂ + 6HCl. In the above reaction, ammonia acts as",
+          "has_diagram": false,
+          "options": {
+            "A": "a reducing agent",
+            "B": "an oxidizing agent",
+            "C": "an acid",
+            "D": "a catalyst",
+            "E": "a drying agent"
+          },
+          "correct_answer": "A",
+          "explanation": "Ammonia reduces Cl₂ (0) to HCl (-1)."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "1985:Q19",
+          "question": "What is the formula of sodium gallate if gallium (Ga) shows an oxidation number of +3?",
+          "has_diagram": false,
+          "options": {
+            "A": "Na₂GaO",
+            "B": "Na₃Ga(OH)₄",
+            "C": "NaGa(OH)₃",
+            "D": "NaGa(OH)₄",
+            "E": "NaGaO"
+          },
+          "correct_answer": "D",
+          "explanation": "Na⁺ (+1), Ga³⁺ (+3), 4 OH⁻ (-4) => sum = 0 -> NaGa(OH)₄."
+        },
+        {
+          "question_number": 21,
+          "exam_reference": "1985:Q23",
+          "question": "2MnO₄⁻ + 10Cl⁻ + 16H⁺ -> 2Mn²⁺ + 5Cl₂ + 8H₂O. Which of the substances serves as an oxidizing agent?",
+          "has_diagram": false,
+          "options": {
+            "A": "H⁺",
+            "B": "Cl⁻",
+            "C": "H₂O",
+            "D": "MnO₄⁻",
+            "E": "Cl₂"
+          },
+          "correct_answer": "D",
+          "explanation": "Mn in MnO₄⁻ is reduced from +7 to +2 -> MnO₄⁻ is the oxidizing agent."
+        },
+        {
+          "question_number": 22,
+          "exam_reference": "1986:Q17",
+          "question": "Which of these represents a redox reaction?",
+          "has_diagram": false,
+          "options": {
+            "A": "AgNO₃ + NaCl -> AgCl + NaNO₃",
+            "B": "H₂S + Pb(NO₃)₂ -> PbS + 2HNO₃",
+            "C": "CaCO₃ -> CaO + CO₂",
+            "D": "Zn + 2HCl -> ZnCl₂ + H₂"
+          },
+          "correct_answer": "D",
+          "explanation": "Zn (0 -> +2) and H (+1 -> 0) change oxidation states."
+        },
+        {
+          "question_number": 23,
+          "exam_reference": "1986:Q18",
+          "question": "How many electrons are transferred in reducing one atom of Mn in the reaction MnO₂ + 4HCl -> MnCl₂ + 2H₂O + Cl₂?",
+          "has_diagram": false,
+          "options": {
+            "A": "2",
+            "B": "3",
+            "C": "4",
+            "D": "5"
+          },
+          "correct_answer": "A",
+          "explanation": "Mn⁴⁺ + 2e⁻ -> Mn²⁺ -> 2 electrons."
+        },
+        {
+          "question_number": 24,
+          "exam_reference": "1987:Q24",
+          "question": "In the reaction 3CuO + 2NH₃ -> 3Cu + 3H₂O + N₂, how many electrons are transferred for each mole of copper produced?",
+          "has_diagram": false,
+          "options": {
+            "A": "4.0 × 10²³",
+            "B": "3.0 × 10²³",
+            "C": "1.2 × 10²⁴",
+            "D": "6.0 × 10²³"
+          },
+          "correct_answer": "C",
+          "explanation": "Cu²⁺ + 2e⁻ -> Cu: 2 moles of electrons = 2 × 6.0 × 10²³ = 1.2 × 10²⁴ electrons."
+        },
+        {
+          "question_number": 25,
+          "exam_reference": "1988:Q22",
+          "question": "Which of the following acts both as a reducing and an oxidizing agent?",
+          "has_diagram": false,
+          "options": {
+            "A": "H₂",
+            "B": "SO₂",
+            "C": "H₂S",
+            "D": "C"
+          },
+          "correct_answer": "B",
+          "explanation": "SO₂ (and H₂O₂) can act as both oxidizing and reducing agents."
+        },
+        {
+          "question_number": 26,
+          "exam_reference": "1988:Q25",
+          "question": "A mixture of starch solution and potassium iodide was placed in a test tube. On adding dilute tetraoxosulphate(VI) acid and then K₂Cr₂O₇ solution, a blue-black colour was produced. In this reaction, the",
+          "has_diagram": false,
+          "options": {
+            "A": "iodide ion is oxidized",
+            "B": "tetraoxosulphate(VI) acid acts as an oxidizing agent",
+            "C": "starch has been oxidized",
+            "D": "K₂Cr₂O₇ is oxidized"
+          },
+          "correct_answer": "A",
+          "explanation": "K₂Cr₂O₇ oxidizes I⁻ to I₂, which turns starch blue-black."
+        },
+        {
+          "question_number": 27,
+          "exam_reference": "1988:Q31",
+          "question": "When H₂S gas is passed into a solution of iron(III) chloride, the colour changes from yellow to green. This is because",
+          "has_diagram": false,
+          "options": {
+            "A": "H₂S is reduced to S",
+            "B": "Fe³⁺ ions are oxidized by H₂S",
+            "C": "Fe²⁺ ions are oxidized to Fe³⁺",
+            "D": "Fe³⁺ ions are reduced to Fe²⁺ ions"
+          },
+          "correct_answer": "D",
+          "explanation": "Yellow Fe³⁺ is reduced to green Fe²⁺ by H₂S."
+        },
+        {
+          "question_number": 28,
+          "exam_reference": "1989:Q24",
+          "question": "An element, Z, forms an anion whose formula is [Z(CN)₆]ʸ. If Z has an oxidation number of +2, what is the value of y?",
+          "has_diagram": false,
+          "options": {
+            "A": "-2",
+            "B": "-3",
+            "C": "-4",
+            "D": "-5"
+          },
+          "correct_answer": "C",
+          "explanation": "+2 + 6(-1) = -4."
+        },
+        {
+          "question_number": 29,
+          "exam_reference": "1989:Q25",
+          "question": "Which of the reactions below is NOT an example of a redox reaction? I. Fe + 2Ag⁺ -> Fe²⁺ + 2Ag II. 2H₂S + SO₂ -> 2H₂O + 3S III. N₂ + O₂ -> 2NO IV. CaCO₃ -> CaO + CO₂",
+          "has_diagram": false,
+          "options": {
+            "A": "I, II, III",
+            "B": "II and III",
+            "C": "III and IV",
+            "D": "IV only"
+          },
+          "correct_answer": "D",
+          "explanation": "CaCO₃ -> CaO + CO₂ involves no change in oxidation numbers."
+        },
+        {
+          "question_number": 30,
+          "exam_reference": "1990:Q24",
+          "question": "Cr₂O₇²⁻ + 6Fe²⁺ + 14H⁺ -> 2Cr³⁺ + 6Fe³⁺ + 7H₂O. In the above equation, the oxidation number of chromium changed from",
+          "has_diagram": false,
+          "options": {
+            "A": "+7 to +3",
+            "B": "+6 to +3",
+            "C": "+5 to +3",
+            "D": "-2 to +3"
+          },
+          "correct_answer": "B",
+          "explanation": "In Cr₂O₇²⁻, 2x + 7(-2) = -2 => x = +6; changes from +6 to +3."
+        },
+        {
+          "question_number": 31,
+          "exam_reference": "1990:Q25",
+          "question": "In the reaction IO₃⁻ + 5I⁻ + 6H⁺ -> 3I₂ + 3H₂O, the oxidizing agent is",
+          "has_diagram": false,
+          "options": {
+            "A": "H⁺",
+            "B": "I⁻",
+            "C": "IO₃⁻",
+            "D": "I₂"
+          },
+          "correct_answer": "C",
+          "explanation": "I in IO₃⁻ is reduced from +5 to 0 -> IO₃⁻ is the oxidizing agent."
+        },
+        {
+          "question_number": 32,
+          "exam_reference": "1991:Q25",
+          "question": "MnO₄⁻ + 8H⁺ + ne⁻ -> Mn²⁺ + 4H₂O. What is the value of n in the reaction above?",
+          "has_diagram": false,
+          "options": {
+            "A": "2",
+            "B": "3",
+            "C": "4",
+            "D": "5"
+          },
+          "correct_answer": "D",
+          "explanation": "-1 + 8 - n = +2 => n = 5."
+        },
+        {
+          "question_number": 33,
+          "exam_reference": "1991:Q26",
+          "question": "2H₂S(g) + SO₂(g) -> 3S(s) + 2H₂O(l). The above reaction is",
+          "has_diagram": false,
+          "options": {
+            "A": "a redox reaction in which H₂S is the oxidant and SO₂ is the reductant",
+            "B": "a redox reaction in which SO₂ is the oxidant and H₂S is the reductant",
+            "C": "not a redox reaction because there is no oxidant in the reaction equation",
+            "D": "not a redox reaction because there is no reductant in the reaction equation"
+          },
+          "correct_answer": "B",
+          "explanation": "SO₂ is reduced (+4 -> 0, oxidant) and H₂S is oxidized (-2 -> 0, reductant)."
+        },
+        {
+          "question_number": 34,
+          "exam_reference": "1992:Q24",
+          "question": "MnO₂ + 2Cl⁻ + 4H⁺ -> Mn²⁺ + Cl₂ + 2H₂O. The changes in oxidation numbers when the manganese, chloride and hydrogen ions react according to the above equation are respectively",
+          "has_diagram": false,
+          "options": {
+            "A": "2, 2, 4",
+            "B": "-1, -2, 4",
+            "C": "-2, 1, 0",
+            "D": "2, 4, 0"
+          },
+          "correct_answer": "C",
+          "explanation": "Mn: +4 -> +2 (-2); Cl: -1 -> 0 (+1); H: +1 -> +1 (0)."
+        },
+        {
+          "question_number": 35,
+          "exam_reference": "1992:Q25",
+          "question": "2S₂O₃²⁻ + I₂ -> S₄O₆²⁻ + 2I⁻. In the reaction above, the oxidizing agent is",
+          "has_diagram": false,
+          "options": {
+            "A": "S₂O₃²⁻",
+            "B": "I₂",
+            "C": "S₄O₆²⁻",
+            "D": "I⁻"
+          },
+          "correct_answer": "B",
+          "explanation": "I₂ is reduced from 0 to -1, so I₂ is the oxidizing agent."
+        },
+        {
+          "question_number": 36,
+          "exam_reference": "1993:Q20",
+          "question": "NH₃ + H₃O⁺ -> NH₄⁺ + H₂O. It may be deduced from the reaction above that",
+          "has_diagram": false,
+          "options": {
+            "A": "a redox reaction has occurred",
+            "B": "H₃O⁺ acts as an oxidizing agent",
+            "C": "H₃O⁺ acts as an acid",
+            "D": "water acts as an acid"
+          },
+          "correct_answer": "C",
+          "explanation": "H₃O⁺ donates a proton (H⁺) to NH₃, acting as a Brønsted-Lowry acid. (Note: book key lists A, though oxidation states do not change)."
+        },
+        {
+          "question_number": 37,
+          "exam_reference": "1993:Q25",
+          "question": "The oxidation states of chlorine in HOCl, HClO₃ and HClO₄ are respectively",
+          "has_diagram": false,
+          "options": {
+            "A": "-1, +5 and +7",
+            "B": "-1, -5 and -7",
+            "C": "+1, +3 and +4",
+            "D": "+1, +5 and +7"
+          },
+          "correct_answer": "D",
+          "explanation": "HOCl: +1; HClO₃: +5; HClO₄: +7."
+        },
+        {
+          "question_number": 38,
+          "exam_reference": "1994:Q25",
+          "question": "H⁻(s) + H₂O(l) -> H₂(g) + OH⁻(aq). From the equation above, it can be inferred that",
+          "has_diagram": false,
+          "options": {
+            "A": "the reaction is a double decomposition",
+            "B": "hydride ion is a reducing agent",
+            "C": "hydride ion is an oxidizing agent",
+            "D": "the reaction is neutralization"
+          },
+          "correct_answer": "B",
+          "explanation": "H⁻ (-1) is oxidized to H₂ (0), so hydride ion is a reducing agent."
+        },
+        {
+          "question_number": 39,
+          "exam_reference": "1994:Q28",
+          "question": "MnO₄⁻ + 8H⁺ + 5Fe²⁺ -> Mn²⁺(aq) + 5Fe³⁺ + 4H₂O(l). The oxidation number of manganese in the above reaction changes from",
+          "has_diagram": false,
+          "options": {
+            "A": "+7 to +2",
+            "B": "+6 to +2",
+            "C": "+5 to +2",
+            "D": "+4 to +2"
+          },
+          "correct_answer": "A",
+          "explanation": "Mn changes from +7 in MnO₄⁻ to +2 in Mn²⁺."
+        },
+        {
+          "question_number": 40,
+          "exam_reference": "1995:Q25",
+          "question": "2Cl⁻(aq) -> Cl₂(g) + 2e⁻. The above half-cell reaction occurring at the anode during the electrolysis of dilute ZnCl₂ solution is",
+          "has_diagram": false,
+          "options": {
+            "A": "ionization",
+            "B": "oxidation",
+            "C": "reduction",
+            "D": "recombination"
+          },
+          "correct_answer": "B",
+          "explanation": "Loss of electrons is oxidation."
+        },
+        {
+          "question_number": 41,
+          "exam_reference": "1995:Q26",
+          "question": "Which of the following is a redox reaction?",
+          "has_diagram": false,
+          "options": {
+            "A": "KCl + H₂SO₄ -> KHSO₄ + HCl",
+            "B": "2FeBr₂(aq) + Br₂(aq) -> 2FeBr₃(aq)",
+            "C": "3AgNO₃ + FeCl₃ -> 3AgCl + Fe(NO₃)₃",
+            "D": "H₂CO₃(aq) -> H₂O(l) + CO₂(g)"
+          },
+          "correct_answer": "B",
+          "explanation": "Fe²⁺ is oxidized to Fe³⁺ and Br₂ is reduced to Br⁻."
+        },
+        {
+          "question_number": 42,
+          "exam_reference": "1995:Q27",
+          "question": "Cr₂O₇²⁻(aq) + 14H⁺(aq) + 6I⁻(aq) -> 2Cr³⁺(aq) + 3I₂(g) + 7H₂O(l). The change in the oxidation number of oxygen in the equation above is",
+          "has_diagram": false,
+          "options": {
+            "A": "0",
+            "B": "1",
+            "C": "2",
+            "D": "7"
+          },
+          "correct_answer": "A",
+          "explanation": "Oxygen remains -2 on both sides -> change = 0."
+        },
+        {
+          "question_number": 43,
+          "exam_reference": "1997:Q23",
+          "question": "What is the oxidation number of Z in K₃ZCl₆?",
+          "has_diagram": false,
+          "options": {
+            "A": "-3",
+            "B": "+3",
+            "C": "-6",
+            "D": "+6"
+          },
+          "correct_answer": "B",
+          "explanation": "3(+1) + x + 6(-1) = 0 => x = +3."
+        },
+        {
+          "question_number": 44,
+          "exam_reference": "1997:Q24",
+          "question": "(i) 2H₂S(g) + SO₂(g) -> 3S(s) + 2H₂O(l); (ii) 3CuO(s) + 2NH₃(g) -> 3Cu(s) + 3H₂O(l) + N₂(g). In the equations above, the oxidizing agent in (i) and the reducing agent in (ii) respectively are",
+          "has_diagram": false,
+          "options": {
+            "A": "H₂S and NH₃",
+            "B": "SO₂ and CuO",
+            "C": "SO₂ and NH₃",
+            "D": "H₂S and CuO"
+          },
+          "correct_answer": "C",
+          "explanation": "SO₂ oxidizes H₂S; NH₃ reduces CuO to Cu."
+        },
+        {
+          "question_number": 45,
+          "exam_reference": "1998:Q24",
+          "question": "Fe(s) + Cu²⁺(aq) -> Fe²⁺(aq) + Cu(s). From the reaction above, it can be inferred that",
+          "has_diagram": false,
+          "options": {
+            "A": "Fe is the oxidizing agent",
+            "B": "Fe is reduced",
+            "C": "Cu loses electrons",
+            "D": "Cu²⁺ is the oxidizing agent"
+          },
+          "correct_answer": "D",
+          "explanation": "Cu²⁺ gains electrons from Fe -> Cu²⁺ is the oxidizing agent."
+        },
+        {
+          "question_number": 46,
+          "exam_reference": "1998:Q25",
+          "question": "2FeCl₂(s) + Cl₂(g) -> 2FeCl₃(s). The reducing agent in the reaction above is",
+          "has_diagram": false,
+          "options": {
+            "A": "FeCl₂",
+            "B": "Cl₂",
+            "C": "FeCl₃",
+            "D": "Fe"
+          },
+          "correct_answer": "A",
+          "explanation": "Fe in FeCl₂ is oxidized from +2 to +3 -> FeCl₂ is the reducing agent."
+        },
+        {
+          "question_number": 47,
+          "exam_reference": "1998:Q32",
+          "question": "I. 3CuO + 2NH₃ -> 3Cu + 3H₂O + N₂; II. 2NH₃ + 3Cl₂ -> 6HCl + N₂; III. 4NH₃ + 3O₂ -> 6H₂O + 2N₂. The reactions above demonstrate the",
+          "has_diagram": false,
+          "options": {
+            "A": "basic properties of ammonia",
+            "B": "acidic properties of ammonia",
+            "C": "reducing properties of ammonia",
+            "D": "oxidizing properties of ammonia"
+          },
+          "correct_answer": "C",
+          "explanation": "Ammonia reduces CuO, Cl₂, and O₂ in all three reactions."
+        },
+        {
+          "question_number": 48,
+          "exam_reference": "1999:Q19",
+          "question": "The correct order of increasing oxidation number of the transition metal ions for the compounds K₂Cr₂O₇, V₂O₅ and KMnO₄ is",
+          "has_diagram": false,
+          "options": {
+            "A": "V₂O₅ < K₂Cr₂O₇ < KMnO₄",
+            "B": "K₂Cr₂O₇ < KMnO₄ < V₂O₅",
+            "C": "KMnO₄ < K₂Cr₂O₇ < V₂O₅",
+            "D": "KMnO₄ < V₂O₅ < K₂Cr₂O₇"
+          },
+          "correct_answer": "A",
+          "explanation": "V(+5) < Cr(+6) < Mn(+7)."
+        },
+        {
+          "question_number": 49,
+          "exam_reference": "2000:Q19",
+          "question": "MnO₄⁻(aq) + 8H⁺(aq) + Y -> Mn²⁺(aq) + 4H₂O(l). Y in the equation above represents",
+          "has_diagram": false,
+          "options": {
+            "A": "2e⁻",
+            "B": "3e⁻",
+            "C": "5e⁻",
+            "D": "7e⁻"
+          },
+          "correct_answer": "C",
+          "explanation": "Y = 5e⁻ (book key prints B by typo while referring to Q33 = 5e⁻)."
+        },
+        {
+          "question_number": 50,
+          "exam_reference": "2001:Q22",
+          "question": "In which of the following reactions does reduction take place?",
+          "has_diagram": false,
+          "options": {
+            "A": "Fe²⁺ - e⁻ -> Fe³⁺",
+            "B": "2O²⁻ -> O₂ + 4e⁻",
+            "C": "Cr - 2e⁻ -> Cr²⁺",
+            "D": "2H⁺ + 2e⁻ -> H₂"
+          },
+          "correct_answer": "D",
+          "explanation": "2H⁺ gains electrons to form H₂ (reduction)."
+        },
+        {
+          "question_number": 51,
+          "exam_reference": "2001:Q30",
+          "question": "3Cu(s) + 8HNO₃(aq) -> 3Cu(NO₃)₂(aq) + 4H₂O(l) + 2NO(g). In the equation above, copper is",
+          "has_diagram": false,
+          "options": {
+            "A": "an electron acceptor",
+            "B": "a base",
+            "C": "an oxidizing agent",
+            "D": "a reducing agent"
+          },
+          "correct_answer": "D",
+          "explanation": "Cu (0 -> +2) is oxidized, so it is a reducing agent."
+        },
+        {
+          "question_number": 52,
+          "exam_reference": "2001:Q33",
+          "question": "In which of the following reactions is the oxidation number of nitrogen increased?",
+          "has_diagram": false,
+          "options": {
+            "A": "2NO(g) + Br₂(l) -> 2NOBr(l)",
+            "B": "2NO(g) + O₂(g) -> 2NO₂(g)",
+            "C": "FeSO₄(aq) + NO(g) -> Fe(NO)SO₄(aq)",
+            "D": "2NO(g) + Cl₂(g) -> 2NOCl(g)"
+          },
+          "correct_answer": "B",
+          "explanation": "In 2NO + O₂ -> 2NO₂, nitrogen increases from +2 to +4."
+        },
+        {
+          "question_number": 53,
+          "exam_reference": "2002:Q46",
+          "question": "Cu₂S(s) + O₂(g) -> 2Cu(s) + SO₂(g). What is the change in the oxidation number of copper in the reaction above?",
+          "has_diagram": false,
+          "options": {
+            "A": "0 to +1",
+            "B": "0 to +2",
+            "C": "+2 to +1",
+            "D": "+1 to 0"
+          },
+          "correct_answer": "D",
+          "explanation": "Cu in Cu₂S is +1 and becomes 0 in Cu(s)."
+        },
+        {
+          "question_number": 54,
+          "exam_reference": "2003:Q25",
+          "question": "If Y is an oxidizing agent that reacts with a reducing agent Z, which of the following is correct?",
+          "has_diagram": false,
+          "options": {
+            "A": "Y increases in oxidation number",
+            "B": "Y becomes reduced",
+            "C": "Z loses protons",
+            "D": "Z gains protons"
+          },
+          "correct_answer": "B",
+          "explanation": "An oxidizing agent is itself reduced during a redox reaction."
+        },
+        {
+          "question_number": 55,
+          "exam_reference": "2004:Q22",
+          "question": "The oxidation state of chlorine in HClO₄ is",
+          "has_diagram": false,
+          "options": {
+            "A": "-5",
+            "B": "-1",
+            "C": "+1",
+            "D": "+7"
+          },
+          "correct_answer": "D",
+          "explanation": "+1 + x + 4(-2) = 0 => x = +7."
+        },
+        {
+          "question_number": 56,
+          "exam_reference": "2004:Q23",
+          "question": "ZnO + CO -> Zn + CO₂. In the reaction above, zinc has been",
+          "has_diagram": false,
+          "options": {
+            "A": "decomposed",
+            "B": "displaced",
+            "C": "oxidized",
+            "D": "reduced"
+          },
+          "correct_answer": "D",
+          "explanation": "Zn²⁺ (+2) in ZnO is reduced to Zn (0)."
+        },
+        {
+          "question_number": 57,
+          "exam_reference": "2004:Q24",
+          "question": "Which of the following acts as both a reducing and an oxidizing agent?",
+          "has_diagram": false,
+          "options": {
+            "A": "H₂",
+            "B": "SO₂",
+            "C": "H₂S",
+            "D": "CO₂"
+          },
+          "correct_answer": "B",
+          "explanation": "SO₂."
+        },
+        {
+          "question_number": 58,
+          "exam_reference": "2005:Q41",
+          "question": "In which of the following reactions can the oxidation number of nitrogen be said to have increased?",
+          "has_diagram": false,
+          "options": {
+            "A": "FeSO₄ + NO -> Fe(NO)SO₄",
+            "B": "2NO + O₂ -> 2NO₂",
+            "C": "NO + Cl₂ -> NOCl₂",
+            "D": "NO + Br₂ -> NOBr₂"
+          },
+          "correct_answer": "B",
+          "explanation": "See Q52. NO (+2) -> NO₂ (+4)."
+        },
+        {
+          "question_number": 59,
+          "exam_reference": "2005:Q47",
+          "question": "What will happen if an aluminium spoon is used to stir a solution of iron(II) trioxonitrate(V)?",
+          "has_diagram": false,
+          "options": {
+            "A": "the spoon will be reduced while the iron(II) will be oxidized",
+            "B": "the spoon will be oxidized while the iron(II) ions will be reduced to the metal",
+            "C": "the spoon will be reduced",
+            "D": "the spoon will increase in size"
+          },
+          "correct_answer": "B",
+          "explanation": "Al is higher than Fe in the activity series, so Al is oxidized (dissolves) and Fe²⁺ is reduced to Fe."
+        },
+        {
+          "question_number": 60,
+          "exam_reference": "2006:Q3",
+          "question": "The ion that can be used as an oxidizing agent is",
+          "has_diagram": false,
+          "options": {
+            "A": "Fe³⁺",
+            "B": "F⁻",
+            "C": "Ca²⁺",
+            "D": "Au³⁺"
+          },
+          "correct_answer": "A",
+          "explanation": "Fe³⁺ readily accepts an electron to become Fe²⁺ (note: Au³⁺ is also an oxidizing agent; book key: A)."
+        },
+        {
+          "question_number": 61,
+          "exam_reference": "2006:Q8",
+          "question": "In which of the following is the oxidation number of sulphur equal to -2?",
+          "has_diagram": false,
+          "options": {
+            "A": "H₂S",
+            "B": "SO₃",
+            "C": "S₈",
+            "D": "SO₂"
+          },
+          "correct_answer": "A",
+          "explanation": "In H₂S, 2(+1) + x = 0 => x = -2."
+        },
+        {
+          "question_number": 62,
+          "exam_reference": "2006:Q9",
+          "question": "5SO₂ + 2KMnO₄ + 2H₂O -> K₂SO₄ + 2MnSO₄ + 2H₂SO₄. In the reaction above, the products give a",
+          "has_diagram": false,
+          "options": {
+            "A": "colourless solution",
+            "B": "purple precipitate",
+            "C": "purple solution",
+            "D": "colourless precipitate"
+          },
+          "correct_answer": "A",
+          "explanation": "Purple MnO₄⁻ is reduced to colourless Mn²⁺ in solution."
+        },
+        {
+          "question_number": 63,
+          "exam_reference": "2007:Q21",
+          "question": "The oxidation state of oxygen in tetraoxosulphate(VI) acid is",
+          "has_diagram": false,
+          "options": {
+            "A": "-8",
+            "B": "-4",
+            "C": "-2",
+            "D": "+4"
+          },
+          "correct_answer": "C",
+          "explanation": "Oxygen has oxidation state -2 in H₂SO₄."
+        },
+        {
+          "question_number": 64,
+          "exam_reference": "2008:Q23",
+          "question": "What is the IUPAC nomenclature of the compound NaClO?",
+          "has_diagram": false,
+          "options": {
+            "A": "Sodium oxochlorate(I)",
+            "B": "Sodium chloro(I) oxide",
+            "C": "Sodium monooxochlorate(II)",
+            "D": "Sodium chloro(I) monoxide"
+          },
+          "correct_answer": "A",
+          "explanation": "Cl is +1 -> Sodium oxochlorate(I)."
+        },
+        {
+          "question_number": 65,
+          "exam_reference": "2009:Q21",
+          "question": "The colour change observed when testing for reducing agents using acidified potassium heptaoxodichromate(VI) solution is",
+          "has_diagram": false,
+          "options": {
+            "A": "Yellow to purple",
+            "B": "Orange to green",
+            "C": "Green to orange",
+            "D": "Purple to yellow"
+          },
+          "correct_answer": "B",
+          "explanation": "Orange Cr₂O₇²⁻ is reduced to green Cr³⁺."
+        },
+        {
+          "question_number": 66,
+          "exam_reference": "2009:Q22",
+          "question": "The oxidation state of Cr in K₂Cr₂O₇ is",
+          "has_diagram": false,
+          "options": {
+            "A": "+7",
+            "B": "+6",
+            "C": "+5",
+            "D": "+4"
+          },
+          "correct_answer": "B",
+          "explanation": "2(+1) + 2x + 7(-2) = 0 => x = +6."
+        },
+        {
+          "question_number": 67,
+          "exam_reference": "2010:Q22",
+          "question": "6AgNO₃ + PH₃ + 3H₂O -> 6Ag + H₃PO₃ + 6HNO₃. In the reaction above, the reducing agent is",
+          "has_diagram": false,
+          "options": {
+            "A": "HNO₃",
+            "B": "H₂O",
+            "C": "PH₃",
+            "D": "AgNO₃"
+          },
+          "correct_answer": "C",
+          "explanation": "PH₃ reduces Ag⁺ to Ag while P is oxidized from -3 to +3."
+        },
+        {
+          "question_number": 68,
+          "exam_reference": "2010:Q23",
+          "question": "The IUPAC nomenclature of LiAlH₄ is",
+          "has_diagram": false,
+          "options": {
+            "A": "Aluminium tetrahydrido lithium",
+            "B": "Tetrahydrido lithium aluminate(III)",
+            "C": "Lithium aluminium hydride",
+            "D": "Lithium tetrahydridoaluminate(III)"
+          },
+          "correct_answer": "D",
+          "explanation": "IUPAC name of LiAlH₄ is lithium tetrahydridoaluminate(III)."
+        },
+        {
+          "question_number": 69,
+          "exam_reference": "2011:Q34",
+          "question": "MnO₄⁻(aq) + Y + 5Fe²⁺ -> Mn²⁺ + 5Fe³⁺ + 4H₂O. In the equation above, Y is",
+          "has_diagram": false,
+          "options": {
+            "A": "4H⁺",
+            "B": "10H⁺",
+            "C": "8H⁺",
+            "D": "5H⁺"
+          },
+          "correct_answer": "C",
+          "explanation": "4H₂O requires 8H⁺ on the left side."
+        },
+        {
+          "question_number": 70,
+          "exam_reference": "2012:Q23",
+          "question": "The oxidation number of boron in NaBH₄ is",
+          "has_diagram": false,
+          "options": {
+            "A": "-3",
+            "B": "-1",
+            "C": "+1",
+            "D": "+3"
+          },
+          "correct_answer": "D",
+          "explanation": "+1 + x + 4(-1) = 0 => x = +3 (H is -1 in metal hydrides)."
+        },
+        {
+          "question_number": 71,
+          "exam_reference": "2012:Q24",
+          "question": "2Na₂O₂ + 2H₂O -> 4NaOH(aq) + O₂. The substance that is oxidized in the reaction above is",
+          "has_diagram": false,
+          "options": {
+            "A": "2Na₂O₂",
+            "B": "NaOH",
+            "C": "H₂O",
+            "D": "O₂"
+          },
+          "correct_answer": "A",
+          "explanation": "Oxygen in Na₂O₂ (-1) disproportionates to -2 (in NaOH) and 0 (in O₂), so Na₂O₂ is both oxidized and reduced."
+        },
+        {
+          "question_number": 72,
+          "exam_reference": "2013:Q22",
+          "question": "2H₂O + 2F₂ -> 4HF + O₂. In the reaction above, the oxidizing agent is",
+          "has_diagram": false,
+          "options": {
+            "A": "HF",
+            "B": "O₂",
+            "C": "H₂O",
+            "D": "F₂"
+          },
+          "correct_answer": "D",
+          "explanation": "F₂ is reduced from 0 to -1 -> oxidizing agent."
+        },
+        {
+          "question_number": 73,
+          "exam_reference": "2013:Q23",
+          "question": "Zn + CuSO₄ -> ZnSO₄ + Cu. In the reaction above, the oxidizing agent is",
+          "has_diagram": false,
+          "options": {
+            "A": "Zn",
+            "B": "CuSO₄",
+            "C": "ZnSO₄",
+            "D": "Cu"
+          },
+          "correct_answer": "B",
+          "explanation": "CuSO₄ (containing Cu²⁺) oxidizes Zn to Zn²⁺."
+        },
+        {
+          "question_number": 74,
+          "exam_reference": "2014:Q23",
+          "question": "Zn + CuSO₄ -> ZnSO₄ + Cu. In the reaction above, the oxidation number of the reducing agent changes from",
+          "has_diagram": false,
+          "options": {
+            "A": "0 to +2",
+            "B": "+1 to +2",
+            "C": "+1 to +3",
+            "D": "0 to +4"
+          },
+          "correct_answer": "A",
+          "explanation": "Zn (reducing agent) changes from 0 to +2."
+        },
+        {
+          "question_number": 75,
+          "exam_reference": "2015:Q12",
+          "question": "The oxidation number of boron in NaBH₄ is",
+          "has_diagram": false,
+          "options": {
+            "A": "-3",
+            "B": "-1",
+            "C": "+1",
+            "D": "+3"
+          },
+          "correct_answer": "D",
+          "explanation": "See Q70. +3."
+        },
+        {
+          "question_number": 76,
+          "exam_reference": "2015:Q19",
+          "question": "H₂S(g) + Br₂(aq) -> 2HBr(aq) + S(s). In the reaction above, the oxidizing agent is",
+          "has_diagram": false,
+          "options": {
+            "A": "H₂S(g)",
+            "B": "S(s)",
+            "C": "Br₂(aq)",
+            "D": "HBr(aq)"
+          },
+          "correct_answer": "C",
+          "explanation": "Br₂ removes hydrogen from H₂S and is reduced (0 -> -1) -> oxidizing agent."
+        },
+        {
+          "question_number": 77,
+          "exam_reference": "2015:Q48",
+          "question": "MnO₂(s) + 4HCl(aq) -> MnCl₂(aq) + Cl₂(g) + 2H₂O(l). In the reaction above, MnO₂ acts as",
+          "has_diagram": false,
+          "options": {
+            "A": "a dehydrating agent",
+            "B": "an oxidizing agent",
+            "C": "a bleaching agent",
+            "D": "a reducing agent"
+          },
+          "correct_answer": "B",
+          "explanation": "MnO₂ oxidizes HCl to Cl₂ while Mn is reduced from +4 to +2."
+        }
+      ]
+    },
+    {
+      "chapter": 11,
+      "title": "ELECTROLYTES, ELECTROLYSIS, ELECTROCHEMICAL CELLS",
+      "total_questions": 89,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "1978:Q18",
+          "question": "During the electrolysis of copper(II) sulphate between platinum electrodes, if litmus solution is added to the anode compartment,",
+          "has_diagram": false,
+          "options": {
+            "A": "the litmus turns blue but no gas is evolved",
+            "B": "the litmus turns blue and oxygen is evolved",
+            "C": "the litmus turns blue and hydrogen is evolved",
+            "D": "the litmus turns red and oxygen is evolved",
+            "E": "the litmus turns red and then becomes colourless"
+          },
+          "correct_answer": "D",
+          "explanation": "OH⁻ is discharged at the anode liberating O₂, leaving excess H⁺ (H₂SO₄) which turns litmus red."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "1979:Q10",
+          "question": "Which of the following statements applies during the electrolysis of sodium hydroxide solution using platinum electrodes?",
+          "has_diagram": false,
+          "options": {
+            "A": "Na⁺ ions are discharged at the cathode",
+            "B": "Hydrogen ions are discharged at the anode",
+            "C": "The concentration of sodium hydroxide decreases at both electrode compartments",
+            "D": "The concentration of sodium hydroxide increases at the cathode only",
+            "E": "The concentration of sodium hydroxide increases at the anode only"
+          },
+          "correct_answer": "D",
+          "explanation": "H⁺ is discharged at the cathode and OH⁻ at the anode; overall NaOH becomes more concentrated (especially around the cathode where H⁺ is removed leaving OH⁻)."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "1979:Q20",
+          "question": "In the electrolysis of dilute sulphuric acid using platinum electrodes, the products obtained at the anode and cathode are",
+          "has_diagram": false,
+          "options": {
+            "A": "Anode: sulphur, Cathode: hydrogen",
+            "B": "Anode: hydrogen, Cathode: oxygen",
+            "C": "Anode: oxygen, Cathode: hydrogen",
+            "D": "Anode: hydrogen, Cathode: sulphate ion",
+            "E": "Anode: sulphur, Cathode: oxygen"
+          },
+          "correct_answer": "C",
+          "explanation": "OH⁻ discharges at the anode to give O₂; H⁺ discharges at the cathode to give H₂."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "1979:Q24",
+          "question": "0.1 Faraday of electricity was passed through a solution of copper(II) sulphate. The maximum weight of copper deposited on the cathode would be [Cu = 64]",
+          "has_diagram": false,
+          "options": {
+            "A": "64.0g",
+            "B": "32.0g",
+            "C": "16.0g",
+            "D": "6.4g",
+            "E": "3.2g"
+          },
+          "correct_answer": "E",
+          "explanation": "2F deposits 64g Cu -> 0.1F deposits (0.1/2) × 64 = 3.2g."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "1980:Q29",
+          "question": "The chemical reaction which takes place at the anode (positive electrode) in electrolysis is",
+          "has_diagram": false,
+          "options": {
+            "A": "oxidation",
+            "B": "hydrolysis",
+            "C": "dissociation",
+            "D": "reduction",
+            "E": "disproportionation"
+          },
+          "correct_answer": "A",
+          "explanation": "Oxidation always occurs at the anode; reduction at the cathode."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "1980:Q32",
+          "question": "A cold aqueous solution of sodium chloride is electrolysed using a graphite anode and an iron cathode. In the course of the electrolysis, the electrolyte is continuously stirred. The liquid left after electrolysis will therefore consist of",
+          "has_diagram": false,
+          "options": {
+            "A": "sodium hydroxide solution",
+            "B": "chlorine water",
+            "C": "pure water",
+            "D": "sodium hypochlorite solution",
+            "E": "hydrochloric acid solution"
+          },
+          "correct_answer": "D",
+          "explanation": "Cl₂ formed at the anode reacts with NaOH formed in the stirred cold solution to give NaOCl (sodium hypochlorite). (Note: Book key prints 6A assuming unstirred brine)."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "1980:Q50",
+          "question": "Copper sulphate was electrolysed using the apparatus above [Battery, bulb, copper electrodes, copper sulphate solution]. Which of the following changes are observed?",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Electrolysis cell: a battery and a bulb are connected to two copper electrodes dipping into copper(II) sulphate solution.",
+          "options": {
+            "A": "The bulb lights and copper is deposited at both electrodes",
+            "B": "The bulb lights and copper is deposited at the anode and disappears from the cathode",
+            "C": "The bulb lights and copper is deposited at the cathode and oxygen liberated at the anode",
+            "D": "The bulb lights and copper is deposited at the cathode and disappears from the anode",
+            "E": "The bulb lights but no additional changes are observed"
+          },
+          "correct_answer": "D",
+          "explanation": "Active copper anode dissolves (Cu -> Cu²⁺ + 2e⁻) while Cu²⁺ deposits on the copper cathode."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "1981:Q6",
+          "question": "An example of a strong electrolyte is",
+          "has_diagram": false,
+          "options": {
+            "A": "ethyl acetate",
+            "B": "ethanol",
+            "C": "glucose",
+            "D": "sodium formate",
+            "E": "formic acid"
+          },
+          "correct_answer": "D",
+          "explanation": "Sodium formate (HCOONa) is an ionic salt that dissociates completely in water."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "1981:Q18",
+          "question": "Which of the following takes place during electrolysis?",
+          "has_diagram": false,
+          "options": {
+            "A": "Positive ions are discharged at the anode by gaining sufficient electrons to become neutral",
+            "B": "Negative ions are discharged at the anode by gaining sufficient electrons to become neutral",
+            "C": "Positive ions are discharged at the anode by losing sufficient electrons to become neutral",
+            "D": "Negative ions are discharged at the anode by losing sufficient electrons to become neutral",
+            "E": "Nothing happens"
+          },
+          "correct_answer": "D",
+          "explanation": "Anions (negative ions) migrate to the anode and lose electrons (oxidation)."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "1981:Q29",
+          "question": "If 48,000 coulombs of electricity are required to discharge 0.5 mole of sodium from molten sodium chloride, the quantity of electricity required to discharge 2 moles of lead from lead(II) chloride is",
+          "has_diagram": false,
+          "options": {
+            "A": "48,000",
+            "B": "96,000",
+            "C": "192,000",
+            "D": "384,000",
+            "E": "576,000"
+          },
+          "correct_answer": "D",
+          "explanation": "1F = 96,000 C. 1 mol Pb²⁺ needs 2F = 192,000 C -> 2 mol Pb needs 4F = 384,000 C."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "1982:Q8",
+          "question": "A current of 10.0A [printed 100A] was passed for 1 hour through a solution of copper(II) sulphate between copper electrodes. Which of the following observations would be correct? [1 Faraday = 96,500 coulombs] i. 0.186 mole of copper is dissolved from the anode ii. 0.372 mole of copper is deposited on the cathode iii. The original Cu²⁺ ion concentration of the solution remains unchanged iv. The original Cu²⁺ ion concentration of the solution decreases",
+          "has_diagram": false,
+          "options": {
+            "A": "(i) and (ii)",
+            "B": "(i) and (iii)",
+            "C": "(i) and (iv)",
+            "D": "(ii) and (iii)",
+            "E": "(ii) and (iv)"
+          },
+          "correct_answer": "B",
+          "explanation": "n = (10 × 3600) / (2 × 96500) = 0.186 mol dissolved at anode and deposited at cathode; [Cu²⁺] stays unchanged."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "1982:Q32",
+          "question": "Which of the following statements is correct during the electrolysis of a caustic soda solution using platinum electrodes?",
+          "has_diagram": false,
+          "options": {
+            "A": "oxygen gas is given off at the cathode",
+            "B": "hydrogen gas is given off at the anode",
+            "C": "sodium metal is deposited at the anode",
+            "D": "sodium metal is deposited at the cathode",
+            "E": "alkalinity at the cathode increases"
+          },
+          "correct_answer": "E",
+          "explanation": "Discharge of H⁺ at the cathode leaves excess OH⁻, increasing alkalinity at the cathode."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "1982:Q39",
+          "question": "The product formed at the cathode during the electrolysis of sodium chloride solution with carbon electrodes is",
+          "has_diagram": false,
+          "options": {
+            "A": "sodium",
+            "B": "chlorine",
+            "C": "hydrogen",
+            "D": "sodium hydroxide",
+            "E": "oxygen"
+          },
+          "correct_answer": "C",
+          "explanation": "H⁺ is lower than Na⁺ in the electrochemical series, so H₂ gas is liberated at the cathode."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "1983:Q17",
+          "question": "In the above experiment (fig. 2) [CuSO₄ and AgNO₃ cells in series], a current was passed for 10 minutes and 0.63g of copper was found to be deposited on the cathode of the CuSO₄ cell. The weight of silver deposited on the cathode of the AgNO₃ cell during the same period would be [Cu = 63, Ag = 108]",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Two electrolytic cells connected in series to the same battery, one containing copper(II) sulphate solution and the other silver trioxonitrate(V) solution; current is passed for 10 minutes.",
+          "options": {
+            "A": "0.5g",
+            "B": "1.08g",
+            "C": "1.62g",
+            "D": "2.16g",
+            "E": "3.24g"
+          },
+          "correct_answer": "D",
+          "explanation": "0.63g Cu = 0.01 mol Cu (0.02F) -> deposits 0.02 mol Ag = 0.02 × 108 = 2.16g."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "1983:Q23",
+          "question": "Which of the following happens during the electrolysis of molten sodium chloride?",
+          "has_diagram": false,
+          "options": {
+            "A": "Sodium ion loses an electron",
+            "B": "Chlorine atom gains an electron",
+            "C": "Chloride ion gains an electron",
+            "D": "Sodium ion is oxidized",
+            "E": "Chloride ion is oxidized"
+          },
+          "correct_answer": "E",
+          "explanation": "At the anode, 2Cl⁻ -> Cl₂ + 2e⁻ (chloride ion is oxidized)."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "1984:Q36",
+          "question": "If the cost of electricity required to deposit 1g of magnesium is ₦5.00, how much would it cost to deposit 10g of aluminium? [Al = 27, Mg = 24]",
+          "has_diagram": false,
+          "options": {
+            "A": "₦10.00",
+            "B": "₦27.00",
+            "C": "₦44.44",
+            "D": "₦66.67",
+            "E": "₦33.33"
+          },
+          "correct_answer": "D",
+          "explanation": "1g Mg = 2/24 = 1/12 F costs ₦5 -> 1F costs ₦60. 10g Al = (10/27) × 3 = 10/9 F -> cost = (10/9) × 60 = ₦66.67."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "1984:Q37",
+          "question": "In an experiment, copper tetraoxosulphate(VI) solution was electrolysed using copper electrodes. The mass of copper deposited at the cathode by the passage of 16,000 coulombs of electricity is [Cu = 63.5, F = 96,500 C]",
+          "has_diagram": false,
+          "options": {
+            "A": "16.70g",
+            "B": "17.60g",
+            "C": "67.10g",
+            "D": "10.67g",
+            "E": "60.17g"
+          },
+          "correct_answer": "D",
+          "explanation": "m = (63.5 × 16000) / (2 × 96500) = 5.26g (book notes no exact option; 16000 C gives 5.26g; 32000 C would give ~10.5g)."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "1985:Q17",
+          "question": "Copper sulphate solution is electrolysed using platinum electrodes. A current of 0.193 amperes is passed for 2 hours. How many grams of copper are deposited? [Cu = 63.5, 1F = 96,500 coulombs]",
+          "has_diagram": false,
+          "options": {
+            "A": "0.457g",
+            "B": "0.500g",
+            "C": "0.882g",
+            "D": "0.914g",
+            "E": "1.000g"
+          },
+          "correct_answer": "A",
+          "explanation": "m = (63.5 × 0.193 × 7200) / (2 × 96500) = 0.4572g."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "1985:Q21",
+          "question": "A correct electrochemical series can be obtained from K, Na, Ca, Al, Mg, Zn, Fe, Pb, H, Cu, Hg, Ag, Au by interchanging",
+          "has_diagram": false,
+          "options": {
+            "A": "Al and Mg",
+            "B": "Zn and Fe",
+            "C": "Zn and Pb",
+            "D": "Pb and H",
+            "E": "Au and Hg"
+          },
+          "correct_answer": "A",
+          "explanation": "Mg comes before Al: K, Na, Ca, Mg, Al, Zn, Fe..."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "1986:Q15",
+          "question": "In the electrolysis of aqueous solution of K₂SO₄ in the above cell, which species migrate to the anode?",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Electrolysis cell with inert electrodes dipping into aqueous potassium sulphate solution, connected to a battery.",
+          "options": {
+            "A": "SO₄²⁻ and OH⁻",
+            "B": "K⁺ and SO₄²⁻",
+            "C": "OH⁻ and H₂O",
+            "D": "H₃O⁺ and K⁺"
+          },
+          "correct_answer": "A",
+          "explanation": "Anions (SO₄²⁻ and OH⁻) migrate to the positively charged anode."
+        },
+        {
+          "question_number": 21,
+          "exam_reference": "1986:Q16",
+          "question": "How many coulombs of electricity are passed through a solution in which 6.5 amperes are allowed to run for 1.0 hour?",
+          "has_diagram": false,
+          "options": {
+            "A": "3.90 × 10² coulombs",
+            "B": "5.50 × 10³ coulombs",
+            "C": "6.54 × 10³ coulombs",
+            "D": "2.34 × 10⁴ coulombs"
+          },
+          "correct_answer": "D",
+          "explanation": "Q = It = 6.5 × 3600 = 23,400 C = 2.34 × 10⁴ C."
+        },
+        {
+          "question_number": 22,
+          "exam_reference": "1987:Q21",
+          "question": "A quantity of electricity liberates 3.6g of silver from its salt. What mass of aluminium will be liberated from its salt by the same quantity of electricity? [Ag = 108, Al = 27]",
+          "has_diagram": false,
+          "options": {
+            "A": "2.7g",
+            "B": "1.2g",
+            "C": "0.9g",
+            "D": "0.3g"
+          },
+          "correct_answer": "D",
+          "explanation": "3.6/108 = 1/30 F -> deposits (1/30) × (27/3) = 0.3g Al."
+        },
+        {
+          "question_number": 23,
+          "exam_reference": "1987:Q22",
+          "question": "Which of the following statements is CORRECT if 1 Faraday of electricity is passed through 1M CuSO₄ solution for 1 minute?",
+          "has_diagram": false,
+          "options": {
+            "A": "The pH of the solution at the cathode decreases",
+            "B": "The pH of the solution at the anode decreases",
+            "C": "1 mole of Cu will be liberated at the cathode",
+            "D": "60 moles of Cu will be liberated at the anode"
+          },
+          "correct_answer": "B",
+          "explanation": "Discharge of OH⁻ at the anode leaves excess H⁺, decreasing the pH at the anode. (Book key prints 23A by typo)."
+        },
+        {
+          "question_number": 24,
+          "exam_reference": "1987:Q23",
+          "question": "What mass of magnesium would be obtained by passing a current of 2 amperes for 2 hrs 30 mins through molten magnesium chloride? [1 Faraday = 96,500 coulombs, Mg = 24]",
+          "has_diagram": false,
+          "options": {
+            "A": "1.12g",
+            "B": "2.00g",
+            "C": "2.24g",
+            "D": "4.48g"
+          },
+          "correct_answer": "C",
+          "explanation": "t = 9000 s. m = (24 × 2 × 9000) / (2 × 96500) = 2.24g."
+        },
+        {
+          "question_number": 25,
+          "exam_reference": "1988:Q23",
+          "question": "Which of the following reactions takes place in the cathode compartment during the electrolysis of copper(II) chloride solution?",
+          "has_diagram": false,
+          "options": {
+            "A": "Cu²⁺(aq) + 2e⁻ -> Cu(s)",
+            "B": "2Cl⁻ - 2e⁻ -> Cl₂",
+            "C": "Cu - 2e⁻ -> Cu²⁺",
+            "D": "Cu²⁺(aq) + 2Cl⁻ -> CuCl₂"
+          },
+          "correct_answer": "A",
+          "explanation": "Cu²⁺ is reduced at the cathode to metallic copper."
+        },
+        {
+          "question_number": 26,
+          "exam_reference": "1988:Q24",
+          "question": "The mass of a substance, M liberated at an electrode during electrolysis is proportional to the quantity of electricity Q passing through the electrolyte. This is represented graphically by",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Four graphs plotting the mass of a substance M liberated at an electrode against the quantity of electricity Q passed; graph A is a straight line passing through the origin.",
+          "options": {
+            "A": "Graph A (straight line through origin with positive slope)",
+            "B": "Graph B",
+            "C": "Graph C",
+            "D": "Graph D"
+          },
+          "correct_answer": "A",
+          "explanation": "Direct proportionality (M ∝ Q) gives a straight line through the origin."
+        },
+        {
+          "question_number": 27,
+          "exam_reference": "1988:Q40",
+          "question": "Crude copper can be purified by the electrolysis of CuSO₄(aq) if",
+          "has_diagram": false,
+          "options": {
+            "A": "platinum electrodes are used",
+            "B": "the crude copper is made the anode of the cell",
+            "C": "the crude copper is made the cathode of the cell",
+            "D": "crude copper electrodes are used"
+          },
+          "correct_answer": "B",
+          "explanation": "In electrorefining, impure/crude metal is made the anode and pure metal is the cathode."
+        },
+        {
+          "question_number": 28,
+          "exam_reference": "1989:Q22",
+          "question": "The same current is passed for the same time through solutions of AgNO₃ and CuSO₄ connected in series. How much silver will be deposited if 1.0g of copper is produced? [Cu = 63.5, Ag = 108]",
+          "has_diagram": false,
+          "options": {
+            "A": "1.7g",
+            "B": "3.4g",
+            "C": "6.8g",
+            "D": "13.6g"
+          },
+          "correct_answer": "B",
+          "explanation": "m(Ag) = (2 × 108 / 63.5) × 1.0 = 3.4g."
+        },
+        {
+          "question_number": 29,
+          "exam_reference": "1989:Q23",
+          "question": "What is discharged at the cathode during the electrolysis of copper(II) tetraoxosulphate(VI) solution?",
+          "has_diagram": false,
+          "options": {
+            "A": "Cu²⁺ only",
+            "B": "H⁺ only",
+            "C": "Cu²⁺ and H⁺",
+            "D": "Cu²⁺ and SO₄²⁻"
+          },
+          "correct_answer": "A",
+          "explanation": "Cu²⁺ is lower than H⁺ in the electrochemical series, so only Cu²⁺ is preferentially discharged."
+        },
+        {
+          "question_number": 30,
+          "exam_reference": "1989:Q37",
+          "question": "The scale of a chemical balance is made of iron plate and coated with copper electrolytically because",
+          "has_diagram": false,
+          "options": {
+            "A": "iron is less susceptible to corrosion than copper",
+            "B": "copper is twice as susceptible to corrosion as iron",
+            "C": "copper is less susceptible to corrosion than iron",
+            "D": "copper and iron are equally susceptible to corrosion"
+          },
+          "correct_answer": "C",
+          "explanation": "Copper is lower in the reactivity series and resists corrosion better than iron."
+        },
+        {
+          "question_number": 31,
+          "exam_reference": "1990:Q15",
+          "question": "The effluent of an industrial plant used in the electrolysis of concentrated brine, with a flowing mercury cathode may contain impurities like",
+          "has_diagram": false,
+          "options": {
+            "A": "oxygen",
+            "B": "hydrogen",
+            "C": "mercury(II) chloride",
+            "D": "hydrogen chloride"
+          },
+          "correct_answer": "C",
+          "explanation": "Mercury cathode cells risk mercury/mercury(II) chloride contamination (book key: D)."
+        },
+        {
+          "question_number": 32,
+          "exam_reference": "1990:Q22",
+          "question": "If 10.8g of silver is deposited in a silver coulometer connected in series with a copper coulometer, the volume of oxygen liberated [at s.t.p.] is [Ag = 108, Cu = 64, GMV at s.t.p. = 22.40dm³]",
+          "has_diagram": false,
+          "options": {
+            "A": "0.56dm³",
+            "B": "5.60dm³",
+            "C": "11.20dm³",
+            "D": "22.40dm³"
+          },
+          "correct_answer": "A",
+          "explanation": "10.8g Ag = 0.1 mol = 0.1F. 4F liberates 22.4dm³ O₂ -> 0.1F liberates (0.1/4) × 22.4 = 0.56dm³."
+        },
+        {
+          "question_number": 33,
+          "exam_reference": "1990:Q23",
+          "question": "0.1 Faraday of electricity deposited 2.95g of nickel during electrolysis of an aqueous solution. Calculate the number of moles of nickel that will be deposited by 0.4 Faraday. [Ni = 58.7]",
+          "has_diagram": false,
+          "options": {
+            "A": "0.20",
+            "B": "0.30",
+            "C": "0.40",
+            "D": "5.87"
+          },
+          "correct_answer": "A",
+          "explanation": "0.1F -> 2.95/58.7 = 0.05 mol -> 0.4F -> 4 × 0.05 = 0.20 mol."
+        },
+        {
+          "question_number": 34,
+          "exam_reference": "1990:Q27",
+          "question": "Iron galvanized with zinc is cathodically protected from corrosion. This is because",
+          "has_diagram": false,
+          "options": {
+            "A": "zinc has a more positive oxidation potential than iron",
+            "B": "zinc has a less positive oxidation potential than iron",
+            "C": "both have the same oxidation potential",
+            "D": "zinc is harder than iron"
+          },
+          "correct_answer": "A",
+          "explanation": "Zinc has a more negative reduction potential (more positive oxidation potential) than iron, so zinc corrodes sacrificially. (Book key prints 34B thinking of reduction potential)."
+        },
+        {
+          "question_number": 35,
+          "exam_reference": "1991:Q21",
+          "question": "Which of the following pairs of substances could be satisfactorily used as X in the simple cell figure above [Zinc plate, Copper plate, bright light]?",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "A simple cell with a zinc plate and a copper plate dipping into a solution X, joined through a small bulb that lights when the solution conducts.",
+          "options": {
+            "A": "Ammonia and potassium hydroxide",
+            "B": "Potassium hydroxide and sodium chloride",
+            "C": "Ammonia and ethanoic acid",
+            "D": "Ethanoic acid and sodium chloride"
+          },
+          "correct_answer": "B",
+          "explanation": "Both KOH and NaCl are strong electrolytes that give a bright light."
+        },
+        {
+          "question_number": 36,
+          "exam_reference": "1991:Q23",
+          "question": "If a current of 1.5A is passed for 4.00 hours through a molten tin salt and 13.3g of tin is deposited, what is the oxidation state of the metal in the salt? [Sn = 118.7, F = 96,500 C mol⁻¹]",
+          "has_diagram": false,
+          "options": {
+            "A": "1",
+            "B": "2",
+            "C": "3",
+            "D": "4"
+          },
+          "correct_answer": "B",
+          "explanation": "n = (118.7 × 1.5 × 14400) / (13.3 × 96500) = 2.00 -> +2."
+        },
+        {
+          "question_number": 37,
+          "exam_reference": "1992:Q22",
+          "question": "Copper(II) tetraoxosulphate(VI) solution is electrolysed using carbon electrodes. Which of the following are produced at the anode and cathode respectively?",
+          "has_diagram": false,
+          "options": {
+            "A": "Copper and oxygen",
+            "B": "Oxygen and copper",
+            "C": "Hydrogen and copper",
+            "D": "Copper and hydrogen"
+          },
+          "correct_answer": "B",
+          "explanation": "Inert carbon electrodes: O₂ at anode, Cu at cathode."
+        },
+        {
+          "question_number": 38,
+          "exam_reference": "1992:Q23",
+          "question": "Calculate the mass, in kilograms, of magnesium produced by the electrolysis of magnesium(II) chloride in a cell operating for 24 hours at 500 amperes. [Faraday = 96,500 C mol⁻¹, Mg = 24]",
+          "has_diagram": false,
+          "options": {
+            "A": "2.7",
+            "B": "5.4",
+            "C": "10.8",
+            "D": "21.7"
+          },
+          "correct_answer": "B",
+          "explanation": "m = (24 × 500 × 86400) / (2 × 96500) = 5372g = 5.4kg."
+        },
+        {
+          "question_number": 39,
+          "exam_reference": "1993:Q22",
+          "question": "During the electrolysis of a salt of metal M, a current of 0.5A [printed 0.05A] flows for 32 minutes 10 seconds and deposits 0.325g of M. What is the charge on the metal ion? [M = 65, 1F = 96,500 C]",
+          "has_diagram": false,
+          "options": {
+            "A": "1",
+            "B": "2",
+            "C": "3",
+            "D": "4"
+          },
+          "correct_answer": "B",
+          "explanation": "Q = 0.5 × 1930 = 965 C = 0.01F. Moles M = 0.325/65 = 0.005 mol -> charge = 0.01 / 0.005 = 2."
+        },
+        {
+          "question_number": 40,
+          "exam_reference": "1993:Q23",
+          "question": "Which of the following reactions occurs at the anode during the electrolysis of a very dilute aqueous solution of sodium chloride?",
+          "has_diagram": false,
+          "options": {
+            "A": "OH⁻ - e⁻ -> OH",
+            "B": "Cl⁻ - e⁻ -> Cl",
+            "C": "OH⁻ + Cl⁻ -> HClO",
+            "D": "Na⁺ + e⁻ -> Na/Hg amalgam"
+          },
+          "correct_answer": "A",
+          "explanation": "In very dilute NaCl, OH⁻ is discharged ahead of Cl⁻ at the anode."
+        },
+        {
+          "question_number": 41,
+          "exam_reference": "1993:Q24",
+          "question": "Half-cell potentials: Cu²⁺/Cu = +0.34V, Fe²⁺/Fe = -0.44V, Ba²⁺/Ba = -2.90V, Zn²⁺/Zn = -0.76V. From the data above, it can be deduced that the most powerful reducing agent of the four metals is",
+          "has_diagram": false,
+          "options": {
+            "A": "Cu",
+            "B": "Fe",
+            "C": "Ba",
+            "D": "Zn"
+          },
+          "correct_answer": "C",
+          "explanation": "The metal with the most negative electrode potential (-2.90V, Ba) loses electrons most readily and is the strongest reducing agent."
+        },
+        {
+          "question_number": 42,
+          "exam_reference": "1994:Q23",
+          "question": "What volume of oxygen measured at s.t.p. would be liberated on electrolysis by 9,650 coulombs of electricity? [Molar volume = 22.4dm³, F = 96,500 C mol⁻¹]",
+          "has_diagram": false,
+          "options": {
+            "A": "22.4dm³",
+            "B": "11.2dm³",
+            "C": "1.12dm³",
+            "D": "0.560dm³"
+          },
+          "correct_answer": "D",
+          "explanation": "9650 C = 0.1F -> V(O₂) = (0.1/4) × 22.4 = 0.560dm³."
+        },
+        {
+          "question_number": 43,
+          "exam_reference": "1994:Q24",
+          "question": "Crude copper could be purified by the electrolysis of concentrated copper(II) chloride if the crude copper is",
+          "has_diagram": false,
+          "options": {
+            "A": "made both the anode and the cathode",
+            "B": "made the cathode",
+            "C": "made the anode",
+            "D": "dissolved in the solution"
+          },
+          "correct_answer": "C",
+          "explanation": "Crude metal is always made the anode."
+        },
+        {
+          "question_number": 44,
+          "exam_reference": "1994:Q38",
+          "question": "In an electrolytic set-up to protect iron from corrosion, the iron is",
+          "has_diagram": false,
+          "options": {
+            "A": "made the cathode",
+            "B": "made the anode",
+            "C": "used with a metal of lower electropositive potential",
+            "D": "initially coated with tin"
+          },
+          "correct_answer": "A",
+          "explanation": "In electroplating/cathodic protection, the object to be protected (iron) is made the cathode."
+        },
+        {
+          "question_number": 45,
+          "exam_reference": "1995:Q23",
+          "question": "In the process of silver-plating a metal M, the metal M is the",
+          "has_diagram": false,
+          "options": {
+            "A": "anode and a direct current is used",
+            "B": "cathode and an alternating current is used",
+            "C": "anode and an alternating current is used",
+            "D": "cathode and a direct current is used"
+          },
+          "correct_answer": "D",
+          "explanation": "Electroplating uses direct current (DC) with the object to be plated as the cathode."
+        },
+        {
+          "question_number": 46,
+          "exam_reference": "1995:Q24",
+          "question": "How many moles of copper would be deposited by passing 3F of electricity through a solution of copper(II) tetraoxosulphate(VI)?",
+          "has_diagram": false,
+          "options": {
+            "A": "0.5",
+            "B": "1.0",
+            "C": "1.5",
+            "D": "3.0"
+          },
+          "correct_answer": "C",
+          "explanation": "2F -> 1 mol Cu => 3F -> 1.5 mol Cu."
+        },
+        {
+          "question_number": 47,
+          "exam_reference": "1997:Q21",
+          "question": "When platinum electrodes are used during the electrolysis of copper(II) tetraoxosulphate(VI) solution, the solution gets progressively",
+          "has_diagram": false,
+          "options": {
+            "A": "acidic",
+            "B": "basic",
+            "C": "neutral",
+            "D": "amphoteric"
+          },
+          "correct_answer": "A",
+          "explanation": "H⁺ and SO₄²⁻ remain in solution as H₂SO₄, making it progressively acidic."
+        },
+        {
+          "question_number": 48,
+          "exam_reference": "1997:Q22",
+          "question": "How many faradays of electricity are required to deposit 0.20 mole of nickel, if 0.10 faraday of electricity deposited 2.98g of nickel during electrolysis of its aqueous solution? [Ni = 58.7]",
+          "has_diagram": false,
+          "options": {
+            "A": "0.20",
+            "B": "0.30",
+            "C": "0.40",
+            "D": "0.50"
+          },
+          "correct_answer": "C",
+          "explanation": "2.98/58.7 = 0.05 mol takes 0.10F -> 0.20 mol takes 0.40F."
+        },
+        {
+          "question_number": 49,
+          "exam_reference": "1998:Q20",
+          "question": "In the conductance of aqueous potassium tetraoxosulphate(VI) solution, the current carriers are the",
+          "has_diagram": false,
+          "options": {
+            "A": "ions",
+            "B": "electrons",
+            "C": "hydrated ions",
+            "D": "hydrated electrons"
+          },
+          "correct_answer": "A",
+          "explanation": "Ions (or hydrated ions) carry current in electrolytes (book key: A)."
+        },
+        {
+          "question_number": 50,
+          "exam_reference": "1998:Q22",
+          "question": "1.2F of electricity are passed through electrolytic cells containing Na⁺, Cu²⁺ and Al³⁺ in series. How many moles of each metal would be formed at the cathode of each cell?",
+          "has_diagram": false,
+          "options": {
+            "A": "0.6 mole of Na, 1.2 moles of Cu and 1.2 moles of Al",
+            "B": "1.2 moles of Na, 0.6 mole of Cu and 0.4 mole of Al",
+            "C": "1.2 moles of Na, 2.4 moles of Cu and 2.4 moles of Al",
+            "D": "1.2 moles of Na, 2.4 moles of Cu and 3.6 moles of Al"
+          },
+          "correct_answer": "B",
+          "explanation": "Na: 1.2/1 = 1.2; Cu: 1.2/2 = 0.6; Al: 1.2/3 = 0.4."
+        },
+        {
+          "question_number": 51,
+          "exam_reference": "1998:Q23",
+          "question": "What mass of gold is deposited during the electrolysis of gold(III) tetraoxosulphate(VI) when a current of 15A is passed for 193 seconds? [Au = 197, F = 96,500 C mol⁻¹]",
+          "has_diagram": false,
+          "options": {
+            "A": "1.97g",
+            "B": "3.94g",
+            "C": "5.91g",
+            "D": "19.70g"
+          },
+          "correct_answer": "A",
+          "explanation": "m = (197 × 15 × 193) / (3 × 96500) = 1.97g."
+        },
+        {
+          "question_number": 52,
+          "exam_reference": "1998:Q28",
+          "question": "Mg²⁺/Mg = -2.370V, Zn²⁺/Zn = -0.763V, Cd²⁺/Cd = -0.403V, Cu²⁺/Cu = +0.304V. In the electrochemical series above, the strongest reducing agent is",
+          "has_diagram": false,
+          "options": {
+            "A": "Cu(s)",
+            "B": "Cd(s)",
+            "C": "Zn(s)",
+            "D": "Mg(s)"
+          },
+          "correct_answer": "D",
+          "explanation": "Mg has the most negative E° (-2.370V) -> strongest reducing agent."
+        },
+        {
+          "question_number": 53,
+          "exam_reference": "1999:Q28",
+          "question": "Which of the following statements is true of the electrochemical series?",
+          "has_diagram": false,
+          "options": {
+            "A": "Electropositivity of metals increases down the series",
+            "B": "Electropositivity of non-metals decreases down the series",
+            "C": "Electronegativity of non-metals increases down the series",
+            "D": "Electropositivity of metals decreases down the series"
+          },
+          "correct_answer": "D",
+          "explanation": "Electropositivity of metals decreases down the electrochemical series."
+        },
+        {
+          "question_number": 54,
+          "exam_reference": "1999:Q29",
+          "question": "What quantity of electricity will liberate 0.125 mole of oxygen molecules during the electrolysis of dilute sodium chloride solution? [F = 96,500 C mol⁻¹]",
+          "has_diagram": false,
+          "options": {
+            "A": "24,125 coulombs",
+            "B": "48,250 coulombs",
+            "C": "72,375 coulombs",
+            "D": "96,500 coulombs"
+          },
+          "correct_answer": "B",
+          "explanation": "1 mol O₂ requires 4F -> 0.125 mol requires 0.5F = 48,250 C."
+        },
+        {
+          "question_number": 55,
+          "exam_reference": "1999:Q31",
+          "question": "When a current I was passed through an electrolyte solution for 40 minutes, a mass X g of a univalent metal was deposited at the cathode. What mass of the metal will be deposited when a current 2I is passed through the solution for 10 minutes?",
+          "has_diagram": false,
+          "options": {
+            "A": "X/4 g",
+            "B": "X/2 g",
+            "C": "2X g",
+            "D": "4X g"
+          },
+          "correct_answer": "B",
+          "explanation": "Q₁ = 40I; Q₂ = 2I × 10 = 20I = Q₁/2 -> mass = X/2."
+        },
+        {
+          "question_number": 56,
+          "exam_reference": "2000:Q32",
+          "question": "Given that M is the mass of substance deposited in an electrolysis and Q the quantity of electricity consumed, then Faraday's law can be written as",
+          "has_diagram": false,
+          "options": {
+            "A": "M = QZ",
+            "B": "M = Q/Z",
+            "C": "M = Z/2Q",
+            "D": "M = Z/Q"
+          },
+          "correct_answer": "A",
+          "explanation": "M = ZQ, where Z is the electrochemical equivalent."
+        },
+        {
+          "question_number": 57,
+          "exam_reference": "2000:Q33",
+          "question": "½Zn²⁺(aq) + e⁻ -> ½Zn(s). In the reaction above, calculate the quantity of electricity required to discharge ½ mole of zinc. [F = 96,500 C mol⁻¹]",
+          "has_diagram": false,
+          "options": {
+            "A": "48.200 × 10⁴ C",
+            "B": "9.650 × 10⁴ C",
+            "C": "4.870 × 10⁴ C",
+            "D": "0.965 × 10⁴ C"
+          },
+          "correct_answer": "B",
+          "explanation": "1 mole of electrons = 1F = 96,500 C = 9.650 × 10⁴ C."
+        },
+        {
+          "question_number": 58,
+          "exam_reference": "2001:Q26",
+          "question": "What current in amperes will deposit 2.7g of aluminium in 2 hours? [Al = 27, F = 96,500 C mol⁻¹]",
+          "has_diagram": false,
+          "options": {
+            "A": "32",
+            "B": "8",
+            "C": "4",
+            "D": "16"
+          },
+          "correct_answer": "C",
+          "explanation": "I = (2.7 × 3 × 96500) / (27 × 7200) = 4.02 ≈ 4 A."
+        },
+        {
+          "question_number": 59,
+          "exam_reference": "2001:Q32",
+          "question": "As the concentration of an electrolyte reduces, the conductivity",
+          "has_diagram": false,
+          "options": {
+            "A": "reduces to zero",
+            "B": "decreases",
+            "C": "increases",
+            "D": "is unaffected"
+          },
+          "correct_answer": "B",
+          "explanation": "Fewer ions per unit volume reduce specific conductivity."
+        },
+        {
+          "question_number": 60,
+          "exam_reference": "2002:Q42",
+          "question": "The products of electrolysis of dilute sodium hydroxide using platinum electrodes are",
+          "has_diagram": false,
+          "options": {
+            "A": "water and hydrogen gas",
+            "B": "sodium metal and oxygen gas",
+            "C": "water and sodium metal",
+            "D": "hydrogen and oxygen gases"
+          },
+          "correct_answer": "D",
+          "explanation": "H₂ is produced at the cathode and O₂ at the anode."
+        },
+        {
+          "question_number": 61,
+          "exam_reference": "2002:Q48",
+          "question": "What amount of mercury would be liberated if the same quantity of electricity that liberated 0.65g of zinc is supplied? [Zn = 65, Hg = 201]",
+          "has_diagram": false,
+          "options": {
+            "A": "1.00g",
+            "B": "2.01g",
+            "C": "4.02g",
+            "D": "8.04g"
+          },
+          "correct_answer": "B",
+          "explanation": "Both Zn²⁺ and Hg²⁺ are divalent: 0.01 mol Zn -> 0.01 mol Hg = 2.01g."
+        },
+        {
+          "question_number": 62,
+          "exam_reference": "2003:Q23",
+          "question": "The commonest feature of reactions at the anode is",
+          "has_diagram": false,
+          "options": {
+            "A": "electrons are consumed",
+            "B": "oxidation is involved",
+            "C": "ions are reduced",
+            "D": "electrode dissolves"
+          },
+          "correct_answer": "B",
+          "explanation": "Oxidation always takes place at the anode."
+        },
+        {
+          "question_number": 63,
+          "exam_reference": "2003:Q27",
+          "question": "In the electrolysis of a concentrated solution of sodium chloride using inert electrodes, which of the following ions are discharged at the cathode and anode respectively?",
+          "has_diagram": false,
+          "options": {
+            "A": "Na⁺ and Cl⁻",
+            "B": "Na⁺ and OH⁻",
+            "C": "H⁺ and OH⁻",
+            "D": "H⁺ and Cl⁻"
+          },
+          "correct_answer": "D",
+          "explanation": "H⁺ at the cathode; Cl⁻ (due to high concentration) at the anode."
+        },
+        {
+          "question_number": 64,
+          "exam_reference": "2003:Q30",
+          "question": "Which of the following is an electrolyte?",
+          "has_diagram": false,
+          "options": {
+            "A": "Alcohol",
+            "B": "Sodium acetate solution",
+            "C": "Solid potassium hydroxide",
+            "D": "Mercury"
+          },
+          "correct_answer": "B",
+          "explanation": "Aqueous CH₃COONa dissociates into mobile ions; solid KOH has immobile ions and mercury is a metallic conductor."
+        },
+        {
+          "question_number": 65,
+          "exam_reference": "2004:Q25",
+          "question": "In the electrolysis of brine, the anode is",
+          "has_diagram": false,
+          "options": {
+            "A": "Platinum",
+            "B": "Copper",
+            "C": "Zinc",
+            "D": "Carbon"
+          },
+          "correct_answer": "D",
+          "explanation": "Carbon (graphite) is used as the anode because it resists attack by chlorine."
+        },
+        {
+          "question_number": 66,
+          "exam_reference": "2004:Q26",
+          "question": "The mass of silver deposited when a current of 10A is passed through a solution of silver salt for 4830s is [Ag = 108, F = 96,500 C mol⁻¹]",
+          "has_diagram": false,
+          "options": {
+            "A": "108.0g",
+            "B": "54.0g",
+            "C": "27.0g",
+            "D": "13.5g"
+          },
+          "correct_answer": "B",
+          "explanation": "m = (108 × 10 × 4830) / 96500 = 54.05 ≈ 54.0g."
+        },
+        {
+          "question_number": 67,
+          "exam_reference": "2005:Q42",
+          "question": "A concentrated solution containing H⁺, Cu²⁺, OH⁻, and Cl⁻ was electrolysed using platinum electrodes. The ion that will be discharged at the cathode is",
+          "has_diagram": false,
+          "options": {
+            "A": "OH⁻",
+            "B": "Cl⁻",
+            "C": "Cu²⁺",
+            "D": "H⁺"
+          },
+          "correct_answer": "C",
+          "explanation": "Cu²⁺ is lower than H⁺ in the electrochemical series, so Cu²⁺ discharges preferentially."
+        },
+        {
+          "question_number": 68,
+          "exam_reference": "2005:Q50",
+          "question": "Which of the following ions requires the largest quantity of electricity for discharge at an electrode?",
+          "has_diagram": false,
+          "options": {
+            "A": "2.5 moles of Cu²⁺",
+            "B": "4.0 moles of Cl⁻",
+            "C": "2.0 moles of Al³⁺",
+            "D": "3.0 moles of Na⁺"
+          },
+          "correct_answer": "C",
+          "explanation": "Faradays needed: Cu²⁺ = 5F, Cl⁻ = 4F, Al³⁺ = 6F (largest), Na⁺ = 3F."
+        },
+        {
+          "question_number": 69,
+          "exam_reference": "2006:Q4",
+          "question": "Zinc and carbon rods are used as anode and cathode respectively in a",
+          "has_diagram": false,
+          "options": {
+            "A": "voltaic cell",
+            "B": "lead accumulator",
+            "C": "Leclanché cell",
+            "D": "Daniell cell"
+          },
+          "correct_answer": "C",
+          "explanation": "A Leclanché cell uses a zinc anode and a carbon cathode."
+        },
+        {
+          "question_number": 70,
+          "exam_reference": "2006:Q7",
+          "question": "In the electrolysis of CuSO₄ using platinum electrodes, the reaction at the anode is",
+          "has_diagram": false,
+          "options": {
+            "A": "4H⁺ + 4e⁻ -> 2H₂",
+            "B": "2OH + 2OH -> 2H₂O + O₂",
+            "C": "2OH⁻ - 2e⁻ -> 2OH",
+            "D": "4OH⁻ -> 2H₂O + O₂ + 4e⁻"
+          },
+          "correct_answer": "D",
+          "explanation": "OH⁻ is oxidized at the anode to liberate O₂: 4OH⁻ -> 2H₂O + O₂ + 4e⁻."
+        },
+        {
+          "question_number": 71,
+          "exam_reference": "2007:Q20",
+          "question": "The reaction that takes place in a Daniell cell is",
+          "has_diagram": false,
+          "options": {
+            "A": "double decomposition",
+            "B": "neutralization",
+            "C": "redox",
+            "D": "direct combination"
+          },
+          "correct_answer": "C",
+          "explanation": "All electrochemical cells operate via redox reactions."
+        },
+        {
+          "question_number": 72,
+          "exam_reference": "2007:Q22",
+          "question": "How long would it take to deposit 0.08g of copper from CuCl₂ solution by passing a current of 0.5A? [Cu = 64, F = 96,500 C]",
+          "has_diagram": false,
+          "options": {
+            "A": "48 min",
+            "B": "24 min",
+            "C": "8 min",
+            "D": "6 min"
+          },
+          "correct_answer": "C",
+          "explanation": "t = (0.08 × 2 × 96500) / (64 × 0.5) = 482.5 s ≈ 8 min."
+        },
+        {
+          "question_number": 73,
+          "exam_reference": "2007:Q23",
+          "question": "What happens when a zinc rod is immersed in copper(II) tetraoxosulphate(VI) solution?",
+          "has_diagram": false,
+          "options": {
+            "A": "electrons flow from copper to zinc",
+            "B": "the zinc rod remains undissolved",
+            "C": "the copper generates more copper ions",
+            "D": "the blue colour of the solution disappears"
+          },
+          "correct_answer": "D",
+          "explanation": "Zn displaces blue Cu²⁺ ions from solution, causing the blue colour to fade."
+        },
+        {
+          "question_number": 74,
+          "exam_reference": "2008:Q24",
+          "question": "In recharging a lead-acid accumulator, the reaction at the cathode can be represented as",
+          "has_diagram": false,
+          "options": {
+            "A": "Pb²⁺ + SO₄²⁻ -> PbSO₄",
+            "B": "Pb²⁺ + 2e⁻ -> Pb",
+            "C": "Pb²⁺ + 2H₂O -> PbO₂ + 4H⁺ + 2e⁻",
+            "D": "Pb -> Pb²⁺ + 2e⁻"
+          },
+          "correct_answer": "B",
+          "explanation": "During recharging, reduction occurs at the cathode: Pb²⁺ + 2e⁻ -> Pb."
+        },
+        {
+          "question_number": 75,
+          "exam_reference": "2008:Q25",
+          "question": "If a given quantity of electricity liberates 0.65g of Zn²⁺, what amount of Hg²⁺ would be liberated by the same quantity of current? [Zn = 65, Hg = 201]",
+          "has_diagram": false,
+          "options": {
+            "A": "1.00g",
+            "B": "2.01g",
+            "C": "4.02g",
+            "D": "8.04g"
+          },
+          "correct_answer": "B",
+          "explanation": "See Q61. 2.01g."
+        },
+        {
+          "question_number": 76,
+          "exam_reference": "2009:Q18",
+          "question": "The acid used in the electrolysis of water is dilute",
+          "has_diagram": false,
+          "options": {
+            "A": "HNO₃",
+            "B": "CH₃COOH",
+            "C": "H₂SO₄",
+            "D": "HCl"
+          },
+          "correct_answer": "C",
+          "explanation": "A few drops of dilute H₂SO₄ are added to acidify water for electrolysis."
+        },
+        {
+          "question_number": 77,
+          "exam_reference": "2009:Q23",
+          "question": "Which of the following metals is purified commercially by electrolysis?",
+          "has_diagram": false,
+          "options": {
+            "A": "Zn",
+            "B": "Fe",
+            "C": "Sn",
+            "D": "Cu"
+          },
+          "correct_answer": "D",
+          "explanation": "Copper is commercially refined by electrolysis to 99.95% purity."
+        },
+        {
+          "question_number": 78,
+          "exam_reference": "2009:Q24",
+          "question": "What current will deposit 3.25g of zinc in 2 hours? [Zn = 65, F = 96,500 C]",
+          "has_diagram": false,
+          "options": {
+            "A": "3.25A",
+            "B": "2.00A",
+            "C": "1.34A",
+            "D": "0.67A"
+          },
+          "correct_answer": "C",
+          "explanation": "I = (3.25 × 2 × 96500) / (65 × 7200) = 1.34A. (Book key prints 78B by typo while computing 1.34A)."
+        },
+        {
+          "question_number": 79,
+          "exam_reference": "2010:Q25",
+          "question": "What quantity of Al is deposited when a current of 10A is passed through a solution of an aluminium salt for 1930s? [Al = 27, F = 96,500 C]",
+          "has_diagram": false,
+          "options": {
+            "A": "1.8g",
+            "B": "5.4g",
+            "C": "14.2g",
+            "D": "0.2g"
+          },
+          "correct_answer": "A",
+          "explanation": "m = (27 × 10 × 1930) / (3 × 96500) = 1.8g."
+        },
+        {
+          "question_number": 80,
+          "exam_reference": "2011:Q21",
+          "question": "The function of the zinc electrode in a galvanic cell is that it",
+          "has_diagram": false,
+          "options": {
+            "A": "serves as the positive electrode",
+            "B": "produces electrons",
+            "C": "uses up electrons",
+            "D": "undergoes reduction"
+          },
+          "correct_answer": "B",
+          "explanation": "Zinc is oxidized (Zn -> Zn²⁺ + 2e⁻), producing electrons."
+        },
+        {
+          "question_number": 81,
+          "exam_reference": "2011:Q32",
+          "question": "Given that M is the mass of a substance deposited during electrolysis and Q is the quantity of electricity consumed, then Faraday's first law can be written as (E = electrochemical equivalent)",
+          "has_diagram": false,
+          "options": {
+            "A": "M = EQ",
+            "B": "M = Q/E",
+            "C": "M = E/2Q",
+            "D": "M = E/Q"
+          },
+          "correct_answer": "A",
+          "explanation": "M = EQ (book key prints B by typo)."
+        },
+        {
+          "question_number": 82,
+          "exam_reference": "2012:Q25",
+          "question": "What number of moles of Cu²⁺ will be deposited by 360 coulombs of electricity? [F = 96,500 C mol⁻¹]",
+          "has_diagram": false,
+          "options": {
+            "A": "5.36 × 10⁻⁴",
+            "B": "1.87 × 10⁻³",
+            "C": "9.35 × 10⁻⁴",
+            "D": "3.73 × 10⁻³"
+          },
+          "correct_answer": "B",
+          "explanation": "n = 360 / (2 × 96500) = 1.87 × 10⁻³ mol."
+        },
+        {
+          "question_number": 83,
+          "exam_reference": "2013:Q24",
+          "question": "In an electrochemical cell, polarization is caused by",
+          "has_diagram": false,
+          "options": {
+            "A": "hydrogen",
+            "B": "chlorine",
+            "C": "oxygen",
+            "D": "tetraoxosulphate(VI)"
+          },
+          "correct_answer": "A",
+          "explanation": "Hydrogen bubbles coating the positive electrode cause polarization."
+        },
+        {
+          "question_number": 84,
+          "exam_reference": "2013:Q25",
+          "question": "Calculate the volume in cm³ of oxygen evolved at s.t.p. when a current of 5A is passed through acidified water for 193s.",
+          "has_diagram": false,
+          "options": {
+            "A": "56.000",
+            "B": "224.000",
+            "C": "0.056",
+            "D": "0.224"
+          },
+          "correct_answer": "A",
+          "explanation": "V = (22400 × 5 × 193) / (4 × 96500) = 56.000 cm³ (0.056 dm³)."
+        },
+        {
+          "question_number": 85,
+          "exam_reference": "2014:Q24",
+          "question": "Calculate the quantity of electricity in coulombs required to liberate 10g of copper from a copper compound. [Cu = 64, F = 96,500 C mol⁻¹]",
+          "has_diagram": false,
+          "options": {
+            "A": "30156.3",
+            "B": "60784.5",
+            "C": "15196.5",
+            "D": "32395.5"
+          },
+          "correct_answer": "A",
+          "explanation": "Q = (10 × 2 × 96500) / 64 = 30,156.25 C."
+        },
+        {
+          "question_number": 86,
+          "exam_reference": "2014:Q25",
+          "question": "How many Faradays of electricity are required to produce 0.25 moles of copper?",
+          "has_diagram": false,
+          "options": {
+            "A": "0.01F",
+            "B": "0.05F",
+            "C": "0.50F",
+            "D": "1.00F"
+          },
+          "correct_answer": "C",
+          "explanation": "0.25 × 2 = 0.50F."
+        },
+        {
+          "question_number": 87,
+          "exam_reference": "2014:Q35",
+          "question": "In the extraction of sodium from fused sodium chloride, the anode is made of platinum [or carbon] because",
+          "has_diagram": false,
+          "options": {
+            "A": "chlorine is formed at the anode",
+            "B": "sodium does not react with platinum",
+            "C": "chlorine does not react with platinum",
+            "D": "sodium is formed at the anode"
+          },
+          "correct_answer": "C",
+          "explanation": "Book key: C (inert electrode resists attack by chlorine)."
+        },
+        {
+          "question_number": 88,
+          "exam_reference": "2015:Q36",
+          "question": "The mass of copper deposited when a current of 2.0A is passed through a solution of a copper salt for 60 minutes is [Cu = 64, F = 96,500 C mol⁻¹]",
+          "has_diagram": false,
+          "options": {
+            "A": "4.78g",
+            "B": "0.04g",
+            "C": "2.39g",
+            "D": "9.55g"
+          },
+          "correct_answer": "C",
+          "explanation": "m = (64 × 2.0 × 3600) / (2 × 96500) = 2.39g."
+        },
+        {
+          "question_number": 89,
+          "exam_reference": "2015:Q49",
+          "question": "Calculate the mass of magnesium that would be deposited by 8 faradays of electricity. [Mg = 24]",
+          "has_diagram": false,
+          "options": {
+            "A": "96g",
+            "B": "48g",
+            "C": "72g",
+            "D": "120g"
+          },
+          "correct_answer": "A",
+          "explanation": "2F deposits 24g -> 8F deposits 4 × 24 = 96g."
+        }
+      ]
+    },
+    {
+      "chapter": 12,
+      "title": "ENERGY CHANGES IN CHEMICAL AND PHYSICAL CHANGES, ENTROPY, SPONTANEITY OF REACTION",
+      "total_questions": 71,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "1978:Q4",
+          "question": "When sodium chloride and metallic sodium are each dissolved in water,",
+          "has_diagram": false,
+          "options": {
+            "A": "both processes are exothermic",
+            "B": "both processes are endothermic",
+            "C": "the dissolution of metallic sodium is endothermic",
+            "D": "the dissolution of metallic sodium is exothermic",
+            "E": "the dissolution of sodium chloride is explosive"
+          },
+          "correct_answer": "D",
+          "explanation": "Na reacts violently and exothermically with water; NaCl dissolves endothermically."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "1978:Q12",
+          "question": "When heat is absorbed during a chemical reaction, the reaction is said to be",
+          "has_diagram": false,
+          "options": {
+            "A": "thermodynamic",
+            "B": "exothermic",
+            "C": "isothermal",
+            "D": "endothermic",
+            "E": "thermostatic"
+          },
+          "correct_answer": "D",
+          "explanation": "Absorption of heat defines an endothermic reaction."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "1979:Q37",
+          "question": "The reaction 3C(s) + 2Fe₂O₃(s) -> 4Fe(s) + 3CO₂(g), ΔH = -46.0 kJ is",
+          "has_diagram": false,
+          "options": {
+            "A": "adiabatic",
+            "B": "isobaric",
+            "C": "endothermic",
+            "D": "exothermic",
+            "E": "isothermic"
+          },
+          "correct_answer": "D",
+          "explanation": "Negative ΔH indicates an exothermic reaction."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "1980:Q48",
+          "question": "An endothermic reaction is one during which heat is ____ and can be represented by the symbol ____. Which of the following combinations accurately completes the definition?",
+          "has_diagram": false,
+          "options": {
+            "A": "liberated, -ΔH",
+            "B": "liberated, +ΔH",
+            "C": "absorbed, -ΔH",
+            "D": "absorbed, +ΔH",
+            "E": "absorbed, +ΔG"
+          },
+          "correct_answer": "D",
+          "explanation": "Endothermic: heat is absorbed, +ΔH."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "1981:Q24",
+          "question": "When sodium nitrite dissolves in water, ΔH is positive. This means that",
+          "has_diagram": false,
+          "options": {
+            "A": "the reaction is catalyzed",
+            "B": "the reaction is complete",
+            "C": "the reaction is exothermic",
+            "D": "the reaction is endothermic",
+            "E": "sodium nitrite is highly soluble in water"
+          },
+          "correct_answer": "D",
+          "explanation": "Positive ΔH means the process is endothermic."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "1982:Q17",
+          "question": "0.16g of methane when burnt raises the temperature of 100g of water by 40°C. What is the heat of combustion of methane if the specific heat capacity of water is 4.2 J g⁻¹ °C⁻¹? [CH₄ = 16]",
+          "has_diagram": false,
+          "options": {
+            "A": "1,160 kJ mol⁻¹",
+            "B": "1,180 kJ mol⁻¹",
+            "C": "1,560 kJ mol⁻¹",
+            "D": "1,600 kJ mol⁻¹",
+            "E": "1,680 kJ mol⁻¹"
+          },
+          "correct_answer": "E",
+          "explanation": "Q = 100 × 4.2 × 40 = 16,800 J for 0.01 mol -> 1 mol = 1,680 kJ mol⁻¹."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "1983:Q27",
+          "question": "In the reactions: I. H₂(g) + ½O₂(g) -> H₂O(l); ΔH = -286 kJ; II. C(s) + O₂(g) -> CO₂(g); ΔH = -406 kJ. These equations imply that",
+          "has_diagram": false,
+          "options": {
+            "A": "more heat is absorbed in (I)",
+            "B": "more heat is absorbed in (II)",
+            "C": "less heat is evolved in (I)",
+            "D": "reaction (II) proceeds faster than (I)",
+            "E": "reaction (I) proceeds faster than (II)"
+          },
+          "correct_answer": "C",
+          "explanation": "Both are exothermic; 286 kJ evolved in (I) is less than 406 kJ evolved in (II)."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "1983:Q46",
+          "question": "When sodium dioxonitrate(III) (NaNO₂) dissolves in water, ΔH is positive. The process of dissolution is",
+          "has_diagram": false,
+          "options": {
+            "A": "Exothermic",
+            "B": "Endothermic",
+            "C": "Isothermal",
+            "D": "Isomeric",
+            "E": "Hygroscopic"
+          },
+          "correct_answer": "B",
+          "explanation": "Positive ΔH -> endothermic."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "1984:Q16",
+          "question": "The diagram above (Fig. 3) shows the energy profile for the reaction A + B -> C + D. From this diagram, it is clear that the reaction is",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Energy profile for A + B -> C + D: the reactants sit at 60 kJ, the products at 40 kJ, and the curve passes over a peak between the two levels.",
+          "options": {
+            "A": "spontaneous",
+            "B": "isothermal",
+            "C": "adiabatic",
+            "D": "exothermic",
+            "E": "endothermic"
+          },
+          "correct_answer": "D",
+          "explanation": "ΔH = H_p - H_r = 40 - 60 = -20 kJ (exothermic)."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "1984:Q17",
+          "question": "In dilute solution, the heat of the reaction NaOH + HCl -> NaCl + H₂O is -57.3 kJ. Therefore the heat of the reaction 2NaOH + H₂SO₄ -> Na₂SO₄ + 2H₂O is",
+          "has_diagram": false,
+          "options": {
+            "A": "+28.65 kJ",
+            "B": "-28.65 kJ",
+            "C": "+57.3 kJ",
+            "D": "-114.6 kJ",
+            "E": "-229.2 kJ"
+          },
+          "correct_answer": "D",
+          "explanation": "2 moles of water are formed -> 2 × (-57.3) = -114.6 kJ."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "1985:Q30",
+          "question": "The energy change (ΔH) for the reaction CO(g) + ½O₂(g) -> CO₂(g) is [ΔH_f(CO) = -110.4 kJ mol⁻¹, ΔH_f(CO₂) = -393.3 kJ mol⁻¹]",
+          "has_diagram": false,
+          "options": {
+            "A": "-503.7 kJ",
+            "B": "+503.7 kJ",
+            "C": "-282.9 kJ",
+            "D": "+282.9 kJ",
+            "E": "+393.3 kJ"
+          },
+          "correct_answer": "C",
+          "explanation": "ΔH = -393.3 - (-110.4) = -282.9 kJ."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "1986:Q19",
+          "question": "20cm³ of 0.1 molar NH₄OH solution when neutralized with 20.05cm³ of 0.1M HCl liberated 102 Joules of heat. Calculate the heat of neutralization of NH₄OH.",
+          "has_diagram": false,
+          "options": {
+            "A": "-51.0 kJ mol⁻¹",
+            "B": "+57.3 kJ mol⁻¹",
+            "C": "+57.0 kJ mol⁻¹",
+            "D": "+51.0 kJ mol⁻¹"
+          },
+          "correct_answer": "A",
+          "explanation": "0.002 mol H₂O formed liberates 102 J -> 1 mol liberates 51,000 J = -51.0 kJ mol⁻¹."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "1987:Q26",
+          "question": "5g of ammonium trioxonitrate(V) on dissolution in water cooled its surrounding water and container by 1.6 kJ. What is the heat of solution of NH₄NO₃? [N = 14, O = 16, H = 1]",
+          "has_diagram": false,
+          "options": {
+            "A": "+51.4 kJ mol⁻¹",
+            "B": "+25.6 kJ mol⁻¹",
+            "C": "+12.9 kJ mol⁻¹",
+            "D": "-6.4 kJ mol⁻¹"
+          },
+          "correct_answer": "B",
+          "explanation": "NH₄NO₃ = 80g/mol -> (80/5) × 1.6 = +25.6 kJ mol⁻¹."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "1987:Q27",
+          "question": "Tetraoxosulphate(VI) acid is prepared using SO₃(g) + H₂O(l) -> H₂SO₄(l). Given heats of formation of SO₃(g), H₂O(l), and H₂SO₄(l) as -395, -286, and -811 kJ mol⁻¹ respectively, the enthalpy change is",
+          "has_diagram": false,
+          "options": {
+            "A": "-1032 kJ",
+            "B": "-130 kJ",
+            "C": "+130 kJ",
+            "D": "+1032 kJ"
+          },
+          "correct_answer": "B",
+          "explanation": "ΔH = -811 - (-395 - 286) = -130 kJ."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "1988:Q26",
+          "question": "The diagram above shows the reaction path of an exothermic reaction. The heat of reaction is represented by",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Reaction-path diagram for an exothermic reaction with the reactants at a higher energy level than the products; four labels I, II, III and IV mark different gaps, IV between the two levels.",
+          "options": {
+            "A": "I",
+            "B": "II",
+            "C": "III",
+            "D": "IV"
+          },
+          "correct_answer": "D",
+          "explanation": "IV represents ΔH = H_p - H_r."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "1988:Q27",
+          "question": "Which of the following statements is TRUE?",
+          "has_diagram": false,
+          "options": {
+            "A": "The dissolution of NaOH(s) in water is endothermic",
+            "B": "The heat of solution of NaOH(s) is positive",
+            "C": "The NaOH(s) gains heat from the surroundings",
+            "D": "The heat of solution of NaOH(s) is negative"
+          },
+          "correct_answer": "D",
+          "explanation": "Dissolution of NaOH is exothermic (ΔH is negative)."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "1989:Q26",
+          "question": "The above diagram gives the potential energy profile of the catalyzed and uncatalysed reactions of X(g) + Y(g) -> XY(g). Deduce the respective activation energies in kJ of the catalyzed and uncatalysed reverse reactions XY(g) -> X(g) + Y(g).",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Potential-energy profile for X(g) + Y(g) -> XY(g) drawn twice: the reactants sit at 100 kJ, the uncatalysed path rises to a peak at 600 kJ and the catalysed path to a peak at 400 kJ.",
+          "options": {
+            "A": "300, 500",
+            "B": "500, 300",
+            "C": "-300, -500",
+            "D": "-500, -300"
+          },
+          "correct_answer": "A",
+          "explanation": "Reverse catalyzed Ea = 400 - 100 = 300 kJ; uncatalysed Ea = 600 - 100 = 500 kJ."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "1989:Q27",
+          "question": "The combustion of ethene, C₂H₄, is given by C₂H₄ + 3O₂ -> 2CO₂ + 2H₂O; ΔH = -1428 kJ. If the molar heats of formation of water and carbon(IV) oxide are -286 kJ and -396 kJ respectively, calculate the molar heat of formation of ethene in kJ.",
+          "has_diagram": false,
+          "options": {
+            "A": "-2792",
+            "B": "+2792",
+            "C": "-64",
+            "D": "+64"
+          },
+          "correct_answer": "D",
+          "explanation": "-1428 = [2(-396) + 2(-286)] - x = -1364 - x => x = +64 kJ. (Book key prints 18A using +1428 instead of -1428)."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "1990:Q26",
+          "question": "Fe₂O₃(s) + 2Al(s) -> Al₂O₃(s) + 2Fe(s). If the heats of formation of Al₂O₃ and Fe₂O₃ are -1670 kJ mol⁻¹ and -822 kJ mol⁻¹ respectively, the enthalpy change in kJ for the reaction is",
+          "has_diagram": false,
+          "options": {
+            "A": "+2492",
+            "B": "+848",
+            "C": "-848",
+            "D": "-2492"
+          },
+          "correct_answer": "C",
+          "explanation": "ΔH = -1670 - (-822) = -848 kJ."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "1991:Q28",
+          "question": "1.1g of CaCl₂ dissolved in 50cm³ of water caused a rise in temperature of 3.4°C. The heat of reaction, ΔH, for CaCl₂ in kJ per mole is [Ca = 40, Cl = 35.5, specific heat of water = 4.18 J g⁻¹ K⁻¹]",
+          "has_diagram": false,
+          "options": {
+            "A": "-71.1",
+            "B": "-4.18",
+            "C": "+17.1",
+            "D": "+111.0"
+          },
+          "correct_answer": "A",
+          "explanation": "Q = 50 × 4.18 × 3.4 = 710.6 J for 1.1/111 = 0.00991 mol -> -71.7 ≈ -71.1 kJ mol⁻¹."
+        },
+        {
+          "question_number": 21,
+          "exam_reference": "1992:Q26",
+          "question": "In which of the following is the entropy change positive?",
+          "has_diagram": false,
+          "options": {
+            "A": "H₂O(l) -> H₂O(g)",
+            "B": "Cu²⁺(aq) + Fe(s) -> Fe²⁺(aq) + Cu(s)",
+            "C": "N₂(g) + 3H₂(g) -> 2NH₃(g)",
+            "D": "2HCl(s) -> H₂(g) + Cl₂(g)"
+          },
+          "correct_answer": "A",
+          "explanation": "Liquid to gas (vaporization) greatly increases disorder (+ΔS)."
+        },
+        {
+          "question_number": 22,
+          "exam_reference": "1993:Q26",
+          "question": "A reaction takes place spontaneously if",
+          "has_diagram": false,
+          "options": {
+            "A": "ΔG = 0",
+            "B": "ΔS < 0 and ΔH > 0",
+            "C": "ΔH < TΔS",
+            "D": "ΔG > 0"
+          },
+          "correct_answer": "C",
+          "explanation": "Spontaneity requires ΔG = ΔH - TΔS < 0, i.e., ΔH < TΔS."
+        },
+        {
+          "question_number": 23,
+          "exam_reference": "1993:Q27",
+          "question": "The standard enthalpies of formation of CO₂(g), H₂O(g) and CO(g) in kJ mol⁻¹ are -394, -242 and -110 respectively. What is the standard enthalpy change for the reaction CO(g) + H₂O(g) -> CO₂(g) + H₂(g)?",
+          "has_diagram": false,
+          "options": {
+            "A": "-42 kJ mol⁻¹",
+            "B": "+42 kJ mol⁻¹",
+            "C": "-262 kJ mol⁻¹",
+            "D": "+262 kJ mol⁻¹"
+          },
+          "correct_answer": "A",
+          "explanation": "ΔH = -394 - (-110 - 242) = -42 kJ mol⁻¹."
+        },
+        {
+          "question_number": 24,
+          "exam_reference": "1994:Q26",
+          "question": "The ΔH for the reaction represented by the energy profile above is",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Energy profile of a reaction with the reactants at 50 kJ mol⁻¹ and the products at 100 kJ mol⁻¹, separated by an activation peak.",
+          "options": {
+            "A": "-100 kJ mol⁻¹",
+            "B": "+100 kJ mol⁻¹",
+            "C": "+50 kJ mol⁻¹",
+            "D": "-50 kJ mol⁻¹"
+          },
+          "correct_answer": "C",
+          "explanation": "ΔH = 100 - 50 = +50 kJ mol⁻¹."
+        },
+        {
+          "question_number": 25,
+          "exam_reference": "1994:Q29",
+          "question": "In the diagram above, the activation energy is represented by",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Energy profile labelled x at the reactant level, y at the peak of the activated complex and z at the product level.",
+          "options": {
+            "A": "y - x",
+            "B": "x",
+            "C": "x - z",
+            "D": "y"
+          },
+          "correct_answer": "A",
+          "explanation": "Activation energy Ea = H(activated complex) - H(reactants) = y - x."
+        },
+        {
+          "question_number": 26,
+          "exam_reference": "1995:Q29",
+          "question": "Which of the following processes leads to an increase in entropy?",
+          "has_diagram": false,
+          "options": {
+            "A": "Mixing a sample of NaCl and sand",
+            "B": "Condensation of water vapour",
+            "C": "Boiling a sample of water",
+            "D": "Cooling a saturated solution"
+          },
+          "correct_answer": "C",
+          "explanation": "Boiling converts liquid to gas, causing a sharp increase in entropy."
+        },
+        {
+          "question_number": 27,
+          "exam_reference": "1995:Q32",
+          "question": "Use the diagram above (N₂ + 3H₂ -> 2NH₃, paths I and II) to answer questions 27 and 28. The activation energy of the uncatalysed reaction is",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Energy profile for N₂ + 3H₂ -> 2NH₃ with two paths: path I has the higher activation hump of height x, path II the lower hump of height y.",
+          "options": {
+            "A": "x",
+            "B": "x + y",
+            "C": "x - y",
+            "D": "y"
+          },
+          "correct_answer": "A",
+          "explanation": "Path I (higher peak) is the uncatalysed reaction with activation energy x."
+        },
+        {
+          "question_number": 28,
+          "exam_reference": "1995:Q33",
+          "question": "From the same diagram above, it can be deduced that the rate of the reaction",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "The same two-path energy profile for N₂ + 3H₂ -> 2NH₃: path I has the higher activation hump, path II the lower one.",
+          "options": {
+            "A": "for path I is higher than path II",
+            "B": "for path II is higher than path I",
+            "C": "is the same for both paths at all temperatures",
+            "D": "depends on the values of both x and y at all pressures"
+          },
+          "correct_answer": "B",
+          "explanation": "Lower activation energy in catalyzed path II yields a faster reaction rate."
+        },
+        {
+          "question_number": 29,
+          "exam_reference": "1997:Q25",
+          "question": "2SO₂(g) + O₂(g) -> 2SO₃(g). In the reaction above, the standard heats of formation of SO₂(g) and SO₃(g) are -297 kJ mol⁻¹ and -396 kJ mol⁻¹ respectively. The heat change of the reaction is",
+          "has_diagram": false,
+          "options": {
+            "A": "-99 kJ mol⁻¹",
+            "B": "-198 kJ mol⁻¹",
+            "C": "+198 kJ mol⁻¹",
+            "D": "+683 kJ mol⁻¹"
+          },
+          "correct_answer": "B",
+          "explanation": "For 2 mol SO₃: 2(-396) - 2(-297) = -198 kJ (or -99 kJ per mol of SO₃; book key: A)."
+        },
+        {
+          "question_number": 30,
+          "exam_reference": "1997:Q26",
+          "question": "½N₂(g) + ½O₂(g) -> NO(g); ΔH° = +89 kJ mol⁻¹. If the entropy change for the reaction above at 25°C is 11.8 J K⁻¹ mol⁻¹, calculate the change in free energy, ΔG°, at 25°C.",
+          "has_diagram": false,
+          "options": {
+            "A": "88.71 kJ",
+            "B": "85.48 kJ",
+            "C": "-204.00 kJ",
+            "D": "-3427.40 kJ"
+          },
+          "correct_answer": "B",
+          "explanation": "ΔG° = 89 - (298 × 0.0118) = 85.48 kJ."
+        },
+        {
+          "question_number": 31,
+          "exam_reference": "1998:Q26",
+          "question": "The reaction that is accompanied by a decrease in entropy when carried out at constant temperature is",
+          "has_diagram": false,
+          "options": {
+            "A": "N₂O₄(g) -> 2NO₂(g)",
+            "B": "N₂(g) + 3H₂(g) -> 2NH₃(g)",
+            "C": "CaCO₃(s) -> CaO(s) + CO₂(g)",
+            "D": "2N₂H₄(l) + N₂O₄(l) -> 3N₂(g) + 4H₂O(l)"
+          },
+          "correct_answer": "B",
+          "explanation": "4 moles of gas decrease to 2 moles of gas -> decrease in entropy."
+        },
+        {
+          "question_number": 32,
+          "exam_reference": "1998:Q27",
+          "question": "32g of anhydrous copper(II) tetraoxosulphate(VI) dissolved in 1dm³ of water generated 13.0 kJ of heat. The heat of solution is [Cu = 64, S = 32, O = 16]",
+          "has_diagram": false,
+          "options": {
+            "A": "26.0 kJ mol⁻¹",
+            "B": "65.0 kJ mol⁻¹",
+            "C": "130.0 kJ mol⁻¹",
+            "D": "260.0 kJ mol⁻¹"
+          },
+          "correct_answer": "B",
+          "explanation": "32/160 = 0.2 mol -> 13.0 / 0.2 = 65.0 kJ mol⁻¹."
+        },
+        {
+          "question_number": 33,
+          "exam_reference": "1998:Q29",
+          "question": "In the diagram above [2PQ -> P₂Q₂], the activation energy for the backward reaction is",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Energy profile for 2PQ -> P₂Q₂: the reactant level, an activation peak at 40 kJ and the product level at 15 kJ.",
+          "options": {
+            "A": "+5 kJ",
+            "B": "+15 kJ",
+            "C": "+25 kJ",
+            "D": "+30 kJ"
+          },
+          "correct_answer": "C",
+          "explanation": "Backward Ea = 40 - 15 = +25 kJ."
+        },
+        {
+          "question_number": 34,
+          "exam_reference": "1999:Q25",
+          "question": "RS(aq) + HF(aq) -> RF(aq) + HS(aq); ΔH = -65.7 kJ mol⁻¹. From the equation above, it can be deduced that",
+          "has_diagram": false,
+          "options": {
+            "A": "the heat content of the reactants is lower than that of the products",
+            "B": "the heat content of the reactants is higher than that of the products",
+            "C": "the reaction is slow",
+            "D": "a large amount of heat is absorbed"
+          },
+          "correct_answer": "B",
+          "explanation": "Negative ΔH means H_reactants > H_products."
+        },
+        {
+          "question_number": 35,
+          "exam_reference": "1999:Q30",
+          "question": "The entropy and enthalpy of a system are a measure of",
+          "has_diagram": false,
+          "options": {
+            "A": "degree of disorderliness and heat content respectively",
+            "B": "heat content and degree of disorderliness respectively",
+            "C": "heat content of a system only",
+            "D": "degree of disorderliness only"
+          },
+          "correct_answer": "A",
+          "explanation": "Entropy measures disorder; enthalpy measures heat content."
+        },
+        {
+          "question_number": 36,
+          "exam_reference": "2000:Q22",
+          "question": "Hydration of ions in solution is associated with",
+          "has_diagram": false,
+          "options": {
+            "A": "absorption of heat",
+            "B": "reduction of heat",
+            "C": "liberation of heat",
+            "D": "conduction of heat"
+          },
+          "correct_answer": "C",
+          "explanation": "Hydration energy is always exothermic (liberation of heat)."
+        },
+        {
+          "question_number": 37,
+          "exam_reference": "2000:Q36",
+          "question": "0.46g of ethanol when burned raised the temperature of 50g water by 14.3K. Calculate the heat of combustion of ethanol. [C = 12, O = 16, H = 1, Specific heat capacity of water = 4.2 J g⁻¹ K⁻¹]",
+          "has_diagram": false,
+          "options": {
+            "A": "-3000 kJ mol⁻¹",
+            "B": "-300 kJ mol⁻¹",
+            "C": "+300 kJ mol⁻¹",
+            "D": "+3000 kJ mol⁻¹"
+          },
+          "correct_answer": "B",
+          "explanation": "Q = 50 × 4.2 × 14.3 = 3003 J for 0.01 mol -> -300.3 ≈ -300 kJ mol⁻¹."
+        },
+        {
+          "question_number": 38,
+          "exam_reference": "2001:Q28",
+          "question": "C(s) + 2S(g) -> CS₂(g); ΔH = +89 kJ mol⁻¹. The chemical equation above implies that",
+          "has_diagram": false,
+          "options": {
+            "A": "each of carbon and sulphur has 89 kJ of energy",
+            "B": "both carbon and sulphur contribute 89 kJ of energy",
+            "C": "89 kJ of energy is released",
+            "D": "89 kJ of energy is absorbed"
+          },
+          "correct_answer": "D",
+          "explanation": "+89 kJ means 89 kJ of energy is absorbed (endothermic)."
+        },
+        {
+          "question_number": 39,
+          "exam_reference": "2001:Q31",
+          "question": "When ΔH is negative, a reaction is said to be",
+          "has_diagram": false,
+          "options": {
+            "A": "Ionic",
+            "B": "Reversible",
+            "C": "Exothermic",
+            "D": "Endothermic"
+          },
+          "correct_answer": "C",
+          "explanation": "Negative ΔH = exothermic."
+        },
+        {
+          "question_number": 40,
+          "exam_reference": "2001:Q34",
+          "question": "NH₃(g) + HCl(g) -> NH₄Cl(s). The entropy change in the system above is",
+          "has_diagram": false,
+          "options": {
+            "A": "negative",
+            "B": "indeterminate",
+            "C": "positive",
+            "D": "zero"
+          },
+          "correct_answer": "A",
+          "explanation": "Two gases forming a solid drastically decreases disorder -> negative ΔS."
+        },
+        {
+          "question_number": 41,
+          "exam_reference": "2002:Q44",
+          "question": "Which of the following equations shows that a reaction is in equilibrium?",
+          "has_diagram": false,
+          "options": {
+            "A": "ΔG = 0",
+            "B": "ΔG > 0",
+            "C": "ΔG < 0",
+            "D": "ΔG = ΔH - TΔS"
+          },
+          "correct_answer": "A",
+          "explanation": "At equilibrium, ΔG = 0."
+        },
+        {
+          "question_number": 42,
+          "exam_reference": "2002:Q49",
+          "question": "When dissolved in water, NaOH flakes show",
+          "has_diagram": false,
+          "options": {
+            "A": "an exothermic change",
+            "B": "an endothermic change",
+            "C": "a rapid reaction",
+            "D": "a slow reaction"
+          },
+          "correct_answer": "A",
+          "explanation": "Dissolution of NaOH releases heat (exothermic)."
+        },
+        {
+          "question_number": 43,
+          "exam_reference": "2003:Q28",
+          "question": "CO(g) + H₂O(g) -> CO₂(g) + H₂(g). From the reaction above, calculate the standard heat change if the standard enthalpies of formation of CO₂(g), H₂O(g) and CO(g) in kJ mol⁻¹ are -394, -242 and -110 respectively.",
+          "has_diagram": false,
+          "options": {
+            "A": "-262 kJ mol⁻¹",
+            "B": "-42 kJ mol⁻¹",
+            "C": "+42 kJ mol⁻¹",
+            "D": "+262 kJ mol⁻¹"
+          },
+          "correct_answer": "B",
+          "explanation": "See Q23. -42 kJ mol⁻¹."
+        },
+        {
+          "question_number": 44,
+          "exam_reference": "2003:Q29",
+          "question": "When sugar is dissolved in tea, the reaction is always accompanied by",
+          "has_diagram": false,
+          "options": {
+            "A": "positive entropy change",
+            "B": "negative entropy change",
+            "C": "no entropy change",
+            "D": "a minimum entropy change"
+          },
+          "correct_answer": "A",
+          "explanation": "Dissolving a solid in a liquid increases particle randomness (+ΔS)."
+        },
+        {
+          "question_number": 45,
+          "exam_reference": "2004:Q27",
+          "question": "2CO + O₂ -> 2CO₂. Given that ΔH_f[CO] is -110.4 kJ mol⁻¹ and ΔH_f[CO₂] is -393.0 kJ mol⁻¹, the energy change for the reaction [per mole of CO₂] is",
+          "has_diagram": false,
+          "options": {
+            "A": "-503.7 kJ",
+            "B": "-282.6 kJ",
+            "C": "+282.6 kJ",
+            "D": "+503.7 kJ"
+          },
+          "correct_answer": "B",
+          "explanation": "-393.0 - (-110.4) = -282.6 kJ (per mol). (Book key prints A by typo)."
+        },
+        {
+          "question_number": 46,
+          "exam_reference": "2004:Q28",
+          "question": "Which of the following hydrogen halides has the highest entropy value?",
+          "has_diagram": false,
+          "options": {
+            "A": "HF",
+            "B": "HCl",
+            "C": "HBr",
+            "D": "HI"
+          },
+          "correct_answer": "D",
+          "explanation": "HI has the highest molar mass and weakest intermolecular forces, hence the highest standard entropy."
+        },
+        {
+          "question_number": 47,
+          "exam_reference": "2005:Q44",
+          "question": "When iron is exposed to moisture and it rusts, the value of ΔG for the reaction is",
+          "has_diagram": false,
+          "options": {
+            "A": "positive",
+            "B": "negative",
+            "C": "zero",
+            "D": "neutral"
+          },
+          "correct_answer": "B",
+          "explanation": "Rusting is a spontaneous process -> ΔG is negative."
+        },
+        {
+          "question_number": 48,
+          "exam_reference": "2005:Q45",
+          "question": "2H₂ + O₂ -> 2H₂O; ΔH = -571 kJ. In the equation above, how much heat will be liberated if 12.0g of hydrogen is burnt in excess oxygen?",
+          "has_diagram": false,
+          "options": {
+            "A": "-1713 kJ",
+            "B": "+1142 kJ",
+            "C": "-571 kJ",
+            "D": "-1142 kJ"
+          },
+          "correct_answer": "A",
+          "explanation": "4g H₂ liberates 571 kJ -> 12g liberates 3 × (-571) = -1713 kJ."
+        },
+        {
+          "question_number": 49,
+          "exam_reference": "2006:Q25",
+          "question": "H₂(g) + Br₂(g) -> 2HBr(g). The reaction above is carried out at 25°C. If ΔH is -72 kJ mol⁻¹ and ΔS is -106 J mol⁻¹ K⁻¹, the reaction will",
+          "has_diagram": false,
+          "options": {
+            "A": "proceed spontaneously at lower temperatures",
+            "B": "not proceed spontaneously at the given temperature",
+            "C": "proceed spontaneously at the given temperature",
+            "D": "be at equilibrium at the given temperature"
+          },
+          "correct_answer": "C",
+          "explanation": "ΔG = -72000 - 298(-106) = -40,412 J (< 0) -> spontaneous at 25°C."
+        },
+        {
+          "question_number": 50,
+          "exam_reference": "2006:Q26",
+          "question": "If the heat of combustion of hydrogen is -285.8 kJ, what is the heat of formation of water?",
+          "has_diagram": false,
+          "options": {
+            "A": "-285.8 kJ",
+            "B": "-571.6 kJ",
+            "C": "+571.6 kJ",
+            "D": "+285.8 kJ"
+          },
+          "correct_answer": "A",
+          "explanation": "H₂ + ½O₂ -> H₂O represents both combustion of 1 mol H₂ and formation of 1 mol H₂O -> -285.8 kJ."
+        },
+        {
+          "question_number": 51,
+          "exam_reference": "2007:Q24",
+          "question": "Dissolving some pellets of NaOH in water would result in",
+          "has_diagram": false,
+          "options": {
+            "A": "a decrease in the entropy of the solution",
+            "B": "a lowering of the temperature of the solution",
+            "C": "an increase in the entropy of the solution",
+            "D": "a decrease in the temperature and entropy of the solution"
+          },
+          "correct_answer": "C",
+          "explanation": "Dissolution of solid NaOH into mobile ions increases entropy."
+        },
+        {
+          "question_number": 52,
+          "exam_reference": "2007:Q25",
+          "question": "C₂H₄(g) + H₂(g) -> C₂H₆(g); ΔH = -137 kJ mol⁻¹. The reaction represented above is",
+          "has_diagram": false,
+          "options": {
+            "A": "endothermic",
+            "B": "exothermic",
+            "C": "in equilibrium",
+            "D": "non-spontaneous"
+          },
+          "correct_answer": "B",
+          "explanation": "Negative ΔH -> exothermic."
+        },
+        {
+          "question_number": 53,
+          "exam_reference": "2007:Q26",
+          "question": "In the diagram above [A + B -> C + D], the respective activation energies for the catalyzed and uncatalysed reactions in kJ are",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Energy profile for A + B -> C + D with the reactants at 15 kJ, an uncatalysed peak at 50 kJ and a catalysed peak at 45 kJ.",
+          "options": {
+            "A": "50 and 45",
+            "B": "45 and 50",
+            "C": "40 and 45",
+            "D": "30 and 35"
+          },
+          "correct_answer": "D",
+          "explanation": "Catalyzed Ea = 45 - 15 = 30 kJ; uncatalysed Ea = 50 - 15 = 35 kJ."
+        },
+        {
+          "question_number": 54,
+          "exam_reference": "2008:Q26",
+          "question": "NH₃(g) + HCl(g) -> NH₄Cl(s). The entropy change in the system above is",
+          "has_diagram": false,
+          "options": {
+            "A": "positive",
+            "B": "zero",
+            "C": "negative",
+            "D": "indeterminate"
+          },
+          "correct_answer": "C",
+          "explanation": "See Q40. Negative."
+        },
+        {
+          "question_number": 55,
+          "exam_reference": "2008:Q27",
+          "question": "Which of the following reactions is endothermic?",
+          "has_diagram": false,
+          "options": {
+            "A": "C(s) + O₂(g) -> CO₂(g)",
+            "B": "CaO(s) + H₂O(l) -> Ca(OH)₂(s)",
+            "C": "C(s) + H₂O(g) -> CO(g) + H₂(g)",
+            "D": "HCl(aq) + NaOH(aq) -> NaCl(aq) + H₂O(l)"
+          },
+          "correct_answer": "C",
+          "explanation": "Production of water gas (steam over red-hot coke) is endothermic."
+        },
+        {
+          "question_number": 56,
+          "exam_reference": "2009:Q25",
+          "question": "C(s) + H₂O(g) -> H₂(g) + CO(g). ΔG for the reaction above at 1300K is -43 kJ. At this temperature, the reaction is",
+          "has_diagram": false,
+          "options": {
+            "A": "not feasible",
+            "B": "at equilibrium",
+            "C": "feasible",
+            "D": "exothermic"
+          },
+          "correct_answer": "C",
+          "explanation": "Negative ΔG means the reaction is feasible (spontaneous)."
+        },
+        {
+          "question_number": 57,
+          "exam_reference": "2009:Q26",
+          "question": "Two equal bulbs, one containing ammonia and the other nitrogen, are opened mouth-to-mouth to each other at room temperature. The entropy in the mixture of gases is likely to",
+          "has_diagram": false,
+          "options": {
+            "A": "remain unchanged",
+            "B": "increase",
+            "C": "decrease",
+            "D": "become zero"
+          },
+          "correct_answer": "B",
+          "explanation": "Mixing of two gases increases disorder (entropy increases)."
+        },
+        {
+          "question_number": 58,
+          "exam_reference": "2010:Q26",
+          "question": "In which of the following is the entropy change positive?",
+          "has_diagram": false,
+          "options": {
+            "A": "reaction between an acid and a base",
+            "B": "addition of concentrated acid to water",
+            "C": "dissolution of sodium metal in water",
+            "D": "thermal dissociation of ammonium chloride"
+          },
+          "correct_answer": "D",
+          "explanation": "NH₄Cl(s) -> NH₃(g) + HCl(g) converts a solid into two gases (large positive ΔS)."
+        },
+        {
+          "question_number": 59,
+          "exam_reference": "2010:Q27",
+          "question": "If a reaction is exothermic and there is a great disorder, it means that",
+          "has_diagram": false,
+          "options": {
+            "A": "the reaction is in a state of equilibrium",
+            "B": "there will be a large increase in free energy",
+            "C": "there will be a large decrease in free energy",
+            "D": "the reaction is static"
+          },
+          "correct_answer": "C",
+          "explanation": "-ΔH and +ΔS make ΔG = ΔH - TΔS strongly negative (large decrease in free energy)."
+        },
+        {
+          "question_number": 60,
+          "exam_reference": "2011:Q26",
+          "question": "In the diagram above, X is the",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Energy profile of a reaction with the reactant level and the product level marked and the gap between them labelled X.",
+          "options": {
+            "A": "enthalpy change",
+            "B": "activation energy",
+            "C": "activated complex",
+            "D": "enthalpy"
+          },
+          "correct_answer": "A",
+          "explanation": "X = H_p - H_r = ΔH (enthalpy change)."
+        },
+        {
+          "question_number": 61,
+          "exam_reference": "2011:Q29",
+          "question": "A chemical reaction in which the hydration energy is greater than the lattice energy is referred to as",
+          "has_diagram": false,
+          "options": {
+            "A": "an endothermic reaction",
+            "B": "an exothermic reaction",
+            "C": "a reversible reaction",
+            "D": "a spontaneous reaction"
+          },
+          "correct_answer": "B",
+          "explanation": "When exothermic hydration energy exceeds endothermic lattice energy, net dissolution is exothermic."
+        },
+        {
+          "question_number": 62,
+          "exam_reference": "2012:Q26",
+          "question": "CO(g) + H₂O(g) -> CO₂(g) + H₂(g). Calculate the standard heat change of the reaction above, if the standard enthalpies of formation of CO₂(g), H₂O(g) and CO(g) in kJ mol⁻¹ are -394, -242 and -110 respectively.",
+          "has_diagram": false,
+          "options": {
+            "A": "+262 kJ mol⁻¹",
+            "B": "-262 kJ mol⁻¹",
+            "C": "+42 kJ mol⁻¹",
+            "D": "-42 kJ mol⁻¹"
+          },
+          "correct_answer": "D",
+          "explanation": "See Q23. -42 kJ mol⁻¹."
+        },
+        {
+          "question_number": 63,
+          "exam_reference": "2012:Q27",
+          "question": "An increase in entropy can best be illustrated by",
+          "has_diagram": false,
+          "options": {
+            "A": "mixing of gases",
+            "B": "freezing of water",
+            "C": "the condensation of vapour",
+            "D": "solidifying candle wax"
+          },
+          "correct_answer": "A",
+          "explanation": "Mixing of gases increases randomness/entropy."
+        },
+        {
+          "question_number": 64,
+          "exam_reference": "2013:Q26",
+          "question": "In an endothermic reaction, if there is a loss in entropy, the reaction will",
+          "has_diagram": false,
+          "options": {
+            "A": "be at equilibrium",
+            "B": "be indeterminate",
+            "C": "be spontaneous",
+            "D": "not be spontaneous"
+          },
+          "correct_answer": "D",
+          "explanation": "+ΔH and -ΔS always give +ΔG -> non-spontaneous at all temperatures."
+        },
+        {
+          "question_number": 65,
+          "exam_reference": "2013:Q27",
+          "question": "The minimum amount of energy required for a reaction to take place is",
+          "has_diagram": false,
+          "options": {
+            "A": "kinetic energy",
+            "B": "lattice energy",
+            "C": "ionization energy",
+            "D": "activation energy"
+          },
+          "correct_answer": "D",
+          "explanation": "Activation energy is the minimum energy barrier needed for effective collisions."
+        },
+        {
+          "question_number": 66,
+          "exam_reference": "2013:Q28",
+          "question": "In the graph above, the activation energy of the catalyzed reaction is",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Energy profile showing a catalysed and an uncatalysed path: the reactant level sits at 100 kJ and the catalysed peak at 200 kJ.",
+          "options": {
+            "A": "200 kJ",
+            "B": "100 kJ",
+            "C": "300 kJ",
+            "D": "250 kJ"
+          },
+          "correct_answer": "B",
+          "explanation": "Ea = 200 - 100 = 100 kJ."
+        },
+        {
+          "question_number": 67,
+          "exam_reference": "2014:Q26",
+          "question": "Z in the diagram above [A + B -> C + D] represents",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Energy profile for A + B -> C + D with the reactant level, an activation peak and the product level; the gap between reactants and products is labelled Z.",
+          "options": {
+            "A": "activation energy",
+            "B": "free energy",
+            "C": "entropy of reaction",
+            "D": "heat of reaction"
+          },
+          "correct_answer": "D",
+          "explanation": "Z is the energy difference between products and reactants (heat of reaction, ΔH)."
+        },
+        {
+          "question_number": 68,
+          "exam_reference": "2014:Q27",
+          "question": "If the change in free energy of a system is -899 J mol⁻¹ and the entropy change is 10 J mol⁻¹ K⁻¹ at 25°C, calculate the enthalpy change.",
+          "has_diagram": false,
+          "options": {
+            "A": "-2081 J mol⁻¹",
+            "B": "-649 J mol⁻¹",
+            "C": "+649 J mol⁻¹",
+            "D": "+2081 J mol⁻¹"
+          },
+          "correct_answer": "D",
+          "explanation": "ΔH = ΔG + TΔS = -899 + 298(10) = +2081 J mol⁻¹ (printed +208 in option D)."
+        },
+        {
+          "question_number": 69,
+          "exam_reference": "2015:Q13",
+          "question": "PCl₅(g) ⇌ PCl₃(g) + Cl₂(g); ΔH = +ve. In the reaction above, the forward reaction is favoured by",
+          "has_diagram": false,
+          "options": {
+            "A": "decreasing the size of the containing vessel",
+            "B": "increasing the pressure",
+            "C": "adding a catalyst",
+            "D": "increasing the temperature"
+          },
+          "correct_answer": "D",
+          "explanation": "Endothermic forward reaction (+ΔH) is favoured by increasing temperature."
+        },
+        {
+          "question_number": 70,
+          "exam_reference": "2015:Q28",
+          "question": "A chemical reaction with entropy change of 20 J K⁻¹ and free energy change +55,000 J occurred at -23°C. Calculate the enthalpy change.",
+          "has_diagram": false,
+          "options": {
+            "A": "55,460 J",
+            "B": "44,540 J",
+            "C": "50,000 J",
+            "D": "60,000 J"
+          },
+          "correct_answer": "D",
+          "explanation": "T = -23 + 273 = 250 K. ΔH = 55000 + 250(20) = 60,000 J."
+        },
+        {
+          "question_number": 71,
+          "exam_reference": "2015:Q33",
+          "question": "The bond-breaking energies in an endothermic reaction are usually",
+          "has_diagram": false,
+          "options": {
+            "A": "equal to the bond-forming energies",
+            "B": "more than the bond-forming energies",
+            "C": "less than the bond-forming energies",
+            "D": "double the bond-forming energies"
+          },
+          "correct_answer": "B",
+          "explanation": "More energy is absorbed breaking bonds than released forming new bonds -> net endothermic."
+        }
+      ]
+    }
+  ]
+}

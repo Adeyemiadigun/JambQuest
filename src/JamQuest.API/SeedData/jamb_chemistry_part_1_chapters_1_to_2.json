@@ -1,0 +1,1644 @@
+{
+  "book": "Jamb Series Remix - Past Questions and Answers on Chemistry",
+  "author": "Sam O. Adedara",
+  "part": 1,
+  "part_title": "Nature of Matter & Chemical Laws",
+  "chapters_included": [
+    1,
+    2
+  ],
+  "total_chapters": 2,
+  "total_questions": 113,
+  "chapters": [
+    {
+      "chapter": 1,
+      "title": "NATURE OF MATTER, SEPARATION OF MIXTURES",
+      "total_questions": 54,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "1978:Q7",
+          "question": "A small quantity of solid ammonium chloride (NH₄Cl) was heated gently in a test-tube; the solid gradually disappeared to produce a mixture of two gases. Later a white cloudy deposit was observed on the cooler part of the test tube. The ammonium chloride is said to have undergone",
+          "has_diagram": false,
+          "options": {
+            "A": "distillation",
+            "B": "sublimation",
+            "C": "precipitation",
+            "D": "evaporation",
+            "E": "decomposition"
+          },
+          "correct_answer": "B",
+          "explanation": "A solid sublimes when it turns directly into a gas on heating and reforms as a solid on cooling."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "1978:Q39",
+          "question": "Which of the following changes is physical?",
+          "has_diagram": false,
+          "options": {
+            "A": "adding iron filings to aerated water",
+            "B": "adding sodium metal to water",
+            "C": "cooling a solution of iron(II) sulphate to obtain the hydrated salt",
+            "D": "cooling water to obtain ice",
+            "E": "burning domestic gas (Utilgas)"
+          },
+          "correct_answer": "D",
+          "explanation": "Cooling water to obtain ice is a simple change of state (physical change)."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "1978:Q40",
+          "question": "By means of filtration, one component can be obtained pure from an aqueous mixture of sodium chloride and",
+          "has_diagram": false,
+          "options": {
+            "A": "potassium nitrate",
+            "B": "sand",
+            "C": "lead nitrate",
+            "D": "sugar (glucose)",
+            "E": "starch"
+          },
+          "correct_answer": "B",
+          "explanation": "Sand is insoluble in water and can be filtered off pure from aqueous NaCl."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "1979:Q9",
+          "question": "Methanoic acid mixes with water in all proportions and has the same boiling point as water. Which of the following methods would you adopt to obtain pure water from a mixture of sand, water and methanoic acid?",
+          "has_diagram": false,
+          "options": {
+            "A": "fractional distillation",
+            "B": "filtration followed by distillation",
+            "C": "neutralization with sodium hydroxide followed by distillation",
+            "D": "neutralization with sodium hydroxide followed by filtration",
+            "E": "esterification with ethanol followed by distillation"
+          },
+          "correct_answer": "C",
+          "explanation": "Neutralizing methanoic acid with NaOH forms non-volatile sodium methanoate (HCOONa), allowing pure water to be distilled off."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "1979:Q44",
+          "question": "One of the following techniques can be used to show that chlorophyll pigment is a mixture of chemical compounds and not a single coloured compound:",
+          "has_diagram": false,
+          "options": {
+            "A": "crystallization",
+            "B": "hydrolysis",
+            "C": "sublimation",
+            "D": "filtration",
+            "E": "chromatography"
+          },
+          "correct_answer": "E",
+          "explanation": "Chromatography separates coloured components of a mixture into distinct spots."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "1980:Q1",
+          "question": "In an attempt to remove sugar from a beaker containing a quantity of sand and sugar, 2M ammonium chloride solution was accidentally added instead of water. Which of the following methods could be used to remove ammonium chloride from the mixture?",
+          "has_diagram": false,
+          "options": {
+            "A": "fractional distillation",
+            "B": "crystallization",
+            "C": "filtration followed by sublimation",
+            "D": "evaporation followed by sublimation",
+            "E": "decantation followed by sublimation"
+          },
+          "correct_answer": "D",
+          "explanation": "Evaporation drives off water, and subsequent gentle heating sublimes off the ammonium chloride."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "1981:Q40",
+          "question": "Which of the following compounds and elements would sublime on exposure to the atmosphere?",
+          "has_diagram": false,
+          "options": {
+            "A": "Ice",
+            "B": "sulphur",
+            "C": "phosphorus",
+            "D": "iodine",
+            "E": "potassium iodide"
+          },
+          "correct_answer": "D",
+          "explanation": "Solid iodine sublimes directly into iodine vapour."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "1982:Q18",
+          "question": "Which of the following processes does NOT lead to a chemical change?",
+          "has_diagram": false,
+          "options": {
+            "A": "stirring iron in tetraoxosulphate(VI) acid",
+            "B": "stirring sodium carbonate in water",
+            "C": "stirring glucose in conc. tetraoxosulphate(VI) acid",
+            "D": "mixing tetraoxosulphate(VI) acid with potassium carbonate",
+            "E": "titrating an acid against a base"
+          },
+          "correct_answer": "B",
+          "explanation": "Dissolving sodium carbonate in water is a physical process; all others form new substances."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "1983:Q11",
+          "question": "A mixture of common salt, ammonium chloride and barium sulphate can best be separated by",
+          "has_diagram": false,
+          "options": {
+            "A": "addition of water followed by filtration then sublimation",
+            "B": "addition of water followed by sublimation then filtration",
+            "C": "sublimation followed by addition of water then filtration",
+            "D": "fractional distillation",
+            "E": "fractional crystallization."
+          },
+          "correct_answer": "C",
+          "explanation": "Sublimation removes NH₄Cl; adding water dissolves NaCl while insoluble BaSO₄ is filtered off."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "1984:Q1",
+          "question": "Sodium chloride may be obtained from brine by",
+          "has_diagram": false,
+          "options": {
+            "A": "titration",
+            "B": "decantation",
+            "C": "distillation",
+            "D": "evaporation",
+            "E": "sublimation"
+          },
+          "correct_answer": "D",
+          "explanation": "NaCl is heat-stable and can be recovered from brine by evaporation to dryness."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "1985:Q5",
+          "question": "In an experiment, which of the following observations would suggest that a solid sample is a mixture? The",
+          "has_diagram": false,
+          "options": {
+            "A": "solid can be ground to a fine powder",
+            "B": "density of the solid is 2.25 g dm⁻³",
+            "C": "solid begins to melt at 573K but is not completely melted until 648K",
+            "D": "solid absorbs moisture from the atmosphere and turns into a liquid",
+            "E": "solid melts at 300K."
+          },
+          "correct_answer": "C",
+          "explanation": "An impure solid or mixture melts over a wide temperature range (573K–648K). (Note: Book key prints 11B while explaining 573K–648K)."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "1987:Q1",
+          "question": "A brand of ink containing cobalt(II), copper(II) and iron(II) ions can best be separated into its various components by",
+          "has_diagram": false,
+          "options": {
+            "A": "fractional crystallization",
+            "B": "fractional distillation",
+            "C": "sublimation",
+            "D": "chromatography"
+          },
+          "correct_answer": "D",
+          "explanation": "Chromatography separates coloured components of ink based on different migration speeds."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "1987:Q2",
+          "question": "Which of the following substances is a mixture?",
+          "has_diagram": false,
+          "options": {
+            "A": "Granulated sugar",
+            "B": "Sea-water",
+            "C": "Sodium chloride",
+            "D": "Iron filings"
+          },
+          "correct_answer": "B",
+          "explanation": "Sea-water is a mixture of water and dissolved salts."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "1988:Q1",
+          "question": "In the experiment above, ammonium chloride crystals deposit on the walls of the tube as a result of",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "A test-tube holds a small quantity of solid ammonium chloride and is heated gently; white vapour fills the tube and a white deposit forms on the cooler upper walls.",
+          "options": {
+            "A": "Evaporation",
+            "B": "Recrystallization",
+            "C": "Sublimation",
+            "D": "Fractional precipitation"
+          },
+          "correct_answer": "C",
+          "explanation": "Ammonium chloride sublimes on heating and deposits on the cooler walls."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "1989:Q1",
+          "question": "Which of the following would support the conclusion that a solid sample is a mixture?",
+          "has_diagram": false,
+          "options": {
+            "A": "The solid can be ground to a fine powder",
+            "B": "The density of the solid is 2.2gdm⁻³",
+            "C": "The solid has a melting range of 300°C to 375°C",
+            "D": "The solid absorbs moisture from the atmosphere."
+          },
+          "correct_answer": "C",
+          "explanation": "A wide melting range (300°C to 375°C) indicates a mixture."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "1990:Q1",
+          "question": "Which of the following is a physical change?",
+          "has_diagram": false,
+          "options": {
+            "A": "The bubbling of chlorine into water",
+            "B": "The bubbling of chlorine into a jar containing hydrogen",
+            "C": "The dissolution of sodium chloride in water",
+            "D": "The passing of steam over heated iron."
+          },
+          "correct_answer": "C",
+          "explanation": "Dissolving NaCl in water forms a mixture (brine) and is easily reversed by evaporation."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "1990:Q2",
+          "question": "Changes in the physical states of a chemical substance T are shown in the scheme below. The letters X, Y and Z respectively represent",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "Scheme of changes of state: solid T changes to a gas by process X; the gas changes to a liquid by process Y; the liquid changes to a solid by process Z.",
+          "options": {
+            "A": "sublimation, condensation and freezing",
+            "B": "sublimation, vaporization and solidification",
+            "C": "freezing, condensation and sublimation",
+            "D": "evaporation, liquefaction and solidification"
+          },
+          "correct_answer": "A",
+          "explanation": "Solid to gas is sublimation (X), gas to liquid is condensation (Y), and liquid to solid is freezing (Z)."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "1991:Q1",
+          "question": "Which of the following can be obtained by fractional distillation?",
+          "has_diagram": false,
+          "options": {
+            "A": "Nitrogen from liquid air",
+            "B": "Sodium chloride from sea water",
+            "C": "Iodine from a solution of iodine in carbon tetrachloride",
+            "D": "Sulphur from a solution of sulphur in carbon disulphide."
+          },
+          "correct_answer": "A",
+          "explanation": "Nitrogen and oxygen are separated industrially from liquid air by fractional distillation."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "1991:Q2",
+          "question": "Which of the following are mixtures? i. Petroleum ii. Rubber latex iii. Vulcanizer's solution iv. Carbon(IV) sulphide",
+          "has_diagram": false,
+          "options": {
+            "A": "i, ii and iii",
+            "B": "i, iii and iv",
+            "C": "i and ii only",
+            "D": "i and iv"
+          },
+          "correct_answer": "A",
+          "explanation": "Petroleum, rubber latex, and vulcanizer's solution are mixtures; CS₂ is a compound."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "1992:Q1",
+          "question": "Which of the following substances is not a homogeneous mixture?",
+          "has_diagram": false,
+          "options": {
+            "A": "Filtered sea water",
+            "B": "Soft drink",
+            "C": "Flood water",
+            "D": "Writing ink"
+          },
+          "correct_answer": "C",
+          "explanation": "Flood water contains suspended mud and debris and is heterogeneous."
+        },
+        {
+          "question_number": 21,
+          "exam_reference": "1993:Q1",
+          "question": "The dissolution of common salt in water is a physical change because",
+          "has_diagram": false,
+          "options": {
+            "A": "the salt can be obtained by crystallization",
+            "B": "the salt can be recovered by the evaporation of the water",
+            "C": "heat is not generated during mixing",
+            "D": "the solution will not boil at 100°C"
+          },
+          "correct_answer": "B",
+          "explanation": "The process is easily reversed by evaporating the water to recover the original salt."
+        },
+        {
+          "question_number": 22,
+          "exam_reference": "1993:Q2",
+          "question": "Which of the following substances is a mixture?",
+          "has_diagram": false,
+          "options": {
+            "A": "Sulphur powder",
+            "B": "Bronze",
+            "C": "Distilled water",
+            "D": "Ethanol"
+          },
+          "correct_answer": "B",
+          "explanation": "Bronze is an alloy (solid mixture of copper and tin)."
+        },
+        {
+          "question_number": 23,
+          "exam_reference": "1994:Q1",
+          "question": "A mixture of sand, ammonium chloride and sodium chloride is best separated by",
+          "has_diagram": false,
+          "options": {
+            "A": "sublimation followed by addition of water and filtration",
+            "B": "sublimation followed by addition of water and evaporation",
+            "C": "addition of water followed by filtration and sublimation",
+            "D": "addition of water followed by crystallization and sublimation."
+          },
+          "correct_answer": "A",
+          "explanation": "Sublimation removes NH₄Cl; adding water dissolves NaCl and filtration separates insoluble sand."
+        },
+        {
+          "question_number": 24,
+          "exam_reference": "1994:Q2",
+          "question": "A pure solid usually melts",
+          "has_diagram": false,
+          "options": {
+            "A": "over a wide range of temperature",
+            "B": "over a narrow range of temperature",
+            "C": "at a lower temperature than the impure one",
+            "D": "at the same temperature as the impure one."
+          },
+          "correct_answer": "B",
+          "explanation": "A pure solid melts sharply at a fixed temperature (or very narrow temperature range)."
+        },
+        {
+          "question_number": 25,
+          "exam_reference": "1995:Q1",
+          "question": "Chromatography is used to separate components of mixtures which differ in their rates of",
+          "has_diagram": false,
+          "options": {
+            "A": "diffusion",
+            "B": "migration",
+            "C": "reaction",
+            "D": "sedimentation."
+          },
+          "correct_answer": "B",
+          "explanation": "Components separate in chromatography because they migrate at different speeds."
+        },
+        {
+          "question_number": 26,
+          "exam_reference": "1995:Q2",
+          "question": "Which of the following is an example of a chemical change?",
+          "has_diagram": false,
+          "options": {
+            "A": "Dissolution of salt in water",
+            "B": "Rusting of iron",
+            "C": "Melting of ice",
+            "D": "Separating a mixture by distillation."
+          },
+          "correct_answer": "B",
+          "explanation": "Rusting forms hydrated iron(III) oxide (a new substance)."
+        },
+        {
+          "question_number": 27,
+          "exam_reference": "1998:Q1",
+          "question": "The addition of water to calcium oxide leads to",
+          "has_diagram": false,
+          "options": {
+            "A": "a physical change",
+            "B": "a chemical change",
+            "C": "the formation of a mixture",
+            "D": "an endothermic change."
+          },
+          "correct_answer": "B",
+          "explanation": "Slaking of lime (CaO + H₂O -> Ca(OH)₂) is an exothermic chemical change."
+        },
+        {
+          "question_number": 28,
+          "exam_reference": "1998:Q2",
+          "question": "A mixture of iron and sulphur can be separated by dissolving the mixture in",
+          "has_diagram": false,
+          "options": {
+            "A": "steam",
+            "B": "dilute hydrochloric acid",
+            "C": "dilute sodium hydroxide",
+            "D": "benzene"
+          },
+          "correct_answer": "B",
+          "explanation": "Dilute HCl dissolves iron, leaving sulphur undissolved."
+        },
+        {
+          "question_number": 29,
+          "exam_reference": "2000:Q4",
+          "question": "Sieving is a technique used to separate mixtures containing solid particles of",
+          "has_diagram": false,
+          "options": {
+            "A": "small sizes",
+            "B": "large sizes",
+            "C": "the same size",
+            "D": "different sizes"
+          },
+          "correct_answer": "D",
+          "explanation": "Sieving separates solid particles of different sizes through a mesh."
+        },
+        {
+          "question_number": 30,
+          "exam_reference": "2000:Q7",
+          "question": "A mixture of iodine and sulphur crystals can be separated by treatment with",
+          "has_diagram": false,
+          "options": {
+            "A": "water to filter off sulphur",
+            "B": "methanol to filter off iodine",
+            "C": "ethanoic acid to filter off sulphur",
+            "D": "carbon(IV) sulphide to filter off iodine"
+          },
+          "correct_answer": "D",
+          "explanation": "Carbon(IV) sulphide (CS₂) dissolves sulphur, allowing iodine to be filtered off."
+        },
+        {
+          "question_number": 31,
+          "exam_reference": "2001:Q17",
+          "question": "Pure solvents are obtained by",
+          "has_diagram": false,
+          "options": {
+            "A": "distillation",
+            "B": "condensation",
+            "C": "extraction",
+            "D": "evaporation"
+          },
+          "correct_answer": "A",
+          "explanation": "Distillation vaporizes and condenses the pure solvent from a solution."
+        },
+        {
+          "question_number": 32,
+          "exam_reference": "2002:Q4",
+          "question": "A little quantity of trichloromethane (b.pt. 60°C) was added to a large quantity of ethanol (b.pt. 78°C). The most probable boiling point of the resultant mixture is from",
+          "has_diagram": false,
+          "options": {
+            "A": "69°C–70°C",
+            "B": "82°C–84°C",
+            "C": "60°C–78°C",
+            "D": "70°C–74°C"
+          },
+          "correct_answer": "B",
+          "explanation": "An impurity elevates the boiling point of a pure liquid above its normal 78°C over a range (82°C–84°C)."
+        },
+        {
+          "question_number": 33,
+          "exam_reference": "2002:Q5",
+          "question": "The chromatographic separation of ink is based on the ability of components to",
+          "has_diagram": false,
+          "options": {
+            "A": "react with each other",
+            "B": "react with solvent",
+            "C": "dissolve in each other in the column",
+            "D": "move at different speeds in the column"
+          },
+          "correct_answer": "D",
+          "explanation": "Components separate because they move at different speeds along the column."
+        },
+        {
+          "question_number": 34,
+          "exam_reference": "2003:Q2",
+          "question": "Which of the following is a physical change?",
+          "has_diagram": false,
+          "options": {
+            "A": "Burning kerosene",
+            "B": "Freezing ice-cream",
+            "C": "Exposing white phosphorus to air",
+            "D": "Dissolving calcium in water"
+          },
+          "correct_answer": "B",
+          "explanation": "Freezing is a reversible change of state."
+        },
+        {
+          "question_number": 35,
+          "exam_reference": "2004:Q1",
+          "question": "When a solid substance disappears completely as a gas on heating, the substance is said to have undergone",
+          "has_diagram": false,
+          "options": {
+            "A": "evaporation",
+            "B": "distillation",
+            "C": "crystallization",
+            "D": "sublimation"
+          },
+          "correct_answer": "D",
+          "explanation": "Direct transition from solid to gas is sublimation."
+        },
+        {
+          "question_number": 36,
+          "exam_reference": "2004:Q2",
+          "question": "A chemical reaction is always associated with",
+          "has_diagram": false,
+          "options": {
+            "A": "an increase in the composition of one of the substances",
+            "B": "a change in the volume of the reactants",
+            "C": "a change in the nature of the reactants",
+            "D": "the formation of new substances"
+          },
+          "correct_answer": "D",
+          "explanation": "Formation of new substances is the defining feature of a chemical reaction."
+        },
+        {
+          "question_number": 37,
+          "exam_reference": "2005:Q3",
+          "question": "The property used in the industrial preparation of Nitrogen and Oxygen from air is",
+          "has_diagram": false,
+          "options": {
+            "A": "rate of diffusion",
+            "B": "solubility",
+            "C": "density",
+            "D": "boiling point"
+          },
+          "correct_answer": "D",
+          "explanation": "Fractional distillation of liquid air exploits the difference in boiling points of N₂ (-196°C) and O₂ (-183°C)."
+        },
+        {
+          "question_number": 38,
+          "exam_reference": "2005:Q17",
+          "question": "A heterogeneous mixture can be defined as any mixture",
+          "has_diagram": false,
+          "options": {
+            "A": "whose composition is uniform",
+            "B": "whose composition is not uniform",
+            "C": "formed by solids and liquids",
+            "D": "of a solute and a solvent"
+          },
+          "correct_answer": "B",
+          "explanation": "A heterogeneous mixture has a non-uniform composition throughout."
+        },
+        {
+          "question_number": 39,
+          "exam_reference": "2005:Q25",
+          "question": "Sugar is separated from its impurities by",
+          "has_diagram": false,
+          "options": {
+            "A": "distillation",
+            "B": "evaporation",
+            "C": "precipitation",
+            "D": "crystallization"
+          },
+          "correct_answer": "D",
+          "explanation": "Crystallization purifies heat-sensitive solids like sugar."
+        },
+        {
+          "question_number": 40,
+          "exam_reference": "2006:Q12",
+          "question": "The order in which a mixture of sand, ammonium chloride and sodium chloride can be separated is",
+          "has_diagram": false,
+          "options": {
+            "A": "sublimation -> dissolution -> filtration -> evaporation",
+            "B": "dissolution -> dryness -> filtration -> evaporation",
+            "C": "filtration -> sublimation -> evaporation -> dryness",
+            "D": "dissolution -> filtration -> sublimation -> evaporation"
+          },
+          "correct_answer": "A",
+          "explanation": "Sublime NH₄Cl, dissolve NaCl in water, filter off sand, and evaporate filtrate to get NaCl."
+        },
+        {
+          "question_number": 41,
+          "exam_reference": "2006:Q18",
+          "question": "A difference between chemical and physical changes is that in a chemical change",
+          "has_diagram": false,
+          "options": {
+            "A": "heat is supplied",
+            "B": "a new substance is formed",
+            "C": "oxygen is consumed",
+            "D": "a reversible process occurs"
+          },
+          "correct_answer": "B",
+          "explanation": "A new substance is always formed in a chemical change."
+        },
+        {
+          "question_number": 42,
+          "exam_reference": "2007:Q1",
+          "question": "A mixture of petrol and water can be separated through",
+          "has_diagram": false,
+          "options": {
+            "A": "the use of filter paper",
+            "B": "the use of a separating funnel",
+            "C": "centrifugation",
+            "D": "distillation"
+          },
+          "correct_answer": "B",
+          "explanation": "Petrol and water are immiscible liquids of different densities, separated with a separating funnel."
+        },
+        {
+          "question_number": 43,
+          "exam_reference": "2008:Q1",
+          "question": "Chlorophyll obtained from green leaves of plants can be shown to be composed of more than one coloured component by the technique of",
+          "has_diagram": false,
+          "options": {
+            "A": "crystallization",
+            "B": "hydrolysis",
+            "C": "chromatography",
+            "D": "sublimation"
+          },
+          "correct_answer": "C",
+          "explanation": "See Q5. Chromatography separates chlorophyll pigments."
+        },
+        {
+          "question_number": 44,
+          "exam_reference": "2008:Q2",
+          "question": "In countries where the temperature falls below 273K, salt is always sprinkled on the icy roads in order to",
+          "has_diagram": false,
+          "options": {
+            "A": "lower the melting point of ice",
+            "B": "increase the density of ice",
+            "C": "make the ice impure",
+            "D": "raise the melting point of ice"
+          },
+          "correct_answer": "A",
+          "explanation": "Salt acts as an impurity that lowers the melting point of ice below 0°C (273K)."
+        },
+        {
+          "question_number": 45,
+          "exam_reference": "2009:Q1",
+          "question": "A mixture of sugar and sulphur can be separated by",
+          "has_diagram": false,
+          "options": {
+            "A": "dissolution in water, evaporation & filtration",
+            "B": "filtration, evaporation & dissolution in water",
+            "C": "dissolution in water, filtration & evaporation",
+            "D": "evaporation, dissolution in water and filtration."
+          },
+          "correct_answer": "C",
+          "explanation": "Dissolve sugar in water, filter off insoluble sulphur, then evaporate the filtrate."
+        },
+        {
+          "question_number": 46,
+          "exam_reference": "2009:Q2",
+          "question": "Which of the following is a physical change?",
+          "has_diagram": false,
+          "options": {
+            "A": "freezing ice cream",
+            "B": "dissolving calcium in water",
+            "C": "burning kerosene",
+            "D": "exposing white phosphorus to air"
+          },
+          "correct_answer": "A",
+          "explanation": "See Q34. Freezing ice cream is a physical change of state."
+        },
+        {
+          "question_number": 47,
+          "exam_reference": "2010:Q2",
+          "question": "Which of the following is an example of a mixture?",
+          "has_diagram": false,
+          "options": {
+            "A": "blood",
+            "B": "sand",
+            "C": "washing soda",
+            "D": "common salt"
+          },
+          "correct_answer": "A",
+          "explanation": "Blood is a complex mixture; sand (SiO₂), washing soda (Na₂CO₃·10H₂O), and common salt (NaCl) are compounds."
+        },
+        {
+          "question_number": 48,
+          "exam_reference": "2011:Q3",
+          "question": "The principle of column chromatography is based on the ability of the constituents to",
+          "has_diagram": false,
+          "options": {
+            "A": "dissolve in each other in the column",
+            "B": "react with the solvent in the column",
+            "C": "react with each other in the column",
+            "D": "move at different speeds in the column"
+          },
+          "correct_answer": "D",
+          "explanation": "See Q33. Constituents separate by moving at different speeds."
+        },
+        {
+          "question_number": 49,
+          "exam_reference": "2012:Q2",
+          "question": "Which of the following methods can be used to obtain pure water from a mixture of sand, water and methanoic acid?",
+          "has_diagram": false,
+          "options": {
+            "A": "neutralization with NaOH followed by filtration",
+            "B": "neutralization with NaOH followed by distillation",
+            "C": "fractional distillation",
+            "D": "filtration followed by distillation"
+          },
+          "correct_answer": "B",
+          "explanation": "See Q4. Neutralize methanoic acid with NaOH, then distill off pure water."
+        },
+        {
+          "question_number": 50,
+          "exam_reference": "2013:Q2",
+          "question": "The presence of an impurity in a substance will cause the melting point to",
+          "has_diagram": false,
+          "options": {
+            "A": "be stable",
+            "B": "be zero",
+            "C": "reduce",
+            "D": "increase"
+          },
+          "correct_answer": "C",
+          "explanation": "Impurities lower (reduce) the melting point of a solid."
+        },
+        {
+          "question_number": 51,
+          "exam_reference": "2014:Q2",
+          "question": "A mixture is different from a compound because",
+          "has_diagram": false,
+          "options": {
+            "A": "constituents of a compound are chemically bound together while those of a mixture are not",
+            "B": "a mixture is always homogeneous while a compound is not",
+            "C": "a mixture can be represented by a chemical formula while a compound cannot",
+            "D": "the properties of a compound are those of its individual constituents while those of a mixture differ from its constituents"
+          },
+          "correct_answer": "A",
+          "explanation": "In a compound, elements are chemically combined; in a mixture, components are only physically mixed."
+        },
+        {
+          "question_number": 52,
+          "exam_reference": "2015:Q7",
+          "question": "The presence of impurities in a solid will make the melting point to",
+          "has_diagram": false,
+          "options": {
+            "A": "decrease",
+            "B": "increase",
+            "C": "remain unchanged",
+            "D": "be zero"
+          },
+          "correct_answer": "A",
+          "explanation": "See Q50. Impurities decrease the melting point."
+        },
+        {
+          "question_number": 53,
+          "exam_reference": "2015:Q20",
+          "question": "The process whereby a gaseous body loses some of its kinetic energy to a colder body is referred to as",
+          "has_diagram": false,
+          "options": {
+            "A": "condensation",
+            "B": "melting",
+            "C": "evaporation",
+            "D": "freezing."
+          },
+          "correct_answer": "A",
+          "explanation": "Loss of kinetic energy by a gas/vapour converts it into a liquid (condensation)."
+        },
+        {
+          "question_number": 54,
+          "exam_reference": "2015:Q24",
+          "question": "The separation technique that is based on the principle of solubility of a solid in two miscible liquids is",
+          "has_diagram": false,
+          "options": {
+            "A": "fractional distillation",
+            "B": "distillation",
+            "C": "precipitation",
+            "D": "filtration"
+          },
+          "correct_answer": "C",
+          "explanation": "Adding a miscible liquid in which the dissolved solid is insoluble causes the solid to precipitate out."
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "title": "PARTICULATE NATURE OF MATTER, CHEMICAL FORMULA AND EQUATIONS, LAWS OF CHEMICAL REACTION",
+      "total_questions": 59,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "1978:Q9",
+          "question": "An element X forms the following compounds with chlorine: XCl₄, XCl₃, XCl₂. This illustrates the",
+          "has_diagram": false,
+          "options": {
+            "A": "law of multiple proportions",
+            "B": "law of chemical proportions",
+            "C": "law of simple proportions",
+            "D": "law of conservation of mass",
+            "E": "law of definite proportions"
+          },
+          "correct_answer": "A",
+          "explanation": "Fixed mass of X combines with chlorine in simple whole-number mass ratios 4:3:2 (Law of multiple proportions)."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "1978:Q44",
+          "question": "An experimental test of the law of conservation of mass is illustrated in the diagram. In practice, the flask is weighed before and after the reaction between solutions X and Y. Which of the following pairs of solutions will be unsuitable for the experiment?",
+          "has_diagram": true,
+          "image_url": null,
+          "diagram_description": "A stoppered conical flask holds solution X; solution Y is added so the two react. The whole flask is weighed on a balance before and after the reaction.",
+          "options": {
+            "A": "X = Hydrochloric acid, Y = Silver nitrate",
+            "B": "X = Barium chloride, Y = Dilute sulphuric acid",
+            "C": "X = Hydrochloric acid, Y = Sodium hydroxide",
+            "D": "X = Hydrochloric acid, Y = Lead nitrate",
+            "E": "X = Hydrochloric acid, Y = Sodium carbonate"
+          },
+          "correct_answer": "E",
+          "explanation": "HCl + Na₂CO₃ evolves CO₂ gas, which can escape from an unsealed flask and compromise the mass measurement."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "1979:Q15",
+          "question": "How many grams of HBr would exactly be required to react with 2g of propyne? [C = 12, H = 1, Br = 80]",
+          "has_diagram": false,
+          "options": {
+            "A": "4.1g",
+            "B": "6.1g",
+            "C": "8.1g",
+            "D": "10.1g",
+            "E": "16.2g"
+          },
+          "correct_answer": "C",
+          "explanation": "C₃H₄ (40g) + 2HBr (162g) -> C₃H₆Br₂. For 2g propyne: (2/40) x 162 = 8.1g HBr."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "1979:Q21",
+          "question": "The empirical formula of an oxide of nitrogen containing 30.4 percent of nitrogen is [N = 14, O = 16]",
+          "has_diagram": false,
+          "options": {
+            "A": "N₂O₃",
+            "B": "NO",
+            "C": "NO₂",
+            "D": "N₂O",
+            "E": "N₂O₅"
+          },
+          "correct_answer": "C",
+          "explanation": "N: 30.4/14 = 2.17; O: 69.6/16 = 4.35 -> ratio 1:2 -> NO₂."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "1980:Q5",
+          "question": "A sample of an oxide of mercury weighed 1.00g. When this was heated, oxygen was given off, and 1.00g of mercury metal was left. What is the formula of the oxide? [Hg = 200, O = 16]",
+          "has_diagram": false,
+          "options": {
+            "A": "Hg₂O",
+            "B": "HgO₂",
+            "C": "HgO₃",
+            "D": "HgO",
+            "E": "none of the above"
+          },
+          "correct_answer": "E",
+          "explanation": "Zero mass loss means no oxygen was actually present in the stated numbers (framing error in question -> E)."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "1981:Q11",
+          "question": "In the reaction of oxygen with hydrogen to produce water, which of the following statements is true?",
+          "has_diagram": false,
+          "options": {
+            "A": "One atom of hydrogen reacts with two atoms of oxygen to give one molecule of water.",
+            "B": "Two atoms of hydrogen react with two atoms of oxygen to give two molecules of water.",
+            "C": "One molecule of oxygen reacts with one molecule of hydrogen to give two molecules of water.",
+            "D": "One molecule of hydrogen reacts with two molecules of oxygen to give three molecules of water.",
+            "E": "One molecule of oxygen reacts with two molecules of hydrogen to give two molecules of water."
+          },
+          "correct_answer": "E",
+          "explanation": "From 2H₂ + O₂ -> 2H₂O, 1 molecule of O₂ reacts with 2 molecules of H₂ to give 2 molecules of H₂O."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "1981:Q13",
+          "question": "The number of atoms in one mole of a substance is equal to the",
+          "has_diagram": false,
+          "options": {
+            "A": "atomic number",
+            "B": "Avogadro number",
+            "C": "Gas constant",
+            "D": "number of neutrons",
+            "E": "number of electrons"
+          },
+          "correct_answer": "B",
+          "explanation": "1 mole of any substance contains Avogadro's number (6.02 x 10²³) of elementary particles."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "1981:Q31",
+          "question": "In an experiment 5.00g of a metal gave 10.59g of its chloride. In another experiment 1.50g of the same metal combined with 1.68g of chlorine. The above data illustrate",
+          "has_diagram": false,
+          "options": {
+            "A": "law of conservation of mass",
+            "B": "law of definite proportion",
+            "C": "law of multiple proportion",
+            "D": "Gay-Lussac's Law",
+            "E": "Avogadro's law"
+          },
+          "correct_answer": "B",
+          "explanation": "% metal in 1st chloride = (5/10.59)x100 = 47.2%; in 2nd chloride = (1.5/3.18)x100 = 47.2% -> Law of definite proportion."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "1981:Q43",
+          "question": "If 1 mole of Aluminium contains 6 x 10²³ atoms of Aluminium, how many atoms are contained in 0.9g of Aluminium? [Al = 27]",
+          "has_diagram": false,
+          "options": {
+            "A": "1.0 x 10²¹",
+            "B": "6.6 x 10²¹",
+            "C": "2.0 x 10²²",
+            "D": "6.0 x 10²²",
+            "E": "5.4 x 10²³"
+          },
+          "correct_answer": "C",
+          "explanation": "(0.9 / 27) x 6 x 10²³ = 2.0 x 10²² atoms."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "1982:Q12",
+          "question": "How many grams of methylacetylene (propyne) CH₃-C≡CH will completely discharge the colour of 8g of Bromine? [Br = 80, C = 12, H = 1]",
+          "has_diagram": false,
+          "options": {
+            "A": "0.5",
+            "B": "1.0",
+            "C": "2.0",
+            "D": "3.0",
+            "E": "4.0"
+          },
+          "correct_answer": "B",
+          "explanation": "C₃H₄ (40g) + 2Br₂ (320g) -> C₃H₄Br₄. Mass of propyne = (8 / 320) x 40 = 1.0g."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "1982:Q22",
+          "question": "1.00g of a mixture of calcium carbonate and calcium oxide liberated 0.33g of carbon dioxide on strong heating. The percentage of calcium oxide in the mixture is [Ca = 40, C = 12, O = 16]",
+          "has_diagram": false,
+          "options": {
+            "A": "5",
+            "B": "15",
+            "C": "25",
+            "D": "35",
+            "E": "50"
+          },
+          "correct_answer": "C",
+          "explanation": "CaCO₃ (100g) -> CaO + CO₂ (44g). Mass of CaCO₃ = (0.33/44)x100 = 0.75g. CaO = 1.00 - 0.75 = 0.25g (25%)."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "1982:Q47",
+          "question": "1.00g of oxide of metal X (atomic mass = 64) gave 0.80g of the metal when reduced with hydrogen. The formula of the oxide is",
+          "has_diagram": false,
+          "options": {
+            "A": "X₂O",
+            "B": "XO",
+            "C": "XO₂",
+            "D": "X₂O₃",
+            "E": "X₃O₄"
+          },
+          "correct_answer": "B",
+          "explanation": "X: 0.80/64 = 0.0125; O: 0.20/16 = 0.0125 -> 1:1 -> XO."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "1983:Q43",
+          "question": "A jet plane carrying 3,000 kg of ethane burns off all the gas forming water and carbon dioxide. If all the carbon dioxide is expelled and the water formed is condensed and kept on board the plane, then the gain in weight is",
+          "has_diagram": false,
+          "options": {
+            "A": "1,800 kg",
+            "B": "900 kg",
+            "C": "600 kg",
+            "D": "2,400 kg",
+            "E": "1,200 kg"
+          },
+          "correct_answer": "D",
+          "explanation": "2C₂H₆ (60kg) + 7O₂ (224kg) -> 4CO₂ (176kg) + 6H₂O (108kg). For 3000kg ethane, water formed = 5400kg; net gain = 5400 - 3000 = 2,400 kg."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "1984:Q9",
+          "question": "The ratio of the number of molecules in 2g of hydrogen to that in 16g of oxygen is",
+          "has_diagram": false,
+          "options": {
+            "A": "2:1",
+            "B": "1:1",
+            "C": "1:2",
+            "D": "1:4",
+            "E": "1:8"
+          },
+          "correct_answer": "A",
+          "explanation": "2g H₂ = 1 mol; 16g O₂ = 0.5 mol -> ratio = 1 : 0.5 = 2:1."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "1984:Q11",
+          "question": "The balanced equation for the reaction of tetraoxosulphate(VI) acid with Aluminium hydroxide to give water and Aluminium tetraoxosulphate(VI) is",
+          "has_diagram": false,
+          "options": {
+            "A": "H₂SO₄ + Al(OH)₂ -> 2H₂O + AlSO₄",
+            "B": "HSO₄ + Al(OH) -> H₂O + AlSO₄",
+            "C": "3H₂SO₄ + 2AlH₃ -> 6H₂O + Al(SO₄)₃",
+            "D": "3H₂SO₄ + 2Al(OH)₃ -> 6H₂O + Al₂(SO₄)₃",
+            "E": "H₂SO₄ + Al(OH)₂ -> H₂O + Al₂(SO₄)₃"
+          },
+          "correct_answer": "D",
+          "explanation": "3H₂SO₄ + 2Al(OH)₃ -> 6H₂O + Al₂(SO₄)₃."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "1985:Q3",
+          "question": "An organic compound contains 72% carbon, 12% hydrogen and 16% oxygen by mass. The empirical formula of the compound is [H = 1, C = 12, O = 16]",
+          "has_diagram": false,
+          "options": {
+            "A": "C₆H₂₀O₃",
+            "B": "C₆H₁₀O₃",
+            "C": "C₁₂H₁₂O",
+            "D": "C₆H₁₂O",
+            "E": "C₃H₆O"
+          },
+          "correct_answer": "D",
+          "explanation": "C: 72/12 = 6; H: 12/1 = 12; O: 16/16 = 1 -> C₆H₁₂O."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "1985:Q7",
+          "question": "Given the atomic mass of Iron is 56 and that of oxygen is 16, how many moles of Iron(III) oxide will be contained in 1 kg of the compound?",
+          "has_diagram": false,
+          "options": {
+            "A": "25.0 moles",
+            "B": "12.5 moles",
+            "C": "6.25 moles",
+            "D": "3.125 moles",
+            "E": "0.625 moles"
+          },
+          "correct_answer": "C",
+          "explanation": "Fe₂O₃ = 2(56) + 3(16) = 160 g/mol. Moles = 1000 / 160 = 6.25 moles."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "1986:Q4",
+          "question": "The number of atoms of chlorine present in 5.85g of NaCl is [Na = 23, Cl = 35.5, N_A = 6.02 x 10²³]",
+          "has_diagram": false,
+          "options": {
+            "A": "6.02 x 10²²",
+            "B": "5.85 x 10²³",
+            "C": "6.02 x 10²³",
+            "D": "5.85 x 10²⁴"
+          },
+          "correct_answer": "A",
+          "explanation": "5.85 / 58.5 = 0.1 mol NaCl -> 0.1 x 6.02 x 10²³ = 6.02 x 10²² Cl atoms."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "1986:Q35",
+          "question": "What are the values of x, y and z respectively in the equation: xCu + yHNO₃ -> xCu(NO₃)₂ + 4H₂O + zNO?",
+          "has_diagram": false,
+          "options": {
+            "A": "4; 1; 2",
+            "B": "3; 8; 2",
+            "C": "2; 8; 3",
+            "D": "8; 3; 2"
+          },
+          "correct_answer": "B",
+          "explanation": "3Cu + 8HNO₃ -> 3Cu(NO₃)₂ + 4H₂O + 2NO -> x=3, y=8, z=2."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "1988:Q2",
+          "question": "The formula of the compound formed in a reaction between a trivalent metal M and a tetravalent non-metal X is",
+          "has_diagram": false,
+          "options": {
+            "A": "MX",
+            "B": "M₃X₄",
+            "C": "M₄X₃",
+            "D": "M₃X₂"
+          },
+          "correct_answer": "C",
+          "explanation": "Exchanging valencies (M=3, X=4) gives M₄X₃."
+        },
+        {
+          "question_number": 21,
+          "exam_reference": "1988:Q3",
+          "question": "2.25g of a sample of an oxide of copper on reduction gave 2.0g of copper. 2.50g of another oxide of copper on reduction also gave 2.0g of copper. These results are in accordance with the law of",
+          "has_diagram": false,
+          "options": {
+            "A": "constant composition",
+            "B": "conservation of matter",
+            "C": "multiple proportions",
+            "D": "definite proportions"
+          },
+          "correct_answer": "C",
+          "explanation": "Fixed mass of Cu (2.0g) combines with 0.25g and 0.50g of oxygen (ratio 1:2) -> Law of multiple proportions."
+        },
+        {
+          "question_number": 22,
+          "exam_reference": "1990:Q3",
+          "question": "In the reaction: SnO₂ + 2C -> Sn + 2CO, the mass of coke containing 80% carbon required to reduce 0.302 kg of pure tin oxide is [Sn = 119, O = 16, C = 12]",
+          "has_diagram": false,
+          "options": {
+            "A": "0.40kg",
+            "B": "0.20kg",
+            "C": "0.06kg",
+            "D": "0.04kg"
+          },
+          "correct_answer": "C",
+          "explanation": "151g SnO₂ needs 24g C -> 0.302kg needs 0.048kg pure C. Coke required = 0.048 / 0.80 = 0.06kg."
+        },
+        {
+          "question_number": 23,
+          "exam_reference": "1990:Q4",
+          "question": "The Avogadro's number of 24g of magnesium is the same as that of",
+          "has_diagram": false,
+          "options": {
+            "A": "1g of hydrogen molecules",
+            "B": "16g of oxygen molecules",
+            "C": "32g of oxygen molecules",
+            "D": "35.5g of chlorine molecules"
+          },
+          "correct_answer": "C",
+          "explanation": "24g Mg = 1 mole = 32g O₂ molecules."
+        },
+        {
+          "question_number": 24,
+          "exam_reference": "1991:Q3",
+          "question": "An iron ore is known to contain 70.0% Fe₂O₃. The mass of iron metal which can theoretically be obtained from 80kg of the ore is [Fe = 56, O = 16]",
+          "has_diagram": false,
+          "options": {
+            "A": "35.0kg",
+            "B": "39.2kg",
+            "C": "70.0kg",
+            "D": "78.4kg"
+          },
+          "correct_answer": "B",
+          "explanation": "Fe₂O₃ = 0.70 x 80 = 56kg. Mass of Fe = (112 / 160) x 56 = 39.2kg."
+        },
+        {
+          "question_number": 25,
+          "exam_reference": "1991:Q4",
+          "question": "In two separate experiments, 0.36g and 0.71g of chlorine combined with a metal X to give Y and Z respectively. Analysis showed that Y and Z contain 0.20g and 0.40g of X respectively. The data above represent the law of",
+          "has_diagram": false,
+          "options": {
+            "A": "multiple proportions",
+            "B": "conservation of mass",
+            "C": "constant composition",
+            "D": "reciprocal proportions"
+          },
+          "correct_answer": "C",
+          "explanation": "Ratio of Cl to X is 0.36/0.20 = 1.8 and 0.71/0.40 = 1.78 (~1.8) -> Law of constant composition."
+        },
+        {
+          "question_number": 26,
+          "exam_reference": "1991:Q43",
+          "question": "How many grams of bromine will be required to completely react with 10g of propyne? [C = 12, H = 1, Br = 80]",
+          "has_diagram": false,
+          "options": {
+            "A": "20g",
+            "B": "40g",
+            "C": "60g",
+            "D": "80g"
+          },
+          "correct_answer": "D",
+          "explanation": "40g C₃H₄ reacts with 320g Br₂ -> 10g reacts with 80g Br₂."
+        },
+        {
+          "question_number": 27,
+          "exam_reference": "1992:Q4",
+          "question": "wH₂SO₄ + xAl(OH)₃ -> yH₂O + zAl₂(SO₄)₃. The respective values of w, x, y and z in the equation above are",
+          "has_diagram": false,
+          "options": {
+            "A": "2, 2, 5 and 1",
+            "B": "3, 2, 5 and 2",
+            "C": "3, 2, 6 and 1",
+            "D": "2, 2, 6 and 2"
+          },
+          "correct_answer": "C",
+          "explanation": "3H₂SO₄ + 2Al(OH)₃ -> 6H₂O + Al₂(SO₄)₃."
+        },
+        {
+          "question_number": 28,
+          "exam_reference": "1992:Q48",
+          "question": "An organic compound containing 40.1% carbon and 6.667% hydrogen [and 53.23% oxygen] has an empirical formula of",
+          "has_diagram": false,
+          "options": {
+            "A": "C₂H₄O₂",
+            "B": "C₂H₂O₂",
+            "C": "CH₂O",
+            "D": "CH₃O"
+          },
+          "correct_answer": "C",
+          "explanation": "C: 40.1/12 = 3.34; H: 6.67/1 = 6.67; O: 53.23/16 = 3.33 -> 1:2:1 -> CH₂O."
+        },
+        {
+          "question_number": 29,
+          "exam_reference": "1993:Q3",
+          "question": "How many moles of oxygen molecules would be produced from the decomposition of 2.5 moles of potassium trioxochlorate(V)?",
+          "has_diagram": false,
+          "options": {
+            "A": "2.50",
+            "B": "3.50",
+            "C": "3.75",
+            "D": "7.50"
+          },
+          "correct_answer": "C",
+          "explanation": "2KClO₃ -> 2KCl + 3O₂. Moles O₂ = (3/2) x 2.5 = 3.75 moles."
+        },
+        {
+          "question_number": 30,
+          "exam_reference": "1993:Q4",
+          "question": "A balanced chemical equation obeys the law of",
+          "has_diagram": false,
+          "options": {
+            "A": "conservation of mass",
+            "B": "definite proportions",
+            "C": "multiple proportions",
+            "D": "conservation of energy"
+          },
+          "correct_answer": "A",
+          "explanation": "Balancing ensures total mass/atoms of reactants equals that of products (Law of conservation of mass)."
+        },
+        {
+          "question_number": 31,
+          "exam_reference": "1995:Q3",
+          "question": "The number of hydrogen ions in 4.9g of tetraoxosulphate(VI) acid is [S = 32, O = 16, H = 1, N_A = 6.02 x 10²³]",
+          "has_diagram": false,
+          "options": {
+            "A": "3.01 x 10²²",
+            "B": "6.02 x 10²²",
+            "C": "3.01 x 10²³",
+            "D": "6.02 x 10²³"
+          },
+          "correct_answer": "B",
+          "explanation": "4.9/98 = 0.05 mol H₂SO₄ -> 0.10 mol H⁺ -> 0.10 x 6.02 x 10²³ = 6.02 x 10²² ions."
+        },
+        {
+          "question_number": 32,
+          "exam_reference": "1997:Q2",
+          "question": "2.85g of an oxide of copper gave 2.52g of copper on reduction [and 1.90g of another oxide gave 1.52g of copper]. The data above illustrate the law of",
+          "has_diagram": false,
+          "options": {
+            "A": "constant composition",
+            "B": "conservation of mass",
+            "C": "reciprocal proportions",
+            "D": "multiple proportions."
+          },
+          "correct_answer": "D",
+          "explanation": "% Cu differs (88.42% vs 80.00%), illustrating the law of multiple proportions."
+        },
+        {
+          "question_number": 33,
+          "exam_reference": "1997:Q39",
+          "question": "A sample of a substance containing only C and H burns in excess O₂ to yield 4.4g of CO₂ and 2.7g of H₂O. The empirical formula of the substance is [C = 12, O = 16, H = 1]",
+          "has_diagram": false,
+          "options": {
+            "A": "CH₃",
+            "B": "CH₂",
+            "C": "CH₄",
+            "D": "C₂H₅"
+          },
+          "correct_answer": "A",
+          "explanation": "C = (12/44)x4.4 = 1.2g (0.1 mol); H = (2/18)x2.7 = 0.3g (0.3 mol) -> CH₃."
+        },
+        {
+          "question_number": 34,
+          "exam_reference": "1998:Q3",
+          "question": "8.0g of an element X [atomic mass = 24] reacted with an excess of copper(II) tetraoxosulphate(VI) solution to deposit 21.3g of copper. The correct equation for the reaction is",
+          "has_diagram": false,
+          "options": {
+            "A": "X(s) + CuSO₄(aq) -> Cu(s) + XSO₄(aq)",
+            "B": "X(s) + 2CuSO₄(aq) -> 2Cu(s) + X(SO₄)₂(aq)",
+            "C": "2X(s) + CuSO₄(aq) -> Cu(s) + X₂SO₄(aq)",
+            "D": "2X(s) + 3CuSO₄(aq) -> 3Cu(s) + X₂(SO₄)₃(aq)"
+          },
+          "correct_answer": "A",
+          "explanation": "8/24 = 0.33 mol X; 21.3/64 = 0.33 mol Cu -> 1:1 mole ratio -> X + CuSO₄ -> Cu + XSO₄."
+        },
+        {
+          "question_number": 35,
+          "exam_reference": "1999:Q5",
+          "question": "A gaseous metallic chloride MCl_x consists of 20.22% of M by mass. The formula of the chloride is [M = 27, Cl = 35.5]",
+          "has_diagram": false,
+          "options": {
+            "A": "MCl",
+            "B": "MCl₂",
+            "C": "MCl₃",
+            "D": "M₂Cl₆"
+          },
+          "correct_answer": "C",
+          "explanation": "M: 20.22/27 = 0.75; Cl: 79.78/35.5 = 2.25 -> 1:3 -> MCl₃."
+        },
+        {
+          "question_number": 36,
+          "exam_reference": "2000:Q8",
+          "question": "How many moles of HCl will be required to react with potassium heptaoxodichromate(VI) to produce 3 moles of chlorine?",
+          "has_diagram": false,
+          "options": {
+            "A": "14",
+            "B": "12",
+            "C": "11",
+            "D": "10"
+          },
+          "correct_answer": "A",
+          "explanation": "K₂Cr₂O₇ + 14HCl -> 2KCl + 2CrCl₃ + 7H₂O + 3Cl₂ -> 14 moles of HCl."
+        },
+        {
+          "question_number": 37,
+          "exam_reference": "2001:Q4",
+          "question": "What mass of water is produced when 8.0g of hydrogen reacts with excess oxygen? [H = 1, O = 16]",
+          "has_diagram": false,
+          "options": {
+            "A": "36.0g",
+            "B": "8.0g",
+            "C": "72.0g",
+            "D": "16.0g"
+          },
+          "correct_answer": "C",
+          "explanation": "4g H₂ -> 36g H₂O; hence 8.0g H₂ -> 72.0g H₂O."
+        },
+        {
+          "question_number": 38,
+          "exam_reference": "2002:Q1",
+          "question": "Which of the following gases contains the least number of atoms at s.t.p.?",
+          "has_diagram": false,
+          "options": {
+            "A": "4 moles of chlorine",
+            "B": "3 moles of ozone",
+            "C": "1 mole of butane",
+            "D": "7 moles of argon"
+          },
+          "correct_answer": "D",
+          "explanation": "Atoms (in moles): 4Cl₂ = 8, 3O₃ = 9, 1C₄H₁₀ = 14, 7Ar = 7 (least)."
+        },
+        {
+          "question_number": 39,
+          "exam_reference": "2002:Q2",
+          "question": "A compound contains 31.91% potassium, 28.93% chlorine and the rest oxygen. What is the chemical formula of the compound? [K = 39, Cl = 35.5, O = 16]",
+          "has_diagram": false,
+          "options": {
+            "A": "KClO₃",
+            "B": "KClO₄",
+            "C": "KClO",
+            "D": "KClO₂"
+          },
+          "correct_answer": "A",
+          "explanation": "K: 0.818, Cl: 0.815, O: 39.16/16 = 2.448 -> 1:1:3 -> KClO₃."
+        },
+        {
+          "question_number": 40,
+          "exam_reference": "2002:Q3",
+          "question": "The formula CH₂O for ethanoic acid is regarded as its",
+          "has_diagram": false,
+          "options": {
+            "A": "general formula",
+            "B": "structural formula",
+            "C": "molecular formula",
+            "D": "empirical formula"
+          },
+          "correct_answer": "D",
+          "explanation": "CH₂O is the simplest whole-number ratio of C₂H₄O₂ (empirical formula)."
+        },
+        {
+          "question_number": 41,
+          "exam_reference": "2002:Q23",
+          "question": "The postulate of Dalton's atomic theory which still holds is that",
+          "has_diagram": false,
+          "options": {
+            "A": "particles of different elements combine in a simple whole number ratio",
+            "B": "atoms can neither be created nor destroyed",
+            "C": "the particles of the same element are exactly alike",
+            "D": "all elements are made of small indivisible particles"
+          },
+          "correct_answer": "B",
+          "explanation": "In ordinary chemical reactions, atoms are neither created nor destroyed (book key lists 41B; A also holds for inorganic compounds)."
+        },
+        {
+          "question_number": 42,
+          "exam_reference": "2003:Q3",
+          "question": "What is the percentage by mass of oxygen in Al₂(SO₄)₃·2H₂O? [Al = 27, S = 32, H = 1, O = 16]",
+          "has_diagram": false,
+          "options": {
+            "A": "14.29%",
+            "B": "25.39%",
+            "C": "50.79%",
+            "D": "59.25%"
+          },
+          "correct_answer": "D",
+          "explanation": "14 O atoms = 224; molar mass = 378 -> (224 / 378) x 100 = 59.26%."
+        },
+        {
+          "question_number": 43,
+          "exam_reference": "2003:Q5",
+          "question": "3Cu + pHNO₃ -> 3Cu(NO₃)₂ + 4H₂O + xNO. In the equation above, the values of p and x respectively are",
+          "has_diagram": false,
+          "options": {
+            "A": "1 and 3",
+            "B": "2 and 3",
+            "C": "6 and 2",
+            "D": "8 and 2"
+          },
+          "correct_answer": "D",
+          "explanation": "See Q19. p = 8, x = 2."
+        },
+        {
+          "question_number": 44,
+          "exam_reference": "2003:Q47",
+          "question": "A compound contains 40.0% Carbon, 6.7% Hydrogen, 53.3% Oxygen. If the molar mass of the compound is 180, find its molecular formula.",
+          "has_diagram": false,
+          "options": {
+            "A": "CH₂O",
+            "B": "C₃H₆O₃",
+            "C": "C₆H₁₂O₆",
+            "D": "C₆H₆O₃"
+          },
+          "correct_answer": "C",
+          "explanation": "Empirical formula = CH₂O (30). n = 180 / 30 = 6 -> C₆H₁₂O₆."
+        },
+        {
+          "question_number": 45,
+          "exam_reference": "2004:Q3",
+          "question": "If a solution contains 4.9g of tetraoxosulphate(VI) acid, calculate the amount of copper(II) oxide that will react with it. [Cu = 64, O = 16, S = 32, H = 1]",
+          "has_diagram": false,
+          "options": {
+            "A": "0.8g",
+            "B": "4.0g",
+            "C": "40.0g",
+            "D": "80.0g"
+          },
+          "correct_answer": "B",
+          "explanation": "CuO (80g) + H₂SO₄ (98g) -> CuSO₄ + H₂O. Mass of CuO = (4.9 / 98) x 80 = 4.0g."
+        },
+        {
+          "question_number": 46,
+          "exam_reference": "2005:Q21",
+          "question": "How many moles of limestone will be required to produce 5.6g of CaO? [Ca = 40, C = 12, O = 16]",
+          "has_diagram": false,
+          "options": {
+            "A": "0.20mol",
+            "B": "1.12mol",
+            "C": "0.10mol",
+            "D": "0.56mol"
+          },
+          "correct_answer": "C",
+          "explanation": "CaCO₃ -> CaO (56g) + CO₂. 5.6g CaO = 0.10 mol -> 0.10 mol CaCO₃."
+        },
+        {
+          "question_number": 47,
+          "exam_reference": "2006:Q11",
+          "question": "What is the molar mass of a substance, if 0.4mol of the substance has a mass of 25.0g?",
+          "has_diagram": false,
+          "options": {
+            "A": "6.3g",
+            "B": "40.0g",
+            "C": "62.5g",
+            "D": "2.5g"
+          },
+          "correct_answer": "C",
+          "explanation": "Molar mass = 25.0 / 0.4 = 62.5g/mol."
+        },
+        {
+          "question_number": 48,
+          "exam_reference": "2006:Q15",
+          "question": "2C₂H₂ + 5O₂ -> 4CO₂ + 2H₂O. In the reaction above, the mass of carbon dioxide produced on burning 78g of ethyne is [C = 12, O = 16, H = 1]",
+          "has_diagram": false,
+          "options": {
+            "A": "39g",
+            "B": "352g",
+            "C": "264g",
+            "D": "156g"
+          },
+          "correct_answer": "C",
+          "explanation": "52g C₂H₂ -> 176g CO₂. For 78g: (78 / 52) x 176 = 264g."
+        },
+        {
+          "question_number": 49,
+          "exam_reference": "2007:Q2",
+          "question": "MnO₂(s) + xHCl(aq) -> MnCl₂(aq) + yH₂O(l) + zCl₂(g). In the equation above, what are the values of x, y, and z respectively?",
+          "has_diagram": false,
+          "options": {
+            "A": "4, 1, 2",
+            "B": "1, 2, 1",
+            "C": "2, 1, 2",
+            "D": "4, 2, 1"
+          },
+          "correct_answer": "D",
+          "explanation": "MnO₂ + 4HCl -> MnCl₂ + 2H₂O + Cl₂ -> x=4, y=2, z=1."
+        },
+        {
+          "question_number": 50,
+          "exam_reference": "2008:Q3",
+          "question": "2Na(s) + 2H₂O(l) -> 2NaOH(aq) + H₂(g). From the equation above, calculate the mass of sodium hydroxide produced by 2.3g of sodium. [H = 1, O = 16, Na = 23]",
+          "has_diagram": false,
+          "options": {
+            "A": "0.40g",
+            "B": "0.80g",
+            "C": "4.00g",
+            "D": "8.00g"
+          },
+          "correct_answer": "C",
+          "explanation": "23g Na -> 40g NaOH; 2.3g Na -> 4.00g NaOH."
+        },
+        {
+          "question_number": 51,
+          "exam_reference": "2008:Q43",
+          "question": "A hydrocarbon X with a molar mass of 26 consists of 92.3% carbon. What is the molecular formula?",
+          "has_diagram": false,
+          "options": {
+            "A": "C₂H₂",
+            "B": "C₃H₃",
+            "C": "C₄H₄",
+            "D": "C₅H₅"
+          },
+          "correct_answer": "A",
+          "explanation": "C: 92.3/12 = 7.7; H: 7.7/1 = 7.7 -> CH (13). n = 26/13 = 2 -> C₂H₂."
+        },
+        {
+          "question_number": 52,
+          "exam_reference": "2010:Q3",
+          "question": "Calculate the percentage by mass of nitrogen in calcium trioxonitrate(V).",
+          "has_diagram": false,
+          "options": {
+            "A": "13.1%",
+            "B": "17.1%",
+            "C": "27.6%",
+            "D": "8.5%"
+          },
+          "correct_answer": "B",
+          "explanation": "Ca(NO₃)₂ = 164. %N = (28 / 164) x 100 = 17.1%."
+        },
+        {
+          "question_number": 53,
+          "exam_reference": "2012:Q3",
+          "question": "How many atoms are present in 6.0g of magnesium? [Mg = 24, N_A = 6.02 x 10²³ mol⁻¹]",
+          "has_diagram": false,
+          "options": {
+            "A": "1.20 x 10²²",
+            "B": "2.41 x 10²²",
+            "C": "1.51 x 10²³",
+            "D": "3.02 x 10²³"
+          },
+          "correct_answer": "C",
+          "explanation": "(6.0 / 24) x 6.02 x 10²³ = 1.51 x 10²³ atoms."
+        },
+        {
+          "question_number": 54,
+          "exam_reference": "2012:Q44",
+          "question": "A compound contains 40.0% C, 6.7% H, 53.3% O. If the molecular mass of the compound is 180, its molecular formula is",
+          "has_diagram": false,
+          "options": {
+            "A": "CH₂O",
+            "B": "C₃H₆O₃",
+            "C": "C₆H₆O₃",
+            "D": "C₆H₁₂O₆"
+          },
+          "correct_answer": "D",
+          "explanation": "See Q44. C₆H₁₂O₆."
+        },
+        {
+          "question_number": 55,
+          "exam_reference": "2013:Q50",
+          "question": "An organic compound contains 60% carbon, 13.3% hydrogen, and 26.7% oxygen. Calculate the empirical formula. [C = 12, H = 1, O = 16]",
+          "has_diagram": false,
+          "options": {
+            "A": "C₅H₁₃O",
+            "B": "C₃H₆O",
+            "C": "C₃H₈O",
+            "D": "C₆H₁₃O₂"
+          },
+          "correct_answer": "C",
+          "explanation": "C: 5, H: 13.3, O: 1.67 -> divide by 1.67 -> 3:8:1 -> C₃H₈O."
+        },
+        {
+          "question_number": 56,
+          "exam_reference": "2014:Q3",
+          "question": "What is the percentage of sulphur in sulphur(IV) oxide?",
+          "has_diagram": false,
+          "options": {
+            "A": "25%",
+            "B": "40%",
+            "C": "50%",
+            "D": "66%"
+          },
+          "correct_answer": "C",
+          "explanation": "SO₂ = 64 -> %S = (32 / 64) x 100 = 50%."
+        },
+        {
+          "question_number": 57,
+          "exam_reference": "2015:Q23",
+          "question": "What is the molecular formula of a compound with empirical formula CH₂ and vapour density 42? [C = 12, H = 1]",
+          "has_diagram": false,
+          "options": {
+            "A": "C₆H₁₂",
+            "B": "C₃H₆",
+            "C": "C₄H₈",
+            "D": "C₅H₁₀"
+          },
+          "correct_answer": "A",
+          "explanation": "M = 2 x 42 = 84. 14n = 84 -> n = 6 -> C₆H₁₂."
+        },
+        {
+          "question_number": 58,
+          "exam_reference": "2015:Q26",
+          "question": "24g of magnesium reacts with dilute hydrochloric acid. Calculate the volume of hydrogen gas evolved at s.t.p. [Mg = 24, Molar volume of a gas at s.t.p. = 22.4dm³]",
+          "has_diagram": false,
+          "options": {
+            "A": "22.4dm³",
+            "B": "5.6dm³",
+            "C": "11.2dm³",
+            "D": "44.8dm³"
+          },
+          "correct_answer": "A",
+          "explanation": "1 mol Mg (24g) liberates 1 mol H₂ = 22.4dm³ at s.t.p."
+        },
+        {
+          "question_number": 59,
+          "exam_reference": "2015:Q47",
+          "question": "Calculate the molecular formula of a compound with empirical formula CH₂O and relative molecular mass 120. [C = 12, O = 16, H = 1]",
+          "has_diagram": false,
+          "options": {
+            "A": "C₂H₄O₂",
+            "B": "C₄H₈O₄",
+            "C": "C₅H₁₀O₅",
+            "D": "C₃H₆O₃"
+          },
+          "correct_answer": "B",
+          "explanation": "30n = 120 -> n = 4 -> C₄H₈O₄."
+        }
+      ]
+    }
+  ]
+}

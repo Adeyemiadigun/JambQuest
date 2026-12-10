@@ -1,0 +1,2284 @@
+{
+  "book": "Jamb Series Remix - Past Questions and Answers on Chemistry",
+  "author": "Sam O. Adedara",
+  "part": 8,
+  "part_title": "UTME Past Questions 2016–2019",
+  "chapters_included": [
+    19,
+    20,
+    21,
+    22
+  ],
+  "total_chapters": 4,
+  "total_questions": 160,
+  "chapters": [
+    {
+      "chapter": 19,
+      "title": "UTME 2016 CHEMISTRY",
+      "total_questions": 40,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "2016:Q1",
+          "question": "Which of the following separation techniques is used to separate a mixture of iodine crystals and sodium chloride?",
+          "has_diagram": false,
+          "options": {
+            "A": "Sublimation",
+            "B": "Distillation",
+            "C": "Filtration",
+            "D": "Crystallization"
+          },
+          "correct_answer": "A",
+          "explanation": "Iodine sublimes on heating while NaCl remains behind as a solid."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "2016:Q2",
+          "question": "The number of electrons in the outermost shell of an element with atomic number 15 is",
+          "has_diagram": false,
+          "options": {
+            "A": "3",
+            "B": "5",
+            "C": "7",
+            "D": "8"
+          },
+          "correct_answer": "B",
+          "explanation": "Z = 15 has configuration 2,8,5 -> 5 valence electrons."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "2016:Q3",
+          "question": "Which of the following gases is lighter than air?",
+          "has_diagram": false,
+          "options": {
+            "A": "Cl₂",
+            "B": "CO₂",
+            "C": "NH₃",
+            "D": "SO₂"
+          },
+          "correct_answer": "C",
+          "explanation": "NH₃ (M = 17, VD = 8.5) is lighter than air (VD ≈ 14.4)."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "2016:Q4",
+          "question": "What volume of 0.5 mol dm⁻³ H₂SO₄ will exactly neutralize 25 cm³ of 0.2 mol dm⁻³ NaOH?",
+          "has_diagram": false,
+          "options": {
+            "A": "5.0 cm³",
+            "B": "10.0 cm³",
+            "C": "12.5 cm³",
+            "D": "25.0 cm³"
+          },
+          "correct_answer": "A",
+          "explanation": "V_A = (0.2 × 25) / (2 × 0.5) = 5.0 cm³."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "2016:Q5",
+          "question": "The type of bonding present in ammonium ion (NH₄⁺) is",
+          "has_diagram": false,
+          "options": {
+            "A": "ionic and covalent",
+            "B": "covalent and coordinate covalent",
+            "C": "ionic and metallic",
+            "D": "metallic and coordinate covalent"
+          },
+          "correct_answer": "B",
+          "explanation": "NH₄⁺ has three N-H covalent bonds and one N->H⁺ coordinate covalent bond."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "2016:Q6",
+          "question": "A gas occupies 200 cm³ at 27°C. What volume will it occupy at 127°C at constant pressure?",
+          "has_diagram": false,
+          "options": {
+            "A": "150.0 cm³",
+            "B": "266.7 cm³",
+            "C": "300.0 cm³",
+            "D": "400.0 cm³"
+          },
+          "correct_answer": "B",
+          "explanation": "V₂ = 200 × (400 / 300) = 266.7 cm³."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "2016:Q7",
+          "question": "Which of the following oxides is amphoteric?",
+          "has_diagram": false,
+          "options": {
+            "A": "Na₂O",
+            "B": "MgO",
+            "C": "ZnO",
+            "D": "SO₂"
+          },
+          "correct_answer": "C",
+          "explanation": "ZnO reacts with both acids and alkalis."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "2016:Q8",
+          "question": "The oxidation number of sulphur in Na₂S₂O₃ is",
+          "has_diagram": false,
+          "options": {
+            "A": "+2",
+            "B": "+4",
+            "C": "+6",
+            "D": "-2"
+          },
+          "correct_answer": "A",
+          "explanation": "2(+1) + 2x + 3(-2) = 0 => 2x = +4 => x = +2."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "2016:Q9",
+          "question": "During the electrolysis of molten lead(II) bromide using graphite electrodes, the product at the anode is",
+          "has_diagram": false,
+          "options": {
+            "A": "lead",
+            "B": "bromine",
+            "C": "oxygen",
+            "D": "hydrogen"
+          },
+          "correct_answer": "B",
+          "explanation": "2Br⁻ -> Br₂(g) + 2e⁻ at the anode."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "2016:Q10",
+          "question": "Which of the following is an example of a physical change?",
+          "has_diagram": false,
+          "options": {
+            "A": "Rusting of iron",
+            "B": "Burning of wood",
+            "C": "Dissolution of sodium chloride in water",
+            "D": "Fermentation of glucose"
+          },
+          "correct_answer": "C",
+          "explanation": "Dissolving NaCl in water is reversible by evaporation and forms no new substance."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "2016:Q11",
+          "question": "The pH of a 0.001 mol dm⁻³ HCl solution is",
+          "has_diagram": false,
+          "options": {
+            "A": "1",
+            "B": "2",
+            "C": "3",
+            "D": "4"
+          },
+          "correct_answer": "C",
+          "explanation": "pH = -log(10⁻³) = 3."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "2016:Q12",
+          "question": "Which of the following metals reacts vigorously with cold water?",
+          "has_diagram": false,
+          "options": {
+            "A": "Iron",
+            "B": "Zinc",
+            "C": "Copper",
+            "D": "Potassium"
+          },
+          "correct_answer": "D",
+          "explanation": "Potassium is at the top of the reactivity series and reacts violently with cold water."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "2016:Q13",
+          "question": "The IUPAC name of CH₃CH₂CH(CH₃)CH₂OH is",
+          "has_diagram": false,
+          "options": {
+            "A": "2-methylbutan-1-ol",
+            "B": "3-methylbutan-1-ol",
+            "C": "2-methylbutan-4-ol",
+            "D": "pentan-1-ol"
+          },
+          "correct_answer": "A",
+          "explanation": "Numbering from the -OH carbon gives 2-methylbutan-1-ol."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "2016:Q14",
+          "question": "Which of the following gases causes acid rain?",
+          "has_diagram": false,
+          "options": {
+            "A": "CO",
+            "B": "SO₂",
+            "C": "H₂",
+            "D": "N₂"
+          },
+          "correct_answer": "B",
+          "explanation": "SO₂ dissolves in rainwater to form H₂SO₃/H₂SO₄."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "2016:Q15",
+          "question": "How many moles of oxygen gas are present in 11.2 dm³ at s.t.p.? [G.M.V = 22.4 dm³]",
+          "has_diagram": false,
+          "options": {
+            "A": "0.25",
+            "B": "0.50",
+            "C": "1.00",
+            "D": "2.00"
+          },
+          "correct_answer": "B",
+          "explanation": "n = 11.2 / 22.4 = 0.50 mol."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "2016:Q16",
+          "question": "The catalyst used in the Haber process is",
+          "has_diagram": false,
+          "options": {
+            "A": "vanadium(V) oxide",
+            "B": "finely divided iron",
+            "C": "platinum",
+            "D": "nickel"
+          },
+          "correct_answer": "B",
+          "explanation": "Finely divided iron catalyzes N₂ + 3H₂ ⇌ 2NH₃."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "2016:Q17",
+          "question": "Which of the following is a greenhouse gas?",
+          "has_diagram": false,
+          "options": {
+            "A": "O₂",
+            "B": "N₂",
+            "C": "CH₄",
+            "D": "Ar"
+          },
+          "correct_answer": "C",
+          "explanation": "Methane (CH₄) and CO₂ are major greenhouse gases."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "2016:Q18",
+          "question": "A salt that absorbs moisture from the atmosphere and turns into a solution is described as",
+          "has_diagram": false,
+          "options": {
+            "A": "efflorescent",
+            "B": "hygroscopic",
+            "C": "deliquescent",
+            "D": "anhydrous"
+          },
+          "correct_answer": "C",
+          "explanation": "Deliquescent salts absorb water and dissolve in it."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "2016:Q19",
+          "question": "Which of the following compounds decolourizes bromine water?",
+          "has_diagram": false,
+          "options": {
+            "A": "C₂H₆",
+            "B": "C₃H₈",
+            "C": "C₂H₄",
+            "D": "CH₄"
+          },
+          "correct_answer": "C",
+          "explanation": "Ethene (C₂H₄) is unsaturated and decolourizes bromine water."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "2016:Q20",
+          "question": "The mass of copper deposited when 2 Faradays of electricity are passed through CuSO₄ solution is [Cu = 64]",
+          "has_diagram": false,
+          "options": {
+            "A": "16g",
+            "B": "32g",
+            "C": "64g",
+            "D": "128g"
+          },
+          "correct_answer": "C",
+          "explanation": "Cu²⁺ + 2e⁻ -> Cu: 2F deposits 1 mole = 64g."
+        },
+        {
+          "question_number": 21,
+          "exam_reference": "2016:Q21",
+          "question": "Which of the following is used to test for the presence of water?",
+          "has_diagram": false,
+          "options": {
+            "A": "Anhydrous CuSO₄",
+            "B": "Lime water",
+            "C": "Acidified KMnO₄",
+            "D": "Barium chloride"
+          },
+          "correct_answer": "A",
+          "explanation": "Water turns white anhydrous CuSO₄ blue."
+        },
+        {
+          "question_number": 22,
+          "exam_reference": "2016:Q22",
+          "question": "For a reaction to be spontaneous, ΔG must be",
+          "has_diagram": false,
+          "options": {
+            "A": "zero",
+            "B": "positive",
+            "C": "negative",
+            "D": "equal to ΔH"
+          },
+          "correct_answer": "C",
+          "explanation": "Spontaneity requires ΔG < 0."
+        },
+        {
+          "question_number": 23,
+          "exam_reference": "2016:Q23",
+          "question": "Which of the following elements belongs to the d-block?",
+          "has_diagram": false,
+          "options": {
+            "A": "Na",
+            "B": "Cl",
+            "C": "Fe",
+            "D": "Ca"
+          },
+          "correct_answer": "C",
+          "explanation": "Iron (Fe, Z = 26) is a transition metal in the d-block."
+        },
+        {
+          "question_number": 24,
+          "exam_reference": "2016:Q24",
+          "question": "The main ore of aluminium is",
+          "has_diagram": false,
+          "options": {
+            "A": "haematite",
+            "B": "bauxite",
+            "C": "galena",
+            "D": "cassiterite"
+          },
+          "correct_answer": "B",
+          "explanation": "Bauxite (Al₂O₃·2H₂O) is the chief ore of aluminium."
+        },
+        {
+          "question_number": 25,
+          "exam_reference": "2016:Q25",
+          "question": "Which of the following is a structural isomer of butan-1-ol?",
+          "has_diagram": false,
+          "options": {
+            "A": "Butanal",
+            "B": "Ethoxyethane",
+            "C": "Butanoic acid",
+            "D": "Butanone"
+          },
+          "correct_answer": "B",
+          "explanation": "Both butan-1-ol and ethoxyethane have molecular formula C₄H₁₀O."
+        },
+        {
+          "question_number": 26,
+          "exam_reference": "2016:Q26",
+          "question": "In the Contact process, SO₃ is absorbed in",
+          "has_diagram": false,
+          "options": {
+            "A": "water",
+            "B": "dilute H₂SO₄",
+            "C": "concentrated H₂SO₄",
+            "D": "sodium hydroxide"
+          },
+          "correct_answer": "C",
+          "explanation": "SO₃ is absorbed in conc. H₂SO₄ to form oleum (H₂S₂O₇)."
+        },
+        {
+          "question_number": 27,
+          "exam_reference": "2016:Q27",
+          "question": "Which of the following ions gives a deep blue solution with excess aqueous ammonia?",
+          "has_diagram": false,
+          "options": {
+            "A": "Fe²⁺",
+            "B": "Zn²⁺",
+            "C": "Cu²⁺",
+            "D": "Al³⁺"
+          },
+          "correct_answer": "C",
+          "explanation": "Cu²⁺ forms deep blue [Cu(NH₃)₄]²⁺."
+        },
+        {
+          "question_number": 28,
+          "exam_reference": "2016:Q28",
+          "question": "The functional group of alkanoates is",
+          "has_diagram": false,
+          "options": {
+            "A": "-COOH",
+            "B": "-COOR",
+            "C": "-CHO",
+            "D": "-OH"
+          },
+          "correct_answer": "B",
+          "explanation": "Esters (alkanoates) have the -COOR functional group."
+        },
+        {
+          "question_number": 29,
+          "exam_reference": "2016:Q29",
+          "question": "Which of the following factors affects the value of the equilibrium constant K?",
+          "has_diagram": false,
+          "options": {
+            "A": "Pressure",
+            "B": "Catalyst",
+            "C": "Concentration",
+            "D": "Temperature"
+          },
+          "correct_answer": "D",
+          "explanation": "Only temperature changes the equilibrium constant K."
+        },
+        {
+          "question_number": 30,
+          "exam_reference": "2016:Q30",
+          "question": "The rate of diffusion of a gas is inversely proportional to the square root of its",
+          "has_diagram": false,
+          "options": {
+            "A": "temperature",
+            "B": "pressure",
+            "C": "vapour density",
+            "D": "volume"
+          },
+          "correct_answer": "C",
+          "explanation": "Graham's law: r ∝ 1/√d (or 1/√VD)."
+        },
+        {
+          "question_number": 31,
+          "exam_reference": "2016:Q31",
+          "question": "Which of the following is a natural polymer?",
+          "has_diagram": false,
+          "options": {
+            "A": "Nylon",
+            "B": "Perspex",
+            "C": "Starch",
+            "D": "Polyethene"
+          },
+          "correct_answer": "C",
+          "explanation": "Starch is a natural polysaccharide polymer."
+        },
+        {
+          "question_number": 32,
+          "exam_reference": "2016:Q32",
+          "question": "Permanent hardness of water is caused by dissolved",
+          "has_diagram": false,
+          "options": {
+            "A": "Ca(HCO₃)₂",
+            "B": "CaSO₄",
+            "C": "Na₂CO₃",
+            "D": "KCl"
+          },
+          "correct_answer": "B",
+          "explanation": "Dissolved CaSO₄ / MgSO₄ / CaCl₂ / MgCl₂ cause permanent hardness."
+        },
+        {
+          "question_number": 33,
+          "exam_reference": "2016:Q33",
+          "question": "Which of the following salts hydrolyzes in water to give an alkaline solution?",
+          "has_diagram": false,
+          "options": {
+            "A": "NH₄Cl",
+            "B": "NaCl",
+            "C": "Na₂CO₃",
+            "D": "AlCl₃"
+          },
+          "correct_answer": "C",
+          "explanation": "Na₂CO₃ (weak acid + strong base) gives pH > 7."
+        },
+        {
+          "question_number": 34,
+          "exam_reference": "2016:Q34",
+          "question": "The hybridization of carbon in methane is",
+          "has_diagram": false,
+          "options": {
+            "A": "sp",
+            "B": "sp²",
+            "C": "sp³",
+            "D": "sp³d"
+          },
+          "correct_answer": "C",
+          "explanation": "Methane has four single bonds -> sp³ hybridization."
+        },
+        {
+          "question_number": 35,
+          "exam_reference": "2016:Q35",
+          "question": "Which of the following is an alloy of copper and zinc?",
+          "has_diagram": false,
+          "options": {
+            "A": "Bronze",
+            "B": "Brass",
+            "C": "Solder",
+            "D": "Duralumin"
+          },
+          "correct_answer": "B",
+          "explanation": "Brass = Cu + Zn."
+        },
+        {
+          "question_number": 36,
+          "exam_reference": "2016:Q36",
+          "question": "When ethanol is oxidized completely with acidified K₂Cr₂O₇, the product is",
+          "has_diagram": false,
+          "options": {
+            "A": "ethanal",
+            "B": "ethanoic acid",
+            "C": "ethene",
+            "D": "ethyl ethanoate"
+          },
+          "correct_answer": "B",
+          "explanation": "Complete oxidation of ethanol yields ethanoic acid."
+        },
+        {
+          "question_number": 37,
+          "exam_reference": "2016:Q37",
+          "question": "The gas that turns moist red litmus paper blue is",
+          "has_diagram": false,
+          "options": {
+            "A": "HCl",
+            "B": "SO₂",
+            "C": "NH₃",
+            "D": "CO₂"
+          },
+          "correct_answer": "C",
+          "explanation": "Ammonia (NH₃) is alkaline."
+        },
+        {
+          "question_number": 38,
+          "exam_reference": "2016:Q38",
+          "question": "Which of the following radioactive emissions has the highest penetrating power?",
+          "has_diagram": false,
+          "options": {
+            "A": "Alpha particles",
+            "B": "Beta particles",
+            "C": "Gamma rays",
+            "D": "Protons"
+          },
+          "correct_answer": "C",
+          "explanation": "Gamma rays are high-energy electromagnetic waves with the highest penetrating power."
+        },
+        {
+          "question_number": 39,
+          "exam_reference": "2016:Q39",
+          "question": "The number of unpaired electrons in an oxygen atom (Z = 8) is",
+          "has_diagram": false,
+          "options": {
+            "A": "0",
+            "B": "1",
+            "C": "2",
+            "D": "3"
+          },
+          "correct_answer": "C",
+          "explanation": "1s²2s²2p⁴ has 2 unpaired electrons in 2p."
+        },
+        {
+          "question_number": 40,
+          "exam_reference": "2016:Q40",
+          "question": "Saponification is the alkaline hydrolysis of",
+          "has_diagram": false,
+          "options": {
+            "A": "alkanes",
+            "B": "alkenes",
+            "C": "fats and oils",
+            "D": "carbohydrates"
+          },
+          "correct_answer": "C",
+          "explanation": "Boiling fats/oils with NaOH or KOH produces soap and glycerol."
+        }
+      ]
+    },
+    {
+      "chapter": 20,
+      "title": "UTME 2017 CHEMISTRY",
+      "total_questions": 40,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "2017:Q1",
+          "question": "Which of the following techniques is best for separating a mixture of ethanol and water?",
+          "has_diagram": false,
+          "options": {
+            "A": "Simple distillation",
+            "B": "Fractional distillation",
+            "C": "Filtration",
+            "D": "Chromatography"
+          },
+          "correct_answer": "B",
+          "explanation": "Miscible liquids with close boiling points (78°C and 100°C) are separated by fractional distillation."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "2017:Q2",
+          "question": "The relative molecular mass of CaCO₃ is [Ca = 40, C = 12, O = 16]",
+          "has_diagram": false,
+          "options": {
+            "A": "68",
+            "B": "84",
+            "C": "100",
+            "D": "106"
+          },
+          "correct_answer": "C",
+          "explanation": "40 + 12 + 3(16) = 100."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "2017:Q3",
+          "question": "Which of the following elements has the highest electronegativity?",
+          "has_diagram": false,
+          "options": {
+            "A": "Oxygen",
+            "B": "Chlorine",
+            "C": "Fluorine",
+            "D": "Nitrogen"
+          },
+          "correct_answer": "C",
+          "explanation": "Fluorine is the most electronegative element in the periodic table."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "2017:Q4",
+          "question": "The shape of a water molecule (H₂O) is",
+          "has_diagram": false,
+          "options": {
+            "A": "linear",
+            "B": "tetrahedral",
+            "C": "bent (V-shaped)",
+            "D": "trigonal planar"
+          },
+          "correct_answer": "C",
+          "explanation": "Two lone pairs on oxygen repel the bonding pairs into a bent/angular shape (~104.5°)."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "2017:Q5",
+          "question": "If 25 cm³ of a gas at 760 mmHg is compressed to 10 cm³ at constant temperature, the new pressure is",
+          "has_diagram": false,
+          "options": {
+            "A": "304 mmHg",
+            "B": "1520 mmHg",
+            "C": "1900 mmHg",
+            "D": "2280 mmHg"
+          },
+          "correct_answer": "C",
+          "explanation": "P₂ = (760 × 25) / 10 = 1900 mmHg."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "2017:Q6",
+          "question": "Which of the following gases is used in fire extinguishers?",
+          "has_diagram": false,
+          "options": {
+            "A": "O₂",
+            "B": "H₂",
+            "C": "CO₂",
+            "D": "CO"
+          },
+          "correct_answer": "C",
+          "explanation": "CO₂ is dense and does not support combustion."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "2017:Q7",
+          "question": "The basicity of H₂SO₄ is",
+          "has_diagram": false,
+          "options": {
+            "A": "1",
+            "B": "2",
+            "C": "3",
+            "D": "4"
+          },
+          "correct_answer": "B",
+          "explanation": "H₂SO₄ has 2 replaceable hydrogen ions -> dibasic."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "2017:Q8",
+          "question": "Which of the following is an acid salt?",
+          "has_diagram": false,
+          "options": {
+            "A": "NaCl",
+            "B": "Na₂SO₄",
+            "C": "NaHCO₃",
+            "D": "CaCO₃"
+          },
+          "correct_answer": "C",
+          "explanation": "NaHCO₃ retains one replaceable H atom."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "2017:Q9",
+          "question": "In the reaction Zn + CuSO₄ -> ZnSO₄ + Cu, the reducing agent is",
+          "has_diagram": false,
+          "options": {
+            "A": "Zn",
+            "B": "CuSO₄",
+            "C": "ZnSO₄",
+            "D": "Cu"
+          },
+          "correct_answer": "A",
+          "explanation": "Zn loses electrons (oxidized) and reduces Cu²⁺ to Cu."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "2017:Q10",
+          "question": "The oxidation state of nitrogen in HNO₃ is",
+          "has_diagram": false,
+          "options": {
+            "A": "+3",
+            "B": "+4",
+            "C": "+5",
+            "D": "-3"
+          },
+          "correct_answer": "C",
+          "explanation": "+1 + x + 3(-2) = 0 => x = +5."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "2017:Q11",
+          "question": "During the electrolysis of brine using carbon electrodes, the gas liberated at the anode is",
+          "has_diagram": false,
+          "options": {
+            "A": "hydrogen",
+            "B": "oxygen",
+            "C": "chlorine",
+            "D": "nitrogen"
+          },
+          "correct_answer": "C",
+          "explanation": "High Cl⁻ concentration causes Cl₂ to be discharged at the anode."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "2017:Q12",
+          "question": "A reaction with ΔH = -286 kJ mol⁻¹ is",
+          "has_diagram": false,
+          "options": {
+            "A": "endothermic",
+            "B": "exothermic",
+            "C": "isothermal",
+            "D": "reversible"
+          },
+          "correct_answer": "B",
+          "explanation": "Negative ΔH indicates heat is evolved (exothermic)."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "2017:Q13",
+          "question": "A catalyst increases the rate of a chemical reaction by",
+          "has_diagram": false,
+          "options": {
+            "A": "increasing the enthalpy change",
+            "B": "lowering the activation energy",
+            "C": "increasing the concentration of reactants",
+            "D": "shifting the equilibrium position"
+          },
+          "correct_answer": "B",
+          "explanation": "A catalyst provides a pathway with lower activation energy."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "2017:Q14",
+          "question": "For the equilibrium N₂(g) + 3H₂(g) ⇌ 2NH₃(g), ΔH = -92 kJ, the yield of NH₃ is increased by",
+          "has_diagram": false,
+          "options": {
+            "A": "increasing temperature",
+            "B": "decreasing pressure",
+            "C": "increasing pressure",
+            "D": "adding an inert gas"
+          },
+          "correct_answer": "C",
+          "explanation": "4 mol gas -> 2 mol gas: higher pressure shifts equilibrium right."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "2017:Q15",
+          "question": "Which of the following is an allotrope of carbon that conducts electricity?",
+          "has_diagram": false,
+          "options": {
+            "A": "Diamond",
+            "B": "Graphite",
+            "C": "Charcoal",
+            "D": "Soot"
+          },
+          "correct_answer": "B",
+          "explanation": "Graphite has delocalized π-electrons that conduct electricity."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "2017:Q16",
+          "question": "Water gas is a mixture of",
+          "has_diagram": false,
+          "options": {
+            "A": "CO and N₂",
+            "B": "CO and H₂",
+            "C": "CO₂ and H₂",
+            "D": "CH₄ and H₂"
+          },
+          "correct_answer": "B",
+          "explanation": "C + H₂O(g) -> CO + H₂."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "2017:Q17",
+          "question": "Which of the following gases turns moist lead(II) ethanoate paper black?",
+          "has_diagram": false,
+          "options": {
+            "A": "SO₂",
+            "B": "H₂S",
+            "C": "Cl₂",
+            "D": "NH₃"
+          },
+          "correct_answer": "B",
+          "explanation": "H₂S precipitates black PbS."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "2017:Q18",
+          "question": "The brown ring test is used to confirm the presence of",
+          "has_diagram": false,
+          "options": {
+            "A": "SO₄²⁻",
+            "B": "Cl⁻",
+            "C": "NO₃⁻",
+            "D": "CO₃²⁻"
+          },
+          "correct_answer": "C",
+          "explanation": "NO₃⁻ forms a brown ring of FeSO₄·NO."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "2017:Q19",
+          "question": "Which of the following metals is extracted by electrolysis of its molten ore?",
+          "has_diagram": false,
+          "options": {
+            "A": "Iron",
+            "B": "Copper",
+            "C": "Aluminium",
+            "D": "Zinc"
+          },
+          "correct_answer": "C",
+          "explanation": "Aluminium is extracted by electrolysis of molten Al₂O₃ in cryolite."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "2017:Q20",
+          "question": "Stainless steel is an alloy of iron, carbon and",
+          "has_diagram": false,
+          "options": {
+            "A": "zinc",
+            "B": "chromium",
+            "C": "lead",
+            "D": "tin"
+          },
+          "correct_answer": "B",
+          "explanation": "Chromium (and nickel) gives stainless steel corrosion resistance."
+        },
+        {
+          "question_number": 21,
+          "exam_reference": "2017:Q21",
+          "question": "The general formula of alkynes is",
+          "has_diagram": false,
+          "options": {
+            "A": "CₙH₂ₙ₊₂",
+            "B": "CₙH₂ₙ",
+            "C": "CₙH₂ₙ₋₂",
+            "D": "CₙH₂ₙ₊₁"
+          },
+          "correct_answer": "C",
+          "explanation": "Alkynes have one triple bond -> CₙH₂ₙ₋₂."
+        },
+        {
+          "question_number": 22,
+          "exam_reference": "2017:Q22",
+          "question": "How many structural isomers does butane (C₄H₁₀) have?",
+          "has_diagram": false,
+          "options": {
+            "A": "1",
+            "B": "2",
+            "C": "3",
+            "D": "4"
+          },
+          "correct_answer": "B",
+          "explanation": "n-butane and 2-methylpropane."
+        },
+        {
+          "question_number": 23,
+          "exam_reference": "2017:Q23",
+          "question": "The reaction of ethene with hydrogen in the presence of nickel catalyst at 180°C produces",
+          "has_diagram": false,
+          "options": {
+            "A": "ethyne",
+            "B": "ethane",
+            "C": "ethanol",
+            "D": "ethanal"
+          },
+          "correct_answer": "B",
+          "explanation": "C₂H₄ + H₂ -> C₂H₆ (ethane)."
+        },
+        {
+          "question_number": 24,
+          "exam_reference": "2017:Q24",
+          "question": "Which of the following reagents distinguishes between ethanal and propanone?",
+          "has_diagram": false,
+          "options": {
+            "A": "Bromine water",
+            "B": "Fehling's solution",
+            "C": "Sodium carbonate",
+            "D": "Litmus paper"
+          },
+          "correct_answer": "B",
+          "explanation": "Ethanal (alkanal) gives a brick-red ppt with Fehling's solution; propanone (alkanone) does not."
+        },
+        {
+          "question_number": 25,
+          "exam_reference": "2017:Q25",
+          "question": "The monomer of polythene is",
+          "has_diagram": false,
+          "options": {
+            "A": "ethane",
+            "B": "ethene",
+            "C": "ethyne",
+            "D": "propene"
+          },
+          "correct_answer": "B",
+          "explanation": "Polythene is polymerized from ethene."
+        },
+        {
+          "question_number": 26,
+          "exam_reference": "2017:Q26",
+          "question": "Which of the following is used as a drying agent for ammonia gas?",
+          "has_diagram": false,
+          "options": {
+            "A": "Conc. H₂SO₄",
+            "B": "CaCl₂",
+            "C": "CaO",
+            "D": "P₄O₁₀"
+          },
+          "correct_answer": "C",
+          "explanation": "Quicklime (CaO) is basic and does not react with NH₃."
+        },
+        {
+          "question_number": 27,
+          "exam_reference": "2017:Q27",
+          "question": "The number of neutrons in ²³₁₁Na is",
+          "has_diagram": false,
+          "options": {
+            "A": "11",
+            "B": "12",
+            "C": "23",
+            "D": "34"
+          },
+          "correct_answer": "B",
+          "explanation": "23 - 11 = 12 neutrons."
+        },
+        {
+          "question_number": 28,
+          "exam_reference": "2017:Q28",
+          "question": "Which of the following processes converts starch to maltose?",
+          "has_diagram": false,
+          "options": {
+            "A": "Fermentation by zymase",
+            "B": "Hydrolysis by diastase",
+            "C": "Oxidation",
+            "D": "Esterification"
+          },
+          "correct_answer": "B",
+          "explanation": "Diastase hydrolyzes starch into maltose."
+        },
+        {
+          "question_number": 29,
+          "exam_reference": "2017:Q29",
+          "question": "What mass of NaOH is required to prepare 500 cm³ of 0.4 mol dm⁻³ solution? [Na = 23, O = 16, H = 1]",
+          "has_diagram": false,
+          "options": {
+            "A": "4.0g",
+            "B": "8.0g",
+            "C": "16.0g",
+            "D": "20.0g"
+          },
+          "correct_answer": "B",
+          "explanation": "0.4 × 0.5 × 40 = 8.0g."
+        },
+        {
+          "question_number": 30,
+          "exam_reference": "2017:Q30",
+          "question": "Which of the following metals is passive to concentrated HNO₃?",
+          "has_diagram": false,
+          "options": {
+            "A": "Copper",
+            "B": "Zinc",
+            "C": "Aluminium",
+            "D": "Silver"
+          },
+          "correct_answer": "C",
+          "explanation": "Aluminium forms a protective oxide film in conc. HNO₃."
+        },
+        {
+          "question_number": 31,
+          "exam_reference": "2017:Q31",
+          "question": "The colour of methyl orange in an acidic solution is",
+          "has_diagram": false,
+          "options": {
+            "A": "yellow",
+            "B": "red",
+            "C": "blue",
+            "D": "colourless"
+          },
+          "correct_answer": "B",
+          "explanation": "Methyl orange is red/pink in acid and yellow in alkali."
+        },
+        {
+          "question_number": 32,
+          "exam_reference": "2017:Q32",
+          "question": "Which of the following is a neutral oxide?",
+          "has_diagram": false,
+          "options": {
+            "A": "CO₂",
+            "B": "SO₂",
+            "C": "NO",
+            "D": "NO₂"
+          },
+          "correct_answer": "C",
+          "explanation": "NO, N₂O, CO, and H₂O are neutral oxides."
+        },
+        {
+          "question_number": 33,
+          "exam_reference": "2017:Q33",
+          "question": "The process of heating rubber with sulphur to improve its elasticity and strength is called",
+          "has_diagram": false,
+          "options": {
+            "A": "polymerization",
+            "B": "vulcanization",
+            "C": "hydrogenation",
+            "D": "saponification"
+          },
+          "correct_answer": "B",
+          "explanation": "Vulcanization."
+        },
+        {
+          "question_number": 34,
+          "exam_reference": "2017:Q34",
+          "question": "Which of the following ions is responsible for temporary hardness of water?",
+          "has_diagram": false,
+          "options": {
+            "A": "SO₄²⁻",
+            "B": "Cl⁻",
+            "C": "HCO₃⁻",
+            "D": "NO₃⁻"
+          },
+          "correct_answer": "C",
+          "explanation": "Ca(HCO₃)₂ and Mg(HCO₃)₂ cause temporary hardness."
+        },
+        {
+          "question_number": 35,
+          "exam_reference": "2017:Q35",
+          "question": "The percentage by mass of oxygen in H₂O is [H = 1, O = 16]",
+          "has_diagram": false,
+          "options": {
+            "A": "11.1%",
+            "B": "50.0%",
+            "C": "88.9%",
+            "D": "94.4%"
+          },
+          "correct_answer": "C",
+          "explanation": "(16 / 18) × 100 = 88.9%."
+        },
+        {
+          "question_number": 36,
+          "exam_reference": "2017:Q36",
+          "question": "Which of the following compounds will give a white precipitate with acidified BaCl₂?",
+          "has_diagram": false,
+          "options": {
+            "A": "NaCl",
+            "B": "Na₂SO₄",
+            "C": "NaNO₃",
+            "D": "Na₂CO₃"
+          },
+          "correct_answer": "B",
+          "explanation": "SO₄²⁻ forms insoluble white BaSO₄."
+        },
+        {
+          "question_number": 37,
+          "exam_reference": "2017:Q37",
+          "question": "In the blast furnace, limestone is added to",
+          "has_diagram": false,
+          "options": {
+            "A": "reduce iron ore",
+            "B": "remove silica impurities as slag",
+            "C": "supply heat",
+            "D": "act as a catalyst"
+          },
+          "correct_answer": "B",
+          "explanation": "CaO from CaCO₃ reacts with SiO₂ to form CaSiO₃ slag."
+        },
+        {
+          "question_number": 38,
+          "exam_reference": "2017:Q38",
+          "question": "The product of the reaction between ethanoic acid and ethanol in the presence of conc. H₂SO₄ is",
+          "has_diagram": false,
+          "options": {
+            "A": "methyl ethanoate",
+            "B": "ethyl ethanoate",
+            "C": "diethyl ether",
+            "D": "ethanal"
+          },
+          "correct_answer": "B",
+          "explanation": "Esterification gives ethyl ethanoate and water."
+        },
+        {
+          "question_number": 39,
+          "exam_reference": "2017:Q39",
+          "question": "Which of the following is a noble gas?",
+          "has_diagram": false,
+          "options": {
+            "A": "Nitrogen",
+            "B": "Argon",
+            "C": "Chlorine",
+            "D": "Hydrogen"
+          },
+          "correct_answer": "B",
+          "explanation": "Argon (Group 0) is a noble gas."
+        },
+        {
+          "question_number": 40,
+          "exam_reference": "2017:Q40",
+          "question": "The entropy of a system is a measure of its",
+          "has_diagram": false,
+          "options": {
+            "A": "heat content",
+            "B": "degree of disorder",
+            "C": "activation energy",
+            "D": "free energy"
+          },
+          "correct_answer": "B",
+          "explanation": "Entropy (S) measures disorder/randomness."
+        }
+      ]
+    },
+    {
+      "chapter": 21,
+      "title": "UTME 2018 CHEMISTRY",
+      "total_questions": 40,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "2018:Q1",
+          "question": "Which of the following is a mixture?",
+          "has_diagram": false,
+          "options": {
+            "A": "Distilled water",
+            "B": "Sodium chloride",
+            "C": "Air",
+            "D": "Ethanol"
+          },
+          "correct_answer": "C",
+          "explanation": "Air is a physical mixture of gases (N₂, O₂, Ar, CO₂, etc.)."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "2018:Q2",
+          "question": "An atom with electronic configuration 1s²2s²2p⁶3s²3p⁵ belongs to",
+          "has_diagram": false,
+          "options": {
+            "A": "Group V",
+            "B": "Group VI",
+            "C": "Group VII",
+            "D": "Group 0"
+          },
+          "correct_answer": "C",
+          "explanation": "7 valence electrons (3s²3p⁵) -> Group VII (halogens)."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "2018:Q3",
+          "question": "Which of the following bonds is strongest?",
+          "has_diagram": false,
+          "options": {
+            "A": "Van der Waals force",
+            "B": "Hydrogen bond",
+            "C": "Covalent bond",
+            "D": "Dipole-dipole attraction"
+          },
+          "correct_answer": "C",
+          "explanation": "Intramolecular covalent bonds are much stronger than intermolecular forces."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "2018:Q4",
+          "question": "The volume of 0.25 mole of CO₂ at s.t.p. is [G.M.V = 22.4 dm³]",
+          "has_diagram": false,
+          "options": {
+            "A": "2.8 dm³",
+            "B": "5.6 dm³",
+            "C": "11.2 dm³",
+            "D": "22.4 dm³"
+          },
+          "correct_answer": "B",
+          "explanation": "0.25 × 22.4 = 5.6 dm³."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "2018:Q5",
+          "question": "Which of the following gases will diffuse fastest?",
+          "has_diagram": false,
+          "options": {
+            "A": "O₂",
+            "B": "CO₂",
+            "C": "CH₄",
+            "D": "SO₂"
+          },
+          "correct_answer": "C",
+          "explanation": "CH₄ (M = 16) has the lowest molar mass and diffuses fastest."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "2018:Q6",
+          "question": "Water for town supply is treated with alum to",
+          "has_diagram": false,
+          "options": {
+            "A": "kill bacteria",
+            "B": "coagulate fine suspended particles",
+            "C": "remove permanent hardness",
+            "D": "prevent tooth decay"
+          },
+          "correct_answer": "B",
+          "explanation": "Alum acts as a coagulant."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "2018:Q7",
+          "question": "The pOH of a solution with pH 11 is",
+          "has_diagram": false,
+          "options": {
+            "A": "3",
+            "B": "7",
+            "C": "11",
+            "D": "14"
+          },
+          "correct_answer": "A",
+          "explanation": "pH + pOH = 14 => pOH = 14 - 11 = 3."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "2018:Q8",
+          "question": "Which of the following is a normal salt?",
+          "has_diagram": false,
+          "options": {
+            "A": "NaHSO₄",
+            "B": "NaHCO₃",
+            "C": "K₂SO₄",
+            "D": "Mg(OH)Cl"
+          },
+          "correct_answer": "C",
+          "explanation": "K₂SO₄ has no replaceable H⁺ or OH⁻ ions."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "2018:Q9",
+          "question": "The oxidation number of chromium in Cr₂O₇²⁻ is",
+          "has_diagram": false,
+          "options": {
+            "A": "+3",
+            "B": "+5",
+            "C": "+6",
+            "D": "+7"
+          },
+          "correct_answer": "C",
+          "explanation": "2x + 7(-2) = -2 => x = +6."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "2018:Q10",
+          "question": "Calculate the quantity of electricity in coulombs when a current of 5 A flows for 20 minutes.",
+          "has_diagram": false,
+          "options": {
+            "A": "100 C",
+            "B": "600 C",
+            "C": "3000 C",
+            "D": "6000 C"
+          },
+          "correct_answer": "D",
+          "explanation": "Q = It = 5 × (20 × 60) = 6000 C."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "2018:Q11",
+          "question": "Which of the following processes is accompanied by an increase in entropy?",
+          "has_diagram": false,
+          "options": {
+            "A": "Freezing of water",
+            "B": "Condensation of steam",
+            "C": "Sublimation of iodine",
+            "D": "Liquefaction of air"
+          },
+          "correct_answer": "C",
+          "explanation": "Solid -> gas (sublimation) greatly increases disorder."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "2018:Q12",
+          "question": "Increasing the surface area of a solid reactant increases the rate of reaction because it",
+          "has_diagram": false,
+          "options": {
+            "A": "lowers the activation energy",
+            "B": "increases the kinetic energy of particles",
+            "C": "increases the frequency of effective collisions",
+            "D": "increases the temperature"
+          },
+          "correct_answer": "C",
+          "explanation": "More exposed particles lead to more frequent collisions."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "2018:Q13",
+          "question": "Which of the following equilibria is unaffected by a change in pressure?",
+          "has_diagram": false,
+          "options": {
+            "A": "2SO₂(g) + O₂(g) ⇌ 2SO₃(g)",
+            "B": "N₂(g) + 3H₂(g) ⇌ 2NH₃(g)",
+            "C": "H₂(g) + I₂(g) ⇌ 2HI(g)",
+            "D": "N₂O₄(g) ⇌ 2NO₂(g)"
+          },
+          "correct_answer": "C",
+          "explanation": "2 moles of gas on both sides."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "2018:Q14",
+          "question": "The isotope used in carbon dating of ancient artefacts is",
+          "has_diagram": false,
+          "options": {
+            "A": "Carbon-12",
+            "B": "Carbon-13",
+            "C": "Carbon-14",
+            "D": "Cobalt-60"
+          },
+          "correct_answer": "C",
+          "explanation": "Radioactive ¹⁴C (half-life ~5730 years) is used for radiocarbon dating."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "2018:Q15",
+          "question": "Which of the following gases is collected by upward delivery (downward displacement of air)?",
+          "has_diagram": false,
+          "options": {
+            "A": "Cl₂",
+            "B": "HCl",
+            "C": "NH₃",
+            "D": "CO₂"
+          },
+          "correct_answer": "C",
+          "explanation": "NH₃ is less dense than air and collected by upward delivery."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "2018:Q16",
+          "question": "The bleaching action of chlorine is due to its",
+          "has_diagram": false,
+          "options": {
+            "A": "reducing property",
+            "B": "oxidizing property",
+            "C": "acidic property",
+            "D": "dehydrating property"
+          },
+          "correct_answer": "B",
+          "explanation": "HOCl formed in water releases nascent oxygen [O], bleaching by oxidation."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "2018:Q17",
+          "question": "Which of the following metals is the most reactive?",
+          "has_diagram": false,
+          "options": {
+            "A": "Sodium",
+            "B": "Magnesium",
+            "C": "Zinc",
+            "D": "Iron"
+          },
+          "correct_answer": "A",
+          "explanation": "Na > Mg > Zn > Fe in the reactivity series."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "2018:Q18",
+          "question": "Duralumin is an alloy mainly composed of",
+          "has_diagram": false,
+          "options": {
+            "A": "iron",
+            "B": "copper",
+            "C": "aluminium",
+            "D": "lead"
+          },
+          "correct_answer": "C",
+          "explanation": "Duralumin is ~95% Al with Cu, Mg, and Mn."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "2018:Q19",
+          "question": "The flame colour of sodium ions in a Bunsen flame is",
+          "has_diagram": false,
+          "options": {
+            "A": "lilac",
+            "B": "brick-red",
+            "C": "golden-yellow",
+            "D": "bluish-green"
+          },
+          "correct_answer": "C",
+          "explanation": "Na⁺ gives a persistent golden-yellow flame."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "2018:Q20",
+          "question": "Which of the following compounds is an alkene?",
+          "has_diagram": false,
+          "options": {
+            "A": "C₃H₈",
+            "B": "C₄H₈",
+            "C": "C₄H₆",
+            "D": "C₅H₁₂"
+          },
+          "correct_answer": "B",
+          "explanation": "C₄H₈ obeys CₙH₂ₙ (alkene)."
+        },
+        {
+          "question_number": 21,
+          "exam_reference": "2018:Q21",
+          "question": "The characteristic reaction of alkanes is",
+          "has_diagram": false,
+          "options": {
+            "A": "addition",
+            "B": "substitution",
+            "C": "polymerization",
+            "D": "esterification"
+          },
+          "correct_answer": "B",
+          "explanation": "Saturated alkanes undergo substitution reactions."
+        },
+        {
+          "question_number": 22,
+          "exam_reference": "2018:Q22",
+          "question": "Which of the following is a secondary alkanol?",
+          "has_diagram": false,
+          "options": {
+            "A": "Propan-1-ol",
+            "B": "Propan-2-ol",
+            "C": "Ethanol",
+            "D": "2-methylpropan-2-ol"
+          },
+          "correct_answer": "B",
+          "explanation": "In propan-2-ol (CH₃CH(OH)CH₃), the -OH carbon is bonded to 2 methyl groups."
+        },
+        {
+          "question_number": 23,
+          "exam_reference": "2018:Q23",
+          "question": "Dehydration of ethanol with excess concentrated H₂SO₄ at 170°C yields",
+          "has_diagram": false,
+          "options": {
+            "A": "ethane",
+            "B": "ethene",
+            "C": "ethyne",
+            "D": "diethyl ether"
+          },
+          "correct_answer": "B",
+          "explanation": "C₂H₅OH -> C₂H₄ + H₂O."
+        },
+        {
+          "question_number": 24,
+          "exam_reference": "2018:Q24",
+          "question": "Which of the following is a disaccharide?",
+          "has_diagram": false,
+          "options": {
+            "A": "Glucose",
+            "B": "Fructose",
+            "C": "Sucrose",
+            "D": "Starch"
+          },
+          "correct_answer": "C",
+          "explanation": "Sucrose (C₁₂H₂₂O₁₁) is a disaccharide."
+        },
+        {
+          "question_number": 25,
+          "exam_reference": "2018:Q25",
+          "question": "The process of breaking down long-chain hydrocarbons into shorter, more useful ones is",
+          "has_diagram": false,
+          "options": {
+            "A": "reforming",
+            "B": "cracking",
+            "C": "polymerization",
+            "D": "hydrogenation"
+          },
+          "correct_answer": "B",
+          "explanation": "Cracking."
+        },
+        {
+          "question_number": 26,
+          "exam_reference": "2018:Q26",
+          "question": "What is the empirical formula of a compound containing 80% carbon and 20% hydrogen? [C = 12, H = 1]",
+          "has_diagram": false,
+          "options": {
+            "A": "CH",
+            "B": "CH₂",
+            "C": "CH₃",
+            "D": "C₂H₅"
+          },
+          "correct_answer": "C",
+          "explanation": "C: 80/12 = 6.67; H: 20/1 = 20 -> ratio 1:3 -> CH₃."
+        },
+        {
+          "question_number": 27,
+          "exam_reference": "2018:Q27",
+          "question": "Which of the following solutions will turn blue litmus red?",
+          "has_diagram": false,
+          "options": {
+            "A": "Na₂CO₃(aq)",
+            "B": "NH₄Cl(aq)",
+            "C": "NaCl(aq)",
+            "D": "KOH(aq)"
+          },
+          "correct_answer": "B",
+          "explanation": "NH₄Cl hydrolyzes to give an acidic solution."
+        },
+        {
+          "question_number": 28,
+          "exam_reference": "2018:Q28",
+          "question": "The number of moles of NaCl in 117g of NaCl is [Na = 23, Cl = 35.5]",
+          "has_diagram": false,
+          "options": {
+            "A": "1.0",
+            "B": "1.5",
+            "C": "2.0",
+            "D": "2.5"
+          },
+          "correct_answer": "C",
+          "explanation": "117 / 58.5 = 2.0 moles."
+        },
+        {
+          "question_number": 29,
+          "exam_reference": "2018:Q29",
+          "question": "Which of the following is an ore of lead?",
+          "has_diagram": false,
+          "options": {
+            "A": "Bauxite",
+            "B": "Galena",
+            "C": "Haematite",
+            "D": "Calamine"
+          },
+          "correct_answer": "B",
+          "explanation": "Galena (PbS) is the chief ore of lead."
+        },
+        {
+          "question_number": 30,
+          "exam_reference": "2018:Q30",
+          "question": "The gas evolved when dilute HCl reacts with CaCO₃ is",
+          "has_diagram": false,
+          "options": {
+            "A": "H₂",
+            "B": "O₂",
+            "C": "CO₂",
+            "D": "Cl₂"
+          },
+          "correct_answer": "C",
+          "explanation": "CaCO₃ + 2HCl -> CaCl₂ + H₂O + CO₂."
+        },
+        {
+          "question_number": 31,
+          "exam_reference": "2018:Q31",
+          "question": "Which of the following is used in the manufacture of margarine?",
+          "has_diagram": false,
+          "options": {
+            "A": "Chlorination",
+            "B": "Hydrogenation",
+            "C": "Saponification",
+            "D": "Esterification"
+          },
+          "correct_answer": "B",
+          "explanation": "Catalytic hydrogenation hardens vegetable oils into margarine."
+        },
+        {
+          "question_number": 32,
+          "exam_reference": "2018:Q32",
+          "question": "The maximum number of electrons in the M-shell (n = 3) is",
+          "has_diagram": false,
+          "options": {
+            "A": "8",
+            "B": "18",
+            "C": "32",
+            "D": "2"
+          },
+          "correct_answer": "B",
+          "explanation": "2n² = 2(3)² = 18."
+        },
+        {
+          "question_number": 33,
+          "exam_reference": "2018:Q33",
+          "question": "Which of the following is a thermosetting plastic?",
+          "has_diagram": false,
+          "options": {
+            "A": "Polyethene",
+            "B": "PVC",
+            "C": "Bakelite",
+            "D": "Polystyrene"
+          },
+          "correct_answer": "C",
+          "explanation": "Bakelite (phenol-formaldehyde resin) is thermosetting."
+        },
+        {
+          "question_number": 34,
+          "exam_reference": "2018:Q34",
+          "question": "The major constituent of natural gas is",
+          "has_diagram": false,
+          "options": {
+            "A": "ethane",
+            "B": "methane",
+            "C": "propane",
+            "D": "butane"
+          },
+          "correct_answer": "B",
+          "explanation": "Methane."
+        },
+        {
+          "question_number": 35,
+          "exam_reference": "2018:Q35",
+          "question": "Which of the following ions gives a reddish-brown precipitate with NaOH solution?",
+          "has_diagram": false,
+          "options": {
+            "A": "Fe²⁺",
+            "B": "Fe³⁺",
+            "C": "Cu²⁺",
+            "D": "Zn²⁺"
+          },
+          "correct_answer": "B",
+          "explanation": "Fe³⁺ + 3OH⁻ -> Fe(OH)₃ (reddish-brown ppt)."
+        },
+        {
+          "question_number": 36,
+          "exam_reference": "2018:Q36",
+          "question": "The catalyst used in the Contact process is",
+          "has_diagram": false,
+          "options": {
+            "A": "Fe",
+            "B": "V₂O₅",
+            "C": "Ni",
+            "D": "MnO₂"
+          },
+          "correct_answer": "B",
+          "explanation": "Vanadium(V) oxide, V₂O₅."
+        },
+        {
+          "question_number": 37,
+          "exam_reference": "2018:Q37",
+          "question": "Which of the following halogens is a liquid at room temperature?",
+          "has_diagram": false,
+          "options": {
+            "A": "Fluorine",
+            "B": "Chlorine",
+            "C": "Bromine",
+            "D": "Iodine"
+          },
+          "correct_answer": "C",
+          "explanation": "Bromine is a dark reddish-brown liquid at room temperature."
+        },
+        {
+          "question_number": 38,
+          "exam_reference": "2018:Q38",
+          "question": "The IUPAC name of CH₃COOC₂H₅ is",
+          "has_diagram": false,
+          "options": {
+            "A": "methyl ethanoate",
+            "B": "ethyl ethanoate",
+            "C": "ethyl methanoate",
+            "D": "propyl ethanoate"
+          },
+          "correct_answer": "B",
+          "explanation": "Ethyl ethanoate."
+        },
+        {
+          "question_number": 39,
+          "exam_reference": "2018:Q39",
+          "question": "Which of the following is an example of a colloid?",
+          "has_diagram": false,
+          "options": {
+            "A": "Brine",
+            "B": "Milk",
+            "C": "Sugar solution",
+            "D": "Copper(II) sulphate solution"
+          },
+          "correct_answer": "B",
+          "explanation": "Milk is an emulsion (colloid)."
+        },
+        {
+          "question_number": 40,
+          "exam_reference": "2018:Q40",
+          "question": "The process of coating iron with zinc to prevent rusting is called",
+          "has_diagram": false,
+          "options": {
+            "A": "tinning",
+            "B": "galvanizing",
+            "C": "alloying",
+            "D": "anodizing"
+          },
+          "correct_answer": "B",
+          "explanation": "Galvanizing protects iron sacrificially."
+        }
+      ]
+    },
+    {
+      "chapter": 22,
+      "title": "UTME 2019 CHEMISTRY",
+      "total_questions": 40,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "2019:Q1",
+          "question": "Which of the following is used to separate coloured pigments in ink?",
+          "has_diagram": false,
+          "options": {
+            "A": "Filtration",
+            "B": "Chromatography",
+            "C": "Distillation",
+            "D": "Sublimation"
+          },
+          "correct_answer": "B",
+          "explanation": "Paper chromatography separates mixtures of coloured solutes based on differential adsorption/solubility."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "2019:Q2",
+          "question": "Isotopes of an element have the same",
+          "has_diagram": false,
+          "options": {
+            "A": "mass number",
+            "B": "number of neutrons",
+            "C": "atomic number",
+            "D": "physical properties"
+          },
+          "correct_answer": "C",
+          "explanation": "Isotopes have the same atomic number (protons) but different mass numbers (neutrons)."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "2019:Q3",
+          "question": "Across a period from left to right in the periodic table, atomic radius",
+          "has_diagram": false,
+          "options": {
+            "A": "increases",
+            "B": "decreases",
+            "C": "remains constant",
+            "D": "doubles"
+          },
+          "correct_answer": "B",
+          "explanation": "Increasing nuclear charge pulls outer electrons closer, decreasing atomic radius."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "2019:Q4",
+          "question": "Which of the following compounds has the highest boiling point due to hydrogen bonding?",
+          "has_diagram": false,
+          "options": {
+            "A": "H₂S",
+            "B": "H₂O",
+            "C": "HCl",
+            "D": "CH₄"
+          },
+          "correct_answer": "B",
+          "explanation": "Strong intermolecular hydrogen bonds give H₂O an unusually high boiling point (100°C)."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "2019:Q5",
+          "question": "At constant temperature, the volume of a fixed mass of gas is inversely proportional to its pressure. This is",
+          "has_diagram": false,
+          "options": {
+            "A": "Charles' law",
+            "B": "Boyle's law",
+            "C": "Graham's law",
+            "D": "Dalton's law"
+          },
+          "correct_answer": "B",
+          "explanation": "Statement of Boyle's law (PV = constant)."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "2019:Q6",
+          "question": "The percentage of nitrogen in atmospheric air is approximately",
+          "has_diagram": false,
+          "options": {
+            "A": "21%",
+            "B": "50%",
+            "C": "78%",
+            "D": "90%"
+          },
+          "correct_answer": "C",
+          "explanation": "Dry air is ~78% N₂, ~21% O₂, ~1% noble gases."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "2019:Q7",
+          "question": "Temporary hardness of water can be removed by",
+          "has_diagram": false,
+          "options": {
+            "A": "filtration",
+            "B": "boiling",
+            "C": "chlorination",
+            "D": "aeration"
+          },
+          "correct_answer": "B",
+          "explanation": "Boiling decomposes soluble Ca(HCO₃)₂ into insoluble CaCO₃."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "2019:Q8",
+          "question": "What is the pH of a 0.01 mol dm⁻³ solution of NaOH?",
+          "has_diagram": false,
+          "options": {
+            "A": "2",
+            "B": "10",
+            "C": "12",
+            "D": "13"
+          },
+          "correct_answer": "C",
+          "explanation": "pOH = -log(10⁻²) = 2 -> pH = 14 - 2 = 12."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "2019:Q9",
+          "question": "How many moles of HCl are in 250 cm³ of 0.2 mol dm⁻³ HCl?",
+          "has_diagram": false,
+          "options": {
+            "A": "0.025",
+            "B": "0.050",
+            "C": "0.100",
+            "D": "0.500"
+          },
+          "correct_answer": "B",
+          "explanation": "0.2 × 0.25 = 0.050 mol."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "2019:Q10",
+          "question": "In the reaction 2FeCl₂ + Cl₂ -> 2FeCl₃, the oxidizing agent is",
+          "has_diagram": false,
+          "options": {
+            "A": "FeCl₂",
+            "B": "Cl₂",
+            "C": "FeCl₃",
+            "D": "Fe²⁺"
+          },
+          "correct_answer": "B",
+          "explanation": "Cl₂ oxidizes Fe²⁺ to Fe³⁺ and is itself reduced to Cl⁻."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "2019:Q11",
+          "question": "During electroplating of an iron spoon with silver, the iron spoon is made the",
+          "has_diagram": false,
+          "options": {
+            "A": "anode",
+            "B": "cathode",
+            "C": "electrolyte",
+            "D": "salt bridge"
+          },
+          "correct_answer": "B",
+          "explanation": "The object to be plated is always made the cathode."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "2019:Q12",
+          "question": "Which of the following is an endothermic process?",
+          "has_diagram": false,
+          "options": {
+            "A": "Combustion of methane",
+            "B": "Neutralization of HCl by NaOH",
+            "C": "Melting of ice",
+            "D": "Dissolution of NaOH in water"
+          },
+          "correct_answer": "C",
+          "explanation": "Melting absorbs latent heat of fusion (endothermic)."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "2019:Q13",
+          "question": "The minimum energy required by colliding particles to result in a chemical reaction is called",
+          "has_diagram": false,
+          "options": {
+            "A": "kinetic energy",
+            "B": "activation energy",
+            "C": "ionization energy",
+            "D": "bond energy"
+          },
+          "correct_answer": "B",
+          "explanation": "Activation energy."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "2019:Q14",
+          "question": "In a dynamic equilibrium,",
+          "has_diagram": false,
+          "options": {
+            "A": "the reaction stops completely",
+            "B": "forward and reverse rates are equal",
+            "C": "reactants are completely used up",
+            "D": "concentration of reactants equals concentration of products"
+          },
+          "correct_answer": "B",
+          "explanation": "Forward and reverse reactions continue at equal rates."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "2019:Q15",
+          "question": "The nuclear reaction in which two light nuclei combine to form a heavier nucleus is",
+          "has_diagram": false,
+          "options": {
+            "A": "nuclear fission",
+            "B": "nuclear fusion",
+            "C": "alpha decay",
+            "D": "beta decay"
+          },
+          "correct_answer": "B",
+          "explanation": "Nuclear fusion."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "2019:Q16",
+          "question": "Which of the following gases is used for welding and cutting metals when mixed with oxygen?",
+          "has_diagram": false,
+          "options": {
+            "A": "Methane",
+            "B": "Ethene",
+            "C": "Ethyne",
+            "D": "Propane"
+          },
+          "correct_answer": "C",
+          "explanation": "Oxy-acetylene (ethyne + O₂) flame."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "2019:Q17",
+          "question": "The gas that produces dense white fumes with ammonia is",
+          "has_diagram": false,
+          "options": {
+            "A": "CO₂",
+            "B": "HCl",
+            "C": "O₂",
+            "D": "N₂"
+          },
+          "correct_answer": "B",
+          "explanation": "NH₃ + HCl -> NH₄Cl (dense white fumes)."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "2019:Q18",
+          "question": "Which of the following metals is stored under paraffin oil?",
+          "has_diagram": false,
+          "options": {
+            "A": "Iron",
+            "B": "Copper",
+            "C": "Sodium",
+            "D": "Aluminium"
+          },
+          "correct_answer": "C",
+          "explanation": "Sodium reacts vigorously with air and moisture, so it is stored under paraffin oil."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "2019:Q19",
+          "question": "Bronze is an alloy of copper and",
+          "has_diagram": false,
+          "options": {
+            "A": "zinc",
+            "B": "tin",
+            "C": "lead",
+            "D": "iron"
+          },
+          "correct_answer": "B",
+          "explanation": "Bronze = Cu + Sn."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "2019:Q20",
+          "question": "Which of the following is the purest form of iron?",
+          "has_diagram": false,
+          "options": {
+            "A": "Pig iron",
+            "B": "Cast iron",
+            "C": "Wrought iron",
+            "D": "Steel"
+          },
+          "correct_answer": "C",
+          "explanation": "Wrought iron contains <0.1% carbon."
+        },
+        {
+          "question_number": 21,
+          "exam_reference": "2019:Q21",
+          "question": "The IUPAC name of CH₃-CH(CH₃)-CH₃ is",
+          "has_diagram": false,
+          "options": {
+            "A": "butane",
+            "B": "2-methylpropane",
+            "C": "2-methylbutane",
+            "D": "propane"
+          },
+          "correct_answer": "B",
+          "explanation": "2-methylpropane."
+        },
+        {
+          "question_number": 22,
+          "exam_reference": "2019:Q22",
+          "question": "Which of the following compounds undergoes addition polymerization?",
+          "has_diagram": false,
+          "options": {
+            "A": "CH₄",
+            "B": "C₂H₆",
+            "C": "C₂H₄",
+            "D": "C₃H₈"
+          },
+          "correct_answer": "C",
+          "explanation": "Ethene (C₂H₄) has a C=C double bond."
+        },
+        {
+          "question_number": 23,
+          "exam_reference": "2019:Q23",
+          "question": "The enzyme that converts glucose to ethanol during fermentation is",
+          "has_diagram": false,
+          "options": {
+            "A": "diastase",
+            "B": "maltase",
+            "C": "zymase",
+            "D": "invertase"
+          },
+          "correct_answer": "C",
+          "explanation": "Zymase in yeast ferments glucose into ethanol and CO₂."
+        },
+        {
+          "question_number": 24,
+          "exam_reference": "2019:Q24",
+          "question": "Which of the following compounds reacts with NaHCO₃ to liberate CO₂?",
+          "has_diagram": false,
+          "options": {
+            "A": "C₂H₅OH",
+            "B": "CH₃COOH",
+            "C": "CH₃CHO",
+            "D": "CH₃COCH₃"
+          },
+          "correct_answer": "B",
+          "explanation": "Carboxylic acids (CH₃COOH) react with NaHCO₃ to evolve CO₂."
+        },
+        {
+          "question_number": 25,
+          "exam_reference": "2019:Q25",
+          "question": "The fraction of crude oil used as fuel for jet engines is",
+          "has_diagram": false,
+          "options": {
+            "A": "petrol",
+            "B": "kerosene",
+            "C": "diesel",
+            "D": "bitumen"
+          },
+          "correct_answer": "B",
+          "explanation": "Kerosene is aviation/jet fuel."
+        },
+        {
+          "question_number": 26,
+          "exam_reference": "2019:Q26",
+          "question": "Which of the following is an aromatic hydrocarbon?",
+          "has_diagram": false,
+          "options": {
+            "A": "Cyclohexane",
+            "B": "Benzene",
+            "C": "Hexane",
+            "D": "Hexene"
+          },
+          "correct_answer": "B",
+          "explanation": "Benzene (C₆H₆) is the parent aromatic hydrocarbon."
+        },
+        {
+          "question_number": 27,
+          "exam_reference": "2019:Q27",
+          "question": "The oxidation state of manganese in MnO₂ is",
+          "has_diagram": false,
+          "options": {
+            "A": "+2",
+            "B": "+4",
+            "C": "+6",
+            "D": "+7"
+          },
+          "correct_answer": "B",
+          "explanation": "x + 2(-2) = 0 => x = +4."
+        },
+        {
+          "question_number": 28,
+          "exam_reference": "2019:Q28",
+          "question": "Which of the following salts gives a white precipitate with aqueous AgNO₃ insoluble in dilute HNO₃?",
+          "has_diagram": false,
+          "options": {
+            "A": "Na₂CO₃",
+            "B": "NaCl",
+            "C": "Na₂SO₄",
+            "D": "NaNO₃"
+          },
+          "correct_answer": "B",
+          "explanation": "Cl⁻ + Ag⁺ -> AgCl (white ppt insoluble in dilute HNO₃)."
+        },
+        {
+          "question_number": 29,
+          "exam_reference": "2019:Q29",
+          "question": "The number of protons in ⁴⁰₂₀Ca²⁺ is",
+          "has_diagram": false,
+          "options": {
+            "A": "18",
+            "B": "20",
+            "C": "22",
+            "D": "40"
+          },
+          "correct_answer": "B",
+          "explanation": "Atomic number Z = 20 protons (ions only gain/lose electrons)."
+        },
+        {
+          "question_number": 30,
+          "exam_reference": "2019:Q30",
+          "question": "Which of the following gases is a major cause of photochemical smog and acid rain from car exhausts?",
+          "has_diagram": false,
+          "options": {
+            "A": "N₂",
+            "B": "NO₂",
+            "C": "O₂",
+            "D": "He"
+          },
+          "correct_answer": "B",
+          "explanation": "Oxides of nitrogen (NO, NO₂) from combustion engines cause smog and acid rain."
+        },
+        {
+          "question_number": 31,
+          "exam_reference": "2019:Q31",
+          "question": "The colour of phenolphthalein in an acidic solution is",
+          "has_diagram": false,
+          "options": {
+            "A": "pink",
+            "B": "red",
+            "C": "yellow",
+            "D": "colourless"
+          },
+          "correct_answer": "D",
+          "explanation": "Phenolphthalein is colourless in acid and pink in alkali."
+        },
+        {
+          "question_number": 32,
+          "exam_reference": "2019:Q32",
+          "question": "Which of the following is a primary alkanol?",
+          "has_diagram": false,
+          "options": {
+            "A": "Propan-2-ol",
+            "B": "Butan-2-ol",
+            "C": "Ethanol",
+            "D": "2-methylpropan-2-ol"
+          },
+          "correct_answer": "C",
+          "explanation": "Ethanol (CH₃CH₂OH) is a primary alkanol."
+        },
+        {
+          "question_number": 33,
+          "exam_reference": "2019:Q33",
+          "question": "The monomer of natural rubber is",
+          "has_diagram": false,
+          "options": {
+            "A": "ethene",
+            "B": "styrene",
+            "C": "isoprene",
+            "D": "chloroethene"
+          },
+          "correct_answer": "C",
+          "explanation": "Isoprene (2-methylbuta-1,3-diene)."
+        },
+        {
+          "question_number": 34,
+          "exam_reference": "2019:Q34",
+          "question": "Which of the following oxides is acidic?",
+          "has_diagram": false,
+          "options": {
+            "A": "CaO",
+            "B": "Na₂O",
+            "C": "SO₂",
+            "D": "CO"
+          },
+          "correct_answer": "C",
+          "explanation": "SO₂ is a non-metallic acidic oxide (acid anhydride)."
+        },
+        {
+          "question_number": 35,
+          "exam_reference": "2019:Q35",
+          "question": "The ability of carbon atoms to link with one another to form long chains and rings is called",
+          "has_diagram": false,
+          "options": {
+            "A": "isomerism",
+            "B": "allotropy",
+            "C": "catenation",
+            "D": "hybridization"
+          },
+          "correct_answer": "C",
+          "explanation": "Catenation."
+        },
+        {
+          "question_number": 36,
+          "exam_reference": "2019:Q36",
+          "question": "What volume of oxygen is required for the complete combustion of 20 cm³ of methane at s.t.p.?",
+          "has_diagram": false,
+          "options": {
+            "A": "10 cm³",
+            "B": "20 cm³",
+            "C": "40 cm³",
+            "D": "60 cm³"
+          },
+          "correct_answer": "C",
+          "explanation": "CH₄ + 2O₂ -> CO₂ + 2H₂O => 2 × 20 = 40 cm³."
+        },
+        {
+          "question_number": 37,
+          "exam_reference": "2019:Q37",
+          "question": "Which of the following metals cannot displace hydrogen from dilute HCl?",
+          "has_diagram": false,
+          "options": {
+            "A": "Mg",
+            "B": "Zn",
+            "C": "Fe",
+            "D": "Cu"
+          },
+          "correct_answer": "D",
+          "explanation": "Copper is below hydrogen in the electrochemical series."
+        },
+        {
+          "question_number": 38,
+          "exam_reference": "2019:Q38",
+          "question": "The hydrolysis of sucrose yields",
+          "has_diagram": false,
+          "options": {
+            "A": "glucose only",
+            "B": "glucose and fructose",
+            "C": "glucose and galactose",
+            "D": "fructose only"
+          },
+          "correct_answer": "B",
+          "explanation": "Sucrose -> glucose + fructose."
+        },
+        {
+          "question_number": 39,
+          "exam_reference": "2019:Q39",
+          "question": "Which of the following is used as a refrigerant and in the manufacture of fertilizers?",
+          "has_diagram": false,
+          "options": {
+            "A": "Chlorine",
+            "B": "Ammonia",
+            "C": "Hydrogen sulphide",
+            "D": "Carbon(II) oxide"
+          },
+          "correct_answer": "B",
+          "explanation": "Liquid ammonia is used as a refrigerant and in making nitrogenous fertilizers."
+        },
+        {
+          "question_number": 40,
+          "exam_reference": "2019:Q40",
+          "question": "A solution with pH 7 is",
+          "has_diagram": false,
+          "options": {
+            "A": "strongly acidic",
+            "B": "weakly acidic",
+            "C": "neutral",
+            "D": "alkaline"
+          },
+          "correct_answer": "C",
+          "explanation": "pH 7 is neutral at 25°C."
+        }
+      ]
+    }
+  ]
+}

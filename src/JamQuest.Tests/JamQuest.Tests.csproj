@@ -35,6 +35,14 @@
     <None Include="..\JamQuest.API\SeedData\jamb_physics_part_4_chapters_18_to_24.json" Link="SeedData\jamb_physics_part_4_chapters_18_to_24.json" CopyToOutputDirectory="PreserveNewest" />
     <None Include="..\JamQuest.API\SeedData\jamb_physics_part_5_chapters_25_to_29.json" Link="SeedData\jamb_physics_part_5_chapters_25_to_29.json" CopyToOutputDirectory="PreserveNewest" />
     <None Include="..\JamQuest.API\SeedData\jamb_physics_part_6_chapters_30_to_32.json" Link="SeedData\jamb_physics_part_6_chapters_30_to_32.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\JamQuest.API\SeedData\jamb_chemistry_part_1_chapters_1_to_2.json" Link="SeedData\jamb_chemistry_part_1_chapters_1_to_2.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\JamQuest.API\SeedData\jamb_chemistry_part_2_chapters_3_to_5.json" Link="SeedData\jamb_chemistry_part_2_chapters_3_to_5.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\JamQuest.API\SeedData\jamb_chemistry_part_3_chapters_6_to_8.json" Link="SeedData\jamb_chemistry_part_3_chapters_6_to_8.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\JamQuest.API\SeedData\jamb_chemistry_part_4_chapters_9_to_12.json" Link="SeedData\jamb_chemistry_part_4_chapters_9_to_12.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\JamQuest.API\SeedData\jamb_chemistry_part_5_chapters_13_to_17.json" Link="SeedData\jamb_chemistry_part_5_chapters_13_to_17.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\JamQuest.API\SeedData\jamb_chemistry_part_6_chapter_18.json" Link="SeedData\jamb_chemistry_part_6_chapter_18.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\JamQuest.API\SeedData\jamb_chemistry_part_7_chapter_19.json" Link="SeedData\jamb_chemistry_part_7_chapter_19.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\JamQuest.API\SeedData\jamb_chemistry_part_8_utme_2016_to_2019.json" Link="SeedData\jamb_chemistry_part_8_utme_2016_to_2019.json" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
 
 </Project>

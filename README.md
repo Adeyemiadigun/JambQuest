@@ -92,7 +92,7 @@ The API container is published at `http://localhost:5173` and waits for Postgres
 
 ## Question Bank Import
 
-Six owned Physics banks are available (1,876 questions total):
+Six owned Physics banks (1,876 questions) and eight Chemistry banks (1,973 questions) are available:
 
 - `src/JamQuest.API/SeedData/jamb_physics_part_1_chapters_1_to_6.json` — 292 questions, chapters 1–6
 - `src/JamQuest.API/SeedData/jamb_physics_part_2_chapters_7_to_12.json` — 266 questions, chapters 7–12
@@ -100,6 +100,16 @@ Six owned Physics banks are available (1,876 questions total):
 - `src/JamQuest.API/SeedData/jamb_physics_part_4_chapters_18_to_24.json` — 405 questions, chapters 18–24
 - `src/JamQuest.API/SeedData/jamb_physics_part_5_chapters_25_to_29.json` — 397 questions, chapters 25–29
 - `src/JamQuest.API/SeedData/jamb_physics_part_6_chapters_30_to_32.json` — 240 questions: 200 in chapters 30–32 plus 40 2019 Post-UTME bonus questions imported as their own topic
+- `src/JamQuest.API/SeedData/jamb_chemistry_part_1_chapters_1_to_2.json` — 113 questions, chapters 1–2
+- `src/JamQuest.API/SeedData/jamb_chemistry_part_2_chapters_3_to_5.json` — 277 questions, chapters 3–5
+- `src/JamQuest.API/SeedData/jamb_chemistry_part_3_chapters_6_to_8.json` — 284 questions, chapters 6–8
+- `src/JamQuest.API/SeedData/jamb_chemistry_part_4_chapters_9_to_12.json` — 318 questions, chapters 9–12
+- `src/JamQuest.API/SeedData/jamb_chemistry_part_5_chapters_13_to_17.json` — 298 questions, chapters 13–17
+- `src/JamQuest.API/SeedData/jamb_chemistry_part_6_chapter_18.json` — 152 questions, chapter 18
+- `src/JamQuest.API/SeedData/jamb_chemistry_part_7_chapter_19.json` — 371 questions, chapter 19 (Organic Chemistry)
+- `src/JamQuest.API/SeedData/jamb_chemistry_part_8_utme_2016_to_2019.json` — 160 questions: UTME 2016–2019 papers, imported as four topics (40 each)
+
+155 chemistry questions reference diagrams that the source book never delivered; each carries a text `diagram_description` instead, so it can be answered without an image. `ChemistryQuestionBankTests` fails if a diagram question has no description.
 
 Import requires an authenticated user with `Role = "Admin"`. Configure `SeedAdmin:Email` and `SeedAdmin:Password` before starting the API to create the first admin automatically. If that email already exists, the seeder leaves it unchanged; promote an existing account manually in Postgres if needed.
 
@@ -109,7 +119,7 @@ curl -X POST http://localhost:5173/api/v1/admin/question-bank/upload \
   -F "file=@src/JamQuest.API/SeedData/jamb_physics_part_1_chapters_1_to_6.json"
 ```
 
-Replace the `file` path with any of the part 2–6 seed files to import chapters 7–32. Upload all six files once; re-uploads are safe.
+Replace the `file` path with any of the other seed files to import the remaining chapters. Upload each file once; re-uploads are safe.
 
 Repeated JAMB stems are kept as separate questions. Re-uploading the same file is idempotent: a question is only skipped when its exam reference and text already exist in that chapter.
 
