@@ -6,25 +6,51 @@ namespace JamQuest.Tests;
 
 public class ChemistryQuestionBankTests
 {
-    private const string FileName = "jamb_chemistry_part_1_chapters_1_to_2.json";
+    private const string PartOne = "jamb_chemistry_part_1_chapters_1_to_2.json";
+    private const string PartTwo = "jamb_chemistry_part_2_chapters_3_to_5.json";
+    private const string PartThree = "jamb_chemistry_part_3_chapters_6_to_8.json";
 
-    [Fact]
-    public void ChemistryPartOneSeedFile_HasBothChaptersAndEveryQuestion()
+    public static TheoryData<string, int, int[], int[], int> Banks => new()
     {
-        var bank = LoadBank();
+        { PartOne, 1, [1, 2], [54, 59], 3 },
+        { PartTwo, 2, [3, 4, 5], [82, 56, 139], 24 },
+        { PartThree, 3, [6, 7, 8], [60, 150, 74], 22 }
+    };
+
+    public static TheoryData<string, int> DiagramCounts => new()
+    {
+        { PartOne, 3 },
+        { PartTwo, 24 },
+        { PartThree, 22 }
+    };
+
+    [Theory]
+    [MemberData(nameof(Banks))]
+    public void ChemistryBank_HasItsChaptersAndEveryQuestion(
+        string fileName,
+        int part,
+        int[] chapterNumbers,
+        int[] chapterQuestionCounts,
+        int diagramQuestionCount)
+    {
+        var bank = LoadBank(fileName);
 
         bank.Should().NotBeNull();
-        bank!.Part.Should().Be(1);
-        bank.Chapters.Should().HaveCount(2);
-        bank.Chapters.Select(chapter => chapter.Chapter).Should().Equal(1, 2);
-        bank.Chapters.Select(chapter => chapter.Questions.Count).Should().Equal(54, 59);
-        bank.Chapters.SelectMany(chapter => chapter.Questions).Should().HaveCount(113);
+        bank!.Part.Should().Be(part);
+        bank.Chapters.Select(chapter => chapter.Chapter).Should().Equal(chapterNumbers);
+        bank.Chapters.Select(chapter => chapter.Questions.Count).Should().Equal(chapterQuestionCounts);
+        bank.Chapters.SelectMany(chapter => chapter.Questions).Should().HaveCount(chapterQuestionCounts.Sum());
+        bank.Chapters.SelectMany(chapter => chapter.Questions).Count(question => question.HasDiagram)
+            .Should().Be(diagramQuestionCount);
     }
 
-    [Fact]
-    public void ChemistryPartOneSeedFile_ResolvesToTheChemistrySubject()
+    [Theory]
+    [InlineData(PartOne)]
+    [InlineData(PartTwo)]
+    [InlineData(PartThree)]
+    public void ChemistryBank_ResolvesToTheChemistrySubject(string fileName)
     {
-        var bank = LoadBank();
+        var bank = LoadBank(fileName);
 
         // ImportQuestionBankCommand.ResolveSubjectCode matches on the book name; a title that omits
         // "Chemistry" would silently land these questions under another subject.
@@ -32,11 +58,13 @@ public class ChemistryQuestionBankTests
         bank.Book.Length.Should().BeLessThanOrEqualTo(100);
     }
 
-    [Fact]
-    public void ChemistryPartOneSeedFile_HasValidAnswerKeysAndOptions()
+    [Theory]
+    [InlineData(PartOne)]
+    [InlineData(PartTwo)]
+    [InlineData(PartThree)]
+    public void ChemistryBank_HasValidAnswerKeysAndOptions(string fileName)
     {
-        var bank = LoadBank();
-        var questions = bank!.Chapters.SelectMany(chapter => chapter.Questions).ToList();
+        var questions = LoadBank(fileName)!.Chapters.SelectMany(chapter => chapter.Questions).ToList();
 
         questions.Should().OnlyContain(question => question.Options.ContainsKey(question.CorrectAnswer));
         questions.Should().OnlyContain(question => question.Options.Count >= 4);
@@ -46,34 +74,49 @@ public class ChemistryQuestionBankTests
         questions.Should().OnlyContain(question => !string.IsNullOrWhiteSpace(question.Explanation));
     }
 
-    [Fact]
-    public void ChemistryPartOneSeedFile_NumbersQuestionsSequentiallyPerChapter()
+    [Theory]
+    [InlineData(PartOne)]
+    [InlineData(PartTwo)]
+    [InlineData(PartThree)]
+    public void ChemistryBank_NumbersQuestionsSequentiallyPerChapter(string fileName)
     {
-        var bank = LoadBank();
-
-        foreach (var chapter in bank!.Chapters)
+        foreach (var chapter in LoadBank(fileName)!.Chapters)
         {
             chapter.Questions.Select(question => question.QuestionNumber)
                 .Should().Equal(Enumerable.Range(1, chapter.Questions.Count));
         }
     }
 
-    [Fact]
-    public void ChemistryPartOneSeedFile_DescribesEveryDiagramQuestion()
+    [Theory]
+    [MemberData(nameof(DiagramCounts))]
+    public void ChemistryBank_DescribesEveryDiagramQuestion(string fileName, int diagramQuestionCount)
     {
-        var bank = LoadBank();
-        var questions = bank!.Chapters.SelectMany(chapter => chapter.Questions).ToList();
+        var diagramQuestions = LoadBank(fileName)!.Chapters
+            .SelectMany(chapter => chapter.Questions)
+            .Where(question => question.HasDiagram)
+            .ToList();
 
-        var diagramQuestions = questions.Where(question => question.HasDiagram).ToList();
-
-        // Three questions reference a diagram that was not delivered with the source book.
-        diagramQuestions.Should().HaveCount(3);
+        // The source book's diagrams were never digitised, so each one carries a text description.
+        diagramQuestions.Should().HaveCount(diagramQuestionCount);
         diagramQuestions.Should().OnlyContain(question => !string.IsNullOrWhiteSpace(question.DiagramDescription));
+        diagramQuestions.Should().OnlyContain(question => question.ImageUrl == null);
     }
 
-    private static QuestionBankImportDto? LoadBank()
+    [Fact]
+    public void ChemistryBanks_CoverTheWholeDeliveredChemistrySet()
     {
-        var path = Path.Combine(AppContext.BaseDirectory, "SeedData", FileName);
+        var questions = new[] { PartOne, PartTwo, PartThree }
+            .SelectMany(fileName => LoadBank(fileName)!.Chapters)
+            .SelectMany(chapter => chapter.Questions)
+            .ToList();
+
+        questions.Should().HaveCount(674);
+        questions.Where(question => question.HasDiagram).Should().HaveCount(49);
+    }
+
+    private static QuestionBankImportDto? LoadBank(string fileName)
+    {
+        var path = Path.Combine(AppContext.BaseDirectory, "SeedData", fileName);
         var options = new JsonSerializerOptions { PropertyNameCaseInsensitive = true };
         return JsonSerializer.Deserialize<QuestionBankImportDto>(File.ReadAllText(path), options);
     }

@@ -92,7 +92,7 @@ The API container is published at `http://localhost:5173` and waits for Postgres
 
 ## Question Bank Import
 
-Six owned Physics banks (1,876 questions) and one Chemistry bank (113 questions) are available:
+Six owned Physics banks (1,876 questions) and three Chemistry banks (674 questions) are available:
 
 - `src/JamQuest.API/SeedData/jamb_physics_part_1_chapters_1_to_6.json` — 292 questions, chapters 1–6
 - `src/JamQuest.API/SeedData/jamb_physics_part_2_chapters_7_to_12.json` — 266 questions, chapters 7–12
@@ -100,7 +100,11 @@ Six owned Physics banks (1,876 questions) and one Chemistry bank (113 questions)
 - `src/JamQuest.API/SeedData/jamb_physics_part_4_chapters_18_to_24.json` — 405 questions, chapters 18–24
 - `src/JamQuest.API/SeedData/jamb_physics_part_5_chapters_25_to_29.json` — 397 questions, chapters 25–29
 - `src/JamQuest.API/SeedData/jamb_physics_part_6_chapters_30_to_32.json` — 240 questions: 200 in chapters 30–32 plus 40 2019 Post-UTME bonus questions imported as their own topic
-- `src/JamQuest.API/SeedData/jamb_chemistry_part_1_chapters_1_to_2.json` — 113 questions, chapters 1–2 (3 diagram questions carry a text `diagram_description` because the source book's diagrams were not delivered)
+- `src/JamQuest.API/SeedData/jamb_chemistry_part_1_chapters_1_to_2.json` — 113 questions, chapters 1–2
+- `src/JamQuest.API/SeedData/jamb_chemistry_part_2_chapters_3_to_5.json` — 277 questions, chapters 3–5
+- `src/JamQuest.API/SeedData/jamb_chemistry_part_3_chapters_6_to_8.json` — 284 questions, chapters 6–8
+
+49 chemistry questions reference diagrams that the source book never delivered; each carries a text `diagram_description` instead, so it can be answered without an image. `ChemistryQuestionBankTests` fails if a diagram question has no description.
 
 Import requires an authenticated user with `Role = "Admin"`. Configure `SeedAdmin:Email` and `SeedAdmin:Password` before starting the API to create the first admin automatically. If that email already exists, the seeder leaves it unchanged; promote an existing account manually in Postgres if needed.
 
