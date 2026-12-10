@@ -9,19 +9,33 @@ public class ChemistryQuestionBankTests
     private const string PartOne = "jamb_chemistry_part_1_chapters_1_to_2.json";
     private const string PartTwo = "jamb_chemistry_part_2_chapters_3_to_5.json";
     private const string PartThree = "jamb_chemistry_part_3_chapters_6_to_8.json";
+    private const string PartFour = "jamb_chemistry_part_4_chapters_9_to_12.json";
+    private const string PartFive = "jamb_chemistry_part_5_chapters_13_to_17.json";
+    private const string PartSix = "jamb_chemistry_part_6_chapter_18.json";
 
     public static TheoryData<string, int, int[], int[], int> Banks => new()
     {
         { PartOne, 1, [1, 2], [54, 59], 3 },
         { PartTwo, 2, [3, 4, 5], [82, 56, 139], 24 },
-        { PartThree, 3, [6, 7, 8], [60, 150, 74], 22 }
+        { PartThree, 3, [6, 7, 8], [60, 150, 74], 22 },
+        { PartFour, 4, [9, 10, 11, 12], [81, 77, 89, 71], 17 },
+        { PartFive, 5, [13, 14, 15, 16, 17], [33, 58, 19, 76, 112], 25 },
+        { PartSix, 6, [18], [152], 0 }
     };
 
     public static TheoryData<string, int> DiagramCounts => new()
     {
         { PartOne, 3 },
         { PartTwo, 24 },
-        { PartThree, 22 }
+        { PartThree, 22 },
+        { PartFour, 17 },
+        { PartFive, 25 },
+        { PartSix, 0 }
+    };
+
+    public static TheoryData<string> BankFiles => new()
+    {
+        PartOne, PartTwo, PartThree, PartFour, PartFive, PartSix
     };
 
     [Theory]
@@ -45,9 +59,7 @@ public class ChemistryQuestionBankTests
     }
 
     [Theory]
-    [InlineData(PartOne)]
-    [InlineData(PartTwo)]
-    [InlineData(PartThree)]
+    [MemberData(nameof(BankFiles))]
     public void ChemistryBank_ResolvesToTheChemistrySubject(string fileName)
     {
         var bank = LoadBank(fileName);
@@ -59,9 +71,7 @@ public class ChemistryQuestionBankTests
     }
 
     [Theory]
-    [InlineData(PartOne)]
-    [InlineData(PartTwo)]
-    [InlineData(PartThree)]
+    [MemberData(nameof(BankFiles))]
     public void ChemistryBank_HasValidAnswerKeysAndOptions(string fileName)
     {
         var questions = LoadBank(fileName)!.Chapters.SelectMany(chapter => chapter.Questions).ToList();
@@ -75,9 +85,7 @@ public class ChemistryQuestionBankTests
     }
 
     [Theory]
-    [InlineData(PartOne)]
-    [InlineData(PartTwo)]
-    [InlineData(PartThree)]
+    [MemberData(nameof(BankFiles))]
     public void ChemistryBank_NumbersQuestionsSequentiallyPerChapter(string fileName)
     {
         foreach (var chapter in LoadBank(fileName)!.Chapters)
@@ -98,6 +106,13 @@ public class ChemistryQuestionBankTests
 
         // The source book's diagrams were never digitised, so each one carries a text description.
         diagramQuestions.Should().HaveCount(diagramQuestionCount);
+
+        // Part 6 ships no diagram questions at all; OnlyContain would fail on an empty set.
+        if (diagramQuestions.Count == 0)
+        {
+            return;
+        }
+
         diagramQuestions.Should().OnlyContain(question => !string.IsNullOrWhiteSpace(question.DiagramDescription));
         diagramQuestions.Should().OnlyContain(question => question.ImageUrl == null);
     }
@@ -105,13 +120,15 @@ public class ChemistryQuestionBankTests
     [Fact]
     public void ChemistryBanks_CoverTheWholeDeliveredChemistrySet()
     {
-        var questions = new[] { PartOne, PartTwo, PartThree }
+        var questions = new[] { PartOne, PartTwo, PartThree, PartFour, PartFive, PartSix }
             .SelectMany(fileName => LoadBank(fileName)!.Chapters)
             .SelectMany(chapter => chapter.Questions)
             .ToList();
 
-        questions.Should().HaveCount(674);
-        questions.Where(question => question.HasDiagram).Should().HaveCount(49);
+        questions.Should().HaveCount(1442);
+        questions.Where(question => question.HasDiagram).Should().HaveCount(91);
+        questions.Where(question => question.HasDiagram)
+            .Should().OnlyContain(question => !string.IsNullOrWhiteSpace(question.DiagramDescription));
     }
 
     private static QuestionBankImportDto? LoadBank(string fileName)

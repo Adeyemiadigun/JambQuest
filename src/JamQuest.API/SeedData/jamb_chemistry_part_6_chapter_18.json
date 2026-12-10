@@ -1,0 +1,2185 @@
+{
+  "book": "Jamb Series Remix - Past Questions and Answers on Chemistry",
+  "author": "Sam O. Adedara",
+  "part": 6,
+  "part_title": "Metals & Their Compounds",
+  "chapters_included": [
+    18
+  ],
+  "total_chapters": 1,
+  "total_questions": 152,
+  "chapters": [
+    {
+      "chapter": 18,
+      "title": "METALS & THEIR COMPOUNDS",
+      "total_questions": 152,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "1978:Q22",
+          "question": "Brass and Bronze are both metallic alloys. Which of the following constituents is common to both alloys?",
+          "has_diagram": false,
+          "options": {
+            "A": "Tin",
+            "B": "Zinc",
+            "C": "Copper",
+            "D": "Lead",
+            "E": "Aluminium"
+          },
+          "correct_answer": "C",
+          "explanation": "Brass is Cu + Zn; Bronze is Cu + Sn. Copper is common to both."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "1978:Q24",
+          "question": "Which of the following reactions does not take place in the smelting of iron in a blast furnace?",
+          "has_diagram": false,
+          "options": {
+            "A": "CaCO₃(s) -> CaO(s) + CO₂(g)",
+            "B": "C(s) + O₂(g) -> CO₂(g)",
+            "C": "3Fe(s) + 2O₂(g) -> Fe₃O₄(s)",
+            "D": "SiO₂(s) + CaO(s) -> CaSiO₃(s)",
+            "E": "CO₂(g) + C(s) -> 2CO(g)"
+          },
+          "correct_answer": "C",
+          "explanation": "The blast furnace reduces iron oxide to iron; iron is not oxidized to Fe₃O₄."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "1978:Q34",
+          "question": "If excess zinc is added to a bluish-green solution of copper(II) sulphate, and the excess zinc filtered off after completion of reaction, a colourless solution is obtained because",
+          "has_diagram": false,
+          "options": {
+            "A": "both zinc and copper are metals",
+            "B": "the sulphate radical and the zinc ion are divalent",
+            "C": "zinc is more electropositive than copper",
+            "D": "both zinc and copper form positive ions in solution",
+            "E": "zinc is a reducing agent"
+          },
+          "correct_answer": "C",
+          "explanation": "Zinc is more electropositive than copper and displaces Cu²⁺ from CuSO₄ to form colourless ZnSO₄."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "1978:Q42",
+          "question": "A solid X when heated gives off a brown gas. If X is soluble in excess sodium hydroxide solution but insoluble in excess ammonium hydroxide solution, then X is",
+          "has_diagram": false,
+          "options": {
+            "A": "basic lead carbonate",
+            "B": "lead(II) nitrate",
+            "C": "sodium carbonate",
+            "D": "zinc nitrate",
+            "E": "sodium nitrate"
+          },
+          "correct_answer": "B",
+          "explanation": "Pb(NO₃)₂ evolves brown NO₂ on heating, and Pb²⁺ forms a precipitate soluble in excess NaOH but insoluble in excess NH₃."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "1978:Q49",
+          "question": "Five elements R, T, W, X, Y form the following compounds: a basic hydride RH, an acidic hydride YH, an amphoteric oxide W₂O₃, and an acidic oxide XO₂. Which of the elements is an alkali metal?",
+          "has_diagram": false,
+          "options": {
+            "A": "R",
+            "B": "T",
+            "C": "W",
+            "D": "X",
+            "E": "Y"
+          },
+          "correct_answer": "A",
+          "explanation": "Alkali metals form basic ionic hydrides (e.g. NaH + H₂O -> NaOH + H₂)."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "1979:Q26",
+          "question": "In the extraction of aluminium from purified bauxite by electrolysis, cryolite is used because",
+          "has_diagram": false,
+          "options": {
+            "A": "it makes bauxite a better conductor of electricity",
+            "B": "it makes bauxite melt at a lower temperature",
+            "C": "it makes aluminium purer",
+            "D": "it prevents aluminium from getting oxidized",
+            "E": "it protects the carbon electrodes used in the process"
+          },
+          "correct_answer": "B",
+          "explanation": "Molten cryolite (Na₃AlF₆) lowers the melting point of Al₂O₃ from ~2050°C to ~950°C."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "1979:Q34",
+          "question": "In the manufacture of iron in the blast furnace, iron(III) oxide is mixed with coke and limestone, and different reactions occur in the process. Which of the following statements is true with respect to these reactions?",
+          "has_diagram": false,
+          "options": {
+            "A": "the coke is a powerful reducing agent and easily converts the iron oxide to iron",
+            "B": "the calcium carbonate reacts with SiO₂, an earthy impurity in the ore, to form calcium silicate",
+            "C": "the coke will react with the iron produced to form steel",
+            "D": "all the carbon dioxide required in the process comes from the decomposition of the calcium carbonate",
+            "E": "the calcium carbonate decomposes to give calcium oxide, which then forms calcium silicate with the earthy impurity"
+          },
+          "correct_answer": "E",
+          "explanation": "CaCO₃ -> CaO + CO₂; CaO + SiO₂ -> CaSiO₃ (slag)."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "1979:Q41",
+          "question": "Bronze is an alloy of",
+          "has_diagram": false,
+          "options": {
+            "A": "copper, zinc and nickel",
+            "B": "aluminium and copper",
+            "C": "copper and zinc",
+            "D": "tin and zinc",
+            "E": "tin and copper"
+          },
+          "correct_answer": "E",
+          "explanation": "Bronze is an alloy of copper and tin."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "1979:Q43",
+          "question": "On heating anhydrous iron(II) sulphate, in addition to producing iron(III) oxide, which of the following are produced?",
+          "has_diagram": false,
+          "options": {
+            "A": "SO₂(g) + FeS(s)",
+            "B": "SO₃(g) + FeS(s)",
+            "C": "SO₂(g) + SO₃(g)",
+            "D": "SO₂(g) + H₂S(g)",
+            "E": "SO₃(g) + H₂S(g)"
+          },
+          "correct_answer": "C",
+          "explanation": "2FeSO₄ -> Fe₂O₃ + SO₂ + SO₃."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "1979:Q47",
+          "question": "Which of the following raw materials would be required for the smelting of iron ore in a blast furnace?",
+          "has_diagram": false,
+          "options": {
+            "A": "CaCO₃",
+            "B": "Zn(NO₃)₂",
+            "C": "CuSO₄",
+            "D": "AlCl₃",
+            "E": "CaSO₄"
+          },
+          "correct_answer": "A",
+          "explanation": "Limestone (CaCO₃), coke, and iron ore are the three solid raw materials in the blast furnace."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "1979:Q48",
+          "question": "A piece of metal (M) is dissolved in nitric acid and the resulting solution is treated with a small quantity of sodium hydroxide to produce a white precipitate (B) which redissolves on the addition of excess alkali. The precipitate (B) when ignited in a crucible produces the oxide of the metal (M). The metal M is",
+          "has_diagram": false,
+          "options": {
+            "A": "Zn",
+            "B": "Cu",
+            "C": "Al",
+            "D": "Au",
+            "E": "Ca"
+          },
+          "correct_answer": "A",
+          "explanation": "Zn dissolves in HNO₃ and forms amphoteric Zn(OH)₂; Al is passive to HNO₃."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "1980:Q2",
+          "question": "Pick out the correct statement.",
+          "has_diagram": false,
+          "options": {
+            "A": "zinc heated to redness reacts with steam to give oxygen and zinc oxide",
+            "B": "zinc heated to redness reacts with steam to give oxygen and hydrogen",
+            "C": "zinc does not react with hot or cold water",
+            "D": "zinc reacts with hot water to form zinc oxide and hydrogen",
+            "E": "zinc reacts very easily with cold water to give zinc oxide and hydrogen"
+          },
+          "correct_answer": "C",
+          "explanation": "Zinc reacts only with steam at red heat (to give ZnO + H₂), not with cold or hot liquid water."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "1980:Q14",
+          "question": "The alloy duralumin is used for the building of aeroplanes because it",
+          "has_diagram": false,
+          "options": {
+            "A": "absorbs heat readily from the sun thereby preventing the inside of the plane from getting too cold at high altitudes",
+            "B": "reflects sunlight readily, thereby keeping the inside of the plane cool",
+            "C": "is extremely durable and possesses reflective ability",
+            "D": "is easily the lightest building material",
+            "E": "possesses both strength and lightness"
+          },
+          "correct_answer": "E",
+          "explanation": "Duralumin (~95% Al with Cu, Mg, Mn) is both light and strong."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "1980:Q25",
+          "question": "Which of the following statements is true?",
+          "has_diagram": false,
+          "options": {
+            "A": "metals conduct electricity while non-metals do not",
+            "B": "metals have high density, non-metals have low density",
+            "C": "metals form basic oxides, non-metals form acidic oxides",
+            "D": "in the electrochemical series, metals are above hydrogen while non-metals are below hydrogen",
+            "E": "metals lose electrons while non-metals gain electrons during normal reactions"
+          },
+          "correct_answer": "E",
+          "explanation": "Electropositivity (losing electrons) vs electronegativity (gaining electrons) is the fundamental chemical distinction."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "1980:Q33",
+          "question": "Which ONE of the following statements is true?",
+          "has_diagram": false,
+          "options": {
+            "A": "all alkali metal salts dissolve with dissociation in water",
+            "B": "most ionic substances are easily vaporized",
+            "C": "ionic substances exist only as liquids",
+            "D": "non-ionic substances are good electrolytes",
+            "E": "nitrogen exists in a trivalent state in ammonium salts"
+          },
+          "correct_answer": "A",
+          "explanation": "All Group 1 (alkali metal) salts are ionic and soluble in water, dissociating into ions."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "1980:Q41",
+          "question": "When copper(II) sulphate solution is treated with excess ammonium hydroxide, a precipitate is first formed, and then this dissolves to give a deep blue solution. This deep blue solution is",
+          "has_diagram": false,
+          "options": {
+            "A": "Cu(OH)₂",
+            "B": "CuSO₄·5H₂O",
+            "C": "(NH₄)₂SO₄",
+            "D": "Cu(NH₃)₄(OH)₂",
+            "E": "CuSO₄·(NH₄)₂SO₄·2H₂O"
+          },
+          "correct_answer": "D",
+          "explanation": "Excess NH₄OH forms the deep blue tetraamminecopper(II) complex, [Cu(NH₃)₄]²⁺ (Cu(NH₃)₄(OH)₂)."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "1981:Q4",
+          "question": "If one of the following oxides is heated with hydrogen or carbon using a Bunsen burner, it is not reduced to the metal. Which one is it?",
+          "has_diagram": false,
+          "options": {
+            "A": "lead oxide",
+            "B": "magnesium oxide",
+            "C": "copper oxide",
+            "D": "tin oxide",
+            "E": "iron oxide"
+          },
+          "correct_answer": "B",
+          "explanation": "Mg is too high in the reactivity series for MgO to be reduced by carbon or hydrogen."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "1981:Q27",
+          "question": "In the extraction of iron, which of the following reactions does NOT take place in the blast furnace?",
+          "has_diagram": false,
+          "options": {
+            "A": "CO₂ + C -> 2CO",
+            "B": "2Fe₂O₃ + 3C -> 4Fe + 3CO₂",
+            "C": "Fe₂O₃ + 3CO -> 2Fe + 3CO₂",
+            "D": "CaCO₃ -> CaO + CO₂",
+            "E": "CaO + SiO₂ -> CaSiO₃"
+          },
+          "correct_answer": "B",
+          "explanation": "The active reducing agent in the blast furnace is CO, not solid carbon directly."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "1981:Q42",
+          "question": "Which of the following metals is not normally extracted by chemical reduction because of its position in the electrochemical series?",
+          "has_diagram": false,
+          "options": {
+            "A": "copper",
+            "B": "iron",
+            "C": "lead",
+            "D": "potassium",
+            "E": "zinc"
+          },
+          "correct_answer": "D",
+          "explanation": "Potassium (along with Na, Ca, Mg, Al) is extracted by electrolysis of its fused salt."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "1982:Q10",
+          "question": "When copper powder is heated with concentrated sulphuric acid, the gas produced is",
+          "has_diagram": false,
+          "options": {
+            "A": "hydrogen sulphide",
+            "B": "sulphur dioxide",
+            "C": "sulphur trioxide",
+            "D": "hydrogen pentasulphide",
+            "E": "sulphur pentoxide"
+          },
+          "correct_answer": "B",
+          "explanation": "Cu + 2H₂SO₄(conc) -> CuSO₄ + 2H₂O + SO₂(g)."
+        },
+        {
+          "question_number": 21,
+          "exam_reference": "1982:Q11",
+          "question": "Magnesium ribbon was added to each of the following aqueous solutions in turn: H₂SO₄, AgNO₃, HNO₃, HCl, NH₃. In which case does the magnesium become covered with a dark precipitate?",
+          "has_diagram": false,
+          "options": {
+            "A": "H₂SO₄",
+            "B": "AgNO₃",
+            "C": "HNO₃",
+            "D": "NH₃",
+            "E": "HCl"
+          },
+          "correct_answer": "B",
+          "explanation": "Mg displaces metallic silver (dark grey/black deposit) from AgNO₃ solution."
+        },
+        {
+          "question_number": 22,
+          "exam_reference": "1982:Q16",
+          "question": "Brass is an alloy containing copper and",
+          "has_diagram": false,
+          "options": {
+            "A": "zinc",
+            "B": "tin",
+            "C": "aluminium",
+            "D": "silver",
+            "E": "lead"
+          },
+          "correct_answer": "A",
+          "explanation": "Brass = Copper + Zinc."
+        },
+        {
+          "question_number": 23,
+          "exam_reference": "1982:Q38",
+          "question": "When a little brine was added to a metal nitrate, a white precipitate was formed which first turned violet and then black on exposure to air/light. The metal nitrate was",
+          "has_diagram": false,
+          "options": {
+            "A": "sodium nitrate",
+            "B": "mercuric nitrate",
+            "C": "lithium nitrate",
+            "D": "silver nitrate",
+            "E": "potassium nitrate"
+          },
+          "correct_answer": "D",
+          "explanation": "AgNO₃ + NaCl -> AgCl (white ppt that darkens in light to Ag)."
+        },
+        {
+          "question_number": 24,
+          "exam_reference": "1982:Q42",
+          "question": "Which of the following statements is incorrect?",
+          "has_diagram": false,
+          "options": {
+            "A": "calcium reacts with water to form calcium hydroxide",
+            "B": "magnesium reacts very slowly with cold water but faster with warm water",
+            "C": "iron will not react with water in the absence of air",
+            "D": "sodium reacts with cold water vigorously",
+            "E": "copper reacts with steam"
+          },
+          "correct_answer": "E",
+          "explanation": "Copper is below hydrogen and does not react with water or steam."
+        },
+        {
+          "question_number": 25,
+          "exam_reference": "1983:Q14",
+          "question": "The colour imparted to a flame by calcium ion is",
+          "has_diagram": false,
+          "options": {
+            "A": "green",
+            "B": "blue",
+            "C": "brick-red",
+            "D": "yellow",
+            "E": "lilac"
+          },
+          "correct_answer": "C",
+          "explanation": "Ca²⁺ gives a brick-red flame."
+        },
+        {
+          "question_number": 26,
+          "exam_reference": "1983:Q18",
+          "question": "In the reaction Fe + Cu²⁺ -> Fe²⁺ + Cu, iron displaces copper ions to form copper. This is due to the fact that",
+          "has_diagram": false,
+          "options": {
+            "A": "iron is in the metallic form while the copper is in the ionic form",
+            "B": "the atomic weight of copper is greater than that of iron",
+            "C": "copper metal has more electrons than iron metal",
+            "D": "iron is an inert metal",
+            "E": "iron is higher in the electrochemical series than copper"
+          },
+          "correct_answer": "E",
+          "explanation": "Iron is more electropositive (higher in the ECS) than copper."
+        },
+        {
+          "question_number": 27,
+          "exam_reference": "1983:Q28",
+          "question": "Which of these metals, Mg, Fe, Pb, and Cu will dissolve in dilute HCl?",
+          "has_diagram": false,
+          "options": {
+            "A": "All the metals",
+            "B": "Mg, Fe and Cu",
+            "C": "Mg, Fe and Pb",
+            "D": "Mg and Fe only",
+            "E": "Mg only"
+          },
+          "correct_answer": "D",
+          "explanation": "Mg and Fe dissolve readily in dilute HCl; Cu is below H and Pb forms an insoluble PbCl₂ coat."
+        },
+        {
+          "question_number": 28,
+          "exam_reference": "1983:Q29",
+          "question": "Stainless steel is an alloy of",
+          "has_diagram": false,
+          "options": {
+            "A": "Carbon, iron and lead",
+            "B": "Carbon, iron and chromium",
+            "C": "Carbon, iron and copper",
+            "D": "Carbon, iron and silver",
+            "E": "Carbon and iron only"
+          },
+          "correct_answer": "B",
+          "explanation": "Stainless steel contains Fe, C, Cr (and Ni)."
+        },
+        {
+          "question_number": 29,
+          "exam_reference": "1983:Q32",
+          "question": "Some metals are extracted from their ores by electrolysis (L), some by thermal reduction (T), and some by a combination of both (TL). Which set-up for Iron, Copper, and Aluminium is correct?",
+          "has_diagram": false,
+          "options": {
+            "A": "Iron (L), Copper (L), Aluminium (T)",
+            "B": "Iron (T), Copper (TL), Aluminium (L)",
+            "C": "Iron (TL), Copper (TL), Aluminium (TL)",
+            "D": "Iron (L), Copper (T), Aluminium (T)",
+            "E": "Iron (T), Copper (L), Aluminium (TL)"
+          },
+          "correct_answer": "B",
+          "explanation": "Iron: thermal reduction (T); Copper: thermal roasting + electrolytic refining (TL); Aluminium: electrolysis (L). (Note: Book notes printed options had a typo in B)."
+        },
+        {
+          "question_number": 30,
+          "exam_reference": "1983:Q33",
+          "question": "In the preparation of some pure crystals of Cu(NO₃)₂ starting with CuO, a student gave the following steps. Which of these shows a flaw in his report?",
+          "has_diagram": false,
+          "options": {
+            "A": "Some CuO was reacted with excess dilute H₂SO₄",
+            "B": "The solution was concentrated",
+            "C": "When the concentrate was cooled, crystals formed were removed by filtration",
+            "D": "The crystals were washed with very cold water",
+            "E": "The crystals were then allowed to dry"
+          },
+          "correct_answer": "A",
+          "explanation": "To make Cu(NO₃)₂, CuO must be reacted with dilute HNO₃, not H₂SO₄."
+        },
+        {
+          "question_number": 31,
+          "exam_reference": "1984:Q6",
+          "question": "Which among the elements 1. Carbon 2. Oxygen 3. Copper 4. Bromine 5. Zinc will NOT react with either water or steam?",
+          "has_diagram": false,
+          "options": {
+            "A": "1 and 2",
+            "B": "2 and 3",
+            "C": "3 and 4",
+            "D": "1, 2 and 3",
+            "E": "2, 3 and 5"
+          },
+          "correct_answer": "B",
+          "explanation": "Oxygen and copper do not react with water or steam (C and Zn react with steam; Br₂ reacts with water). (Book key prints 31D)."
+        },
+        {
+          "question_number": 32,
+          "exam_reference": "1984:Q47",
+          "question": "Which of the following electrodes is used in the electrolysis of bauxite (Al₂O₃) in molten cryolite?",
+          "has_diagram": false,
+          "options": {
+            "A": "steel electrodes",
+            "B": "carbon electrodes",
+            "C": "mercury electrodes",
+            "D": "carbon anode and steel cathode",
+            "E": "carbon cathode and steel anode"
+          },
+          "correct_answer": "B",
+          "explanation": "Both anode and cathode (lining) are made of carbon (graphite)."
+        },
+        {
+          "question_number": 33,
+          "exam_reference": "1984:Q48",
+          "question": "An aqueous solution of a metal salt, M, gives a white precipitate with NaOH which dissolves in excess NaOH. With aqueous ammonia, the solution of M also gives a white precipitate which dissolves in excess ammonia. Therefore the cation in M is",
+          "has_diagram": false,
+          "options": {
+            "A": "Zn²⁺",
+            "B": "Ca²⁺",
+            "C": "Al³⁺",
+            "D": "Pb²⁺",
+            "E": "Cu²⁺"
+          },
+          "correct_answer": "A",
+          "explanation": "Only Zn²⁺ gives a white ppt soluble in both excess NaOH and excess NH₃."
+        },
+        {
+          "question_number": 34,
+          "exam_reference": "1985:Q25",
+          "question": "Which of the following metals will displace iron from a solution of iron(II) tetraoxosulphate(VI)?",
+          "has_diagram": false,
+          "options": {
+            "A": "Copper",
+            "B": "Mercury",
+            "C": "Silver",
+            "D": "Zinc",
+            "E": "Gold"
+          },
+          "correct_answer": "D",
+          "explanation": "Zinc is higher than iron in the reactivity series."
+        },
+        {
+          "question_number": 35,
+          "exam_reference": "1985:Q36",
+          "question": "Mixing of aqueous solutions of barium hydroxide and sodium tetraoxosulphate(VI) [printed tetraoxocarbonate(IV)] yields a white precipitate of",
+          "has_diagram": false,
+          "options": {
+            "A": "barium oxide",
+            "B": "sodium tetraoxocarbonate(IV)",
+            "C": "sodium oxide",
+            "D": "sodium hydroxide",
+            "E": "barium tetraoxosulphate(VI)"
+          },
+          "correct_answer": "E",
+          "explanation": "Ba(OH)₂ + Na₂SO₄ -> BaSO₄(white ppt) + 2NaOH (or BaCO₃ if carbonate)."
+        },
+        {
+          "question_number": 36,
+          "exam_reference": "1985:Q38",
+          "question": "Solid sodium hydroxide on exposure to air absorbs a gas and ultimately gives another alkaline substance with the molecular formula",
+          "has_diagram": false,
+          "options": {
+            "A": "NaOH·H₂O",
+            "B": "NaOH·N₂",
+            "C": "Na₂CO₃",
+            "D": "NaHCO₃",
+            "E": "NaNO₃"
+          },
+          "correct_answer": "C",
+          "explanation": "2NaOH + CO₂ -> Na₂CO₃ + H₂O."
+        },
+        {
+          "question_number": 37,
+          "exam_reference": "1985:Q43",
+          "question": "Which of the following compounds is NOT the correct product formed when the parent metal is heated in excess air?",
+          "has_diagram": false,
+          "options": {
+            "A": "Calcium oxide (CaO)",
+            "B": "Sodium oxide (Na₂O)",
+            "C": "Copper(II) oxide (CuO)",
+            "D": "Tri-iron tetroxide (Fe₃O₄)",
+            "E": "Aluminium oxide (Al₂O₃)"
+          },
+          "correct_answer": "B",
+          "explanation": "Heating sodium in excess air forms sodium peroxide (Na₂O₂), not Na₂O."
+        },
+        {
+          "question_number": 38,
+          "exam_reference": "1986:Q22",
+          "question": "The reaction Mg + H₂O -> MgO + H₂ takes place only in the presence of",
+          "has_diagram": false,
+          "options": {
+            "A": "excess Mg ribbon",
+            "B": "excess cold water",
+            "C": "very hot water",
+            "D": "steam"
+          },
+          "correct_answer": "D",
+          "explanation": "Heated Mg reacts with steam to form MgO and H₂."
+        },
+        {
+          "question_number": 39,
+          "exam_reference": "1986:Q32",
+          "question": "Which of the following metals does NOT form a stable trioxocarbonate(IV)?",
+          "has_diagram": false,
+          "options": {
+            "A": "Fe",
+            "B": "Al",
+            "C": "Zn",
+            "D": "Pb"
+          },
+          "correct_answer": "B",
+          "explanation": "Al₂(CO₃)₃ is unstable and does not exist under normal conditions."
+        },
+        {
+          "question_number": 40,
+          "exam_reference": "1986:Q36",
+          "question": "The iron(III) oxide impurity in bauxite can be removed by",
+          "has_diagram": false,
+          "options": {
+            "A": "fractional crystallization in acid solution",
+            "B": "dissolution in sodium hydroxide and filtration",
+            "C": "extraction with concentrated ammonia and reprecipitation",
+            "D": "electrolysis of molten mixture"
+          },
+          "correct_answer": "B",
+          "explanation": "In the Bayer process, amphoteric Al₂O₃ dissolves in hot NaOH while insoluble Fe₂O₃ is filtered off as red mud."
+        },
+        {
+          "question_number": 41,
+          "exam_reference": "1986:Q37",
+          "question": "Which of the following does NOT contain aluminium as a component?",
+          "has_diagram": false,
+          "options": {
+            "A": "overhead cables",
+            "B": "duralumin",
+            "C": "container for caustic soda",
+            "D": "container for nitric acid"
+          },
+          "correct_answer": "C",
+          "explanation": "Aluminium is amphoteric and would dissolve in caustic soda (NaOH)."
+        },
+        {
+          "question_number": 42,
+          "exam_reference": "1986:Q39",
+          "question": "Which of the following compounds would give lilac flame colouration and a white precipitate with acidified barium chloride solution?",
+          "has_diagram": false,
+          "options": {
+            "A": "KCl",
+            "B": "NaNO₃",
+            "C": "K₂SO₄",
+            "D": "CaSO₄"
+          },
+          "correct_answer": "C",
+          "explanation": "K⁺ gives a lilac flame; SO₄²⁻ gives a white BaSO₄ precipitate."
+        },
+        {
+          "question_number": 43,
+          "exam_reference": "1986:Q40",
+          "question": "How will a metal X, which reacts explosively with air and with dilute acids, be best extracted from its ores?",
+          "has_diagram": false,
+          "options": {
+            "A": "Electrolysis of the solution of its salt",
+            "B": "Decomposition of its oxide",
+            "C": "Displacement from solution by an alkali metal",
+            "D": "Electrolysis of fused salt"
+          },
+          "correct_answer": "D",
+          "explanation": "Very reactive metals are extracted by electrolysis of their fused (molten) salts."
+        },
+        {
+          "question_number": 44,
+          "exam_reference": "1987:Q31",
+          "question": "Magnesium ribbon was allowed to burn inside a given gas P leaving a white solid residue Q. Addition of water to Q liberated a gas which produced dense white fumes with a drop of hydrochloric acid. The gas P was",
+          "has_diagram": false,
+          "options": {
+            "A": "nitrogen",
+            "B": "chlorine",
+            "C": "oxygen",
+            "D": "sulphur(IV) oxide"
+          },
+          "correct_answer": "A",
+          "explanation": "3Mg + N₂ -> Mg₃N₂; Mg₃N₂ + 6H₂O -> 3Mg(OH)₂ + 2NH₃ (gives white fumes with HCl)."
+        },
+        {
+          "question_number": 45,
+          "exam_reference": "1987:Q36",
+          "question": "Which of the following elements will form an oxide which will dissolve in both dilute HNO₃ and NaOH solutions to form salts?",
+          "has_diagram": false,
+          "options": {
+            "A": "Al",
+            "B": "Mg",
+            "C": "Ag",
+            "D": "Mn"
+          },
+          "correct_answer": "A",
+          "explanation": "Al₂O₃ is amphoteric."
+        },
+        {
+          "question_number": 46,
+          "exam_reference": "1987:Q37",
+          "question": "Stainless steel is an alloy of",
+          "has_diagram": false,
+          "options": {
+            "A": "iron, carbon and silver",
+            "B": "iron, carbon and lead",
+            "C": "iron, carbon and chromium",
+            "D": "iron and carbon only"
+          },
+          "correct_answer": "C",
+          "explanation": "See Q28. Fe, C, and Cr."
+        },
+        {
+          "question_number": 47,
+          "exam_reference": "1987:Q38",
+          "question": "Alloys are best prepared by",
+          "has_diagram": false,
+          "options": {
+            "A": "high temperature arc welding of the metals",
+            "B": "electrolysis using the major metallic component as cathode",
+            "C": "reducing a mixture of the oxides of the elements",
+            "D": "cooling a molten mixture of the necessary elements"
+          },
+          "correct_answer": "D",
+          "explanation": "Alloys are made by melting the component elements together and cooling the homogeneous mixture."
+        },
+        {
+          "question_number": 48,
+          "exam_reference": "1988:Q35",
+          "question": "The thermal decomposition of copper(II) trioxonitrate(V) yields copper(II) oxide, oxygen and",
+          "has_diagram": false,
+          "options": {
+            "A": "nitrogen(II) oxide",
+            "B": "nitrogen(I) oxide",
+            "C": "nitrogen(IV) oxide",
+            "D": "nitrogen"
+          },
+          "correct_answer": "C",
+          "explanation": "2Cu(NO₃)₂ -> 2CuO + 4NO₂ + O₂."
+        },
+        {
+          "question_number": 49,
+          "exam_reference": "1988:Q37",
+          "question": "Which of the following is used in the manufacture of glass?",
+          "has_diagram": false,
+          "options": {
+            "A": "Sodium chloride",
+            "B": "Sodium trioxocarbonate(IV)",
+            "C": "Sodium tetraoxosulphate(VI)",
+            "D": "Sodium trioxonitrate(V)"
+          },
+          "correct_answer": "B",
+          "explanation": "Na₂CO₃ + CaCO₃ + SiO₂ -> ordinary soda-lime glass."
+        },
+        {
+          "question_number": 50,
+          "exam_reference": "1988:Q38",
+          "question": "Aluminium is extracted commercially from its ore by",
+          "has_diagram": false,
+          "options": {
+            "A": "heating aluminium oxide with coke in a furnace",
+            "B": "the electrolysis of fused aluminium oxide in cryolite",
+            "C": "treating cryolite with sodium hydroxide solution under pressure",
+            "D": "heating sodium aluminium silicate to a high temperature"
+          },
+          "correct_answer": "B",
+          "explanation": "Hall-Héroult process: electrolysis of molten Al₂O₃ dissolved in cryolite."
+        },
+        {
+          "question_number": 51,
+          "exam_reference": "1988:Q39",
+          "question": "Given the reactions: i. Fe(s) + X(NO₃)₂(aq) -> Fe(NO₃)₂(aq) + X(s); ii. H₂(g) + XO(s) -> X(s) + H₂O(g). X is likely to be",
+          "has_diagram": false,
+          "options": {
+            "A": "copper",
+            "B": "zinc",
+            "C": "calcium",
+            "D": "lead"
+          },
+          "correct_answer": "A",
+          "explanation": "X is below Fe and below H in the reactivity series -> copper."
+        },
+        {
+          "question_number": 52,
+          "exam_reference": "1989:Q14",
+          "question": "The gaseous pollutant sulphur(IV) oxide is most likely to be detected in fairly reasonable quantities in the area around a plant for the",
+          "has_diagram": false,
+          "options": {
+            "A": "extraction of aluminium from bauxite",
+            "B": "production of margarine",
+            "C": "smelting of copper",
+            "D": "production of chlorine from brine"
+          },
+          "correct_answer": "C",
+          "explanation": "Roasting copper sulphide ore (Cu₂S / CuFeS₂) releases large amounts of SO₂."
+        },
+        {
+          "question_number": 53,
+          "exam_reference": "1989:Q30",
+          "question": "Which of the following represents the balanced equation for the reaction of copper with concentrated trioxonitrate(V) acid?",
+          "has_diagram": false,
+          "options": {
+            "A": "Cu(s) + 2HNO₃(aq) -> Cu(NO₃)₂(aq) + H₂(g)",
+            "B": "Cu(s) + 4HNO₃(aq) -> Cu(NO₃)₂(aq) + 2H₂O(l) + 2NO₂(g)",
+            "C": "3Cu(s) + 8HNO₃(aq) -> 3Cu(NO₃)₂(aq) + 4H₂O(l) + 2NO(g)",
+            "D": "3Cu(s) + 4HNO₃(aq) -> 3Cu(NO₃)₂(aq) + 2H₂O(l) + 2NO(g)"
+          },
+          "correct_answer": "B",
+          "explanation": "Conc. HNO₃ + Cu gives NO₂: Cu + 4HNO₃ -> Cu(NO₃)₂ + 2H₂O + 2NO₂."
+        },
+        {
+          "question_number": 54,
+          "exam_reference": "1989:Q38",
+          "question": "A metal is extracted from its ore by the electrolysis of its molten chloride and it displaces lead from lead(II) trioxonitrate(V) solution. The metal is",
+          "has_diagram": false,
+          "options": {
+            "A": "copper",
+            "B": "aluminium",
+            "C": "zinc",
+            "D": "sodium"
+          },
+          "correct_answer": "D",
+          "explanation": "Sodium is extracted by electrolysis of molten NaCl (Al is from molten Al₂O₃)."
+        },
+        {
+          "question_number": 55,
+          "exam_reference": "1989:Q39",
+          "question": "Mortar is NOT used for under-water construction because",
+          "has_diagram": false,
+          "options": {
+            "A": "it hardens by loss of water",
+            "B": "its hardening does not depend upon evaporation",
+            "C": "it requires concrete to harden",
+            "D": "it will be washed away by the flow of water"
+          },
+          "correct_answer": "A",
+          "explanation": "Lime mortar hardens by losing water and absorbing CO₂, which cannot happen underwater."
+        },
+        {
+          "question_number": 56,
+          "exam_reference": "1989:Q40",
+          "question": "Which of the following is NOT involved in the extraction of metals from their ores?",
+          "has_diagram": false,
+          "options": {
+            "A": "reduction with carbon",
+            "B": "reduction with other metals",
+            "C": "reduction by electrolysis",
+            "D": "oxidation with oxidizing agent"
+          },
+          "correct_answer": "D",
+          "explanation": "Metal extraction is always a reduction process (Mⁿ⁺ + ne⁻ -> M), never oxidation."
+        },
+        {
+          "question_number": 57,
+          "exam_reference": "1990:Q35",
+          "question": "Which of the following metals will liberate hydrogen from steam or dilute acid?",
+          "has_diagram": false,
+          "options": {
+            "A": "copper",
+            "B": "iron",
+            "C": "lead",
+            "D": "mercury"
+          },
+          "correct_answer": "B",
+          "explanation": "Iron is above hydrogen and reacts with both steam (at red heat) and dilute acids."
+        },
+        {
+          "question_number": 58,
+          "exam_reference": "1990:Q37",
+          "question": "The major component of the slag from the production of iron is",
+          "has_diagram": false,
+          "options": {
+            "A": "an alloy of calcium and iron",
+            "B": "coke",
+            "C": "impure iron",
+            "D": "calcium trioxosilicate(IV)"
+          },
+          "correct_answer": "D",
+          "explanation": "CaO + SiO₂ -> CaSiO₃ (calcium trioxosilicate(IV))."
+        },
+        {
+          "question_number": 59,
+          "exam_reference": "1990:Q39",
+          "question": "To make coloured glasses, small quantities of oxides of metals which form coloured silicates are often added to the reaction mixture consisting of Na₂CO₃ and SiO₂. Such a metal is",
+          "has_diagram": false,
+          "options": {
+            "A": "potassium",
+            "B": "barium",
+            "C": "zinc",
+            "D": "copper"
+          },
+          "correct_answer": "D",
+          "explanation": "Copper is a transition metal that forms coloured ions/silicates (blue/green)."
+        },
+        {
+          "question_number": 60,
+          "exam_reference": "1990:Q40",
+          "question": "Which of the following compounds gives a yellow residue when heated and also reacts with aqueous sodium hydroxide to give a white gelatinous precipitate soluble in excess sodium hydroxide solution?",
+          "has_diagram": false,
+          "options": {
+            "A": "(NH₄)₂CO₃",
+            "B": "ZnCO₃",
+            "C": "Al₂(SO₄)₃",
+            "D": "PbCO₃"
+          },
+          "correct_answer": "B",
+          "explanation": "ZnCO₃ decomposes to ZnO (yellow when hot, white when cold) and Zn²⁺ gives a white gelatinous ppt soluble in excess NaOH."
+        },
+        {
+          "question_number": 61,
+          "exam_reference": "1991:Q36",
+          "question": "Addition of aqueous ammonia to a solution of Zn²⁺ gives a white precipitate which dissolves in an excess of ammonia because",
+          "has_diagram": false,
+          "options": {
+            "A": "zinc is amphoteric",
+            "B": "zinc hydroxide is readily soluble",
+            "C": "zinc forms a complex which is readily soluble in excess ammonia",
+            "D": "ammonia solution is a strong base"
+          },
+          "correct_answer": "C",
+          "explanation": "Zn(OH)₂ reacts with excess NH₃ to form soluble [Zn(NH₃)₄]²⁺ complex ion."
+        },
+        {
+          "question_number": 62,
+          "exam_reference": "1991:Q38",
+          "question": "Copper(II) tetraoxosulphate(VI) is widely used as a",
+          "has_diagram": false,
+          "options": {
+            "A": "Fertilizer",
+            "B": "Fungicide",
+            "C": "Disinfectant",
+            "D": "Purifier"
+          },
+          "correct_answer": "B",
+          "explanation": "CuSO₄ is used as a fungicide (e.g. Bordeaux mixture for spraying crops/cocoa)."
+        },
+        {
+          "question_number": 63,
+          "exam_reference": "1991:Q39",
+          "question": "Which of the following metals can be prepared in pure samples by the thermal decomposition of their trioxonitrate(V) salts?",
+          "has_diagram": false,
+          "options": {
+            "A": "Copper and mercury",
+            "B": "Silver and copper",
+            "C": "Mercury and silver",
+            "D": "Magnesium and mercury"
+          },
+          "correct_answer": "C",
+          "explanation": "Nitrates of Hg and Ag (below Cu) decompose to the free metal, NO₂, and O₂."
+        },
+        {
+          "question_number": 64,
+          "exam_reference": "1992:Q2",
+          "question": "There is a large temperature interval between the melting point and the boiling point of a metal because",
+          "has_diagram": false,
+          "options": {
+            "A": "metals have very high melting points",
+            "B": "metals conduct heat very rapidly",
+            "C": "melting does not break the metallic bond but boiling does",
+            "D": "the crystal lattice of metals is easily broken"
+          },
+          "correct_answer": "C",
+          "explanation": "Metallic bonds persist in the molten liquid state and are only completely broken upon boiling."
+        },
+        {
+          "question_number": 65,
+          "exam_reference": "1992:Q32",
+          "question": "Which of the following combinations of gases is used for metal welding? I. Oxygen and ethyne II. Hydrogen and ethyne III. Hydrogen and oxygen IV. Ethyne, hydrogen and oxygen",
+          "has_diagram": false,
+          "options": {
+            "A": "I and II",
+            "B": "III and IV",
+            "C": "I and III",
+            "D": "II and IV"
+          },
+          "correct_answer": "C",
+          "explanation": "Oxy-acetylene (I) and oxy-hydrogen (III) flames are used for welding."
+        },
+        {
+          "question_number": 66,
+          "exam_reference": "1992:Q36",
+          "question": "Addition of an aqueous solution of barium chloride to the aqueous solution of a salt gives a white precipitate. The salt is likely to be a",
+          "has_diagram": false,
+          "options": {
+            "A": "nitrate",
+            "B": "carbonate",
+            "C": "chloride",
+            "D": "sulphide"
+          },
+          "correct_answer": "B",
+          "explanation": "Ba²⁺ + CO₃²⁻ -> BaCO₃ (white precipitate)."
+        },
+        {
+          "question_number": 67,
+          "exam_reference": "1992:Q37",
+          "question": "Sodium hydroxide solution can be conveniently stored in a container made of",
+          "has_diagram": false,
+          "options": {
+            "A": "lead",
+            "B": "zinc",
+            "C": "aluminium",
+            "D": "copper"
+          },
+          "correct_answer": "D",
+          "explanation": "Pb, Zn, and Al are amphoteric and react with NaOH; copper does not."
+        },
+        {
+          "question_number": 68,
+          "exam_reference": "1992:Q38",
+          "question": "Which of the following is NOT used as a raw material in the Solvay process?",
+          "has_diagram": false,
+          "options": {
+            "A": "Ammonia",
+            "B": "Sodium chloride",
+            "C": "Calcium trioxocarbonate(IV)",
+            "D": "Sodium trioxocarbonate(IV)"
+          },
+          "correct_answer": "D",
+          "explanation": "Na₂CO₃ is the final product of the Solvay process, not a raw material."
+        },
+        {
+          "question_number": 69,
+          "exam_reference": "1992:Q39",
+          "question": "Duralumin consists of aluminium, copper,",
+          "has_diagram": false,
+          "options": {
+            "A": "zinc and gold",
+            "B": "lead and manganese",
+            "C": "nickel and silver",
+            "D": "manganese and magnesium"
+          },
+          "correct_answer": "D",
+          "explanation": "Duralumin = Al, Cu, Mg, Mn."
+        },
+        {
+          "question_number": 70,
+          "exam_reference": "1992:Q40",
+          "question": "CaO(s) + H₂O(l) -> Ca(OH)₂(s); ΔH = -65 kJ. The process represented by the above equation is known as",
+          "has_diagram": false,
+          "options": {
+            "A": "dissolution",
+            "B": "slaking",
+            "C": "liming",
+            "D": "mortaring"
+          },
+          "correct_answer": "B",
+          "explanation": "Adding water to quicklime (CaO) to form slaked lime Ca(OH)₂ is called slaking."
+        },
+        {
+          "question_number": 71,
+          "exam_reference": "1993:Q36",
+          "question": "Bronze is an alloy of [booklet printed typo options; correct answer is Copper and tin]",
+          "has_diagram": false,
+          "options": {
+            "A": "Copper and tin",
+            "B": "Silver and gold",
+            "C": "Copper and nickel",
+            "D": "Copper and zinc"
+          },
+          "correct_answer": "A",
+          "explanation": "Bronze is an alloy of copper and tin (book notes no valid option was printed in the original booklet)."
+        },
+        {
+          "question_number": 72,
+          "exam_reference": "1993:Q37",
+          "question": "Copper metal will react with concentrated trioxonitrate(V) acid to give",
+          "has_diagram": false,
+          "options": {
+            "A": "Cu(NO₃)₂ + NO + N₂O₄ + H₂O",
+            "B": "Cu(NO₃)₂ + NO + H₂O",
+            "C": "CuO + NO₂ + H₂O",
+            "D": "Cu(NO₃)₂ + NO₂ + H₂O"
+          },
+          "correct_answer": "D",
+          "explanation": "See Q53."
+        },
+        {
+          "question_number": 73,
+          "exam_reference": "1993:Q38",
+          "question": "The active reducing agent in the blast furnace for the extraction of iron is",
+          "has_diagram": false,
+          "options": {
+            "A": "carbon",
+            "B": "limestone",
+            "C": "carbon(II) oxide",
+            "D": "calcium oxide"
+          },
+          "correct_answer": "C",
+          "explanation": "CO reduces Fe₂O₃ to Fe."
+        },
+        {
+          "question_number": 74,
+          "exam_reference": "1994:Q39",
+          "question": "Which of the following is NOT true of metals?",
+          "has_diagram": false,
+          "options": {
+            "A": "They are good conductors of electricity",
+            "B": "They ionize by electron loss",
+            "C": "Their oxides are acidic",
+            "D": "They have high melting points"
+          },
+          "correct_answer": "C",
+          "explanation": "Metallic oxides are basic (or amphoteric), not acidic."
+        },
+        {
+          "question_number": 75,
+          "exam_reference": "1994:Q40",
+          "question": "Which of the following is the correct order of decreasing activity of the metals Fe, Ca, Al and Na?",
+          "has_diagram": false,
+          "options": {
+            "A": "Fe > Ca > Al > Na",
+            "B": "Na > Ca > Al > Fe",
+            "C": "Al > Fe > Na > Ca",
+            "D": "Ca > Na > Fe > Al"
+          },
+          "correct_answer": "B",
+          "explanation": "Reactivity series: K > Na > Ca > Mg > Al > Zn > Fe."
+        },
+        {
+          "question_number": 76,
+          "exam_reference": "1995:Q37",
+          "question": "Which of the following ions will give a white precipitate with aqueous NaOH and soluble in excess of the base?",
+          "has_diagram": false,
+          "options": {
+            "A": "Ca²⁺",
+            "B": "Mg²⁺",
+            "C": "Zn²⁺",
+            "D": "Cu²⁺"
+          },
+          "correct_answer": "C",
+          "explanation": "Zn(OH)₂ is amphoteric and dissolves in excess NaOH."
+        },
+        {
+          "question_number": 77,
+          "exam_reference": "1995:Q38",
+          "question": "In the extraction of iron in the blast furnace, limestone is used to",
+          "has_diagram": false,
+          "options": {
+            "A": "release CO₂ for the reaction",
+            "B": "reduce the iron ore",
+            "C": "increase the strength of iron",
+            "D": "remove impurities"
+          },
+          "correct_answer": "D",
+          "explanation": "Limestone forms CaO which removes SiO₂ impurity as molten slag (CaSiO₃)."
+        },
+        {
+          "question_number": 78,
+          "exam_reference": "1995:Q39",
+          "question": "Which of the following compounds will impart a brick-red colour to a non-luminous Bunsen flame?",
+          "has_diagram": false,
+          "options": {
+            "A": "NaCl",
+            "B": "LiCl",
+            "C": "CaCl₂",
+            "D": "MgCl₂"
+          },
+          "correct_answer": "C",
+          "explanation": "Calcium salts (CaCl₂) give a brick-red flame."
+        },
+        {
+          "question_number": 79,
+          "exam_reference": "1995:Q40",
+          "question": "Group IA metals are not found free in nature because they",
+          "has_diagram": false,
+          "options": {
+            "A": "are of low melting and boiling points",
+            "B": "have weak metallic bonding",
+            "C": "conduct electricity and heat",
+            "D": "are very reactive"
+          },
+          "correct_answer": "D",
+          "explanation": "Alkali metals are extremely reactive and occur only in combined form."
+        },
+        {
+          "question_number": 80,
+          "exam_reference": "1997:Q36",
+          "question": "The removal of rust from iron by treatment with tetraoxosulphate(VI) acid is based on the",
+          "has_diagram": false,
+          "options": {
+            "A": "hydrolysis of the iron",
+            "B": "reaction of acid with base",
+            "C": "oxidation of the rust",
+            "D": "dehydration of the iron"
+          },
+          "correct_answer": "B",
+          "explanation": "Rust (Fe₂O₃·xH₂O) is a basic oxide neutralized by acid."
+        },
+        {
+          "question_number": 81,
+          "exam_reference": "1997:Q37",
+          "question": "Which of the following additives could improve the quality of steel?",
+          "has_diagram": false,
+          "options": {
+            "A": "Silicon",
+            "B": "Sulphur and phosphorus",
+            "C": "Carbon",
+            "D": "Chromium and nickel"
+          },
+          "correct_answer": "D",
+          "explanation": "Adding Cr and Ni produces corrosion-resistant stainless steel."
+        },
+        {
+          "question_number": 82,
+          "exam_reference": "1997:Q38",
+          "question": "Sodium hydroxide is prepared commercially from sodium chloride solution by",
+          "has_diagram": false,
+          "options": {
+            "A": "electrolysis using mercury as cathode",
+            "B": "hydrolysis in steam using a catalyst",
+            "C": "electrolysis using iron as anode",
+            "D": "treating sodium chloride with ammonia and carbon(IV) oxide"
+          },
+          "correct_answer": "A",
+          "explanation": "Castner-Kellner / Kellner-Solvay cell uses a flowing mercury cathode."
+        },
+        {
+          "question_number": 83,
+          "exam_reference": "1998:Q16",
+          "question": "The soil around a battery-manufacturing factory is likely to contain a high concentration of",
+          "has_diagram": false,
+          "options": {
+            "A": "Ca²⁺ salts",
+            "B": "Pb²⁺ salts",
+            "C": "Mg²⁺ salts",
+            "D": "Al³⁺ salts"
+          },
+          "correct_answer": "B",
+          "explanation": "Car batteries (lead-acid accumulators) use lead and lead compounds."
+        },
+        {
+          "question_number": 84,
+          "exam_reference": "1998:Q38",
+          "question": "The metal that will react with water only in the form of steam to liberate hydrogen gas is",
+          "has_diagram": false,
+          "options": {
+            "A": "calcium",
+            "B": "aluminium",
+            "C": "iron",
+            "D": "zinc"
+          },
+          "correct_answer": "D",
+          "explanation": "Zinc (and iron at red heat) reacts with steam; book key: D."
+        },
+        {
+          "question_number": 85,
+          "exam_reference": "1998:Q39",
+          "question": "A common characteristic shared by iron and aluminium is that both",
+          "has_diagram": false,
+          "options": {
+            "A": "are extracted by reduction methods",
+            "B": "form only basic oxides",
+            "C": "show oxidation states of +2 and +3",
+            "D": "form soluble hydroxides"
+          },
+          "correct_answer": "A",
+          "explanation": "Both are extracted by reduction (Fe by CO reduction, Al by electrolytic reduction)."
+        },
+        {
+          "question_number": 86,
+          "exam_reference": "1998:Q40",
+          "question": "Alloys are often used in preference to pure metals because",
+          "has_diagram": false,
+          "options": {
+            "A": "metals are too hard",
+            "B": "metals are ductile",
+            "C": "metallic properties are improved in alloys",
+            "D": "alloys are a mixture of metals"
+          },
+          "correct_answer": "C",
+          "explanation": "Alloying improves strength, hardness, and corrosion resistance."
+        },
+        {
+          "question_number": 87,
+          "exam_reference": "1999:Q38",
+          "question": "The pair of metals in the reactivity series that are usually extracted by the electrolysis of their ores is",
+          "has_diagram": false,
+          "options": {
+            "A": "Magnesium and zinc",
+            "B": "Magnesium and calcium",
+            "C": "Copper and zinc",
+            "D": "Lead and calcium"
+          },
+          "correct_answer": "B",
+          "explanation": "K, Na, Ca, Mg, and Al are extracted by electrolysis."
+        },
+        {
+          "question_number": 88,
+          "exam_reference": "1999:Q39",
+          "question": "What properties of duralumin make it more useful than its constituent metals?",
+          "has_diagram": false,
+          "options": {
+            "A": "It is heavy with a high melting point",
+            "B": "It is malleable and has high density",
+            "C": "It is strong and light",
+            "D": "It is hard and ductile"
+          },
+          "correct_answer": "C",
+          "explanation": "Strong and light."
+        },
+        {
+          "question_number": 89,
+          "exam_reference": "1999:Q40",
+          "question": "Which of the following metals is passive to concentrated trioxonitrate(V) acid?",
+          "has_diagram": false,
+          "options": {
+            "A": "iron",
+            "B": "tin",
+            "C": "copper",
+            "D": "zinc"
+          },
+          "correct_answer": "A",
+          "explanation": "Iron (and aluminium) becomes passive in conc. HNO₃ due to a protective oxide film."
+        },
+        {
+          "question_number": 90,
+          "exam_reference": "1999:Q41",
+          "question": "A metal that can be extracted from cassiterite is",
+          "has_diagram": false,
+          "options": {
+            "A": "calcium",
+            "B": "magnesium",
+            "C": "tin",
+            "D": "copper"
+          },
+          "correct_answer": "C",
+          "explanation": "Cassiterite (SnO₂) is the main ore of tin."
+        },
+        {
+          "question_number": 91,
+          "exam_reference": "2000:Q6",
+          "question": "Which of the compounds is composed of Al, Si, O and H?",
+          "has_diagram": false,
+          "options": {
+            "A": "Clay",
+            "B": "Limestone",
+            "C": "Epsom salt",
+            "D": "Urea"
+          },
+          "correct_answer": "A",
+          "explanation": "Clay is hydrated aluminium trioxosilicate(IV)."
+        },
+        {
+          "question_number": 92,
+          "exam_reference": "2000:Q11",
+          "question": "Water molecules can be ligands especially when they are bonded to",
+          "has_diagram": false,
+          "options": {
+            "A": "alkaline earth metals",
+            "B": "transition metals",
+            "C": "alkali metals",
+            "D": "group VII elements"
+          },
+          "correct_answer": "B",
+          "explanation": "Transition metals form complex ions with ligands such as H₂O (e.g. [Cu(H₂O)₄]²⁺)."
+        },
+        {
+          "question_number": 93,
+          "exam_reference": "2000:Q39",
+          "question": "Haematite is an ore of",
+          "has_diagram": false,
+          "options": {
+            "A": "Iron",
+            "B": "Lead",
+            "C": "Zinc",
+            "D": "Copper"
+          },
+          "correct_answer": "A",
+          "explanation": "Haematite (Fe₂O₃) is an ore of iron."
+        },
+        {
+          "question_number": 94,
+          "exam_reference": "2000:Q42",
+          "question": "A common characteristic of copper and silver in their usage as coinage metals is that they",
+          "has_diagram": false,
+          "options": {
+            "A": "are not easily oxidized",
+            "B": "have high metallic lustre",
+            "C": "are easily oxidized",
+            "D": "are not easily reduced"
+          },
+          "correct_answer": "A",
+          "explanation": "Being low in the activity series, they resist oxidation/corrosion."
+        },
+        {
+          "question_number": 95,
+          "exam_reference": "2000:Q43",
+          "question": "The least easily oxidized of the metals below is",
+          "has_diagram": false,
+          "options": {
+            "A": "Ca",
+            "B": "Al",
+            "C": "Zn",
+            "D": "Na"
+          },
+          "correct_answer": "C",
+          "explanation": "Zinc is the lowest of the four in the electrochemical series."
+        },
+        {
+          "question_number": 96,
+          "exam_reference": "2000:Q45",
+          "question": "Potassium vapour burns with a",
+          "has_diagram": false,
+          "options": {
+            "A": "violet flame",
+            "B": "brick-red flame",
+            "C": "blue flame",
+            "D": "golden-yellow flame"
+          },
+          "correct_answer": "A",
+          "explanation": "Potassium gives a lilac/violet flame."
+        },
+        {
+          "question_number": 97,
+          "exam_reference": "2001:Q37",
+          "question": "The main impurity in iron ore during the extraction of iron is",
+          "has_diagram": false,
+          "options": {
+            "A": "silicon(IV) oxide",
+            "B": "carbon(IV) oxide",
+            "C": "calcium trioxosilicate",
+            "D": "sulphur(II) oxide"
+          },
+          "correct_answer": "A",
+          "explanation": "Sand/silica (SiO₂) is the main earthy impurity."
+        },
+        {
+          "question_number": 98,
+          "exam_reference": "2002:Q29",
+          "question": "Which of the following gives a precipitate when treated with NaOH solution?",
+          "has_diagram": false,
+          "options": {
+            "A": "Na₂CO₃",
+            "B": "CH₃COONa",
+            "C": "NH₄Cl",
+            "D": "AlCl₃"
+          },
+          "correct_answer": "D",
+          "explanation": "AlCl₃ + 3NaOH -> Al(OH)₃(white ppt) + 3NaCl."
+        },
+        {
+          "question_number": 99,
+          "exam_reference": "2003:Q9",
+          "question": "I. H = 1s¹; II. N = 1s²2s²2p³; III. O = 1s²2s²2p⁴; IV. Zn = 1s²2s²2p⁶3s²3p⁶4s²3d¹⁰. From the above, which of the following pairs is likely to be paramagnetic?",
+          "has_diagram": false,
+          "options": {
+            "A": "I and II",
+            "B": "I and III",
+            "C": "I and IV",
+            "D": "III and IV"
+          },
+          "correct_answer": "A",
+          "explanation": "H (1 unpaired e⁻) and N (3 unpaired e⁻) are paramagnetic; Zn has all electrons paired (diamagnetic). (Note: O also has 2 unpaired e⁻; book key: A)."
+        },
+        {
+          "question_number": 100,
+          "exam_reference": "2003:Q32",
+          "question": "Metals of the first transition series have special properties which are different from those of groups I and II elements because they have partially filled",
+          "has_diagram": false,
+          "options": {
+            "A": "s orbitals",
+            "B": "p orbitals",
+            "C": "d orbitals",
+            "D": "f orbitals"
+          },
+          "correct_answer": "C",
+          "explanation": "Partially filled 3d orbitals give transition metals variable oxidation states, coloured ions, and catalytic activity."
+        },
+        {
+          "question_number": 101,
+          "exam_reference": "2003:Q33",
+          "question": "Hydrogen can be displaced from a hot alkaline solution by",
+          "has_diagram": false,
+          "options": {
+            "A": "Fe",
+            "B": "Cu",
+            "C": "Ca",
+            "D": "Sn"
+          },
+          "correct_answer": "D",
+          "explanation": "Tin (Sn) is amphoteric and reacts with hot NaOH to liberate H₂."
+        },
+        {
+          "question_number": 102,
+          "exam_reference": "2003:Q36",
+          "question": "The metal that liberates hydrogen from cold water in bubbles only is",
+          "has_diagram": false,
+          "options": {
+            "A": "Na",
+            "B": "K",
+            "C": "Ca",
+            "D": "Al"
+          },
+          "correct_answer": "C",
+          "explanation": "Calcium reacts steadily with cold water producing bubbles of H₂ (unlike K and Na which react violently)."
+        },
+        {
+          "question_number": 103,
+          "exam_reference": "2003:Q38",
+          "question": "The modern process of manufacturing steel from iron is by",
+          "has_diagram": false,
+          "options": {
+            "A": "treatment with acids",
+            "B": "oxidation",
+            "C": "blast reduction",
+            "D": "treatment with alkalis"
+          },
+          "correct_answer": "B",
+          "explanation": "Basic oxygen process oxidizes impurities out of pig iron (book key: C)."
+        },
+        {
+          "question_number": 104,
+          "exam_reference": "2004:Q36",
+          "question": "Aluminium hydroxide is used in the dyeing industry as a",
+          "has_diagram": false,
+          "options": {
+            "A": "salt",
+            "B": "dye",
+            "C": "mordant",
+            "D": "dispersant"
+          },
+          "correct_answer": "C",
+          "explanation": "Al(OH)₃ acts as a mordant to fix dyes onto fabrics."
+        },
+        {
+          "question_number": 105,
+          "exam_reference": "2004:Q37",
+          "question": "Alloys are best prepared by",
+          "has_diagram": false,
+          "options": {
+            "A": "electroplating",
+            "B": "arc-welding",
+            "C": "reducing a mixture of their metallic oxides",
+            "D": "cooling a molten mixture of the metals"
+          },
+          "correct_answer": "D",
+          "explanation": "See Q47."
+        },
+        {
+          "question_number": 106,
+          "exam_reference": "2004:Q38",
+          "question": "Transition metals possess variable oxidation states because they have",
+          "has_diagram": false,
+          "options": {
+            "A": "electrons in the d orbitals",
+            "B": "electrons in the s orbitals",
+            "C": "a variable number of electrons in the p orbitals",
+            "D": "partially filled p orbitals"
+          },
+          "correct_answer": "A",
+          "explanation": "Both 4s and 3d electrons can participate in bonding."
+        },
+        {
+          "question_number": 107,
+          "exam_reference": "2004:Q39",
+          "question": "Sodium metal is always kept under oil because it",
+          "has_diagram": false,
+          "options": {
+            "A": "readily reacts with water",
+            "B": "is reduced by atmospheric nitrogen",
+            "C": "reacts vigorously on exposure to air",
+            "D": "reacts with oxygen and carbon(IV) oxide"
+          },
+          "correct_answer": "C",
+          "explanation": "Sodium tarnishes/reacts readily with O₂, moisture, and CO₂ in air."
+        },
+        {
+          "question_number": 108,
+          "exam_reference": "2005:Q5",
+          "question": "In a flame test for calcium, the flame appears",
+          "has_diagram": false,
+          "options": {
+            "A": "blue when viewed through a blue glass",
+            "B": "green when viewed through a blue glass",
+            "C": "orange-red when viewed through a blue glass",
+            "D": "brick-red when viewed through a blue glass"
+          },
+          "correct_answer": "B",
+          "explanation": "Calcium's brick-red flame appears light green when viewed through blue cobalt glass."
+        },
+        {
+          "question_number": 109,
+          "exam_reference": "2005:Q6",
+          "question": "Which of the following alloys contains iron?",
+          "has_diagram": false,
+          "options": {
+            "A": "Steel and permalloy",
+            "B": "Duralumin and steel",
+            "C": "Soft solder and duralumin",
+            "D": "Brass and bronze"
+          },
+          "correct_answer": "A",
+          "explanation": "Steel (Fe, C) and permalloy (Fe, Ni) both contain iron."
+        },
+        {
+          "question_number": 110,
+          "exam_reference": "2005:Q9",
+          "question": "Metalloids are also referred to as",
+          "has_diagram": false,
+          "options": {
+            "A": "metals",
+            "B": "semi-metals",
+            "C": "colloids",
+            "D": "non-metals"
+          },
+          "correct_answer": "B",
+          "explanation": "Metalloids (semi-metals) have properties intermediate between metals and non-metals."
+        },
+        {
+          "question_number": 111,
+          "exam_reference": "2005:Q10",
+          "question": "The ores that can be concentrated by flotation are",
+          "has_diagram": false,
+          "options": {
+            "A": "nitride ores",
+            "B": "chloride ores",
+            "C": "oxide ores",
+            "D": "sulphide ores"
+          },
+          "correct_answer": "D",
+          "explanation": "Froth flotation is used to concentrate sulphide ores (e.g. ZnS, PbS, CuFeS₂)."
+        },
+        {
+          "question_number": 112,
+          "exam_reference": "2005:Q11",
+          "question": "The most suitable metal that can be used as a lightning conductor is",
+          "has_diagram": false,
+          "options": {
+            "A": "aluminium",
+            "B": "iron",
+            "C": "copper",
+            "D": "silver"
+          },
+          "correct_answer": "C",
+          "explanation": "Copper is the practical choice for lightning conductors due to high conductivity and affordability (book key: D for highest conductivity)."
+        },
+        {
+          "question_number": 113,
+          "exam_reference": "2005:Q13",
+          "question": "When pure aluminium metal is heated to red hot in the presence of nitrogen gas, the compound formed is",
+          "has_diagram": false,
+          "options": {
+            "A": "Al₂N",
+            "B": "AlN",
+            "C": "Al₃N₂",
+            "D": "AlN₃"
+          },
+          "correct_answer": "B",
+          "explanation": "Al³⁺ and N³⁻ combine in 1:1 ratio -> AlN."
+        },
+        {
+          "question_number": 114,
+          "exam_reference": "2005:Q38",
+          "question": "The air around smelting industries is likely to contain",
+          "has_diagram": false,
+          "options": {
+            "A": "CO₂, SO₃ and H₂",
+            "B": "SO₂, N₂ and CO₂",
+            "C": "H₂, SO₂ and CO₂",
+            "D": "H₂S, CO and N₂"
+          },
+          "correct_answer": "B",
+          "explanation": "Smelting sulphide ores with air and coke emits SO₂, CO₂, and residual N₂."
+        },
+        {
+          "question_number": 115,
+          "exam_reference": "2006:Q47",
+          "question": "Group IA metals are not found free in nature because they",
+          "has_diagram": false,
+          "options": {
+            "A": "have high melting and boiling points",
+            "B": "conduct heat and electricity",
+            "C": "are very reactive and unstable",
+            "D": "are malleable and ductile"
+          },
+          "correct_answer": "C",
+          "explanation": "See Q79."
+        },
+        {
+          "question_number": 116,
+          "exam_reference": "2006:Q48",
+          "question": "The characteristic colour of the flame shown when a copper salt moistened with concentrated hydrochloric acid on platinum wire is put on a Bunsen burner is",
+          "has_diagram": false,
+          "options": {
+            "A": "green",
+            "B": "lilac",
+            "C": "yellow",
+            "D": "brick-red"
+          },
+          "correct_answer": "A",
+          "explanation": "Cu²⁺ imparts a deep green / bluish-green flame."
+        },
+        {
+          "question_number": 117,
+          "exam_reference": "2006:Q49",
+          "question": "The ion that will give a white precipitate with aqueous NaOH and soluble in excess of the base is",
+          "has_diagram": false,
+          "options": {
+            "A": "Zn²⁺",
+            "B": "Mg²⁺",
+            "C": "Ca²⁺",
+            "D": "Cu²⁺"
+          },
+          "correct_answer": "A",
+          "explanation": "Zn²⁺."
+        },
+        {
+          "question_number": 118,
+          "exam_reference": "2007:Q37",
+          "question": "When calcium oxide is heated with carbon, the oxide will",
+          "has_diagram": false,
+          "options": {
+            "A": "decompose to the metal",
+            "B": "be converted to the carbide",
+            "C": "melt, producing carbon(IV) oxide",
+            "D": "be converted to the trioxocarbonate(IV) salt"
+          },
+          "correct_answer": "B",
+          "explanation": "CaO + 3C -> CaC₂ + CO (calcium carbide)."
+        },
+        {
+          "question_number": 119,
+          "exam_reference": "2007:Q38",
+          "question": "Copper and silver metals are commonly used as coins because they are",
+          "has_diagram": false,
+          "options": {
+            "A": "not easily reduced",
+            "B": "not easily oxidized",
+            "C": "easily reduced",
+            "D": "easily oxidized"
+          },
+          "correct_answer": "B",
+          "explanation": "See Q94. Not easily oxidized/corroded."
+        },
+        {
+          "question_number": 120,
+          "exam_reference": "2007:Q39",
+          "question": "Which of the following sets of metals dissolves in dilute HCl?",
+          "has_diagram": false,
+          "options": {
+            "A": "Mg, Fe and Cu",
+            "B": "Mg, Sn and Fe",
+            "C": "Cu, Mg and Sn",
+            "D": "Fe, Sn and Cu"
+          },
+          "correct_answer": "B",
+          "explanation": "Mg, Sn, and Fe are all above hydrogen in the reactivity series."
+        },
+        {
+          "question_number": 121,
+          "exam_reference": "2007:Q40",
+          "question": "The soft solder used for welding and plumbing is an alloy of",
+          "has_diagram": false,
+          "options": {
+            "A": "lead and zinc",
+            "B": "iron and zinc",
+            "C": "iron and tin",
+            "D": "lead and tin"
+          },
+          "correct_answer": "D",
+          "explanation": "Soft solder = Pb + Sn."
+        },
+        {
+          "question_number": 122,
+          "exam_reference": "2008:Q31",
+          "question": "The substance that is used in the steel industry for the removal of carbon, sulphur and phosphorus impurities from pig iron is",
+          "has_diagram": false,
+          "options": {
+            "A": "oxygen",
+            "B": "chlorine",
+            "C": "nitrogen",
+            "D": "hydrogen"
+          },
+          "correct_answer": "A",
+          "explanation": "Oxygen oxidizes C, S, and P impurities to their oxides."
+        },
+        {
+          "question_number": 123,
+          "exam_reference": "2008:Q35",
+          "question": "When a solution of ammonium trioxocarbonate(IV) is added to a solution of an unknown salt, a white precipitate which is soluble in dilute hydrochloric acid but insoluble in ethanoic acid is formed. This indicates the presence of",
+          "has_diagram": false,
+          "options": {
+            "A": "Ca²⁺",
+            "B": "Na⁺",
+            "C": "Zn²⁺",
+            "D": "K⁺"
+          },
+          "correct_answer": "A",
+          "explanation": "Ca²⁺ forms white CaCO₃ ppt."
+        },
+        {
+          "question_number": 124,
+          "exam_reference": "2008:Q36",
+          "question": "Lead is used for making bullets and lead shots because of its",
+          "has_diagram": false,
+          "options": {
+            "A": "resistance to corrosion",
+            "B": "low melting point",
+            "C": "high density",
+            "D": "flexibility"
+          },
+          "correct_answer": "C",
+          "explanation": "Lead has a very high density (11.3 g/cm³)."
+        },
+        {
+          "question_number": 125,
+          "exam_reference": "2008:Q37",
+          "question": "Which of the following gives a precipitate when treated with NaOH solution?",
+          "has_diagram": false,
+          "options": {
+            "A": "AlCl₃",
+            "B": "NH₄Cl",
+            "C": "Na₂CO₃",
+            "D": "CH₃COONa"
+          },
+          "correct_answer": "A",
+          "explanation": "See Q98. Al(OH)₃ precipitate."
+        },
+        {
+          "question_number": 126,
+          "exam_reference": "2008:Q38",
+          "question": "The most common ores of iron include",
+          "has_diagram": false,
+          "options": {
+            "A": "haematite, malachite and limonite",
+            "B": "chalcocite, calamine and bornite",
+            "C": "magnetite, haematite and limonite",
+            "D": "malachite, chalcocite and bornite"
+          },
+          "correct_answer": "C",
+          "explanation": "Magnetite (Fe₃O₄), haematite (Fe₂O₃), and limonite (Fe₂O₃·H₂O) are iron ores."
+        },
+        {
+          "question_number": 127,
+          "exam_reference": "2009:Q36",
+          "question": "Which of the following metals will show the highest metallic character?",
+          "has_diagram": false,
+          "options": {
+            "A": "zinc",
+            "B": "copper",
+            "C": "barium",
+            "D": "calcium"
+          },
+          "correct_answer": "C",
+          "explanation": "Metallic character increases down Group 2 (Ba > Ca) and is much higher than in transition metals (Zn, Cu)."
+        },
+        {
+          "question_number": 128,
+          "exam_reference": "2009:Q37",
+          "question": "Copper metal dissolves in concentrated trioxonitrate(V) acid with the resultant evolution of",
+          "has_diagram": false,
+          "options": {
+            "A": "CO₂",
+            "B": "SO₂",
+            "C": "NO₂",
+            "D": "CO"
+          },
+          "correct_answer": "C",
+          "explanation": "Conc. HNO₃ + Cu -> NO₂."
+        },
+        {
+          "question_number": 129,
+          "exam_reference": "2009:Q38",
+          "question": "The type of iron that is best suited for welding, making nails, chains and iron rods is",
+          "has_diagram": false,
+          "options": {
+            "A": "pig iron",
+            "B": "wrought iron",
+            "C": "cast iron",
+            "D": "iron pyrites"
+          },
+          "correct_answer": "B",
+          "explanation": "Wrought iron is the purest, toughest, and most malleable form of iron."
+        },
+        {
+          "question_number": 130,
+          "exam_reference": "2009:Q39",
+          "question": "In the electrolytic extraction of aluminium, the function of molten cryolite is to",
+          "has_diagram": false,
+          "options": {
+            "A": "precipitate aluminium hydroxide",
+            "B": "lower the melting point of alumina",
+            "C": "act as a raw material",
+            "D": "act as a solvent"
+          },
+          "correct_answer": "B",
+          "explanation": "Lowers the melting point of Al₂O₃ (alumina)."
+        },
+        {
+          "question_number": 131,
+          "exam_reference": "2010:Q35",
+          "question": "A constituent common to bronze and solder is",
+          "has_diagram": false,
+          "options": {
+            "A": "silver",
+            "B": "copper",
+            "C": "tin",
+            "D": "lead"
+          },
+          "correct_answer": "C",
+          "explanation": "Bronze = Cu + Sn; Solder = Pb + Sn -> Tin (Sn) is common to both."
+        },
+        {
+          "question_number": 132,
+          "exam_reference": "2010:Q36",
+          "question": "When iron is exposed to moist air, it gradually rusts. This is due to the formation of",
+          "has_diagram": false,
+          "options": {
+            "A": "anhydrous iron(III) oxide",
+            "B": "anhydrous iron(II) oxide",
+            "C": "hydrated iron(II) oxide",
+            "D": "hydrated iron(III) oxide"
+          },
+          "correct_answer": "D",
+          "explanation": "Rust is hydrated iron(III) oxide, Fe₂O₃·xH₂O."
+        },
+        {
+          "question_number": 133,
+          "exam_reference": "2010:Q37",
+          "question": "A compound gives an orange-red colour to a non-luminous flame. This compound is likely to contain",
+          "has_diagram": false,
+          "options": {
+            "A": "Ca²⁺",
+            "B": "Fe²⁺",
+            "C": "Fe³⁺",
+            "D": "Na⁺"
+          },
+          "correct_answer": "A",
+          "explanation": "Calcium gives a brick-red / orange-red flame."
+        },
+        {
+          "question_number": 134,
+          "exam_reference": "2010:Q38",
+          "question": "Stainless steel is used for making",
+          "has_diagram": false,
+          "options": {
+            "A": "magnets",
+            "B": "tools",
+            "C": "coins and medals",
+            "D": "moving parts of clocks"
+          },
+          "correct_answer": "B",
+          "explanation": "Stainless steel is used for cutlery, surgical instruments, and tools. (Book key prints 134A by typo while explaining tools)."
+        },
+        {
+          "question_number": 135,
+          "exam_reference": "2011:Q28",
+          "question": "Bronze is preferred to copper in the making of medals because it",
+          "has_diagram": false,
+          "options": {
+            "A": "can withstand low temperatures",
+            "B": "is lighter",
+            "C": "has low tensile strength",
+            "D": "is stronger"
+          },
+          "correct_answer": "D",
+          "explanation": "Bronze is harder, stronger, and more corrosion-resistant than pure copper."
+        },
+        {
+          "question_number": 136,
+          "exam_reference": "2011:Q30",
+          "question": "The effect of the presence of impurities such as carbon and sulphur on iron is that they",
+          "has_diagram": false,
+          "options": {
+            "A": "make it malleable and ductile",
+            "B": "increase its melting point",
+            "C": "lower its melting point",
+            "D": "give it high tensile strength"
+          },
+          "correct_answer": "C",
+          "explanation": "Impurities lower the melting point of iron (from 1535°C to ~1200°C) and make it brittle."
+        },
+        {
+          "question_number": 137,
+          "exam_reference": "2011:Q36",
+          "question": "A few drops of concentrated HNO₃ are added to an unknown solution and boiled for a while. If this produces a brown solution, the cation present is likely to be",
+          "has_diagram": false,
+          "options": {
+            "A": "Cu²⁺",
+            "B": "Fe²⁺",
+            "C": "Fe³⁺",
+            "D": "Pb²⁺"
+          },
+          "correct_answer": "B",
+          "explanation": "Conc. HNO₃ oxidizes green Fe²⁺ to reddish-brown Fe³⁺. (Book key prints 137C)."
+        },
+        {
+          "question_number": 138,
+          "exam_reference": "2012:Q26",
+          "question": "A metal M displaces zinc from ZnCl₂ solution. This shows that",
+          "has_diagram": false,
+          "options": {
+            "A": "electrons flow from zinc to M",
+            "B": "M is more electropositive than zinc",
+            "C": "M is more electronegative than zinc",
+            "D": "zinc is more electropositive than M"
+          },
+          "correct_answer": "B",
+          "explanation": "M is higher than Zn in the electrochemical series (more electropositive)."
+        },
+        {
+          "question_number": 139,
+          "exam_reference": "2012:Q36",
+          "question": "Which of the following compounds will burn with a brick-red colour in a non-luminous Bunsen flame?",
+          "has_diagram": false,
+          "options": {
+            "A": "LiCl",
+            "B": "NaCl",
+            "C": "CaCl₂",
+            "D": "MgCl₂"
+          },
+          "correct_answer": "C",
+          "explanation": "CaCl₂."
+        },
+        {
+          "question_number": 140,
+          "exam_reference": "2012:Q37",
+          "question": "The purest form of iron which contains only about 0.1% carbon is",
+          "has_diagram": false,
+          "options": {
+            "A": "pig iron",
+            "B": "wrought iron",
+            "C": "cast iron",
+            "D": "iron pyrite"
+          },
+          "correct_answer": "B",
+          "explanation": "Wrought iron."
+        },
+        {
+          "question_number": 141,
+          "exam_reference": "2012:Q38",
+          "question": "A common characteristic between zinc and the other transition elements is the ability to",
+          "has_diagram": false,
+          "options": {
+            "A": "have variable oxidation states",
+            "B": "form complex ions",
+            "C": "act as a catalyst",
+            "D": "form coloured ions"
+          },
+          "correct_answer": "B",
+          "explanation": "Zn²⁺ has a full 3d¹⁰ subshell, so it forms colourless ions and has fixed +2 state, but it still forms complex ions like [Zn(NH₃)₄]²⁺."
+        },
+        {
+          "question_number": 142,
+          "exam_reference": "2012:Q39",
+          "question": "Which of the following metals is the least reactive?",
+          "has_diagram": false,
+          "options": {
+            "A": "Pb",
+            "B": "Sn",
+            "C": "Hg",
+            "D": "Au"
+          },
+          "correct_answer": "D",
+          "explanation": "Gold (Au) is at the bottom of the reactivity series."
+        },
+        {
+          "question_number": 143,
+          "exam_reference": "2013:Q35",
+          "question": "A metal that forms a soluble trioxosulphate(IV) salt is",
+          "has_diagram": false,
+          "options": {
+            "A": "aluminium",
+            "B": "barium",
+            "C": "potassium",
+            "D": "manganese"
+          },
+          "correct_answer": "C",
+          "explanation": "All potassium salts are soluble in water."
+        },
+        {
+          "question_number": 144,
+          "exam_reference": "2013:Q36",
+          "question": "Copper is displaced from the solution of its salts by most metals because it",
+          "has_diagram": false,
+          "options": {
+            "A": "has completely filled 3d orbitals",
+            "B": "is at the bottom of the activity series",
+            "C": "is very reactive",
+            "D": "is a transition element"
+          },
+          "correct_answer": "B",
+          "explanation": "Copper lies near the bottom of the activity series."
+        },
+        {
+          "question_number": 145,
+          "exam_reference": "2013:Q37",
+          "question": "The coloured nature of transition metal ions is associated with their partially filled",
+          "has_diagram": false,
+          "options": {
+            "A": "d-orbital",
+            "B": "f-orbital",
+            "C": "s-orbital",
+            "D": "p-orbital"
+          },
+          "correct_answer": "A",
+          "explanation": "d-d electron transitions in partially filled d-orbitals produce colour."
+        },
+        {
+          "question_number": 146,
+          "exam_reference": "2013:Q38",
+          "question": "Aluminium containers are frequently used to transport trioxonitrate(V) acid because aluminium",
+          "has_diagram": false,
+          "options": {
+            "A": "has a silvery-white appearance",
+            "B": "has a low density",
+            "C": "does not react with the acid",
+            "D": "does not corrode"
+          },
+          "correct_answer": "C",
+          "explanation": "Aluminium forms a passive oxide layer and does not react with HNO₃."
+        },
+        {
+          "question_number": 147,
+          "exam_reference": "2014:Q36",
+          "question": "A compound that gives a brick-red colour to a non-luminous flame is likely to contain",
+          "has_diagram": false,
+          "options": {
+            "A": "sodium ions",
+            "B": "calcium ions",
+            "C": "aluminium ions",
+            "D": "copper ions"
+          },
+          "correct_answer": "B",
+          "explanation": "Calcium ions (Ca²⁺)."
+        },
+        {
+          "question_number": 148,
+          "exam_reference": "2014:Q37",
+          "question": "In the electrolytic extraction of calcium from calcium chloride, the cathode is",
+          "has_diagram": false,
+          "options": {
+            "A": "graphite",
+            "B": "platinum",
+            "C": "iron",
+            "D": "zinc"
+          },
+          "correct_answer": "C",
+          "explanation": "Iron cathode and graphite anode."
+        },
+        {
+          "question_number": 149,
+          "exam_reference": "2014:Q38",
+          "question": "A few drops of NaOH solution were added to an unknown salt forming a white precipitate which is insoluble in excess solution. The cation likely present is",
+          "has_diagram": false,
+          "options": {
+            "A": "Pb²⁺",
+            "B": "Ca²⁺",
+            "C": "Al³⁺",
+            "D": "Zn²⁺"
+          },
+          "correct_answer": "B",
+          "explanation": "Ca(OH)₂ is a white precipitate insoluble in excess NaOH (Pb²⁺, Al³⁺, Zn²⁺ all redissolve)."
+        },
+        {
+          "question_number": 150,
+          "exam_reference": "2015:Q16",
+          "question": "A common ore of iron is",
+          "has_diagram": false,
+          "options": {
+            "A": "bauxite",
+            "B": "galena",
+            "C": "cassiterite",
+            "D": "magnetite"
+          },
+          "correct_answer": "D",
+          "explanation": "Magnetite (Fe₃O₄)."
+        },
+        {
+          "question_number": 151,
+          "exam_reference": "2015:Q27",
+          "question": "Aluminium is usually used as electrical cables due to its",
+          "has_diagram": false,
+          "options": {
+            "A": "good conductivity",
+            "B": "silvery-white appearance",
+            "C": "malleability",
+            "D": "high melting point"
+          },
+          "correct_answer": "A",
+          "explanation": "Good electrical conductivity (and low density)."
+        },
+        {
+          "question_number": 152,
+          "exam_reference": "2015:Q35",
+          "question": "The compound of calcium used to make refractory furnace linings is",
+          "has_diagram": false,
+          "options": {
+            "A": "calcium oxide",
+            "B": "calcium trioxonitrate(V)",
+            "C": "calcium hydroxide",
+            "D": "calcium chloride"
+          },
+          "correct_answer": "A",
+          "explanation": "CaO (quicklime) has a very high melting point and is used for refractory furnace linings."
+        }
+      ]
+    }
+  ]
+}
