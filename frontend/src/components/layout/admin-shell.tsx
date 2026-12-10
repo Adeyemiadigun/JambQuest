@@ -12,6 +12,7 @@ import {
   ShieldCheck,
   SignOut,
   SquaresFour,
+  UsersThree,
 } from "@phosphor-icons/react";
 import { adminApi } from "@/lib/api/admin";
 import { authApi } from "@/lib/api/auth";
@@ -42,6 +43,12 @@ const ADMIN_NAV = [
     icon: GitBranch,
   },
   { href: "/admin/reports", label: "Reports queue", mobileLabel: "Reports", icon: Flag },
+  {
+    href: "/admin/students",
+    label: "Students",
+    mobileLabel: "Students",
+    icon: UsersThree,
+  },
 ] as const;
 
 export function AdminShell({ children }: { children: React.ReactNode }) {

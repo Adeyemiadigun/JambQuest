@@ -1,6 +1,10 @@
 import { apiRequest } from "./client";
 import type {
   AdminQuestionSummaryDto,
+  AdminStudentEngagementDto,
+  AdminStudentRosterParams,
+  AdminStudentRowDto,
+  AdminStudentSummaryDto,
   CreateTopicPrerequisiteRequest,
   PagedResult,
   QuestionBankImportDto,
@@ -109,4 +113,37 @@ export const adminApi = {
     apiRequest<void>(`/admin/reports/${reportId}/${action}`, {
       method: "POST",
     }),
+};
+
+export const adminStudentApi = {
+  getRoster: (params: AdminStudentRosterParams = {}) =>
+    apiRequest<PagedResult<AdminStudentRowDto>>("/admin/students", {
+      query: {
+        search: params.search?.trim() || undefined,
+        status: params.status,
+        sort: params.sort,
+        direction: params.direction,
+        page: params.page,
+        pageSize: params.pageSize,
+      },
+    }),
+
+  getEngagement: (days = 30) =>
+    apiRequest<AdminStudentEngagementDto>("/admin/students/engagement", {
+      query: { days },
+    }),
+
+  getSummary: (
+    userId: number,
+    range: { fromUtc?: string | null; toUtc?: string | null } = {}
+  ) =>
+    apiRequest<AdminStudentSummaryDto>(
+      `/admin/students/${userId}/summary`,
+      {
+        query: {
+          fromUtc: range.fromUtc || undefined,
+          toUtc: range.toUtc || undefined,
+        },
+      }
+    ),
 };

@@ -37,4 +37,10 @@ export const queryKeys = {
     limit?: number;
   }) => ["admin", "questions", "lookup", params] as const,
   adminJobStatus: (jobId: string) => ["admin", "jobs", jobId] as const,
+  adminStudents: (params: Record<string, unknown>) =>
+    ["admin", "students", "roster", params] as const,
+  adminStudentSummary: (userId: number, range: Record<string, unknown>) =>
+    ["admin", "students", "summary", userId, range] as const,
+  adminStudentEngagement: (days: number) =>
+    ["admin", "students", "engagement", days] as const,
 };

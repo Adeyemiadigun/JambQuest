@@ -581,3 +581,137 @@ export interface QuestionBankImportDto {
   chapters: QuestionBankChapterDto[];
   bonus_section?: QuestionBankChapterDto | null;
 }
+
+/* === ADMIN STUDENT ANALYTICS === */
+export type StudentActivityStatus =
+  | "all"
+  | "active"
+  | "idle"
+  | "dormant"
+  | "never_active";
+
+export type AdminStudentSort =
+  | "lastActive"
+  | "joined"
+  | "attempts"
+  | "studyMinutes"
+  | "avgScore"
+  | "streak";
+
+export interface AdminStudentRowDto {
+  userId: number;
+  email: string;
+  joinedAt: string;
+  lastActiveAt: string | null;
+  lastAttemptAt: string | null;
+  isActive: boolean;
+  status: Exclude<StudentActivityStatus, "all">;
+  attemptCount: number;
+  practiceCount: number;
+  mockCount: number;
+  studyMinutes: number;
+  averageScorePercentage: number;
+  passRate: number;
+  currentStreak: number;
+  longestStreak: number;
+}
+
+export interface AdminStudentProfileDto {
+  userId: number;
+  email: string;
+  joinedAt: string;
+  lastActiveAt: string | null;
+  isActive: boolean;
+  status: Exclude<StudentActivityStatus, "all">;
+  currentStreak: number;
+  longestStreak: number;
+}
+
+export interface AdminStudentTotalsDto {
+  attemptCount: number;
+  studyMinutes: number;
+  averageScorePercentage: number;
+  passRate: number;
+  questionsAnswered: number;
+  accuracy: number;
+  mocksCompleted: number;
+}
+
+export interface AdminStudentSubjectDto {
+  subjectId: number;
+  subjectName: string;
+  attemptCount: number;
+  questionsAnswered: number;
+  accuracy: number;
+  averageScorePercentage: number;
+  masteredTopics: number;
+  totalTopics: number;
+}
+
+export interface AdminStudentAttemptDto {
+  attemptId: number;
+  completedAt: string | null;
+  attemptType: string;
+  subjectName: string | null;
+  topicName: string | null;
+  score: number;
+  totalQuestions: number;
+  percentage: number;
+  passed: boolean;
+  timeSpentSeconds: number;
+}
+
+export interface AdminStudentMockDto {
+  attemptId: number;
+  completedAt: string | null;
+  projectedScore: number;
+  targetCutoff: number | null;
+  cutoffStatus: string;
+  fatigueLevel: string;
+}
+
+export interface AdminStudentSummaryDto {
+  profile: AdminStudentProfileDto;
+  totals: AdminStudentTotalsDto;
+  subjects: AdminStudentSubjectDto[];
+  recentAttempts: AdminStudentAttemptDto[];
+  mocks: AdminStudentMockDto[];
+  errorTaxonomy: ErrorTaxonomyDto;
+  scoreTrend: MetricTrendResponse<ScoreTrendBucket>;
+  studyTime: MetricTrendResponse<StudyTimeBucket>;
+  fromUtc: string;
+  toUtc: string;
+}
+
+export interface AdminStudentEngagementDayDto {
+  date: string;
+  attemptingStudents: number;
+  attempts: number;
+  studyMinutes: number;
+}
+
+export interface AdminStudentEngagementDto {
+  days: number;
+  generatedAtUtc: string;
+  totalStudents: number;
+  activeToday: number;
+  activeLast7: number;
+  activeLast30: number;
+  newLast7: number;
+  newLast30: number;
+  attemptsLast7: number;
+  studyMinutesLast7: number;
+  medianStudyMinutesPerActiveStudent: number;
+  inactiveOver7Days: number;
+  neverActive: number;
+  daily: AdminStudentEngagementDayDto[];
+}
+
+export interface AdminStudentRosterParams {
+  search?: string | null;
+  status?: StudentActivityStatus;
+  sort?: AdminStudentSort;
+  direction?: "asc" | "desc";
+  page?: number;
+  pageSize?: number;
+}

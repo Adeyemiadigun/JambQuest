@@ -74,6 +74,7 @@ public static class DependencyInjection
         services.AddScoped<IUtmeMockRepository, UtmeMockRepository>();
         services.AddScoped<ITopicPrerequisiteRepository, TopicPrerequisiteRepository>();
         services.AddScoped<IAttemptErrorTagRepository, AttemptErrorTagRepository>();
+        services.AddScoped<IAdminStudentRepository, AdminStudentRepository>();
         services.AddScoped<IUnitOfWork, UnitOfWork>();
         services.AddScoped<IAdminSeeder, AdminSeeder>();
         services.AddScoped<IDatabaseInitializer, DatabaseInitializer>();

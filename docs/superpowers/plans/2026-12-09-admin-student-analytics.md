@@ -194,23 +194,23 @@ Files:
 |------|--------|-------|
 | Write plan document | DONE | This file |
 | Confirm scope with user (heartbeat tier, new branch) | DONE | Attempt data + last-seen heartbeat |
-| `User.LastActiveAt` + `RecordActivity` | TODO | Domain only |
-| EF configuration + index | TODO | Partial index on non-null |
-| Migration `AddUserLastActiveAt` | TODO | Reversible |
-| `LastSeenMiddleware` + `IMemoryCache` throttle | TODO | 5-minute policy |
-| Admin student DTOs | TODO | Roster row + summary + engagement |
-| `IAdminStudentRepository` | TODO | Read-only projections |
-| Roster query + validator + handler | TODO | Paging, sort, filters |
-| Student summary query + validator + handler | TODO | Reuses metric + mock repos |
-| Engagement query + validator + handler | TODO | DAU/WAU/MAU + daily series |
-| `AdminStudentsController` | TODO | 3 GET routes, Admin policy |
-| Backend unit tests | TODO | Engagement math, status buckets, validators |
-| Admin UI: roster + cohort | TODO | `/admin/students` |
-| Admin UI: drill-down sheet | TODO | Reuses metric DTOs |
-| Admin nav entry | TODO | `admin-shell.tsx` |
-| `API_ALL_ENDPOINTS.md` | TODO | 3 routes |
-| `dotnet build` / `dotnet test` | TODO | |
-| `npm run typecheck` / `npm run build` / `npm test` | TODO | |
+| `User.LastActiveAt` + `RecordActivity` | DONE | Domain only, monotonic forward |
+| EF configuration + index | DONE | `IX_Users_LastActiveAt`, filtered non-null |
+| Migration `AddUserLastActiveAt` | DONE | `20261209174948_AddUserLastActiveAt` |
+| `LastSeenMiddleware` + `IMemoryCache` throttle | DONE | After `UseAuthentication`, 5-minute policy |
+| Admin student DTOs | DONE | `AdminStudentDto.cs` |
+| `IAdminStudentRepository` | DONE | Read-only, 3 projections |
+| Roster query + validator + handler | DONE | Paging, sort, filters |
+| Student summary query + validator + handler | DONE | Reuses metric + mock + error-tag repos |
+| Engagement query + validator + handler | DONE | DAU/WAU/MAU + daily series |
+| `AdminStudentsController` | DONE | 3 GET routes, Admin policy |
+| Backend unit tests | DONE | 41 tests in `AdminStudentAnalyticsTests.cs` |
+| Admin UI: roster + cohort | DONE | `/admin/students` |
+| Admin UI: drill-down sheet | DONE | Reuses metric DTOs |
+| Admin nav entry | DONE | `admin-shell.tsx` |
+| `API_ALL_ENDPOINTS.md` | DONE | Section 16, 3 routes |
+| `dotnet build` / `dotnet test` | DONE | 0 warnings / 0 errors; full suite green |
+| `npm run typecheck` / `npm run build` / `npm test` | DONE | typecheck + build clean, tests pass |
 | PR opened | TODO | After everything above |
 
 ---

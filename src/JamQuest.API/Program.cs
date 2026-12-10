@@ -181,6 +181,9 @@ try
         });
     });
 
+    // Backs the last-seen heartbeat throttle: at most one activity write per user per window.
+    builder.Services.AddMemoryCache();
+
     builder.Services.AddRateLimiter(options =>
     {
         options.RejectionStatusCode = StatusCodes.Status429TooManyRequests;
@@ -349,6 +352,7 @@ try
 
     app.UseCors("PhoneClient");
     app.UseAuthentication();
+    app.UseMiddleware<LastSeenMiddleware>();
     app.UseRateLimiter();
     app.UseAuthorization();
 
