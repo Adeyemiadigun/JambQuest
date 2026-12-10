@@ -197,7 +197,13 @@ export function AdminShell({ children }: { children: React.ReactNode }) {
         aria-label="Mobile admin navigation"
         className="fixed inset-x-0 bottom-0 z-30 border-t border-[var(--color-border-hairline)] bg-[var(--color-surface-elevated)]/95 pb-[env(safe-area-inset-bottom)] backdrop-blur-md lg:hidden"
       >
-        <div className="grid h-14 grid-cols-5">
+        {/* Column count follows the nav so adding a destination cannot overflow the bar. */}
+        <div
+          className="grid h-14"
+          style={{
+            gridTemplateColumns: `repeat(${ADMIN_NAV.length}, minmax(0, 1fr))`,
+          }}
+        >
           {ADMIN_NAV.map((item) => {
             const Icon = item.icon;
             const active =
