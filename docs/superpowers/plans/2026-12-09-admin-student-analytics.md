@@ -212,6 +212,7 @@ Files:
 | `dotnet build` / `dotnet test` | DONE | 0 warnings / 0 errors; full suite green |
 | `npm run typecheck` / `npm run build` / `npm test` | DONE | typecheck + build clean, tests pass |
 | PR opened | TODO | After everything above |
+| Roster sort-after-projection translation bug | DONE | Sort on `User`, project last; Docker-gated regression tests added |
 
 ---
 

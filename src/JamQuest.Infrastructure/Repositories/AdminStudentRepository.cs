@@ -50,31 +50,34 @@ internal sealed class AdminStudentRepository(
             _ => students
         };
 
-        var projected = students.Select(u => new RosterProjection(
-            u.Id,
-            u.Email,
-            u.CreatedAt,
-            u.LastActiveAt,
-            u.IsActive,
-            u.Attempts.Count(a => a.CompletedAt != null),
-            u.Attempts.Count(a => a.CompletedAt != null && a.AttemptType != MockAttemptType),
-            u.Attempts.Count(a => a.CompletedAt != null && a.AttemptType == MockAttemptType),
-            u.Attempts.Where(a => a.CompletedAt != null).Sum(a => (int?)a.TimeSpentSeconds) ?? 0,
-            u.Attempts.Where(a => a.CompletedAt != null).Sum(a => (int?)a.Score) ?? 0,
-            u.Attempts.Where(a => a.CompletedAt != null).Sum(a => (int?)a.TotalQuestions) ?? 0,
-            u.Attempts.Count(a => a.CompletedAt != null
-                && a.TotalQuestions > 0
-                && a.Score * 100 >= a.TotalQuestions * 60),
-            u.Attempts.Where(a => a.CompletedAt != null).Max(a => (DateTime?)a.CompletedAt),
-            u.Streak == null ? 0 : u.Streak.CurrentStreak,
-            u.Streak == null ? 0 : u.Streak.LongestStreak));
+        // Sort on the entity, then project. Pushing the RosterProjection constructor into
+        // ORDER BY is what EF Core refuses to translate, so the projection must be the
+        // final step of the query.
+        var ordered = ApplySort(students, filter.Sort, filter.Direction);
 
-        projected = ApplySort(projected, filter.Sort, filter.Direction);
+        var total = await ordered.CountAsync(ct);
 
-        var total = await projected.CountAsync(ct);
-        var rows = await projected
+        var rows = await ordered
             .Skip((filter.Page - 1) * filter.PageSize)
             .Take(filter.PageSize)
+            .Select(u => new RosterProjection(
+                u.Id,
+                u.Email,
+                u.CreatedAt,
+                u.LastActiveAt,
+                u.IsActive,
+                u.Attempts.Count(a => a.CompletedAt != null),
+                u.Attempts.Count(a => a.CompletedAt != null && a.AttemptType != MockAttemptType),
+                u.Attempts.Count(a => a.CompletedAt != null && a.AttemptType == MockAttemptType),
+                u.Attempts.Where(a => a.CompletedAt != null).Sum(a => (int?)a.TimeSpentSeconds) ?? 0,
+                u.Attempts.Where(a => a.CompletedAt != null).Sum(a => (int?)a.Score) ?? 0,
+                u.Attempts.Where(a => a.CompletedAt != null).Sum(a => (int?)a.TotalQuestions) ?? 0,
+                u.Attempts.Count(a => a.CompletedAt != null
+                    && a.TotalQuestions > 0
+                    && a.Score * 100 >= a.TotalQuestions * 60),
+                u.Attempts.Where(a => a.CompletedAt != null).Max(a => (DateTime?)a.CompletedAt),
+                u.Streak == null ? 0 : u.Streak.CurrentStreak,
+                u.Streak == null ? 0 : u.Streak.LongestStreak))
             .ToListAsync(ct);
 
         return new PagedResult<AdminStudentRowDto>(
@@ -392,8 +395,8 @@ internal sealed class AdminStudentRepository(
             daily);
     }
 
-    private static IQueryable<RosterProjection> ApplySort(
-        IQueryable<RosterProjection> source,
+    private static IOrderedQueryable<User> ApplySort(
+        IQueryable<User> source,
         string sort,
         string direction)
     {
@@ -402,40 +405,55 @@ internal sealed class AdminStudentRepository(
         return (sort, descending) switch
         {
             (AdminStudentSort.Joined, true) => source
-                .OrderByDescending(x => x.JoinedAt).ThenBy(x => x.UserId),
+                .OrderByDescending(u => u.CreatedAt).ThenBy(u => u.Id),
             (AdminStudentSort.Joined, false) => source
-                .OrderBy(x => x.JoinedAt).ThenBy(x => x.UserId),
+                .OrderBy(u => u.CreatedAt).ThenBy(u => u.Id),
 
             (AdminStudentSort.Attempts, true) => source
-                .OrderByDescending(x => x.AttemptCount).ThenBy(x => x.UserId),
+                .OrderByDescending(u => u.Attempts.Count(a => a.CompletedAt != null))
+                .ThenBy(u => u.Id),
             (AdminStudentSort.Attempts, false) => source
-                .OrderBy(x => x.AttemptCount).ThenBy(x => x.UserId),
+                .OrderBy(u => u.Attempts.Count(a => a.CompletedAt != null))
+                .ThenBy(u => u.Id),
 
             (AdminStudentSort.StudyMinutes, true) => source
-                .OrderByDescending(x => x.StudySeconds).ThenBy(x => x.UserId),
+                .OrderByDescending(u => u.Attempts
+                    .Where(a => a.CompletedAt != null)
+                    .Sum(a => (int?)a.TimeSpentSeconds))
+                .ThenBy(u => u.Id),
             (AdminStudentSort.StudyMinutes, false) => source
-                .OrderBy(x => x.StudySeconds).ThenBy(x => x.UserId),
+                .OrderBy(u => u.Attempts
+                    .Where(a => a.CompletedAt != null)
+                    .Sum(a => (int?)a.TimeSpentSeconds))
+                .ThenBy(u => u.Id),
 
+            // Guarded division: PostgreSQL raises on divide-by-zero rather than returning null.
             (AdminStudentSort.AverageScore, true) => source
-                .OrderByDescending(x => x.TotalQuestions > 0
-                    ? x.TotalScore * 100.0 / x.TotalQuestions
-                    : 0)
-                .ThenBy(x => x.UserId),
+                .OrderByDescending(u =>
+                    u.Attempts.Where(a => a.CompletedAt != null).Sum(a => (int?)a.TotalQuestions) > 0
+                        ? u.Attempts.Where(a => a.CompletedAt != null).Sum(a => (int?)a.Score) * 100.0
+                            / u.Attempts.Where(a => a.CompletedAt != null).Sum(a => (int?)a.TotalQuestions)
+                        : 0.0)
+                .ThenBy(u => u.Id),
             (AdminStudentSort.AverageScore, false) => source
-                .OrderBy(x => x.TotalQuestions > 0
-                    ? x.TotalScore * 100.0 / x.TotalQuestions
-                    : 0)
-                .ThenBy(x => x.UserId),
+                .OrderBy(u =>
+                    u.Attempts.Where(a => a.CompletedAt != null).Sum(a => (int?)a.TotalQuestions) > 0
+                        ? u.Attempts.Where(a => a.CompletedAt != null).Sum(a => (int?)a.Score) * 100.0
+                            / u.Attempts.Where(a => a.CompletedAt != null).Sum(a => (int?)a.TotalQuestions)
+                        : 0.0)
+                .ThenBy(u => u.Id),
 
             (AdminStudentSort.Streak, true) => source
-                .OrderByDescending(x => x.CurrentStreak).ThenBy(x => x.UserId),
+                .OrderByDescending(u => u.Streak == null ? 0 : u.Streak.CurrentStreak)
+                .ThenBy(u => u.Id),
             (AdminStudentSort.Streak, false) => source
-                .OrderBy(x => x.CurrentStreak).ThenBy(x => x.UserId),
+                .OrderBy(u => u.Streak == null ? 0 : u.Streak.CurrentStreak)
+                .ThenBy(u => u.Id),
 
-            (AdminStudentSort.LastActive, true) => source
-                .OrderByDescending(x => x.LastActiveAt ?? x.JoinedAt).ThenBy(x => x.UserId),
+            (AdminStudentSort.LastActive, false) => source
+                .OrderBy(u => u.LastActiveAt ?? u.CreatedAt).ThenBy(u => u.Id),
             _ => source
-                .OrderBy(x => x.LastActiveAt ?? x.JoinedAt).ThenBy(x => x.UserId)
+                .OrderByDescending(u => u.LastActiveAt ?? u.CreatedAt).ThenBy(u => u.Id)
         };
     }
 
