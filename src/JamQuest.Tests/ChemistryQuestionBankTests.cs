@@ -41,6 +41,20 @@ public class ChemistryQuestionBankTests
         { PartEight, 0 }
     };
 
+    // The delivered diagram art covers 141 of the 155 diagram questions; the
+    // remaining 14 stay text-only (see ChemistryBank_KeepsTextForQuestionsWithoutArt).
+    public static TheoryData<string, int> ImageCounts => new()
+    {
+        { PartOne, 3 },
+        { PartTwo, 20 },
+        { PartThree, 18 },
+        { PartFour, 15 },
+        { PartFive, 22 },
+        { PartSix, 0 },
+        { PartSeven, 63 },
+        { PartEight, 0 }
+    };
+
     public static TheoryData<string> BankFiles => new()
     {
         PartOne, PartTwo, PartThree, PartFour, PartFive, PartSix, PartSeven, PartEight
@@ -112,7 +126,9 @@ public class ChemistryQuestionBankTests
             .Where(question => question.HasDiagram)
             .ToList();
 
-        // The source book's diagrams were never digitised, so each one carries a text description.
+        // Every diagram question carries a text description, and it is not replaced by the
+        // delivered art: it is the fallback that keeps the question answerable when the image
+        // is slow, blocked or unavailable offline.
         diagramQuestions.Should().HaveCount(diagramQuestionCount);
 
         // Parts 6 and 8 ship no diagram questions at all; OnlyContain would fail on an empty set.
@@ -122,7 +138,36 @@ public class ChemistryQuestionBankTests
         }
 
         diagramQuestions.Should().OnlyContain(question => !string.IsNullOrWhiteSpace(question.DiagramDescription));
-        diagramQuestions.Should().OnlyContain(question => question.ImageUrl == null);
+    }
+
+    [Theory]
+    [MemberData(nameof(ImageCounts))]
+    public void ChemistryBank_ServesItsDiagramImagesFromCloudinary(string fileName, int imageCount)
+    {
+        var questions = LoadBank(fileName)!.Chapters.SelectMany(chapter => chapter.Questions).ToList();
+        var withImages = questions
+            .Where(question => !string.IsNullOrWhiteSpace(question.ImageUrl))
+            .ToList();
+
+        withImages.Should().HaveCount(imageCount);
+
+        if (withImages.Count == 0)
+        {
+            // Parts 6 and 8 delivered no art at all; OnlyContain is meaningless on an empty set.
+            return;
+        }
+
+        // Only diagram questions carry art; an image on a text-only question would render a
+        // block the stem never refers to.
+        withImages.Should().OnlyContain(question => question.HasDiagram);
+
+        // ADR 0003 stores the Cloudinary secure_url, so every reference must be an absolute
+        // HTTPS Cloudinary address rather than a local path or a relative one.
+        withImages.Should().OnlyContain(question => question.ImageUrl!.StartsWith("https://res.cloudinary.com/"));
+        withImages.Should().OnlyContain(question => IsAbsoluteHttpsUrl(question.ImageUrl));
+
+        // Two questions sharing one asset would mean a mis-mapped upload.
+        withImages.Select(question => question.ImageUrl).Should().OnlyHaveUniqueItems();
     }
 
     [Fact]
@@ -137,7 +182,31 @@ public class ChemistryQuestionBankTests
         questions.Where(question => question.HasDiagram).Should().HaveCount(155);
         questions.Where(question => question.HasDiagram)
             .Should().OnlyContain(question => !string.IsNullOrWhiteSpace(question.DiagramDescription));
+        questions.Where(question => !string.IsNullOrWhiteSpace(question.ImageUrl)).Should().HaveCount(141);
     }
+
+    [Fact]
+    public void ChemistryBank_KeepsTextForQuestionsWithoutArt()
+    {
+        // The delivered art covers 141 of the 155 diagram questions. The 14 without it are graphs,
+        // energy profiles and electron-shell drawings that are still fully answerable from their
+        // authored description, so they must never be left with neither an image nor a description.
+        var diagramQuestions = new[] { PartOne, PartTwo, PartThree, PartFour, PartFive, PartSix, PartSeven, PartEight }
+            .SelectMany(fileName => LoadBank(fileName)!.Chapters)
+            .SelectMany(chapter => chapter.Questions)
+            .Where(question => question.HasDiagram)
+            .ToList();
+
+        var textOnly = diagramQuestions
+            .Where(question => string.IsNullOrWhiteSpace(question.ImageUrl))
+            .ToList();
+
+        textOnly.Should().HaveCount(14);
+        textOnly.Should().OnlyContain(question => !string.IsNullOrWhiteSpace(question.DiagramDescription));
+    }
+
+    private static bool IsAbsoluteHttpsUrl(string? url) =>
+        Uri.TryCreate(url, UriKind.Absolute, out var uri) && uri.Scheme == Uri.UriSchemeHttps;
 
     private static QuestionBankImportDto? LoadBank(string fileName)
     {

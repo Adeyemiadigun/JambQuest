@@ -109,7 +109,7 @@ Six owned Physics banks (1,876 questions) and eight Chemistry banks (1,973 quest
 - `src/JamQuest.API/SeedData/jamb_chemistry_part_7_chapter_19.json` — 371 questions, chapter 19 (Organic Chemistry)
 - `src/JamQuest.API/SeedData/jamb_chemistry_part_8_utme_2016_to_2019.json` — 160 questions: UTME 2016–2019 papers, imported as four topics (40 each)
 
-155 chemistry questions reference diagrams that the source book never delivered; each carries a text `diagram_description` instead, so it can be answered without an image. `ChemistryQuestionBankTests` fails if a diagram question has no description.
+155 chemistry questions reference diagrams. Every one carries a text `diagram_description`, and 141 of them also carry the delivered diagram art as a Cloudinary `image_url`; the remaining 14 are graphs, energy profiles and electron-shell drawings that stay text-only. The description is kept alongside the image so the question still reads correctly when an image is slow, blocked or unavailable offline. `ChemistryQuestionBankTests` fails if a diagram question has no description, if an image is attached to a non-diagram question, or if an image reference is not a Cloudinary HTTPS URL.
 
 Import requires an authenticated user with `Role = "Admin"`. Configure `SeedAdmin:Email` and `SeedAdmin:Password` before starting the API to create the first admin automatically. If that email already exists, the seeder leaves it unchanged; promote an existing account manually in Postgres if needed.
 

@@ -246,7 +246,7 @@
           "exam_reference": "1985:Q1",
           "question": "Figure 1 above shows part of the Periodic Table. Which of the elements belong to the p-block?",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009528/jamquest/questions/2005.png",
           "diagram_description": "Part of the Periodic Table with the lettered elements P, Q, R, S, T, U, V, W and X; P, Q and R stand in the p-block.",
           "options": {
             "A": "S, T and U",
@@ -501,7 +501,7 @@
           "exam_reference": "1994:Q12",
           "question": "The diagram above represents an atom of",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009530/jamquest/questions/2023.png",
           "diagram_description": "Shell diagram of an atom with three occupied shells, holding 2, 8 and 2 electrons.",
           "options": {
             "A": "magnesium",
@@ -517,7 +517,7 @@
           "exam_reference": "1995:Q9",
           "question": "Use the section of the periodic table below (elements 1 to 18 with letters) to answer questions 35 and 36. Which of the letters indicate an alkali metal and a noble gas respectively?",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009532/jamquest/questions/2024.png",
           "diagram_description": "Section of the Periodic Table for the elements of atomic number 1 to 18, with lettered positions; G marks the element with electronic configuration 2,1 and L marks the element with a complete duplet (2).",
           "options": {
             "A": "M and E",
@@ -533,7 +533,7 @@
           "exam_reference": "1995:Q10",
           "question": "From the periodic table section above, which letter represents a non-metal that is a solid at room temperature?",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009535/jamquest/questions/2025.png",
           "diagram_description": "The same section of the Periodic Table of elements 1 to 18; T marks the element with electronic configuration 2,8,6.",
           "options": {
             "A": "T",
@@ -731,7 +731,7 @@
           "exam_reference": "2001:Q10",
           "question": "The diagram above represents the formation of",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009537/jamquest/questions/2039.png",
           "diagram_description": "Diagram of two atoms: a metal atom loses its outermost electron, the electron is transferred to a non-metal atom, and the two resulting ions are held together by electrostatic attraction.",
           "options": {
             "A": "a metallic bond",
@@ -1650,7 +1650,7 @@
           "exam_reference": "1998:Q9",
           "question": "The diagram above represents an atom that can combine with chlorine to form",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009539/jamquest/questions/2103.png",
           "diagram_description": "Shell diagram of a metal atom with a small number of electrons in its outermost shell.",
           "options": {
             "A": "a covalent bond",
@@ -1680,7 +1680,7 @@
           "exam_reference": "1999:Q15",
           "question": "From the periodic table diagram above (showing W, X, Y, Z), the element likely to participate in covalent bonding rather than ionic bonding is",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009542/jamquest/questions/2105.png",
           "diagram_description": "Section of the Periodic Table with four lettered elements W, X, Y and Z; X stands in Group IV and Z in Group 0.",
           "options": {
             "A": "Z",
@@ -1696,7 +1696,7 @@
           "exam_reference": "1999:Q16",
           "question": "From the same diagram above, the least reactive element is",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009544/jamquest/questions/2106.png",
           "diagram_description": "The same Periodic Table section: W, X (Group IV), Y and Z (Group 0).",
           "options": {
             "A": "W",
@@ -2405,7 +2405,7 @@
           "exam_reference": "1983:Q13",
           "question": "In the above experiment (fig 1) [heating NH₄Cl with damp neutral litmus paper], the litmus paper will initially",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009547/jamquest/questions/2154.png",
           "diagram_description": "A long glass tube in which ammonium chloride is heated; the ammonia and hydrogen chloride produced diffuse along the tube towards a piece of damp neutral litmus paper.",
           "options": {
             "A": "be bleached",
@@ -2452,7 +2452,7 @@
           "exam_reference": "1984:Q7",
           "question": "Which of the curves shown in fig 1 represents the relationship between the volume (V) and pressure (P) of an ideal gas at constant temperature?",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009549/jamquest/questions/2157.png",
           "diagram_description": "Graph of volume V against pressure P showing four numbered curves; curve 3 falls steeply as the pressure rises, the shape expected when V is inversely proportional to P.",
           "options": {
             "A": "1",
@@ -2685,7 +2685,7 @@
           "exam_reference": "1988:Q6",
           "question": "Which of the gas laws does the above graph illustrate?",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009552/jamquest/questions/2173.png",
           "diagram_description": "Graph of the volume V of a gas against its absolute temperature T; the plot is a straight line passing through the origin.",
           "options": {
             "A": "Boyle",
@@ -2729,7 +2729,7 @@
           "exam_reference": "1989:Q3",
           "question": "It can be deduced from the vapour pressure curves above that",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009554/jamquest/questions/2176.png",
           "diagram_description": "Vapour-pressure curves of three liquids I, II and III plotted against temperature; curve III reaches atmospheric pressure at the highest temperature.",
           "options": {
             "A": "liquid I has the highest boiling point",
@@ -2759,7 +2759,7 @@
           "exam_reference": "1989:Q8",
           "question": "Which of the curves in the above graph illustrates the behaviour of an ideal gas?",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009556/jamquest/questions/2178.png",
           "diagram_description": "Graph of the product PV against pressure P for four curves W, X, Y and Z; curve Y is a horizontal line.",
           "options": {
             "A": "W",
@@ -2985,7 +2985,7 @@
           "exam_reference": "1993:Q7",
           "question": "Which of the curves above represents the behaviour of 1 mole of an ideal gas?",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009559/jamquest/questions/2194.png",
           "diagram_description": "Graph of PV/RT against pressure P showing four curves; curve IV is a horizontal line at the value 1.",
           "options": {
             "A": "I",
@@ -3185,7 +3185,7 @@
           "exam_reference": "1997:Q3",
           "question": "Use the cooling curve OPQR above to answer questions 81 and 82. A sample X, solid at room temperature, was melted, heated to 358K and allowed to cool as shown in OPQR. The section PQ indicates that X is",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009561/jamquest/questions/2208.png",
           "diagram_description": "Cooling curve for sample X: the temperature falls along OP, stays constant along PQ, and falls again along QR.",
           "options": {
             "A": "a mixture of salts",
@@ -3201,7 +3201,7 @@
           "exam_reference": "1997:Q4",
           "question": "From the cooling curve OPQR above, the section OP suggests that X is in the",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009564/jamquest/questions/2209.png",
           "diagram_description": "The same cooling curve OPQR; OP shows the temperature falling while X is still molten, PQ is the constant-temperature plateau at the freezing point, and QR falls again.",
           "options": {
             "A": "Liquid state",
@@ -3455,7 +3455,7 @@
           "exam_reference": "2001:Q1",
           "question": "Use the heating curve above to answer questions 100 and 101. If the gas is cooled, at what temperature will it start to condense?",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009567/jamquest/questions/2227.png",
           "diagram_description": "Heating curve of a substance: the temperature rises, stays level at 150 °C for a time, then rises again to a second plateau.",
           "options": {
             "A": "125°C",
@@ -3471,7 +3471,7 @@
           "exam_reference": "2001:Q2",
           "question": "From the heating curve above, how long does it take all the solid to melt?",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009568/jamquest/questions/2228.png",
           "diagram_description": "The same heating curve; the first constant-temperature plateau runs from 1.0 min to 2.5 min.",
           "options": {
             "A": "2.5 mins",
@@ -3851,7 +3851,7 @@
           "exam_reference": "2011:Q5",
           "question": "From the diagram above, an ideal gas can be represented by",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009571/jamquest/questions/2255.png",
           "diagram_description": "Graph of PV against P with four labelled curves; curve N is a horizontal line.",
           "options": {
             "A": "N",
@@ -3951,7 +3951,7 @@
           "exam_reference": "2013:Q4",
           "question": "From the diagram above, an ideal gas is represented by",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009573/jamquest/questions/2262.png",
           "diagram_description": "Graph of PV against P with four labelled curves; curve Z is a horizontal line.",
           "options": {
             "A": "Y",

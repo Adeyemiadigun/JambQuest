@@ -46,3 +46,9 @@ Storing image bytes in PostgreSQL or in the API container is a poor fit:
 - Cloudinary credentials must be configured in each environment before uploads work.
 - A failed database commit after a successful upload can leave an orphaned asset. This is accepted for an admin-only path; the deterministic public ID means a retry reuses that asset.
 - Deleting an image only clears the database reference; the Cloudinary asset is not destroyed.
+
+## Note: bulk backfill of a seed bank (2026-12-11)
+
+The first bulk backfill (141 chemistry diagram images) surfaced one operational constraint worth recording. `/api/v1/admin/questions/lookup` sits on the same `Admin` controller and therefore shares the `admin-upload` rate limit (30 requests/minute) as the upload itself. A backfill that looks up each question *and* uploads it spends the budget twice. Resolve question IDs through the read-only `GET /api/v1/questions/topic/{id}` instead — it carries only the global limit (120/minute) — and keep the admin budget for uploads, paced under 30/minute with `Retry-After` handling.
+
+Also note that exam references are not unique within a topic in the chemistry banks (duplicate pairs exist in parts 2–5), so a bulk map must key on `(topic, exam_reference, question_text)` — the importer's own dedupe identity — not on the exam reference alone.

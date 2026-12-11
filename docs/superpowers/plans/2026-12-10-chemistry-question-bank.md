@@ -2,9 +2,9 @@
 
 **Goal:** Load the delivered blocks of the JAMB Series Remix chemistry past-question bank (parts 1–7 by syllabus chapter, plus the part 8 UTME 2016–2019 exam papers; 1973 questions) into the question bank so chemistry practice, topic mastery, and the mistake bank have real content across the whole delivered syllabus.
 
-**Status:** Implemented and imported — PR update pending
+**Status:** Implemented and imported — diagram art attached for 141 of 155 diagram questions — PR update pending
 
-**Branch:** `feature/chemistry-question-bank-part-1` (branched from `origin/main` at `dc81eb5`; the branch name predates parts 2–3 and is kept to avoid a second open PR for the same bank).
+**Branch:** `feature/chemistry-question-bank-part-1` (branched from `origin/main` at `dc81eb5`; the branch name predates parts 2–3 and is kept to avoid a second open PR for the same bank). Diagram art is added on `feature/chemistry-diagram-images`, branched from `main` at `9bed163` after PR #7 merged.
 
 **Delivery:** one PR covering the normalized seed files, their validation tests, and this plan. The database import is an operational step performed against the running API, not a code change.
 
@@ -65,8 +65,8 @@ The importer binds to `QuestionBankImportDto` (`src/JamQuest.Application/DTOs/Qu
 | — | `part_title` (string) | add per part (see below) |
 | — | `chapters_included`, `total_chapters` | add for parity with the physics files (ignored by the DTO, used as bookkeeping) |
 | `total_questions` | (not bound) | keep, recomputed from the chapter contents |
-| — | `diagram_description` | author for every `has_diagram: true` question |
-| — | `image_url` | `null` — no diagram images exist for this book |
+| — | `diagram_description` | author for every `has_diagram: true` question (fallback text, kept even where art exists) |
+| — | `image_url` | the Cloudinary `secure_url` for the 141 diagram questions that received delivered art; `null` for the remaining 14 |
 
 Part titles assigned: part 1 `Nature of Matter & Chemical Laws`, part 2 `Atomic Structure, Chemical Bonding & Gas Laws`, part 3 `Air, Water, Solutions & Salts`, part 4 `Stoichiometry, Redox, Electrochemistry & Energy`, part 5 `Kinetics, Equilibrium, Nuclear & Non-metals`, part 6 `Metals & Their Compounds`, part 7 `Organic Chemistry`, part 8 `UTME Past Questions 2016–2019`.
 
@@ -88,7 +88,31 @@ Duplicate exam references are harmless: the importer's identity is `exam_referen
 
 **The one real gap:** 155 questions reference a diagram that was never delivered with the book — 3 in part 1, 46 in parts 2–3, 42 in parts 4–5, and 64 in part 7 — and unlike every diagram question in the physics banks none of them had a `diagram_description`. Without one, questions such as "in the experiment above…", "which of the curves shown in fig 1…", or "the solubility curve of X is shown above" cannot be answered at all. Part 7 is mostly drawn structural formulae, which the source already transcribes into the stems/options, plus three apparatus drawings (ethyne preparation #149, ethene preparation #158–159).
 
-Resolution: each of the 155 gets an authored `diagram_description`, reconstructed from the question stem, its options and its answer key. Nothing is invented that the answer key does not already require — apparatus, graph axes, curve shapes, periodic-table positions and the numeric readings the explanation depends on are stated; everything else is left out. `has_diagram` stays `true` and `image_url` stays `null`, so the UI can render the text today and swap in an image later without touching the data again. The test suite now fails the build if a future bank ships a diagram question with no description.
+Resolution: each of the 155 gets an authored `diagram_description`, reconstructed from the question stem, its options and its answer key. Nothing is invented that the answer key does not already require — apparatus, graph axes, curve shapes, periodic-table positions and the numeric readings the explanation depends on are stated; everything else is left out. The description stays even where art now exists: it is the fallback the frontend renders when an image is slow, blocked or unavailable offline, so no question depends on the image loading. The test suite now fails the build if a future bank ships a diagram question with no description.
+
+## Diagram images
+
+Digital art for 141 of the 155 diagram questions was delivered separately (`jamb_chemistry_diagrams_141_images`, 141 PNGs, 10.5 MB, largest 324 KB) with a `diagram_manifest.json` keying every file to `(chapter, question_number, exam_reference)`.
+
+| Part | Diagram questions | With art | Text-only | Chapters covered |
+|---|---|---|---|---|
+| 1 | 3 | 3 | 0 | 1–2 |
+| 2 | 24 | 20 | 4 | 3–5 |
+| 3 | 22 | 18 | 4 | 6–8 |
+| 4 | 17 | 15 | 2 | 9–12 |
+| 5 | 25 | 22 | 3 | 13–17 |
+| 6 | 0 | 0 | 0 | — |
+| 7 | 64 | 63 | 1 | 19 |
+| 8 | 0 | 0 | 0 | — |
+| **Total** | **155** | **141** | **14** | |
+
+Every one of the 141 manifest entries matched a real diagram question on `(chapter, question_number)`; the manifest's `exam_reference` agreed with the seed question in all 141 cases, and no manifest entry was left unused. The 14 without art are graphs, energy profiles, electron-shell drawings and one structural formula; all keep their authored description and remain answerable.
+
+**Storage:** [ADR 0003](../../decisions/0003-question-images-cloudinary.md) — image bytes live in Cloudinary, Postgres stores only the absolute `secure_url`. The delivered PNGs were uploaded through the existing `POST /api/v1/admin/questions/{id}/image` → `AttachQuestionImageCommand` path, so the public id is the deterministic `jamquest/questions/{questionId}` and a re-upload replaces the same asset. URLs follow the physics format exactly (`https://res.cloudinary.com/q7vguib4/image/upload/v{t}/jamquest/questions/{id}.png`). The seed files were then rewritten in place so a fresh environment gets the images from the same import it already runs — no extra operational step.
+
+Two constraints shaped the upload: the `admin-upload` rate limit is 30 requests/minute (the admin lookup endpoint shares that budget, so question ids were resolved through the read-only `GET /api/v1/questions/topic/{id}` instead), and uploads were paced at ~2.4 s apart with `Retry-After` handling.
+
+Mapping by `(chapter, question_number)` rather than exam reference was required, not stylistic: the sources contain duplicate exam references (three pairs in part 2 alone), so the reference alone does not identify a question.
 
 ## Work items
 
@@ -104,17 +128,18 @@ Resolution: each of the 155 gets an authored `diagram_description`, reconstructe
 - `jamb_chemistry_part_7_chapter_19.json`
 - `jamb_chemistry_part_8_utme_2016_to_2019.json`
 
-Canonical shape and key order of the physics files, 2-space indent, CRLF. Content unchanged except the mapping above and the 155 diagram descriptions.
+Canonical shape and key order of the physics files, 2-space indent, LF. Content unchanged except the mapping above, the 155 diagram descriptions, and the 141 Cloudinary `image_url` values.
 
 ### 2. Validation tests
 
-`src/JamQuest.Tests/ChemistryQuestionBankTests.cs` — 41 tests driven by theory data for all eight files:
+`src/JamQuest.Tests/ChemistryQuestionBankTests.cs` — 50 tests driven by theory data for all eight files:
 - part number, chapter numbers, per-chapter counts, and diagram count per bank;
 - book name resolves to `CHM` (a title without "Chemistry" would silently import under another subject);
 - every `correct_answer` is a key of `options`, every question has ≥4 options, all text fields non-empty;
 - question numbers run 1..n per chapter;
-- every `has_diagram` question has a non-empty `diagram_description` and no `image_url`;
-- aggregate check: 1973 questions and 155 diagram questions across the eight banks.
+- every `has_diagram` question has a non-empty `diagram_description`, whether or not it also has art;
+- every image sits on a diagram question, is an absolute HTTPS Cloudinary URL, and is unique (per-bank counts: 3, 20, 18, 15, 22, 0, 63, 0);
+- aggregate check: 1973 questions, 155 diagram questions, 141 images, 14 text-only diagram questions across the eight banks.
 
 The files are registered in `src/JamQuest.Tests/JamQuest.Tests.csproj` with the same `Link` + `CopyToOutputDirectory` entries as the physics banks.
 
@@ -125,10 +150,17 @@ The files are registered in `src/JamQuest.Tests/JamQuest.Tests.csproj` with the 
 3. `POST /api/v1/admin/question-bank/upload` once per file, `multipart/form-data` field `file`.
 4. Re-upload each file to confirm idempotency.
 
-### 4. Verification
+### 4. Diagram image attachment (operational)
+
+1. Upload each of the 141 delivered PNGs through `POST /api/v1/admin/questions/{id}/image` (`AttachQuestionImageCommand` → `CloudinaryImageStorageService`), paced under the 30/min `admin-upload` limit.
+2. Resolve each image's question id through `GET /api/v1/questions/topic/{id}` and match on topic title + exam reference + question text — the importer's own dedupe identity.
+3. Write the returned `secure_url` into the owning seed file's `image_url`, replacing `null`, and re-serialize without touching any other field.
+
+### 5. Verification
 
 - `GET /api/v1/syllabus` lists `CHM` with 23 topics and 1973 questions.
 - `GET /api/v1/questions/topic/{id}` returns the expected totals and includes `diagramDescription` on diagram questions, with no answer key in the payload.
+- `GET /api/v1/questions/topic/{id}` returns a non-null `imageUrl` on the diagram questions that received art.
 - `dotnet build JamQuest.slnx --nologo` clean; the non-Docker test suite green.
 
 ## Acceptance criteria
@@ -136,15 +168,17 @@ The files are registered in `src/JamQuest.Tests/JamQuest.Tests.csproj` with the 
 1. All eight `jamb_chemistry_part_*` files exist in `SeedData`, deserialize with the production `JsonSerializerOptions`, and satisfy every assertion in `ChemistryQuestionBankTests`.
 2. All 1973 questions import exactly once; a second import of any file imports 0.
 3. All 155 diagram questions carry a `diagram_description`; no question ships that cannot be answered from visible content.
-4. Chemistry topics appear under `CHM` with the chapter titles as names, in chapter order.
-5. No schema change, no endpoint change, no student-facing metric code touched.
+4. The 141 delivered diagram images are attached, referenced from the seed files as Cloudinary `secure_url` values, and served by `GET /api/v1/questions/topic/{id}`.
+5. Chemistry topics appear under `CHM` with the chapter titles as names, in chapter order.
+6. No schema change, no endpoint change, no student-facing metric code touched.
 
 ## Out of scope
 
 - Any further chemistry parts beyond 8 (same pipeline).
-- Diagram image generation or Cloudinary upload for the 155 text-described questions.
+- Art for the 14 diagram questions the delivery did not cover; they remain text-described.
 - Reclassifying difficulty: the importer hard-codes `Medium` for every imported question, unchanged here.
 - Rewriting chapter titles (e.g. "CHEMICAL BONDINGS"): they are the author's wording and match the book's contents page.
+- Making the importer update `image_url` on an already-imported question. It skips duplicates by design, so existing rows are updated through the image endpoint, not a re-import.
 
 ## Progress tracker
 
@@ -158,7 +192,16 @@ The files are registered in `src/JamQuest.Tests/JamQuest.Tests.csproj` with the 
 | 6 | Import into the development database | DONE — 113 + 277 + 284 + 318 + 298 + 152 + 371 + 160 imported |
 | 7 | Idempotency re-import check | DONE — 0 on re-upload for all eight files |
 | 8 | Docs update (`README.md` question-bank list) | DONE |
-| 9 | Commit, push, PR | Commits `f8e53bb` (part 1), `199b72d` (parts 2–3), `2d2ecf1` (parts 4–6), `d36f48a` (part 8) pushed; part 7 pushed in this commit |
+| 9 | Commit, push, PR | DONE — PR #7 merged to `main` as `9bed163` (commits `f8e53bb`, `199b72d`, `2d2ecf1`, `d36f48a`, `cd2a093`; branch fully contained in `main`) |
+| 10 | Branch `feature/chemistry-diagram-images` off `main` | DONE — from `9bed163` |
+| 11 | Map the 141 delivered images to questions | DONE — 141/141 manifest entries resolved, 0 unmatched, 0 exam-reference mismatches, 14 diagram questions uncovered |
+| 12 | Upload art to Cloudinary via the admin image endpoint | DONE — 141 uploaded to `jamquest/questions/{id}` |
+| 13 | Write `image_url` into the seed files | DONE — 3 + 20 + 18 + 15 + 22 + 0 + 63 + 0 |
+| 14 | Extend `ChemistryQuestionBankTests` for images | DONE — 50 tests |
+| 15 | Build + test verification | DONE — build 0 warnings / 0 errors; chemistry tests 50 passed; non-Docker suite 244 passed |
+| 16 | API verification of served images | DONE — 155 diagram questions, 141 with `imageUrl`, 14 text-only |
+| 17 | Idempotency re-upload after `image_url` rewrite | DONE — parts 1 and 7 both `{"imported":0}` |
+| 18 | Commit, push, PR | PENDING |
 
 ### Import evidence (development database)
 
@@ -204,3 +247,36 @@ GET /api/v1/questions/topic/44 → 89 items, 5 diagram questions with descriptio
 GET /api/v1/questions/topic/52 → 40 items (UTME 2016), no answer key in payload keys
 GET /api/v1/questions/topic/56 → 371 items (Organic Chemistry), 19 diagram questions on page 1 with descriptions, no answer key
 ```
+
+### Diagram image evidence (development database)
+
+All 141 uploads returned 200 through `POST /api/v1/admin/questions/{id}/image`; each asset landed on `jamquest/questions/{id}` and `GET /api/v1/questions/topic/{id}` now reports:
+
+```
+CHM topics=23 questions=1973
+
+per-topic diagram/image tally:
+  [34] NATURE OF MATTER, SEPARATION OF MIXTURES                        diagram=2  withImage=2  textOnly=0
+  [35] PARTICULATE NATURE OF MATTER, ...                               diagram=1  withImage=1  textOnly=0
+  [36] THE ATOMIC STRUCTURE, ...                                       diagram=6  withImage=5  textOnly=1
+  [37] CHEMICAL BONDINGS, SHAPES OF MOLECULES                          diagram=5  withImage=3  textOnly=2
+  [38] THE KINETIC THEORY OF MATTER, GAS LAWS                          diagram=13 withImage=12 textOnly=1
+  [39] AIR, COMPOSITION OF AIR, ENVIRONMENTAL POLLUTION                diagram=4  withImage=4  textOnly=0
+  [40] WATER, SOLUTIONS, SOLUBILITY                                    diagram=17 withImage=13 textOnly=4
+  [41] ACIDS, BASES, SALTS: HYDROLYSIS OF SALTS                         diagram=1  withImage=1  textOnly=0
+  [44] ELECTROLYTES, ELECTROLYSIS, ELECTROCHEMICAL CELLS               diagram=5  withImage=5  textOnly=0
+  [45] ENERGY CHANGES IN CHEMICAL AND PHYSICAL CHANGES, ...            diagram=12 withImage=10 textOnly=2
+  [46] RATE OF CHEMICAL REACTIONS                                      diagram=7  withImage=5  textOnly=2
+  [49] NON-METALS I: HYDROGEN, OXYGEN, CARBON, PHOSPHORUS              diagram=3  withImage=3  textOnly=0
+  [50] NON-METALS II: CHLORINE, NITROGEN, SULPHUR, SILICON             diagram=15 withImage=14 textOnly=1
+  [56] ORGANIC CHEMISTRY                                               diagram=64 withImage=63 textOnly=1
+
+TOTAL diagram=155 withImage=141 textOnly=14
+
+POST /api/v1/admin/question-bank/upload  part 1  → {"imported":0}   (after image_url rewrite)
+POST /api/v1/admin/question-bank/upload  part 7  → {"imported":0}   (after image_url rewrite)
+```
+
+A sampled asset (`jamquest/questions/1890.png`) downloads as `image/png`, 46,501 bytes, 406×190 — byte-for-byte the delivered `ch01_nature_of_matter_separation_of_q014.png`.
+
+Seed-file diffs were audited line by line: exactly 141 removed lines (all `"image_url": null`) and 141 added lines (all `"image_url": "https://res.cloudinary.com/..."`), with no other field touched.
