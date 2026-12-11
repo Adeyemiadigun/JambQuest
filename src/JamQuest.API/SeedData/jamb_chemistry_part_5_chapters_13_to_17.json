@@ -140,7 +140,7 @@
           "exam_reference": "1993:Q29",
           "question": "In the diagram above, curve X represents the energy profile for a homogeneous gaseous reaction. Which of the following conditions would produce curve Y for the same reaction?",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009658/jamquest/questions/2877.png",
           "diagram_description": "Energy profile for a homogeneous gaseous reaction drawn as two curves: curve X has the higher activation peak, curve Y the lower peak.",
           "options": {
             "A": "Increase in temperature",
@@ -212,7 +212,7 @@
           "exam_reference": "2000:Q30",
           "question": "The graph that describes a zero order reaction is",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009661/jamquest/questions/2882.png",
           "diagram_description": "Four graphs of rate constant against reactant concentration; graph B is a horizontal line.",
           "options": {
             "A": "Graph A",
@@ -356,7 +356,7 @@
           "exam_reference": "2009:Q27",
           "question": "In the diagram above, which of the curves represents the evolution of oxygen with time in the equation 2KClO₃(s) -> 2KCl(s) + 3O₂(g)?",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009663/jamquest/questions/2892.png",
           "diagram_description": "Four curves X, Y, Z and R of the volume of oxygen evolved against time in the decomposition of potassium trioxochlorate(V); curve R starts at zero and rises to a plateau.",
           "options": {
             "A": "X",
@@ -400,7 +400,7 @@
           "exam_reference": "2010:Q29",
           "question": "The graph above [Mass of CO₂ produced vs Time for powdered marble and marble chips] demonstrates the effect of",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009666/jamquest/questions/2895.png",
           "diagram_description": "Graph of the mass of carbon(IV) oxide produced against time for powdered marble and for marble chips; the powdered-marble curve is steeper and both level off at the same mass.",
           "options": {
             "A": "Catalyst on the rate of reaction",
@@ -430,7 +430,7 @@
           "exam_reference": "2011:Q28",
           "question": "The diagram above [Rate of reaction decreasing with reaction time] best illustrates the effect of decrease in",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009668/jamquest/questions/2897.png",
           "diagram_description": "Graph of the rate of reaction against time: the curve starts at its highest value and falls steadily as the reaction proceeds.",
           "options": {
             "A": "temperature",
@@ -2003,7 +2003,7 @@
           "exam_reference": "1988:Q32",
           "question": "Carbon(II) oxide may be collected as shown above [over water] because it",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009670/jamquest/questions/3005.png",
           "diagram_description": "Gas jar inverted over water, with carbon(II) oxide led into it through a delivery tube from a generating flask.",
           "options": {
             "A": "is heavier than air",
@@ -2523,7 +2523,7 @@
           "exam_reference": "2007:Q32",
           "question": "Use the diagram above (Coke + Air -> Producer gas; Coke + M -> L) to answer questions 64 and 65. The fuel labelled L is",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009673/jamquest/questions/3042.png",
           "diagram_description": "Flow diagram: coke burned in air gives producer gas, and coke heated with another raw material M gives the fuel L.",
           "options": {
             "A": "hydrogen",
@@ -2539,7 +2539,7 @@
           "exam_reference": "2007:Q33",
           "question": "From the diagram above, the alternative raw material labelled M is",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009675/jamquest/questions/3043.png",
           "diagram_description": "The same flow diagram: coke burned in air forms producer gas, while coke reacted with M gives the fuel L.",
           "options": {
             "A": "natural gas",
@@ -3357,7 +3357,7 @@
           "exam_reference": "1991:Q35",
           "question": "The appropriate test paper to use in the above experiment [HCl + FeS] is moist",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009678/jamquest/questions/3099.png",
           "diagram_description": "A flask of dilute hydrochloric acid with iron(II) sulphide added to it; the gas produced is led out of the flask and tested with a moist test paper.",
           "options": {
             "A": "litmus paper",
@@ -3473,7 +3473,7 @@
           "exam_reference": "1994:Q33",
           "question": "In the diagram above [cold preparation of dry chlorine using water and conc. H₂SO₄], R is a mixture of",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009680/jamquest/questions/3107.png",
           "diagram_description": "Cold preparation of chlorine: gases from flask R pass through water and then through concentrated tetraoxosulphate(VI) acid before the dry gas is collected.",
           "options": {
             "A": "potassium tetraoxochlorate(VII) and concentrated H₂SO₄",
@@ -3559,7 +3559,7 @@
           "exam_reference": "1997:Q33",
           "question": "In the diagram above [fountain/collection diagram], the gas Y could be",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009682/jamquest/questions/3113.png",
           "diagram_description": "Fountain experiment: a flask full of gas Y is connected by a jet to water, and the water rises into the flask.",
           "options": {
             "A": "hydrogen chloride",
@@ -3603,7 +3603,7 @@
           "exam_reference": "1998:Q35",
           "question": "In the experiment above [heating X to collect N₂ over water], X could be a solution of",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009685/jamquest/questions/3116.png",
           "diagram_description": "A flask of solution X heated, the gas produced collected over water in an inverted jar.",
           "options": {
             "A": "Sodium trioxonitrate(V) and ammonium chloride",
@@ -3647,7 +3647,7 @@
           "exam_reference": "1999:Q35",
           "question": "In the diagram above [slanting flask heated, drying tower with quicklime, collecting ammonia gas], Y is a mixture of",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009687/jamquest/questions/3119.png",
           "diagram_description": "Preparation of ammonia: a hard-glass test tube holding mixture Y is heated, the gas passes through a drying tower of quicklime and is collected in a gas jar.",
           "options": {
             "A": "Calcium hydroxide and ammonium chloride",
@@ -3831,7 +3831,7 @@
           "exam_reference": "2003:Q39",
           "question": "In the diagram above [heating Pb(NO₃)₂ crystals with a freezing mixture U-tube], Y [condensed liquid] is",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009690/jamquest/questions/3132.png",
           "diagram_description": "Lead(II) trioxonitrate(V) crystals heated in a hard-glass tube; the gases pass into a U-tube surrounded by a freezing mixture, where liquid Y collects.",
           "options": {
             "A": "NO",
@@ -3945,7 +3945,7 @@
           "exam_reference": "2006:Q44",
           "question": "In the diagram above [preparation of ammonia gas], mixture Y is",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009692/jamquest/questions/3140.png",
           "diagram_description": "Preparation of ammonia: a hard-glass test tube holding mixture Y is heated and the gas is led into a gas jar.",
           "options": {
             "A": "NH₄NO₃(s) + CaSO₄(s)",
@@ -3961,7 +3961,7 @@
           "exam_reference": "2006:Q45",
           "question": "In the diagram above [sunlight shining on inverted funnel/tube of chlorine water], gas X is",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009695/jamquest/questions/3141.png",
           "diagram_description": "Chlorine water in an inverted funnel or boiling tube exposed to sunlight, with gas X collecting at the top.",
           "options": {
             "A": "oxygen",
@@ -4019,7 +4019,7 @@
           "exam_reference": "2008:Q33",
           "question": "Use the fountain experiment diagram above to answer questions 91 and 92. The gas that can be used to demonstrate the experiment is",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009697/jamquest/questions/3145.png",
           "diagram_description": "Fountain experiment: a round-bottom flask full of a gas is connected by a jet to a beaker of water containing blue litmus, and water is forced up into the flask.",
           "options": {
             "A": "hydrogen chloride",
@@ -4035,7 +4035,7 @@
           "exam_reference": "2008:Q34",
           "question": "From the diagram above, the colour of the fountain water is",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009699/jamquest/questions/3146.png",
           "diagram_description": "The same fountain experiment, with the blue litmus water rising into the flask that holds the gas.",
           "options": {
             "A": "blue",
@@ -4107,7 +4107,7 @@
           "exam_reference": "2010:Q32",
           "question": "In the diagram above [Copper + 50% trioxonitrate(V) acid], the gas produced is",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009702/jamquest/questions/3151.png",
           "diagram_description": "Copper turnings in a flask with 50% trioxonitrate(V) acid; the colourless gas produced is led out and collected over water.",
           "options": {
             "A": "NO₂",
@@ -4123,7 +4123,7 @@
           "exam_reference": "2010:Q34",
           "question": "In the diagram above [SO₂ + O₂ passed over heated platinized asbestos to give SO₃], the purpose of the platinized asbestos is to",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009704/jamquest/questions/3152.png",
           "diagram_description": "Sulphur(IV) oxide and oxygen passed over heated platinized asbestos in a hard-glass tube to give sulphur(VI) oxide.",
           "options": {
             "A": "catalyze the reaction",
@@ -4265,7 +4265,7 @@
           "exam_reference": "2014:Q32",
           "question": "Use the diagram above [conc. HCl + KMnO₄ -> H₂O -> conc. H₂SO₄ -> chlorine] to answer questions 108 and 109. The function of the concentrated H₂SO₄ is to",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009706/jamquest/questions/3162.png",
           "diagram_description": "Chlorine generator: concentrated hydrochloric acid dropped onto potassium tetraoxomanganate(VII), with the gas then passed through water and through concentrated tetraoxosulphate(VI) acid before collection.",
           "options": {
             "A": "dry the gas",
@@ -4281,7 +4281,7 @@
           "exam_reference": "2014:Q33",
           "question": "From the diagram above, the gas that is removed by the water in the flask is",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009709/jamquest/questions/3163.png",
           "diagram_description": "The same chlorine generator train, showing a wash bottle of water between the generator and the drying tower.",
           "options": {
             "A": "SO₂",

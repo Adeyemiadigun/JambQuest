@@ -213,7 +213,7 @@
           "exam_reference": "1988:Q1",
           "question": "In the experiment above, ammonium chloride crystals deposit on the walls of the tube as a result of",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009520/jamquest/questions/1890.png",
           "diagram_description": "A test-tube holds a small quantity of solid ammonium chloride and is heated gently; white vapour fills the tube and a white deposit forms on the cooler upper walls.",
           "options": {
             "A": "Evaporation",
@@ -257,7 +257,7 @@
           "exam_reference": "1990:Q2",
           "question": "Changes in the physical states of a chemical substance T are shown in the scheme below. The letters X, Y and Z respectively represent",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009523/jamquest/questions/1893.png",
           "diagram_description": "Scheme of changes of state: solid T changes to a gas by process X; the gas changes to a liquid by process Y; the liquid changes to a solid by process Z.",
           "options": {
             "A": "sublimation, condensation and freezing",
@@ -813,7 +813,7 @@
           "exam_reference": "1978:Q44",
           "question": "An experimental test of the law of conservation of mass is illustrated in the diagram. In practice, the flask is weighed before and after the reaction between solutions X and Y. Which of the following pairs of solutions will be unsuitable for the experiment?",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009525/jamquest/questions/1932.png",
           "diagram_description": "A stoppered conical flask holds solution X; solution Y is added so the two react. The whole flask is weighed on a balance before and after the reaction.",
           "options": {
             "A": "X = Hydrochloric acid, Y = Silver nitrate",

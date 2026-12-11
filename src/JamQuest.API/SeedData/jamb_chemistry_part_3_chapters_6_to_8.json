@@ -66,7 +66,7 @@
           "exam_reference": "1980:Q24",
           "question": "In the above experiment [Air -> Alkaline pyrogallol -> CaCl₂ -> X], X is",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009576/jamquest/questions/2270.png",
           "diagram_description": "Air is passed first through alkaline pyrogallol and then through anhydrous calcium chloride, and the remaining gas X is collected at the outlet.",
           "options": {
             "A": "pure nitrogen",
@@ -199,7 +199,7 @@
           "exam_reference": "1989:Q13",
           "question": "In the above set-up [moist air -> X (removes CO₂) -> Y (removes O₂) -> drying agent -> dry atmospheric nitrogen], substances X and Y are respectively",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009578/jamquest/questions/2279.png",
           "diagram_description": "Moist air is drawn through tube X, then tube Y, then a drying agent, to give dry atmospheric nitrogen.",
           "options": {
             "A": "Lime water and copper(II) tetraoxosulphate(VI)",
@@ -299,7 +299,7 @@
           "exam_reference": "1994:Q15",
           "question": "The set-up above [known volume of air passed over anhydrous calcium chloride] would be useful for determining the amount of",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009580/jamquest/questions/2286.png",
           "diagram_description": "A known volume of air is drawn through a tube packed with anhydrous calcium chloride, and the tube is weighed before and after.",
           "options": {
             "A": "Oxygen in air",
@@ -567,7 +567,7 @@
           "exam_reference": "2004:Q14",
           "question": "In the experiment above [Air -> Alkaline pyrogallol -> Anhydrous CaCl₂ -> X], X is a mixture of nitrogen, carbon dioxide and",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009583/jamquest/questions/2305.png",
           "diagram_description": "Air is passed through alkaline pyrogallol, then through anhydrous calcium chloride, and the remaining gas X is collected.",
           "options": {
             "A": "water",
@@ -929,7 +929,7 @@
           "exam_reference": "1978:Q43",
           "question": "Consider the solubility curves of three salts X, Y, and Z given in the diagram. If each solution of the salts contains 200g and is heated to 100°C, which solution or solutions will deposit more than 100g of the solute when suddenly cooled to 0°C?",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009585/jamquest/questions/2330.png",
           "diagram_description": "Solubility curves of salts X, Y and Z from 100 °C down to 0 °C; on cooling, Y deposits about 145 g and Z about 175 g from 200 g of solute, while X deposits about 70 g.",
           "options": {
             "A": "X only",
@@ -1111,7 +1111,7 @@
           "exam_reference": "1982:Q34",
           "question": "The solubility curve of a solid X (molecular mass = 160) is as shown above. 1000cm³ of a saturated solution of X at 80°C is cooled to 40°C. The weight of X crystallized out would be",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009588/jamquest/questions/2342.png",
           "diagram_description": "Solubility curve of solid X (molar mass 160); a saturated solution contains 0.4 mol per dm³ at 80 °C and 0.3 mol per dm³ at 40 °C.",
           "options": {
             "A": "10g",
@@ -1218,7 +1218,7 @@
           "exam_reference": "1984:Q12",
           "question": "The solubility curves of four substances P, Q, R, S are shown. Which of the four substances would crystallize from a saturated solution cooled from 353K (80°C) to 323K (50°C)?",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009590/jamquest/questions/2349.png",
           "diagram_description": "Solubility curves of four substances P, Q, R and S between 353 K and 323 K; the solubilities of R and S fall over this range while those of P and Q rise.",
           "options": {
             "A": "P and Q",
@@ -1280,7 +1280,7 @@
           "exam_reference": "1985:Q9",
           "question": "Figure 1 below represents the solubility curves of two salts, X and Y, in water. At room temperature (300K)",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009593/jamquest/questions/2353.png",
           "diagram_description": "Solubility curves of salts X and Y against temperature; at 300 K, X dissolves to 20 g and Y to 40 g per 100 g of water.",
           "options": {
             "A": "Y is twice as soluble as X",
@@ -1297,7 +1297,7 @@
           "exam_reference": "1985:Q10",
           "question": "From Figure 1 above, if 80g each of X and Y are taken up in 100g of water at 353K, we shall have",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009595/jamquest/questions/2354.png",
           "diagram_description": "The same solubility curves; at 353 K, X dissolves to 86 g and Y to 64 g per 100 g of water.",
           "options": {
             "A": "only 10g of X and Y undissolved",
@@ -1314,7 +1314,7 @@
           "exam_reference": "1985:Q11",
           "question": "From Figure 1 above, if the molar mass of X is 36g, the number of moles of X dissolved at 343K is",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009597/jamquest/questions/2355.png",
           "diagram_description": "The same solubility curves; at 343 K about 72 g of X dissolves in 100 g of water.",
           "options": {
             "A": "0.2 moles",
@@ -1345,7 +1345,7 @@
           "exam_reference": "1986:Q11",
           "question": "In the solubility curve above, water at 98°C is saturated with KCl and KClO₃. What is the percentage of KCl impurity in the crystals formed when the solution is cooled to 30°C?",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009600/jamquest/questions/2357.png",
           "diagram_description": "Solubility curves of KCl and KClO₃; at 98 °C both dissolve to 60 g, and at 30 °C they dissolve to 40 g and 4 g per 100 g of water respectively.",
           "options": {
             "A": "51.5",
@@ -1543,7 +1543,7 @@
           "exam_reference": "1989:Q17",
           "question": "In the graph above, if 1dm³ of a saturated solution of KCl is cooled from 80°C to 30°C, the mass of crystals deposited will be [K = 39, Cl = 35.5]",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009602/jamquest/questions/2371.png",
           "diagram_description": "Solubility curve of KCl in moles per dm³; a saturated solution contains 6 mol dm⁻³ at 80 °C and 4 mol dm⁻³ at 30 °C.",
           "options": {
             "A": "7.45g",
@@ -1769,7 +1769,7 @@
           "exam_reference": "1993:Q19",
           "question": "For which salt in the graph above does the solubility increase most rapidly with rise in temperature?",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009605/jamquest/questions/2387.png",
           "diagram_description": "Solubility curves of CaSO₄, KNO₃, NaCl and KCl plotted against temperature; the KNO₃ curve rises most steeply.",
           "options": {
             "A": "CaSO₄",
@@ -2009,7 +2009,7 @@
           "exam_reference": "1999:Q20",
           "question": "From the diagram above, the mass of crystals deposited when 1dm³ of a saturated solution of NaCl is cooled from 80°C to 60°C is [Na = 23, Cl = 35.5]",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009607/jamquest/questions/2404.png",
           "diagram_description": "Solubility curve of NaCl in moles per dm³; a saturated solution holds 10 mol dm⁻³ at 80 °C and 8 mol dm⁻³ at 60 °C.",
           "options": {
             "A": "117.00g",
@@ -2067,7 +2067,7 @@
           "exam_reference": "2000:Q24",
           "question": "The diagram above is the solubility curve of a solute, X. Find the amount of X deposited when 500cm³ of solution of X is cooled from 60°C to 20°C.",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009609/jamquest/questions/2408.png",
           "diagram_description": "Solubility curve of solute X in moles per dm³; a saturated solution holds 5.5 mol dm⁻³ at 60 °C and 4.0 mol dm⁻³ at 20 °C.",
           "options": {
             "A": "0.750 mole",
@@ -2549,7 +2549,7 @@
           "exam_reference": "2008:Q33",
           "question": "In the fountain experiment diagram above (water with blue litmus), the gas that can be used to demonstrate the experiment is",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009612/jamquest/questions/2442.png",
           "diagram_description": "Fountain experiment: a round-bottom flask full of a gas is connected by a jet to a beaker of water containing blue litmus, and water is forced up into the flask as a fountain.",
           "options": {
             "A": "hydrogen chloride",
@@ -2565,7 +2565,7 @@
           "exam_reference": "2008:Q34",
           "question": "In the fountain experiment above, the colour of the fountain water is",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009614/jamquest/questions/2443.png",
           "diagram_description": "The same fountain experiment, with the blue litmus water rising into the flask that holds the gas.",
           "options": {
             "A": "blue",
@@ -3542,7 +3542,7 @@
           "exam_reference": "1995:Q22",
           "question": "The graph above shows the pH changes for the titration of a",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009617/jamquest/questions/2511.png",
           "diagram_description": "Titration curve of pH against the volume of base added: it starts at a moderately acidic pH, rises steeply through an equivalence point above pH 7, and levels off in the alkaline region.",
           "options": {
             "A": "strong acid versus strong base",

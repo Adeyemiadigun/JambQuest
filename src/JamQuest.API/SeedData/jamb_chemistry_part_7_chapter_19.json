@@ -169,7 +169,7 @@
           "exam_reference": "1979:Q8",
           "question": "The IUPAC name for CH₃-CH(CH₃)-CH=CH₂ is",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009711/jamquest/questions/3489.png",
           "diagram_description": "Drawn structural formula: CH₃-CH(CH₃)-CH=CH₂.",
           "options": {
             "A": "2-methylbut-3-ene",
@@ -186,7 +186,7 @@
           "exam_reference": "1979:Q17",
           "question": "The structural formula of ethanoic acid is",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009714/jamquest/questions/3490.png",
           "diagram_description": "Five drawn structural formulae, A to E, combining CH₃, C=O and OH groups in different arrangements.",
           "options": {
             "A": "H-C(=O)OH",
@@ -293,7 +293,7 @@
           "exam_reference": "1980:Q34",
           "question": "The IUPAC name for the compound CH₃-CH₂-C(CH₃)=C(CH₃)-CH₃ is",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009717/jamquest/questions/3497.png",
           "diagram_description": "Drawn structural formula: CH₃-CH₂-C(CH₃)=C(CH₃)-CH₃.",
           "options": {
             "A": "2,3-dimethylpent-2,3-ene",
@@ -310,7 +310,7 @@
           "exam_reference": "1980:Q37",
           "question": "Which of the following compounds (I: CH₂=CH-CHO, II: CH₂=CH-COOH, III: HC≡C-CHO) will take up two molecules of bromine?",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009719/jamquest/questions/3498.png",
           "diagram_description": "Three drawn structural formulae: I CH₂=CH-CHO, II CH₂=CH-COOH and III HC≡C-CHO.",
           "options": {
             "A": "I only",
@@ -357,7 +357,7 @@
           "exam_reference": "1980:Q43",
           "question": "Which of the following is the correct order of increasing boiling points of the isomeric C₅H₁₂ compounds?",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009725/jamquest/questions/3501.png",
           "diagram_description": "Drawn structural formulae of the three isomeric C₅H₁₂ alkanes: straight-chain n-pentane and the branched isomers 2-methylbutane and 2,2-dimethylpropane.",
           "options": {
             "A": "n-pentane < 2-methylbutane < 2,2-dimethylpropane",
@@ -479,7 +479,7 @@
           "exam_reference": "1981:Q45",
           "question": "The IUPAC name for CH₃-CH(CH₃)-CH₂-CH₃ is",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009727/jamquest/questions/3509.png",
           "diagram_description": "Drawn structural formula: CH₃-CH(CH₃)-CH₂-CH₃.",
           "options": {
             "A": "2-methylpentane",
@@ -586,7 +586,7 @@
           "exam_reference": "1982:Q50",
           "question": "The IUPAC name for the compound CH₃-CH(CH₃)-CH(Cl)-CH₃ [or CH₃-C(Cl)(CH₃)-CH₂-CH₃] is",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009729/jamquest/questions/3516.png",
           "diagram_description": "Drawn structural formula: CH₃-CH(CH₃)-CH(Cl)-CH₃, equivalently CH₃-C(Cl)(CH₃)-CH₂-CH₃.",
           "options": {
             "A": "2-chloroisopentane",
@@ -693,7 +693,7 @@
           "exam_reference": "1983:Q19",
           "question": "C₂H₅-C(CH₃)=CH₂. The correct name of the compound with the above structural formula is",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009732/jamquest/questions/3523.png",
           "diagram_description": "Drawn structural formula: C₂H₅-C(CH₃)=CH₂.",
           "options": {
             "A": "2-methylbutane",
@@ -785,7 +785,7 @@
           "exam_reference": "1984:Q31",
           "question": "The name of the compound CH₃-CH₂-C(=O)OH is",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009735/jamquest/questions/3529.png",
           "diagram_description": "Drawn structural formula: CH₃-CH₂-C(=O)OH.",
           "options": {
             "A": "acetic acid",
@@ -817,7 +817,7 @@
           "exam_reference": "1984:Q33",
           "question": "Which of the following represents a carboxylic acid?",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009737/jamquest/questions/3531.png",
           "diagram_description": "Five drawn general formulae, A to E, for oxygen-containing organic compounds.",
           "options": {
             "A": "R-C(=O)OH",
@@ -849,7 +849,7 @@
           "exam_reference": "1984:Q42",
           "question": "Which of the following structural formulae is NOT isomeric with the others?",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009739/jamquest/questions/3533.png",
           "diagram_description": "Five drawn structural formulae, A to E, of four-carbon oxygen compounds, one of them a cyclic ether (epoxybutane).",
           "options": {
             "A": "Butan-1-ol (C₄H₁₀O)",
@@ -911,7 +911,7 @@
           "exam_reference": "1984:Q49",
           "question": "The IUPAC name for the compound CH₃-CH(CH₃)-CH₂-CH₃ is",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009741/jamquest/questions/3537.png",
           "diagram_description": "Drawn structural formula: CH₃-CH(CH₃)-CH₂-CH₃.",
           "options": {
             "A": "isopropylethene",
@@ -958,7 +958,7 @@
           "exam_reference": "1985:Q31",
           "question": "The products formed on hydrolysis of CH₃-C(=O)OCH₂CH₂CH₃ in acid (HCl) are",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009744/jamquest/questions/3540.png",
           "diagram_description": "Drawn structural formula: CH₃-C(=O)OCH₂CH₂CH₃, an ester with its -C(=O)O- linkage.",
           "options": {
             "A": "CH₃COOH + CH₃CH₂CH₂Cl",
@@ -975,7 +975,7 @@
           "exam_reference": "1985:Q33",
           "question": "The oxidation of CH₃-CH₂-CH(OH)-CH₃ gives",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009746/jamquest/questions/3541.png",
           "diagram_description": "Drawn structural formula: CH₃-CH₂-CH(OH)-CH₃.",
           "options": {
             "A": "2-butanone",
@@ -992,7 +992,7 @@
           "exam_reference": "1985:Q35",
           "question": "The IUPAC name for the compound CH₃-CH(CH₃)-CH=CH-CH₃ is",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009749/jamquest/questions/3542.png",
           "diagram_description": "Drawn structural formula: CH₃-CH(CH₃)-CH=CH-CH₃.",
           "options": {
             "A": "2-methyl-3-pentene",
@@ -1024,7 +1024,7 @@
           "exam_reference": "1985:Q39",
           "question": "Which of the following is the functional group of carboxylic acids?",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009751/jamquest/questions/3544.png",
           "diagram_description": "Five drawn functional groups, A to E: -OH, >C=O, >C-OH, -C(=O)OH and -C≡N.",
           "options": {
             "A": "-OH",
@@ -1172,7 +1172,7 @@
           "exam_reference": "1986:Q45",
           "question": "Which is the structural formula for pent-2-enoic acid?",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009753/jamquest/questions/3554.png",
           "diagram_description": "Four drawn structural formulae, A to D, of five-carbon chains ending in -OH, -CHO or -COOH, with and without a C=C double bond.",
           "options": {
             "A": "CH₃-CH₂-CH₂-CH=CH-OH",
@@ -1412,7 +1412,7 @@
           "exam_reference": "1987:Q50",
           "question": "The structure of benzoic acid is",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009756/jamquest/questions/3571.png",
           "diagram_description": "Four drawn benzene-ring structures, A to D, bearing -CHO, -OH, an ester group and -COOH respectively.",
           "options": {
             "A": "Benzaldehyde (C₆H₅CHO)",
@@ -1428,7 +1428,7 @@
           "exam_reference": "1988:Q41",
           "question": "The IUPAC name for CH₃CH₂CH(CH₃)COOH is",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009763/jamquest/questions/3572.png",
           "diagram_description": "Drawn structural formula: CH₃CH₂CH(CH₃)COOH.",
           "options": {
             "A": "2-methylbutanoic acid",
@@ -1556,7 +1556,7 @@
           "exam_reference": "1989:Q41",
           "question": "Which of the following compounds is an isomer of CH₃-CH₂-CH(CH₃)-CH₂-CH₃ (3-methylpentane)?",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009764/jamquest/questions/3581.png",
           "diagram_description": "Drawn structural formula: CH₃-CH₂-CH(CH₃)-CH₂-CH₃ (3-methylpentane), with alternative drawn skeletons in the options.",
           "options": {
             "A": "3-ethylpentane",
@@ -1642,7 +1642,7 @@
           "exam_reference": "1989:Q47",
           "question": "Which of the following is NOT a monomer?",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009766/jamquest/questions/3587.png",
           "diagram_description": "Compound A is drawn as a saturated benzene-ring structure with no side-chain C=C double bond; B, C and D are drawn as CH₂=CH₂, CH₂=CHCl and C₆H₅CH=CH₂.",
           "options": {
             "A": "Compound A (saturated / benzene)",
@@ -1658,7 +1658,7 @@
           "exam_reference": "1989:Q48",
           "question": "What is the IUPAC name for the compound CH₂=C(CH₃)-CH₂Cl?",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009769/jamquest/questions/3588.png",
           "diagram_description": "Drawn structural formula: CH₂=C(CH₃)-CH₂Cl.",
           "options": {
             "A": "1-chloro-2-methylprop-2,3-ene",
@@ -1716,7 +1716,7 @@
           "exam_reference": "1990:Q42",
           "question": "The structure of cis-2-butene is",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009771/jamquest/questions/3592.png",
           "diagram_description": "Drawn but-2-ene structures: A the plain chain CH₃-CH=CH-CH₃, B both CH₃ groups on the same side of the C=C bond, C the CH₃ groups on opposite sides, and D 1,1-dimethylethene.",
           "options": {
             "A": "CH₃-CH=CH-CH₃",
@@ -1732,7 +1732,7 @@
           "exam_reference": "1990:Q43",
           "question": "What is the IUPAC name for the hydrocarbon CH₃-CH₂-C(CH₃)=CH-CH(CH₃)-CH₃?",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009774/jamquest/questions/3593.png",
           "diagram_description": "Drawn structural formula: CH₃-CH₂-C(CH₃)=CH-CH(CH₃)-CH₃.",
           "options": {
             "A": "2-ethyl-4-methylpent-2-ene",
@@ -1748,7 +1748,7 @@
           "exam_reference": "1990:Q44",
           "question": "CH₃-C≡CH --(Na / liq. NH₃)--> P. Compound P in the above reaction is",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009776/jamquest/questions/3594.png",
           "diagram_description": "Reaction scheme drawn above the question: CH₃-C≡CH treated with Na in liquid NH₃ gives product P.",
           "options": {
             "A": "CH₃-C≡C-NH₂",
@@ -1778,7 +1778,7 @@
           "exam_reference": "1990:Q46",
           "question": "(COOH)₂ + NaOH -> HOOC-COONa + H₂O. The above reaction is an example of",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009778/jamquest/questions/3596.png",
           "diagram_description": "Reaction drawn above the question: (COOH)₂ + NaOH -> HOOC-COONa + H₂O.",
           "options": {
             "A": "displacement reaction",
@@ -1836,7 +1836,7 @@
           "exam_reference": "1990:Q50",
           "question": "Which of the following compounds represents the polymerization product of ethyne?",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009781/jamquest/questions/3600.png",
           "diagram_description": "Four drawn cyclic products, A to D: a benzene ring, cyclobutane, cyclohexane and cyclopentane.",
           "options": {
             "A": "Benzene ring",
@@ -1936,7 +1936,7 @@
           "exam_reference": "1991:Q48",
           "question": "The compound CH₃-CH(CH₃)-CH₂Cl is known as",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009784/jamquest/questions/3607.png",
           "diagram_description": "Drawn structural formula: CH₃-CH(CH₃)-CH₂Cl.",
           "options": {
             "A": "1-chloro-2-methylbutane",
@@ -1994,7 +1994,7 @@
           "exam_reference": "1992:Q42",
           "question": "The IUPAC name for the hydrocarbon CH₃-CH₂-C(CH₃)=CH-CH₂-CH(CH₃)-CH₃ is",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009786/jamquest/questions/3611.png",
           "diagram_description": "Drawn structural formula: CH₃-CH₂-C(CH₃)=CH-CH₂-CH(CH₃)-CH₃.",
           "options": {
             "A": "2-ethyl-5-methylhex-2-ene",
@@ -2010,7 +2010,7 @@
           "exam_reference": "1992:Q43",
           "question": "Which of the following compounds is a secondary alkanol?",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009788/jamquest/questions/3612.png",
           "diagram_description": "Four drawn structures, A to D: CH₃-CH₂-CH(OH)-CH₃, butan-1-ol, ethoxyethane and tert-butanol.",
           "options": {
             "A": "CH₃-CH₂-CH(OH)-CH₃",
@@ -2110,7 +2110,7 @@
           "exam_reference": "1993:Q40",
           "question": "H₂N-CH₂-C(=O)OH. The two functional groups in the above compound are",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009790/jamquest/questions/3619.png",
           "diagram_description": "Drawn structural formula: H₂N-CH₂-C(=O)OH.",
           "options": {
             "A": "alcohol and amine",
@@ -2140,7 +2140,7 @@
           "exam_reference": "1993:Q42",
           "question": "CH₃-CH(CH₃)-CH₂-CH(CH₃)-CH₂-CH₃. The IUPAC nomenclature for the compound above is",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009793/jamquest/questions/3621.png",
           "diagram_description": "Drawn structural formula: CH₃-CH(CH₃)-CH₂-CH(CH₃)-CH₂-CH₃.",
           "options": {
             "A": "dimethylhexane",
@@ -2226,7 +2226,7 @@
           "exam_reference": "1993:Q48",
           "question": "The function of the copper(II) tetraoxosulphate(VI) in dilute H₂SO₄ in the figure above [preparation of ethyne from calcium carbide and water] is to",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009795/jamquest/questions/3627.png",
           "diagram_description": "Preparation of ethyne apparatus: calcium carbide reacting with water in a generating flask, the crude ethyne passed through acidified copper(II) tetraoxosulphate(VI) solution before collection.",
           "options": {
             "A": "dry the gas",
@@ -2284,7 +2284,7 @@
           "exam_reference": "1994:Q42",
           "question": "The IUPAC name of the compound (CH₃)₃C-CH=CH₂ above is",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009798/jamquest/questions/3631.png",
           "diagram_description": "Drawn structural formula: (CH₃)₃C-CH=CH₂.",
           "options": {
             "A": "2,2-dimethylbut-1-yne",
@@ -2356,7 +2356,7 @@
           "exam_reference": "1994:Q47",
           "question": "Use the diagram above [2 vols conc. H₂SO₄ + 1 vol ethanol heated in flask G -> empty flask -> NaOH -> ethene over water] to answer questions 158 and 159. The reaction taking place in flask G is known as",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009800/jamquest/questions/3636.png",
           "diagram_description": "Ethene preparation apparatus: flask G holding ethanol and concentrated tetraoxosulphate(VI) acid (2:1 by volume) is heated; the gas passes through an empty flask, then a conical flask of sodium hydroxide solution, and is collected over water.",
           "options": {
             "A": "hydrolysis",
@@ -2372,7 +2372,7 @@
           "exam_reference": "1994:Q48",
           "question": "From the diagram above, the caustic soda solution in the conical flask serves to",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009802/jamquest/questions/3637.png",
           "diagram_description": "The same ethene preparation apparatus, showing the conical flask of caustic soda (NaOH) solution in the gas train between flask G and collection over water.",
           "options": {
             "A": "dry ethene gas",
@@ -2444,7 +2444,7 @@
           "exam_reference": "1995:Q43",
           "question": "CH₃-CH(CH₃)-CH=CH-CH₃. The IUPAC nomenclature for the compound above is",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009805/jamquest/questions/3642.png",
           "diagram_description": "Drawn structural formula: CH₃-CH(CH₃)-CH=CH-CH₃.",
           "options": {
             "A": "1,1-dimethylbut-2-ene",
@@ -2502,7 +2502,7 @@
           "exam_reference": "1995:Q47",
           "question": "CH₃CH₂CH₂-CHO. The functional group represented in the compound above is",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009807/jamquest/questions/3646.png",
           "diagram_description": "Drawn structural formula: CH₃CH₂CH₂-CHO.",
           "options": {
             "A": "alkanol",
@@ -2574,7 +2574,7 @@
           "exam_reference": "1997:Q41",
           "question": "The IUPAC nomenclature of the organic compound CH₃-CH(CH₃)-CH(C₂H₅)-CH₂-CH(CH₃)-CH₃ is",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009810/jamquest/questions/3651.png",
           "diagram_description": "Drawn structural formula: CH₃-CH(CH₃)-CH(C₂H₅)-CH₂-CH(CH₃)-CH₃.",
           "options": {
             "A": "3-ethyl-2,5-dimethylhexane",
@@ -2618,7 +2618,7 @@
           "exam_reference": "1997:Q44",
           "question": "How many more isomers of the compound CH₃-CH₂-C(CH₃)₃ (2,2-dimethylbutane) can be obtained?",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009812/jamquest/questions/3654.png",
           "diagram_description": "Drawn structural formula: CH₃-CH₂-C(CH₃)₃ (2,2-dimethylbutane).",
           "options": {
             "A": "5",
@@ -2662,7 +2662,7 @@
           "exam_reference": "1997:Q48",
           "question": "When Fehling's solution is added to two isomeric carbonyl compounds X and Y with molecular formula C₅H₁₀O, compound X gives a red precipitate while Y does not react. It can be inferred that X is",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009815/jamquest/questions/3657.png",
           "diagram_description": "Four drawn carbonyl compounds, A to D, of molecular formula C₅H₁₀O: pentan-2-one, pentanal, pentan-3-one and 3-methylbutan-2-one.",
           "options": {
             "A": "CH₃-CO-CH₂CH₂CH₃",
@@ -2678,7 +2678,7 @@
           "exam_reference": "1997:Q49",
           "question": "The compound above [methylbenzene / toluene] contains",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009817/jamquest/questions/3658.png",
           "diagram_description": "Drawn structure of methylbenzene (toluene): a benzene ring with a -CH₃ group attached.",
           "options": {
             "A": "sp³ hybridized carbon atoms only",
@@ -2694,7 +2694,7 @@
           "exam_reference": "1997:Q50",
           "question": "The compound above [2-methylbutanal] is the product of the oxidation of",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009819/jamquest/questions/3659.png",
           "diagram_description": "Drawn structure of 2-methylbutanal: CH₃-CH(CH₃)-CH₂-CHO.",
           "options": {
             "A": "2-methylbutan-2-ol",
@@ -2710,7 +2710,7 @@
           "exam_reference": "1998:Q41",
           "question": "The IUPAC nomenclature for CH₃CH₂CH(OH)CH(CH₃)₂ is",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009822/jamquest/questions/3660.png",
           "diagram_description": "Drawn structural formula: CH₃CH₂CH(OH)CH(CH₃)₂.",
           "options": {
             "A": "4-methylpentan-3-ol",
@@ -2922,7 +2922,7 @@
           "exam_reference": "1999:Q47",
           "question": "Which of the compounds above [I: CH₂=CH-CHO, II: CH₂=CH-COOH, III: HC≡C-CHO] would react to take up two molecules of bromine during bromination?",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009824/jamquest/questions/3675.png",
           "diagram_description": "Three drawn structural formulae: I CH₂=CH-CHO, II CH₂=CH-COOH and III HC≡C-CHO.",
           "options": {
             "A": "I only",
@@ -3318,7 +3318,7 @@
           "exam_reference": "2002:Q34",
           "question": "The major product of the dehydration of CH₃-C(OH)(CH₃)-CH₂-CH₃ (2-methylbutan-2-ol) is",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009827/jamquest/questions/3703.png",
           "diagram_description": "Drawn structural formula: CH₃-C(OH)(CH₃)-CH₂-CH₃ (2-methylbutan-2-ol).",
           "options": {
             "A": "CH₂=C(CH₃)-CH₂-CH₃",
@@ -3670,7 +3670,7 @@
           "exam_reference": "2004:Q46",
           "question": "The IUPAC nomenclature of the compound CH₃-CH(CH₃)-CH(CH₃)-CH₂-CH₂-CH₃ is",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009829/jamquest/questions/3728.png",
           "diagram_description": "Drawn structural formula: CH₃-CH(CH₃)-CH(CH₃)-CH₂-CH₂-CH₃.",
           "options": {
             "A": "2-ethylpentane",
@@ -3742,7 +3742,7 @@
           "exam_reference": "2005:Q26",
           "question": "CH₃-CH(CH₃)-CH=CH₂. The IUPAC nomenclature for the hydrocarbon above is",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009831/jamquest/questions/3733.png",
           "diagram_description": "Drawn structural formula: CH₃-CH(CH₃)-CH=CH₂.",
           "options": {
             "A": "3-methylbut-1-ene",
@@ -3856,7 +3856,7 @@
           "exam_reference": "2006:Q22",
           "question": "Which of the following functional groups will give gas bubbles when treated with a saturated solution of sodium hydrogen trioxocarbonate(IV)?",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009834/jamquest/questions/3741.png",
           "diagram_description": "Four drawn functional groups, A to D: -C(=O)OH, -NH₂, >C=O and -OH.",
           "options": {
             "A": "-C(=O)OH",
@@ -3872,7 +3872,7 @@
           "exam_reference": "2006:Q23",
           "question": "The oxidation of CH₃-CH₂-CH(OH)-CH₃ produces",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009836/jamquest/questions/3742.png",
           "diagram_description": "Drawn structural formula: CH₃-CH₂-CH(OH)-CH₃.",
           "options": {
             "A": "3-butanal",
@@ -3916,7 +3916,7 @@
           "exam_reference": "2006:Q26",
           "question": "2-methylbut-2-ene has the structure",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009839/jamquest/questions/3745.png",
           "diagram_description": "Four drawn butene structures, A to D, with the C=C double bond and methyl branch in different positions.",
           "options": {
             "A": "CH₃-CH₂-C(CH₃)=CH₂",
@@ -4030,7 +4030,7 @@
           "exam_reference": "2007:Q43",
           "question": "Which of the following compounds is a tertiary alkanol?",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009841/jamquest/questions/3753.png",
           "diagram_description": "Four drawn alkanol structures, A to D, with the -OH group on primary, secondary and tertiary carbon atoms.",
           "options": {
             "A": "CH₃-CH(OH)-CH₃",
@@ -4186,7 +4186,7 @@
           "exam_reference": "2008:Q41",
           "question": "The IUPAC nomenclature for the structure CH₃-C(Cl)=C(Cl)-C(CH₃)₂-CH₂-CH₃ [shown above] is",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009843/jamquest/questions/3764.png",
           "diagram_description": "Drawn structural formula: CH₃-C(Cl)=C(Cl)-C(CH₃)₂-CH₂-CH₃.",
           "options": {
             "A": "2,3-dichloro-4,4,5-trimethylpent-2-ene",
@@ -4244,7 +4244,7 @@
           "exam_reference": "2008:Q46",
           "question": "The major product of the dehydration of CH₃-C(OH)(CH₃)-CH₂-CH₃ is",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009846/jamquest/questions/3768.png",
           "diagram_description": "Drawn structural formula: CH₃-C(OH)(CH₃)-CH₂-CH₃ (2-methylbutan-2-ol).",
           "options": {
             "A": "CH₂=C(CH₃)-CH₂-CH₃",
@@ -4470,7 +4470,7 @@
           "exam_reference": "2010:Q40",
           "question": "CH₃(CH₂)₃CH(C₂H₅)C₃H₇. The IUPAC nomenclature of the compound above is",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009848/jamquest/questions/3784.png",
           "diagram_description": "Drawn structural formula: CH₃(CH₂)₃CH(C₂H₅)C₃H₇.",
           "options": {
             "A": "5-ethyloctane",
@@ -4654,7 +4654,7 @@
           "exam_reference": "2011:Q40",
           "question": "The functional groups present in the compound CH₃-CH(OH)-CH₂-CHCl₂ above are",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009851/jamquest/questions/3797.png",
           "diagram_description": "Drawn structural formula: CH₃-CH(OH)-CH₂-CHCl₂.",
           "options": {
             "A": "hydroxyl and chloro-group",
@@ -4698,7 +4698,7 @@
           "exam_reference": "2011:Q44",
           "question": "CH₃-CH(OH)-COOH. The compound above exhibits",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009853/jamquest/questions/3800.png",
           "diagram_description": "Drawn structural formula: CH₃-CH(OH)-COOH.",
           "options": {
             "A": "optical isomerism",
@@ -4980,7 +4980,7 @@
           "exam_reference": "2013:Q42",
           "question": "CH₃-C(=O)-CH₃. The compound above is an",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009855/jamquest/questions/3820.png",
           "diagram_description": "Drawn structural formula: CH₃-C(=O)-CH₃.",
           "options": {
             "A": "alkanol",
@@ -5010,7 +5010,7 @@
           "exam_reference": "2013:Q44",
           "question": "Which of the following compounds in solution will turn red litmus paper blue?",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009858/jamquest/questions/3822.png",
           "diagram_description": "Four drawn general formulae, A to D: an ether R'OR'', an amide RCONR₂, a ketone R-CO-R' and an amine RNH₂.",
           "options": {
             "A": "R'OR''",
@@ -5026,7 +5026,7 @@
           "exam_reference": "2013:Q45",
           "question": "The dehydration of ammonium salt of alkanoic acids produces a compound with the general formula",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009860/jamquest/questions/3823.png",
           "diagram_description": "Four drawn general formulae, A to D: an ester R-C(=O)OR', an amine R-NH₂, an amide R-C(=O)NH₂ and a ketone R-C(=O)R.",
           "options": {
             "A": "R-C(=O)OR'",
@@ -5084,7 +5084,7 @@
           "exam_reference": "2013:Q49",
           "question": "CH₃-CH(CH₃)-CH₂-CH=CH₂. The IUPAC nomenclature for the compound above is",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009863/jamquest/questions/3827.png",
           "diagram_description": "Drawn structural formula: CH₃-CH(CH₃)-CH₂-CH=CH₂.",
           "options": {
             "A": "2-methylpent-4-ene",
@@ -5114,7 +5114,7 @@
           "exam_reference": "2014:Q40",
           "question": "HO-CH₂-CH(Cl)-CH(Br)-CH₃. The IUPAC nomenclature of the compound above is",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009865/jamquest/questions/3829.png",
           "diagram_description": "Drawn structural formula: HO-CH₂-CH(Cl)-CH(Br)-CH₃.",
           "options": {
             "A": "3-bromo-2-chlorobutanol",
@@ -5284,7 +5284,7 @@
           "exam_reference": "2015:Q17",
           "question": "A property common to the structures above [n-pentane and 2-methylbutane] is that they have the same",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009868/jamquest/questions/3841.png",
           "diagram_description": "Two drawn C₅H₁₂ structures: straight-chain n-pentane and branched 2-methylbutane.",
           "options": {
             "A": "structural and molecular formulae",

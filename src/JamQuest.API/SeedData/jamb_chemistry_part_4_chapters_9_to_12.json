@@ -2388,7 +2388,7 @@
           "exam_reference": "1980:Q50",
           "question": "Copper sulphate was electrolysed using the apparatus above [Battery, bulb, copper electrodes, copper sulphate solution]. Which of the following changes are observed?",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009619/jamquest/questions/2715.png",
           "diagram_description": "Electrolysis cell: a battery and a bulb are connected to two copper electrodes dipping into copper(II) sulphate solution.",
           "options": {
             "A": "The bulb lights and copper is deposited at both electrodes",
@@ -2495,7 +2495,7 @@
           "exam_reference": "1983:Q17",
           "question": "In the above experiment (fig. 2) [CuSO₄ and AgNO₃ cells in series], a current was passed for 10 minutes and 0.63g of copper was found to be deposited on the cathode of the CuSO₄ cell. The weight of silver deposited on the cathode of the AgNO₃ cell during the same period would be [Cu = 63, Ag = 108]",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009621/jamquest/questions/2722.png",
           "diagram_description": "Two electrolytic cells connected in series to the same battery, one containing copper(II) sulphate solution and the other silver trioxonitrate(V) solution; current is passed for 10 minutes.",
           "options": {
             "A": "0.5g",
@@ -2587,7 +2587,7 @@
           "exam_reference": "1986:Q15",
           "question": "In the electrolysis of aqueous solution of K₂SO₄ in the above cell, which species migrate to the anode?",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009624/jamquest/questions/2728.png",
           "diagram_description": "Electrolysis cell with inert electrodes dipping into aqueous potassium sulphate solution, connected to a battery.",
           "options": {
             "A": "SO₄²⁻ and OH⁻",
@@ -2673,7 +2673,7 @@
           "exam_reference": "1988:Q24",
           "question": "The mass of a substance, M liberated at an electrode during electrolysis is proportional to the quantity of electricity Q passing through the electrolyte. This is represented graphically by",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009626/jamquest/questions/2734.png",
           "diagram_description": "Four graphs plotting the mass of a substance M liberated at an electrode against the quantity of electricity Q passed; graph A is a straight line passing through the origin.",
           "options": {
             "A": "Graph A (straight line through origin with positive slope)",
@@ -2801,7 +2801,7 @@
           "exam_reference": "1991:Q21",
           "question": "Which of the following pairs of substances could be satisfactorily used as X in the simple cell figure above [Zinc plate, Copper plate, bright light]?",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009629/jamquest/questions/2743.png",
           "diagram_description": "A simple cell with a zinc plate and a copper plate dipping into a solution X, joined through a small bulb that lights when the solution conducts.",
           "options": {
             "A": "Ammonia and potassium hydroxide",
@@ -3700,7 +3700,7 @@
           "exam_reference": "1984:Q16",
           "question": "The diagram above (Fig. 3) shows the energy profile for the reaction A + B -> C + D. From this diagram, it is clear that the reaction is",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009631/jamquest/questions/2806.png",
           "diagram_description": "Energy profile for A + B -> C + D: the reactants sit at 60 kJ, the products at 40 kJ, and the curve passes over a peak between the two levels.",
           "options": {
             "A": "spontaneous",
@@ -3789,7 +3789,7 @@
           "exam_reference": "1988:Q26",
           "question": "The diagram above shows the reaction path of an exothermic reaction. The heat of reaction is represented by",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009633/jamquest/questions/2812.png",
           "diagram_description": "Reaction-path diagram for an exothermic reaction with the reactants at a higher energy level than the products; four labels I, II, III and IV mark different gaps, IV between the two levels.",
           "options": {
             "A": "I",
@@ -3819,7 +3819,7 @@
           "exam_reference": "1989:Q26",
           "question": "The above diagram gives the potential energy profile of the catalyzed and uncatalysed reactions of X(g) + Y(g) -> XY(g). Deduce the respective activation energies in kJ of the catalyzed and uncatalysed reverse reactions XY(g) -> X(g) + Y(g).",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009641/jamquest/questions/2814.png",
           "diagram_description": "Potential-energy profile for X(g) + Y(g) -> XY(g) drawn twice: the reactants sit at 100 kJ, the uncatalysed path rises to a peak at 600 kJ and the catalysed path to a peak at 400 kJ.",
           "options": {
             "A": "300, 500",
@@ -3965,7 +3965,7 @@
           "exam_reference": "1995:Q32",
           "question": "Use the diagram above (N₂ + 3H₂ -> 2NH₃, paths I and II) to answer questions 27 and 28. The activation energy of the uncatalysed reaction is",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009641/jamquest/questions/2824.png",
           "diagram_description": "Energy profile for N₂ + 3H₂ -> 2NH₃ with two paths: path I has the higher activation hump of height x, path II the lower hump of height y.",
           "options": {
             "A": "x",
@@ -3981,7 +3981,7 @@
           "exam_reference": "1995:Q33",
           "question": "From the same diagram above, it can be deduced that the rate of the reaction",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009644/jamquest/questions/2825.png",
           "diagram_description": "The same two-path energy profile for N₂ + 3H₂ -> 2NH₃: path I has the higher activation hump, path II the lower one.",
           "options": {
             "A": "for path I is higher than path II",
@@ -4053,7 +4053,7 @@
           "exam_reference": "1998:Q29",
           "question": "In the diagram above [2PQ -> P₂Q₂], the activation energy for the backward reaction is",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009646/jamquest/questions/2830.png",
           "diagram_description": "Energy profile for 2PQ -> P₂Q₂: the reactant level, an activation peak at 40 kJ and the product level at 15 kJ.",
           "options": {
             "A": "+5 kJ",
@@ -4335,7 +4335,7 @@
           "exam_reference": "2007:Q26",
           "question": "In the diagram above [A + B -> C + D], the respective activation energies for the catalyzed and uncatalysed reactions in kJ are",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009649/jamquest/questions/2850.png",
           "diagram_description": "Energy profile for A + B -> C + D with the reactants at 15 kJ, an uncatalysed peak at 50 kJ and a catalysed peak at 45 kJ.",
           "options": {
             "A": "50 and 45",
@@ -4435,7 +4435,7 @@
           "exam_reference": "2011:Q26",
           "question": "In the diagram above, X is the",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009653/jamquest/questions/2857.png",
           "diagram_description": "Energy profile of a reaction with the reactant level and the product level marked and the gap between them labelled X.",
           "options": {
             "A": "enthalpy change",
@@ -4521,7 +4521,7 @@
           "exam_reference": "2013:Q28",
           "question": "In the graph above, the activation energy of the catalyzed reaction is",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009654/jamquest/questions/2863.png",
           "diagram_description": "Energy profile showing a catalysed and an uncatalysed path: the reactant level sits at 100 kJ and the catalysed peak at 200 kJ.",
           "options": {
             "A": "200 kJ",
@@ -4537,7 +4537,7 @@
           "exam_reference": "2014:Q26",
           "question": "Z in the diagram above [A + B -> C + D] represents",
           "has_diagram": true,
-          "image_url": null,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797009656/jamquest/questions/2864.png",
           "diagram_description": "Energy profile for A + B -> C + D with the reactant level, an activation peak and the product level; the gap between reactants and products is labelled Z.",
           "options": {
             "A": "activation energy",
