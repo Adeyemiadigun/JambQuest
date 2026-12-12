@@ -7,6 +7,7 @@ using JamQuest.Domain.Services;
 using JamQuest.Infrastructure.Data;
 using JamQuest.Infrastructure.Repositories;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.Extensions.Logging.Abstractions;
 using Moq;
 
 namespace JamQuest.Tests;
@@ -489,25 +490,42 @@ public sealed class ProcessStudyNoteGenerationJobTests
     }
 
     [Fact]
-    public async Task YouTubeGate_FeatureDisabled_SkipsSearch()
+    public async Task NotConfigured_FeatureDisabled_FailsFastWithoutGeneration()
     {
-        var job = SharedJob();
+        var personalNote = PersonalNote();
+        var job = PersonalJob(personalNote.Id);
         var options = DefaultOptions();
         options.Enabled = false;
-        var harness = new PipelineHarness(job, SharedCtx(), options: options);
-        harness.Ai
-            .Setup(m => m.GenerateAsync(It.IsAny<StudyNoteGenerationContext>(), It.IsAny<IReadOnlyList<string>?>(), It.IsAny<CancellationToken>()))
-            .ReturnsAsync(Draft());
-        harness.Ai
-            .Setup(m => m.GradeAsync(It.IsAny<StudyNoteGenerationContext>(), It.IsAny<GeneratedStudyNote>(), It.IsAny<IReadOnlyList<VideoCandidate>>(), It.IsAny<CancellationToken>()))
-            .ReturnsAsync(Grade(90));
+        var harness = new PipelineHarness(job, PersonalCtx(), personalNote: personalNote, options: options);
 
         var result = await harness.Handler.Handle(new ProcessStudyNoteGenerationJobCommand(job.Id), CancellationToken.None);
 
-        result.FinalStatus.Should().Be(StudyNoteJobStatus.Completed);
+        result.FinalStatus.Should().Be(StudyNoteJobStatus.Failed);
+        job.Status.Should().Be(StudyNoteJobStatus.Failed);
+        job.Error.Should().Be("AI generation failed. Please try again later.");
+        personalNote.Status.Should().Be(StudentStudyNoteStatus.Failed);
+        personalNote.ErrorMessage.Should().Be("AI generation failed. Please try again later.");
+        harness.Ai.Verify(m => m.GenerateAsync(It.IsAny<StudyNoteGenerationContext>(), It.IsAny<IReadOnlyList<string>?>(), It.IsAny<CancellationToken>()), Times.Never);
+        harness.Ai.Verify(m => m.GradeAsync(It.IsAny<StudyNoteGenerationContext>(), It.IsAny<GeneratedStudyNote>(), It.IsAny<IReadOnlyList<VideoCandidate>>(), It.IsAny<CancellationToken>()), Times.Never);
         harness.YouTube.Verify(m => m.SearchAsync(It.IsAny<string>(), It.IsAny<CancellationToken>()), Times.Never);
-        harness.AddedNote.Should().NotBeNull();
-        harness.AddedNote!.SuggestedSearchQuery.Should().Be(DefaultQuery);
+        harness.AddedNote.Should().BeNull();
+    }
+
+    [Fact]
+    public async Task NotConfigured_MissingApiKey_FailsFastWithoutGeneration()
+    {
+        var job = SharedJob();
+        var options = DefaultOptions();
+        options.GeminiApiKey = null;
+        var harness = new PipelineHarness(job, SharedCtx(), options: options);
+
+        var result = await harness.Handler.Handle(new ProcessStudyNoteGenerationJobCommand(job.Id), CancellationToken.None);
+
+        result.FinalStatus.Should().Be(StudyNoteJobStatus.Failed);
+        job.Error.Should().Be("AI generation failed. Please try again later.");
+        harness.Ai.Verify(m => m.GenerateAsync(It.IsAny<StudyNoteGenerationContext>(), It.IsAny<IReadOnlyList<string>?>(), It.IsAny<CancellationToken>()), Times.Never);
+        harness.YouTube.Verify(m => m.SearchAsync(It.IsAny<string>(), It.IsAny<CancellationToken>()), Times.Never);
+        harness.AddedNote.Should().BeNull();
     }
 
     [Fact]
@@ -602,6 +620,7 @@ public sealed class ProcessStudyNoteGenerationJobTests
     private static AiStudyNotesOptions DefaultOptions() => new()
     {
         Enabled = true,
+        GeminiApiKey = "test-gemini-key",
         GeneratorModel = "gen-model",
         VerifierModel = "ver-model",
         PassThreshold = 75,
@@ -649,7 +668,8 @@ public sealed class ProcessStudyNoteGenerationJobTests
                 Ai.Object,
                 YouTube.Object,
                 options ?? DefaultOptions(),
-                UnitOfWork.Object);
+                UnitOfWork.Object,
+                NullLogger<ProcessStudyNoteGenerationJobCommandHandler>.Instance);
         }
 
         public Mock<IStudyNoteGenerationJobRepository> Jobs { get; }

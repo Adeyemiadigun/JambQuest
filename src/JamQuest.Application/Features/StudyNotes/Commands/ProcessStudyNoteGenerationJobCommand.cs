@@ -24,10 +24,12 @@ public class ProcessStudyNoteGenerationJobCommandHandler(
     IStudyNoteAiService studyNoteAiService,
     IYoutubeSearchService youtubeSearchService,
     AiStudyNotesOptions options,
-    IUnitOfWork unitOfWork) : IRequestHandler<ProcessStudyNoteGenerationJobCommand, ProcessStudyNoteGenerationResult>
+    IUnitOfWork unitOfWork,
+    ILogger<ProcessStudyNoteGenerationJobCommandHandler> logger) : IRequestHandler<ProcessStudyNoteGenerationJobCommand, ProcessStudyNoteGenerationResult>
 {
     // Provider exceptions can embed raw response bodies; only this generic text is
-    // ever persisted to the job/note. Full detail stays in the thrown exception/logs.
+    // ever persisted to the job/note. Full detail is logged (exception object
+    // only, never persisted) via the injected logger.
     private const string UserSafeError = "AI generation failed. Please try again later.";
 
     // StudyNote length limits: overlong output is a failed generation, never truncated.
@@ -56,6 +58,20 @@ public class ProcessStudyNoteGenerationJobCommandHandler(
 
         job.MarkRunning(DateTime.UtcNow);
         await unitOfWork.CommitAsync(ct);
+
+        // Fail fast: generation must never run while the feature is disabled or
+        // unconfigured (e.g. a job enqueued before the feature was turned off).
+        if (!options.IsConfigured)
+        {
+            logger.LogWarning(
+                "Study-note generation job {JobId} ({Kind}, topic {TopicId}) cannot run: AI study notes are not configured.",
+                job.Id, job.Kind, job.TopicId);
+            var failedAtUtc = DateTime.UtcNow;
+            job.MarkFailed(UserSafeError, failedAtUtc);
+            await FailPersonalNoteAsync(job, UserSafeError, failedAtUtc, ct);
+            await unitOfWork.CommitAsync(ct);
+            return ToResult(job);
+        }
 
         var isPersonal = string.Equals(job.Kind, GenerationKind.Personal, StringComparison.OrdinalIgnoreCase);
 
@@ -216,6 +232,9 @@ public class ProcessStudyNoteGenerationJobCommandHandler(
         }
         catch (Exception ex) when (ex is InvalidOperationException or HttpRequestException)
         {
+            logger.LogError(ex,
+                "Study-note generation job {JobId} ({Kind}, topic {TopicId}) failed; persisting user-safe error only.",
+                job.Id, job.Kind, job.TopicId);
             var failedAtUtc = DateTime.UtcNow;
             job.MarkFailed(UserSafeError, failedAtUtc);
             await FailPersonalNoteAsync(job, UserSafeError, failedAtUtc, ct);
@@ -247,8 +266,9 @@ public class ProcessStudyNoteGenerationJobCommandHandler(
         {
             throw;
         }
-        catch (Exception)
+        catch (Exception ex)
         {
+            logger.LogWarning(ex, "YouTube video search failed; continuing without videos (search query fallback only).");
             return [];
         }
     }

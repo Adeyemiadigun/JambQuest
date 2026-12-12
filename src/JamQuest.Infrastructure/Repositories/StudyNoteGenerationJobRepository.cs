@@ -50,8 +50,8 @@ internal sealed class StudyNoteGenerationJobRepository : Repository<StudyNoteGen
 
         if (!string.IsNullOrWhiteSpace(status))
         {
-            var normalizedStatus = status.Trim();
-            query = query.Where(j => j.Status == normalizedStatus);
+            var normalizedStatus = status.Trim().ToLowerInvariant();
+            query = query.Where(j => j.Status.ToLower() == normalizedStatus);
         }
 
         var totalCount = await query.CountAsync(ct);

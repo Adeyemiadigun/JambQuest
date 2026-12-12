@@ -92,6 +92,9 @@ public static class DependencyInjection
         services.AddSingleton<QuestionModelJobQueue>();
         services.AddSingleton<IQuestionModelJobQueue>(sp => sp.GetRequiredService<QuestionModelJobQueue>());
         services.AddHostedService<QuestionModelJobWorker>();
+        services.AddSingleton<StudyNoteGenerationJobQueue>();
+        services.AddSingleton<IStudyNoteGenerationJobQueue>(sp => sp.GetRequiredService<StudyNoteGenerationJobQueue>());
+        services.AddHostedService<StudyNoteGenerationJobWorker>();
         services.AddHostedService<RefreshTokenCleanupService>();
         services.AddHttpClient<IAiEmbeddingService, NvidiaEmbeddingService>(client =>
         {
