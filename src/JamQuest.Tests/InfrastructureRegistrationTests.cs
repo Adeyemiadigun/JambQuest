@@ -1,7 +1,9 @@
 using FluentAssertions;
 using JamQuest.Application.Interfaces;
+using JamQuest.Application.Options;
 using JamQuest.Infrastructure;
 using JamQuest.Infrastructure.Options;
+using JamQuest.Infrastructure.Repositories;
 using JamQuest.Infrastructure.Services;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
@@ -29,6 +31,27 @@ public class InfrastructureRegistrationTests
             .GetRequiredService<IImageStorageService>()
             .Should()
             .BeOfType<CloudinaryImageStorageService>();
+    }
+
+    [Fact]
+    public void AddInfrastructure_RegistersStudyNoteGenerationRepositoriesAndConcreteOptions()
+    {
+        using var provider = BuildServices().BuildServiceProvider();
+        using var scope = provider.CreateScope();
+
+        scope.ServiceProvider
+            .GetRequiredService<IStudentStudyNoteRepository>()
+            .Should()
+            .BeOfType<StudentStudyNoteRepository>();
+        scope.ServiceProvider
+            .GetRequiredService<IStudyNoteGenerationJobRepository>()
+            .Should()
+            .BeOfType<StudyNoteGenerationJobRepository>();
+        // The pipeline handler injects AiStudyNotesOptions directly, not IOptions<T>.
+        scope.ServiceProvider
+            .GetRequiredService<AiStudyNotesOptions>()
+            .Should()
+            .NotBeNull();
     }
 
     [Fact]

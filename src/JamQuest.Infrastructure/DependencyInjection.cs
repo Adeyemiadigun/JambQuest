@@ -40,6 +40,8 @@ public static class DependencyInjection
 
         services.AddOptions<AiStudyNotesOptions>()
             .Bind(configuration.GetSection(AiStudyNotesOptions.SectionName));
+        // The pipeline handler injects the concrete options instance directly.
+        services.AddSingleton(sp => sp.GetRequiredService<IOptions<AiStudyNotesOptions>>().Value);
 
         services.AddOptions<CloudinaryOptions>()
             .Bind(configuration.GetSection(CloudinaryOptions.SectionName));
@@ -70,6 +72,8 @@ public static class DependencyInjection
         services.AddScoped<ITopicMasteryRepository, TopicMasteryRepository>();
         services.AddScoped<IUserStreakRepository, UserStreakRepository>();
         services.AddScoped<IStudyNoteRepository, StudyNoteRepository>();
+        services.AddScoped<IStudentStudyNoteRepository, StudentStudyNoteRepository>();
+        services.AddScoped<IStudyNoteGenerationJobRepository, StudyNoteGenerationJobRepository>();
         services.AddScoped<IQuestionReportRepository, QuestionReportRepository>();
         services.AddScoped<ITopicTrendRepository, TopicTrendRepository>();
         services.AddScoped<IQuestionModelRepository, QuestionModelRepository>();

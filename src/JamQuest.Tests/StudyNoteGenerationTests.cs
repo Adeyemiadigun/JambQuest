@@ -1,9 +1,13 @@
 using FluentAssertions;
+using JamQuest.Application.Features.StudyNotes.Commands;
+using JamQuest.Application.Interfaces;
+using JamQuest.Application.Options;
 using JamQuest.Domain.Entities;
 using JamQuest.Domain.Services;
 using JamQuest.Infrastructure.Data;
 using JamQuest.Infrastructure.Repositories;
 using Microsoft.EntityFrameworkCore;
+using Moq;
 
 namespace JamQuest.Tests;
 
@@ -246,4 +250,415 @@ public sealed class StudyNoteGenerationContextIntegrationTests : IAsyncLifetime
     }
 
     private static int AnswerId(Attempt attempt) => attempt.Answers.Single().Id;
+}
+
+/// <summary>
+/// Pipeline tests for <see cref="ProcessStudyNoteGenerationJobCommand"/>: generation,
+/// YouTube search (gating/fallback), verification grading, one revision pass and
+/// threshold routing for shared and personal notes. All providers and repositories
+/// are mocked — no live API calls.
+/// </summary>
+public sealed class ProcessStudyNoteGenerationJobTests
+{
+    private const int Topic42 = 42;
+    private const string VideoUrlA = "https://www.youtube.com/watch?v=videoA";
+    private const string VideoUrlB = "https://www.youtube.com/watch?v=videoB";
+    private const string DefaultQuery = "Physics Motion JAMB explained";
+
+    private static readonly VideoCandidate VideoA = new("Lecture A", VideoUrlA, "Channel A", 600);
+    private static readonly VideoCandidate VideoB = new("Lecture B", VideoUrlB, "Channel B", 900);
+
+    [Fact]
+    public async Task Shared_Score90_PublishesNoteWithGradeAndPrimaryVideo()
+    {
+        var job = SharedJob();
+        var harness = new PipelineHarness(job, SharedCtx());
+        var draft = Draft();
+        harness.Ai
+            .Setup(m => m.GenerateAsync(It.IsAny<StudyNoteGenerationContext>(), It.IsAny<IReadOnlyList<string>?>(), It.IsAny<CancellationToken>()))
+            .ReturnsAsync(draft);
+        harness.Ai
+            .Setup(m => m.GradeAsync(It.IsAny<StudyNoteGenerationContext>(), It.IsAny<GeneratedStudyNote>(), It.IsAny<IReadOnlyList<VideoCandidate>>(), It.IsAny<CancellationToken>()))
+            .ReturnsAsync(Grade(90, relevance: new Dictionary<string, int> { [VideoUrlA] = 80, [VideoUrlB] = 40 }));
+
+        var result = await harness.Handler.Handle(new ProcessStudyNoteGenerationJobCommand(job.Id), CancellationToken.None);
+
+        result.FinalStatus.Should().Be(StudyNoteJobStatus.Completed);
+        result.FinalScore.Should().Be(90);
+        result.Attempts.Should().Be(1);
+        job.Status.Should().Be(StudyNoteJobStatus.Completed);
+        job.AttemptCount.Should().Be(1);
+
+        harness.AddedNote.Should().NotBeNull();
+        harness.AddedNote!.Status.Should().Be(StudyNoteStatus.Published);
+        harness.AddedNote.AiGrade.Should().Be(90);
+        harness.AddedNote.IsAiGenerated.Should().BeTrue();
+        harness.AddedNote.VideoUrl.Should().Be(VideoUrlA);
+        harness.AddedNote.SuggestedVideosJson.Should().Contain(VideoUrlA).And.Contain("relevanceScore");
+        harness.AddedNote.SuggestedVideosJson!.IndexOf(VideoUrlA, StringComparison.Ordinal)
+            .Should().BeLessThan(harness.AddedNote.SuggestedVideosJson.IndexOf(VideoUrlB, StringComparison.Ordinal));
+        harness.YouTube.Verify(m => m.SearchAsync(DefaultQuery, It.IsAny<CancellationToken>()), Times.Once);
+    }
+
+    [Fact]
+    public async Task Shared_Scores70Then82_PublishesAfterRevisionWithCriticisms()
+    {
+        var job = SharedJob();
+        var harness = new PipelineHarness(job, SharedCtx());
+        harness.Ai
+            .SetupSequence(m => m.GenerateAsync(It.IsAny<StudyNoteGenerationContext>(), It.IsAny<IReadOnlyList<string>?>(), It.IsAny<CancellationToken>()))
+            .ReturnsAsync(Draft())
+            .ReturnsAsync(Draft());
+        harness.Ai
+            .SetupSequence(m => m.GradeAsync(It.IsAny<StudyNoteGenerationContext>(), It.IsAny<GeneratedStudyNote>(), It.IsAny<IReadOnlyList<VideoCandidate>>(), It.IsAny<CancellationToken>()))
+            .ReturnsAsync(Grade(70, criticisms: ["Fix the worked example step"]))
+            .ReturnsAsync(Grade(82, relevance: new Dictionary<string, int> { [VideoUrlA] = 88 }));
+
+        var result = await harness.Handler.Handle(new ProcessStudyNoteGenerationJobCommand(job.Id), CancellationToken.None);
+
+        result.FinalStatus.Should().Be(StudyNoteJobStatus.Completed);
+        result.FinalScore.Should().Be(82);
+        result.Attempts.Should().Be(2);
+        harness.AddedNote.Should().NotBeNull();
+        harness.AddedNote!.Status.Should().Be(StudyNoteStatus.Published);
+        harness.AddedNote.AiGrade.Should().Be(82);
+        harness.Ai.Verify(
+            m => m.GenerateAsync(It.IsAny<StudyNoteGenerationContext>(),
+                It.Is<IReadOnlyList<string>?>(c => c != null && c.Contains("Fix the worked example step")),
+                It.IsAny<CancellationToken>()),
+            Times.Once);
+        // Same search query on revision: videos from attempt 1 are reused.
+        harness.YouTube.Verify(m => m.SearchAsync(It.IsAny<string>(), It.IsAny<CancellationToken>()), Times.Once);
+    }
+
+    [Fact]
+    public async Task Shared_Scores70And70_NeedsReviewWithGradePersisted()
+    {
+        var job = SharedJob();
+        var harness = new PipelineHarness(job, SharedCtx());
+        SetupGenerateAndGrades(harness, Grade(70, criticisms: ["Still unclear"]), Grade(70, criticisms: ["Still unclear"]));
+
+        var result = await harness.Handler.Handle(new ProcessStudyNoteGenerationJobCommand(job.Id), CancellationToken.None);
+
+        result.FinalStatus.Should().Be(StudyNoteJobStatus.Completed);
+        result.FinalScore.Should().Be(70);
+        result.Attempts.Should().Be(2);
+        harness.AddedNote.Should().NotBeNull();
+        harness.AddedNote!.Status.Should().Be(StudyNoteStatus.NeedsReview);
+        harness.AddedNote.AiGrade.Should().Be(70);
+        harness.AddedNote.PublishedAtUtc.Should().BeNull();
+    }
+
+    [Fact]
+    public async Task Shared_Scores40And40_RemainsDraft()
+    {
+        var job = SharedJob();
+        var harness = new PipelineHarness(job, SharedCtx());
+        SetupGenerateAndGrades(harness, Grade(40, criticisms: ["Wrong formula"]), Grade(40, criticisms: ["Wrong formula"]));
+
+        var result = await harness.Handler.Handle(new ProcessStudyNoteGenerationJobCommand(job.Id), CancellationToken.None);
+
+        result.FinalStatus.Should().Be(StudyNoteJobStatus.Completed);
+        result.FinalScore.Should().Be(40);
+        harness.AddedNote.Should().NotBeNull();
+        harness.AddedNote!.Status.Should().Be(StudyNoteStatus.Draft);
+        harness.AddedNote.AiGrade.Should().Be(40);
+    }
+
+    [Fact]
+    public async Task Personal_Score65_IsReadyBelowSharedPass()
+    {
+        var personalNote = PersonalNote();
+        var job = PersonalJob(personalNote.Id);
+        var harness = new PipelineHarness(job, PersonalCtx(), personalNote: personalNote);
+        harness.Ai
+            .Setup(m => m.GenerateAsync(It.IsAny<StudyNoteGenerationContext>(), It.IsAny<IReadOnlyList<string>?>(), It.IsAny<CancellationToken>()))
+            .ReturnsAsync(Draft());
+        harness.Ai
+            .Setup(m => m.GradeAsync(It.IsAny<StudyNoteGenerationContext>(), It.IsAny<GeneratedStudyNote>(), It.IsAny<IReadOnlyList<VideoCandidate>>(), It.IsAny<CancellationToken>()))
+            .ReturnsAsync(Grade(65, relevance: new Dictionary<string, int> { [VideoUrlA] = 70 }));
+
+        var result = await harness.Handler.Handle(new ProcessStudyNoteGenerationJobCommand(job.Id), CancellationToken.None);
+
+        result.FinalStatus.Should().Be(StudyNoteJobStatus.Completed);
+        result.FinalScore.Should().Be(65);
+        result.Attempts.Should().Be(1);
+        personalNote.Status.Should().Be(StudentStudyNoteStatus.Ready);
+        personalNote.AiGrade.Should().Be(65);
+        personalNote.VideoUrl.Should().Be(VideoUrlA);
+        harness.AddedNote.Should().BeNull();
+    }
+
+    [Fact]
+    public async Task Personal_Scores50And50_NoteFailsButJobCompletesWithScore()
+    {
+        var personalNote = PersonalNote();
+        var job = PersonalJob(personalNote.Id);
+        var harness = new PipelineHarness(job, PersonalCtx(), personalNote: personalNote);
+        SetupGenerateAndGrades(harness, Grade(50, criticisms: ["Too vague"]), Grade(50, criticisms: ["Too vague"]));
+
+        var result = await harness.Handler.Handle(new ProcessStudyNoteGenerationJobCommand(job.Id), CancellationToken.None);
+
+        result.FinalStatus.Should().Be(StudyNoteJobStatus.Completed);
+        result.FinalScore.Should().Be(50);
+        result.Attempts.Should().Be(2);
+        job.Status.Should().Be(StudyNoteJobStatus.Completed);
+        personalNote.Status.Should().Be(StudentStudyNoteStatus.Failed);
+        personalNote.ErrorMessage.Should().Contain("score 50/100");
+    }
+
+    [Fact]
+    public async Task GeneratorThrows_JobAndPersonalNoteFailWithSanitizedMessage()
+    {
+        var personalNote = PersonalNote();
+        var job = PersonalJob(personalNote.Id);
+        var harness = new PipelineHarness(job, PersonalCtx(), personalNote: personalNote);
+        harness.Ai
+            .Setup(m => m.GenerateAsync(It.IsAny<StudyNoteGenerationContext>(), It.IsAny<IReadOnlyList<string>?>(), It.IsAny<CancellationToken>()))
+            .ThrowsAsync(new InvalidOperationException("Gemini API key is not configured. Provider detail: secret-response-body"));
+
+        var result = await harness.Handler.Handle(new ProcessStudyNoteGenerationJobCommand(job.Id), CancellationToken.None);
+
+        result.FinalStatus.Should().Be(StudyNoteJobStatus.Failed);
+        job.Status.Should().Be(StudyNoteJobStatus.Failed);
+        job.Error.Should().Be("AI generation failed. Please try again later.");
+        job.Error.Should().NotContain("secret");
+        personalNote.Status.Should().Be(StudentStudyNoteStatus.Failed);
+        personalNote.ErrorMessage.Should().Be("AI generation failed. Please try again later.");
+        harness.AddedNote.Should().BeNull();
+    }
+
+    [Fact]
+    public async Task YouTubeThrows_StillPublishesWithSearchQueryFallback()
+    {
+        var job = SharedJob();
+        var harness = new PipelineHarness(job, SharedCtx());
+        harness.YouTube
+            .Setup(m => m.SearchAsync(It.IsAny<string>(), It.IsAny<CancellationToken>()))
+            .ThrowsAsync(new HttpRequestException("YouTube quota exceeded: secret-response-body"));
+        harness.Ai
+            .Setup(m => m.GenerateAsync(It.IsAny<StudyNoteGenerationContext>(), It.IsAny<IReadOnlyList<string>?>(), It.IsAny<CancellationToken>()))
+            .ReturnsAsync(Draft());
+        harness.Ai
+            .Setup(m => m.GradeAsync(It.IsAny<StudyNoteGenerationContext>(), It.IsAny<GeneratedStudyNote>(), It.IsAny<IReadOnlyList<VideoCandidate>>(), It.IsAny<CancellationToken>()))
+            .ReturnsAsync(Grade(90));
+
+        var result = await harness.Handler.Handle(new ProcessStudyNoteGenerationJobCommand(job.Id), CancellationToken.None);
+
+        result.FinalStatus.Should().Be(StudyNoteJobStatus.Completed);
+        harness.AddedNote.Should().NotBeNull();
+        harness.AddedNote!.Status.Should().Be(StudyNoteStatus.Published);
+        harness.AddedNote.VideoUrl.Should().BeNullOrEmpty();
+        harness.AddedNote.SuggestedSearchQuery.Should().Be(DefaultQuery);
+    }
+
+    [Fact]
+    public async Task JobAlreadyRunning_IsNoOp()
+    {
+        var job = SharedJob();
+        job.MarkRunning(DateTime.UtcNow);
+        var harness = new PipelineHarness(job, SharedCtx());
+
+        var result = await harness.Handler.Handle(new ProcessStudyNoteGenerationJobCommand(job.Id), CancellationToken.None);
+
+        result.FinalStatus.Should().Be(StudyNoteJobStatus.Running);
+        harness.Ai.Verify(m => m.GenerateAsync(It.IsAny<StudyNoteGenerationContext>(), It.IsAny<IReadOnlyList<string>?>(), It.IsAny<CancellationToken>()), Times.Never);
+        harness.YouTube.Verify(m => m.SearchAsync(It.IsAny<string>(), It.IsAny<CancellationToken>()), Times.Never);
+        harness.UnitOfWork.Verify(m => m.CommitAsync(It.IsAny<CancellationToken>()), Times.Never);
+    }
+
+    [Fact]
+    public async Task YouTubeGate_DailyCapReached_SkipsSearchButStillPublishes()
+    {
+        var job = SharedJob();
+        var harness = new PipelineHarness(job, SharedCtx(), jobsCreatedToday: 100);
+        harness.Ai
+            .Setup(m => m.GenerateAsync(It.IsAny<StudyNoteGenerationContext>(), It.IsAny<IReadOnlyList<string>?>(), It.IsAny<CancellationToken>()))
+            .ReturnsAsync(Draft());
+        harness.Ai
+            .Setup(m => m.GradeAsync(It.IsAny<StudyNoteGenerationContext>(), It.IsAny<GeneratedStudyNote>(), It.IsAny<IReadOnlyList<VideoCandidate>>(), It.IsAny<CancellationToken>()))
+            .ReturnsAsync(Grade(90));
+
+        var result = await harness.Handler.Handle(new ProcessStudyNoteGenerationJobCommand(job.Id), CancellationToken.None);
+
+        result.FinalStatus.Should().Be(StudyNoteJobStatus.Completed);
+        harness.YouTube.Verify(m => m.SearchAsync(It.IsAny<string>(), It.IsAny<CancellationToken>()), Times.Never);
+        harness.AddedNote.Should().NotBeNull();
+        harness.AddedNote!.VideoUrl.Should().BeNullOrEmpty();
+        harness.AddedNote.SuggestedSearchQuery.Should().Be(DefaultQuery);
+    }
+
+    [Fact]
+    public async Task YouTubeGate_FeatureDisabled_SkipsSearch()
+    {
+        var job = SharedJob();
+        var options = DefaultOptions();
+        options.Enabled = false;
+        var harness = new PipelineHarness(job, SharedCtx(), options: options);
+        harness.Ai
+            .Setup(m => m.GenerateAsync(It.IsAny<StudyNoteGenerationContext>(), It.IsAny<IReadOnlyList<string>?>(), It.IsAny<CancellationToken>()))
+            .ReturnsAsync(Draft());
+        harness.Ai
+            .Setup(m => m.GradeAsync(It.IsAny<StudyNoteGenerationContext>(), It.IsAny<GeneratedStudyNote>(), It.IsAny<IReadOnlyList<VideoCandidate>>(), It.IsAny<CancellationToken>()))
+            .ReturnsAsync(Grade(90));
+
+        var result = await harness.Handler.Handle(new ProcessStudyNoteGenerationJobCommand(job.Id), CancellationToken.None);
+
+        result.FinalStatus.Should().Be(StudyNoteJobStatus.Completed);
+        harness.YouTube.Verify(m => m.SearchAsync(It.IsAny<string>(), It.IsAny<CancellationToken>()), Times.Never);
+        harness.AddedNote.Should().NotBeNull();
+        harness.AddedNote!.SuggestedSearchQuery.Should().Be(DefaultQuery);
+    }
+
+    [Fact]
+    public async Task OverlongDraft_JobFailsAndNothingIsPublished()
+    {
+        var job = SharedJob();
+        var harness = new PipelineHarness(job, SharedCtx());
+        harness.Ai
+            .Setup(m => m.GenerateAsync(It.IsAny<StudyNoteGenerationContext>(), It.IsAny<IReadOnlyList<string>?>(), It.IsAny<CancellationToken>()))
+            .ReturnsAsync(Draft(content: new string('a', 10_001)));
+
+        var result = await harness.Handler.Handle(new ProcessStudyNoteGenerationJobCommand(job.Id), CancellationToken.None);
+
+        result.FinalStatus.Should().Be(StudyNoteJobStatus.Failed);
+        job.Error.Should().Be("AI generation failed. Please try again later.");
+        harness.AddedNote.Should().BeNull();
+    }
+
+    [Fact]
+    public async Task TopicNotFound_JobAndPersonalNoteFail()
+    {
+        var personalNote = PersonalNote();
+        var job = PersonalJob(personalNote.Id);
+        var harness = new PipelineHarness(job, context: null, personalNote: personalNote);
+
+        var result = await harness.Handler.Handle(new ProcessStudyNoteGenerationJobCommand(job.Id), CancellationToken.None);
+
+        result.FinalStatus.Should().Be(StudyNoteJobStatus.Failed);
+        job.Error.Should().Be("Topic not found.");
+        personalNote.Status.Should().Be(StudentStudyNoteStatus.Failed);
+        harness.Ai.Verify(m => m.GenerateAsync(It.IsAny<StudyNoteGenerationContext>(), It.IsAny<IReadOnlyList<string>?>(), It.IsAny<CancellationToken>()), Times.Never);
+    }
+
+    [Fact]
+    public async Task RevisionWithChangedQuery_SearchesAgain()
+    {
+        var job = SharedJob();
+        var harness = new PipelineHarness(job, SharedCtx());
+        harness.Ai
+            .SetupSequence(m => m.GenerateAsync(It.IsAny<StudyNoteGenerationContext>(), It.IsAny<IReadOnlyList<string>?>(), It.IsAny<CancellationToken>()))
+            .ReturnsAsync(Draft(query: "Physics Motion first query"))
+            .ReturnsAsync(Draft(query: "Physics Motion second query"));
+        harness.Ai
+            .SetupSequence(m => m.GradeAsync(It.IsAny<StudyNoteGenerationContext>(), It.IsAny<GeneratedStudyNote>(), It.IsAny<IReadOnlyList<VideoCandidate>>(), It.IsAny<CancellationToken>()))
+            .ReturnsAsync(Grade(70, criticisms: ["Improve clarity"]))
+            .ReturnsAsync(Grade(85, relevance: new Dictionary<string, int> { [VideoUrlA] = 75 }));
+
+        var result = await harness.Handler.Handle(new ProcessStudyNoteGenerationJobCommand(job.Id), CancellationToken.None);
+
+        result.FinalScore.Should().Be(85);
+        harness.YouTube.Verify(m => m.SearchAsync("Physics Motion first query", It.IsAny<CancellationToken>()), Times.Once);
+        harness.YouTube.Verify(m => m.SearchAsync("Physics Motion second query", It.IsAny<CancellationToken>()), Times.Once);
+    }
+
+    private static void SetupGenerateAndGrades(PipelineHarness harness, StudyNoteGrade first, StudyNoteGrade second)
+    {
+        harness.Ai
+            .SetupSequence(m => m.GenerateAsync(It.IsAny<StudyNoteGenerationContext>(), It.IsAny<IReadOnlyList<string>?>(), It.IsAny<CancellationToken>()))
+            .ReturnsAsync(Draft())
+            .ReturnsAsync(Draft());
+        harness.Ai
+            .SetupSequence(m => m.GradeAsync(It.IsAny<StudyNoteGenerationContext>(), It.IsAny<GeneratedStudyNote>(), It.IsAny<IReadOnlyList<VideoCandidate>>(), It.IsAny<CancellationToken>()))
+            .ReturnsAsync(first)
+            .ReturnsAsync(second);
+    }
+
+    private static StudyNoteGenerationJob SharedJob() =>
+        new(GenerationKind.Shared, Topic42, requestedByUserId: 1, studentStudyNoteId: null, DateTime.UtcNow);
+
+    private static StudyNoteGenerationJob PersonalJob(int studentStudyNoteId) =>
+        new(GenerationKind.Personal, Topic42, requestedByUserId: 9, studentStudyNoteId, DateTime.UtcNow);
+
+    private static StudentStudyNote PersonalNote()
+    {
+        var note = new StudentStudyNote(userId: 9, Topic42, DateTime.UtcNow);
+        EntityTestHelpers.SetId(note, 321);
+        return note;
+    }
+
+    private static StudyNoteGenerationContext SharedCtx() =>
+        new(Topic42, 1, "Physics", "Motion", [], [], null);
+
+    private static StudyNoteGenerationContext PersonalCtx() =>
+        new(Topic42, 1, "Physics", "Motion", [], [], new PersonalStudyContext(55, 3, ["unit_errors"], ["A missed stem"]));
+
+    private static GeneratedStudyNote Draft(string query = DefaultQuery, string content = "Motion content body") =>
+        new("Motion Basics", content, "key concepts", "v = u + at", "worked example", query, "study-note-v1");
+
+    private static StudyNoteGrade Grade(int score, IReadOnlyList<string>? criticisms = null, IReadOnlyDictionary<string, int>? relevance = null) =>
+        new(score, new Dictionary<string, int> { ["accuracy"] = score }, criticisms ?? [], relevance ?? new Dictionary<string, int>());
+
+    private static AiStudyNotesOptions DefaultOptions() => new()
+    {
+        Enabled = true,
+        GeneratorModel = "gen-model",
+        VerifierModel = "ver-model",
+        PassThreshold = 75,
+        BorderlineThreshold = 60,
+        PersonalDeliveryThreshold = 60,
+        MaxYouTubeSearchesPerDay = 100,
+        SampleQuestionCount = 12
+    };
+
+    private sealed class PipelineHarness
+    {
+        public PipelineHarness(
+            StudyNoteGenerationJob job,
+            StudyNoteGenerationContext? context,
+            StudentStudyNote? personalNote = null,
+            AiStudyNotesOptions? options = null,
+            int jobsCreatedToday = 0)
+        {
+            Jobs = new Mock<IStudyNoteGenerationJobRepository>();
+            StudyNotes = new Mock<IStudyNoteRepository>();
+            StudentNotes = new Mock<IStudentStudyNoteRepository>();
+            Ai = new Mock<IStudyNoteAiService>();
+            YouTube = new Mock<IYoutubeSearchService>();
+            UnitOfWork = new Mock<IUnitOfWork>();
+
+            Jobs.Setup(m => m.GetTrackedByIdAsync(job.Id, It.IsAny<CancellationToken>())).ReturnsAsync(job);
+            Jobs.Setup(m => m.CountCreatedSinceAsync(It.IsAny<DateTime>(), It.IsAny<CancellationToken>())).ReturnsAsync(jobsCreatedToday);
+            StudyNotes.Setup(m => m.BuildGenerationContextAsync(Topic42, It.IsAny<int?>(), 12, It.IsAny<CancellationToken>())).ReturnsAsync(context);
+            StudyNotes.Setup(m => m.GetTrackedByTopicIdAsync(Topic42, It.IsAny<CancellationToken>())).ReturnsAsync((StudyNote?)null);
+            StudyNotes
+                .Setup(m => m.AddAsync(It.IsAny<StudyNote>(), It.IsAny<CancellationToken>()))
+                .Callback<StudyNote, CancellationToken>((note, _) => AddedNote = note)
+                .Returns(Task.CompletedTask);
+            StudentNotes.Setup(m => m.GetTrackedByIdAsync(It.IsAny<int>(), It.IsAny<CancellationToken>())).ReturnsAsync(personalNote);
+            Ai.Setup(m => m.GenerateAsync(It.IsAny<StudyNoteGenerationContext>(), It.IsAny<IReadOnlyList<string>?>(), It.IsAny<CancellationToken>()))
+                .ReturnsAsync(Draft());
+            YouTube.Setup(m => m.SearchAsync(It.IsAny<string>(), It.IsAny<CancellationToken>()))
+                .ReturnsAsync(new List<VideoCandidate> { VideoA, VideoB });
+            UnitOfWork.Setup(m => m.CommitAsync(It.IsAny<CancellationToken>())).ReturnsAsync(1);
+
+            Handler = new ProcessStudyNoteGenerationJobCommandHandler(
+                Jobs.Object,
+                StudyNotes.Object,
+                StudentNotes.Object,
+                Ai.Object,
+                YouTube.Object,
+                options ?? DefaultOptions(),
+                UnitOfWork.Object);
+        }
+
+        public Mock<IStudyNoteGenerationJobRepository> Jobs { get; }
+        public Mock<IStudyNoteRepository> StudyNotes { get; }
+        public Mock<IStudentStudyNoteRepository> StudentNotes { get; }
+        public Mock<IStudyNoteAiService> Ai { get; }
+        public Mock<IYoutubeSearchService> YouTube { get; }
+        public Mock<IUnitOfWork> UnitOfWork { get; }
+        public ProcessStudyNoteGenerationJobCommandHandler Handler { get; }
+        public StudyNote? AddedNote { get; private set; }
+    }
 }

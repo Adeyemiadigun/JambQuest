@@ -61,7 +61,12 @@ public class UpsertStudyNoteCommandHandler(
         note.KeyConcepts,
         note.KeyFormulas,
         note.WorkedExample,
-        note.VideoUrl);
+        note.VideoUrl,
+        note.Status,
+        note.AiGrade,
+        note.SuggestedVideosJson,
+        note.SuggestedSearchQuery,
+        note.IsAiGenerated);
 }
 
 public class UpsertStudyNoteCommandValidator : AbstractValidator<UpsertStudyNoteCommand>

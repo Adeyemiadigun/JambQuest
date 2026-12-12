@@ -23,7 +23,12 @@ public class GetStudyNoteQueryHandler : IRequestHandler<GetStudyNoteQuery, Study
             note.KeyConcepts,
             note.KeyFormulas,
             note.WorkedExample,
-            note.VideoUrl
+            note.VideoUrl,
+            note.Status,
+            note.AiGrade,
+            note.SuggestedVideosJson,
+            note.SuggestedSearchQuery,
+            note.IsAiGenerated
         );
     }
 }
