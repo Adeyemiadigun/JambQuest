@@ -3,6 +3,8 @@
 **Status:** Implemented (Tier 3 — shipped on `main`)
 **Scope:** Backend/API in the existing JamQuest ASP.NET Core/PostgreSQL solution
 
+> **Amendment (2026-12-12) — partial mocks.** The exact-4-subjects / 180-questions requirement below is superseded by `docs/superpowers/plans/2026-12-12-partial-mocks-and-offline-pwa.md`: a mock now takes 1–4 distinct active subjects (at most one English, any subject code), each section is capped at the distinct questions the bank holds (minimum 10 per subject), and the clock is derived server-side as `ceil(total × 120 / 180)` floored at 30 minutes. Responses carry `isFullMock`, true only for 4 subjects / 180 questions. The canonical 180-question paper described below remains the full-mock target.
+
 ## Objective
 
 Build realistic exam-day mock readiness for JAMB UTME students using existing subjects, topic recurrence, mastery, attempt timing, and answer data.

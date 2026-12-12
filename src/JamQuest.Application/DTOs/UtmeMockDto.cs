@@ -3,7 +3,7 @@ namespace JamQuest.Application.DTOs;
 public record StartUtmeMockRequest(
     List<int> SubjectIds,
     int? TargetCutoff,
-    int TimeLimitMinutes = 120,
+    int? TimeLimitMinutes = null,
     int? Seed = null);
 
 public record MockSubjectCountDto(int SubjectId, string SubjectName, int QuestionCount);
@@ -13,7 +13,8 @@ public record StartUtmeMockResponse(
     int TotalQuestions,
     int TimeLimitMinutes,
     List<MockSubjectCountDto> SubjectCounts,
-    int? TargetCutoff);
+    int? TargetCutoff,
+    bool IsFullMock = true);
 
 public record UtmeMockSubjectBreakdownDto(
     int SubjectId,
@@ -36,7 +37,8 @@ public record UtmeMockSummaryDto(
     int TimedAnswerCount,
     List<UtmeMockSubjectBreakdownDto> SubjectBreakdown,
     DateTime? CompletedAt,
-    string Diagnosis = "")
+    string Diagnosis = "",
+    bool IsFullMock = true)
 {
     public const string ProjectionDisclaimer =
         "Projected score is an estimate from mock performance, not an official JAMB UTME score.";

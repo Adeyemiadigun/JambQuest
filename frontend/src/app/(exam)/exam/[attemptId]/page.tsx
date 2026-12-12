@@ -348,6 +348,17 @@ export default function ExamRunnerPage() {
           </div>
         </div>
 
+        {/* Reduced-mock notice: the paper shrank because the bank is incomplete */}
+        {meta?.mode === "mock" && meta.isFullMock === false ? (
+          <div className="border-t border-[var(--color-status-warn)]/25 bg-[var(--color-status-warn-bg)] px-3 py-1.5 text-[11px] font-medium text-[var(--color-status-warn)] sm:px-6">
+            Reduced mock — {meta.totalQuestions} questions across{" "}
+            {meta.subjectCounts?.length ?? 0} subject
+            {(meta.subjectCounts?.length ?? 0) === 1 ? "" : "s"} in{" "}
+            {meta.timeLimitMinutes} minutes. Subjects missing from the bank are
+            not part of this paper.
+          </div>
+        ) : null}
+
         {/* 180-Q Mock Subject Switcher Bar */}
         {mockSubjectTabs.length > 0 ? (
           <div className="flex snap-x gap-1.5 overflow-x-auto border-t border-[var(--color-border-hairline)] bg-[var(--color-surface-canvas)] px-3 py-1.5 sm:px-6">

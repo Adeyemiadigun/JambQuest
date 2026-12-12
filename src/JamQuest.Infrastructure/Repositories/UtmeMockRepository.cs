@@ -14,7 +14,7 @@ internal sealed class UtmeMockRepository : IUtmeMockRepository
 
     public UtmeMockRepository(AppDbContext db) => _db = db;
 
-    public async Task<List<Question>> SelectWeightedMockQuestionsAsync(
+    public async Task<MockQuestionSelection> SelectWeightedMockQuestionsAsync(
         IReadOnlyCollection<int> subjectIds,
         int? seed,
         CancellationToken ct = default)
@@ -26,19 +26,19 @@ internal sealed class UtmeMockRepository : IUtmeMockRepository
         if (subjects.Count != subjectIds.Count)
             throw new InvalidOperationException("One or more selected subjects are inactive or missing.");
 
-        // UTME presents English first, then the selected science subjects.
+        // UTME presents English first, then the selected subjects in request order.
         var requestedOrder = subjectIds.ToList();
         var orderedSubjects = subjects
             .OrderByDescending(s => IsEnglish(s))
             .ThenBy(s => requestedOrder.IndexOf(s.Id))
             .ToList();
 
-        var selectedIds = new List<int>(UtmeMockScoring.TotalQuestions);
+        var selectedIds = new List<int>();
+        var plans = new List<MockSubjectPlan>(orderedSubjects.Count);
         var random = seed.HasValue ? new Random(seed.Value) : Random.Shared;
 
         foreach (var subject in orderedSubjects)
         {
-            var count = IsEnglish(subject) ? UtmeMockScoring.EnglishQuestions : UtmeMockScoring.ScienceQuestions;
             var candidates = await _db.Questions
                 .AsNoTracking()
                 .Where(q => q.Topic.SubjectId == subject.Id)
@@ -50,8 +50,14 @@ internal sealed class UtmeMockRepository : IUtmeMockRepository
                 .GroupBy(q => string.IsNullOrWhiteSpace(q.ExamReference) ? $"id:{q.Id}" : q.ExamReference)
                 .Select(g => g.OrderBy(q => q.Id).First())
                 .ToList();
-            if (uniqueCandidates.Count < count)
-                throw new InvalidOperationException($"Subject {subject.Name} has {uniqueCandidates.Count} distinct questions, but {count} are required.");
+
+            var count = UtmeMockScoring.PlannedSubjectQuestions(
+                IsEnglish(subject),
+                uniqueCandidates.Count);
+            if (count < UtmeMockScoring.MinimumQuestionsPerSubject)
+                throw new InvalidOperationException(
+                    $"Subject {subject.Name} has only {uniqueCandidates.Count} distinct questions, " +
+                    $"but a mock needs at least {UtmeMockScoring.MinimumQuestionsPerSubject}.");
 
             var trends = await _db.TopicTrends
                 .AsNoTracking()
@@ -71,6 +77,7 @@ internal sealed class UtmeMockRepository : IUtmeMockRepository
 
             var topicSample = RecurrenceWeightedSampler.Sample(pools, count, random);
             selectedIds.AddRange(topicSample.OrderBy(_ => random.Next()));
+            plans.Add(new MockSubjectPlan(subject.Id, count));
         }
 
         var selectedById = await _db.Questions
@@ -78,10 +85,12 @@ internal sealed class UtmeMockRepository : IUtmeMockRepository
             .Where(q => selectedIds.Contains(q.Id))
             .ToDictionaryAsync(q => q.Id, ct);
 
-        return selectedIds
+        var questions = selectedIds
             .Where(selectedById.ContainsKey)
             .Select(id => selectedById[id])
             .ToList();
+
+        return new MockQuestionSelection(questions, plans);
     }
 
     private static bool IsEnglish(Subject subject) =>
@@ -157,7 +166,8 @@ internal sealed class UtmeMockRepository : IUtmeMockRepository
                 b.Percentage,
                 b.ProjectedContribution)).ToList(),
             summary.CompletedAt,
-            UtmeMockScoring.GetFatigueDiagnosis(summary.FatigueLevel));
+            UtmeMockScoring.GetFatigueDiagnosis(summary.FatigueLevel),
+            UtmeMockScoring.IsFullMock(breakdown.Count, breakdown.Sum(b => b.Total)));
     }
 
     private sealed record UtmeMockSubjectBreakdownJson(

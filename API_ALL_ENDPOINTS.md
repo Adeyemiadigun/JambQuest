@@ -367,16 +367,18 @@ Rules: only submitted attempts, only owned answers, only incorrect answers. Re-t
 {
   "subjectIds": [1, 2, 3, 4],
   "targetCutoff": 240,       // optional, 0..400
-  "timeLimitMinutes": 120,   // 60..180
+  "timeLimitMinutes": 120,   // optional; see derived-clock rule below
   "seed": 1234               // optional, deterministic topic weighting
 }
 ```
 
 Rules:
-- Exactly four distinct active subjects.
-- Exactly one English (`ENG`) plus `PHY`, `CHM`, `BIO`.
-- `targetCutoff` 0..400, `timeLimitMinutes` 60..180.
-- Distribution is fixed: English 60 + Physics 40 + Chemistry 40 + Biology 40 = 180.
+- Between 1 and 4 distinct active subjects. Any subject code is allowed — English is no longer compulsory and the set is no longer restricted to `PHY`/`CHM`/`BIO`.
+- At most one English subject (`ENG` code, or a name containing "English").
+- `targetCutoff` 0..400 when supplied.
+- Nominal distribution: English 60, every other subject 40. Each section is capped at the distinct questions the bank actually holds for that subject, so a short bank yields a shorter section rather than a failed start — provided the subject still has at least 10 distinct questions (`MinimumQuestionsPerSubject`), otherwise `MockInsufficientQuestions` names the subject.
+- `timeLimitMinutes` is derived from the assembled paper size: `ceil(totalQuestions × 120 / 180)`, floored at 30 minutes (180 → 120, 140 → 94, 80 → 54). Omit it (or send `null`) to use the derived value; an explicit value must fall inside `[30, derived]`.
+- `isFullMock` is `true` only for the canonical paper: 4 subjects and 180 questions. Reduced mocks return `isFullMock: false`.
 - Topic selection is recurrence-weighted (`TopicTrend.RecurrenceRate`).
 - Failure: `InvalidMockSubjectSet`, `InvalidTargetCutoff`, `InvalidMockTimeLimit`, `MockInsufficientQuestions`.
 
@@ -390,9 +392,14 @@ Rules:
     { "subjectId": 1, "subjectName": "English Language", "questionCount": 60 },
     { "subjectId": 2, "subjectName": "Physics", "questionCount": 40 }
   ],
-  "targetCutoff": 240
+  "targetCutoff": 240,
+  "isFullMock": true
 }
 ```
+
+A reduced mock on a bank with only Physics and Chemistry instead returns
+`totalQuestions: 80`, `timeLimitMinutes: 54`, two `subjectCounts` rows of 40,
+and `"isFullMock": false`.
 
 ### 5.2 Mock summary
 
@@ -416,12 +423,14 @@ Rules:
     }
   ],
   "completedAt": "2026-12-02T11:58:00Z",
-  "diagnosis": "Accuracy dropped in the final 30 minutes."
+  "diagnosis": "Accuracy dropped in the final 30 minutes.",
+  "isFullMock": true
 }
 ```
 
 - `projectedScore` = `totalCorrect / totalQuestions × 100 × 4`, rounded to 1 dp (max 400).
-- Per-subject weight: English 60/180, each science 40/180.
+- Per-subject weight: each subject's total divided by the actual total questions in the paper (full mock: English 60/180, each other subject 40/180), so contributions always sum into /400 even for a reduced mock.
+- `isFullMock` is derived from the stored subject breakdown: `true` only when it has 4 subjects totalling 180 questions.
 - `cutoffStatus`: `on_track` when projected ≥ cutoff; `at_risk` when gap ≤ 20; else `below_target`; `not_set` when no cutoff.
 - `fatigueLevel` uses timed answers only, comparing first vs last 30 minutes: `none` < 5, `mild` 5–10, `moderate` 10–20, `severe` > 20. No timed answers → `MockTimingUnavailable`.
 - The projection disclaimer is a **static constant** (`UtmeMockSummaryDto.ProjectionDisclaimer`), not part of the JSON body.
@@ -841,7 +850,7 @@ Roster parameters:
   "type": "https://jamquest.app/problems/business-rule-violation",
   "title": "Bad request",
   "status": 400,
-  "detail": "The mock requires exactly 180 questions.",
+  "detail": "Subject Physics has only 6 distinct questions, but a mock needs at least 10.",
   "instance": "/api/v1/mocks/start",
   "traceId": "0HN7..."
 }
@@ -866,8 +875,8 @@ Roster parameters:
 | `AttemptAnswerNotOwned` | Answer belongs to another user/attempt |
 | `InvalidMockSubjectSet` | Wrong mock subject combination |
 | `InvalidTargetCutoff` | Cutoff outside 0..400 |
-| `InvalidMockTimeLimit` | Mock time outside 60..180 |
-| `MockInsufficientQuestions` | Pool cannot supply 180 questions |
+| `InvalidMockTimeLimit` | Mock time outside `[30, derived for the assembled paper]` |
+| `MockInsufficientQuestions` | A selected subject has fewer than 10 distinct questions |
 | `MockTimingUnavailable` | No timed answers for fatigue analysis |
 | `InvalidReportAction` | Unknown admin report action |
 
@@ -901,8 +910,8 @@ Roster parameters:
 | `AnswerErrorTagDto` | `attemptId, questionId, category, taggedAt` |
 | `ErrorTaxonomyDto` | `totalTaggedMisses, hasSufficientData, topCategory?, categories[]` |
 | `ErrorCategoryShareDto` | `category, label, taggedMisses, share, advice` |
-| `StartUtmeMockResponse` | `attemptId, totalQuestions, timeLimitMinutes, subjectCounts[], targetCutoff` |
-| `UtmeMockSummaryDto` | `attemptId, targetCutoff, projectedScore, gapToCutoff, cutoffStatus, first30Accuracy, last30Accuracy, accuracyDrop, fatigueLevel, timedAnswerCount, subjectBreakdown[], completedAt, diagnosis` |
+| `StartUtmeMockResponse` | `attemptId, totalQuestions, timeLimitMinutes, subjectCounts[], targetCutoff, isFullMock` |
+| `UtmeMockSummaryDto` | `attemptId, targetCutoff, projectedScore, gapToCutoff, cutoffStatus, first30Accuracy, last30Accuracy, accuracyDrop, fatigueLevel, timedAnswerCount, subjectBreakdown[], completedAt, diagnosis, isFullMock` |
 | `UtmeMockSubjectBreakdownDto` | `subjectId, subjectName, correct, total, percentage, projectedContribution` |
 | `MistakeBankItemDto` | `id, questionId, questionText, topicId, topicName, status, consecutiveCorrect, timesMissed, relapseCount, firstMissedAt, lastMissedAt, lastCorrectAt, resolvedAt` |
 | `MistakeBankCountsDto` | `activeCount, resolvedCount, relapseCount` |
@@ -932,7 +941,7 @@ Roster parameters:
 6. `GET /api/v1/attempts/dashboard` / `GET /api/v1/attempts/history`.
 
 ### Mock
-1. `POST /api/v1/mocks/start` → 180-question attempt.
+1. `POST /api/v1/mocks/start` → attempt sized to the available subjects (180 questions / 120 min only for a full 4-subject mock; otherwise a reduced paper with a proportionally scaled clock, flagged by `isFullMock: false`).
 2. `GET /api/v1/attempts/{attemptId}/questions` → deliver in assignment order.
 3. `POST /api/v1/attempts/{attemptId}/submit` → `mockSummary` populated.
 4. `GET /api/v1/mocks/{attemptId}/summary` → projected score, fatigue, cutoff status.

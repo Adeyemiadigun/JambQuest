@@ -9,14 +9,20 @@ public sealed class StartUtmeMockCommandValidator : AbstractValidator<StartUtmeM
         RuleFor(x => x.SubjectIds)
             .Cascade(CascadeMode.Stop)
             .NotNull()
-            .WithMessage("Exactly four subjects are required.")
-            .Must(ids => ids is not null && ids.Count == 4 && ids.Distinct().Count() == 4)
-            .WithMessage("A UTME mock requires exactly four distinct subjects.");
+            .WithMessage("At least one subject is required.")
+            .Must(ids => ids is not null && ids.Count >= 1 && ids.Count <= StartUtmeMockCommandHandler.MaxMockSubjects)
+            .WithMessage($"A UTME mock needs between 1 and {StartUtmeMockCommandHandler.MaxMockSubjects} subjects.")
+            .Must(ids => ids is not null && ids.Distinct().Count() == ids.Count)
+            .WithMessage("A UTME mock cannot contain the same subject twice.");
 
         RuleFor(x => x.TargetCutoff)
             .InclusiveBetween(0, 400)
             .When(x => x.TargetCutoff.HasValue);
 
-        RuleFor(x => x.TimeLimitMinutes).InclusiveBetween(60, 180);
+        // The clock is derived from the assembled question count. The handler
+        // enforces the upper bound once it knows how many questions were selected.
+        RuleFor(x => x.TimeLimitMinutes)
+            .GreaterThanOrEqualTo(Domain.Services.UtmeMockScoring.MinimumMockTimeLimitMinutes)
+            .When(x => x.TimeLimitMinutes.HasValue);
     }
 }

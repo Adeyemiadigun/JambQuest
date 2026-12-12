@@ -294,7 +294,8 @@ export interface SmartRetakeResponse {
 export interface StartUtmeMockRequest {
   subjectIds: number[];
   targetCutoff?: number | null;
-  timeLimitMinutes?: number;
+  /** Omit to let the server derive the clock from the assembled paper size. */
+  timeLimitMinutes?: number | null;
   seed?: number | null;
 }
 
@@ -310,6 +311,7 @@ export interface StartUtmeMockResponse {
   timeLimitMinutes: number;
   subjectCounts: MockSubjectCountDto[];
   targetCutoff: number | null;
+  isFullMock: boolean;
 }
 
 export interface UtmeMockSubjectBreakdownDto {
@@ -335,6 +337,7 @@ export interface UtmeMockSummaryDto {
   subjectBreakdown: UtmeMockSubjectBreakdownDto[];
   completedAt: string | null;
   diagnosis: string;
+  isFullMock: boolean;
 }
 
 export interface TopicPrerequisiteDto {
