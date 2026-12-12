@@ -10,6 +10,12 @@ public interface IStudyNoteRepository
     Task<StudyNote?> GetPublishedByTopicIdAsync(int topicId, CancellationToken ct = default);
 
     /// <summary>
+    /// Admin review queue: <c>needs_review</c> notes and graded <c>draft</c> notes,
+    /// most recently updated first, paged.
+    /// </summary>
+    Task<PagedResult<StudyNoteReviewItemDto>> GetReviewQueueAsync(int page, int pageSize, CancellationToken ct = default);
+
+    /// <summary>
     /// Everything generation needs for one topic: subject/topic names, prerequisite
     /// names, a grounding sample of bank questions and — when
     /// <paramref name="userId"/> is given — the student's mistake context in the

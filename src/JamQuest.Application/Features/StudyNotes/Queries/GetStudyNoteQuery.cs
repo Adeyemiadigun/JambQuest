@@ -13,7 +13,7 @@ public class GetStudyNoteQueryHandler : IRequestHandler<GetStudyNoteQuery, Study
 
     public async Task<StudyNoteDto?> Handle(GetStudyNoteQuery query, CancellationToken ct)
     {
-        var note = await _studyNoteRepository.GetByTopicIdAsync(query.TopicId, ct);
+        var note = await _studyNoteRepository.GetPublishedByTopicIdAsync(query.TopicId, ct);
         if (note is null) return null;
 
         return new StudyNoteDto(

@@ -1,3 +1,4 @@
+using JamQuest.Application.DTOs;
 using JamQuest.Application.Interfaces;
 using JamQuest.Domain.Entities;
 using JamQuest.Domain.Services;
@@ -23,6 +24,44 @@ internal sealed class StudyNoteRepository : Repository<StudyNote>, IStudyNoteRep
         Db.StudyNotes
             .AsNoTracking()
             .FirstOrDefaultAsync(n => n.TopicId == topicId && n.Status == StudyNoteStatus.Published, ct);
+
+    public async Task<PagedResult<StudyNoteReviewItemDto>> GetReviewQueueAsync(
+        int page,
+        int pageSize,
+        CancellationToken ct = default)
+    {
+        page = Math.Max(1, page);
+        pageSize = Math.Clamp(pageSize, 1, 100);
+
+        // Borderline notes always queue; drafts queue once graded (the pipeline
+        // outcome for a low score). Ungraded drafts (e.g. a rejected manual note)
+        // stay reachable through the admin any-status read by topic.
+        var query = Db.StudyNotes
+            .AsNoTracking()
+            .Where(n => n.Status == StudyNoteStatus.NeedsReview
+                || (n.Status == StudyNoteStatus.Draft && n.AiGrade != null));
+
+        var totalCount = await query.CountAsync(ct);
+        var totalPages = (int)Math.Ceiling(totalCount / (double)pageSize);
+
+        var items = await query
+            .OrderByDescending(n => n.UpdatedAt)
+            .ThenBy(n => n.TopicId)
+            .Select(n => new StudyNoteReviewItemDto(
+                n.TopicId,
+                n.Topic.Name,
+                n.Topic.Subject.Name,
+                n.Status,
+                n.AiGrade,
+                n.AiGradeBreakdownJson,
+                n.SuggestedVideosJson,
+                n.Title))
+            .Skip((page - 1) * pageSize)
+            .Take(pageSize)
+            .ToListAsync(ct);
+
+        return new PagedResult<StudyNoteReviewItemDto>(items, page, pageSize, totalCount, totalPages);
+    }
 
     public async Task<StudyNoteGenerationContext?> BuildGenerationContextAsync(
         int topicId,

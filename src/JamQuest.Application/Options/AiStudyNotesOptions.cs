@@ -27,7 +27,8 @@ public sealed class AiStudyNotesOptions
 
     public bool IsConfigured =>
         Enabled
-        && !string.IsNullOrWhiteSpace(GeminiApiKey)
+        && (!string.IsNullOrWhiteSpace(GeminiApiKey)
+            || !string.IsNullOrWhiteSpace(Environment.GetEnvironmentVariable("GEMINI_API_KEY")))
         && !string.IsNullOrWhiteSpace(GeneratorModel)
         && !string.IsNullOrWhiteSpace(VerifierModel);
 }

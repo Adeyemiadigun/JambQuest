@@ -1,8 +1,11 @@
 using FluentAssertions;
+using JamQuest.Application.DTOs;
 using JamQuest.Application.Features.StudyNotes.Commands;
+using JamQuest.Application.Features.StudyNotes.Queries;
 using JamQuest.Application.Interfaces;
 using JamQuest.Application.Options;
 using JamQuest.Domain.Entities;
+using JamQuest.Domain.Exceptions;
 using JamQuest.Domain.Services;
 using JamQuest.Infrastructure.Data;
 using JamQuest.Infrastructure.Repositories;
@@ -529,6 +532,29 @@ public sealed class ProcessStudyNoteGenerationJobTests
     }
 
     [Fact]
+    public void IsConfigured_GeminiKeyFromEnvironment_CountsAsConfiguredWhenEnabled()
+    {
+        // Lives in this class (sequential within the class) so briefly setting the
+        // process-wide env var cannot race NotConfigured_MissingApiKey above.
+        var previous = Environment.GetEnvironmentVariable("GEMINI_API_KEY");
+        try
+        {
+            Environment.SetEnvironmentVariable("GEMINI_API_KEY", "env-gemini-key");
+            var options = DefaultOptions();
+            options.GeminiApiKey = null;
+
+            options.IsConfigured.Should().BeTrue();
+
+            options.Enabled = false;
+            options.IsConfigured.Should().BeFalse();
+        }
+        finally
+        {
+            Environment.SetEnvironmentVariable("GEMINI_API_KEY", previous);
+        }
+    }
+
+    [Fact]
     public async Task OverlongDraft_JobFailsAndNothingIsPublished()
     {
         var job = SharedJob();
@@ -680,5 +706,320 @@ public sealed class ProcessStudyNoteGenerationJobTests
         public Mock<IUnitOfWork> UnitOfWork { get; }
         public ProcessStudyNoteGenerationJobCommandHandler Handler { get; }
         public StudyNote? AddedNote { get; private set; }
+    }
+}
+
+/// <summary>
+/// Task 7 shared-note API handlers: published-only student read, admin generate
+/// (configured/cap gating, queue enqueue), review approve/reject, admin any-status
+/// read, jobs and review-queue queries, and manual upsert provenance. Repositories
+/// and the job queue are mocked — no live provider or database calls.
+/// </summary>
+public sealed class SharedStudyNoteApiTests
+{
+    private const int Topic42 = 42;
+    private const int AdminUser = 1;
+
+    [Fact]
+    public async Task GetStudyNote_NeedsReviewNote_ReturnsNull()
+    {
+        var repository = new Mock<IStudyNoteRepository>();
+        repository
+            .Setup(m => m.GetPublishedByTopicIdAsync(Topic42, It.IsAny<CancellationToken>()))
+            .ReturnsAsync((StudyNote?)null);
+        repository
+            .Setup(m => m.GetByTopicIdAsync(Topic42, It.IsAny<CancellationToken>()))
+            .ReturnsAsync(NeedsReviewNote());
+        var handler = new GetStudyNoteQueryHandler(repository.Object);
+
+        var result = await handler.Handle(new GetStudyNoteQuery(Topic42), CancellationToken.None);
+
+        result.Should().BeNull();
+        repository.Verify(m => m.GetPublishedByTopicIdAsync(Topic42, It.IsAny<CancellationToken>()), Times.Once);
+        repository.Verify(m => m.GetByTopicIdAsync(It.IsAny<int>(), It.IsAny<CancellationToken>()), Times.Never);
+    }
+
+    [Fact]
+    public async Task GetAdminStudyNote_NeedsReviewNote_ReturnsNoteWithGrade()
+    {
+        var repository = new Mock<IStudyNoteRepository>();
+        repository
+            .Setup(m => m.GetByTopicIdAsync(Topic42, It.IsAny<CancellationToken>()))
+            .ReturnsAsync(NeedsReviewNote());
+        var handler = new GetAdminStudyNoteQueryHandler(repository.Object);
+
+        var result = await handler.Handle(new GetAdminStudyNoteQuery(Topic42), CancellationToken.None);
+
+        result.Should().NotBeNull();
+        result!.Status.Should().Be(StudyNoteStatus.NeedsReview);
+        result.AiGrade.Should().Be(70);
+        result.IsAiGenerated.Should().BeTrue();
+    }
+
+    [Fact]
+    public async Task Generate_NotConfigured_ThrowsAiNotConfiguredAndNeverEnqueues()
+    {
+        var (handler, queue, _) = GenerateHarness(ConfiguredOptions(enabled: false));
+
+        var act = () => handler.Handle(new GenerateStudyNoteCommand(Topic42, AdminUser), CancellationToken.None);
+
+        (await act.Should().ThrowAsync<BusinessRuleViolationException>())
+            .Which.Rule.Should().Be("AiNotConfigured");
+        queue.Verify(
+            m => m.EnqueueAsync(It.IsAny<string>(), It.IsAny<int>(), It.IsAny<int>(), It.IsAny<int?>(), It.IsAny<CancellationToken>()),
+            Times.Never);
+    }
+
+    [Fact]
+    public async Task Generate_DailyCapReached_ThrowsAndNeverEnqueues()
+    {
+        var options = ConfiguredOptions();
+        options.MaxGenerationsPerDay = 5;
+        var (handler, queue, _) = GenerateHarness(options, jobsCreatedToday: 5);
+
+        var act = () => handler.Handle(new GenerateStudyNoteCommand(Topic42, AdminUser), CancellationToken.None);
+
+        (await act.Should().ThrowAsync<BusinessRuleViolationException>())
+            .Which.Rule.Should().Be("GenerationDailyCapReached");
+        queue.Verify(
+            m => m.EnqueueAsync(It.IsAny<string>(), It.IsAny<int>(), It.IsAny<int>(), It.IsAny<int?>(), It.IsAny<CancellationToken>()),
+            Times.Never);
+    }
+
+    [Fact]
+    public async Task Generate_ConfiguredUnderCap_EnqueuesSharedJobOnce()
+    {
+        var enqueued = new StudyNoteGenerationJobStatus(
+            Guid.NewGuid(), GenerationKind.Shared, Topic42, null, AdminUser,
+            StudyNoteJobStatus.Queued, 0, null, null, DateTime.UtcNow, null, null);
+        var (handler, queue, jobs) = GenerateHarness(ConfiguredOptions(), jobsCreatedToday: 0, enqueued);
+
+        var result = await handler.Handle(new GenerateStudyNoteCommand(Topic42, AdminUser), CancellationToken.None);
+
+        result.Should().Be(enqueued);
+        queue.Verify(
+            m => m.EnqueueAsync(GenerationKind.Shared, Topic42, AdminUser, null, It.IsAny<CancellationToken>()),
+            Times.Once);
+        var todayUtc = DateTime.SpecifyKind(DateTime.UtcNow.Date, DateTimeKind.Utc);
+        jobs.Verify(
+            m => m.CountCreatedSinceAsync(todayUtc, It.IsAny<CancellationToken>()),
+            Times.Once);
+    }
+
+    [Fact]
+    public async Task Review_Approve_SetsPublishedWithStampAndCommits()
+    {
+        var note = NeedsReviewNote();
+        var before = DateTime.UtcNow;
+        var repository = new Mock<IStudyNoteRepository>();
+        repository
+            .Setup(m => m.GetTrackedByTopicIdAsync(Topic42, It.IsAny<CancellationToken>()))
+            .ReturnsAsync(note);
+        var unitOfWork = new Mock<IUnitOfWork>();
+        unitOfWork.Setup(m => m.CommitAsync(It.IsAny<CancellationToken>())).ReturnsAsync(1);
+        var handler = new ReviewStudyNoteCommandHandler(repository.Object, unitOfWork.Object);
+
+        await handler.Handle(new ReviewStudyNoteCommand(Topic42, "approve"), CancellationToken.None);
+
+        note.Status.Should().Be(StudyNoteStatus.Published);
+        note.PublishedAtUtc.Should().NotBeNull();
+        (note.PublishedAtUtc!.Value >= before).Should().BeTrue();
+        unitOfWork.Verify(m => m.CommitAsync(It.IsAny<CancellationToken>()), Times.Once);
+    }
+
+    [Fact]
+    public async Task Review_Reject_SetsDraftAndClearsPublishStamp()
+    {
+        var note = new StudyNote(Topic42, "Manual title", "Manual body", null, null, null, null);
+        var repository = new Mock<IStudyNoteRepository>();
+        repository
+            .Setup(m => m.GetTrackedByTopicIdAsync(Topic42, It.IsAny<CancellationToken>()))
+            .ReturnsAsync(note);
+        var unitOfWork = new Mock<IUnitOfWork>();
+        unitOfWork.Setup(m => m.CommitAsync(It.IsAny<CancellationToken>())).ReturnsAsync(1);
+        var handler = new ReviewStudyNoteCommandHandler(repository.Object, unitOfWork.Object);
+
+        await handler.Handle(new ReviewStudyNoteCommand(Topic42, "reject"), CancellationToken.None);
+
+        note.Status.Should().Be(StudyNoteStatus.Draft);
+        note.PublishedAtUtc.Should().BeNull();
+        unitOfWork.Verify(m => m.CommitAsync(It.IsAny<CancellationToken>()), Times.Once);
+    }
+
+    [Fact]
+    public async Task Review_MissingNote_ThrowsEntityNotFoundAndNeverCommits()
+    {
+        var repository = new Mock<IStudyNoteRepository>();
+        repository
+            .Setup(m => m.GetTrackedByTopicIdAsync(Topic42, It.IsAny<CancellationToken>()))
+            .ReturnsAsync((StudyNote?)null);
+        var unitOfWork = new Mock<IUnitOfWork>();
+        var handler = new ReviewStudyNoteCommandHandler(repository.Object, unitOfWork.Object);
+
+        var act = () => handler.Handle(new ReviewStudyNoteCommand(Topic42, "approve"), CancellationToken.None);
+
+        await act.Should().ThrowAsync<EntityNotFoundException>();
+        unitOfWork.Verify(m => m.CommitAsync(It.IsAny<CancellationToken>()), Times.Never);
+    }
+
+    [Fact]
+    public async Task Upsert_ExistingAiNote_PreservesAiProvenanceAndPublishes()
+    {
+        var note = NeedsReviewNote();
+        var repository = new Mock<IStudyNoteRepository>();
+        repository
+            .Setup(m => m.GetTrackedByTopicIdAsync(Topic42, It.IsAny<CancellationToken>()))
+            .ReturnsAsync(note);
+        var unitOfWork = new Mock<IUnitOfWork>();
+        unitOfWork.Setup(m => m.CommitAsync(It.IsAny<CancellationToken>())).ReturnsAsync(1);
+        var handler = new UpsertStudyNoteCommandHandler(repository.Object, unitOfWork.Object);
+
+        var result = await handler.Handle(
+            new UpsertStudyNoteCommand(Topic42, "Edited title", "Edited body", null, null, null, null),
+            CancellationToken.None);
+
+        note.IsAiGenerated.Should().BeTrue();
+        result.IsAiGenerated.Should().BeTrue();
+        note.Status.Should().Be(StudyNoteStatus.Published);
+        note.PublishedAtUtc.Should().NotBeNull();
+        note.Title.Should().Be("Edited title");
+        note.AiGrade.Should().Be(70);
+    }
+
+    [Fact]
+    public async Task Upsert_NewNote_RemainsManualAndPublished()
+    {
+        StudyNote? added = null;
+        var repository = new Mock<IStudyNoteRepository>();
+        repository
+            .Setup(m => m.GetTrackedByTopicIdAsync(Topic42, It.IsAny<CancellationToken>()))
+            .ReturnsAsync((StudyNote?)null);
+        repository
+            .Setup(m => m.AddAsync(It.IsAny<StudyNote>(), It.IsAny<CancellationToken>()))
+            .Callback<StudyNote, CancellationToken>((n, _) => added = n)
+            .Returns(Task.CompletedTask);
+        var unitOfWork = new Mock<IUnitOfWork>();
+        unitOfWork.Setup(m => m.CommitAsync(It.IsAny<CancellationToken>())).ReturnsAsync(1);
+        var handler = new UpsertStudyNoteCommandHandler(repository.Object, unitOfWork.Object);
+
+        var result = await handler.Handle(
+            new UpsertStudyNoteCommand(Topic42, "Manual title", "Manual body", null, null, null, null),
+            CancellationToken.None);
+
+        added.Should().NotBeNull();
+        added!.IsAiGenerated.Should().BeFalse();
+        added.Status.Should().Be(StudyNoteStatus.Published);
+        result.IsAiGenerated.Should().BeFalse();
+    }
+
+    [Fact]
+    public async Task GetStudyNoteJobs_PassesTopicAndStatusThroughAndMapsJobs()
+    {
+        var job = new StudyNoteGenerationJob(
+            GenerationKind.Shared, Topic42, AdminUser, null,
+            new DateTime(2026, 12, 12, 10, 0, 0, DateTimeKind.Utc));
+        var jobs = new Mock<IStudyNoteGenerationJobRepository>();
+        // Exact uppercase status + clamped paging: the handler must pass the status
+        // filter through unchanged (GetRecentAsync matches case-insensitively).
+        jobs.Setup(m => m.GetRecentAsync(Topic42, "QUEUED", 1, 100, It.IsAny<CancellationToken>()))
+            .ReturnsAsync(new PagedResult<StudyNoteGenerationJob>([job], 1, 100, 1, 1));
+        var handler = new GetStudyNoteJobsQueryHandler(jobs.Object);
+
+        var result = await handler.Handle(
+            new GetStudyNoteJobsQuery(Topic42, "QUEUED", Page: 0, PageSize: 500),
+            CancellationToken.None);
+
+        result.Items.Should().ContainSingle();
+        result.Items[0].JobId.Should().Be(job.Id);
+        result.Items[0].Kind.Should().Be(GenerationKind.Shared);
+        result.Items[0].TopicId.Should().Be(Topic42);
+        result.Items[0].RequestedByUserId.Should().Be(AdminUser);
+        result.Items[0].Status.Should().Be(StudyNoteJobStatus.Queued);
+        result.TotalCount.Should().Be(1);
+    }
+
+    [Fact]
+    public async Task GetStudyNoteReviewQueue_ClampsPagingAndReturnsRepoPage()
+    {
+        var item = new StudyNoteReviewItemDto(
+            Topic42, "Motion", "Physics", StudyNoteStatus.NeedsReview, 70, "{}", "[]", "Motion Basics");
+        var repository = new Mock<IStudyNoteRepository>();
+        repository.Setup(m => m.GetReviewQueueAsync(1, 100, It.IsAny<CancellationToken>()))
+            .ReturnsAsync(new PagedResult<StudyNoteReviewItemDto>([item], 1, 100, 1, 1));
+        var handler = new GetStudyNoteReviewQueueQueryHandler(repository.Object);
+
+        var result = await handler.Handle(
+            new GetStudyNoteReviewQueueQuery(Page: 0, PageSize: 500),
+            CancellationToken.None);
+
+        result.Items.Should().ContainSingle().Which.Should().Be(item);
+        result.Page.Should().Be(1);
+        result.PageSize.Should().Be(100);
+    }
+
+    [Fact]
+    public void Validators_RejectNonPositiveIdsAndUnknownReviewAction()
+    {
+        new GenerateStudyNoteCommandValidator()
+            .Validate(new GenerateStudyNoteCommand(0, AdminUser)).IsValid.Should().BeFalse();
+        new GenerateStudyNoteCommandValidator()
+            .Validate(new GenerateStudyNoteCommand(Topic42, 0)).IsValid.Should().BeFalse();
+        new GenerateStudyNoteCommandValidator()
+            .Validate(new GenerateStudyNoteCommand(Topic42, AdminUser)).IsValid.Should().BeTrue();
+
+        new ReviewStudyNoteCommandValidator()
+            .Validate(new ReviewStudyNoteCommand(Topic42, "publish")).IsValid.Should().BeFalse();
+        new ReviewStudyNoteCommandValidator()
+            .Validate(new ReviewStudyNoteCommand(Topic42, "APPROVE")).IsValid.Should().BeTrue();
+        new ReviewStudyNoteCommandValidator()
+            .Validate(new ReviewStudyNoteCommand(0, "reject")).IsValid.Should().BeFalse();
+    }
+
+    private static StudyNote NeedsReviewNote()
+    {
+        var note = new StudyNote(Topic42, "Motion Basics", "Manual body", null, null, null, null);
+        note.ApplyAiDraft(
+            new SharedNoteDraft("Motion Basics", "AI body", "key concepts", "v = u + at", "worked example", null),
+            StudyNoteStatus.NeedsReview,
+            grade: 70,
+            breakdownJson: "{}",
+            promptVersion: "study-note-v1",
+            generatorModel: "gen-model",
+            verifierModel: "ver-model",
+            searchQuery: "Physics Motion JAMB explained",
+            videosJson: "[]",
+            utcNow: DateTime.UtcNow);
+        return note;
+    }
+
+    private static AiStudyNotesOptions ConfiguredOptions(bool enabled = true) => new()
+    {
+        Enabled = enabled,
+        GeminiApiKey = "test-gemini-key",
+        GeneratorModel = "gen-model",
+        VerifierModel = "ver-model",
+        PassThreshold = 75,
+        BorderlineThreshold = 60,
+        PersonalDeliveryThreshold = 60,
+        MaxGenerationsPerDay = 200,
+        SampleQuestionCount = 12
+    };
+
+    private static (GenerateStudyNoteCommandHandler Handler, Mock<IStudyNoteGenerationJobQueue> Queue, Mock<IStudyNoteGenerationJobRepository> Jobs) GenerateHarness(
+        AiStudyNotesOptions options,
+        int jobsCreatedToday = 0,
+        StudyNoteGenerationJobStatus? enqueued = null)
+    {
+        var queue = new Mock<IStudyNoteGenerationJobQueue>();
+        var jobs = new Mock<IStudyNoteGenerationJobRepository>();
+        jobs.Setup(m => m.CountCreatedSinceAsync(It.IsAny<DateTime>(), It.IsAny<CancellationToken>()))
+            .ReturnsAsync(jobsCreatedToday);
+        queue.Setup(m => m.EnqueueAsync(GenerationKind.Shared, Topic42, AdminUser, null, It.IsAny<CancellationToken>()))
+            .ReturnsAsync(enqueued ?? new StudyNoteGenerationJobStatus(
+                Guid.NewGuid(), GenerationKind.Shared, Topic42, null, AdminUser,
+                StudyNoteJobStatus.Queued, 0, null, null, DateTime.UtcNow, null, null));
+
+        var handler = new GenerateStudyNoteCommandHandler(queue.Object, jobs.Object, options);
+        return (handler, queue, jobs);
     }
 }
