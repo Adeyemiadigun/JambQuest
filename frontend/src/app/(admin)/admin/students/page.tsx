@@ -160,6 +160,7 @@ export default function AdminStudentsPage() {
   const summary = summaryQuery.data;
 
   const daily = engagement?.daily ?? [];
+  const scoreTrendBuckets = summary?.scoreTrend ?? [];
 
   return (
     <PageReveal className="space-y-7">
@@ -480,7 +481,7 @@ export default function AdminStudentsPage() {
                 {summary.profile.currentStreak} (best {summary.profile.longestStreak})
               </p>
 
-              {summary.scoreTrend.buckets.some((b) => b.attemptCount > 0) ? (
+              {scoreTrendBuckets.some((b) => b.attemptCount > 0) ? (
                 <DoubleBezel innerClassName="space-y-2 p-4">
                   <h3 className="text-sm font-medium text-[var(--color-text-primary)]">
                     Score trend
@@ -488,7 +489,7 @@ export default function AdminStudentsPage() {
                   <div className="h-44 w-full">
                     <ResponsiveContainer width="100%" height="100%">
                       <LineChart
-                        data={summary.scoreTrend.buckets}
+                        data={scoreTrendBuckets}
                         margin={{ top: 8, right: 12, left: -20, bottom: 0 }}
                       >
                         <CartesianGrid

@@ -680,8 +680,10 @@ export interface AdminStudentSummaryDto {
   recentAttempts: AdminStudentAttemptDto[];
   mocks: AdminStudentMockDto[];
   errorTaxonomy: ErrorTaxonomyDto;
-  scoreTrend: MetricTrendResponse<ScoreTrendBucket>;
-  studyTime: MetricTrendResponse<StudyTimeBucket>;
+  // AdminStudentSummaryDto sends bare lists (List<ScoreTrendDto> /
+  // List<StudyTimeDto>), not the MetricTrendResponse wrapper used by /analytics.
+  scoreTrend: ScoreTrendBucket[];
+  studyTime: StudyTimeBucket[];
   fromUtc: string;
   toUtc: string;
 }
