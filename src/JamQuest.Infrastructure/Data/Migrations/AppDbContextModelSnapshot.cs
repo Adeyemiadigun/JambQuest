@@ -16,7 +16,7 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
     // If you encounter a merge conflict in the line below, it means you need to
     // discard one of the migration branches and recreate its migrations on top of
     // the other branch. See https://aka.ms/efcore-docs-migrations-conflicts for more info.
-    public override string LastMigrationId => "20261209174948_AddUserLastActiveAt";
+    public override string LastMigrationId => "20261212171840_AddAiStudyNotes";
 
     protected override void BuildModel(ModelBuilder modelBuilder)
     {
@@ -550,6 +550,133 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
                 b.ToTable("RefreshTokens");
             });
 
+        modelBuilder.Entity("JamQuest.Domain.Entities.StudentSavedStudyNote", b =>
+            {
+                var id = b.Property<int>("Id")
+                    .ValueGeneratedOnAdd()
+                    .HasColumnType("integer");
+
+                NpgsqlPropertyBuilderExtensions.UseIdentityByDefaultColumn(id);
+
+                b.Property<DateTime>("CreatedAtUtc")
+                    .HasColumnType("timestamp with time zone");
+
+                b.Property<int>("TopicId")
+                    .HasColumnType("integer");
+
+                b.Property<int>("UserId")
+                    .HasColumnType("integer");
+
+                b.HasKey("Id");
+
+                b.HasIndex("TopicId");
+
+                b.HasIndex("UserId", "CreatedAtUtc")
+                    .IsDescending(false, true);
+
+                b.HasIndex("UserId", "TopicId")
+                    .IsUnique();
+
+                b.ToTable("StudentSavedStudyNotes");
+            });
+
+        modelBuilder.Entity("JamQuest.Domain.Entities.StudentStudyNote", b =>
+            {
+                var id = b.Property<int>("Id")
+                    .ValueGeneratedOnAdd()
+                    .HasColumnType("integer");
+
+                NpgsqlPropertyBuilderExtensions.UseIdentityByDefaultColumn(id);
+
+                b.Property<int?>("AiGrade")
+                    .HasColumnType("integer");
+
+                b.Property<string>("AiGradeBreakdownJson")
+                    .HasMaxLength(2000)
+                    .HasColumnType("character varying(2000)");
+
+                b.Property<DateTime?>("CompletedAtUtc")
+                    .HasColumnType("timestamp with time zone");
+
+                b.Property<string>("Content")
+                    .IsRequired()
+                    .HasMaxLength(10000)
+                    .HasColumnType("character varying(10000)");
+
+                b.Property<DateTime>("CreatedAtUtc")
+                    .HasColumnType("timestamp with time zone");
+
+                b.Property<string>("ErrorMessage")
+                    .HasMaxLength(2000)
+                    .HasColumnType("character varying(2000)");
+
+                b.Property<string>("GeneratorModel")
+                    .HasMaxLength(100)
+                    .HasColumnType("character varying(100)");
+
+                b.Property<string>("KeyConcepts")
+                    .HasMaxLength(4000)
+                    .HasColumnType("character varying(4000)");
+
+                b.Property<string>("KeyFormulas")
+                    .HasMaxLength(2000)
+                    .HasColumnType("character varying(2000)");
+
+                b.Property<string>("PromptVersion")
+                    .HasMaxLength(50)
+                    .HasColumnType("character varying(50)");
+
+                b.Property<string>("Status")
+                    .IsRequired()
+                    .HasMaxLength(20)
+                    .HasColumnType("character varying(20)");
+
+                b.Property<string>("SuggestedSearchQuery")
+                    .HasMaxLength(200)
+                    .HasColumnType("character varying(200)");
+
+                b.Property<string>("SuggestedVideosJson")
+                    .HasMaxLength(4000)
+                    .HasColumnType("character varying(4000)");
+
+                b.Property<string>("Title")
+                    .IsRequired()
+                    .HasMaxLength(200)
+                    .HasColumnType("character varying(200)");
+
+                b.Property<int>("TopicId")
+                    .HasColumnType("integer");
+
+                b.Property<DateTime>("UpdatedAtUtc")
+                    .HasColumnType("timestamp with time zone");
+
+                b.Property<int>("UserId")
+                    .HasColumnType("integer");
+
+                b.Property<string>("VerifierModel")
+                    .HasMaxLength(100)
+                    .HasColumnType("character varying(100)");
+
+                b.Property<string>("VideoUrl")
+                    .HasMaxLength(500)
+                    .HasColumnType("character varying(500)");
+
+                b.Property<string>("WorkedExample")
+                    .HasMaxLength(4000)
+                    .HasColumnType("character varying(4000)");
+
+                b.HasKey("Id");
+
+                b.HasIndex("TopicId");
+
+                b.HasIndex("UserId", "CreatedAtUtc")
+                    .IsDescending(false, true);
+
+                b.HasIndex("UserId", "TopicId");
+
+                b.ToTable("StudentStudyNotes");
+            });
+
         modelBuilder.Entity("JamQuest.Domain.Entities.StudentTopicInsight", b =>
             {
                 var id = b.Property<int>("Id")
@@ -602,6 +729,13 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
 
                 NpgsqlPropertyBuilderExtensions.UseIdentityByDefaultColumn(id);
 
+                b.Property<int?>("AiGrade")
+                    .HasColumnType("integer");
+
+                b.Property<string>("AiGradeBreakdownJson")
+                    .HasMaxLength(2000)
+                    .HasColumnType("character varying(2000)");
+
                 b.Property<string>("Content")
                     .IsRequired()
                     .HasMaxLength(10000)
@@ -609,6 +743,13 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
 
                 b.Property<DateTime>("CreatedAt")
                     .HasColumnType("timestamp with time zone");
+
+                b.Property<DateTime?>("GeneratedAtUtc")
+                    .HasColumnType("timestamp with time zone");
+
+                b.Property<string>("GeneratorModel")
+                    .HasMaxLength(100)
+                    .HasColumnType("character varying(100)");
 
                 b.Property<bool>("IsAiGenerated")
                     .HasColumnType("boolean");
@@ -621,6 +762,28 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
                     .HasMaxLength(2000)
                     .HasColumnType("character varying(2000)");
 
+                b.Property<string>("PromptVersion")
+                    .HasMaxLength(50)
+                    .HasColumnType("character varying(50)");
+
+                b.Property<DateTime?>("PublishedAtUtc")
+                    .HasColumnType("timestamp with time zone");
+
+                b.Property<string>("Status")
+                    .IsRequired()
+                    .ValueGeneratedOnAdd()
+                    .HasMaxLength(20)
+                    .HasColumnType("character varying(20)")
+                    .HasDefaultValue("published");
+
+                b.Property<string>("SuggestedSearchQuery")
+                    .HasMaxLength(200)
+                    .HasColumnType("character varying(200)");
+
+                b.Property<string>("SuggestedVideosJson")
+                    .HasMaxLength(4000)
+                    .HasColumnType("character varying(4000)");
+
                 b.Property<string>("Title")
                     .IsRequired()
                     .HasMaxLength(200)
@@ -631,6 +794,10 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
 
                 b.Property<DateTime>("UpdatedAt")
                     .HasColumnType("timestamp with time zone");
+
+                b.Property<string>("VerifierModel")
+                    .HasMaxLength(100)
+                    .HasColumnType("character varying(100)");
 
                 b.Property<string>("VideoUrl")
                     .HasMaxLength(500)
@@ -646,6 +813,61 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
                     .IsUnique();
 
                 b.ToTable("StudyNotes");
+            });
+
+        modelBuilder.Entity("JamQuest.Domain.Entities.StudyNoteGenerationJob", b =>
+            {
+                b.Property<Guid>("Id")
+                    .ValueGeneratedOnAdd()
+                    .HasColumnType("uuid");
+
+                b.Property<int>("AttemptCount")
+                    .HasColumnType("integer");
+
+                b.Property<DateTime?>("CompletedAtUtc")
+                    .HasColumnType("timestamp with time zone");
+
+                b.Property<DateTime>("EnqueuedAtUtc")
+                    .HasColumnType("timestamp with time zone");
+
+                b.Property<string>("Error")
+                    .HasMaxLength(2000)
+                    .HasColumnType("character varying(2000)");
+
+                b.Property<int?>("FinalScore")
+                    .HasColumnType("integer");
+
+                b.Property<string>("Kind")
+                    .IsRequired()
+                    .HasMaxLength(20)
+                    .HasColumnType("character varying(20)");
+
+                b.Property<int>("RequestedByUserId")
+                    .HasColumnType("integer");
+
+                b.Property<DateTime?>("StartedAtUtc")
+                    .HasColumnType("timestamp with time zone");
+
+                b.Property<string>("Status")
+                    .IsRequired()
+                    .HasMaxLength(20)
+                    .HasColumnType("character varying(20)");
+
+                b.Property<int?>("StudentStudyNoteId")
+                    .HasColumnType("integer");
+
+                b.Property<int>("TopicId")
+                    .HasColumnType("integer");
+
+                b.HasKey("Id");
+
+                b.HasIndex("RequestedByUserId", "EnqueuedAtUtc");
+
+                b.HasIndex("Status", "EnqueuedAtUtc");
+
+                b.HasIndex("TopicId", "Kind", "Status");
+
+                b.ToTable("StudyNoteGenerationJobs");
             });
 
         modelBuilder.Entity("JamQuest.Domain.Entities.Subject", b =>
@@ -1155,6 +1377,44 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
                     .HasForeignKey("UserId")
                     .OnDelete(DeleteBehavior.Cascade)
                     .IsRequired();
+
+                b.Navigation("User");
+            });
+
+        modelBuilder.Entity("JamQuest.Domain.Entities.StudentSavedStudyNote", b =>
+            {
+                b.HasOne("JamQuest.Domain.Entities.Topic", "Topic")
+                    .WithMany()
+                    .HasForeignKey("TopicId")
+                    .OnDelete(DeleteBehavior.Cascade)
+                    .IsRequired();
+
+                b.HasOne("JamQuest.Domain.Entities.User", "User")
+                    .WithMany()
+                    .HasForeignKey("UserId")
+                    .OnDelete(DeleteBehavior.Cascade)
+                    .IsRequired();
+
+                b.Navigation("Topic");
+
+                b.Navigation("User");
+            });
+
+        modelBuilder.Entity("JamQuest.Domain.Entities.StudentStudyNote", b =>
+            {
+                b.HasOne("JamQuest.Domain.Entities.Topic", "Topic")
+                    .WithMany()
+                    .HasForeignKey("TopicId")
+                    .OnDelete(DeleteBehavior.Cascade)
+                    .IsRequired();
+
+                b.HasOne("JamQuest.Domain.Entities.User", "User")
+                    .WithMany()
+                    .HasForeignKey("UserId")
+                    .OnDelete(DeleteBehavior.Cascade)
+                    .IsRequired();
+
+                b.Navigation("Topic");
 
                 b.Navigation("User");
             });

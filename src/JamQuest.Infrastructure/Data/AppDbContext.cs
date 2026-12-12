@@ -30,6 +30,9 @@ public class AppDbContext : DbContext
     public DbSet<TopicPrerequisite> TopicPrerequisites => Set<TopicPrerequisite>();
     public DbSet<AttemptAnswerErrorTag> AttemptAnswerErrorTags => Set<AttemptAnswerErrorTag>();
     public DbSet<QuestionModelJob> QuestionModelJobs => Set<QuestionModelJob>();
+    public DbSet<StudentStudyNote> StudentStudyNotes => Set<StudentStudyNote>();
+    public DbSet<StudyNoteGenerationJob> StudyNoteGenerationJobs => Set<StudyNoteGenerationJob>();
+    public DbSet<StudentSavedStudyNote> StudentSavedStudyNotes => Set<StudentSavedStudyNote>();
 
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
