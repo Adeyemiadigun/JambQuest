@@ -15,7 +15,8 @@ public class RequestPersonalStudyNoteCommandValidator : AbstractValidator<Reques
 
 /// <summary>
 /// Student request for a personal version of a topic note. Rule order:
-/// not configured fails fast; a still-processing latest note is returned
+/// not configured fails fast; a nonexistent topic is a 404
+/// (<c>EntityNotFoundException</c>) before any insert; a still-processing latest note is returned
 /// idempotently; a ready latest note inside the cooldown is returned; the
 /// per-student and global daily caps fail next; otherwise a new processing
 /// note is created, committed, and its personal generation job enqueued
@@ -28,6 +29,7 @@ public class RequestPersonalStudyNoteCommandHandler(
     IStudentStudyNoteRepository studentStudyNoteRepository,
     IStudyNoteGenerationJobRepository generationJobRepository,
     IStudyNoteGenerationJobQueue jobQueue,
+    ITopicPrerequisiteRepository topicPrerequisiteRepository,
     IUnitOfWork unitOfWork,
     AiStudyNotesOptions options) : IRequestHandler<RequestPersonalStudyNoteCommand, StudentStudyNoteDto>
 {
@@ -39,6 +41,9 @@ public class RequestPersonalStudyNoteCommandHandler(
                 "AiNotConfigured",
                 "AI study-note generation is not configured. Enable AiStudyNotes and configure the Gemini API key and generator/verifier models.");
         }
+
+        if (!await topicPrerequisiteRepository.TopicExistsAsync(command.TopicId, ct))
+            throw new EntityNotFoundException("Topic", command.TopicId);
 
         var utcNow = DateTime.UtcNow;
         var latest = await studentStudyNoteRepository.GetLatestForTopicAsync(command.UserId, command.TopicId, ct);

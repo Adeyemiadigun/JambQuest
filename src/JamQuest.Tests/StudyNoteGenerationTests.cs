@@ -1043,6 +1043,7 @@ public sealed class PersonalStudyNoteApiTests
     private const int OtherUser = 10;
     private const int NoteId = 321;
     private const int CreatedNoteId = 777;
+    private const int MissingTopicId = 999;
     private const string GenericError = "AI generation failed. Please try again later.";
 
     [Fact]
@@ -1068,6 +1069,29 @@ public sealed class PersonalStudyNoteApiTests
             Times.Never);
         harness.StudentNotes.Verify(
             m => m.AddAsync(It.IsAny<StudentStudyNote>(), It.IsAny<CancellationToken>()), Times.Never);
+    }
+
+    [Fact]
+    public async Task RequestPersonal_MissingTopic_ThrowsEntityNotFoundBeforeAnyInsert()
+    {
+        var harness = new PersonalApiHarness();
+        harness.Topics
+            .Setup(m => m.TopicExistsAsync(MissingTopicId, It.IsAny<CancellationToken>()))
+            .ReturnsAsync(false);
+
+        var act = () => harness.RequestHandler().Handle(
+            new RequestPersonalStudyNoteCommand(StudentUser, MissingTopicId), CancellationToken.None);
+
+        await act.Should().ThrowAsync<EntityNotFoundException>();
+        harness.StudentNotes.Verify(
+            m => m.GetLatestForTopicAsync(It.IsAny<int>(), It.IsAny<int>(), It.IsAny<CancellationToken>()),
+            Times.Never);
+        harness.StudentNotes.Verify(
+            m => m.AddAsync(It.IsAny<StudentStudyNote>(), It.IsAny<CancellationToken>()), Times.Never);
+        harness.Queue.Verify(
+            m => m.EnqueueAsync(It.IsAny<string>(), It.IsAny<int>(), It.IsAny<int>(), It.IsAny<int?>(), It.IsAny<CancellationToken>()),
+            Times.Never);
+        harness.UnitOfWork.Verify(m => m.CommitAsync(It.IsAny<CancellationToken>()), Times.Never);
     }
 
     [Fact]
@@ -1558,6 +1582,26 @@ public sealed class PersonalStudyNoteApiTests
     }
 
     [Fact]
+    public async Task Save_MissingTopic_ThrowsEntityNotFoundBeforeAnyInsert()
+    {
+        var harness = new PersonalApiHarness();
+        harness.Topics
+            .Setup(m => m.TopicExistsAsync(MissingTopicId, It.IsAny<CancellationToken>()))
+            .ReturnsAsync(false);
+
+        var act = () => harness.SaveHandler().Handle(
+            new SaveStudyNoteCommand(StudentUser, MissingTopicId, Saved: true), CancellationToken.None);
+
+        await act.Should().ThrowAsync<EntityNotFoundException>();
+        harness.StudyNotes.Verify(
+            m => m.IsSavedAsync(It.IsAny<int>(), It.IsAny<int>(), It.IsAny<CancellationToken>()),
+            Times.Never);
+        harness.StudyNotes.Verify(
+            m => m.SaveAsync(It.IsAny<StudentSavedStudyNote>(), It.IsAny<CancellationToken>()), Times.Never);
+        harness.UnitOfWork.Verify(m => m.CommitAsync(It.IsAny<CancellationToken>()), Times.Never);
+    }
+
+    [Fact]
     public async Task GetLibrary_ComposesPersonalAndSavedNewestFirstAndExcludesSavedUnpublished()
     {
         var harness = new PersonalApiHarness();
@@ -1624,6 +1668,36 @@ public sealed class PersonalStudyNoteApiTests
         result[1].Title.Should().Be("Motion Basics");
         result[1].Status.Should().Be(StudentStudyNoteStatus.Ready);
         result[1].UpdatedAtUtc.Should().Be(personalUpdated);
+    }
+
+    [Fact]
+    public async Task GetLibrary_ProcessingWithTerminalJob_ReconcilesToFailedAndReturnsFailed()
+    {
+        var harness = new PersonalApiHarness();
+        var orphan = ProcessingNote();
+        SetupTracked(harness, orphan);
+        harness.Jobs
+            .Setup(m => m.GetByStudentStudyNoteIdAsync(NoteId, It.IsAny<CancellationToken>()))
+            .ReturnsAsync(JobFor(orphan, StudyNoteJobStatus.Failed));
+        harness.StudentNotes
+            .Setup(m => m.GetMineAsync(StudentUser, 1, 100, It.IsAny<CancellationToken>()))
+            .ReturnsAsync(new PagedResult<StudentStudyNote>([orphan], 1, 100, 1, 1));
+        harness.StudyNotes
+            .Setup(m => m.GetSavedTopicsAsync(StudentUser, It.IsAny<CancellationToken>()))
+            .ReturnsAsync(new List<(int TopicId, string TopicName, string SubjectName)>());
+
+        var result = await harness.LibraryHandler().Handle(
+            new GetStudyNoteLibraryQuery(StudentUser), CancellationToken.None);
+
+        result.Should().HaveCount(1);
+        result[0].Kind.Should().Be("personal");
+        result[0].NoteId.Should().Be(NoteId);
+        result[0].Status.Should().Be(StudentStudyNoteStatus.Failed);
+        // RevisionLibraryItemDto carries no error text; the generic user-safe
+        // message lands on the reconciled (tracked) note entity instead.
+        orphan.Status.Should().Be(StudentStudyNoteStatus.Failed);
+        orphan.ErrorMessage.Should().Be(GenericError);
+        harness.UnitOfWork.Verify(m => m.CommitAsync(It.IsAny<CancellationToken>()), Times.Once);
     }
 
     [Fact]
@@ -1741,6 +1815,7 @@ public sealed class PersonalStudyNoteApiTests
             Jobs = new Mock<IStudyNoteGenerationJobRepository>();
             Queue = new Mock<IStudyNoteGenerationJobQueue>();
             StudyNotes = new Mock<IStudyNoteRepository>();
+            Topics = new Mock<ITopicPrerequisiteRepository>();
             UnitOfWork = new Mock<IUnitOfWork>();
             Options = new AiStudyNotesOptions
             {
@@ -1758,6 +1833,9 @@ public sealed class PersonalStudyNoteApiTests
             };
 
             UnitOfWork.Setup(m => m.CommitAsync(It.IsAny<CancellationToken>())).ReturnsAsync(1);
+            Topics
+                .Setup(m => m.TopicExistsAsync(It.IsAny<int>(), It.IsAny<CancellationToken>()))
+                .ReturnsAsync(true);
             StudentNotes
                 .Setup(m => m.CountCreatedSinceAsync(It.IsAny<int>(), It.IsAny<DateTime>(), It.IsAny<CancellationToken>()))
                 .ReturnsAsync(0);
@@ -1787,13 +1865,14 @@ public sealed class PersonalStudyNoteApiTests
         public Mock<IStudyNoteGenerationJobRepository> Jobs { get; }
         public Mock<IStudyNoteGenerationJobQueue> Queue { get; }
         public Mock<IStudyNoteRepository> StudyNotes { get; }
+        public Mock<ITopicPrerequisiteRepository> Topics { get; }
         public Mock<IUnitOfWork> UnitOfWork { get; }
         public AiStudyNotesOptions Options { get; }
         public StudentStudyNote? AddedNote { get; private set; }
         public StudentSavedStudyNote? AddedSave { get; private set; }
 
         public RequestPersonalStudyNoteCommandHandler RequestHandler() =>
-            new(StudentNotes.Object, Jobs.Object, Queue.Object, UnitOfWork.Object, Options);
+            new(StudentNotes.Object, Jobs.Object, Queue.Object, Topics.Object, UnitOfWork.Object, Options);
 
         public GetMyStudyNoteQueryHandler GetMyStudyNoteHandler() =>
             new(StudentNotes.Object, Jobs.Object, UnitOfWork.Object);
@@ -1802,9 +1881,9 @@ public sealed class PersonalStudyNoteApiTests
             new(StudentNotes.Object, Jobs.Object, UnitOfWork.Object);
 
         public SaveStudyNoteCommandHandler SaveHandler() =>
-            new(StudyNotes.Object, UnitOfWork.Object);
+            new(StudyNotes.Object, Topics.Object, UnitOfWork.Object);
 
         public GetStudyNoteLibraryQueryHandler LibraryHandler() =>
-            new(StudentNotes.Object, StudyNotes.Object);
+            new(StudentNotes.Object, StudyNotes.Object, Jobs.Object, UnitOfWork.Object);
     }
 }

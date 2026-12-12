@@ -19,10 +19,15 @@ public class GetStudyNoteLibraryQueryValidator : AbstractValidator<GetStudyNoteL
 /// published lookup is repeated here so a topic saved before publication (or
 /// unpublished since) stays out. Merged newest-first by each item's
 /// <c>UpdatedAtUtc</c> (personal note update stamp, or the shared note's).
+/// Processing personal items are reconciled against their generation jobs
+/// first (Task 6 I1, same helper as RequestPersonal/mine reads) so an
+/// orphaned note surfaces as failed instead of a stuck processing chip.
 /// </summary>
 public class GetStudyNoteLibraryQueryHandler(
     IStudentStudyNoteRepository studentStudyNoteRepository,
-    IStudyNoteRepository studyNoteRepository) : IRequestHandler<GetStudyNoteLibraryQuery, IReadOnlyList<RevisionLibraryItemDto>>
+    IStudyNoteRepository studyNoteRepository,
+    IStudyNoteGenerationJobRepository generationJobRepository,
+    IUnitOfWork unitOfWork) : IRequestHandler<GetStudyNoteLibraryQuery, IReadOnlyList<RevisionLibraryItemDto>>
 {
     private const int PersonalPageSize = 100;
 
@@ -33,17 +38,25 @@ public class GetStudyNoteLibraryQueryHandler(
 
         var items = new List<RevisionLibraryItemDto>(personal.Items.Count + savedTopics.Count);
 
+        var utcNow = DateTime.UtcNow;
         foreach (var note in personal.Items)
         {
+            var reconciled = await PersonalStudyNoteReconciliation.ReconcileIfOrphanedAsync(
+                note, studentStudyNoteRepository, generationJobRepository, unitOfWork, utcNow, ct);
+            var effective = reconciled ?? note;
+
+            // Topic/subject names come from the listed note (GetMineAsync
+            // includes them); the reconciled tracked entity may not carry
+            // those navigations, so only its status/title/stamp are taken.
             items.Add(new RevisionLibraryItemDto(
                 "personal",
                 note.TopicId,
                 note.Topic?.Name ?? string.Empty,
                 note.Topic?.Subject?.Name ?? string.Empty,
-                note.Id,
-                note.Title,
-                note.Status,
-                note.UpdatedAtUtc));
+                effective.Id,
+                effective.Title,
+                effective.Status,
+                effective.UpdatedAtUtc));
         }
 
         foreach (var saved in savedTopics)

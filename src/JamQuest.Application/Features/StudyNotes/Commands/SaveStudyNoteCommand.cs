@@ -18,13 +18,19 @@ public class SaveStudyNoteCommandValidator : AbstractValidator<SaveStudyNoteComm
 /// the save once the note is published. Both directions are idempotent:
 /// saving an already-saved topic is a no-op (the (UserId, TopicId) unique
 /// index is the backstop), and unsaving an unsaved topic still completes.
+/// A nonexistent topic is a 404 (<c>EntityNotFoundException</c>) before any
+/// insert, rather than a downstream FK failure.
 /// </summary>
 public class SaveStudyNoteCommandHandler(
     IStudyNoteRepository studyNoteRepository,
+    ITopicPrerequisiteRepository topicPrerequisiteRepository,
     IUnitOfWork unitOfWork) : IRequestHandler<SaveStudyNoteCommand>
 {
     public async Task Handle(SaveStudyNoteCommand command, CancellationToken ct)
     {
+        if (!await topicPrerequisiteRepository.TopicExistsAsync(command.TopicId, ct))
+            throw new EntityNotFoundException("Topic", command.TopicId);
+
         if (command.Saved)
         {
             if (await studyNoteRepository.IsSavedAsync(command.UserId, command.TopicId, ct))
