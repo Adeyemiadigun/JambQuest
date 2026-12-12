@@ -1,5 +1,6 @@
 using JamQuest.Application.Features.Auth.Interfaces;
 using JamQuest.Application.Interfaces;
+using JamQuest.Application.Options;
 using JamQuest.Domain.Services;
 using JamQuest.Infrastructure.Data;
 using JamQuest.Infrastructure.Options;
@@ -36,6 +37,9 @@ public static class DependencyInjection
 
         services.AddOptions<NvidiaOptions>()
             .Bind(configuration.GetSection(NvidiaOptions.SectionName));
+
+        services.AddOptions<AiStudyNotesOptions>()
+            .Bind(configuration.GetSection(AiStudyNotesOptions.SectionName));
 
         services.AddOptions<CloudinaryOptions>()
             .Bind(configuration.GetSection(CloudinaryOptions.SectionName));
@@ -88,6 +92,10 @@ public static class DependencyInjection
         services.AddHttpClient<IAiEmbeddingService, NvidiaEmbeddingService>(client =>
         {
             client.Timeout = TimeSpan.FromSeconds(60);
+        });
+        services.AddHttpClient<IStudyNoteAiService, GeminiStudyNoteAiService>(client =>
+        {
+            client.Timeout = TimeSpan.FromSeconds(120);
         });
         services.AddHttpClient<IImageStorageService, CloudinaryImageStorageService>(client =>
         {
