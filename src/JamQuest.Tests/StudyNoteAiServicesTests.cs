@@ -164,6 +164,267 @@ public class StudyNoteAiServicesTests
         }
     }
 
+    [Fact]
+    public async Task SearchAsync_ValidResponses_ReturnsCandidateWithParsedDurationAndChannel()
+    {
+        var handler = new YouTubeFakeHandler(
+            BuildYouTubeSearchJson(("abc123_-XYZ", "Motion lecture", "Search Channel")),
+            BuildYouTubeVideosJson(("abc123_-XYZ", "Motion lecture", "Physics Channel", "PT12M30S", false)));
+        var service = CreateYouTubeService(handler);
+
+        var results = await service.SearchAsync("Physics Motion JAMB past questions explained");
+
+        results.Should().ContainSingle();
+        var candidate = results[0];
+        candidate.Title.Should().Be("Motion lecture");
+        candidate.Url.Should().Be("https://www.youtube.com/watch?v=abc123_-XYZ");
+        candidate.Channel.Should().Be("Physics Channel");
+        candidate.DurationSeconds.Should().Be(750);
+
+        handler.CallCount.Should().Be(2);
+        var searchUri = handler.RequestUris[0];
+        searchUri.AbsolutePath.Should().EndWith("/youtube/v3/search");
+        GetQueryParameter(searchUri, "part").Should().Be("snippet");
+        GetQueryParameter(searchUri, "type").Should().Be("video");
+        GetQueryParameter(searchUri, "maxResults").Should().Be("8");
+        GetQueryParameter(searchUri, "q").Should().Be("Physics Motion JAMB past questions explained");
+        GetQueryParameter(searchUri, "key").Should().Be("test-youtube-key");
+
+        var videosUri = handler.RequestUris[1];
+        videosUri.AbsolutePath.Should().EndWith("/youtube/v3/videos");
+        GetQueryParameter(videosUri, "part").Should().Be("contentDetails,snippet");
+        GetQueryParameter(videosUri, "id").Should().Be("abc123_-XYZ");
+        GetQueryParameter(videosUri, "key").Should().Be("test-youtube-key");
+    }
+
+    [Fact]
+    public async Task SearchAsync_FiltersLiveAndShorts_OrdersInRangeFirstThenRelevance_AndCapsAtThree()
+    {
+        var handler = new YouTubeFakeHandler(
+            BuildYouTubeSearchJson(
+                ("v_long", "Very long lecture", "Channel A"),
+                ("v_short", "Short clip", "Channel B"),
+                ("v_live", "Live stream", "Channel C"),
+                ("v_good1", "Good lecture one", "Channel D"),
+                ("v_good2", "Good lecture two", "Channel E"),
+                ("v_good3", "Good lecture three", "Channel F"),
+                ("v_good4", "Good lecture four", "Channel G")),
+            BuildYouTubeVideosJson(
+                ("v_long", "Very long lecture", "Channel A", "PT40M", false),
+                ("v_short", "Short clip", "Channel B", "PT0M45S", false),
+                ("v_live", "Live stream", "Channel C", "PT12M", true),
+                ("v_good1", "Good lecture one", "Channel D", "PT12M30S", false),
+                ("v_good2", "Good lecture two", "Channel E", "PT5M", false),
+                ("v_good3", "Good lecture three", "Channel F", "PT10M", false),
+                ("v_good4", "Good lecture four", "Channel G", "PT8M", false)));
+        var service = CreateYouTubeService(handler);
+
+        var results = await service.SearchAsync("Physics Motion JAMB explained");
+
+        // Short (45s) and live are dropped; in-range (180-1800s) videos come first
+        // in search-relevance order, ahead of the 40-minute video; capped at 3.
+        results.Select(r => r.Url).Should().Equal(
+            "https://www.youtube.com/watch?v=v_good1",
+            "https://www.youtube.com/watch?v=v_good2",
+            "https://www.youtube.com/watch?v=v_good3");
+        results.Select(r => r.DurationSeconds).Should().Equal(750, 300, 600);
+    }
+
+    [Fact]
+    public async Task SearchAsync_NoApiKey_ReturnsEmptyAndMakesNoHttpCalls()
+    {
+        var originalKey = Environment.GetEnvironmentVariable("YOUTUBE_API_KEY");
+        Environment.SetEnvironmentVariable("YOUTUBE_API_KEY", null);
+        try
+        {
+            var handler = new YouTubeFakeHandler(
+                BuildYouTubeSearchJson(("abc123", "Motion lecture", "Physics Channel")),
+                BuildYouTubeVideosJson(("abc123", "Motion lecture", "Physics Channel", "PT12M30S", false)));
+            var service = CreateYouTubeService(handler, new AiStudyNotesOptions
+            {
+                Enabled = true,
+                GeminiApiKey = ApiKey,
+                YouTubeApiKey = null,
+                GeneratorModel = GeneratorModel,
+                VerifierModel = VerifierModel
+            });
+
+            var results = await service.SearchAsync("Physics Motion JAMB explained");
+
+            results.Should().BeEmpty();
+            handler.CallCount.Should().Be(0);
+        }
+        finally
+        {
+            Environment.SetEnvironmentVariable("YOUTUBE_API_KEY", originalKey);
+        }
+    }
+
+    [Fact]
+    public async Task SearchAsync_UsesEnvironmentApiKeyWhenOptionMissing()
+    {
+        var originalKey = Environment.GetEnvironmentVariable("YOUTUBE_API_KEY");
+        Environment.SetEnvironmentVariable("YOUTUBE_API_KEY", "test-youtube-env-key");
+        try
+        {
+            var handler = new YouTubeFakeHandler(
+                BuildYouTubeSearchJson(("abc123", "Motion lecture", "Physics Channel")),
+                BuildYouTubeVideosJson(("abc123", "Motion lecture", "Physics Channel", "PT12M30S", false)));
+            var service = CreateYouTubeService(handler, new AiStudyNotesOptions
+            {
+                Enabled = true,
+                GeminiApiKey = ApiKey,
+                YouTubeApiKey = null,
+                GeneratorModel = GeneratorModel,
+                VerifierModel = VerifierModel
+            });
+
+            var results = await service.SearchAsync("Physics Motion JAMB explained");
+
+            results.Should().ContainSingle();
+            GetQueryParameter(handler.RequestUris[0], "key").Should().Be("test-youtube-env-key");
+        }
+        finally
+        {
+            Environment.SetEnvironmentVariable("YOUTUBE_API_KEY", originalKey);
+        }
+    }
+
+    [Fact]
+    public async Task SearchAsync_Http403_ReturnsEmptyAndDoesNotThrow()
+    {
+        var handler = new YouTubeFakeHandler(
+            searchBody: "{}",
+            videosBody: "{}",
+            searchStatus: HttpStatusCode.Forbidden);
+        var service = CreateYouTubeService(handler);
+
+        var act = () => service.SearchAsync("Physics Motion JAMB explained");
+
+        var resultsAwaited = await act.Should().NotThrowAsync();
+        resultsAwaited.Subject.Should().BeEmpty();
+        handler.CallCount.Should().Be(1);
+    }
+
+    [Theory]
+    [InlineData("https://www.youtube.com/watch?v=abc123")]
+    [InlineData("www.youtube.com/watch?v=abc123")]
+    [InlineData("https://youtu.be/abc123")]
+    public async Task SearchAsync_UrlShapedQuery_ReturnsEmptyAndMakesNoHttpCalls(string query)
+    {
+        var handler = new YouTubeFakeHandler(
+            BuildYouTubeSearchJson(("abc123", "Motion lecture", "Physics Channel")),
+            BuildYouTubeVideosJson(("abc123", "Motion lecture", "Physics Channel", "PT12M30S", false)));
+        var service = CreateYouTubeService(handler);
+
+        var results = await service.SearchAsync(query);
+
+        results.Should().BeEmpty();
+        handler.CallCount.Should().Be(0);
+    }
+
+    [Fact]
+    public async Task SearchAsync_QueryLongerThan100Chars_TruncatesQueryTo100Chars()
+    {
+        var longQuery = string.Concat(Enumerable.Repeat("Physics Motion ", 12)).Trim(); // 179 chars
+        longQuery.Length.Should().BeGreaterThan(100);
+        var handler = new YouTubeFakeHandler(
+            BuildYouTubeSearchJson(("abc123", "Motion lecture", "Physics Channel")),
+            BuildYouTubeVideosJson(("abc123", "Motion lecture", "Physics Channel", "PT12M30S", false)));
+        var service = CreateYouTubeService(handler);
+
+        var results = await service.SearchAsync(longQuery);
+
+        results.Should().ContainSingle();
+        var sentQuery = GetQueryParameter(handler.RequestUris[0], "q");
+        sentQuery.Should().HaveLength(100);
+        sentQuery.Should().Be(longQuery[..100]);
+    }
+
+    [Fact]
+    public async Task SearchAsync_WhitespaceQuery_ReturnsEmptyAndMakesNoHttpCalls()
+    {
+        var handler = new YouTubeFakeHandler(
+            BuildYouTubeSearchJson(("abc123", "Motion lecture", "Physics Channel")),
+            BuildYouTubeVideosJson(("abc123", "Motion lecture", "Physics Channel", "PT12M30S", false)));
+        var service = CreateYouTubeService(handler);
+
+        var results = await service.SearchAsync("   ");
+
+        results.Should().BeEmpty();
+        handler.CallCount.Should().Be(0);
+    }
+
+    private static YouTubeSearchService CreateYouTubeService(YouTubeFakeHandler handler, AiStudyNotesOptions? options = null) =>
+        new(
+            new HttpClient(handler),
+            Options.Create(options ?? new AiStudyNotesOptions
+            {
+                Enabled = true,
+                GeminiApiKey = ApiKey,
+                YouTubeApiKey = "test-youtube-key",
+                GeneratorModel = GeneratorModel,
+                VerifierModel = VerifierModel
+            }),
+            NullLogger<YouTubeSearchService>.Instance);
+
+    private static string? GetQueryParameter(Uri uri, string name)
+    {
+        var query = uri.Query.TrimStart('?');
+        foreach (var pair in query.Split('&', StringSplitOptions.RemoveEmptyEntries))
+        {
+            var parts = pair.Split('=', 2);
+            if (string.Equals(Uri.UnescapeDataString(parts[0]), name, StringComparison.Ordinal))
+                return parts.Length == 2 ? Uri.UnescapeDataString(parts[1]) : string.Empty;
+        }
+
+        return null;
+    }
+
+    private static string BuildYouTubeSearchJson(params (string Id, string Title, string Channel)[] items) =>
+        JsonSerializer.Serialize(new
+        {
+            items = items.Select(item => new Dictionary<string, object?>
+            {
+                ["id"] = new Dictionary<string, object?> { ["videoId"] = item.Id },
+                ["snippet"] = new Dictionary<string, object?>
+                {
+                    ["title"] = item.Title,
+                    ["channelTitle"] = item.Channel,
+                    ["liveBroadcastContent"] = "none"
+                }
+            }).ToArray()
+        });
+
+    private static string BuildYouTubeVideosJson(
+        params (string Id, string Title, string Channel, string Duration, bool Live)[] items) =>
+        JsonSerializer.Serialize(new
+        {
+            items = items.Select(item =>
+            {
+                var entry = new Dictionary<string, object?>
+                {
+                    ["id"] = item.Id,
+                    ["snippet"] = new Dictionary<string, object?>
+                    {
+                        ["title"] = item.Title,
+                        ["channelTitle"] = item.Channel,
+                        ["liveBroadcastContent"] = item.Live ? "live" : "none"
+                    },
+                    ["contentDetails"] = new Dictionary<string, object?> { ["duration"] = item.Duration }
+                };
+                if (item.Live)
+                {
+                    entry["liveStreamingDetails"] = new Dictionary<string, object?>
+                    {
+                        ["actualStartTime"] = "2026-12-12T10:00:00Z"
+                    };
+                }
+
+                return entry;
+            }).ToArray()
+        });
+
     private static GeminiStudyNoteAiService CreateService(RecordingHandler handler, AiStudyNotesOptions? options = null) =>
         new(
             new HttpClient(handler),
@@ -244,6 +505,43 @@ public class StudyNoteAiServicesTests
             {
                 Content = new StringContent(_responseBody, Encoding.UTF8, "application/json")
             };
+        }
+    }
+
+    private sealed class YouTubeFakeHandler : HttpMessageHandler
+    {
+        private readonly string _searchBody;
+        private readonly string _videosBody;
+        private readonly HttpStatusCode _searchStatus;
+        private readonly HttpStatusCode _videosStatus;
+
+        public YouTubeFakeHandler(
+            string searchBody,
+            string videosBody,
+            HttpStatusCode searchStatus = HttpStatusCode.OK,
+            HttpStatusCode videosStatus = HttpStatusCode.OK)
+        {
+            _searchBody = searchBody;
+            _videosBody = videosBody;
+            _searchStatus = searchStatus;
+            _videosStatus = videosStatus;
+        }
+
+        public List<Uri> RequestUris { get; } = [];
+        public int CallCount { get; private set; }
+
+        protected override Task<HttpResponseMessage> SendAsync(
+            HttpRequestMessage request,
+            CancellationToken cancellationToken)
+        {
+            CallCount++;
+            RequestUris.Add(request.RequestUri!);
+
+            var isSearch = request.RequestUri!.AbsolutePath.EndsWith("/search", StringComparison.OrdinalIgnoreCase);
+            return Task.FromResult(new HttpResponseMessage(isSearch ? _searchStatus : _videosStatus)
+            {
+                Content = new StringContent(isSearch ? _searchBody : _videosBody, Encoding.UTF8, "application/json")
+            });
         }
     }
 }

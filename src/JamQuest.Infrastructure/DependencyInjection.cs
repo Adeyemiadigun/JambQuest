@@ -97,6 +97,10 @@ public static class DependencyInjection
         {
             client.Timeout = TimeSpan.FromSeconds(120);
         });
+        services.AddHttpClient<IYoutubeSearchService, YouTubeSearchService>(client =>
+        {
+            client.Timeout = TimeSpan.FromSeconds(30);
+        });
         services.AddHttpClient<IImageStorageService, CloudinaryImageStorageService>(client =>
         {
             client.Timeout = TimeSpan.FromSeconds(60);

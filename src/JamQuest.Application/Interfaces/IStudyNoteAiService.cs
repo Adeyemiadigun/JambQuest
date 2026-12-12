@@ -73,3 +73,14 @@ public interface IStudyNoteAiService
         IReadOnlyList<VideoCandidate> videos,
         CancellationToken ct = default);
 }
+
+/// <summary>
+/// Real video search for study notes: returns at most 3 candidates, preferring
+/// 180–1800 second videos. Never throws for a missing API key or quota/HTTP
+/// errors — it returns an empty list so callers fall back to the stored search
+/// query link. URL-shaped queries are rejected the same way (empty list).
+/// </summary>
+public interface IYoutubeSearchService
+{
+    Task<IReadOnlyList<VideoCandidate>> SearchAsync(string query, CancellationToken ct = default);
+}
