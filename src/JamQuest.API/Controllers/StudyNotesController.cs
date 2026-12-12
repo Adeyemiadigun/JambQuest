@@ -31,6 +31,57 @@ public class StudyNotesController : JamQuestControllerBase
         return Ok(note);
     }
 
+    [HttpPost("topic/{topicId:int}/request-personal")]
+    [ProducesResponseType(typeof(StudentStudyNoteDto), StatusCodes.Status202Accepted)]
+    [ProducesResponseType(typeof(ValidationProblemDetails), StatusCodes.Status400BadRequest)]
+    public async Task<IActionResult> RequestPersonal([FromRoute] int topicId, CancellationToken ct) =>
+        Accepted(await _sender.Send(new RequestPersonalStudyNoteCommand(CurrentUserId, topicId), ct));
+
+    [HttpGet("mine")]
+    [ProducesResponseType(typeof(PagedResult<StudentStudyNoteDto>), StatusCodes.Status200OK)]
+    public async Task<IActionResult> GetMine(
+        [FromQuery] int page = 1,
+        [FromQuery] int pageSize = 20,
+        CancellationToken ct = default) =>
+        Ok(await _sender.Send(new GetMyStudyNotesQuery(CurrentUserId, page, pageSize), ct));
+
+    [HttpGet("mine/{noteId:int}")]
+    [ProducesResponseType(typeof(StudentStudyNoteDto), StatusCodes.Status200OK)]
+    [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status404NotFound)]
+    public async Task<IActionResult> GetMineById([FromRoute] int noteId, CancellationToken ct)
+    {
+        var note = await _sender.Send(new GetMyStudyNoteQuery(CurrentUserId, noteId), ct);
+        if (note is null)
+        {
+            return PersonalStudyNoteNotFound(noteId);
+        }
+
+        return Ok(note);
+    }
+
+    [HttpPost("topic/{topicId:int}/save")]
+    [ProducesResponseType(StatusCodes.Status204NoContent)]
+    [ProducesResponseType(typeof(ValidationProblemDetails), StatusCodes.Status400BadRequest)]
+    public async Task<IActionResult> Save([FromRoute] int topicId, CancellationToken ct)
+    {
+        await _sender.Send(new SaveStudyNoteCommand(CurrentUserId, topicId, Saved: true), ct);
+        return NoContent();
+    }
+
+    [HttpDelete("topic/{topicId:int}/save")]
+    [ProducesResponseType(StatusCodes.Status204NoContent)]
+    [ProducesResponseType(typeof(ValidationProblemDetails), StatusCodes.Status400BadRequest)]
+    public async Task<IActionResult> Unsave([FromRoute] int topicId, CancellationToken ct)
+    {
+        await _sender.Send(new SaveStudyNoteCommand(CurrentUserId, topicId, Saved: false), ct);
+        return NoContent();
+    }
+
+    [HttpGet("library")]
+    [ProducesResponseType(typeof(IReadOnlyList<RevisionLibraryItemDto>), StatusCodes.Status200OK)]
+    public async Task<IActionResult> GetLibrary(CancellationToken ct) =>
+        Ok(await _sender.Send(new GetStudyNoteLibraryQuery(CurrentUserId), ct));
+
     [HttpPost("topic/{topicId:int}/generate")]
     [Authorize(Policy = "Admin")]
     [ProducesResponseType(typeof(StudyNoteGenerationJobStatus), StatusCodes.Status202Accepted)]
@@ -106,6 +157,13 @@ public class StudyNotesController : JamQuestControllerBase
         await _sender.Send(new ReviewStudyNoteCommand(topicId, request.Action), ct);
         return NoContent();
     }
+
+    private IActionResult PersonalStudyNoteNotFound(int noteId) =>
+        Problem(
+            title: "Not found",
+            detail: $"Personal study note {noteId} was not found.",
+            statusCode: StatusCodes.Status404NotFound,
+            type: "https://jamquest.app/problems/not-found");
 
     private IActionResult StudyNoteNotFound(int topicId) =>
         Problem(

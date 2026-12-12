@@ -18,6 +18,13 @@ public interface IStudyNoteGenerationJobRepository
     /// </summary>
     Task<StudyNoteGenerationJob?> GetActiveAsync(string kind, int topicId, int? userId, CancellationToken ct = default);
 
+    /// <summary>
+    /// The most recently enqueued job linked to a personal note, or null when
+    /// no job was ever enqueued for it. Used to reconcile a personal note
+    /// stuck in <c>processing</c> (Task 6 I1).
+    /// </summary>
+    Task<StudyNoteGenerationJob?> GetByStudentStudyNoteIdAsync(int studentStudyNoteId, CancellationToken ct = default);
+
     /// <summary>How many jobs were enqueued at or after <paramref name="fromUtc"/>.</summary>
     Task<int> CountCreatedSinceAsync(DateTime fromUtc, CancellationToken ct = default);
 

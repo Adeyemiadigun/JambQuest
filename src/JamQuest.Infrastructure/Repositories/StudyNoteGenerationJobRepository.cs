@@ -33,6 +33,14 @@ internal sealed class StudyNoteGenerationJobRepository : Repository<StudyNoteGen
             .FirstOrDefaultAsync(ct);
     }
 
+    public Task<StudyNoteGenerationJob?> GetByStudentStudyNoteIdAsync(int studentStudyNoteId, CancellationToken ct = default) =>
+        Db.StudyNoteGenerationJobs
+            .AsNoTracking()
+            .Where(j => j.StudentStudyNoteId == studentStudyNoteId)
+            .OrderByDescending(j => j.EnqueuedAtUtc)
+            .ThenByDescending(j => j.Id)
+            .FirstOrDefaultAsync(ct);
+
     public Task<int> CountCreatedSinceAsync(DateTime fromUtc, CancellationToken ct = default) =>
         Db.StudyNoteGenerationJobs
             .AsNoTracking()

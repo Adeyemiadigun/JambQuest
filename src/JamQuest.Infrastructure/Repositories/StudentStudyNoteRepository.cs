@@ -24,8 +24,12 @@ internal sealed class StudentStudyNoteRepository : Repository<StudentStudyNote>,
         page = Math.Max(1, page);
         pageSize = Math.Clamp(pageSize, 1, 100);
 
+        // Topic/Subject are included for the revision-library composition,
+        // which needs their names without an extra round trip per note.
         var query = Db.StudentStudyNotes
             .AsNoTracking()
+            .Include(n => n.Topic)
+            .ThenInclude(t => t.Subject)
             .Where(n => n.UserId == userId);
 
         var totalCount = await query.CountAsync(ct);

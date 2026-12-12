@@ -1,0 +1,102 @@
+using JamQuest.Application.Options;
+
+namespace JamQuest.Application.Features.StudyNotes.Commands;
+
+public record RequestPersonalStudyNoteCommand(int UserId, int TopicId) : IRequest<StudentStudyNoteDto>;
+
+public class RequestPersonalStudyNoteCommandValidator : AbstractValidator<RequestPersonalStudyNoteCommand>
+{
+    public RequestPersonalStudyNoteCommandValidator()
+    {
+        RuleFor(x => x.UserId).GreaterThan(0).WithMessage("Valid user is required.");
+        RuleFor(x => x.TopicId).GreaterThan(0).WithMessage("Valid topic is required.");
+    }
+}
+
+/// <summary>
+/// Student request for a personal version of a topic note. Rule order:
+/// not configured fails fast; a still-processing latest note is returned
+/// idempotently; a ready latest note inside the cooldown is returned; the
+/// per-student and global daily caps fail next; otherwise a new processing
+/// note is created, committed, and its personal generation job enqueued
+/// (the queue creates the job row in its own scope, so the commit must land
+/// first for the note id the job links to). Before the processing/cooldown
+/// return logic, an orphaned processing note is reconciled to failed
+/// (Task 6 I1) so a stuck note never cements the request path.
+/// </summary>
+public class RequestPersonalStudyNoteCommandHandler(
+    IStudentStudyNoteRepository studentStudyNoteRepository,
+    IStudyNoteGenerationJobRepository generationJobRepository,
+    IStudyNoteGenerationJobQueue jobQueue,
+    IUnitOfWork unitOfWork,
+    AiStudyNotesOptions options) : IRequestHandler<RequestPersonalStudyNoteCommand, StudentStudyNoteDto>
+{
+    public async Task<StudentStudyNoteDto> Handle(RequestPersonalStudyNoteCommand command, CancellationToken ct)
+    {
+        if (!options.IsConfigured)
+        {
+            throw new BusinessRuleViolationException(
+                "AiNotConfigured",
+                "AI study-note generation is not configured. Enable AiStudyNotes and configure the Gemini API key and generator/verifier models.");
+        }
+
+        var utcNow = DateTime.UtcNow;
+        var latest = await studentStudyNoteRepository.GetLatestForTopicAsync(command.UserId, command.TopicId, ct);
+
+        var current = latest;
+        if (latest is not null
+            && string.Equals(latest.Status, StudentStudyNoteStatus.Processing, StringComparison.OrdinalIgnoreCase))
+        {
+            var reconciled = await PersonalStudyNoteReconciliation.ReconcileIfOrphanedAsync(
+                latest, studentStudyNoteRepository, generationJobRepository, unitOfWork, utcNow, ct);
+            if (reconciled is null)
+                return StudentStudyNoteDtoMapper.ToDto(latest);
+
+            // Orphan marked failed above; fall through to caps/creation so
+            // this request starts a fresh generation instead of returning
+            // the stuck note.
+            current = reconciled;
+        }
+
+        if (current is not null
+            && string.Equals(current.Status, StudentStudyNoteStatus.Ready, StringComparison.OrdinalIgnoreCase))
+        {
+            // Cooldown counts from when the note became ready (its completion),
+            // falling back to creation for a ready note without the stamp.
+            var readyAtUtc = current.CompletedAtUtc ?? current.CreatedAtUtc;
+            if (utcNow - readyAtUtc < TimeSpan.FromHours(options.PersonalCooldownHours))
+                return StudentStudyNoteDtoMapper.ToDto(current);
+        }
+
+        var todayUtc = DateTime.SpecifyKind(utcNow.Date, DateTimeKind.Utc);
+
+        var createdByStudentToday = await studentStudyNoteRepository.CountCreatedSinceAsync(command.UserId, todayUtc, ct);
+        if (createdByStudentToday >= options.MaxPersonalGenerationsPerDayPerStudent)
+        {
+            throw new BusinessRuleViolationException(
+                "PersonalNoteCooldown",
+                "You have reached today's limit for personal study-note generation. Try again tomorrow.");
+        }
+
+        var createdToday = await generationJobRepository.CountCreatedSinceAsync(todayUtc, ct);
+        if (createdToday >= options.MaxGenerationsPerDay)
+        {
+            throw new BusinessRuleViolationException(
+                "GenerationDailyCapReached",
+                "The daily AI study-note generation limit has been reached. Try again tomorrow.");
+        }
+
+        var note = new StudentStudyNote(command.UserId, command.TopicId, utcNow);
+        await studentStudyNoteRepository.AddAsync(note, ct);
+        await unitOfWork.CommitAsync(ct);
+
+        await jobQueue.EnqueueAsync(
+            GenerationKind.Personal,
+            command.TopicId,
+            command.UserId,
+            note.Id,
+            ct);
+
+        return StudentStudyNoteDtoMapper.ToDto(note);
+    }
+}
