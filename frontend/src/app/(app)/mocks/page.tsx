@@ -16,11 +16,32 @@ import { EditorialHeader } from "@/components/shared/atelier-ui";
 import { PageReveal } from "@/components/shared/motion";
 import { EmptyState, ErrorState, SkeletonBlock } from "@/components/shared/states";
 
+/* Mirrors UtmeMockScoring on the API so the ticket matches what will be built. */
+const FULL_MOCK_QUESTIONS = 180;
+const FULL_MOCK_MINUTES = 120;
+const MAX_MOCK_SUBJECTS = 4;
+const MIN_MOCK_MINUTES = 30;
+const ENGLISH_QUESTIONS = 60;
+const OTHER_SUBJECT_QUESTIONS = 40;
+
+const CORE_UTME_SUBJECTS = [
+  { code: "ENG", label: "Use of English" },
+  { code: "PHY", label: "Physics" },
+  { code: "CHM", label: "Chemistry" },
+  { code: "BIO", label: "Biology" },
+] as const;
+
 function isEnglishSubject(subject: { code: string; name: string }) {
   return (
     subject.code.toUpperCase() === "ENG" ||
     subject.name.toLowerCase().includes("english")
   );
+}
+
+function recommendedMinutes(totalQuestions: number) {
+  if (totalQuestions <= 0) return MIN_MOCK_MINUTES;
+  const scaled = Math.ceil((totalQuestions * FULL_MOCK_MINUTES) / FULL_MOCK_QUESTIONS);
+  return Math.max(scaled, MIN_MOCK_MINUTES);
 }
 
 export default function UtmeMocksPage() {
@@ -43,48 +64,105 @@ export default function UtmeMocksPage() {
     () => subjects.find(isEnglishSubject) ?? null,
     [subjects]
   );
-  const scienceSubjects = useMemo(
-    () => subjects.filter((s) => !isEnglishSubject(s)),
+  const otherSubjects = useMemo(
+    () =>
+      subjects
+        .filter((s) => !isEnglishSubject(s))
+        .filter((s) => s.questionCount > 0),
     [subjects]
   );
 
-  const [selectedScienceIds, setSelectedScienceIds] = useState<number[]>([]);
+  const maxOtherSubjects = englishSubject ? MAX_MOCK_SUBJECTS - 1 : MAX_MOCK_SUBJECTS;
+
+  const [selectedOtherIds, setSelectedOtherIds] = useState<number[]>([]);
   const [targetCutoff, setTargetCutoff] = useState<string>("280");
-  const [timeLimitMinutes, setTimeLimitMinutes] = useState<number>(120);
+  const [requestedMinutes, setRequestedMinutes] = useState<number | null>(null);
+  const [selectionSeeded, setSelectionSeeded] = useState(false);
 
   useEffect(() => {
-    if (selectedScienceIds.length === 0 && scienceSubjects.length >= 3) {
-      setSelectedScienceIds(scienceSubjects.slice(0, 3).map((s) => s.id));
-    }
-  }, [scienceSubjects, selectedScienceIds.length]);
+    if (selectionSeeded || otherSubjects.length === 0) return;
+    setSelectedOtherIds(otherSubjects.slice(0, maxOtherSubjects).map((s) => s.id));
+    setSelectionSeeded(true);
+  }, [otherSubjects, maxOtherSubjects, selectionSeeded]);
 
-  function toggleScience(id: number) {
-    setSelectedScienceIds((prev) => {
-      if (prev.includes(id)) {
-        return prev.filter((item) => item !== id);
-      }
-      if (prev.length >= 3) {
-        return [...prev.slice(1), id];
-      }
+  function toggleOther(id: number) {
+    setSelectedOtherIds((prev) => {
+      if (prev.includes(id)) return prev.filter((item) => item !== id);
+      if (prev.length >= maxOtherSubjects) return [...prev.slice(1), id];
       return [...prev, id];
     });
   }
+
+  const selectedOthers = otherSubjects.filter((s) => selectedOtherIds.includes(s.id));
+
+  const plan = useMemo(() => {
+    const entries: { id: number; name: string; code: string; questions: number }[] = [];
+    if (englishSubject && englishSubject.questionCount > 0) {
+      entries.push({
+        id: englishSubject.id,
+        name: englishSubject.name,
+        code: "ENG",
+        questions: Math.min(ENGLISH_QUESTIONS, englishSubject.questionCount),
+      });
+    }
+    for (const subject of selectedOthers) {
+      if (subject.questionCount <= 0) continue;
+      entries.push({
+        id: subject.id,
+        name: subject.name,
+        code: subject.code,
+        questions: Math.min(OTHER_SUBJECT_QUESTIONS, subject.questionCount),
+      });
+    }
+    return entries;
+  }, [englishSubject, selectedOthers]);
+
+  const plannedQuestions = plan.reduce((sum, entry) => sum + entry.questions, 0);
+  const maxMinutes = recommendedMinutes(plannedQuestions);
+
+  const timeOptions = useMemo(() => {
+    const shorter = Math.max(MIN_MOCK_MINUTES, Math.round(maxMinutes * 0.75));
+    return shorter < maxMinutes ? [maxMinutes, shorter] : [maxMinutes];
+  }, [maxMinutes]);
+
+  const timeLimitMinutes =
+    requestedMinutes !== null && requestedMinutes <= maxMinutes
+      ? requestedMinutes
+      : maxMinutes;
+
+  const availableCoreCodes = useMemo(() => {
+    const codes = new Set<string>();
+    if (englishSubject) codes.add("ENG");
+    for (const subject of otherSubjects) codes.add(subject.code.toUpperCase());
+    return codes;
+  }, [englishSubject, otherSubjects]);
+
+  const missingCoreSubjects = CORE_UTME_SUBJECTS.filter(
+    (core) => !availableCoreCodes.has(core.code)
+  );
+
+  const isFullMock = plan.length >= MAX_MOCK_SUBJECTS && plannedQuestions >= FULL_MOCK_QUESTIONS;
 
   const parsedCutoff = targetCutoff.trim() === "" ? null : Number(targetCutoff);
   const cutoffValid =
     parsedCutoff === null ||
     (Number.isFinite(parsedCutoff) && parsedCutoff >= 0 && parsedCutoff <= 400);
 
+  // Surface the same reason the API would reject with, before the round trip.
+  const startMockValidationError =
+    plan.length === 0
+      ? "Select at least one subject."
+      : plan.some((entry) => entry.questions < 10)
+        ? "One of the selected subjects has too few questions for a mock."
+        : null;
+
   const canStart =
-    Boolean(englishSubject) &&
-    selectedScienceIds.length === 3 &&
-    cutoffValid &&
-    timeLimitMinutes >= 30;
+    plan.length >= 1 && cutoffValid && plannedQuestions > 0 && !startMockValidationError;
 
   const startMockMutation = useMutation({
     mutationFn: () =>
       mocksApi.start({
-        subjectIds: [englishSubject!.id, ...selectedScienceIds],
+        subjectIds: plan.map((entry) => entry.id),
         targetCutoff: parsedCutoff,
         timeLimitMinutes,
       }),
@@ -94,10 +172,14 @@ export default function UtmeMocksPage() {
           `jamquest:attempt-meta:${res.attemptId}`,
           JSON.stringify({
             mode: "mock",
-            subjectName: "UTME 4-Subject Mock",
+            subjectName: res.isFullMock
+              ? "UTME 4-Subject Mock"
+              : `UTME ${res.subjectCounts.length}-Subject Mock`,
             timeLimitMinutes: res.timeLimitMinutes,
             totalQuestions: res.totalQuestions,
             targetCutoff: res.targetCutoff,
+            subjectCounts: res.subjectCounts,
+            isFullMock: res.isFullMock,
           })
         );
       }
@@ -105,16 +187,20 @@ export default function UtmeMocksPage() {
     },
   });
 
-  const selectedSciences = scienceSubjects.filter((s) =>
-    selectedScienceIds.includes(s.id)
-  );
-
   return (
     <PageReveal className="space-y-8">
       <EditorialHeader
-        eyebrow="Official Simulation"
-        title="180-question UTME mock"
-        description="Sit a full 4-subject JAMB simulation: Use of English (60 Qs) plus three science subjects (40 Qs each), weighted to a projected /400 score with endurance tracking."
+        eyebrow={isFullMock ? "Official Simulation" : "Reduced Simulation"}
+        title={
+          isFullMock
+            ? "180-question UTME mock"
+            : `${plannedQuestions || 0}-question UTME mock`
+        }
+        description={
+          isFullMock
+            ? "Sit a full 4-subject JAMB simulation: Use of English (60 Qs) plus three science subjects (40 Qs each), weighted to a projected /400 score with endurance tracking."
+            : "Sit a timed UTME simulation built from the subjects JamQuest has loaded so far. The paper and the clock shrink with the available bank, so you still practise working against the real clock."
+        }
       />
 
       {syllabusQuery.isLoading ? (
@@ -137,69 +223,97 @@ export default function UtmeMocksPage() {
                   60 questions
                 </span>
               </div>
-              <div className="flex items-center justify-between rounded-[4px] border border-[var(--color-accent)]/30 bg-[var(--color-accent-tint)] px-4 py-3">
-                <div className="flex items-center gap-2.5">
-                  <LockSimple
-                    size={16}
-                    weight="regular"
-                    className="text-[var(--color-accent-ink)]"
-                  />
-                  <span className="text-sm font-medium text-[var(--color-text-primary)]">
-                    {englishSubject?.name ?? "Use of English"}
+
+              {englishSubject ? (
+                <div className="flex items-center justify-between rounded-[4px] border border-[var(--color-accent)]/30 bg-[var(--color-accent-tint)] px-4 py-3">
+                  <div className="flex items-center gap-2.5">
+                    <LockSimple
+                      size={16}
+                      weight="regular"
+                      className="text-[var(--color-accent-ink)]"
+                    />
+                    <span className="text-sm font-medium text-[var(--color-text-primary)]">
+                      {englishSubject.name}
+                    </span>
+                  </div>
+                  <span className="font-mono-tabular text-xs text-[var(--color-accent-ink)]">
+                    Locked · ENG
                   </span>
                 </div>
-                <span className="font-mono-tabular text-xs text-[var(--color-accent-ink)]">
-                  Locked · ENG
-                </span>
-              </div>
+              ) : (
+                <div className="flex items-start gap-2.5 rounded-[4px] border border-[var(--color-status-warn)]/30 bg-[var(--color-status-warn-bg)] px-4 py-3">
+                  <WarningCircle
+                    size={16}
+                    weight="regular"
+                    className="mt-0.5 shrink-0 text-[var(--color-status-warn)]"
+                  />
+                  <div className="space-y-0.5">
+                    <p className="text-sm font-medium text-[var(--color-status-warn)]">
+                      Use of English is not loaded yet
+                    </p>
+                    <p className="text-xs text-[var(--color-status-warn)]">
+                      This mock will only cover the subjects below.
+                    </p>
+                  </div>
+                </div>
+              )}
             </section>
 
             <section className="space-y-3 p-5 sm:p-6">
               <div className="flex items-center justify-between">
                 <span className="font-mono-tabular text-[11px] font-medium uppercase tracking-wider text-[var(--color-text-muted)]">
-                  Choose 3 science subjects
+                  Choose up to {maxOtherSubjects} subjects
                 </span>
                 <span className="font-mono-tabular text-xs text-[var(--color-text-secondary)]">
-                  {selectedScienceIds.length} / 3 selected
+                  {selectedOtherIds.length} / {maxOtherSubjects} selected
                 </span>
               </div>
-              <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
-                {scienceSubjects.map((subject) => {
-                  const selected = selectedScienceIds.includes(subject.id);
-                  return (
-                    <button
-                      key={subject.id}
-                      type="button"
-                      onClick={() => toggleScience(subject.id)}
-                      className={cn(
-                        "flex min-h-[52px] items-center justify-between rounded-[4px] border px-4 py-3 text-left transition-colors",
-                        selected
-                          ? "border-[var(--color-accent)] bg-[var(--color-accent-tint)]"
-                          : "border-[var(--color-border-hairline)] bg-[var(--color-surface-canvas)] hover:border-[var(--color-border-strong)]"
-                      )}
-                    >
-                      <div>
-                        <p className="text-sm font-medium text-[var(--color-text-primary)]">
-                          {subject.name}
-                        </p>
-                        <p className="font-mono-tabular text-[11px] text-[var(--color-text-muted)]">
-                          40 Qs · {subject.questionCount} in bank
-                        </p>
-                      </div>
-                      <span
+
+              {otherSubjects.length === 0 ? (
+                <p className="rounded-[4px] border border-[var(--color-border-hairline)] bg-[var(--color-surface-canvas)] px-4 py-3 text-xs text-[var(--color-text-secondary)]">
+                  No other subjects have questions yet. Add a question bank to
+                  unlock a wider mock.
+                </p>
+              ) : (
+                <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
+                  {otherSubjects.map((subject) => {
+                    const selected = selectedOtherIds.includes(subject.id);
+                    return (
+                      <button
+                        key={subject.id}
+                        type="button"
+                        onClick={() => toggleOther(subject.id)}
                         className={cn(
-                          "inline-flex h-5 w-5 items-center justify-center rounded-[3px] border",
+                          "flex min-h-[52px] items-center justify-between rounded-[4px] border px-4 py-3 text-left transition-colors",
                           selected
-                            ? "border-[var(--color-accent)] bg-[var(--color-accent)] text-white"
-                            : "border-[var(--color-border-strong)] bg-white"
+                            ? "border-[var(--color-accent)] bg-[var(--color-accent-tint)]"
+                            : "border-[var(--color-border-hairline)] bg-[var(--color-surface-canvas)] hover:border-[var(--color-border-strong)]"
                         )}
                       >
-                        {selected ? <Check size={12} weight="bold" /> : null}
-                      </span>
-                    </button>
-                  );
-                })}
-              </div>
+                        <div>
+                          <p className="text-sm font-medium text-[var(--color-text-primary)]">
+                            {subject.name}
+                          </p>
+                          <p className="font-mono-tabular text-[11px] text-[var(--color-text-muted)]">
+                            {Math.min(OTHER_SUBJECT_QUESTIONS, subject.questionCount)} Qs ·{" "}
+                            {subject.questionCount} in bank
+                          </p>
+                        </div>
+                        <span
+                          className={cn(
+                            "inline-flex h-5 w-5 items-center justify-center rounded-[3px] border",
+                            selected
+                              ? "border-[var(--color-accent)] bg-[var(--color-accent)] text-white"
+                              : "border-[var(--color-border-strong)] bg-white"
+                          )}
+                        >
+                          {selected ? <Check size={12} weight="bold" /> : null}
+                        </span>
+                      </button>
+                    );
+                  })}
+                </div>
+              )}
             </section>
 
             <section className="grid grid-cols-1 gap-4 p-5 sm:grid-cols-2 sm:p-6">
@@ -218,11 +332,11 @@ export default function UtmeMocksPage() {
                   Time limit
                 </label>
                 <div className="grid grid-cols-2 gap-2 pt-1">
-                  {[120, 90].map((mins) => (
+                  {timeOptions.map((mins) => (
                     <button
                       key={mins}
                       type="button"
-                      onClick={() => setTimeLimitMinutes(mins)}
+                      onClick={() => setRequestedMinutes(mins)}
                       className={cn(
                         "h-10 rounded-[4px] border font-mono-tabular text-xs font-medium transition-colors",
                         timeLimitMinutes === mins
@@ -234,6 +348,9 @@ export default function UtmeMocksPage() {
                     </button>
                   ))}
                 </div>
+                <p className="pt-1 text-[11px] leading-relaxed text-[var(--color-text-muted)]">
+                  Scaled from JAMB&apos;s 120 minutes for 180 questions.
+                </p>
               </div>
             </section>
           </div>
@@ -246,7 +363,7 @@ export default function UtmeMocksPage() {
                   UTME Exam Ticket
                 </span>
                 <span className="font-mono-tabular text-xs text-white/80">
-                  180 Qs · {timeLimitMinutes}m
+                  {plannedQuestions} Qs · {timeLimitMinutes}m
                 </span>
               </div>
 
@@ -257,18 +374,26 @@ export default function UtmeMocksPage() {
                 Target admission benchmark · First vs. final 30-min fatigue tracked
               </p>
 
-              {/* 180-Q Proportion Strip */}
+              {/* Question proportion strip */}
               <div className="mt-5 space-y-2">
                 <div className="flex h-2 w-full overflow-hidden rounded-[2px] bg-white/15">
-                  <span className="w-1/3 bg-white" />
-                  <span className="w-[22.2%] border-l border-[#0B5A54] bg-white/75" />
-                  <span className="w-[22.2%] border-l border-[#0B5A54] bg-white/55" />
-                  <span className="w-[22.2%] border-l border-[#0B5A54] bg-white/35" />
+                  {plan.map((entry, index) => (
+                    <span
+                      key={entry.id}
+                      className={cn(
+                        "h-full bg-white",
+                        index > 0 && "border-l border-[#0B5A54]"
+                      )}
+                      style={{ width: `${(entry.questions / (plannedQuestions || 1)) * 100}%` }}
+                    />
+                  ))}
                 </div>
                 <div className="flex flex-wrap gap-x-3 gap-y-1 font-mono-tabular text-[11px] text-white/80">
-                  <span>ENG 60</span>
-                  {selectedSciences.map((s) => (
-                    <span key={s.id}>{s.code} 40</span>
+                  {plan.length === 0 ? <span>No subjects selected</span> : null}
+                  {plan.map((entry) => (
+                    <span key={entry.id}>
+                      {entry.code} {entry.questions}
+                    </span>
                   ))}
                 </div>
               </div>
@@ -280,15 +405,53 @@ export default function UtmeMocksPage() {
                 className="mt-6 inline-flex h-11 w-full items-center justify-center rounded-[4px] bg-white px-4 text-sm font-medium text-[#0B5A54] transition-colors hover:bg-white/90 disabled:cursor-not-allowed disabled:opacity-50"
               >
                 {startMockMutation.isPending ? (
-                  "Assembling 180 questions..."
+                  `Assembling ${plannedQuestions} questions...`
                 ) : (
                   <KineticLabel
-                    text="Start 180-question mock"
+                    text={`Start ${plannedQuestions}-question mock`}
                     hoverText="Enter timed exam hall →"
                   />
                 )}
               </button>
             </div>
+
+            {!isFullMock ? (
+              <div className="rounded-[4px] border border-[var(--color-status-warn)]/30 bg-[var(--color-status-warn-bg)] p-4">
+                <div className="flex items-start gap-2.5">
+                  <WarningCircle
+                    size={16}
+                    weight="regular"
+                    className="mt-0.5 shrink-0 text-[var(--color-status-warn)]"
+                  />
+                  <div className="space-y-1.5">
+                    <p className="text-xs font-semibold text-[var(--color-status-warn)]">
+                      This is a reduced mock, not a full 180-question paper
+                    </p>
+                    <p className="text-xs leading-relaxed text-[var(--color-status-warn)]">
+                      You are answering <strong>{plannedQuestions} questions</strong> across{" "}
+                      <strong>
+                        {plan.length} subject{plan.length === 1 ? "" : "s"}
+                      </strong>{" "}
+                      in <strong>{timeLimitMinutes} minutes</strong> instead of 180
+                      questions in 120 minutes. The clock keeps JAMB&apos;s own pace,
+                      so the pressure is still real.
+                    </p>
+                    {missingCoreSubjects.length > 0 ? (
+                      <p className="font-mono-tabular text-[11px] text-[var(--color-status-warn)]/85">
+                        Not in the bank yet:{" "}
+                        {missingCoreSubjects.map((s) => s.label).join(", ")}
+                      </p>
+                    ) : null}
+                  </div>
+                </div>
+              </div>
+            ) : null}
+
+            {startMockValidationError && plan.length > 0 ? (
+              <p className="rounded-[4px] border border-[var(--color-border-hairline)] bg-[var(--color-surface-canvas)] px-3.5 py-2.5 text-xs text-[var(--color-text-secondary)]">
+                {startMockValidationError}
+              </p>
+            ) : null}
 
             {startMockMutation.isError ? (
               <div
@@ -315,7 +478,7 @@ export default function UtmeMocksPage() {
               Past UTME mocks
             </h2>
             <p className="mt-0.5 text-xs text-[var(--color-text-secondary)]">
-              Inspect projected /400 score, cutoff gap, and 120-minute endurance curve.
+              Inspect projected /400 score, cutoff gap, and the late-exam endurance curve.
             </p>
           </div>
           {historyQuery.data ? (
@@ -335,7 +498,7 @@ export default function UtmeMocksPage() {
         ) : (historyQuery.data?.items.length ?? 0) === 0 ? (
           <EmptyState
             title="No completed UTME mocks yet"
-            description="Complete your first 4-subject mock above to see your projected /400 score and late-exam fatigue curve."
+            description="Complete your first mock above to see your projected /400 score and late-exam fatigue curve."
           />
         ) : (
           <div className="divide-y divide-[var(--color-border-hairline)] rounded-[4px] border border-[var(--color-border-hairline)] bg-[var(--color-surface-elevated)]">
@@ -364,6 +527,11 @@ export default function UtmeMocksPage() {
                     >
                       {mock.cutoffStatus.replace("_", " ")}
                     </span>
+                    {!mock.isFullMock ? (
+                      <span className="rounded-[3px] bg-[var(--color-surface-subtle)] px-2 py-0.5 font-mono-tabular text-[11px] font-medium text-[var(--color-text-secondary)]">
+                        reduced
+                      </span>
+                    ) : null}
                     <span className="font-mono-tabular text-xs text-[var(--color-text-muted)]">
                       Fatigue: {mock.fatigueLevel}
                     </span>

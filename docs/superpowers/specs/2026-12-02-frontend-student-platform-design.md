@@ -4,6 +4,8 @@
 > **Status:** Draft for Review  
 > **Scope:** Full Student Experience in `frontend/` (Next.js App Router). Admin Portal (`/admin/*`) is deferred to Phase 2.  
 > **Aesthetic Direction:** Luminous Atelier (`Utilitarian · Luxury Typography · Conceptual Sketch · Ethereal · Aurora`)
+>
+> **Amendment (2026-12-12):** UTME mocks are no longer fixed at 4 subjects / 180 questions. The `/mocks` hub builds a paper from whatever subjects the bank actually has, scales the clock to the question count (180 → 120 min, 80 → 54 min), and shows an explicit "reduced mock" notice when the set is incomplete; the exam HUD repeats it. See `docs/superpowers/plans/2026-12-12-partial-mocks-and-offline-pwa.md`. The same plan registers the service worker and adds the `/offline` fallback page.
 
 ---
 

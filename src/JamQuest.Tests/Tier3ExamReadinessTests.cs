@@ -1,4 +1,4 @@
-using FluentAssertions;
+﻿using FluentAssertions;
 using JamQuest.Application.DTOs;
 using JamQuest.Application.Features.Attempts.Commands;
 using JamQuest.Application.Features.Attempts.Validators;
@@ -158,20 +158,27 @@ public class UtmeMockSummaryTests
 public class StartUtmeMockCommandTests
 {
     [Fact]
-    public async Task Handle_Builds180QuestionMockWithEnglish60AndScience40()
+    public async Task Handle_BuildsAFullMockWithEnglish60AndThreeSubjectsOf40()
     {
-        var subjects = BuildSubjects();
-        var questions = BuildQuestions(180, 1000, 10);
+        var subjects = BuildCoreSubjects();
+        var selection = BuildSelection(
+            BuildQuestions(180, 1000, 10),
+            new MockSubjectPlan(1, 60),
+            new MockSubjectPlan(2, 40),
+            new MockSubjectPlan(3, 40),
+            new MockSubjectPlan(4, 40));
         var (handler, attemptRepository, mockRepository, unitOfWork) =
-            BuildHandler(subjects, questions);
+            BuildHandler(subjects, selection);
 
         var response = await handler.Handle(
-            new StartUtmeMockCommand(1, [1, 2, 3, 4], 280, 120, null),
+            new StartUtmeMockCommand(1, [1, 2, 3, 4], 280, null, null),
             CancellationToken.None);
 
         response.AttemptId.Should().Be(77);
         response.TotalQuestions.Should().Be(180);
+        response.TimeLimitMinutes.Should().Be(120);
         response.TargetCutoff.Should().Be(280);
+        response.IsFullMock.Should().BeTrue();
         response.SubjectCounts.Single(s => s.SubjectId == 1).QuestionCount.Should().Be(60);
         response.SubjectCounts.Where(s => s.SubjectId != 1).Should().OnlyContain(s => s.QuestionCount == 40);
 
@@ -182,6 +189,7 @@ public class StartUtmeMockCommandTests
             .Single();
         attempt.AttemptType.Should().Be("utme_mock");
         attempt.TotalQuestions.Should().Be(180);
+        attempt.TimeLimitMinutes.Should().Be(120);
         attempt.SelectedQuestions.Should().HaveCount(180);
 
         mockRepository.Verify(
@@ -194,19 +202,69 @@ public class StartUtmeMockCommandTests
     }
 
     [Fact]
-    public async Task Handle_RejectsScienceSubjectOutsidePhyChemBio()
+    public async Task Handle_BuildsATwoSubjectMockWhenOnlyTwoSubjectsAreAvailable()
+    {
+        var subjects = new List<Subject>
+        {
+            BuildSubject(1, "Physics", "PHY"),
+            BuildSubject(2, "Chemistry", "CHM")
+        };
+        var selection = BuildSelection(
+            BuildQuestions(80, 2000, 20),
+            new MockSubjectPlan(1, 40),
+            new MockSubjectPlan(2, 40));
+        var (handler, _, _, _) = BuildHandler(subjects, selection);
+
+        var response = await handler.Handle(
+            new StartUtmeMockCommand(1, [1, 2], null, null, 7),
+            CancellationToken.None);
+
+        response.TotalQuestions.Should().Be(80);
+        // 80 questions at JAMB's 120-minutes-per-180-questions ratio.
+        response.TimeLimitMinutes.Should().Be(54);
+        response.IsFullMock.Should().BeFalse();
+        response.SubjectCounts.Should().HaveCount(2);
+        response.SubjectCounts.Should().OnlyContain(s => s.QuestionCount == 40);
+    }
+
+    [Fact]
+    public async Task Handle_AcceptsASubjectOutsideTheCanonicalScienceSet()
     {
         var subjects = new List<Subject>
         {
             BuildSubject(1, "English Language", "ENG"),
-            BuildSubject(2, "Physics", "PHY"),
-            BuildSubject(3, "Chemistry", "CHM"),
-            BuildSubject(4, "Mathematics", "MTH")
+            BuildSubject(2, "Government", "GOV"),
+            BuildSubject(3, "Economics", "ECO"),
+            BuildSubject(4, "Christian Religious Studies", "CRS")
         };
-        var (handler, _, _, _) = BuildHandler(subjects, []);
+        var selection = BuildSelection(
+            BuildQuestions(180, 3000, 30),
+            new MockSubjectPlan(1, 60),
+            new MockSubjectPlan(2, 40),
+            new MockSubjectPlan(3, 40),
+            new MockSubjectPlan(4, 40));
+        var (handler, _, _, _) = BuildHandler(subjects, selection);
+
+        var response = await handler.Handle(
+            new StartUtmeMockCommand(1, [1, 2, 3, 4], null, null, null),
+            CancellationToken.None);
+
+        response.TotalQuestions.Should().Be(180);
+        response.IsFullMock.Should().BeTrue();
+    }
+
+    [Fact]
+    public async Task Handle_RejectsMoreThanOneEnglishSubject()
+    {
+        var subjects = new List<Subject>
+        {
+            BuildSubject(1, "English Language", "ENG"),
+            BuildSubject(2, "Literature in English", "LIT")
+        };
+        var (handler, _, _, _) = BuildHandler(subjects, BuildSelection([], new MockSubjectPlan(1, 60), new MockSubjectPlan(2, 40)));
 
         var act = () => handler.Handle(
-            new StartUtmeMockCommand(1, [1, 2, 3, 4], 280, 120, null),
+            new StartUtmeMockCommand(1, [1, 2], null, null, null),
             CancellationToken.None);
 
         (await act.Should().ThrowAsync<BusinessRuleViolationException>())
@@ -214,38 +272,37 @@ public class StartUtmeMockCommandTests
     }
 
     [Fact]
-    public async Task Handle_RejectsMissingEnglish()
+    public async Task Handle_RejectsSubjectSetsOutsideOneToFour()
     {
-        var subjects = new List<Subject>
-        {
-            BuildSubject(1, "Physics", "PHY"),
-            BuildSubject(2, "Chemistry", "CHM"),
-            BuildSubject(3, "Biology", "BIO"),
-            BuildSubject(4, "Mathematics", "MTH")
-        };
-        var (handler, _, _, _) = BuildHandler(subjects, []);
+        var (handler, _, _, _) = BuildHandler(BuildCoreSubjects(), BuildSelection(BuildQuestions(1, 1, 1)));
 
-        var act = () => handler.Handle(
-            new StartUtmeMockCommand(1, [1, 2, 3, 4], 280, 120, null),
+        var empty = () => handler.Handle(
+            new StartUtmeMockCommand(1, [], null, null, null),
             CancellationToken.None);
 
-        (await act.Should().ThrowAsync<BusinessRuleViolationException>())
+        var tooMany = () => handler.Handle(
+            new StartUtmeMockCommand(1, [1, 2, 3, 4, 5], null, null, null),
+            CancellationToken.None);
+
+        (await empty.Should().ThrowAsync<BusinessRuleViolationException>())
+            .Which.Rule.Should().Be("InvalidMockSubjectSet");
+        (await tooMany.Should().ThrowAsync<BusinessRuleViolationException>())
             .Which.Rule.Should().Be("InvalidMockSubjectSet");
     }
 
     [Fact]
     public async Task Handle_MapsInsufficientQuestionFailure()
     {
-        var (handler, _, mockRepository, _) = BuildHandler(BuildSubjects(), []);
+        var (handler, _, mockRepository, _) = BuildHandler(BuildCoreSubjects(), BuildSelection([]));
         mockRepository
             .Setup(r => r.SelectWeightedMockQuestionsAsync(
                 It.IsAny<IReadOnlyCollection<int>>(),
                 It.IsAny<int?>(),
                 It.IsAny<CancellationToken>()))
-            .ThrowsAsync(new InvalidOperationException("Subject Physics has 39 distinct questions, but 40 are required."));
+            .ThrowsAsync(new InvalidOperationException("Subject Physics has only 6 distinct questions, but a mock needs at least 10."));
 
         var act = () => handler.Handle(
-            new StartUtmeMockCommand(1, [1, 2, 3, 4], 280, 120, null),
+            new StartUtmeMockCommand(1, [1, 2, 3, 4], null, null, null),
             CancellationToken.None);
 
         (await act.Should().ThrowAsync<BusinessRuleViolationException>())
@@ -255,10 +312,10 @@ public class StartUtmeMockCommandTests
     [Fact]
     public async Task Handle_RejectsTargetCutoffOutsideRange()
     {
-        var (handler, _, _, _) = BuildHandler(BuildSubjects(), []);
+        var (handler, _, _, _) = BuildHandler(BuildCoreSubjects(), BuildSelection(BuildQuestions(180, 1000, 10)));
 
         var act = () => handler.Handle(
-            new StartUtmeMockCommand(1, [1, 2, 3, 4], 401, 120, null),
+            new StartUtmeMockCommand(1, [1, 2, 3, 4], 401, null, null),
             CancellationToken.None);
 
         (await act.Should().ThrowAsync<BusinessRuleViolationException>())
@@ -266,13 +323,57 @@ public class StartUtmeMockCommandTests
     }
 
     [Fact]
-    public void Validator_RejectsNullAndDuplicateSubjectSets()
+    public async Task Handle_RejectsAClockLongerThanThePaperAllows()
+    {
+        var (handler, _, _, _) = BuildHandler(
+            BuildCoreSubjects(),
+            BuildSelection(
+                BuildQuestions(80, 5000, 50),
+                new MockSubjectPlan(2, 40),
+                new MockSubjectPlan(3, 40)));
+
+        // 80 questions only justify 54 minutes; 120 would be an unfair advantage.
+        var act = () => handler.Handle(
+            new StartUtmeMockCommand(1, [2, 3], null, 120, null),
+            CancellationToken.None);
+
+        (await act.Should().ThrowAsync<BusinessRuleViolationException>())
+            .Which.Rule.Should().Be("InvalidMockTimeLimit");
+    }
+
+    [Fact]
+    public async Task Handle_HonoursAnExplicitClockInsideTheAllowedWindow()
+    {
+        var (handler, attemptRepository, _, _) = BuildHandler(
+            BuildCoreSubjects(),
+            BuildSelection(BuildQuestions(180, 1000, 10)));
+
+        var response = await handler.Handle(
+            new StartUtmeMockCommand(1, [1, 2, 3, 4], null, 90, null),
+            CancellationToken.None);
+
+        response.TimeLimitMinutes.Should().Be(90);
+
+        var attempt = attemptRepository.Invocations
+            .Where(i => i.Method.Name == nameof(IAttemptRepository.AddAsync))
+            .Select(i => i.Arguments[0] as Attempt)
+            .OfType<Attempt>()
+            .Single();
+        attempt.TimeLimitMinutes.Should().Be(90);
+    }
+
+    [Fact]
+    public void Validator_RejectsNullEmptyDuplicateAndOversizedSubjectSets()
     {
         var validator = new StartUtmeMockCommandValidator();
 
-        validator.Validate(new StartUtmeMockCommand(1, null!, 280, 120, null)).IsValid.Should().BeFalse();
-        validator.Validate(new StartUtmeMockCommand(1, [1, 1, 2, 3], 280, 120, null)).IsValid.Should().BeFalse();
-        validator.Validate(new StartUtmeMockCommand(1, [1, 2, 3, 4], 280, 120, null)).IsValid.Should().BeTrue();
+        validator.Validate(new StartUtmeMockCommand(1, null!, null, null, null)).IsValid.Should().BeFalse();
+        validator.Validate(new StartUtmeMockCommand(1, [], null, null, null)).IsValid.Should().BeFalse();
+        validator.Validate(new StartUtmeMockCommand(1, [1, 1], null, null, null)).IsValid.Should().BeFalse();
+        validator.Validate(new StartUtmeMockCommand(1, [1, 2, 3, 4, 5], null, null, null)).IsValid.Should().BeFalse();
+        validator.Validate(new StartUtmeMockCommand(1, [1], null, null, null)).IsValid.Should().BeTrue();
+        validator.Validate(new StartUtmeMockCommand(1, [1, 2], null, null, null)).IsValid.Should().BeTrue();
+        validator.Validate(new StartUtmeMockCommand(1, [1, 2, 3, 4], null, 120, null)).IsValid.Should().BeTrue();
     }
 
     private static (StartUtmeMockCommandHandler Handler,
@@ -280,12 +381,13 @@ public class StartUtmeMockCommandTests
         Mock<IUtmeMockRepository> MockRepository,
         Mock<IUnitOfWork> UnitOfWork) BuildHandler(
         List<Subject> subjects,
-        List<Question> questions)
+        MockQuestionSelection selection)
     {
         var subjectRepository = new Mock<ISubjectRepository>();
         subjectRepository
             .Setup(r => r.GetByIdsAsync(It.IsAny<IReadOnlyCollection<int>>(), It.IsAny<CancellationToken>()))
-            .ReturnsAsync(subjects);
+            .ReturnsAsync((IReadOnlyCollection<int> ids, CancellationToken _) =>
+                subjects.Where(s => ids.Contains(s.Id)).ToList());
 
         var mockRepository = new Mock<IUtmeMockRepository>();
         mockRepository
@@ -293,7 +395,7 @@ public class StartUtmeMockCommandTests
                 It.IsAny<IReadOnlyCollection<int>>(),
                 It.IsAny<int?>(),
                 It.IsAny<CancellationToken>()))
-            .ReturnsAsync(questions);
+            .ReturnsAsync(selection);
 
         var attemptRepository = new Mock<IAttemptRepository>();
         attemptRepository
@@ -317,7 +419,12 @@ public class StartUtmeMockCommandTests
         return (handler, attemptRepository, mockRepository, unitOfWork);
     }
 
-    private static List<Subject> BuildSubjects() =>
+    private static MockQuestionSelection BuildSelection(
+        List<Question> questions,
+        params MockSubjectPlan[] plans) =>
+        new(questions, [.. plans]);
+
+    private static List<Subject> BuildCoreSubjects() =>
     [
         BuildSubject(1, "English Language", "ENG"),
         BuildSubject(2, "Physics", "PHY"),
@@ -863,5 +970,64 @@ public class RecurrenceWeightedSamplerTests
             .Should().BeEmpty();
         RecurrenceWeightedSampler.Sample([new WeightedPool<int>(1, 1, [1])], -3, new Random(1))
             .Should().BeEmpty();
+    }
+}
+
+public class PartialMockPlanningTests
+{
+    [Theory]
+    [InlineData(180, 120)]
+    [InlineData(150, 100)]
+    [InlineData(140, 94)]
+    [InlineData(90, 60)]
+    [InlineData(80, 54)]
+    [InlineData(50, 34)]
+    [InlineData(10, 30)]
+    public void RecommendedTimeLimitMinutes_KeepsJambRatioWithAFloor(int totalQuestions, int expectedMinutes)
+    {
+        UtmeMockScoring.RecommendedTimeLimitMinutes(totalQuestions).Should().Be(expectedMinutes);
+    }
+
+    [Fact]
+    public void RecommendedTimeLimitMinutes_NeverReturnsLessThanTheFloor()
+    {
+        UtmeMockScoring.RecommendedTimeLimitMinutes(0).Should().Be(UtmeMockScoring.MinimumMockTimeLimitMinutes);
+        UtmeMockScoring.RecommendedTimeLimitMinutes(-5).Should().Be(UtmeMockScoring.MinimumMockTimeLimitMinutes);
+    }
+
+    [Theory]
+    [InlineData(true, 120, 60)]
+    [InlineData(true, 30, 30)]
+    [InlineData(false, 120, 40)]
+    [InlineData(false, 7, 7)]
+    [InlineData(false, 0, 0)]
+    public void PlannedSubjectQuestions_CapsAtTheNominalShare(bool isEnglish, int available, int expected)
+    {
+        UtmeMockScoring.PlannedSubjectQuestions(isEnglish, available).Should().Be(expected);
+    }
+
+    [Theory]
+    [InlineData(4, 180, true)]
+    [InlineData(4, 170, false)]
+    [InlineData(3, 180, false)]
+    [InlineData(2, 80, false)]
+    public void IsFullMock_RequiresFourSubjectsAnd180Questions(int subjectCount, int totalQuestions, bool expected)
+    {
+        UtmeMockScoring.IsFullMock(subjectCount, totalQuestions).Should().Be(expected);
+    }
+
+    [Fact]
+    public void Project_WeightsContributionsByTheActualPaperSize()
+    {
+        // A two-subject, 80-question paper must still sum to a /400 projection.
+        var scores = UtmeMockScoring.Project(
+        [
+            new SubjectPerformance(1, "Physics", 20, 40),
+            new SubjectPerformance(2, "Chemistry", 30, 40)
+        ]);
+
+        scores.Should().HaveCount(2);
+        scores.Sum(s => s.ProjectedContribution).Should().BeApproximately(250.0, 0.1);
+        UtmeMockScoring.TotalProjected(scores).Should().Be(250.0);
     }
 }

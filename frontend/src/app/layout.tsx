@@ -8,6 +8,7 @@ import "@fontsource/dm-sans/600.css";
 import "@fontsource/ibm-plex-mono/400.css";
 import "@fontsource/ibm-plex-mono/500.css";
 import { Providers } from "@/components/providers";
+import { ServiceWorkerRegistrar } from "@/components/shared/service-worker-registrar";
 import "./globals.css";
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://jamquest.app";
@@ -65,6 +66,7 @@ export default function RootLayout({
     <html lang="en">
       <body className="min-h-[100dvh] bg-[var(--color-surface-canvas)] text-[var(--color-text-primary)]">
         <Providers>{children}</Providers>
+        <ServiceWorkerRegistrar />
       </body>
     </html>
   );

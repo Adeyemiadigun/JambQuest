@@ -18,6 +18,9 @@ export interface ExamMeta {
   timeLimitMinutes: number;
   totalQuestions: number;
   subjectCounts?: MockSubjectCountDto[];
+  targetCutoff?: number | null;
+  /** False when the paper is shorter than a real 180-question, four-subject mock. */
+  isFullMock?: boolean;
 }
 
 interface PersistedExamState {
