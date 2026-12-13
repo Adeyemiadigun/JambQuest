@@ -32,6 +32,10 @@ public class ProcessStudyNoteGenerationJobCommandHandler(
     // only, never persisted) via the injected logger.
     private const string UserSafeError = "AI generation failed. Please try again later.";
 
+    // Persisted on the job (not the note) when a manual edit landed after the job
+    // was queued, so the graded draft is not applied over it.
+    private const string SupersededByManualEditError = "Superseded by a manual edit made after this job was queued.";
+
     // StudyNote length limits: overlong output is a failed generation, never truncated.
     private const int MaxTitleLength = 200;
     private const int MaxContentLength = 10_000;
@@ -71,13 +75,14 @@ public class ProcessStudyNoteGenerationJobCommandHandler(
                 "Study-note generation job {JobId} ({Kind}, topic {TopicId}) cannot run: AI study notes are not configured.",
                 job.Id, job.Kind, job.TopicId);
             var failedAtUtc = DateTime.UtcNow;
-            job.MarkFailed(UserSafeError, failedAtUtc);
+            job.MarkFailed(UserSafeError, 0, failedAtUtc);
             await FailPersonalNoteAsync(job, UserSafeError, failedAtUtc, ct);
             await unitOfWork.CommitAsync(ct);
             return ToResult(job);
         }
 
         var isPersonal = string.Equals(job.Kind, GenerationKind.Personal, StringComparison.OrdinalIgnoreCase);
+        var attempts = 0;
 
         try
         {
@@ -90,7 +95,7 @@ public class ProcessStudyNoteGenerationJobCommandHandler(
             if (ctx is null)
             {
                 var failedAtUtc = DateTime.UtcNow;
-                job.MarkFailed("Topic not found.", failedAtUtc);
+                job.MarkFailed("Topic not found.", attempts, failedAtUtc);
                 await FailPersonalNoteAsync(job, "Topic not found.", failedAtUtc, ct);
                 await unitOfWork.CommitAsync(ct);
                 return ToResult(job);
@@ -103,7 +108,6 @@ public class ProcessStudyNoteGenerationJobCommandHandler(
             IReadOnlyList<VideoCandidate> videos = [];
             IReadOnlyList<string>? criticisms = null;
             string? searchedQuery = null;
-            var attempts = 0;
 
             for (var attempt = 1; attempt <= MaxAttempts; attempt++)
             {
@@ -155,6 +159,7 @@ public class ProcessStudyNoteGenerationJobCommandHandler(
                     SuggestedVideosJsonOptions);
             var breakdownJson = SerializeBreakdownJson(finalGrade);
             var nowUtc = DateTime.UtcNow;
+            var supersededByManualEdit = false;
 
             if (isPersonal)
             {
@@ -198,49 +203,60 @@ public class ProcessStudyNoteGenerationJobCommandHandler(
                         : StudyNoteStatus.Draft;
 
                 var note = await studyNoteRepository.GetTrackedByTopicIdAsync(job.TopicId, ct);
-                if (note is null)
-                {
-                    note = new StudyNote(
-                        job.TopicId,
-                        finalDraft.Title,
-                        finalDraft.Content,
-                        finalDraft.KeyConcepts,
-                        finalDraft.KeyFormulas,
-                        finalDraft.WorkedExample,
-                        videoUrl);
-                    await studyNoteRepository.AddAsync(note, ct);
-                }
 
-                note.ApplyAiDraft(
-                    new SharedNoteDraft(
-                        finalDraft.Title,
-                        finalDraft.Content,
-                        finalDraft.KeyConcepts,
-                        finalDraft.KeyFormulas,
-                        finalDraft.WorkedExample,
-                        videoUrl),
-                    status,
-                    finalGrade.Score,
-                    breakdownJson,
-                    finalDraft.PromptVersion,
-                    options.GeneratorModel,
-                    options.VerifierModel,
-                    finalDraft.VideoSearchQuery,
-                    suggestedVideosJson,
-                    nowUtc);
+                // I-4: a manual edit saved after this job was queued wins over the
+                // graded draft — applying it would silently overwrite (and possibly
+                // unpublish) the manual note. The job still completes with its
+                // score/attempts and carries the superseded explanation.
+                supersededByManualEdit = note is not null && note.UpdatedAt > job.EnqueuedAtUtc;
+
+                if (!supersededByManualEdit)
+                {
+                    if (note is null)
+                    {
+                        note = new StudyNote(
+                            job.TopicId,
+                            finalDraft.Title,
+                            finalDraft.Content,
+                            finalDraft.KeyConcepts,
+                            finalDraft.KeyFormulas,
+                            finalDraft.WorkedExample,
+                            videoUrl);
+                        await studyNoteRepository.AddAsync(note, ct);
+                    }
+
+                    note.ApplyAiDraft(
+                        new SharedNoteDraft(
+                            finalDraft.Title,
+                            finalDraft.Content,
+                            finalDraft.KeyConcepts,
+                            finalDraft.KeyFormulas,
+                            finalDraft.WorkedExample,
+                            videoUrl),
+                        status,
+                        finalGrade.Score,
+                        breakdownJson,
+                        finalDraft.PromptVersion,
+                        options.GeneratorModel,
+                        options.VerifierModel,
+                        finalDraft.VideoSearchQuery,
+                        suggestedVideosJson,
+                        nowUtc);
+                }
             }
 
-            job.MarkCompleted(finalGrade.Score, attempts, nowUtc);
+            job.MarkCompleted(finalGrade.Score, attempts, nowUtc,
+                supersededByManualEdit ? SupersededByManualEditError : null);
             await unitOfWork.CommitAsync(ct);
             return ToResult(job);
         }
-        catch (Exception ex) when (ex is InvalidOperationException or HttpRequestException)
+        catch (Exception ex) when (IsHandledPipelineFailure(ex, ct))
         {
             logger.LogError(ex,
                 "Study-note generation job {JobId} ({Kind}, topic {TopicId}) failed; persisting user-safe error only.",
                 job.Id, job.Kind, job.TopicId);
             var failedAtUtc = DateTime.UtcNow;
-            job.MarkFailed(UserSafeError, failedAtUtc);
+            job.MarkFailed(UserSafeError, attempts, failedAtUtc);
             await FailPersonalNoteAsync(job, UserSafeError, failedAtUtc, ct);
             await unitOfWork.CommitAsync(ct);
             return ToResult(job);
@@ -276,6 +292,23 @@ public class ProcessStudyNoteGenerationJobCommandHandler(
             return [];
         }
     }
+
+    /// <summary>
+    /// Provider/processing failures the pipeline fails in-handler (job + linked
+    /// personal note, attempts stamped, sanitized message): invalid provider
+    /// output, HTTP failures, non-caller timeouts/cancellation (an HttpClient
+    /// timeout surfaces as <see cref="TimeoutException"/> or a
+    /// <see cref="TaskCanceledException"/> that is not the caller's token), and
+    /// EF update failures at commit. Caller cancellation is excluded so a host
+    /// shutdown still propagates to the worker. The Application layer must not
+    /// reference EF Core, so <c>DbUpdateException</c> is matched by full type
+    /// name; the Infrastructure worker remains the backstop if the in-handler
+    /// commit also fails.
+    /// </summary>
+    private static bool IsHandledPipelineFailure(Exception ex, CancellationToken ct) =>
+        ex is InvalidOperationException or HttpRequestException or TimeoutException
+        || (ex is OperationCanceledException && !ct.IsCancellationRequested)
+        || ex.GetType().FullName == "Microsoft.EntityFrameworkCore.DbUpdateException";
 
     private async Task FailPersonalNoteAsync(StudyNoteGenerationJob job, string error, DateTime failedAtUtc, CancellationToken ct)
     {
@@ -316,11 +349,24 @@ public class ProcessStudyNoteGenerationJobCommandHandler(
     private static string SerializeBreakdownJson(StudyNoteGrade grade)
     {
         var criticisms = grade.Criticisms is null ? new List<string>() : grade.Criticisms.ToList();
-        var json = JsonSerializer.Serialize(new { scores = grade.Breakdown, criticisms });
+        var scores = grade.Breakdown is null
+            ? new Dictionary<string, int>()
+            : new Dictionary<string, int>(grade.Breakdown);
+        var json = JsonSerializer.Serialize(new { scores, criticisms });
         while (json.Length > MaxBreakdownJsonLength && criticisms.Count > 0)
         {
             criticisms.RemoveAt(criticisms.Count - 1);
-            json = JsonSerializer.Serialize(new { scores = grade.Breakdown, criticisms });
+            json = JsonSerializer.Serialize(new { scores, criticisms });
+        }
+
+        // M-3 backstop: scores alone must fit the column. The Gemini parse seam
+        // caps/clamps verifier output, but if a pathological breakdown still
+        // overflows, drop score entries from the end until it fits (an empty
+        // scores object always fits).
+        while (json.Length > MaxBreakdownJsonLength && scores.Count > 0)
+        {
+            scores.Remove(scores.Keys.Last());
+            json = JsonSerializer.Serialize(new { scores, criticisms });
         }
 
         return json;

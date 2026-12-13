@@ -48,7 +48,7 @@ public class StudyNoteGenerationJob
         StartedAtUtc = startedAtUtc;
     }
 
-    public void MarkCompleted(int? finalScore, int attemptCount, DateTime completedAtUtc)
+    public void MarkCompleted(int? finalScore, int attemptCount, DateTime completedAtUtc, string? error = null)
     {
         if (completedAtUtc.Kind != DateTimeKind.Utc)
             throw new ArgumentException("Timestamp must be UTC.", nameof(completedAtUtc));
@@ -60,17 +60,22 @@ public class StudyNoteGenerationJob
         Status = StudyNoteJobStatus.Completed;
         FinalScore = finalScore;
         AttemptCount = attemptCount;
-        Error = null;
+        // A completed job normally carries no error; the pipeline passes one only
+        // when the graded draft was not applied (superseded by a manual edit).
+        Error = string.IsNullOrWhiteSpace(error) ? null : error.Length > 2000 ? error[..2000] : error;
         CompletedAtUtc = completedAtUtc;
     }
 
-    public void MarkFailed(string error, DateTime completedAtUtc)
+    public void MarkFailed(string error, int attemptCount, DateTime completedAtUtc)
     {
         if (completedAtUtc.Kind != DateTimeKind.Utc)
             throw new ArgumentException("Timestamp must be UTC.", nameof(completedAtUtc));
         ArgumentException.ThrowIfNullOrWhiteSpace(error);
+        if (attemptCount < 0)
+            throw new ArgumentOutOfRangeException(nameof(attemptCount), "Attempt count cannot be negative.");
 
         Status = StudyNoteJobStatus.Failed;
+        AttemptCount = attemptCount;
         Error = error.Length > 2000 ? error[..2000] : error;
         CompletedAtUtc = completedAtUtc;
     }

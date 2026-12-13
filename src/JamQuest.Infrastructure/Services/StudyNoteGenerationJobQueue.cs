@@ -251,7 +251,7 @@ public sealed class StudyNoteGenerationJobWorker(
         catch (Exception ex)
         {
             logger.LogError(ex, "Study-note generation job {JobId} for TopicId {TopicId} failed.", job.JobId, job.TopicId);
-            await UpdateJobAsync(job.JobId, entity => entity.MarkFailed(UserSafeError, DateTime.UtcNow), CancellationToken.None);
+            await UpdateJobAsync(job.JobId, entity => entity.MarkFailed(UserSafeError, entity.AttemptCount, DateTime.UtcNow), CancellationToken.None);
         }
     }
 
@@ -282,7 +282,7 @@ public sealed class StudyNoteGenerationJobWorker(
             return 0;
 
         foreach (var staleJob in staleJobs)
-            staleJob.MarkFailed("Job timed out or worker terminated unexpectedly.", now);
+            staleJob.MarkFailed("Job timed out or worker terminated unexpectedly.", staleJob.AttemptCount, now);
 
         await db.SaveChangesAsync(ct);
         logger.LogWarning("Recovered {StaleJobCount} stale running StudyNoteGenerationJob(s).", staleJobs.Count);

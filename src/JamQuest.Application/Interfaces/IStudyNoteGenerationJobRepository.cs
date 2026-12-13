@@ -13,12 +13,6 @@ public interface IStudyNoteGenerationJobRepository
     Task<StudyNoteGenerationJob?> GetTrackedByIdAsync(Guid id, CancellationToken ct = default);
 
     /// <summary>
-    /// The active (queued or running) job for a kind/topic — filtered to the
-    /// requesting student when <paramref name="userId"/> is given — or null.
-    /// </summary>
-    Task<StudyNoteGenerationJob?> GetActiveAsync(string kind, int topicId, int? userId, CancellationToken ct = default);
-
-    /// <summary>
     /// The most recently enqueued job linked to a personal note, or null when
     /// no job was ever enqueued for it. Used to reconcile a personal note
     /// stuck in <c>processing</c> (Task 6 I1).

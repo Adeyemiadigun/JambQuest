@@ -1,7 +1,6 @@
 using JamQuest.Application.DTOs;
 using JamQuest.Application.Interfaces;
 using JamQuest.Domain.Entities;
-using JamQuest.Domain.Services;
 using JamQuest.Infrastructure.Data;
 using Microsoft.EntityFrameworkCore;
 
@@ -14,24 +13,6 @@ internal sealed class StudyNoteGenerationJobRepository : Repository<StudyNoteGen
     public Task<StudyNoteGenerationJob?> GetTrackedByIdAsync(Guid id, CancellationToken ct = default) =>
         Db.StudyNoteGenerationJobs
             .FirstOrDefaultAsync(j => j.Id == id, ct);
-
-    public Task<StudyNoteGenerationJob?> GetActiveAsync(string kind, int topicId, int? userId, CancellationToken ct = default)
-    {
-        var normalizedKind = GenerationKind.Normalize(kind);
-
-        var query = Db.StudyNoteGenerationJobs
-            .AsNoTracking()
-            .Where(j => j.Kind == normalizedKind
-                && j.TopicId == topicId
-                && (j.Status == StudyNoteJobStatus.Queued || j.Status == StudyNoteJobStatus.Running));
-
-        if (userId is int uid)
-            query = query.Where(j => j.RequestedByUserId == uid);
-
-        return query
-            .OrderBy(j => j.EnqueuedAtUtc)
-            .FirstOrDefaultAsync(ct);
-    }
 
     public Task<StudyNoteGenerationJob?> GetByStudentStudyNoteIdAsync(int studentStudyNoteId, CancellationToken ct = default) =>
         Db.StudyNoteGenerationJobs

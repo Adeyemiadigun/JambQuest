@@ -101,13 +101,13 @@ Indexes: `(UserId, TopicId)`, `(UserId, CreatedAtUtc desc)` (library ordering).
 | `TopicId` | Always set. |
 | `StudentStudyNoteId` | Set for personal jobs. |
 | `RequestedByUserId` | Admin (shared) or student (personal). |
-| `Status` | `pending` \| `running` \| `succeeded` \| `failed`. |
+| `Status` | `queued` \| `running` \| `completed` \| `failed` \| `cancelled`. |
 | `AttemptCount` | Generation attempts incl. revision (1–2 normally). |
 | `FinalScore` | int, nullable — final verifier score when reached. |
 | `ErrorMessage` | User-safe failure text. |
 | `CreatedAtUtc`, `StartedAtUtc`, `CompletedAtUtc` | |
 
-Uniqueness enforced in the handler (not just DB): at most one `pending`/`running` shared job per topic, and one per student+topic for personal jobs. Concurrent requests return the existing job/note (idempotent).
+Uniqueness enforced in the handler (not just DB): at most one `queued`/`running` shared job per topic, and one per student+topic for personal jobs. Concurrent requests return the existing job/note (idempotent).
 
 ### 5.4 New: `StudentSavedStudyNotes`
 
@@ -176,9 +176,9 @@ All errors are ProblemDetails. User identity always comes from the JWT (request 
 | Route | Behaviour |
 |---|---|
 | `POST /study-notes/topic/{topicId}/generate` | Queue a shared generation job. Idempotent while one is pending/running. |
-| `GET /admin/study-notes/jobs?topicId=&status=` | Generation job list/status for progress display. |
-| `GET /admin/study-notes/review` | Queue: `needs_review` and graded `draft` notes with grade breakdowns. |
-| `POST /admin/study-notes/topic/{topicId}/review` `{action: approve\|reject}` | Approve → `published` (sets `PublishedAtUtc`). Reject → `draft` (hidden from students). Editing content stays on the existing upsert endpoint, which publishes. |
+| `GET /api/v1/study-notes/admin/jobs?topicId=&status=` | Generation job list/status for progress display. |
+| `GET /api/v1/study-notes/admin/review` | Queue: `needs_review` and graded `draft` notes with grade breakdowns. |
+| `POST /api/v1/study-notes/admin/topic/{topicId}/review` `{action: approve\|reject}` | Approve → `published` (sets `PublishedAtUtc`). Reject → `draft` (hidden from students). Editing content stays on the existing upsert endpoint, which publishes. |
 
 ## 10. Frontend surfaces
 
@@ -274,5 +274,6 @@ The live pilot (Task 14 Steps 4-5) has **not** been run. It requires, before any
 - `YOUTUBE_API_KEY` in the dev environment to exercise real YouTube video search.
 - Chosen generator/verifier model names verified against the key's tier, recorded in the untracked local `appsettings.Development.json` (never committed).
 - Explicit consent to apply migration `AddAiStudyNotes` to the shared Supabase DB (migration is additive/backfill-safe per Task 1, but the DB is shared).
+- Deployment order: apply `AddAiStudyNotes` to the target DB before/concurrently with deploying the code — code-first breaks syllabus/topic-note reads and the worker poll even with `Enabled=false` (see the README "AI study notes" runbook). Verify the `Status='published'` backfill on pre-existing manual notes and keep `Enabled=false` until the pilot.
 
 No pilot results (topics generated, grades, timings, spot-check verdicts, or threshold adjustments) are recorded here yet — none have been observed. Fill them in only after the pilot actually runs.

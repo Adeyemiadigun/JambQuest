@@ -500,7 +500,7 @@ Grade routing (configurable via `AiStudyNotes`, defaults shown): shared notes pu
   "content": "Markdown body ...",
   "keyConcepts": "...", "keyFormulas": "...",
   "workedExample": "...", "videoUrl": "https://...",
-  "status": "published", "aiGrade": 88,
+  "status": "published", "aiGrade": 88, "aiGradeBreakdownJson": "{...}",
   "suggestedVideosJson": "[...]", "suggestedSearchQuery": "...",
   "isAiGenerated": true
 }

@@ -61,7 +61,9 @@ $env:AiStudyNotes__GeneratorModel = "<verified-generator-model>"
 $env:AiStudyNotes__VerifierModel = "<verified-verifier-model>"
 ```
 
-While disabled or unconfigured, the AI generation endpoints (`POST /api/v1/study-notes/topic/{topicId}/generate`, `POST /api/v1/study-notes/topic/{topicId}/request-personal`) return `400`; manual note read/upsert is unaffected.
+While disabled or unconfigured, the AI generation endpoints (`POST /api/v1/study-notes/topic/{topicId}/generate`, `POST /api/v1/study-notes/topic/{topicId}/request-personal`) return `400`; manual note read/upsert is unaffected (once the migration below has been applied).
+
+**Deployment order — migration first:** apply the EF Core migration `AddAiStudyNotes` to the target database *before or concurrently with* deploying code that contains AI study notes. Deploying the code first breaks existing functionality even with `Enabled=false`: student published-note and syllabus reads require the new `StudyNotes.Status` column, and the always-on generation-job worker polls the new `StudyNoteGenerationJobs` table. `Database:AutoMigrateOnStartup` is `false` in the committed production config, so the migration will not happen automatically at startup — run it explicitly (for example `dotnet ef database update`, see "Apply migrations" above). After applying it, verify the backfill: pre-existing manual study notes must read back with `Status = 'published'`. Keep `AiStudyNotes:Enabled=false` until the pilot (below) has been run and reviewed.
 
 ### 2. Start local Postgres
 

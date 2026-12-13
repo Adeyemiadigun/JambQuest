@@ -26,7 +26,9 @@ public class GetStudyNoteQueryHandler : IRequestHandler<GetStudyNoteQuery, Study
             note.VideoUrl,
             note.Status,
             note.AiGrade,
-            note.AiGradeBreakdownJson,
+            // M-8: the verifier breakdown (scores + criticisms) is admin-review
+            // payload only; the student read keeps the field but never sends it.
+            null,
             note.SuggestedVideosJson,
             note.SuggestedSearchQuery,
             note.IsAiGenerated

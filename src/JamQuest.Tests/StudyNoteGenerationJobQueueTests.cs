@@ -53,7 +53,7 @@ public sealed class StudyNoteGenerationJobQueueTests
         var completed = SharedJob(AdminUser, T0);
         completed.MarkCompleted(finalScore: 90, attemptCount: 1, T0.AddMinutes(2));
         var failed = SharedJob(AdminUser, T0.AddMinutes(1));
-        failed.MarkFailed("AI generation failed. Please try again later.", T0.AddMinutes(3));
+        failed.MarkFailed("AI generation failed. Please try again later.", 1, T0.AddMinutes(3));
         var cancelled = PersonalJob(StudentUser, T0);
         cancelled.MarkCancelled("Host shutting down.", T0.AddMinutes(1));
         var otherTopic = SharedJob(AdminUser, T0, topicId: Topic43);

@@ -446,9 +446,10 @@ public class DomainRuleTests
         var utc = new DateTime(2026, 12, 12, 10, 0, 0, DateTimeKind.Utc);
         var job = new StudyNoteGenerationJob(GenerationKind.Personal, 10, 7, 123, utc);
 
-        job.MarkFailed("Provider unavailable.", utc.AddMinutes(3));
+        job.MarkFailed("Provider unavailable.", 2, utc.AddMinutes(3));
 
         job.Status.Should().Be(StudyNoteJobStatus.Failed);
+        job.AttemptCount.Should().Be(2);
         job.Error.Should().Be("Provider unavailable.");
         job.CompletedAtUtc.Should().Be(utc.AddMinutes(3));
 

@@ -95,12 +95,29 @@ public class RequestPersonalStudyNoteCommandHandler(
         await studentStudyNoteRepository.AddAsync(note, ct);
         await unitOfWork.CommitAsync(ct);
 
-        await jobQueue.EnqueueAsync(
+        var enqueued = await jobQueue.EnqueueAsync(
             GenerationKind.Personal,
             command.TopicId,
             command.UserId,
             note.Id,
             ct);
+
+        // I-3: under true concurrency the queue dedupes onto an existing active
+        // job linked to a different (earlier) note. This request's note would be
+        // orphaned in processing, so fail it immediately (committed) and return
+        // the job's existing note instead.
+        if (enqueued.StudentStudyNoteId != note.Id)
+        {
+            note.Fail(PersonalStudyNoteReconciliation.UserSafeError, DateTime.UtcNow);
+            await unitOfWork.CommitAsync(ct);
+
+            if (enqueued.StudentStudyNoteId is int existingNoteId)
+            {
+                var existing = await studentStudyNoteRepository.GetByIdAsync(existingNoteId, command.UserId, ct);
+                if (existing is not null)
+                    return StudentStudyNoteDtoMapper.ToDto(existing);
+            }
+        }
 
         return StudentStudyNoteDtoMapper.ToDto(note);
     }

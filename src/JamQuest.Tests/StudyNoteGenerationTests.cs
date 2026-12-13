@@ -179,6 +179,53 @@ public sealed class StudyNoteGenerationContextIntegrationTests : IAsyncLifetime
     }
 
     [DockerFact]
+    public async Task GetReviewQueue_ReturnsNeedsReviewAndGradedDraftOnly_UpdatedAtDescending()
+    {
+        var suffix = Guid.NewGuid().ToString("N")[..8];
+        var (subject, needsReviewTopic) = await SeedSubjectAndTopicAsync(suffix);
+        var gradedDraftTopic = new Topic(subject.Id, $"Waves {suffix}", 2);
+        var publishedTopic = new Topic(subject.Id, $"Optics {suffix}", 3);
+        var ungradedDraftTopic = new Topic(subject.Id, $"Sound {suffix}", 4);
+        _db.Topics.AddRange(gradedDraftTopic, publishedTopic, ungradedDraftTopic);
+        await _db.SaveChangesAsync();
+
+        var now = DateTime.UtcNow;
+        var needsReviewNote = new StudyNote(needsReviewTopic.Id, "Needs review title", "Needs review body", null, null, null, null);
+        needsReviewNote.ApplyAiDraft(
+            new SharedNoteDraft("Needs review title", "Needs review body", null, null, null, null),
+            StudyNoteStatus.NeedsReview, grade: 70, breakdownJson: "{}",
+            promptVersion: "study-note-v1", generatorModel: "gen-model", verifierModel: "ver-model",
+            searchQuery: null, videosJson: null, utcNow: now.AddHours(-2));
+        var gradedDraftNote = new StudyNote(gradedDraftTopic.Id, "Graded draft title", "Graded draft body", null, null, null, null);
+        gradedDraftNote.ApplyAiDraft(
+            new SharedNoteDraft("Graded draft title", "Graded draft body", null, null, null, null),
+            StudyNoteStatus.Draft, grade: 40, breakdownJson: "{}",
+            promptVersion: "study-note-v1", generatorModel: "gen-model", verifierModel: "ver-model",
+            searchQuery: null, videosJson: null, utcNow: now.AddHours(-1));
+        var publishedNote = new StudyNote(publishedTopic.Id, "Published title", "Published body", null, null, null, null);
+        var ungradedDraftNote = new StudyNote(ungradedDraftTopic.Id, "Ungraded draft title", "Ungraded draft body", null, null, null, null);
+        ungradedDraftNote.MarkDraft();
+        _db.StudyNotes.AddRange(needsReviewNote, gradedDraftNote, publishedNote, ungradedDraftNote);
+        await _db.SaveChangesAsync();
+
+        var result = await _repository.GetReviewQueueAsync(page: 1, pageSize: 20);
+
+        var seededTopicIds = new[] { needsReviewTopic.Id, gradedDraftTopic.Id, publishedTopic.Id, ungradedDraftTopic.Id };
+        result.Items.Select(i => i.TopicId).Should().NotContain(publishedTopic.Id).And.NotContain(ungradedDraftTopic.Id);
+
+        // Only this test's needs_review + graded draft rows, newest UpdatedAt first.
+        var queued = result.Items.Where(i => seededTopicIds.Contains(i.TopicId)).ToList();
+        queued.Select(i => i.TopicId).Should().Equal(gradedDraftTopic.Id, needsReviewTopic.Id);
+        queued[0].Status.Should().Be(StudyNoteStatus.Draft);
+        queued[0].AiGrade.Should().Be(40);
+        queued[0].TopicName.Should().Be(gradedDraftTopic.Name);
+        queued[0].SubjectName.Should().Be(subject.Name);
+        queued[1].Status.Should().Be(StudyNoteStatus.NeedsReview);
+        queued[1].AiGrade.Should().Be(70);
+        queued[1].AiGradeBreakdownJson.Should().Be("{}");
+    }
+
+    [DockerFact]
     public async Task SaveIsSavedGetSavedTopicsAndRemoveSave_RoundTripPublishedOnly()
     {
         var suffix = Guid.NewGuid().ToString("N")[..8];
@@ -465,6 +512,62 @@ public sealed class ProcessStudyNoteGenerationJobTests
         job.Error.Should().NotContain("secret");
         personalNote.Status.Should().Be(StudentStudyNoteStatus.Failed);
         personalNote.ErrorMessage.Should().Be("AI generation failed. Please try again later.");
+        harness.AddedNote.Should().BeNull();
+    }
+
+    [Fact]
+    public async Task GeneratorThrowsTimeout_JobAndPersonalNoteFailWithAttemptsStamped()
+    {
+        var personalNote = PersonalNote();
+        var job = PersonalJob(personalNote.Id);
+        var harness = new PipelineHarness(job, PersonalCtx(), personalNote: personalNote);
+        harness.Ai
+            .Setup(m => m.GenerateAsync(It.IsAny<StudyNoteGenerationContext>(), It.IsAny<IReadOnlyList<string>?>(), It.IsAny<CancellationToken>()))
+            .ThrowsAsync(new TimeoutException("Gemini timed out: secret-response-body"));
+
+        var result = await harness.Handler.Handle(new ProcessStudyNoteGenerationJobCommand(job.Id), CancellationToken.None);
+
+        result.FinalStatus.Should().Be(StudyNoteJobStatus.Failed);
+        result.Attempts.Should().Be(1);
+        job.Status.Should().Be(StudyNoteJobStatus.Failed);
+        job.AttemptCount.Should().Be(1);
+        job.Error.Should().Be("AI generation failed. Please try again later.");
+        job.Error.Should().NotContain("secret");
+        personalNote.Status.Should().Be(StudentStudyNoteStatus.Failed);
+        personalNote.ErrorMessage.Should().Be("AI generation failed. Please try again later.");
+        harness.AddedNote.Should().BeNull();
+    }
+
+    [Fact]
+    public async Task Shared_ManualEditAfterEnqueue_SupersedesDraftAndLeavesNoteUntouched()
+    {
+        var job = new StudyNoteGenerationJob(
+            GenerationKind.Shared, Topic42, requestedByUserId: 1, studentStudyNoteId: null,
+            DateTime.UtcNow.AddMinutes(-10));
+        var harness = new PipelineHarness(job, SharedCtx());
+        var manualNote = new StudyNote(Topic42, "Motion Basics", "Original body", null, null, null, null);
+        manualNote.UpdateContent("Manual edited title", "Manual edited body", "manual concepts", null, null, null, isAiGenerated: false);
+        harness.StudyNotes
+            .Setup(m => m.GetTrackedByTopicIdAsync(Topic42, It.IsAny<CancellationToken>()))
+            .ReturnsAsync(manualNote);
+        harness.Ai
+            .Setup(m => m.GenerateAsync(It.IsAny<StudyNoteGenerationContext>(), It.IsAny<IReadOnlyList<string>?>(), It.IsAny<CancellationToken>()))
+            .ReturnsAsync(Draft());
+        harness.Ai
+            .Setup(m => m.GradeAsync(It.IsAny<StudyNoteGenerationContext>(), It.IsAny<GeneratedStudyNote>(), It.IsAny<IReadOnlyList<VideoCandidate>>(), It.IsAny<CancellationToken>()))
+            .ReturnsAsync(Grade(90));
+
+        var result = await harness.Handler.Handle(new ProcessStudyNoteGenerationJobCommand(job.Id), CancellationToken.None);
+
+        result.FinalStatus.Should().Be(StudyNoteJobStatus.Completed);
+        result.FinalScore.Should().Be(90);
+        result.Attempts.Should().Be(1);
+        job.Error.Should().Be("Superseded by a manual edit made after this job was queued.");
+        manualNote.Title.Should().Be("Manual edited title");
+        manualNote.Content.Should().Be("Manual edited body");
+        manualNote.Status.Should().Be(StudyNoteStatus.Published);
+        manualNote.IsAiGenerated.Should().BeFalse();
+        manualNote.AiGrade.Should().BeNull();
         harness.AddedNote.Should().BeNull();
     }
 
@@ -805,7 +908,7 @@ public sealed class SharedStudyNoteApiTests
     }
 
     [Fact]
-    public async Task GetStudyNote_PublishedNote_ReturnsNoteWithBreakdownJson()
+    public async Task GetStudyNote_PublishedNote_ReturnsNoteWithNullBreakdownJson()
     {
         var repository = new Mock<IStudyNoteRepository>();
         repository
@@ -818,7 +921,8 @@ public sealed class SharedStudyNoteApiTests
         result.Should().NotBeNull();
         result!.Status.Should().Be(StudyNoteStatus.Published);
         result.AiGrade.Should().Be(90);
-        result.AiGradeBreakdownJson.Should().Be("""{"scores":{"accuracy":90},"criticisms":[]}""");
+        // M-8: the admin review breakdown is not student-facing payload.
+        result.AiGradeBreakdownJson.Should().BeNull();
     }
 
     [Fact]
@@ -833,6 +937,20 @@ public sealed class SharedStudyNoteApiTests
         queue.Verify(
             m => m.EnqueueAsync(It.IsAny<string>(), It.IsAny<int>(), It.IsAny<int>(), It.IsAny<int?>(), It.IsAny<CancellationToken>()),
             Times.Never);
+    }
+
+    [Fact]
+    public async Task Generate_MissingTopic_ThrowsEntityNotFoundBeforeCapCheckAndNeverEnqueues()
+    {
+        var (handler, queue, jobs) = GenerateHarness(ConfiguredOptions(), jobsCreatedToday: 200, topicExists: false);
+
+        var act = () => handler.Handle(new GenerateStudyNoteCommand(Topic42, AdminUser), CancellationToken.None);
+
+        await act.Should().ThrowAsync<EntityNotFoundException>();
+        queue.Verify(
+            m => m.EnqueueAsync(It.IsAny<string>(), It.IsAny<int>(), It.IsAny<int>(), It.IsAny<int?>(), It.IsAny<CancellationToken>()),
+            Times.Never);
+        jobs.Verify(m => m.CountCreatedSinceAsync(It.IsAny<DateTime>(), It.IsAny<CancellationToken>()), Times.Never);
     }
 
     [Fact]
@@ -1091,10 +1209,14 @@ public sealed class SharedStudyNoteApiTests
     private static (GenerateStudyNoteCommandHandler Handler, Mock<IStudyNoteGenerationJobQueue> Queue, Mock<IStudyNoteGenerationJobRepository> Jobs) GenerateHarness(
         AiStudyNotesOptions options,
         int jobsCreatedToday = 0,
-        StudyNoteGenerationJobStatus? enqueued = null)
+        StudyNoteGenerationJobStatus? enqueued = null,
+        bool topicExists = true)
     {
         var queue = new Mock<IStudyNoteGenerationJobQueue>();
         var jobs = new Mock<IStudyNoteGenerationJobRepository>();
+        var topics = new Mock<ITopicPrerequisiteRepository>();
+        topics.Setup(m => m.TopicExistsAsync(It.IsAny<int>(), It.IsAny<CancellationToken>()))
+            .ReturnsAsync(topicExists);
         jobs.Setup(m => m.CountCreatedSinceAsync(It.IsAny<DateTime>(), It.IsAny<CancellationToken>()))
             .ReturnsAsync(jobsCreatedToday);
         queue.Setup(m => m.EnqueueAsync(GenerationKind.Shared, Topic42, AdminUser, null, It.IsAny<CancellationToken>()))
@@ -1102,7 +1224,7 @@ public sealed class SharedStudyNoteApiTests
                 Guid.NewGuid(), GenerationKind.Shared, Topic42, null, AdminUser,
                 StudyNoteJobStatus.Queued, 0, null, null, DateTime.UtcNow, null, null));
 
-        var handler = new GenerateStudyNoteCommandHandler(queue.Object, jobs.Object, options);
+        var handler = new GenerateStudyNoteCommandHandler(queue.Object, jobs.Object, topics.Object, options);
         return (handler, queue, jobs);
     }
 }
@@ -1371,6 +1493,35 @@ public sealed class PersonalStudyNoteApiTests
         harness.Jobs.Verify(
             m => m.CountCreatedSinceAsync(todayUtc, It.IsAny<CancellationToken>()),
             Times.Once);
+    }
+
+    [Fact]
+    public async Task RequestPersonal_QueueDedupesToDifferentNote_FailsDuplicateAndReturnsExistingNote()
+    {
+        var harness = new PersonalApiHarness();
+        var existing = ProcessingNote();
+        harness.StudentNotes
+            .Setup(m => m.GetLatestForTopicAsync(StudentUser, Topic42, It.IsAny<CancellationToken>()))
+            .ReturnsAsync((StudentStudyNote?)null);
+        harness.StudentNotes
+            .Setup(m => m.GetByIdAsync(NoteId, StudentUser, It.IsAny<CancellationToken>()))
+            .ReturnsAsync(existing);
+        harness.Queue
+            .Setup(m => m.EnqueueAsync(GenerationKind.Personal, Topic42, StudentUser, CreatedNoteId, It.IsAny<CancellationToken>()))
+            .ReturnsAsync(new StudyNoteGenerationJobStatus(
+                Guid.NewGuid(), GenerationKind.Personal, Topic42, NoteId, StudentUser,
+                StudyNoteJobStatus.Queued, 0, null, null, DateTime.UtcNow, null, null));
+
+        var result = await harness.RequestHandler().Handle(
+            new RequestPersonalStudyNoteCommand(StudentUser, Topic42), CancellationToken.None);
+
+        harness.AddedNote.Should().NotBeNull();
+        harness.AddedNote!.Status.Should().Be(StudentStudyNoteStatus.Failed);
+        harness.AddedNote.ErrorMessage.Should().Be(GenericError);
+        result.Id.Should().Be(NoteId);
+        result.Status.Should().Be(StudentStudyNoteStatus.Processing);
+        result.UserId.Should().Be(StudentUser);
+        harness.UnitOfWork.Verify(m => m.CommitAsync(It.IsAny<CancellationToken>()), Times.Exactly(2));
     }
 
     [Fact]
@@ -1877,7 +2028,7 @@ public sealed class PersonalStudyNoteApiTests
                 job.MarkRunning(now);
                 break;
             case StudyNoteJobStatus.Failed:
-                job.MarkFailed(GenericError, now);
+                job.MarkFailed(GenericError, 1, now);
                 break;
             case StudyNoteJobStatus.Cancelled:
                 job.MarkCancelled("Host shutting down.", now);

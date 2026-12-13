@@ -34,6 +34,14 @@ public class GeminiStudyNoteAiService : IStudyNoteAiService
     private const int MaxWorkedExampleLength = 4_000;
     private const int MaxVideoSearchQueryLength = 100;
 
+    // M-3: verifier output is clamped/capped at this parse seam so a pathological
+    // response cannot overflow the 2000-char AiGradeBreakdownJson column or the
+    // revision prompt. Entry counts keep the first N; values clamp to 0-100.
+    private const int MaxBreakdownEntries = 20;
+    private const int MaxVideoRelevanceEntries = 20;
+    private const int MaxCriticisms = 20;
+    private const int MaxCriticismLength = 200;
+
     private const string SharedGenerationSystemPrompt = """
         You are an expert JAMB UTME study-note writer for Nigerian secondary-school students preparing for the Joint Admissions and Matriculation Board Unified Tertiary Matriculation Examination.
 
@@ -157,11 +165,13 @@ public class GeminiStudyNoteAiService : IStudyNoteAiService
         if (!TryGetProperty(root, "score", out var scoreElement) || !TryGetInt(scoreElement, out var score))
             throw InvalidJson("verifier response is missing an integer 'score' field");
 
-        var breakdown = ParseIntDictionary(root, "breakdown");
+        var breakdown = ParseIntDictionary(root, "breakdown", MaxBreakdownEntries);
         var criticisms = ParseCriticisms(root);
-        var videoRelevance = ParseIntDictionary(root, "videoRelevance");
+        var videoRelevance = ParseIntDictionary(root, "videoRelevance", MaxVideoRelevanceEntries);
 
         // Clamp defensive: the rubric is 0-100; routing reads the clamped score.
+        // Breakdown/relevance entries were likewise clamped to 0-100 and capped
+        // at parse time (M-3), so serialized output stays bounded.
         return new StudyNoteGrade(Math.Clamp(score, 0, 100), breakdown, criticisms, videoRelevance);
     }
 
@@ -468,7 +478,7 @@ public class GeminiStudyNoteAiService : IStudyNoteAiService
             throw new InvalidOperationException($"Gemini generated {fieldName} exceeds the {maxLength}-character limit ({value.Length} characters).");
     }
 
-    private static Dictionary<string, int> ParseIntDictionary(JsonElement root, string name)
+    private static Dictionary<string, int> ParseIntDictionary(JsonElement root, string name, int maxEntries)
     {
         var result = new Dictionary<string, int>(StringComparer.Ordinal);
         if (!TryGetProperty(root, name, out var element) || element.ValueKind == JsonValueKind.Null)
@@ -478,9 +488,11 @@ public class GeminiStudyNoteAiService : IStudyNoteAiService
 
         foreach (var property in element.EnumerateObject())
         {
+            if (result.Count >= maxEntries)
+                break;
             if (!TryGetInt(property.Value, out var intValue))
                 throw InvalidJson($"field '{name}' entry '{property.Name}' is not an integer");
-            result[property.Name] = intValue;
+            result[property.Name] = Math.Clamp(intValue, 0, 100);
         }
 
         return result;
@@ -496,20 +508,26 @@ public class GeminiStudyNoteAiService : IStudyNoteAiService
 
         foreach (var item in element.EnumerateArray())
         {
+            if (result.Count >= MaxCriticisms)
+                break;
+
             if (item.ValueKind == JsonValueKind.String)
             {
                 var text = item.GetString();
                 if (!string.IsNullOrWhiteSpace(text))
-                    result.Add(text.Trim());
+                    result.Add(TruncateCriticism(text.Trim()));
             }
             else if (item.ValueKind != JsonValueKind.Null)
             {
-                result.Add(item.GetRawText());
+                result.Add(TruncateCriticism(item.GetRawText()));
             }
         }
 
         return result;
     }
+
+    private static string TruncateCriticism(string criticism) =>
+        criticism.Length > MaxCriticismLength ? criticism[..MaxCriticismLength] : criticism;
 
     private static bool TryGetInt(JsonElement element, out int value)
     {

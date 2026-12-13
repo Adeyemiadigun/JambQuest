@@ -137,6 +137,48 @@ public class StudyNoteAiServicesTests
     }
 
     [Fact]
+    public async Task GradeAsync_PathologicalVerifierOutput_ClampsValuesAndCapsEntriesAndCriticisms()
+    {
+        var breakdown = new Dictionary<string, int> { ["too_low"] = -25, ["too_high"] = 150 };
+        for (var i = 0; i < 30; i++)
+            breakdown[$"dimension_{i}"] = 50;
+        var relevance = new Dictionary<string, int>
+        {
+            ["https://www.youtube.com/watch?v=low"] = -1,
+            ["https://www.youtube.com/watch?v=high"] = 101
+        };
+        for (var i = 0; i < 30; i++)
+            relevance[$"https://www.youtube.com/watch?v=extra{i}"] = 10;
+        var criticisms = new List<string> { new string('x', 500) };
+        for (var i = 0; i < 30; i++)
+            criticisms.Add($"criticism {i}");
+        var inner = JsonSerializer.Serialize(new
+        {
+            score = 82,
+            breakdown,
+            criticisms,
+            videoRelevance = relevance
+        });
+        var handler = new RecordingHandler(BuildGeminiResponse(inner));
+        var service = CreateService(handler);
+        var draft = new GeneratedStudyNote(
+            "Motion Basics", "Some content", "kc", "kf", "we",
+            "Physics Motion JAMB past questions explained", "study-note-v1");
+
+        var grade = await service.GradeAsync(SharedContext(), draft, []);
+
+        grade.Breakdown.Should().HaveCount(20);
+        grade.Breakdown["too_low"].Should().Be(0);
+        grade.Breakdown["too_high"].Should().Be(100);
+        grade.Breakdown.Values.Should().OnlyContain(v => v >= 0 && v <= 100);
+        grade.VideoRelevanceByUrl.Should().HaveCount(20);
+        grade.VideoRelevanceByUrl["https://www.youtube.com/watch?v=low"].Should().Be(0);
+        grade.VideoRelevanceByUrl["https://www.youtube.com/watch?v=high"].Should().Be(100);
+        grade.Criticisms.Should().HaveCount(20);
+        grade.Criticisms[0].Should().HaveLength(200);
+    }
+
+    [Fact]
     public async Task GenerateAsync_MissingApiKey_ThrowsNotConfigured()
     {
         var originalKey = Environment.GetEnvironmentVariable("GEMINI_API_KEY");

@@ -15,12 +15,15 @@ public class GenerateStudyNoteCommandValidator : AbstractValidator<GenerateStudy
 
 /// <summary>
 /// Admin request to (re)generate the shared note for a topic. Fails fast when the
-/// AI feature is not configured or today's global generation cap is reached;
-/// otherwise enqueues a shared job (the queue dedupes against an active job).
+/// AI feature is not configured, when the topic does not exist (404, before the
+/// cap check so a bad id never burns a daily-cap slot), or today's global
+/// generation cap is reached; otherwise enqueues a shared job (the queue
+/// dedupes against an active job).
 /// </summary>
 public class GenerateStudyNoteCommandHandler(
     IStudyNoteGenerationJobQueue jobQueue,
     IStudyNoteGenerationJobRepository generationJobRepository,
+    ITopicPrerequisiteRepository topicPrerequisiteRepository,
     AiStudyNotesOptions options) : IRequestHandler<GenerateStudyNoteCommand, StudyNoteGenerationJobStatus>
 {
     public async Task<StudyNoteGenerationJobStatus> Handle(GenerateStudyNoteCommand command, CancellationToken ct)
@@ -31,6 +34,9 @@ public class GenerateStudyNoteCommandHandler(
                 "AiNotConfigured",
                 "AI study-note generation is not configured. Enable AiStudyNotes and configure the Gemini API key and generator/verifier models.");
         }
+
+        if (!await topicPrerequisiteRepository.TopicExistsAsync(command.TopicId, ct))
+            throw new EntityNotFoundException("Topic", command.TopicId);
 
         var todayUtc = DateTime.SpecifyKind(DateTime.UtcNow.Date, DateTimeKind.Utc);
         var createdToday = await generationJobRepository.CountCreatedSinceAsync(todayUtc, ct);
