@@ -266,14 +266,22 @@ Steps 1-3 of Task 14 (full verification) executed locally; no live provider call
 
 Committed config remains safe by default: `AiStudyNotes:Enabled=false` and blank `GeneratorModel`/`VerifierModel` in `appsettings.json`; no secrets committed.
 
-### Pilot: PENDING
+### Pilot: RUN (2026-12-13, live keys, shared DB)
 
-The live pilot (Task 14 Steps 4-5) has **not** been run. It requires, before any live generation:
+Preconditions verified before generation:
 
-- `GEMINI_API_KEY` in the dev environment (note: `IsConfigured` requires `Enabled=true`, the Gemini key, and both configured model names; `YOUTUBE_API_KEY` is optional for enablement — without it video suggestions use the search-link fallback).
-- `YOUTUBE_API_KEY` in the dev environment to exercise real YouTube video search.
-- Chosen generator/verifier model names verified against the key's tier, recorded in the untracked local `appsettings.Development.json` (never committed).
-- Explicit consent to apply migration `AddAiStudyNotes` to the shared Supabase DB (migration is additive/backfill-safe per Task 1, but the DB is shared).
-- Deployment order: apply `AddAiStudyNotes` to the target DB before/concurrently with deploying the code — code-first breaks syllabus/topic-note reads and the worker poll even with `Enabled=false` (see the README "AI study notes" runbook). Verify the `Status='published'` backfill on pre-existing manual notes and keep `Enabled=false` until the pilot.
+- `GEMINI_API_KEY` present in untracked local `appsettings.Development.json` (never committed/printed); `GET /v1beta/models` lists both configured models as available for this key: generator `gemini-3.5-flash-lite`, verifier `gemini-3.8-flash` (chosen over the deprecated `gemini-2.5-*` names for new projects). Tiny live JSON-mode calls: generator OK (~1s); verifier OK but slow/flaky on the first attempts (one timeout, then ~50s) while `gemini-3.5-flash` answered the same probe in ~5s — latency variance to watch.
+- `YOUTUBE_API_KEY` present; `videos.list` probe (1 unit) returned the expected video — key and API enablement valid.
+- Migration `AddAiStudyNotes` applied to the shared Supabase DB with the owner's consent (`dotnet ef database update`; it was the only pending migration). Verified post-apply: 3 new tables present, `StudyNotes.Status` default `'published'`, 0 pre-existing StudyNotes rows (backfill vacuous on this DB — populated-DB backfill rehearsal remains a pre-batch gate, now low-risk since the DDL itself applied cleanly on the shared populated schema).
 
-No pilot results (topics generated, grades, timings, spot-check verdicts, or threshold adjustments) are recorded here yet — none have been observed. Fill them in only after the pilot actually runs.
+Live results:
+
+| Step | Result |
+|---|---|
+| Shared generation — Physics Topic 1 (Measurement…, 45q bank) | Accepted 202, job `completed` attempt 1 in ~83s, final score **100**, note `published` (`study-note-v1`, audit fields populated in DB). |
+| Content spot-check (admin read) | Coherent concept summary/formulas/worked example with correct Unicode superscripts. **Defect found:** the worked example's step 4 slips (“acceleration … (or ML⁻²T⁻²)”) yet the verifier scored worked-example correctness 20/20 — evidence of verifier leniency/correlated error; admin spot-checks of auto-published notes remain necessary (see §15). `Power = Energy / Time` line also omits its dimension. |
+| Video sourcing | Real YouTube search returned 3 on-topic JAMB/WAEC videos; primary attached (`watch?v=6Uden0tXhZM`, verifier relevance 92; alternates 90/85). |
+| Student visibility | Pilot student (registered throwaway `pilot.student@example.com`, userId 6) reads the shared note as `published`; `aiGradeBreakdownJson` correctly null for students. |
+| Personal version | Pilot student submitted a 10-question topic-1 practice attempt (2/10), then `request-personal`: job `completed` attempt 1 in ~19s, personal note `ready`, grade **100**, distinct content from the shared note (~53% word overlap), same primary video. Save + `/library` verified live (personal `ready` + saved `published` items). |
+
+Known pilot follow-ups (not fixed during pilot): (a) verifier leniency — consider a stricter verifier prompt/rubric (`study-note-v2`) and always spot-check a sample of ≥75 auto-published grades before batch generation; (b) `PromptVersion`/`GeneratorModel`/`VerifierModel` are persisted on the entity but not exposed by `StudyNoteDto`/personal DTO — audit visibility is DB-only today; (c) verifier latency variance on `gemini-3.8-flash` — if grading timeouts appear at volume, switch `VerifierModel` to `gemini-3.5-flash` (config-only, untracked local config). Pilot artifacts left in the shared DB by design of the test: userId 6, attempt 6, shared note topic 1, personal note 1, 2 completed jobs — deletable by SQL if a clean DB is wanted. Committed config remains `Enabled=false` with blank models; local untracked config has `Enabled=true` for continued piloting.
