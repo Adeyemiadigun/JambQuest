@@ -43,7 +43,8 @@ internal sealed class SubjectRepository : Repository<Subject>, ISubjectRepositor
                         t.Id,
                         t.Name,
                         t.OrderIndex,
-                        t.Questions.Count))
+                        t.Questions.Count,
+                        false))
                     .ToList()))
             .ToListAsync(ct);
 

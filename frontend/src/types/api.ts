@@ -58,6 +58,7 @@ export interface TopicDto {
   name: string;
   orderIndex: number;
   questionCount: number;
+  hasPublishedStudyNote: boolean;
 }
 
 export interface SubjectDto {

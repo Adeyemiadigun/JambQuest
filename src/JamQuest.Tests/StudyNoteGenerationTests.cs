@@ -2,6 +2,7 @@ using FluentAssertions;
 using JamQuest.Application.DTOs;
 using JamQuest.Application.Features.StudyNotes.Commands;
 using JamQuest.Application.Features.StudyNotes.Queries;
+using JamQuest.Application.Features.Syllabus.Queries;
 using JamQuest.Application.Interfaces;
 using JamQuest.Application.Options;
 using JamQuest.Domain.Entities;
@@ -1885,5 +1886,35 @@ public sealed class PersonalStudyNoteApiTests
 
         public GetStudyNoteLibraryQueryHandler LibraryHandler() =>
             new(StudentNotes.Object, StudyNotes.Object, Jobs.Object, UnitOfWork.Object);
+    }
+
+    public sealed class SyllabusPublishedNoteBadgeTests
+    {
+        [Fact]
+        public async Task GetSyllabus_FlagsOnlyTopicsWithPublishedStudyNotes()
+        {
+            var subjectRepository = new Mock<ISubjectRepository>();
+            subjectRepository
+                .Setup(r => r.GetActiveSyllabusAsync(It.IsAny<CancellationToken>()))
+                .ReturnsAsync([
+                    new SubjectDto(1, "Physics", "PHY", 0, 30, [
+                        new TopicDto(21, "Projectile Motion", 0, 10),
+                        new TopicDto(22, "Waves", 1, 20),
+                    ]),
+                ]);
+
+            var studyNoteRepository = new Mock<IStudyNoteRepository>();
+            studyNoteRepository
+                .Setup(r => r.GetPublishedTopicIdsAsync(It.IsAny<CancellationToken>()))
+                .ReturnsAsync([21]);
+
+            var result = await new GetSyllabusQueryHandler(subjectRepository.Object, studyNoteRepository.Object)
+                .Handle(new GetSyllabusQuery(), CancellationToken.None);
+
+            result.Should().ContainSingle();
+            result[0].Topics.Should().HaveCount(2);
+            result[0].Topics.Single(t => t.Id == 21).HasPublishedStudyNote.Should().BeTrue();
+            result[0].Topics.Single(t => t.Id == 22).HasPublishedStudyNote.Should().BeFalse();
+        }
     }
 }

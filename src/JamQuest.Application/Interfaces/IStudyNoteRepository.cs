@@ -9,6 +9,9 @@ public interface IStudyNoteRepository
     /// <summary>The student-visible note for a topic, or null when no note is published for it.</summary>
     Task<StudyNote?> GetPublishedByTopicIdAsync(int topicId, CancellationToken ct = default);
 
+    /// <summary>Topic ids that currently have a published shared study note.</summary>
+    Task<IReadOnlyList<int>> GetPublishedTopicIdsAsync(CancellationToken ct = default);
+
     /// <summary>
     /// Admin review queue: <c>needs_review</c> notes and graded <c>draft</c> notes,
     /// most recently updated first, paged.

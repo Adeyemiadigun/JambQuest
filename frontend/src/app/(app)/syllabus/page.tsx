@@ -181,6 +181,11 @@ export default function SyllabusPage() {
                           Mastered
                         </span>
                       ) : null}
+                      {topic.hasPublishedStudyNote ? (
+                        <span className="rounded-[3px] bg-[var(--color-surface-subtle)] px-1.5 py-0.5 font-mono-tabular text-[10px] font-medium uppercase tracking-wider text-[var(--color-text-secondary)]">
+                          Note
+                        </span>
+                      ) : null}
                     </div>
                     <p className="mt-0.5 font-mono-tabular text-xs text-[var(--color-text-muted)]">
                       {topic.questionCount} questions

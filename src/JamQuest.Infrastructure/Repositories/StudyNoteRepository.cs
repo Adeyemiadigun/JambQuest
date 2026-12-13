@@ -25,6 +25,14 @@ internal sealed class StudyNoteRepository : Repository<StudyNote>, IStudyNoteRep
             .AsNoTracking()
             .FirstOrDefaultAsync(n => n.TopicId == topicId && n.Status == StudyNoteStatus.Published, ct);
 
+    public async Task<IReadOnlyList<int>> GetPublishedTopicIdsAsync(CancellationToken ct = default) =>
+        await Db.StudyNotes
+            .AsNoTracking()
+            .Where(n => n.Status == StudyNoteStatus.Published)
+            .Select(n => n.TopicId)
+            .Distinct()
+            .ToListAsync(ct);
+
     public async Task<PagedResult<StudyNoteReviewItemDto>> GetReviewQueueAsync(
         int page,
         int pageSize,
