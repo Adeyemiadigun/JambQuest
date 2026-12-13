@@ -46,7 +46,8 @@ function StatusChip({ status }: { status: string }) {
 
 function itemMeta(item: RevisionLibraryItemDto) {
   const parts = [item.subjectName, item.topicName].filter(Boolean);
-  return `${parts.join(" · ")} · ${formatUtcDate(item.updatedAtUtc)}`;
+  const date = formatUtcDate(item.updatedAtUtc);
+  return parts.length > 0 ? `${parts.join(" · ")} · ${date}` : date;
 }
 
 export default function RevisionPage() {
@@ -72,6 +73,14 @@ export default function RevisionPage() {
     queryKey: queryKeys.myStudyNote(expandedNoteId ?? 0),
     queryFn: () => studyNotesApi.getMineById(expandedNoteId as number),
     enabled: expandedNoteId !== null,
+    // Mirror the library / Task 11 personal-note poll: a detail that is
+    // still processing (e.g. under a stale `ready` library row) refetches
+    // every 5s until it leaves that state; ready/failed stops polling,
+    // and an error stops it immediately.
+    refetchInterval: (query) => {
+      if (query.state.status === "error" || query.state.error) return false;
+      return query.state.data?.status === "processing" ? 5000 : false;
+    },
   });
 
   const items = libraryQuery.data ?? [];

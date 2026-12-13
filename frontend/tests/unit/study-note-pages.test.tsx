@@ -524,6 +524,98 @@ describe("RevisionPage", () => {
     expect(api.getMineById).toHaveBeenCalledWith(5);
   });
 
+  it("shows the generic failed message and no expand control for a failed personal item", async () => {
+    api.getLibrary.mockResolvedValue([
+      libraryItem({ status: "failed", title: "Failed personal notes" }),
+    ]);
+
+    renderRevisionPage();
+
+    expect(await screen.findByText("Failed personal notes")).toBeInTheDocument();
+    expect(screen.getByText("Failed")).toBeInTheDocument();
+    expect(
+      screen.getByText(
+        /This version could not be generated\. Request a new version from the topic page\./
+      )
+    ).toBeInTheDocument();
+    expect(
+      screen.queryByRole("button", { name: /Failed personal notes/i })
+    ).not.toBeInTheDocument();
+  });
+
+  it("omits the leading separator in the meta line when subject and topic names are empty", async () => {
+    api.getLibrary.mockResolvedValue([
+      libraryItem({ subjectName: "", topicName: "" }),
+    ]);
+
+    renderRevisionPage();
+
+    expect(await screen.findByText("My projectile notes")).toBeInTheDocument();
+    expect(screen.getByText("13 Dec 2026")).toBeInTheDocument();
+    expect(screen.queryByText(/^·/)).not.toBeInTheDocument();
+  });
+
+  it("polls the personal-note detail while processing and stops polling on error", async () => {
+    vi.useFakeTimers();
+    try {
+      api.getLibrary.mockResolvedValue([libraryItem()]);
+      api.getMineById
+        .mockResolvedValueOnce(personalNote({ status: "processing" }))
+        .mockResolvedValueOnce(personalNote({ status: "processing" }))
+        .mockRejectedValue(
+          new ApiError({
+            status: 500,
+            title: "Server Error",
+            detail: "Could not load this note detail.",
+          })
+        );
+
+      renderRevisionPage();
+      await act(async () => {
+        await vi.advanceTimersByTimeAsync(0);
+      });
+
+      fireEvent.click(
+        screen.getByRole("button", { name: /My projectile notes/i })
+      );
+      await act(async () => {
+        await vi.advanceTimersByTimeAsync(0);
+      });
+
+      expect(api.getMineById).toHaveBeenCalledWith(5);
+      expect(screen.getByText(/Preparing…/)).toBeInTheDocument();
+      const callsWhileProcessing = api.getMineById.mock.calls.length;
+
+      // While the detail is processing, the interval keeps refetching.
+      await act(async () => {
+        await vi.advanceTimersByTimeAsync(6000);
+      });
+
+      expect(api.getMineById.mock.calls.length).toBeGreaterThan(
+        callsWhileProcessing
+      );
+      expect(screen.getByText(/Preparing…/)).toBeInTheDocument();
+
+      // The next poll errors: polling must stop (error-guarded interval).
+      await act(async () => {
+        await vi.advanceTimersByTimeAsync(6000);
+      });
+
+      expect(
+        screen.getByText(/Could not load this note detail\./)
+      ).toBeInTheDocument();
+      expect(screen.queryByText(/Preparing…/)).not.toBeInTheDocument();
+
+      const callsAfterError = api.getMineById.mock.calls.length;
+      await act(async () => {
+        await vi.advanceTimersByTimeAsync(15000);
+      });
+      expect(api.getMineById.mock.calls.length).toBe(callsAfterError);
+    } finally {
+      vi.useRealTimers();
+    }
+  });
+
   it("polls the library while an item is processing and stops once it is ready", async () => {
     vi.useFakeTimers();
     try {
