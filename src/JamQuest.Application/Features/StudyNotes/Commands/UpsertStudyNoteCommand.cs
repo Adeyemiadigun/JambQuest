@@ -41,6 +41,8 @@ public class UpsertStudyNoteCommandHandler(
             return ToDto(note);
         }
 
+        // Preserve provenance: an admin editing an AI draft (approve-by-edit)
+        // keeps IsAiGenerated; only purely manual notes stay false.
         existing.UpdateContent(
             command.Title,
             command.Content,
@@ -48,7 +50,8 @@ public class UpsertStudyNoteCommandHandler(
             command.KeyFormulas,
             command.WorkedExample,
             command.VideoUrl,
-            isAiGenerated: false);
+            isAiGenerated: existing.IsAiGenerated);
+        existing.Publish(DateTime.UtcNow);
 
         await unitOfWork.CommitAsync(ct);
         return ToDto(existing);
@@ -61,7 +64,13 @@ public class UpsertStudyNoteCommandHandler(
         note.KeyConcepts,
         note.KeyFormulas,
         note.WorkedExample,
-        note.VideoUrl);
+        note.VideoUrl,
+        note.Status,
+        note.AiGrade,
+        note.AiGradeBreakdownJson,
+        note.SuggestedVideosJson,
+        note.SuggestedSearchQuery,
+        note.IsAiGenerated);
 }
 
 public class UpsertStudyNoteCommandValidator : AbstractValidator<UpsertStudyNoteCommand>

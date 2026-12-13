@@ -13,7 +13,7 @@ public class GetStudyNoteQueryHandler : IRequestHandler<GetStudyNoteQuery, Study
 
     public async Task<StudyNoteDto?> Handle(GetStudyNoteQuery query, CancellationToken ct)
     {
-        var note = await _studyNoteRepository.GetByTopicIdAsync(query.TopicId, ct);
+        var note = await _studyNoteRepository.GetPublishedByTopicIdAsync(query.TopicId, ct);
         if (note is null) return null;
 
         return new StudyNoteDto(
@@ -23,7 +23,15 @@ public class GetStudyNoteQueryHandler : IRequestHandler<GetStudyNoteQuery, Study
             note.KeyConcepts,
             note.KeyFormulas,
             note.WorkedExample,
-            note.VideoUrl
+            note.VideoUrl,
+            note.Status,
+            note.AiGrade,
+            // M-8: the verifier breakdown (scores + criticisms) is admin-review
+            // payload only; the student read keeps the field but never sends it.
+            null,
+            note.SuggestedVideosJson,
+            note.SuggestedSearchQuery,
+            note.IsAiGenerated
         );
     }
 }

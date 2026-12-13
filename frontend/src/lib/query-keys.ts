@@ -21,6 +21,15 @@ export const queryKeys = {
     ["mocks", "history", page, pageSize] as const,
   mockSummary: (attemptId: number) => ["mocks", "summary", attemptId] as const,
   studyNote: (topicId: number) => ["study-notes", topicId] as const,
+  myStudyNotes: (page: number) =>
+    ["study-notes", "mine", "list", page] as const,
+  myStudyNote: (id: number) =>
+    ["study-notes", "mine", "detail", id] as const,
+  studyNoteLibrary: ["study-notes", "library"] as const,
+  studyNoteJobs: (topicId?: number | null) =>
+    ["study-notes", "admin", "jobs", topicId ?? null] as const,
+  studyNoteReview: (page: number) =>
+    ["study-notes", "admin", "review", page] as const,
   topicPrerequisites: (topicId: number) =>
     ["prerequisites", "topic", topicId] as const,
   weakFoundations: ["prerequisites", "weak-foundations"] as const,

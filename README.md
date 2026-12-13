@@ -47,6 +47,24 @@ cp src/JamQuest.API/appsettings.Development.json.example src/JamQuest.API/appset
 
 Edit `ConnectionStrings:DefaultConnection` and `Jwt:Key` (at least 32 UTF-8 bytes). Optionally set `SeedAdmin:Email` and `SeedAdmin:Password`; leave both empty to skip admin creation. `appsettings.json` contains no real secrets; `appsettings.Development.json` is gitignored for local overrides. In production, provide `ConnectionStrings__DefaultConnection`, `Jwt__Key`, `Cors__AllowedOrigins__0`, the `SeedAdmin__*` values, and the `Cloudinary__*` values via environment variables.
 
+#### AI study notes (optional, disabled by default)
+
+AI study-note generation (Gemini generator + verifier, YouTube video suggestions) is off unless configured. `appsettings.json` ships an `AiStudyNotes` section with `Enabled: false` and blank `GeneratorModel`/`VerifierModel` names on purpose: the feature stays unconfigured (manual study notes keep working) until an operator enables it with models verified against the API key's tier. Defaults in the section: `PassThreshold` 75, `BorderlineThreshold` 60, `PersonalDeliveryThreshold` 60, `PersonalCooldownHours` 24, `MaxPersonalGenerationsPerDayPerStudent` 5, `MaxGenerationsPerDay` 200, `MaxYouTubeSearchesPerDay` 100, `SampleQuestionCount` 12.
+
+To enable it, set the model names and thresholds through configuration (for example `AiStudyNotes__Enabled=true`, `AiStudyNotes__GeneratorModel=<model>`, `AiStudyNotes__VerifierModel=<model>` via environment variables) and provide the Gemini key as an environment variable only — never commit keys. `IsConfigured` requires `Enabled`, a Gemini key (`AiStudyNotes:GeminiApiKey` or `GEMINI_API_KEY`), and both model names only; `YOUTUBE_API_KEY` is optional — without it, video suggestions fall back to a deterministic YouTube search-results link instead of real search candidates:
+
+```powershell
+$env:GEMINI_API_KEY = "<your-gemini-api-key>"
+$env:YOUTUBE_API_KEY = "<your-youtube-data-api-v3-key>"  # optional; enables real video search
+$env:AiStudyNotes__Enabled = "true"
+$env:AiStudyNotes__GeneratorModel = "<verified-generator-model>"
+$env:AiStudyNotes__VerifierModel = "<verified-verifier-model>"
+```
+
+While disabled or unconfigured, the AI generation endpoints (`POST /api/v1/study-notes/topic/{topicId}/generate`, `POST /api/v1/study-notes/topic/{topicId}/request-personal`) return `400`; manual note read/upsert is unaffected (once the migration below has been applied).
+
+**Deployment order — migration first:** apply the EF Core migration `AddAiStudyNotes` to the target database *before or concurrently with* deploying code that contains AI study notes. Deploying the code first breaks existing functionality even with `Enabled=false`: student published-note and syllabus reads require the new `StudyNotes.Status` column, and the always-on generation-job worker polls the new `StudyNoteGenerationJobs` table. `Database:AutoMigrateOnStartup` is `false` in the committed production config, so the migration will not happen automatically at startup — run it explicitly (for example `dotnet ef database update`, see "Apply migrations" above). After applying it, verify the backfill: pre-existing manual study notes must read back with `Status = 'published'`. Keep `AiStudyNotes:Enabled=false` until the pilot (below) has been run and reviewed.
+
 ### 2. Start local Postgres
 
 ```bash

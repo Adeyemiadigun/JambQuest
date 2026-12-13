@@ -1,18 +1,21 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import {
+  ArrowSquareOut,
   BookOpenText,
   CheckCircle,
   GitBranch,
   Plus,
+  Sparkle,
   SpinnerGap,
   Trash,
   WarningCircle,
 } from "@phosphor-icons/react";
 import { adminApi } from "@/lib/api/admin";
-import { prerequisitesApi, studyNotesApi } from "@/lib/api/learning";
+import { prerequisitesApi } from "@/lib/api/learning";
+import type { StudyNoteJobDto, StudyNoteReviewItemDto } from "@/types/api";
 import { syllabusApi } from "@/lib/api/syllabus";
 import { ApiError } from "@/lib/api/client";
 import { queryKeys } from "@/lib/query-keys";
@@ -20,6 +23,140 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { PageReveal } from "@/components/shared/motion";
 import { EmptyState, ErrorState, SkeletonBlock } from "@/components/shared/states";
+
+interface SuggestedVideoCandidate {
+  title: string;
+  url: string;
+  channel?: string;
+}
+
+/**
+ * `suggestedVideosJson` is a JSON string written by the generation pipeline
+ * (array of `{ title, url, channel, relevanceScore }`, camelCase). Parse
+ * defensively: malformed JSON or unexpected entries yield no videos rather
+ * than breaking the admin page.
+ */
+function parseSuggestedVideos(
+  json: string | null | undefined
+): SuggestedVideoCandidate[] {
+  if (!json) return [];
+
+  try {
+    const parsed: unknown = JSON.parse(json);
+    if (!Array.isArray(parsed)) return [];
+
+    const videos: SuggestedVideoCandidate[] = [];
+    for (const entry of parsed) {
+      if (!entry || typeof entry !== "object") continue;
+      const candidate = entry as Record<string, unknown>;
+      const url = candidate.url ?? candidate.videoUrl;
+      if (typeof url !== "string" || url.trim() === "") continue;
+      // Defense in depth: never render a non-HTTPS href from parsed JSON.
+      if (!url.startsWith("https://")) continue;
+      videos.push({
+        title:
+          typeof candidate.title === "string" && candidate.title.trim() !== ""
+            ? candidate.title
+            : url,
+        url,
+        channel:
+          typeof candidate.channel === "string" && candidate.channel.trim() !== ""
+            ? candidate.channel
+            : undefined,
+      });
+    }
+    return videos;
+  } catch {
+    return [];
+  }
+}
+
+interface ParsedBreakdown {
+  scoreLines: string[];
+  criticismLines: string[];
+}
+
+function scoreLinesFromMap(map: Record<string, unknown>): string[] {
+  const lines: string[] = [];
+  for (const [key, value] of Object.entries(map)) {
+    if (typeof value === "number" || typeof value === "string") {
+      lines.push(`${key}: ${value}`);
+    }
+  }
+  return lines;
+}
+
+/**
+ * `aiGradeBreakdownJson` is a JSON string holding the verifier breakdown.
+ * The generation pipeline serializes `{ scores: { dimension: score },
+ * criticisms: [...] }` using the final grade's criticisms; the older flat
+ * per-dimension map (`{ "accuracy": 30, ... }`) persisted before criticisms
+ * were stored is still accepted, as is an array of strings defensively.
+ * Malformed JSON yields no lines so the section stays hidden.
+ */
+function parseBreakdown(json: string | null | undefined): ParsedBreakdown {
+  const empty: ParsedBreakdown = { scoreLines: [], criticismLines: [] };
+  if (!json) return empty;
+
+  try {
+    const parsed: unknown = JSON.parse(json);
+
+    if (Array.isArray(parsed)) {
+      return {
+        scoreLines: [],
+        criticismLines: parsed.filter(
+          (entry): entry is string =>
+            typeof entry === "string" && entry.trim() !== ""
+        ),
+      };
+    }
+
+    if (parsed && typeof parsed === "object") {
+      const record = parsed as Record<string, unknown>;
+      const criticismLines = Array.isArray(record.criticisms)
+        ? record.criticisms.filter(
+            (entry): entry is string =>
+              typeof entry === "string" && entry.trim() !== ""
+          )
+        : [];
+
+      const scores = record.scores;
+      if (scores && typeof scores === "object" && !Array.isArray(scores)) {
+        return {
+          scoreLines: scoreLinesFromMap(scores as Record<string, unknown>),
+          criticismLines,
+        };
+      }
+
+      // Old flat shape: dimension scores at the top level.
+      return { scoreLines: scoreLinesFromMap(record), criticismLines };
+    }
+
+    return empty;
+  } catch {
+    return empty;
+  }
+}
+
+function isActiveJobStatus(status: string): boolean {
+  const normalized = status.trim().toLowerCase();
+  return normalized === "queued" || normalized === "running";
+}
+
+function jobStatusLine(job: StudyNoteJobDto): string {
+  const status = job.status.trim().toLowerCase();
+  if (status === "queued") return "Generation queued. This can take a minute.";
+  if (status === "running") return "Generation in progress. This can take a minute.";
+  if (status === "completed") {
+    return job.finalScore != null
+      ? `Last generation completed (score ${job.finalScore}/100).`
+      : "Last generation completed.";
+  }
+  if (status === "failed") {
+    return job.error ? `Last generation failed: ${job.error}` : "Last generation failed.";
+  }
+  return `Last generation status: ${job.status}.`;
+}
 
 export default function AdminSyllabusPage() {
   const queryClient = useQueryClient();
@@ -39,6 +176,11 @@ export default function AdminSyllabusPage() {
 
   const [notice, setNotice] = useState<string | null>(null);
   const [formError, setFormError] = useState<string | null>(null);
+  const [aiNotConfiguredDetail, setAiNotConfiguredDetail] = useState<string | null>(null);
+
+  const noteEditorRef = useRef<HTMLElement | null>(null);
+  const hadActiveJobRef = useRef(false);
+  const prevTopicIdRef = useRef<number | null>(null);
 
   const syllabusQuery = useQuery({
     queryKey: queryKeys.syllabus,
@@ -60,11 +202,13 @@ export default function AdminSyllabusPage() {
     enabled: Boolean(activeTopicId),
   });
 
+  // Admin read returns the note in any status (draft / needs_review included),
+  // unlike the student published-only GET, so AI drafts stay editable here.
   const studyNoteQuery = useQuery({
     queryKey: queryKeys.studyNote(activeTopicId ?? 0),
     queryFn: async () => {
       try {
-        return await studyNotesApi.getByTopic(activeTopicId!);
+        return await adminApi.getAdminStudyNote(activeTopicId!);
       } catch (err) {
         if (err instanceof ApiError && err.status === 404) {
           return null;
@@ -75,6 +219,56 @@ export default function AdminSyllabusPage() {
     enabled: Boolean(activeTopicId),
     retry: false,
   });
+
+  const reviewQueueQuery = useQuery({
+    queryKey: queryKeys.studyNoteReview(1),
+    queryFn: () => adminApi.getStudyNoteReviewQueue(1, 20),
+    retry: false,
+  });
+
+  // Poll only while a job for this topic is queued/running; stop on terminal
+  // states and on error so a failed poll never loops forever.
+  const jobsQuery = useQuery({
+    queryKey: queryKeys.studyNoteJobs(activeTopicId),
+    queryFn: () => adminApi.getStudyNoteJobs({ topicId: activeTopicId }),
+    enabled: Boolean(activeTopicId),
+    retry: false,
+    refetchInterval: (query) => {
+      if (query.state.status === "error" || query.state.error) return false;
+      const items = query.state.data?.items ?? [];
+      return items.some((job) => isActiveJobStatus(job.status)) ? 5000 : false;
+    },
+  });
+
+  const reviewItems = reviewQueueQuery.data?.items ?? [];
+  const jobs = jobsQuery.data?.items ?? [];
+  const latestJob = jobs[0] ?? null;
+  const hasActiveJob = jobs.some((job) => isActiveJobStatus(job.status));
+  const noteBreakdown = parseBreakdown(studyNoteQuery.data?.aiGradeBreakdownJson);
+
+  // When the last active job finishes, refresh the note and review queue so
+  // the generated draft (and its routing) appears without a manual reload.
+  useEffect(() => {
+    if (!jobsQuery.data) return;
+    if (prevTopicIdRef.current !== activeTopicId) {
+      prevTopicIdRef.current = activeTopicId;
+      hadActiveJobRef.current = hasActiveJob;
+      return;
+    }
+    if (hadActiveJobRef.current && !hasActiveJob) {
+      hadActiveJobRef.current = false;
+      if (activeTopicId) {
+        void queryClient.invalidateQueries({
+          queryKey: queryKeys.studyNote(activeTopicId),
+        });
+      }
+      void queryClient.invalidateQueries({
+        queryKey: queryKeys.studyNoteReview(1),
+      });
+      return;
+    }
+    hadActiveJobRef.current = hasActiveJob;
+  }, [jobsQuery.data, hasActiveJob, activeTopicId, queryClient]);
 
   useEffect(() => {
     if (!activeTopic) return;
@@ -167,6 +361,10 @@ export default function AdminSyllabusPage() {
           queryKey: queryKeys.studyNote(activeTopicId),
         });
       }
+      // Saving publishes server-side, so the note leaves the review queue.
+      void queryClient.invalidateQueries({
+        queryKey: queryKeys.studyNoteReview(1),
+      });
     },
     onError: (err) => {
       setNotice(null);
@@ -175,6 +373,79 @@ export default function AdminSyllabusPage() {
       );
     },
   });
+
+  const generateMutation = useMutation({
+    mutationFn: () => adminApi.generateStudyNote(activeTopicId!),
+    onSuccess: () => {
+      setFormError(null);
+      setNotice(`Generation queued for ${activeTopic?.name ?? "topic"}.`);
+      // The job completes asynchronously; the terminal-transition effect
+      // refreshes the note and queue once polling sees it finish.
+      hadActiveJobRef.current = true;
+      if (activeTopicId) {
+        void queryClient.invalidateQueries({
+          queryKey: queryKeys.studyNoteJobs(activeTopicId),
+        });
+        void queryClient.invalidateQueries({
+          queryKey: queryKeys.studyNote(activeTopicId),
+        });
+      }
+    },
+    onError: (err) => {
+      const detail =
+        err instanceof ApiError ? err.detail : "Could not start generation.";
+      // AiNotConfigured surfaces only as error detail text; latch it so the
+      // generate action stays disabled with that detail as its tooltip.
+      if (err instanceof ApiError && /not configured/i.test(detail)) {
+        setAiNotConfiguredDetail(detail);
+      }
+      setNotice(null);
+      setFormError(detail);
+    },
+  });
+
+  const reviewMutation = useMutation({
+    mutationFn: (variables: { topicId: number; action: "approve" | "reject" }) =>
+      adminApi.reviewStudyNote(variables.topicId, { action: variables.action }),
+    onSuccess: (_data, variables) => {
+      setFormError(null);
+      setNotice(
+        variables.action === "approve"
+          ? "Study note approved and published."
+          : "Study note rejected and moved to draft."
+      );
+      void queryClient.invalidateQueries({
+        queryKey: queryKeys.studyNoteReview(1),
+      });
+      void queryClient.invalidateQueries({
+        queryKey: queryKeys.studyNote(variables.topicId),
+      });
+    },
+    onError: (err) => {
+      setNotice(null);
+      setFormError(
+        err instanceof ApiError ? err.detail : "Could not update the review decision."
+      );
+    },
+  });
+
+  function handleEditReviewItem(item: StudyNoteReviewItemDto) {
+    for (const subject of subjects) {
+      if (subject.topics.some((t) => t.id === item.topicId)) {
+        setSubjectId(subject.id);
+        setTopicId(item.topicId);
+        break;
+      }
+    }
+    setNotice(null);
+    setFormError(null);
+    setAiNotConfiguredDetail(null);
+    try {
+      noteEditorRef.current?.scrollIntoView?.({ block: "start" });
+    } catch {
+      // Scrolling is a nicety only; never let it break the edit flow.
+    }
+  }
 
   function handleAddPrerequisite(e: React.FormEvent) {
     e.preventDefault();
@@ -249,6 +520,7 @@ export default function AdminSyllabusPage() {
                   setTopicId(found?.topics[0]?.id ?? "");
                   setNotice(null);
                   setFormError(null);
+                  setAiNotConfiguredDetail(null);
                 }}
                 className="h-10 w-full rounded-[4px] border border-[var(--color-border-strong)] bg-[var(--color-surface-canvas)] px-3 text-sm text-[var(--color-text-primary)]"
               >
@@ -274,6 +546,7 @@ export default function AdminSyllabusPage() {
                   setTopicId(Number(e.target.value));
                   setNotice(null);
                   setFormError(null);
+                  setAiNotConfiguredDetail(null);
                 }}
                 className="h-10 w-full rounded-[4px] border border-[var(--color-border-strong)] bg-[var(--color-surface-canvas)] px-3 text-sm text-[var(--color-text-primary)]"
               >
@@ -314,6 +587,177 @@ export default function AdminSyllabusPage() {
               <span>{formError}</span>
             </div>
           ) : null}
+
+          {/* Review Queue */}
+          <section
+            aria-label="Review queue"
+            className="rounded-[var(--radius-core)] border border-[var(--color-border-hairline)] bg-[var(--color-surface-elevated)] p-5"
+          >
+            <div className="flex items-center justify-between border-b border-[var(--color-border-hairline)] pb-3">
+              <div>
+                <h2 className="text-base font-medium text-[var(--color-text-primary)]">
+                  Review queue
+                </h2>
+                <p className="mt-0.5 text-xs text-[var(--color-text-secondary)]">
+                  Graded AI drafts awaiting your decision. Approve publishes the
+                  note; reject returns it to draft. Edit loads it into the form
+                  below (saving publishes).
+                </p>
+              </div>
+              <span className="font-mono-tabular shrink-0 text-xs text-[var(--color-text-muted)]">
+                {reviewQueueQuery.data?.totalCount ?? reviewItems.length} awaiting review
+              </span>
+            </div>
+
+            {reviewQueueQuery.isLoading ? (
+              <SkeletonBlock className="mt-4 h-24 w-full" />
+            ) : reviewQueueQuery.isError ? (
+              <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
+                <p role="alert" className="text-sm text-[var(--color-status-fail)]">
+                  {reviewQueueQuery.error instanceof ApiError
+                    ? reviewQueueQuery.error.detail
+                    : "Could not load the review queue."}
+                </p>
+                <Button
+                  type="button"
+                  variant="secondary"
+                  size="sm"
+                  onClick={() => void reviewQueueQuery.refetch()}
+                >
+                  Retry
+                </Button>
+              </div>
+            ) : reviewItems.length === 0 ? (
+              <p className="mt-4 rounded-[4px] border border-dashed border-[var(--color-border-strong)] p-4 text-center text-xs text-[var(--color-text-muted)]">
+                No notes awaiting review.
+              </p>
+            ) : (
+              <ul className="mt-4 space-y-3">
+                {reviewItems.map((item) => {
+                  const breakdown = parseBreakdown(item.aiGradeBreakdownJson);
+                  const videos = parseSuggestedVideos(item.suggestedVideosJson);
+                  const isBusy =
+                    reviewMutation.isPending &&
+                    reviewMutation.variables?.topicId === item.topicId;
+                  return (
+                    <li
+                      key={item.topicId}
+                      className="space-y-2.5 rounded-[4px] border border-[var(--color-border-hairline)] bg-[var(--color-surface-canvas)] px-4 py-3"
+                    >
+                      <div className="flex flex-wrap items-start justify-between gap-2">
+                        <div className="min-w-0">
+                          <p className="truncate text-sm font-medium text-[var(--color-text-primary)]">
+                            {item.title}
+                          </p>
+                          <p className="font-mono-tabular text-[11px] text-[var(--color-text-muted)]">
+                            {`${item.subjectName} - ${item.topicName} - ${item.status}`}
+                          </p>
+                          <p className="font-mono-tabular text-[11px] text-[var(--color-text-secondary)]">
+                            {`AI grade: ${item.aiGrade != null ? `${item.aiGrade}/100` : "not graded"}`}
+                          </p>
+                        </div>
+                        <div className="flex shrink-0 flex-wrap gap-2">
+                          <Button
+                            type="button"
+                            size="sm"
+                            disabled={isBusy}
+                            onClick={() =>
+                              reviewMutation.mutate({ topicId: item.topicId, action: "approve" })
+                            }
+                          >
+                            Approve
+                          </Button>
+                          <Button
+                            type="button"
+                            variant="danger"
+                            size="sm"
+                            disabled={isBusy}
+                            onClick={() =>
+                              reviewMutation.mutate({ topicId: item.topicId, action: "reject" })
+                            }
+                          >
+                            Reject
+                          </Button>
+                          <Button
+                            type="button"
+                            variant="secondary"
+                            size="sm"
+                            disabled={isBusy}
+                            onClick={() => handleEditReviewItem(item)}
+                          >
+                            Edit
+                          </Button>
+                        </div>
+                      </div>
+
+                      {breakdown.scoreLines.length > 0 ? (
+                        <div>
+                          <h3 className="font-mono-tabular text-[11px] font-medium uppercase tracking-wider text-[var(--color-text-muted)]">
+                            Grade breakdown
+                          </h3>
+                          <ul className="mt-1 space-y-0.5">
+                            {breakdown.scoreLines.map((line, index) => (
+                              <li
+                                key={`${item.topicId}-${line}-${index}`}
+                                className="font-mono-tabular text-xs text-[var(--color-text-secondary)]"
+                              >
+                                {line}
+                              </li>
+                            ))}
+                          </ul>
+                        </div>
+                      ) : null}
+
+                      {breakdown.criticismLines.length > 0 ? (
+                        <div>
+                          <h3 className="font-mono-tabular text-[11px] font-medium uppercase tracking-wider text-[var(--color-text-muted)]">
+                            Criticisms
+                          </h3>
+                          <ul className="mt-1 space-y-0.5">
+                            {breakdown.criticismLines.map((line, index) => (
+                              <li
+                                key={`${item.topicId}-criticism-${line}-${index}`}
+                                className="text-xs text-[var(--color-text-secondary)]"
+                              >
+                                {line}
+                              </li>
+                            ))}
+                          </ul>
+                        </div>
+                      ) : null}
+
+                      {videos.length > 0 ? (
+                        <div>
+                          <h3 className="font-mono-tabular text-[11px] font-medium uppercase tracking-wider text-[var(--color-text-muted)]">
+                            Suggested videos
+                          </h3>
+                          <ul className="mt-1 space-y-1">
+                            {videos.map((video) => (
+                              <li key={video.url}>
+                                <a
+                                  href={video.url}
+                                  target="_blank"
+                                  rel="noreferrer"
+                                  className="inline-flex min-h-[36px] items-center gap-2 rounded-[4px] border border-[var(--color-border-strong)] px-3 text-xs font-medium text-[var(--color-accent-ink)] transition-colors hover:bg-[var(--color-accent-tint)]"
+                                >
+                                  <span>
+                                    {video.channel
+                                      ? `${video.title} - ${video.channel}`
+                                      : video.title}
+                                  </span>
+                                  <ArrowSquareOut size={14} weight="regular" />
+                                </a>
+                              </li>
+                            ))}
+                          </ul>
+                        </div>
+                      ) : null}
+                    </li>
+                  );
+                })}
+              </ul>
+            )}
+          </section>
 
           <div className="grid grid-cols-1 gap-6 lg:grid-cols-12">
             {/* Prerequisites DAG Column */}
@@ -447,7 +891,10 @@ export default function AdminSyllabusPage() {
             </section>
 
             {/* Study Note Editor Column */}
-            <section className="rounded-[var(--radius-core)] border border-[var(--color-border-hairline)] bg-[var(--color-surface-elevated)] p-5 lg:col-span-7">
+            <section
+              ref={noteEditorRef}
+              className="rounded-[var(--radius-core)] border border-[var(--color-border-hairline)] bg-[var(--color-surface-elevated)] p-5 lg:col-span-7"
+            >
               <div className="flex items-center justify-between border-b border-[var(--color-border-hairline)] pb-3">
                 <div>
                   <h2 className="text-base font-medium text-[var(--color-text-primary)]">
@@ -463,6 +910,104 @@ export default function AdminSyllabusPage() {
                   className="text-[var(--color-accent-ink)]"
                 />
               </div>
+
+              <div className="mt-4 space-y-2">
+                <div className="flex flex-wrap items-center gap-3">
+                  <Button
+                    type="button"
+                    variant="secondary"
+                    size="sm"
+                    disabled={
+                      !activeTopicId ||
+                      studyNoteQuery.isLoading ||
+                      generateMutation.isPending ||
+                      hasActiveJob ||
+                      Boolean(aiNotConfiguredDetail)
+                    }
+                    title={aiNotConfiguredDetail ?? undefined}
+                    onClick={() => generateMutation.mutate()}
+                  >
+                    {generateMutation.isPending ? (
+                      <SpinnerGap size={15} className="animate-spin" />
+                    ) : (
+                      <Sparkle size={15} weight="regular" />
+                    )}
+                    <span>
+                      {generateMutation.isPending
+                        ? "Starting generation..."
+                        : studyNoteQuery.data
+                          ? "Regenerate"
+                          : "Generate draft"}
+                    </span>
+                  </Button>
+                  {latestJob ? (
+                    <p
+                      role="status"
+                      className="text-xs text-[var(--color-text-secondary)]"
+                    >
+                      {jobStatusLine(latestJob)}
+                    </p>
+                  ) : null}
+                </div>
+                {jobsQuery.isError && jobsQuery.error instanceof ApiError ? (
+                  <p
+                    role="alert"
+                    className="text-xs text-[var(--color-status-fail)]"
+                  >
+                    {jobsQuery.error.detail}
+                  </p>
+                ) : null}
+              </div>
+
+              {studyNoteQuery.data ? (
+                <div className="mt-4 space-y-1.5 rounded-[4px] border border-[var(--color-border-hairline)] bg-[var(--color-surface-canvas)] p-3">
+                  <p className="font-mono-tabular text-xs text-[var(--color-text-secondary)]">
+                    {`Status: ${studyNoteQuery.data.status ?? "unknown"}`}
+                  </p>
+                  <p className="font-mono-tabular text-xs text-[var(--color-text-secondary)]">
+                    {`AI grade: ${studyNoteQuery.data.aiGrade != null ? `${studyNoteQuery.data.aiGrade}/100` : "not graded"}`}
+                  </p>
+                  {studyNoteQuery.data.isAiGenerated ? (
+                    <p className="text-xs text-[var(--color-text-muted)]">
+                      AI-generated draft. Saving your edits publishes the note.
+                    </p>
+                  ) : null}
+                  {noteBreakdown.scoreLines.length > 0 ? (
+                    <div>
+                      <p className="text-xs font-medium text-[var(--color-text-secondary)]">
+                        Grade breakdown
+                      </p>
+                      <ul className="mt-1 space-y-0.5">
+                        {noteBreakdown.scoreLines.map((line, index) => (
+                          <li
+                            key={`${line}-${index}`}
+                            className="font-mono-tabular text-xs text-[var(--color-text-muted)]"
+                          >
+                            {line}
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  ) : null}
+                  {noteBreakdown.criticismLines.length > 0 ? (
+                    <div>
+                      <p className="text-xs font-medium text-[var(--color-text-secondary)]">
+                        Criticisms
+                      </p>
+                      <ul className="mt-1 space-y-0.5">
+                        {noteBreakdown.criticismLines.map((line, index) => (
+                          <li
+                            key={`criticism-${line}-${index}`}
+                            className="text-xs text-[var(--color-text-muted)]"
+                          >
+                            {line}
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  ) : null}
+                </div>
+              ) : null}
 
               {studyNoteQuery.isLoading ? (
                 <SkeletonBlock className="mt-4 h-64 w-full" />

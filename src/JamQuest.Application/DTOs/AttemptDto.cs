@@ -62,7 +62,7 @@ public record DashboardDto(
     List<WeakFoundationDto>? WeakFoundations = null,
     ErrorTaxonomyDto? ErrorTaxonomy = null
 );
-public record StudyNoteDto(int TopicId, string Title, string Content, string? KeyConcepts, string? KeyFormulas, string? WorkedExample, string? VideoUrl);
+public record StudyNoteDto(int TopicId, string Title, string Content, string? KeyConcepts, string? KeyFormulas, string? WorkedExample, string? VideoUrl, string Status, int? AiGrade, string? AiGradeBreakdownJson, string? SuggestedVideosJson, string? SuggestedSearchQuery, bool IsAiGenerated);
 
 public record QuestionPoolAvailabilityDto(
     int SubjectId,

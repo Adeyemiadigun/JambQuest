@@ -58,6 +58,7 @@ export interface TopicDto {
   name: string;
   orderIndex: number;
   questionCount: number;
+  hasPublishedStudyNote: boolean;
 }
 
 export interface SubjectDto {
@@ -400,6 +401,77 @@ export interface StudyNoteDto {
   keyFormulas: string | null;
   workedExample: string | null;
   videoUrl: string | null;
+  status?: string;
+  aiGrade?: number | null;
+  aiGradeBreakdownJson?: string | null;
+  suggestedVideosJson?: string | null;
+  suggestedSearchQuery?: string | null;
+  isAiGenerated?: boolean;
+}
+
+export interface StudentStudyNoteDto {
+  id: number;
+  userId: number;
+  topicId: number;
+  title: string;
+  content: string;
+  keyConcepts: string | null;
+  keyFormulas: string | null;
+  workedExample: string | null;
+  videoUrl: string | null;
+  suggestedVideosJson: string | null;
+  suggestedSearchQuery: string | null;
+  status: string;
+  aiGrade: number | null;
+  errorMessage: string | null;
+  createdAtUtc: string;
+  completedAtUtc: string | null;
+}
+
+export interface StudyNoteJobDto {
+  jobId: string;
+  kind: string;
+  topicId: number;
+  studentStudyNoteId: number | null;
+  requestedByUserId: number;
+  status: string;
+  attemptCount: number;
+  finalScore: number | null;
+  error: string | null;
+  enqueuedAtUtc: string;
+  startedAtUtc: string | null;
+  completedAtUtc: string | null;
+}
+
+/** Body returned with 202 by POST /study-notes/topic/{topicId}/generate. */
+export type StudyNoteGenerationJobStatus = StudyNoteJobDto;
+
+export interface StudyNoteReviewItemDto {
+  topicId: number;
+  topicName: string;
+  subjectName: string;
+  status: string;
+  aiGrade: number | null;
+  aiGradeBreakdownJson: string | null;
+  suggestedVideosJson: string | null;
+  title: string;
+}
+
+export interface RevisionLibraryItemDto {
+  kind: string;
+  topicId: number;
+  topicName: string;
+  subjectName: string;
+  noteId: number | null;
+  title: string;
+  status: string;
+  updatedAtUtc: string;
+}
+
+export type StudyNoteReviewAction = "approve" | "reject";
+
+export interface ReviewStudyNoteRequest {
+  action: StudyNoteReviewAction;
 }
 
 export interface YearlyTrendDto {

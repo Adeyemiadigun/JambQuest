@@ -1,11 +1,11 @@
 "use client";
 
+import { useState } from "react";
 import Link from "next/link";
 import { useParams, useSearchParams } from "next/navigation";
-import { useQuery } from "@tanstack/react-query";
+import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import {
   ArrowLeft,
-  ArrowSquareOut,
   PlayCircle,
   TreeStructure,
 } from "@phosphor-icons/react";
@@ -14,6 +14,7 @@ import { ApiError } from "@/lib/api/client";
 import { queryKeys } from "@/lib/query-keys";
 import { Button, KineticLabel } from "@/components/ui/button";
 import { PageReveal } from "@/components/shared/motion";
+import { StudyNoteArticle } from "@/components/shared/study-note-article";
 import { EmptyState, ErrorState, SkeletonBlock } from "@/components/shared/states";
 
 export default function TopicStudyNotePage() {
@@ -33,6 +34,27 @@ export default function TopicStudyNotePage() {
     queryFn: () => prerequisitesApi.getForTopic(topicId),
     enabled: Number.isFinite(topicId) && topicId > 0,
   });
+
+  const queryClient = useQueryClient();
+
+  const libraryQuery = useQuery({
+    queryKey: queryKeys.studyNoteLibrary,
+    queryFn: () => studyNotesApi.getLibrary(),
+    enabled: Number.isFinite(topicId) && topicId > 0,
+  });
+
+  const isSaved =
+    libraryQuery.data?.some((item) => item.kind === "saved" && item.topicId === topicId) ?? false;
+
+  const saveMutation = useMutation({
+    mutationFn: (shouldSave: boolean) =>
+      shouldSave ? studyNotesApi.save(topicId) : studyNotesApi.unsave(topicId),
+    onSuccess: () => {
+      void queryClient.invalidateQueries({ queryKey: queryKeys.studyNoteLibrary });
+    },
+  });
+  const saveErrorDetail =
+    saveMutation.error instanceof ApiError ? saveMutation.error.detail : null;
 
   const practiceHref = subjectId
     ? `/practice/new?subjectId=${subjectId}&topicId=${topicId}`
@@ -73,9 +95,12 @@ export default function TopicStudyNotePage() {
           title="No study note published for this topic yet"
           description="You can still practice questions in this topic and review step-by-step explanations after submitting."
           action={
-            <Button asChild>
-              <Link href={practiceHref}>Practice this topic</Link>
-            </Button>
+            <div className="flex flex-wrap items-start gap-3">
+              <Button asChild>
+                <Link href={practiceHref}>Practice this topic</Link>
+              </Button>
+              <PersonalRequestControl topicId={topicId} />
+            </div>
           }
         />
       ) : noteQuery.isError || !noteQuery.data ? (
@@ -84,76 +109,30 @@ export default function TopicStudyNotePage() {
           onRetry={() => noteQuery.refetch()}
         />
       ) : (
-        <article className="space-y-6">
-          <header className="space-y-2">
-            <p className="font-mono-tabular text-[11px] uppercase tracking-[0.14em] text-[var(--color-accent-ink)]">
-              Topic study dossier
-            </p>
-            <h1 className="font-display text-3xl font-medium tracking-tight text-[var(--color-text-primary)] sm:text-4xl">
-              {noteQuery.data.title}
-            </h1>
-          </header>
+        <>
+          <StudyNoteArticle note={noteQuery.data} />
 
-          <div className="divide-y divide-[var(--color-border-hairline)] rounded-[4px] border border-[var(--color-border-hairline)] bg-[var(--color-surface-elevated)]">
-            <section className="space-y-2.5 p-6">
-              <h2 className="font-mono-tabular text-[11px] font-medium uppercase tracking-wider text-[var(--color-text-muted)]">
-                Concept summary
-              </h2>
-              <p className="max-w-[68ch] whitespace-pre-line text-sm leading-[1.75] text-[var(--color-text-primary)] sm:text-base">
-                {noteQuery.data.content}
+          <div className="space-y-2">
+            <div className="flex flex-wrap items-start gap-3">
+              <Button
+                variant={isSaved ? "secondary" : "primary"}
+                onClick={() => saveMutation.mutate(!isSaved)}
+                disabled={saveMutation.isPending || libraryQuery.isLoading}
+              >
+                {isSaved ? "Saved" : "Save note"}
+              </Button>
+              <PersonalRequestControl topicId={topicId} />
+            </div>
+            {saveErrorDetail ? (
+              <p
+                role="alert"
+                className="max-w-[68ch] text-sm leading-[1.75] text-[var(--color-status-fail)]"
+              >
+                {saveErrorDetail}
               </p>
-            </section>
-
-            {noteQuery.data.keyConcepts ? (
-              <section className="space-y-2.5 p-6">
-                <h2 className="font-mono-tabular text-[11px] font-medium uppercase tracking-wider text-[var(--color-text-muted)]">
-                  Key concepts
-                </h2>
-                <p className="max-w-[68ch] whitespace-pre-line text-sm leading-[1.75] text-[var(--color-text-secondary)]">
-                  {noteQuery.data.keyConcepts}
-                </p>
-              </section>
-            ) : null}
-
-            {noteQuery.data.keyFormulas ? (
-              <section className="space-y-2.5 p-6">
-                <h2 className="font-mono-tabular text-[11px] font-medium uppercase tracking-wider text-[var(--color-accent-ink)]">
-                  Key formulas
-                </h2>
-                <pre className="overflow-x-auto rounded-[4px] border-l-2 border-[var(--color-accent)] bg-[var(--color-surface-canvas)] p-4 font-mono-tabular text-xs leading-relaxed text-[var(--color-text-primary)] sm:text-sm">
-                  {noteQuery.data.keyFormulas}
-                </pre>
-              </section>
-            ) : null}
-
-            {noteQuery.data.workedExample ? (
-              <section className="space-y-2.5 p-6">
-                <h2 className="font-mono-tabular text-[11px] font-medium uppercase tracking-wider text-[var(--color-text-muted)]">
-                  Worked example
-                </h2>
-                <div className="rounded-[4px] border border-[var(--color-border-hairline)] bg-[var(--color-surface-canvas)] p-4">
-                  <p className="max-w-[68ch] whitespace-pre-line text-sm leading-[1.75] text-[var(--color-text-secondary)]">
-                    {noteQuery.data.workedExample}
-                  </p>
-                </div>
-              </section>
-            ) : null}
-
-            {noteQuery.data.videoUrl ? (
-              <section className="p-6">
-                <a
-                  href={noteQuery.data.videoUrl}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="inline-flex min-h-[44px] items-center gap-2 rounded-[4px] border border-[var(--color-border-strong)] px-4 text-sm font-medium text-[var(--color-accent-ink)] transition-colors hover:bg-[var(--color-accent-tint)]"
-                >
-                  Watch walkthrough video
-                  <ArrowSquareOut size={16} weight="regular" />
-                </a>
-              </section>
             ) : null}
           </div>
-        </article>
+        </>
       )}
 
       {prereqQuery.data && prereqQuery.data.length > 0 ? (
@@ -187,5 +166,105 @@ export default function TopicStudyNotePage() {
         </section>
       ) : null}
     </PageReveal>
+  );
+}
+
+/**
+ * "Make my version" personal-request flow: idle → requesting → processing
+ * (polls the personal note every 5s until it leaves `processing`) → ready
+ * (link to the revision library) or failed. Request failures (e.g. the 24h
+ * cooldown) and poll errors surface the API error detail; a poll error stops
+ * polling and re-enables the request button. Only one status message renders
+ * at a time so processing/failed/error text never stacks.
+ */
+function PersonalRequestControl({ topicId }: { topicId: number }) {
+  const [personalNoteId, setPersonalNoteId] = useState<number | null>(null);
+  const queryClient = useQueryClient();
+
+  const requestMutation = useMutation({
+    mutationFn: () => studyNotesApi.requestPersonal(topicId),
+    onSuccess: (note) => {
+      setPersonalNoteId(note.id);
+      // The backend returns the same still-processing note idempotently, so
+      // a retry after a poll error reuses this query key; invalidating forces
+      // a refetch (resuming polling) instead of leaving the errored query.
+      void queryClient.invalidateQueries({ queryKey: queryKeys.myStudyNote(note.id) });
+    },
+  });
+
+  const personalQuery = useQuery({
+    queryKey: queryKeys.myStudyNote(personalNoteId ?? 0),
+    queryFn: () => studyNotesApi.getMineById(personalNoteId as number),
+    enabled: personalNoteId !== null,
+    refetchInterval: (query) => {
+      if (query.state.status === "error" || query.state.error) return false;
+      return query.state.data?.status === "processing" ? 5000 : false;
+    },
+  });
+
+  const personalNote = personalQuery.data ?? requestMutation.data ?? null;
+  // A poll error supersedes retained (processing) data: the stored 202
+  // response must not keep the button disabled after polling has failed.
+  const isProcessing = !personalQuery.isError && personalNote?.status === "processing";
+  const isReady = personalNote?.status === "ready";
+  const isFailed = personalNote?.status === "failed";
+  const requestErrorDetail =
+    requestMutation.error instanceof ApiError ? requestMutation.error.detail : null;
+  const pollErrorDetail =
+    personalQuery.error instanceof ApiError ? personalQuery.error.detail : null;
+
+  if (isReady) {
+    return (
+      <Button asChild>
+        <Link href="/revision">View your version in the revision library</Link>
+      </Button>
+    );
+  }
+
+  return (
+    <div className="space-y-2">
+      <Button
+        variant="secondary"
+        onClick={() => requestMutation.mutate()}
+        disabled={requestMutation.isPending || isProcessing}
+      >
+        {isProcessing
+          ? "Preparing…"
+          : requestMutation.isPending
+            ? "Requesting…"
+            : "Make my version"}
+      </Button>
+
+      {requestMutation.isPending ? null : requestErrorDetail ? (
+        <p
+          role="alert"
+          className="max-w-[68ch] text-sm leading-[1.75] text-[var(--color-status-fail)]"
+        >
+          {requestErrorDetail}
+        </p>
+      ) : pollErrorDetail ? (
+        <p
+          role="alert"
+          className="max-w-[68ch] text-sm leading-[1.75] text-[var(--color-status-fail)]"
+        >
+          {pollErrorDetail}
+        </p>
+      ) : isProcessing ? (
+        <p
+          role="status"
+          className="max-w-[68ch] text-sm leading-[1.75] text-[var(--color-text-secondary)]"
+        >
+          Preparing your version — this can take a minute.
+        </p>
+      ) : isFailed ? (
+        <p
+          role="alert"
+          className="max-w-[68ch] text-sm leading-[1.75] text-[var(--color-status-fail)]"
+        >
+          {personalNote.errorMessage ??
+            "Your version could not be generated. Please try again later."}
+        </p>
+      ) : null}
+    </div>
   );
 }
