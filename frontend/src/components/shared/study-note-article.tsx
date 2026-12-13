@@ -29,7 +29,7 @@ interface SuggestedVideo {
  * than breaking the reader.
  */
 function parseSuggestedVideos(json: string | null | undefined): SuggestedVideo[] {
-  if (!json) return []
+  if (!json) return [];
 
   try {
     const parsed: unknown = JSON.parse(json);
@@ -57,9 +57,12 @@ const videoLinkClassName =
   "inline-flex min-h-[44px] items-center gap-2 rounded-[4px] border border-[var(--color-border-strong)] px-4 text-sm font-medium text-[var(--color-accent-ink)] transition-colors hover:bg-[var(--color-accent-tint)]";
 
 export function StudyNoteArticle({ note }: { note: StudyNoteArticleNote }) {
-  const suggestedVideos = parseSuggestedVideos(note.suggestedVideosJson).filter(
-    (video) => video.url !== note.videoUrl
-  );
+  const seenVideoUrls = new Set<string>(note.videoUrl ? [note.videoUrl] : []);
+  const suggestedVideos = parseSuggestedVideos(note.suggestedVideosJson).filter((video) => {
+    if (seenVideoUrls.has(video.url)) return false;
+    seenVideoUrls.add(video.url);
+    return true;
+  });
   const searchQuery = note.suggestedSearchQuery?.trim() ? note.suggestedSearchQuery : null;
   const showSearchFallback = !note.videoUrl && suggestedVideos.length === 0 && searchQuery !== null;
 

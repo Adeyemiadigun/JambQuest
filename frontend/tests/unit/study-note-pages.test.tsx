@@ -1,4 +1,4 @@
-import { fireEvent, render, screen, waitFor } from "@testing-library/react";
+import { act, fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import type { ReactNode } from "react";
@@ -212,6 +212,136 @@ describe("TopicStudyNotePage", () => {
 
     await waitFor(() => expect(api.save).toHaveBeenCalledWith(21));
   });
+
+  it("surfaces the ApiError detail when a poll errors on the first fetch and re-enables the button", async () => {
+    api.getMineById.mockRejectedValue(
+      new ApiError({ status: 500, title: "Server Error", detail: "Your version status could not be loaded." })
+    );
+
+    renderPage();
+    await screen.findByText("Projectile Motion");
+    fireEvent.click(screen.getByRole("button", { name: /make my version/i }));
+
+    expect(await screen.findByText(/Your version status could not be loaded\./)).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: /make my version/i })).not.toBeDisabled();
+    expect(screen.queryByText(/Preparing your version/i)).not.toBeInTheDocument();
+  });
+
+  it("resumes processing after a retry following a poll error", async () => {
+    api.getMineById
+      .mockRejectedValueOnce(
+        new ApiError({ status: 500, title: "Server Error", detail: "Your version status could not be loaded." })
+      )
+      .mockResolvedValue(personalNote({ status: "processing" }));
+
+    renderPage();
+    await screen.findByText("Projectile Motion");
+    fireEvent.click(screen.getByRole("button", { name: /make my version/i }));
+    expect(await screen.findByText(/Your version status could not be loaded\./)).toBeInTheDocument();
+
+    // Retry: requestPersonal returns the same processing note (id 5), so the
+    // personal-note query must refetch and resume the processing state.
+    fireEvent.click(screen.getByRole("button", { name: /make my version/i }));
+
+    expect(await screen.findByText(/Preparing your version/i)).toBeInTheDocument();
+    expect(screen.queryByText(/Your version status could not be loaded\./)).not.toBeInTheDocument();
+    await waitFor(() => expect(api.getMineById.mock.calls.length).toBeGreaterThanOrEqual(2));
+  });
+
+  it("stops polling and re-enables the button when a poll errors after a successful poll", async () => {
+    vi.useFakeTimers();
+    try {
+      api.getMineById
+        .mockResolvedValueOnce(personalNote({ status: "processing" }))
+        .mockRejectedValue(
+          new ApiError({ status: 500, title: "Server Error", detail: "Polling failed while checking your version." })
+        );
+
+      renderPage();
+      await act(async () => {
+        await vi.advanceTimersByTimeAsync(0);
+      });
+      expect(screen.getByText("Projectile Motion")).toBeInTheDocument();
+
+      fireEvent.click(screen.getByRole("button", { name: /make my version/i }));
+      await act(async () => {
+        await vi.advanceTimersByTimeAsync(0);
+      });
+      expect(api.getMineById).toHaveBeenCalledWith(5);
+      expect(screen.getByText(/Preparing your version/i)).toBeInTheDocument();
+      expect(screen.getByRole("button", { name: /preparing/i })).toBeDisabled();
+
+      // First interval tick triggers the failing poll.
+      await act(async () => {
+        await vi.advanceTimersByTimeAsync(6000);
+      });
+
+      expect(screen.getByText(/Polling failed while checking your version\./)).toBeInTheDocument();
+      expect(screen.queryByText(/Preparing your version/i)).not.toBeInTheDocument();
+      expect(screen.getByRole("button", { name: /make my version/i })).not.toBeDisabled();
+
+      const callsAfterError = api.getMineById.mock.calls.length;
+      await act(async () => {
+        await vi.advanceTimersByTimeAsync(15000);
+      });
+      expect(api.getMineById.mock.calls.length).toBe(callsAfterError);
+    } finally {
+      vi.useRealTimers();
+    }
+  });
+
+  it("does not stack a stale failed message with a new request error", async () => {
+    api.getMineById.mockResolvedValue(
+      personalNote({ status: "failed", errorMessage: "Generation failed for this topic." })
+    );
+
+    renderPage();
+    await screen.findByText("Projectile Motion");
+    fireEvent.click(screen.getByRole("button", { name: /make my version/i }));
+    expect(await screen.findByText(/Generation failed for this topic\./)).toBeInTheDocument();
+
+    api.requestPersonal.mockRejectedValue(
+      new ApiError({ status: 429, title: "Too Many Requests", detail: "You can request another version in 23 hours." })
+    );
+    fireEvent.click(screen.getByRole("button", { name: /make my version/i }));
+
+    expect(await screen.findByText(/You can request another version in 23 hours\./)).toBeInTheDocument();
+    expect(screen.queryByText(/Generation failed for this topic\./)).not.toBeInTheDocument();
+  });
+
+  it("surfaces the ApiError detail when saving fails", async () => {
+    api.save.mockRejectedValue(
+      new ApiError({ status: 500, title: "Server Error", detail: "Could not save this note." })
+    );
+
+    renderPage();
+    await screen.findByText("Projectile Motion");
+    fireEvent.click(screen.getByRole("button", { name: /save note/i }));
+
+    expect(await screen.findByText(/Could not save this note\./)).toBeInTheDocument();
+    expect(screen.getByRole("alert")).toHaveTextContent(/Could not save this note\./);
+  });
+
+  it("invalidates the library query after a successful save so the toggle refetches", async () => {
+    const savedItem = {
+      kind: "saved",
+      topicId: 21,
+      topicName: "Projectile Motion",
+      subjectName: "Physics",
+      noteId: null,
+      title: "Projectile Motion",
+      status: "published",
+      updatedAtUtc: "2026-12-13T09:00:00Z",
+    };
+    api.getLibrary.mockResolvedValueOnce([]).mockResolvedValue([savedItem]);
+
+    renderPage();
+    await screen.findByText("Projectile Motion");
+    fireEvent.click(await screen.findByRole("button", { name: /save note/i }));
+
+    await waitFor(() => expect(api.getLibrary.mock.calls.length).toBeGreaterThanOrEqual(2));
+    expect(await screen.findByRole("button", { name: /^saved$/i })).toBeInTheDocument();
+  });
 });
 
 describe("StudyNoteArticle videos", () => {
@@ -282,5 +412,36 @@ describe("StudyNoteArticle videos", () => {
 
     expect(screen.queryByText(/Same video/)).not.toBeInTheDocument();
     expect(screen.getByText(/Other video/)).toBeInTheDocument();
+  });
+
+  it("dedupes duplicate URLs within the suggested list itself", () => {
+    render(
+      <StudyNoteArticle
+        note={{
+          title: "Waves",
+          content: "Wave content",
+          keyConcepts: null,
+          keyFormulas: null,
+          workedExample: null,
+          videoUrl: "https://www.youtube.com/watch?v=primary",
+          suggestedVideosJson: JSON.stringify([
+            { title: "First copy", url: "https://www.youtube.com/watch?v=dup", channel: "C", relevanceScore: 90 },
+            { title: "Second copy", url: "https://www.youtube.com/watch?v=dup", channel: "C", relevanceScore: 80 },
+            { title: "Other video", url: "https://www.youtube.com/watch?v=other", channel: "C2", relevanceScore: 70 },
+            { title: "Other duplicate", url: "https://www.youtube.com/watch?v=other", channel: "C2", relevanceScore: 60 },
+          ]),
+          suggestedSearchQuery: "waves",
+        }}
+      />
+    );
+
+    expect(screen.getByText(/First copy/)).toBeInTheDocument();
+    expect(screen.queryByText(/Second copy/)).not.toBeInTheDocument();
+    expect(screen.getByText(/Other video/)).toBeInTheDocument();
+    expect(screen.queryByText(/Other duplicate/)).not.toBeInTheDocument();
+    const dupLinks = screen
+      .getAllByRole("link")
+      .filter((link) => link.getAttribute("href") === "https://www.youtube.com/watch?v=dup");
+    expect(dupLinks).toHaveLength(1);
   });
 });
