@@ -1,6 +1,6 @@
 # JamQuest API — Complete Endpoint Specification
 
-> **Scope**: every HTTP endpoint exposed by `src/JamQuest.API` (50 routes).
+> **Scope**: every HTTP endpoint exposed by `src/JamQuest.API` (64 routes).
 > **Verified against**: controllers in `src/JamQuest.API/Controllers/`, DTOs in `src/JamQuest.Application/DTOs/`, and `Program.cs`.
 > **JSON casing**: camelCase (System.Text.Json default for ASP.NET Core).
 > **Date/time**: every `DateTime` is UTC and serialized as ISO 8601 (`"2026-12-02T10:30:00Z"`).
@@ -31,7 +31,7 @@
 | 4 | Attempts | `api/v1/attempts` | user |
 | 5 | Mocks | `api/v1/mocks` | user |
 | 6 | Mistakes | `api/v1/mistakes` | user |
-| 7 | Study notes | `api/v1/study-notes` | user read / admin write |
+| 7 | Study notes | `api/v1/study-notes` | user / admin |
 | 8 | Topic prerequisites | `api/v1/topic-prerequisites` | user |
 | 9 | Analytics | `api/v1/analytics` | user |
 | 10 | Reports | `api/v1/reports` | user |
@@ -471,10 +471,27 @@ Resolution rule: an active mistake resolves after `ConsecutiveCorrect >= 2` on a
 
 ## 7. Study notes — `api/v1/study-notes`
 
+Shared notes are one per topic. Students read only the `published` shared note and manage their own personal notes and saves; admins upsert manually, trigger AI generation, and review AI drafts. AI generation is disabled by default (`AiStudyNotes:Enabled=false`); manual read/upsert keeps working while disabled, and the generation endpoints fail with `400` when AI is not configured.
+
 | Method | Route | Auth | Request | Success | Errors |
 |---|---|---|---|---|---|
-| `GET` | `/topic/{topicId:int}` | user | — | `200 StudyNoteDto` | 404 |
+| `GET` | `/topic/{topicId:int}` | user | — | `200 StudyNoteDto` (published only) | 404 |
 | `PUT` | `/topic/{topicId:int}` | **admin** | `UpsertStudyNoteRequest` | `200 StudyNoteDto` | 400, 403 |
+| `POST` | `/topic/{topicId:int}/generate` | **admin** | — | `202 StudyNoteGenerationJobStatus` | 400, 403 |
+| `GET` | `/admin/topic/{topicId:int}` | **admin** | — | `200 StudyNoteDto` (any status) | 404 |
+| `GET` | `/admin/review` | **admin** | `page=1`, `pageSize=20` | `200 PagedResult<StudyNoteReviewItemDto>` | — |
+| `GET` | `/admin/jobs` | **admin** | `topicId?`, `status?`, `page=1`, `pageSize=20` | `200 PagedResult<StudyNoteJobDto>` | — |
+| `POST` | `/admin/topic/{topicId:int}/review` | **admin** | `ReviewStudyNoteRequest` | `204` (no body) | 400, 403, 404 |
+| `POST` | `/topic/{topicId:int}/request-personal` | user | — | `202 StudentStudyNoteDto` | 400 |
+| `GET` | `/mine` | user | `page=1`, `pageSize=20` | `200 PagedResult<StudentStudyNoteDto>` | — |
+| `GET` | `/mine/{noteId:int}` | user | — | `200 StudentStudyNoteDto` | 404 |
+| `POST` | `/topic/{topicId:int}/save` | user | — | `204` (no body) | 400 |
+| `DELETE` | `/topic/{topicId:int}/save` | user | — | `204` (no body) | 400 |
+| `GET` | `/library` | user | — | `200 List<RevisionLibraryItemDto>` | — |
+
+Generation is asynchronous: `generate` and `request-personal` return `202` with a job/personal-note snapshot while a background job runs (grounding → Gemini draft → verifier grade → one revision pass → threshold routing). Poll `GET /mine` / `GET /library` for personal notes and `GET /admin/jobs` for shared jobs.
+
+Grade routing (configurable via `AiStudyNotes`, defaults shown): shared notes publish at `aiGrade >= PassThreshold` (75), enter `needs_review` at `>= BorderlineThreshold` (60) but below the pass threshold, otherwise stay `draft`; personal notes become `ready` at `>= PersonalDeliveryThreshold` (60), otherwise `failed`. Job `status` is `queued|running|completed|failed|cancelled`; shared note `status` is `draft|published|needs_review`; personal note `status` is `processing|ready|failed`. Review `action` is `approve` (publishes) or `reject` (returns to `draft`); editing reviewed content stays on the manual `PUT` upsert.
 
 ```jsonc
 // StudyNoteDto
@@ -482,7 +499,10 @@ Resolution rule: an active mistake resolves after `ConsecutiveCorrect >= 2` on a
   "topicId": 21, "title": "Projectile Motion",
   "content": "Markdown body ...",
   "keyConcepts": "...", "keyFormulas": "...",
-  "workedExample": "...", "videoUrl": "https://..."
+  "workedExample": "...", "videoUrl": "https://...",
+  "status": "published", "aiGrade": 88,
+  "suggestedVideosJson": "[...]", "suggestedSearchQuery": "...",
+  "isAiGenerated": true
 }
 
 // UpsertStudyNoteRequest
@@ -491,9 +511,44 @@ Resolution rule: an active mistake resolves after `ConsecutiveCorrect >= 2` on a
   "keyConcepts": null, "keyFormulas": null,
   "workedExample": null, "videoUrl": null
 }
+
+// StudyNoteGenerationJobStatus (202 body from POST /topic/{topicId}/generate)
+{
+  "jobId": "3fa85f64-5717-4562-b3fc-2c963f66afa6", "kind": "shared",
+  "topicId": 21, "studentStudyNoteId": null, "requestedByUserId": 7,
+  "status": "queued", "attemptCount": 0, "finalScore": null, "error": null,
+  "enqueuedAtUtc": "2026-12-12T10:30:00Z", "startedAtUtc": null, "completedAtUtc": null
+}
+
+// StudyNoteJobDto: same fields as StudyNoteGenerationJobStatus
+// StudyNoteReviewItemDto
+{
+  "topicId": 21, "topicName": "Projectile Motion", "subjectName": "Physics",
+  "status": "needs_review", "aiGrade": 68, "aiGradeBreakdownJson": "{...}",
+  "suggestedVideosJson": "[...]", "title": "Projectile Motion"
+}
+
+// ReviewStudyNoteRequest
+{ "action": "approve" }   // or "reject"
+
+// StudentStudyNoteDto (202 body from POST /topic/{topicId}/request-personal)
+{
+  "id": 5, "userId": 42, "topicId": 21, "title": "...", "content": "...",
+  "keyConcepts": "...", "keyFormulas": "...", "workedExample": "...",
+  "videoUrl": "https://...", "suggestedVideosJson": "[...]",
+  "suggestedSearchQuery": "...", "status": "processing", "aiGrade": null,
+  "errorMessage": null, "createdAtUtc": "2026-12-12T10:30:00Z", "completedAtUtc": null
+}
+
+// RevisionLibraryItemDto (kind: "personal" with noteId set, or "saved" with noteId null)
+{
+  "kind": "personal", "topicId": 21, "topicName": "Projectile Motion",
+  "subjectName": "Physics", "noteId": 5, "title": "...",
+  "status": "ready", "updatedAtUtc": "2026-12-12T10:35:00Z"
+}
 ```
 
-There is no list/create/delete note endpoint; notes are one-per-topic and upserted by admins.
+There is no create/delete shared-note endpoint beyond the topic upsert; shared notes are one-per-topic and upserted by admins.
 
 ---
 
@@ -915,7 +970,12 @@ Roster parameters:
 | `UtmeMockSubjectBreakdownDto` | `subjectId, subjectName, correct, total, percentage, projectedContribution` |
 | `MistakeBankItemDto` | `id, questionId, questionText, topicId, topicName, status, consecutiveCorrect, timesMissed, relapseCount, firstMissedAt, lastMissedAt, lastCorrectAt, resolvedAt` |
 | `MistakeBankCountsDto` | `activeCount, resolvedCount, relapseCount` |
-| `StudyNoteDto` | `topicId, title, content, keyConcepts, keyFormulas, workedExample, videoUrl` |
+| `StudyNoteDto` | `topicId, title, content, keyConcepts, keyFormulas, workedExample, videoUrl, status, aiGrade, suggestedVideosJson, suggestedSearchQuery, isAiGenerated` |
+| `StudentStudyNoteDto` | `id, userId, topicId, title, content, keyConcepts, keyFormulas, workedExample, videoUrl, suggestedVideosJson, suggestedSearchQuery, status, aiGrade, errorMessage, createdAtUtc, completedAtUtc` |
+| `StudyNoteGenerationJobStatus` | `jobId, kind, topicId, studentStudyNoteId, requestedByUserId, status, attemptCount, finalScore, error, enqueuedAtUtc, startedAtUtc, completedAtUtc` |
+| `StudyNoteJobDto` | `jobId, kind, topicId, studentStudyNoteId, requestedByUserId, status, attemptCount, finalScore, error, enqueuedAtUtc, startedAtUtc, completedAtUtc` |
+| `StudyNoteReviewItemDto` | `topicId, topicName, subjectName, status, aiGrade, aiGradeBreakdownJson, suggestedVideosJson, title` |
+| `RevisionLibraryItemDto` | `kind, topicId, topicName, subjectName, noteId, title, status, updatedAtUtc` |
 | `TopicPrerequisiteDto` | `topicId, topicName, prerequisiteTopicId, prerequisiteTopicName, strength` |
 | `WeakFoundationDto` | `topicId, topicName, bestScore, prerequisiteTopicId, prerequisiteTopicName, prerequisiteBestScore, strength, advice` |
 | `TopicTrendDto` | `topicId, topicName, yearlyTrends[]` |

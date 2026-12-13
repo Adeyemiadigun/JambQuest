@@ -34,5 +34,18 @@
     "ApiKey": "replace-with-your-api-key",
     "ApiSecret": "replace-with-your-api-secret",
     "Folder": "jamquest/questions"
+  },
+  "AiStudyNotes": {
+    "Enabled": false,
+    "GeneratorModel": "",
+    "VerifierModel": "",
+    "PassThreshold": 75,
+    "BorderlineThreshold": 60,
+    "PersonalDeliveryThreshold": 60,
+    "PersonalCooldownHours": 24,
+    "MaxPersonalGenerationsPerDayPerStudent": 5,
+    "MaxGenerationsPerDay": 200,
+    "MaxYouTubeSearchesPerDay": 100,
+    "SampleQuestionCount": 12
   }
 }
