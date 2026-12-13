@@ -11,7 +11,11 @@ import type {
   QuestionModelJobStatus,
   QuestionReportDto,
   ResolveReportAction,
+  ReviewStudyNoteRequest,
   StudyNoteDto,
+  StudyNoteGenerationJobStatus,
+  StudyNoteJobDto,
+  StudyNoteReviewItemDto,
   TopicPrerequisiteDto,
   UpsertStudyNoteRequest,
 } from "@/types/api";
@@ -100,6 +104,48 @@ export const adminApi = {
   upsertStudyNote: (topicId: number, payload: UpsertStudyNoteRequest) =>
     apiRequest<StudyNoteDto>(`/study-notes/topic/${topicId}`, {
       method: "PUT",
+      body: payload,
+    }),
+
+  generateStudyNote: (topicId: number) =>
+    apiRequest<StudyNoteGenerationJobStatus>(
+      `/study-notes/topic/${topicId}/generate`,
+      { method: "POST" }
+    ),
+
+  getAdminStudyNote: (topicId: number) =>
+    apiRequest<StudyNoteDto>(`/study-notes/admin/topic/${topicId}`, {
+      method: "GET",
+    }),
+
+  getStudyNoteJobs: (params: {
+    topicId?: number | null;
+    status?: string | null;
+    page?: number;
+    pageSize?: number;
+  } = {}) =>
+    apiRequest<PagedResult<StudyNoteJobDto>>("/study-notes/admin/jobs", {
+      method: "GET",
+      query: {
+        topicId: params.topicId ?? undefined,
+        status: params.status ?? undefined,
+        page: params.page ?? 1,
+        pageSize: params.pageSize ?? 20,
+      },
+    }),
+
+  getStudyNoteReviewQueue: (page = 1, pageSize = 20) =>
+    apiRequest<PagedResult<StudyNoteReviewItemDto>>(
+      "/study-notes/admin/review",
+      {
+        method: "GET",
+        query: { page, pageSize },
+      }
+    ),
+
+  reviewStudyNote: (topicId: number, payload: ReviewStudyNoteRequest) =>
+    apiRequest<void>(`/study-notes/admin/topic/${topicId}/review`, {
+      method: "POST",
       body: payload,
     }),
 

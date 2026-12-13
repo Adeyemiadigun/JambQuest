@@ -15,9 +15,11 @@ import type {
   OverdueTopicDto,
   PagedResult,
   QuestionModelDto,
+  RevisionLibraryItemDto,
   ScoreTrendBucket,
   StartUtmeMockRequest,
   StartUtmeMockResponse,
+  StudentStudyNoteDto,
   StudyNoteDto,
   StudyTimeBucket,
   TopicPrerequisiteDto,
@@ -59,6 +61,38 @@ export const mistakesApi = {
 export const studyNotesApi = {
   getByTopic: (topicId: number) =>
     apiRequest<StudyNoteDto>(`/study-notes/topic/${topicId}`, {
+      method: "GET",
+    }),
+
+  requestPersonal: (topicId: number) =>
+    apiRequest<StudentStudyNoteDto>(
+      `/study-notes/topic/${topicId}/request-personal`,
+      { method: "POST" }
+    ),
+
+  getMine: (page = 1, pageSize = 20) =>
+    apiRequest<PagedResult<StudentStudyNoteDto>>("/study-notes/mine", {
+      method: "GET",
+      query: { page, pageSize },
+    }),
+
+  getMineById: (noteId: number) =>
+    apiRequest<StudentStudyNoteDto>(`/study-notes/mine/${noteId}`, {
+      method: "GET",
+    }),
+
+  save: (topicId: number) =>
+    apiRequest<void>(`/study-notes/topic/${topicId}/save`, {
+      method: "POST",
+    }),
+
+  unsave: (topicId: number) =>
+    apiRequest<void>(`/study-notes/topic/${topicId}/save`, {
+      method: "DELETE",
+    }),
+
+  getLibrary: () =>
+    apiRequest<RevisionLibraryItemDto[]>("/study-notes/library", {
       method: "GET",
     }),
 };
