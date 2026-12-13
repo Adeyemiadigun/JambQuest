@@ -2,6 +2,7 @@ import { act, fireEvent, render, screen, waitFor } from "@testing-library/react"
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import type { ReactNode } from "react";
+import RevisionPage from "@/app/(app)/revision/page";
 import TopicStudyNotePage from "@/app/(app)/syllabus/topics/[topicId]/page";
 import { StudyNoteArticle } from "@/components/shared/study-note-article";
 import { ApiError } from "@/lib/api/client";
@@ -443,5 +444,116 @@ describe("StudyNoteArticle videos", () => {
       .getAllByRole("link")
       .filter((link) => link.getAttribute("href") === "https://www.youtube.com/watch?v=dup");
     expect(dupLinks).toHaveLength(1);
+  });
+});
+
+function libraryItem(overrides: Record<string, unknown> = {}) {
+  return {
+    kind: "personal",
+    topicId: 21,
+    topicName: "Projectile Motion",
+    subjectName: "Physics",
+    noteId: 5,
+    title: "My projectile notes",
+    status: "ready",
+    updatedAtUtc: "2026-12-13T10:05:00Z",
+    ...overrides,
+  };
+}
+
+function renderRevisionPage() {
+  const queryClient = new QueryClient({
+    defaultOptions: { queries: { retry: false } },
+  });
+  const wrapper = ({ children }: { children: ReactNode }) => (
+    <QueryClientProvider client={queryClient}>{children}</QueryClientProvider>
+  );
+  return render(<RevisionPage />, { wrapper });
+}
+
+describe("RevisionPage", () => {
+  beforeEach(() => {
+    vi.clearAllMocks();
+    api.getLibrary.mockResolvedValue([]);
+    api.getMineById.mockResolvedValue(
+      personalNote({ status: "ready", title: "My projectile notes", content: "Personal projectile content" })
+    );
+  });
+
+  it("renders a ready personal note and a saved note from the library payload", async () => {
+    api.getLibrary.mockResolvedValue([
+      libraryItem(),
+      libraryItem({
+        kind: "saved",
+        topicId: 22,
+        topicName: "Waves",
+        noteId: null,
+        title: "Wave Basics",
+        status: "published",
+        updatedAtUtc: "2026-12-13T09:00:00Z",
+      }),
+    ]);
+
+    renderRevisionPage();
+
+    expect(await screen.findByText("My projectile notes")).toBeInTheDocument();
+    expect(screen.getByText("Wave Basics")).toBeInTheDocument();
+    expect(screen.getByText("My generated notes")).toBeInTheDocument();
+    expect(screen.getByText("Saved notes")).toBeInTheDocument();
+
+    const savedLink = screen.getByRole("link", { name: /Wave Basics/i });
+    expect(savedLink).toHaveAttribute("href", "/syllabus/topics/22");
+  });
+
+  it("shows Preparing… for a processing personal item", async () => {
+    api.getLibrary.mockResolvedValue([libraryItem({ status: "processing", title: "Still cooking notes" })]);
+
+    renderRevisionPage();
+
+    expect(await screen.findByText("Still cooking notes")).toBeInTheDocument();
+    expect(screen.getByText(/Preparing…/)).toBeInTheDocument();
+  });
+
+  it("expands a ready personal note via getMineById when clicked", async () => {
+    api.getLibrary.mockResolvedValue([libraryItem()]);
+
+    renderRevisionPage();
+    fireEvent.click(await screen.findByRole("button", { name: /My projectile notes/i }));
+
+    expect(await screen.findByText("Personal projectile content")).toBeInTheDocument();
+    expect(api.getMineById).toHaveBeenCalledWith(5);
+  });
+
+  it("polls the library while an item is processing and stops once it is ready", async () => {
+    vi.useFakeTimers();
+    try {
+      api.getLibrary
+        .mockResolvedValueOnce([libraryItem({ status: "processing" })])
+        .mockResolvedValue([libraryItem({ status: "ready" })]);
+
+      renderRevisionPage();
+      await act(async () => {
+        await vi.advanceTimersByTimeAsync(0);
+      });
+
+      expect(screen.getByText(/Preparing…/)).toBeInTheDocument();
+      const callsWhileProcessing = api.getLibrary.mock.calls.length;
+
+      await act(async () => {
+        await vi.advanceTimersByTimeAsync(6000);
+      });
+
+      expect(api.getLibrary.mock.calls.length).toBeGreaterThan(callsWhileProcessing);
+      expect(screen.queryByText(/Preparing…/)).not.toBeInTheDocument();
+      expect(screen.getByText("Ready")).toBeInTheDocument();
+
+      const callsAfterReady = api.getLibrary.mock.calls.length;
+      await act(async () => {
+        await vi.advanceTimersByTimeAsync(15000);
+      });
+      expect(api.getLibrary.mock.calls.length).toBe(callsAfterReady);
+    } finally {
+      vi.useRealTimers();
+    }
   });
 });

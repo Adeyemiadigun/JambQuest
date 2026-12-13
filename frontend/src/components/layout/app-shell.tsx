@@ -6,6 +6,7 @@ import { usePathname, useRouter } from "next/navigation";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import {
   BookOpen,
+  BookmarkSimple,
   ChartLineUp,
   ClockCounterClockwise,
   DotsThreeOutline,
@@ -35,6 +36,7 @@ const PRIMARY_NAV = [
   { href: "/practice/new", label: "Practice", icon: PlayCircle },
   { href: "/mocks", label: "UTME Mock", icon: Exam },
   { href: "/mistakes", label: "Mistake bank", icon: WarningDiamond },
+  { href: "/revision", label: "My revision", icon: BookmarkSimple },
 ] as const;
 
 const SECONDARY_NAV = [
@@ -343,6 +345,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           ) : null}
           {[
             { href: "/syllabus", label: "Syllabus & notes", icon: BookOpen },
+            { href: "/revision", label: "My revision", icon: BookmarkSimple },
             ...SECONDARY_NAV,
           ].map((item) => {
             const Icon = item.icon;
