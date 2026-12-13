@@ -403,6 +403,7 @@ export interface StudyNoteDto {
   videoUrl: string | null;
   status?: string;
   aiGrade?: number | null;
+  aiGradeBreakdownJson?: string | null;
   suggestedVideosJson?: string | null;
   suggestedSearchQuery?: string | null;
   isAiGenerated?: boolean;
