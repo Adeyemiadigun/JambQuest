@@ -1,0 +1,286 @@
+import { fireEvent, render, screen, waitFor } from "@testing-library/react";
+import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
+import { beforeEach, describe, expect, it, vi } from "vitest";
+import type { ReactNode } from "react";
+import TopicStudyNotePage from "@/app/(app)/syllabus/topics/[topicId]/page";
+import { StudyNoteArticle } from "@/components/shared/study-note-article";
+import { ApiError } from "@/lib/api/client";
+
+vi.mock("next/navigation", () => ({
+  useParams: () => ({ topicId: "21" }),
+  useSearchParams: () => new URLSearchParams(""),
+}));
+
+vi.mock("@/lib/api/learning", () => ({
+  studyNotesApi: {
+    getByTopic: vi.fn(),
+    getLibrary: vi.fn(),
+    save: vi.fn(),
+    unsave: vi.fn(),
+    requestPersonal: vi.fn(),
+    getMineById: vi.fn(),
+    getMine: vi.fn(),
+  },
+  prerequisitesApi: {
+    getForTopic: vi.fn(),
+  },
+}));
+
+import { prerequisitesApi, studyNotesApi } from "@/lib/api/learning";
+
+const api = studyNotesApi as unknown as {
+  getByTopic: ReturnType<typeof vi.fn>;
+  getLibrary: ReturnType<typeof vi.fn>;
+  save: ReturnType<typeof vi.fn>;
+  unsave: ReturnType<typeof vi.fn>;
+  requestPersonal: ReturnType<typeof vi.fn>;
+  getMineById: ReturnType<typeof vi.fn>;
+  getMine: ReturnType<typeof vi.fn>;
+};
+
+const prereqApi = prerequisitesApi as unknown as {
+  getForTopic: ReturnType<typeof vi.fn>;
+};
+
+const publishedNote = {
+  topicId: 21,
+  title: "Projectile Motion",
+  content: "A projectile follows a parabolic path under gravity.",
+  keyConcepts: "Range, maximum height, angle of projection",
+  keyFormulas: "R = v^2 sin(2θ) / g",
+  workedExample: "A ball launched at 20 m/s at 30 degrees…",
+  videoUrl: "https://www.youtube.com/watch?v=primary",
+  suggestedVideosJson: JSON.stringify([
+    {
+      title: "Suggested walkthrough",
+      url: "https://www.youtube.com/watch?v=suggested1",
+      channel: "Physics Channel",
+      relevanceScore: 82,
+    },
+  ]),
+  suggestedSearchQuery: "projectile motion tutorial",
+  status: "published",
+  aiGrade: 90,
+  isAiGenerated: true,
+};
+
+function personalNote(overrides: Record<string, unknown> = {}) {
+  return {
+    id: 5,
+    userId: 42,
+    topicId: 21,
+    title: "My projectile notes",
+    content: "Personal content",
+    keyConcepts: null,
+    keyFormulas: null,
+    workedExample: null,
+    videoUrl: null,
+    suggestedVideosJson: null,
+    suggestedSearchQuery: null,
+    status: "processing",
+    aiGrade: null,
+    errorMessage: null,
+    createdAtUtc: "2026-12-13T10:00:00Z",
+    completedAtUtc: null,
+    ...overrides,
+  };
+}
+
+function renderPage() {
+  const queryClient = new QueryClient({
+    defaultOptions: { queries: { retry: false } },
+  });
+  const wrapper = ({ children }: { children: ReactNode }) => (
+    <QueryClientProvider client={queryClient}>{children}</QueryClientProvider>
+  );
+  return render(<TopicStudyNotePage />, { wrapper });
+}
+
+describe("TopicStudyNotePage", () => {
+  beforeEach(() => {
+    vi.clearAllMocks();
+    api.getByTopic.mockResolvedValue(publishedNote);
+    api.getLibrary.mockResolvedValue([]);
+    prereqApi.getForTopic.mockResolvedValue([]);
+    api.getMineById.mockResolvedValue(personalNote());
+    api.requestPersonal.mockResolvedValue(personalNote());
+    api.save.mockResolvedValue(undefined);
+    api.unsave.mockResolvedValue(undefined);
+  });
+
+  it("renders the published note with Save and Make my version controls", async () => {
+    renderPage();
+
+    expect(await screen.findByText("Projectile Motion")).toBeInTheDocument();
+    expect(screen.getByText("A projectile follows a parabolic path under gravity.")).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: /save note/i })).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: /make my version/i })).toBeInTheDocument();
+
+    // Primary video first, then the parsed suggested videos.
+    const primary = screen.getByRole("link", { name: /watch walkthrough video/i });
+    expect(primary).toHaveAttribute("href", "https://www.youtube.com/watch?v=primary");
+    expect(screen.getByText(/Suggested walkthrough/)).toBeInTheDocument();
+    expect(screen.getByText(/Physics Channel/)).toBeInTheDocument();
+  });
+
+  it("shows the practice CTA and a request button when no note is published (404)", async () => {
+    api.getByTopic.mockRejectedValue(
+      new ApiError({ status: 404, title: "Not Found", detail: "No published study note for this topic." })
+    );
+
+    renderPage();
+
+    expect(await screen.findByText("No study note published for this topic yet")).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: /practice this topic/i })).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: /make my version/i })).toBeInTheDocument();
+  });
+
+  it("requests a personal version with the topic id and then shows processing poll text", async () => {
+    renderPage();
+    await screen.findByText("Projectile Motion");
+
+    fireEvent.click(screen.getByRole("button", { name: /make my version/i }));
+
+    await waitFor(() => expect(api.requestPersonal).toHaveBeenCalledWith(21));
+    expect(await screen.findByText(/Preparing your version/i)).toBeInTheDocument();
+    await waitFor(() => expect(api.getMineById).toHaveBeenCalledWith(5));
+  });
+
+  it("links to the revision library when the personal version is ready", async () => {
+    api.getMineById.mockResolvedValue(personalNote({ status: "ready", completedAtUtc: "2026-12-13T10:05:00Z" }));
+
+    renderPage();
+    await screen.findByText("Projectile Motion");
+    fireEvent.click(screen.getByRole("button", { name: /make my version/i }));
+
+    const link = await screen.findByRole("link", { name: /revision library/i });
+    expect(link).toHaveAttribute("href", "/revision");
+  });
+
+  it("surfaces the personal note error when generation fails", async () => {
+    api.getMineById.mockResolvedValue(
+      personalNote({ status: "failed", errorMessage: "Generation failed for this topic." })
+    );
+
+    renderPage();
+    await screen.findByText("Projectile Motion");
+    fireEvent.click(screen.getByRole("button", { name: /make my version/i }));
+
+    expect(await screen.findByText(/Generation failed for this topic\./)).toBeInTheDocument();
+  });
+
+  it("surfaces cooldown/API error detail when the request is rejected", async () => {
+    api.requestPersonal.mockRejectedValue(
+      new ApiError({ status: 429, title: "Too Many Requests", detail: "You can request another version in 23 hours." })
+    );
+
+    renderPage();
+    await screen.findByText("Projectile Motion");
+    fireEvent.click(screen.getByRole("button", { name: /make my version/i }));
+
+    expect(await screen.findByText(/You can request another version in 23 hours\./)).toBeInTheDocument();
+  });
+
+  it("toggles save state from library membership", async () => {
+    api.getLibrary.mockResolvedValue([
+      {
+        kind: "saved",
+        topicId: 21,
+        topicName: "Projectile Motion",
+        subjectName: "Physics",
+        noteId: null,
+        title: "Projectile Motion",
+        status: "published",
+        updatedAtUtc: "2026-12-13T09:00:00Z",
+      },
+    ]);
+
+    renderPage();
+    await screen.findByText("Projectile Motion");
+
+    const savedButton = await screen.findByRole("button", { name: /^saved$/i });
+    fireEvent.click(savedButton);
+
+    await waitFor(() => expect(api.unsave).toHaveBeenCalledWith(21));
+  });
+
+  it("saves the note when Save is clicked and not already saved", async () => {
+    renderPage();
+    await screen.findByText("Projectile Motion");
+
+    fireEvent.click(screen.getByRole("button", { name: /save note/i }));
+
+    await waitFor(() => expect(api.save).toHaveBeenCalledWith(21));
+  });
+});
+
+describe("StudyNoteArticle videos", () => {
+  it("falls back to a YouTube search link when no verified video exists", () => {
+    render(
+      <StudyNoteArticle
+        note={{
+          title: "Waves",
+          content: "Wave content",
+          keyConcepts: null,
+          keyFormulas: null,
+          workedExample: null,
+          videoUrl: null,
+          suggestedVideosJson: null,
+          suggestedSearchQuery: "waves physics tutorial",
+        }}
+      />
+    );
+
+    const link = screen.getByRole("link", { name: /search youtube/i });
+    expect(link).toHaveAttribute(
+      "href",
+      `https://www.youtube.com/results?search_query=${encodeURIComponent("waves physics tutorial")}`
+    );
+  });
+
+  it("ignores malformed suggestedVideosJson instead of crashing", () => {
+    render(
+      <StudyNoteArticle
+        note={{
+          title: "Waves",
+          content: "Wave content",
+          keyConcepts: null,
+          keyFormulas: null,
+          workedExample: null,
+          videoUrl: null,
+          suggestedVideosJson: "{not json",
+          suggestedSearchQuery: "waves",
+        }}
+      />
+    );
+
+    expect(screen.getByText("Waves")).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: /search youtube/i })).toHaveAttribute(
+      "href",
+      `https://www.youtube.com/results?search_query=${encodeURIComponent("waves")}`
+    );
+  });
+
+  it("does not duplicate the primary video in the suggested list", () => {
+    render(
+      <StudyNoteArticle
+        note={{
+          title: "Waves",
+          content: "Wave content",
+          keyConcepts: null,
+          keyFormulas: null,
+          workedExample: null,
+          videoUrl: "https://www.youtube.com/watch?v=primary",
+          suggestedVideosJson: JSON.stringify([
+            { title: "Same video", url: "https://www.youtube.com/watch?v=primary", channel: "C", relevanceScore: 90 },
+            { title: "Other video", url: "https://www.youtube.com/watch?v=other", channel: "C2", relevanceScore: 70 },
+          ]),
+          suggestedSearchQuery: "waves",
+        }}
+      />
+    );
+
+    expect(screen.queryByText(/Same video/)).not.toBeInTheDocument();
+    expect(screen.getByText(/Other video/)).toBeInTheDocument();
+  });
+});
