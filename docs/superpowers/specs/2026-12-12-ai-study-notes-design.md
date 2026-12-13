@@ -249,3 +249,30 @@ Following existing patterns (`ComputeQuestionModelsCommandTests` mocks `IAiEmbed
 - Student feedback (“this note was wrong”) → auto-flag for admin. Noted as a likely Phase 3; v1 relies on verifier + admin spot-checks.
 - Multi-video playlists, in-app playback.
 - Notes for subjects not yet in the bank (pipeline is generic; content follows the bank).
+
+## Pilot log
+
+### Verification (2026-12-13, branch `feature/ai-study-notes` @ `42ecb2a`)
+
+Steps 1-3 of Task 14 (full verification) executed locally; no live provider calls made.
+
+| Check | Command | Result |
+|---|---|---|
+| Backend build | `dotnet build src/JamQuest.slnx --nologo -v q` | Succeeded — 0 warnings, 0 errors |
+| Backend tests | `dotnet test src/JamQuest.slnx --filter "FullyQualifiedName!~PostgresIntegrationTests&FullyQualifiedName!~StudentMetricGraphTests&FullyQualifiedName!~AdminStudentRepositoryIntegrationTests"` | Passed: 365 passed, 5 skipped, 0 failed (370 total; skipped = `StudyNoteGenerationContextIntegrationTests` requiring a database) |
+| Frontend tests | `npm run test` (`vitest run`, in `frontend/`) | Passed: 43 tests in 5 files, 0 failed |
+| Frontend typecheck | `npm run typecheck` (`tsc --noEmit`, in `frontend/`) | Passed (exit 0, no errors) |
+| Frontend build | `npm run build` (`next build`, in `frontend/`) | Passed (exit 0); `/revision` route present (4.74 kB, 182 kB first load) |
+
+Committed config remains safe by default: `AiStudyNotes:Enabled=false` and blank `GeneratorModel`/`VerifierModel` in `appsettings.json`; no secrets committed.
+
+### Pilot: PENDING
+
+The live pilot (Task 14 Steps 4-5) has **not** been run. It requires, before any live generation:
+
+- `GEMINI_API_KEY` in the dev environment (note: `IsConfigured` requires `Enabled=true`, the Gemini key, and both configured model names; `YOUTUBE_API_KEY` is optional for enablement — without it video suggestions use the search-link fallback).
+- `YOUTUBE_API_KEY` in the dev environment to exercise real YouTube video search.
+- Chosen generator/verifier model names verified against the key's tier, recorded in the untracked local `appsettings.Development.json` (never committed).
+- Explicit consent to apply migration `AddAiStudyNotes` to the shared Supabase DB (migration is additive/backfill-safe per Task 1, but the DB is shared).
+
+No pilot results (topics generated, grades, timings, spot-check verdicts, or threshold adjustments) are recorded here yet — none have been observed. Fill them in only after the pilot actually runs.

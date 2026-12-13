@@ -1,6 +1,6 @@
 # JamQuest API — Complete Endpoint Specification
 
-> **Scope**: every HTTP endpoint exposed by `src/JamQuest.API` (64 routes).
+> **Scope**: every HTTP endpoint exposed by `src/JamQuest.API` (64 controller routes).
 > **Verified against**: controllers in `src/JamQuest.API/Controllers/`, DTOs in `src/JamQuest.Application/DTOs/`, and `Program.cs`.
 > **JSON casing**: camelCase (System.Text.Json default for ASP.NET Core).
 > **Date/time**: every `DateTime` is UTC and serialized as ISO 8601 (`"2026-12-02T10:30:00Z"`).
@@ -487,7 +487,7 @@ Shared notes are one per topic. Students read only the `published` shared note a
 | `GET` | `/mine/{noteId:int}` | user | — | `200 StudentStudyNoteDto` | 404 |
 | `POST` | `/topic/{topicId:int}/save` | user | — | `204` (no body) | 400 |
 | `DELETE` | `/topic/{topicId:int}/save` | user | — | `204` (no body) | 400 |
-| `GET` | `/library` | user | — | `200 List<RevisionLibraryItemDto>` | — |
+| `GET` | `/library` | user | — | `200 IReadOnlyList<RevisionLibraryItemDto>` | — |
 
 Generation is asynchronous: `generate` and `request-personal` return `202` with a job/personal-note snapshot while a background job runs (grounding → Gemini draft → verifier grade → one revision pass → threshold routing). Poll `GET /mine` / `GET /library` for personal notes and `GET /admin/jobs` for shared jobs.
 
