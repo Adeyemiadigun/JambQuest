@@ -41,6 +41,8 @@ function parseSuggestedVideos(json: string | null | undefined): SuggestedVideo[]
       const candidate = entry as Record<string, unknown>;
       const url = candidate.url ?? candidate.videoUrl;
       if (typeof url !== "string" || url.trim() === "") continue;
+      // Defense in depth: never render a non-HTTPS href from parsed JSON.
+      if (!url.startsWith("https://")) continue;
       videos.push({
         title: typeof candidate.title === "string" && candidate.title.trim() !== "" ? candidate.title : url,
         url,

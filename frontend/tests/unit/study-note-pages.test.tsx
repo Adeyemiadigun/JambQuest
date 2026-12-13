@@ -392,6 +392,32 @@ describe("StudyNoteArticle videos", () => {
     );
   });
 
+  it("drops suggested videos whose URL is not https", () => {
+    render(
+      <StudyNoteArticle
+        note={{
+          title: "Waves",
+          content: "Wave content",
+          keyConcepts: null,
+          keyFormulas: null,
+          workedExample: null,
+          videoUrl: null,
+          suggestedVideosJson: JSON.stringify([
+            { title: "Script video", url: "javascript:alert(1)", channel: "C", relevanceScore: 90 },
+            { title: "Plain http video", url: "http://www.youtube.com/watch?v=http1", channel: "C", relevanceScore: 80 },
+            { title: "Secure video", url: "https://www.youtube.com/watch?v=secure1", channel: "C2", relevanceScore: 70 },
+          ]),
+          suggestedSearchQuery: "waves",
+        }}
+      />
+    );
+
+    expect(screen.queryByText(/Script video/)).not.toBeInTheDocument();
+    expect(screen.queryByText(/Plain http video/)).not.toBeInTheDocument();
+    expect(screen.getByText(/Secure video/)).toBeInTheDocument();
+    expect(screen.queryByRole("link", { name: /Script video/ })).not.toBeInTheDocument();
+  });
+
   it("does not duplicate the primary video in the suggested list", () => {
     render(
       <StudyNoteArticle

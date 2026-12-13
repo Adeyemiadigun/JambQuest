@@ -229,6 +229,30 @@ describe("AdminSyllabusPage AI study notes", () => {
     expect(screen.getByText("Diagram label is wrong")).toBeInTheDocument();
   });
 
+  it("drops review-queue videos whose URL is not https", async () => {
+    api.getStudyNoteReviewQueue.mockResolvedValue(
+      paged([
+        reviewItem({
+          suggestedVideosJson: JSON.stringify([
+            { title: "Script walkthrough", url: "javascript:alert(1)", channel: "C", relevanceScore: 90 },
+            { title: "Plain http walkthrough", url: "http://www.youtube.com/watch?v=http1", channel: "C", relevanceScore: 80 },
+            { title: "Wave basics walkthrough", url: "https://www.youtube.com/watch?v=wave1", channel: "Physics Channel", relevanceScore: 80 },
+          ]),
+        }),
+      ])
+    );
+
+    renderPage();
+
+    expect(await screen.findByText("Wave Basics")).toBeInTheDocument();
+    expect(screen.queryByText(/Script walkthrough/)).not.toBeInTheDocument();
+    expect(screen.queryByText(/Plain http walkthrough/)).not.toBeInTheDocument();
+    expect(screen.getByRole("link", { name: /Wave basics walkthrough/ })).toHaveAttribute(
+      "href",
+      "https://www.youtube.com/watch?v=wave1"
+    );
+  });
+
   it("still renders dimension scores from the old flat breakdown shape without a criticisms section", async () => {
     api.getStudyNoteReviewQueue.mockResolvedValue(
       paged([
