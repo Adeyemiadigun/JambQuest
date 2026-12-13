@@ -42,6 +42,10 @@ public class ProcessStudyNoteGenerationJobCommandHandler(
     private const int MinPrimaryVideoRelevance = 60;
     private const int MaxAttempts = 2;
 
+    // AiGradeBreakdownJson column limit (varchar(2000)): criticisms are dropped
+    // from the end until the serialized breakdown fits.
+    private const int MaxBreakdownJsonLength = 2000;
+
     private static readonly JsonSerializerOptions SuggestedVideosJsonOptions = new()
     {
         PropertyNamingPolicy = JsonNamingPolicy.CamelCase
@@ -149,7 +153,7 @@ public class ProcessStudyNoteGenerationJobCommandHandler(
                         RelevanceScore = entry.Relevance
                     }),
                     SuggestedVideosJsonOptions);
-            var breakdownJson = JsonSerializer.Serialize(finalGrade.Breakdown);
+            var breakdownJson = SerializeBreakdownJson(finalGrade);
             var nowUtc = DateTime.UtcNow;
 
             if (isPersonal)
@@ -300,6 +304,26 @@ public class ProcessStudyNoteGenerationJobCommandHandler(
     {
         if (value is not null && value.Length > maxLength)
             throw new InvalidOperationException($"Generated {fieldName} exceeds the {maxLength}-character limit.");
+    }
+
+    /// <summary>
+    /// Persisted breakdown shape: <c>{"scores":{...},"criticisms":[...]}</c> using the
+    /// FINAL grade's criticisms (the ones that produced the persisted draft's routing
+    /// decision), not an earlier attempt's. If the serialized form would exceed the
+    /// 2000-character column, criticisms are dropped from the end (scores are kept)
+    /// until it fits, so the stored value is always valid JSON within the limit.
+    /// </summary>
+    private static string SerializeBreakdownJson(StudyNoteGrade grade)
+    {
+        var criticisms = grade.Criticisms is null ? new List<string>() : grade.Criticisms.ToList();
+        var json = JsonSerializer.Serialize(new { scores = grade.Breakdown, criticisms });
+        while (json.Length > MaxBreakdownJsonLength && criticisms.Count > 0)
+        {
+            criticisms.RemoveAt(criticisms.Count - 1);
+            json = JsonSerializer.Serialize(new { scores = grade.Breakdown, criticisms });
+        }
+
+        return json;
     }
 
     private static ProcessStudyNoteGenerationResult ToResult(StudyNoteGenerationJob job) =>

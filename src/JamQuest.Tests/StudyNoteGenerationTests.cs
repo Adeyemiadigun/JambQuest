@@ -1,3 +1,4 @@
+using System.Text.Json;
 using FluentAssertions;
 using JamQuest.Application.DTOs;
 using JamQuest.Application.Features.StudyNotes.Commands;
@@ -317,7 +318,8 @@ public sealed class ProcessStudyNoteGenerationJobTests
         harness.Ai
             .SetupSequence(m => m.GradeAsync(It.IsAny<StudyNoteGenerationContext>(), It.IsAny<GeneratedStudyNote>(), It.IsAny<IReadOnlyList<VideoCandidate>>(), It.IsAny<CancellationToken>()))
             .ReturnsAsync(Grade(70, criticisms: ["Fix the worked example step"]))
-            .ReturnsAsync(Grade(82, relevance: new Dictionary<string, int> { [VideoUrlA] = 88 }));
+            .ReturnsAsync(Grade(82, criticisms: ["Worked example still skips the unit conversion"],
+                relevance: new Dictionary<string, int> { [VideoUrlA] = 88 }));
 
         var result = await harness.Handler.Handle(new ProcessStudyNoteGenerationJobCommand(job.Id), CancellationToken.None);
 
@@ -327,6 +329,10 @@ public sealed class ProcessStudyNoteGenerationJobTests
         harness.AddedNote.Should().NotBeNull();
         harness.AddedNote!.Status.Should().Be(StudyNoteStatus.Published);
         harness.AddedNote.AiGrade.Should().Be(82);
+        // Persisted breakdown carries the FINAL grade's criticisms (not attempt 1's),
+        // alongside the dimension scores, in the {scores, criticisms} shape.
+        AssertBreakdown(harness.AddedNote.AiGradeBreakdownJson, 82,
+            ["Worked example still skips the unit conversion"]);
         harness.Ai.Verify(
             m => m.GenerateAsync(It.IsAny<StudyNoteGenerationContext>(),
                 It.Is<IReadOnlyList<string>?>(c => c != null && c.Contains("Fix the worked example step")),
@@ -341,7 +347,8 @@ public sealed class ProcessStudyNoteGenerationJobTests
     {
         var job = SharedJob();
         var harness = new PipelineHarness(job, SharedCtx());
-        SetupGenerateAndGrades(harness, Grade(70, criticisms: ["Still unclear"]), Grade(70, criticisms: ["Still unclear"]));
+        SetupGenerateAndGrades(harness, Grade(70, criticisms: ["Still unclear"]),
+            Grade(70, criticisms: ["Final wording is still unclear", "Diagram label is missing"]));
 
         var result = await harness.Handler.Handle(new ProcessStudyNoteGenerationJobCommand(job.Id), CancellationToken.None);
 
@@ -351,6 +358,9 @@ public sealed class ProcessStudyNoteGenerationJobTests
         harness.AddedNote.Should().NotBeNull();
         harness.AddedNote!.Status.Should().Be(StudyNoteStatus.NeedsReview);
         harness.AddedNote.AiGrade.Should().Be(70);
+        // Needs-review routing is driven by the final grade, whose criticisms persist.
+        AssertBreakdown(harness.AddedNote.AiGradeBreakdownJson, 70,
+            ["Final wording is still unclear", "Diagram label is missing"]);
         harness.AddedNote.PublishedAtUtc.Should().BeNull();
     }
 
@@ -381,7 +391,8 @@ public sealed class ProcessStudyNoteGenerationJobTests
             .ReturnsAsync(Draft());
         harness.Ai
             .Setup(m => m.GradeAsync(It.IsAny<StudyNoteGenerationContext>(), It.IsAny<GeneratedStudyNote>(), It.IsAny<IReadOnlyList<VideoCandidate>>(), It.IsAny<CancellationToken>()))
-            .ReturnsAsync(Grade(65, relevance: new Dictionary<string, int> { [VideoUrlA] = 70 }));
+            .ReturnsAsync(Grade(65, criticisms: ["Could add a diagram reference"],
+                relevance: new Dictionary<string, int> { [VideoUrlA] = 70 }));
 
         var result = await harness.Handler.Handle(new ProcessStudyNoteGenerationJobCommand(job.Id), CancellationToken.None);
 
@@ -390,8 +401,32 @@ public sealed class ProcessStudyNoteGenerationJobTests
         result.Attempts.Should().Be(1);
         personalNote.Status.Should().Be(StudentStudyNoteStatus.Ready);
         personalNote.AiGrade.Should().Be(65);
+        // Personal ready routing persists the final grade's criticisms too.
+        AssertBreakdown(personalNote.AiGradeBreakdownJson, 65, ["Could add a diagram reference"]);
         personalNote.VideoUrl.Should().Be(VideoUrlA);
         harness.AddedNote.Should().BeNull();
+    }
+
+    [Fact]
+    public async Task Shared_OverlongCriticisms_AreTruncatedFromEndToFitBreakdownColumn()
+    {
+        var job = SharedJob();
+        var harness = new PipelineHarness(job, SharedCtx());
+        harness.Ai
+            .Setup(m => m.GenerateAsync(It.IsAny<StudyNoteGenerationContext>(), It.IsAny<IReadOnlyList<string>?>(), It.IsAny<CancellationToken>()))
+            .ReturnsAsync(Draft());
+        harness.Ai
+            .Setup(m => m.GradeAsync(It.IsAny<StudyNoteGenerationContext>(), It.IsAny<GeneratedStudyNote>(), It.IsAny<IReadOnlyList<VideoCandidate>>(), It.IsAny<CancellationToken>()))
+            .ReturnsAsync(Grade(90, criticisms: ["kept short criticism", new string('x', 3000), "dropped tail"]));
+
+        var result = await harness.Handler.Handle(new ProcessStudyNoteGenerationJobCommand(job.Id), CancellationToken.None);
+
+        result.FinalStatus.Should().Be(StudyNoteJobStatus.Completed);
+        harness.AddedNote.Should().NotBeNull();
+        harness.AddedNote!.AiGradeBreakdownJson.Should().NotBeNull();
+        harness.AddedNote.AiGradeBreakdownJson!.Length.Should().BeLessThanOrEqualTo(2000);
+        // Valid JSON with scores intact; overlong criticisms dropped from the end.
+        AssertBreakdown(harness.AddedNote.AiGradeBreakdownJson, 90, ["kept short criticism"]);
     }
 
     [Fact]
@@ -607,6 +642,17 @@ public sealed class ProcessStudyNoteGenerationJobTests
         harness.YouTube.Verify(m => m.SearchAsync("Physics Motion second query", It.IsAny<CancellationToken>()), Times.Once);
     }
 
+    /// <summary>Parse a persisted <c>{"scores":{...},"criticisms":[...]}</c> breakdown.</summary>
+    private static void AssertBreakdown(string? breakdownJson, int expectedAccuracyScore, string[] expectedCriticisms)
+    {
+        breakdownJson.Should().NotBeNull();
+        using var doc = JsonDocument.Parse(breakdownJson!);
+        doc.RootElement.GetProperty("scores").GetProperty("accuracy").GetInt32()
+            .Should().Be(expectedAccuracyScore);
+        doc.RootElement.GetProperty("criticisms").EnumerateArray()
+            .Select(c => c.GetString()).Should().Equal(expectedCriticisms);
+    }
+
     private static void SetupGenerateAndGrades(PipelineHarness harness, StudyNoteGrade first, StudyNoteGrade second)
     {
         harness.Ai
@@ -754,7 +800,25 @@ public sealed class SharedStudyNoteApiTests
         result.Should().NotBeNull();
         result!.Status.Should().Be(StudyNoteStatus.NeedsReview);
         result.AiGrade.Should().Be(70);
+        result.AiGradeBreakdownJson.Should().Be("{}");
         result.IsAiGenerated.Should().BeTrue();
+    }
+
+    [Fact]
+    public async Task GetStudyNote_PublishedNote_ReturnsNoteWithBreakdownJson()
+    {
+        var repository = new Mock<IStudyNoteRepository>();
+        repository
+            .Setup(m => m.GetPublishedByTopicIdAsync(Topic42, It.IsAny<CancellationToken>()))
+            .ReturnsAsync(PublishedNote());
+        var handler = new GetStudyNoteQueryHandler(repository.Object);
+
+        var result = await handler.Handle(new GetStudyNoteQuery(Topic42), CancellationToken.None);
+
+        result.Should().NotBeNull();
+        result!.Status.Should().Be(StudyNoteStatus.Published);
+        result.AiGrade.Should().Be(90);
+        result.AiGradeBreakdownJson.Should().Be("""{"scores":{"accuracy":90},"criticisms":[]}""");
     }
 
     [Fact]
@@ -885,6 +949,7 @@ public sealed class SharedStudyNoteApiTests
         note.PublishedAtUtc.Should().NotBeNull();
         note.Title.Should().Be("Edited title");
         note.AiGrade.Should().Be(70);
+        result.AiGradeBreakdownJson.Should().Be("{}");
     }
 
     [Fact]
@@ -974,6 +1039,23 @@ public sealed class SharedStudyNoteApiTests
             .Validate(new ReviewStudyNoteCommand(Topic42, "APPROVE")).IsValid.Should().BeTrue();
         new ReviewStudyNoteCommandValidator()
             .Validate(new ReviewStudyNoteCommand(0, "reject")).IsValid.Should().BeFalse();
+    }
+
+    private static StudyNote PublishedNote()
+    {
+        var note = new StudyNote(Topic42, "Motion Basics", "Manual body", null, null, null, null);
+        note.ApplyAiDraft(
+            new SharedNoteDraft("Motion Basics", "AI body", "key concepts", "v = u + at", "worked example", null),
+            StudyNoteStatus.Published,
+            grade: 90,
+            breakdownJson: """{"scores":{"accuracy":90},"criticisms":[]}""",
+            promptVersion: "study-note-v1",
+            generatorModel: "gen-model",
+            verifierModel: "ver-model",
+            searchQuery: "Physics Motion JAMB explained",
+            videosJson: "[]",
+            utcNow: DateTime.UtcNow);
+        return note;
     }
 
     private static StudyNote NeedsReviewNote()

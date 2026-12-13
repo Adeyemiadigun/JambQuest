@@ -69,40 +69,70 @@ function parseSuggestedVideos(
   }
 }
 
+interface ParsedBreakdown {
+  scoreLines: string[];
+  criticismLines: string[];
+}
+
+function scoreLinesFromMap(map: Record<string, unknown>): string[] {
+  const lines: string[] = [];
+  for (const [key, value] of Object.entries(map)) {
+    if (typeof value === "number" || typeof value === "string") {
+      lines.push(`${key}: ${value}`);
+    }
+  }
+  return lines;
+}
+
 /**
  * `aiGradeBreakdownJson` is a JSON string holding the verifier breakdown.
- * The generation pipeline serializes the per-dimension score map
- * (`{ "accuracy": 30, ... }`); an array of strings is also accepted
- * defensively. Malformed JSON yields no lines so the section stays hidden.
+ * The generation pipeline serializes `{ scores: { dimension: score },
+ * criticisms: [...] }` using the final grade's criticisms; the older flat
+ * per-dimension map (`{ "accuracy": 30, ... }`) persisted before criticisms
+ * were stored is still accepted, as is an array of strings defensively.
+ * Malformed JSON yields no lines so the section stays hidden.
  */
-function parseBreakdownLines(json: string | null | undefined): string[] {
-  if (!json) return [];
+function parseBreakdown(json: string | null | undefined): ParsedBreakdown {
+  const empty: ParsedBreakdown = { scoreLines: [], criticismLines: [] };
+  if (!json) return empty;
 
   try {
     const parsed: unknown = JSON.parse(json);
 
     if (Array.isArray(parsed)) {
-      return parsed.filter(
-        (entry): entry is string =>
-          typeof entry === "string" && entry.trim() !== ""
-      );
+      return {
+        scoreLines: [],
+        criticismLines: parsed.filter(
+          (entry): entry is string =>
+            typeof entry === "string" && entry.trim() !== ""
+        ),
+      };
     }
 
     if (parsed && typeof parsed === "object") {
-      const lines: string[] = [];
-      for (const [key, value] of Object.entries(
-        parsed as Record<string, unknown>
-      )) {
-        if (typeof value === "number" || typeof value === "string") {
-          lines.push(`${key}: ${value}`);
-        }
+      const record = parsed as Record<string, unknown>;
+      const criticismLines = Array.isArray(record.criticisms)
+        ? record.criticisms.filter(
+            (entry): entry is string =>
+              typeof entry === "string" && entry.trim() !== ""
+          )
+        : [];
+
+      const scores = record.scores;
+      if (scores && typeof scores === "object" && !Array.isArray(scores)) {
+        return {
+          scoreLines: scoreLinesFromMap(scores as Record<string, unknown>),
+          criticismLines,
+        };
       }
-      return lines;
+
+      // Old flat shape: dimension scores at the top level.
+      return { scoreLines: scoreLinesFromMap(record), criticismLines };
     }
 
-    return [];
+    return empty;
   } catch {
-    return [];
+    return empty;
   }
 }
 
@@ -212,9 +242,7 @@ export default function AdminSyllabusPage() {
   const jobs = jobsQuery.data?.items ?? [];
   const latestJob = jobs[0] ?? null;
   const hasActiveJob = jobs.some((job) => isActiveJobStatus(job.status));
-  const noteBreakdownLines = parseBreakdownLines(
-    studyNoteQuery.data?.aiGradeBreakdownJson
-  );
+  const noteBreakdown = parseBreakdown(studyNoteQuery.data?.aiGradeBreakdownJson);
 
   // When the last active job finishes, refresh the note and review queue so
   // the generated draft (and its routing) appears without a manual reload.
@@ -575,7 +603,7 @@ export default function AdminSyllabusPage() {
                 </p>
               </div>
               <span className="font-mono-tabular shrink-0 text-xs text-[var(--color-text-muted)]">
-                {reviewItems.length} awaiting review
+                {reviewQueueQuery.data?.totalCount ?? reviewItems.length} awaiting review
               </span>
             </div>
 
@@ -604,7 +632,7 @@ export default function AdminSyllabusPage() {
             ) : (
               <ul className="mt-4 space-y-3">
                 {reviewItems.map((item) => {
-                  const breakdownLines = parseBreakdownLines(item.aiGradeBreakdownJson);
+                  const breakdown = parseBreakdown(item.aiGradeBreakdownJson);
                   const videos = parseSuggestedVideos(item.suggestedVideosJson);
                   const isBusy =
                     reviewMutation.isPending &&
@@ -660,16 +688,34 @@ export default function AdminSyllabusPage() {
                         </div>
                       </div>
 
-                      {breakdownLines.length > 0 ? (
+                      {breakdown.scoreLines.length > 0 ? (
                         <div>
                           <h3 className="font-mono-tabular text-[11px] font-medium uppercase tracking-wider text-[var(--color-text-muted)]">
                             Grade breakdown
                           </h3>
                           <ul className="mt-1 space-y-0.5">
-                            {breakdownLines.map((line, index) => (
+                            {breakdown.scoreLines.map((line, index) => (
                               <li
                                 key={`${item.topicId}-${line}-${index}`}
                                 className="font-mono-tabular text-xs text-[var(--color-text-secondary)]"
+                              >
+                                {line}
+                              </li>
+                            ))}
+                          </ul>
+                        </div>
+                      ) : null}
+
+                      {breakdown.criticismLines.length > 0 ? (
+                        <div>
+                          <h3 className="font-mono-tabular text-[11px] font-medium uppercase tracking-wider text-[var(--color-text-muted)]">
+                            Criticisms
+                          </h3>
+                          <ul className="mt-1 space-y-0.5">
+                            {breakdown.criticismLines.map((line, index) => (
+                              <li
+                                key={`${item.topicId}-criticism-${line}-${index}`}
+                                className="text-xs text-[var(--color-text-secondary)]"
                               >
                                 {line}
                               </li>
@@ -924,16 +970,33 @@ export default function AdminSyllabusPage() {
                       AI-generated draft. Saving your edits publishes the note.
                     </p>
                   ) : null}
-                  {noteBreakdownLines.length > 0 ? (
+                  {noteBreakdown.scoreLines.length > 0 ? (
                     <div>
                       <p className="text-xs font-medium text-[var(--color-text-secondary)]">
                         Grade breakdown
                       </p>
                       <ul className="mt-1 space-y-0.5">
-                        {noteBreakdownLines.map((line, index) => (
+                        {noteBreakdown.scoreLines.map((line, index) => (
                           <li
                             key={`${line}-${index}`}
                             className="font-mono-tabular text-xs text-[var(--color-text-muted)]"
+                          >
+                            {line}
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  ) : null}
+                  {noteBreakdown.criticismLines.length > 0 ? (
+                    <div>
+                      <p className="text-xs font-medium text-[var(--color-text-secondary)]">
+                        Criticisms
+                      </p>
+                      <ul className="mt-1 space-y-0.5">
+                        {noteBreakdown.criticismLines.map((line, index) => (
+                          <li
+                            key={`criticism-${line}-${index}`}
+                            className="text-xs text-[var(--color-text-muted)]"
                           >
                             {line}
                           </li>

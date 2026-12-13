@@ -202,6 +202,65 @@ describe("AdminSyllabusPage AI study notes", () => {
     );
   });
 
+  it("renders dimension scores and criticisms from the new {scores, criticisms} breakdown shape", async () => {
+    api.getStudyNoteReviewQueue.mockResolvedValue(
+      paged([
+        reviewItem({
+          aiGradeBreakdownJson: JSON.stringify({
+            scores: { accuracy: 30, clarity: 38 },
+            criticisms: [
+              "Worked example skips the unit conversion",
+              "Diagram label is wrong",
+            ],
+          }),
+        }),
+      ])
+    );
+
+    renderPage();
+
+    expect(await screen.findByText("Wave Basics")).toBeInTheDocument();
+    expect(screen.getByText(/accuracy: 30/)).toBeInTheDocument();
+    expect(screen.getByText(/clarity: 38/)).toBeInTheDocument();
+    expect(screen.getByText("Criticisms")).toBeInTheDocument();
+    expect(
+      screen.getByText("Worked example skips the unit conversion")
+    ).toBeInTheDocument();
+    expect(screen.getByText("Diagram label is wrong")).toBeInTheDocument();
+  });
+
+  it("still renders dimension scores from the old flat breakdown shape without a criticisms section", async () => {
+    api.getStudyNoteReviewQueue.mockResolvedValue(
+      paged([
+        reviewItem({
+          aiGradeBreakdownJson: JSON.stringify({ accuracy: 25, relevance: 20 }),
+        }),
+      ])
+    );
+
+    renderPage();
+
+    expect(await screen.findByText("Wave Basics")).toBeInTheDocument();
+    expect(screen.getByText(/accuracy: 25/)).toBeInTheDocument();
+    expect(screen.getByText(/relevance: 20/)).toBeInTheDocument();
+    expect(screen.queryByText("Criticisms")).not.toBeInTheDocument();
+  });
+
+  it("shows the paged totalCount in the queue header instead of the page length", async () => {
+    api.getStudyNoteReviewQueue.mockResolvedValue({
+      items: [reviewItem()],
+      page: 1,
+      pageSize: 20,
+      totalCount: 37,
+      totalPages: 2,
+    });
+
+    renderPage();
+
+    expect(await screen.findByText("37 awaiting review")).toBeInTheDocument();
+    expect(screen.queryByText("1 awaiting review")).not.toBeInTheDocument();
+  });
+
   it("rejects a review queue item on Reject click", async () => {
     api.getStudyNoteReviewQueue.mockResolvedValue(paged([reviewItem()]));
 

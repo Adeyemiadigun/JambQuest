@@ -67,6 +67,7 @@ public class UpsertStudyNoteCommandHandler(
         note.VideoUrl,
         note.Status,
         note.AiGrade,
+        note.AiGradeBreakdownJson,
         note.SuggestedVideosJson,
         note.SuggestedSearchQuery,
         note.IsAiGenerated);

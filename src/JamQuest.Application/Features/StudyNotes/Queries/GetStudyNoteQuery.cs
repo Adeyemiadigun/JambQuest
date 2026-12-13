@@ -26,6 +26,7 @@ public class GetStudyNoteQueryHandler : IRequestHandler<GetStudyNoteQuery, Study
             note.VideoUrl,
             note.Status,
             note.AiGrade,
+            note.AiGradeBreakdownJson,
             note.SuggestedVideosJson,
             note.SuggestedSearchQuery,
             note.IsAiGenerated
