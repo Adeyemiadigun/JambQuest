@@ -110,7 +110,7 @@ The API container is published at `http://localhost:5173` and waits for Postgres
 
 ## Question Bank Import
 
-Six owned Physics banks (1,876 questions) and eight Chemistry banks (1,973 questions) are available:
+Six owned Physics banks (1,876 questions), eight Chemistry banks (1,973 questions), and ten Biology banks (1,821 questions) are available:
 
 - `src/JamQuest.API/SeedData/jamb_physics_part_1_chapters_1_to_6.json` — 292 questions, chapters 1–6
 - `src/JamQuest.API/SeedData/jamb_physics_part_2_chapters_7_to_12.json` — 266 questions, chapters 7–12
@@ -126,8 +126,20 @@ Six owned Physics banks (1,876 questions) and eight Chemistry banks (1,973 quest
 - `src/JamQuest.API/SeedData/jamb_chemistry_part_6_chapter_18.json` — 152 questions, chapter 18
 - `src/JamQuest.API/SeedData/jamb_chemistry_part_7_chapter_19.json` — 371 questions, chapter 19 (Organic Chemistry)
 - `src/JamQuest.API/SeedData/jamb_chemistry_part_8_utme_2016_to_2019.json` — 160 questions: UTME 2016–2019 papers, imported as four topics (40 each)
+- `src/JamQuest.API/SeedData/jamb_biology_part_1_chapters_1_to_4.json` — 173 questions, chapters 1–4
+- `src/JamQuest.API/SeedData/jamb_biology_part_2_chapters_5_to_9.json` — 266 questions, chapters 5–9
+- `src/JamQuest.API/SeedData/jamb_biology_part_3_chapters_10_to_12.json` — 228 questions, chapters 10–12
+- `src/JamQuest.API/SeedData/jamb_biology_part_4_chapters_13_to_15.json` — 202 questions, chapters 13–15
+- `src/JamQuest.API/SeedData/jamb_biology_part_5_chapters_16_to_18.json` — 201 questions, chapters 16–18
+- `src/JamQuest.API/SeedData/jamb_biology_part_6_chapter_19.json` — 84 questions, chapter 19
+- `src/JamQuest.API/SeedData/jamb_biology_part_7_chapters_20_to_22.json` — 201 questions, chapters 20–22
+- `src/JamQuest.API/SeedData/jamb_biology_part_8_chapter_23.json` — 151 questions, chapter 23
+- `src/JamQuest.API/SeedData/jamb_biology_part_9_chapter_24.json` — 185 questions, chapter 24
+- `src/JamQuest.API/SeedData/jamb_biology_part_10_utme_2016_2017_2019.json` — 130 questions: UTME 2016, 2017 and 2019 papers, imported as three topics
 
 155 chemistry questions reference diagrams. Every one carries a text `diagram_description`, and 141 of them also carry the delivered diagram art as a Cloudinary `image_url`; the remaining 14 are graphs, energy profiles and electron-shell drawings that stay text-only. The description is kept alongside the image so the question still reads correctly when an image is slow, blocked or unavailable offline. `ChemistryQuestionBankTests` fails if a diagram question has no description, if an image is attached to a non-diagram question, or if an image reference is not a Cloudinary HTTPS URL.
+
+282 biology questions reference diagrams, and every one carries a text `diagram_description` (the delivery shipped no diagram art, so all 282 are text-only for now; artwork can be attached later following the Chemistry pattern). `BiologyQuestionBankTests` fails if a biology diagram question has no description or if any biology question carries an image.
 
 Import requires an authenticated user with `Role = "Admin"`. Configure `SeedAdmin:Email` and `SeedAdmin:Password` before starting the API to create the first admin automatically. If that email already exists, the seeder leaves it unchanged; promote an existing account manually in Postgres if needed.
 

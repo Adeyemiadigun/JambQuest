@@ -43,6 +43,16 @@
     <None Include="..\JamQuest.API\SeedData\jamb_chemistry_part_6_chapter_18.json" Link="SeedData\jamb_chemistry_part_6_chapter_18.json" CopyToOutputDirectory="PreserveNewest" />
     <None Include="..\JamQuest.API\SeedData\jamb_chemistry_part_7_chapter_19.json" Link="SeedData\jamb_chemistry_part_7_chapter_19.json" CopyToOutputDirectory="PreserveNewest" />
     <None Include="..\JamQuest.API\SeedData\jamb_chemistry_part_8_utme_2016_to_2019.json" Link="SeedData\jamb_chemistry_part_8_utme_2016_to_2019.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\JamQuest.API\SeedData\jamb_biology_part_1_chapters_1_to_4.json" Link="SeedData\jamb_biology_part_1_chapters_1_to_4.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\JamQuest.API\SeedData\jamb_biology_part_2_chapters_5_to_9.json" Link="SeedData\jamb_biology_part_2_chapters_5_to_9.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\JamQuest.API\SeedData\jamb_biology_part_3_chapters_10_to_12.json" Link="SeedData\jamb_biology_part_3_chapters_10_to_12.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\JamQuest.API\SeedData\jamb_biology_part_4_chapters_13_to_15.json" Link="SeedData\jamb_biology_part_4_chapters_13_to_15.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\JamQuest.API\SeedData\jamb_biology_part_5_chapters_16_to_18.json" Link="SeedData\jamb_biology_part_5_chapters_16_to_18.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\JamQuest.API\SeedData\jamb_biology_part_6_chapter_19.json" Link="SeedData\jamb_biology_part_6_chapter_19.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\JamQuest.API\SeedData\jamb_biology_part_7_chapters_20_to_22.json" Link="SeedData\jamb_biology_part_7_chapters_20_to_22.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\JamQuest.API\SeedData\jamb_biology_part_8_chapter_23.json" Link="SeedData\jamb_biology_part_8_chapter_23.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\JamQuest.API\SeedData\jamb_biology_part_9_chapter_24.json" Link="SeedData\jamb_biology_part_9_chapter_24.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\JamQuest.API\SeedData\jamb_biology_part_10_utme_2016_2017_2019.json" Link="SeedData\jamb_biology_part_10_utme_2016_2017_2019.json" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
 
 </Project>

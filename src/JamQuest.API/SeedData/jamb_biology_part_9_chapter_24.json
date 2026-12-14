@@ -1,0 +1,2642 @@
+{
+  "book": "Jamb Series Remix - Past Questions and Answers on Biology",
+  "author": "Sam O. Adedara",
+  "part": 9,
+  "part_title": "(Chapter 24)",
+  "chapters_included": [
+    24
+  ],
+  "total_chapters": 1,
+  "total_questions": 185,
+  "chapters": [
+    {
+      "chapter": 24,
+      "title": "HEREDITY, VARIATION, EVOLUTION",
+      "total_questions": 185,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "1978:Q49",
+          "question": "In a breeding programme a cross was made between two true-breeding cowpea types: one with round seeds and the other with wrinkled seeds. If roundness is dominant while wrinkledness is recessive, in the first filial generation all the seeds produced will be",
+          "has_diagram": false,
+          "options": {
+            "A": "25 percent wrinkled, 75 percent round",
+            "B": "100 percent wrinkled",
+            "C": "50 percent wrinkled, 50 percent round",
+            "D": "75 percent wrinkled, 25 percent round",
+            "E": "100 percent round"
+          },
+          "correct_answer": "E",
+          "explanation": "RR × rr -> all F₁ offspring are Rr (100% round)."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "1979:Q11",
+          "question": "The carrier of the hereditary characters in plants and animals is the",
+          "has_diagram": false,
+          "options": {
+            "A": "cell",
+            "B": "nucleus",
+            "C": "chromosome",
+            "D": "chloroplast",
+            "E": "gene"
+          },
+          "correct_answer": "E",
+          "explanation": "Genes are the specific units of inheritance located on chromosomes."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "1979:Q33",
+          "question": "If you cross-breed a tall variety (Tt) of maize with a short variety (tt), the ratio of tall to short plants in the offspring will be",
+          "has_diagram": false,
+          "options": {
+            "A": "2:1",
+            "B": "1:2",
+            "C": "1:1",
+            "D": "1:3",
+            "E": "3:1"
+          },
+          "correct_answer": "C",
+          "explanation": "Tt × tt -> 2 Tt (tall) : 2 tt (short) = 1:1."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "1980:Q42",
+          "question": "If a baby is a female, her mother's ovum must have been fertilized by a sperm carrying the chromosome",
+          "has_diagram": false,
+          "options": {
+            "A": "X",
+            "B": "XY",
+            "C": "XX",
+            "D": "YY",
+            "E": "Y"
+          },
+          "correct_answer": "A",
+          "explanation": "Ovum (X) + X-bearing sperm -> XX (female)."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "1981:Q5",
+          "question": "What is the genetic ratio of a cross between a homozygous tall plant and a homozygous dwarf plant?",
+          "has_diagram": false,
+          "options": {
+            "A": "0 tall : 4 short",
+            "B": "3 tall : 1 short",
+            "C": "2 short : 2 tall",
+            "D": "1 tall : 1 short",
+            "E": "4 tall : 0 short"
+          },
+          "correct_answer": "E",
+          "explanation": "TT × tt -> all 4 offspring are Tt (4 tall : 0 short)."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "1981:Q27",
+          "question": "Normally any character shown by an organism is due to the effects of",
+          "has_diagram": false,
+          "options": {
+            "A": "hormones and chromosomes",
+            "B": "chromosomes",
+            "C": "mutations",
+            "D": "hormones and genes",
+            "E": "genes and environment"
+          },
+          "correct_answer": "E",
+          "explanation": "Phenotype is the result of interaction between genotype (genes) and the environment."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "1981:Q29",
+          "question": "A person whose blood can be donated to all other people must have the blood group",
+          "has_diagram": false,
+          "options": {
+            "A": "O",
+            "B": "AB",
+            "C": "B",
+            "D": "A",
+            "E": "none of the above"
+          },
+          "correct_answer": "A",
+          "explanation": "Blood group O lacks A and B antigens on RBCs, making it the universal donor."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "1981:Q31",
+          "question": "A surprising fact about sickle-cell anaemia is that it",
+          "has_diagram": false,
+          "options": {
+            "A": "affects only black people",
+            "B": "kills the patient",
+            "C": "is hereditary",
+            "D": "affects blood cells",
+            "E": "weakens the patient"
+          },
+          "correct_answer": "C",
+          "explanation": "Sickle-cell anaemia is an autosomal recessive hereditary disorder."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "1982:Q9",
+          "question": "If a tall man (TT) marries a dwarf woman (tt) and they have four male children, the offspring will be",
+          "has_diagram": false,
+          "options": {
+            "A": "all short",
+            "B": "three short and one tall",
+            "C": "two short and two tall",
+            "D": "one short and three tall",
+            "E": "all tall"
+          },
+          "correct_answer": "E",
+          "explanation": "TT × tt -> all Tt (all tall)."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "1982:Q10",
+          "question": "A married couple have 10 children and they are all girls. Which of the following is the CORRECT explanation?",
+          "has_diagram": false,
+          "options": {
+            "A": "The woman is incapable of producing male children",
+            "B": "The man's sperms are very weak",
+            "C": "The man is not athletic enough",
+            "D": "The Y component of the man's sex chromosomes was always involved",
+            "E": "The X component of the man's sex chromosomes was always involved"
+          },
+          "correct_answer": "E",
+          "explanation": "Each fertilization happened to involve an X-bearing sperm from the father."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "1982:Q11",
+          "question": "If a 26-year-old blind man married a young one-eyed woman and they had four children, how many of them would be blind like their father?",
+          "has_diagram": false,
+          "options": {
+            "A": "All",
+            "B": "3",
+            "C": "2",
+            "D": "1",
+            "E": "None"
+          },
+          "correct_answer": "E",
+          "explanation": "Acquired physical defects (blindness/loss of an eye) are not inheritable."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "1982:Q23",
+          "question": "One of the major causes of haemophilia is lack of",
+          "has_diagram": false,
+          "options": {
+            "A": "fibrinogen",
+            "B": "amylase",
+            "C": "white blood corpuscles",
+            "D": "platelets",
+            "E": "red blood cells"
+          },
+          "correct_answer": "A",
+          "explanation": "Haemophilia is caused by deficiency of blood-clotting factors (book key: A)."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "1982:Q49",
+          "question": "When a person with blood belonging to group O has lost much blood due to an accident, he can be given blood belonging to",
+          "has_diagram": false,
+          "options": {
+            "A": "group O only",
+            "B": "group A only",
+            "C": "group AB only",
+            "D": "group A and O",
+            "E": "group AB and O"
+          },
+          "correct_answer": "A",
+          "explanation": "Group O plasma contains both anti-A and anti-B antibodies, so a group O patient can safely receive only group O blood."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "1983:Q24",
+          "question": "An organism having one pair of identical genes is",
+          "has_diagram": false,
+          "options": {
+            "A": "a heterozygote",
+            "B": "a hybrid",
+            "C": "an allelomorph",
+            "D": "a homozygote",
+            "E": "a diploid"
+          },
+          "correct_answer": "D",
+          "explanation": "Homozygote (e.g. AA, TT, tt)."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "1983:Q49",
+          "question": "What is the genetic ratio of the F₂ generation if members of F₁ generation (Tt) are allowed to self-pollinate?",
+          "has_diagram": false,
+          "options": {
+            "A": "1 tall : 3 short",
+            "B": "3 tall : 1 short",
+            "C": "1 tall : 1 short",
+            "D": "4 short : 0 tall",
+            "E": "4 tall : 0 short"
+          },
+          "correct_answer": "B",
+          "explanation": "Tt × Tt -> 1 TT : 2 Tt : 1 tt = 3 tall : 1 short."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "1984:Q8",
+          "question": "The character-producing factors in living organisms are",
+          "has_diagram": false,
+          "options": {
+            "A": "chromomeres",
+            "B": "alleles",
+            "C": "chromatids",
+            "D": "chromosomes",
+            "E": "genes"
+          },
+          "correct_answer": "E",
+          "explanation": "Genes."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "1984:Q20",
+          "question": "A man with normal haemoglobin (AA) marries a woman who has sickle-cell haemoglobin (SS). They have a child who has sickle-cell trait. Which of the following genotypes could be associated with the child's haemoglobin?",
+          "has_diagram": false,
+          "options": {
+            "A": "AA",
+            "B": "OO",
+            "C": "AO",
+            "D": "AS",
+            "E": "SS"
+          },
+          "correct_answer": "D",
+          "explanation": "AA × SS -> all children are AS (heterozygous carriers with sickle-cell trait)."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "1985:Q21",
+          "question": "If a child can receive blood from all donors, he belongs to the blood group",
+          "has_diagram": false,
+          "options": {
+            "A": "O",
+            "B": "A",
+            "C": "B",
+            "D": "AB",
+            "E": "AS"
+          },
+          "correct_answer": "D",
+          "explanation": "Group AB is the universal recipient."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "1985:Q34",
+          "question": "The characters by which an organism is recognized are termed its",
+          "has_diagram": false,
+          "options": {
+            "A": "phenotype",
+            "B": "genotype",
+            "C": "morphology",
+            "D": "anatomy",
+            "E": "physiology"
+          },
+          "correct_answer": "A",
+          "explanation": "Phenotype is the observable physical/physiological expression of traits."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "1985:Q35",
+          "question": "The hereditary material in a cell is known as",
+          "has_diagram": false,
+          "options": {
+            "A": "ADP",
+            "B": "CNS",
+            "C": "RNA",
+            "D": "ATP",
+            "E": "DNA"
+          },
+          "correct_answer": "E",
+          "explanation": "DNA (deoxyribonucleic acid)."
+        },
+        {
+          "question_number": 21,
+          "exam_reference": "1986:Q38",
+          "question": "If a woman who is a carrier of sickle cell trait (AS) married a man who is a sickler (SS) and they had four children, how many of them would be normal (not sicklers)?",
+          "has_diagram": false,
+          "options": {
+            "A": "Three",
+            "B": "Two",
+            "C": "One",
+            "D": "None"
+          },
+          "correct_answer": "B",
+          "explanation": "AS × SS -> 2 AS (phenotypically normal carriers) and 2 SS (sicklers)."
+        },
+        {
+          "question_number": 22,
+          "exam_reference": "1986:Q39",
+          "question": "Which of the following is an example of discontinuous variation?",
+          "has_diagram": false,
+          "options": {
+            "A": "Skin coloration",
+            "B": "Left-handedness",
+            "C": "Body weight",
+            "D": "Height"
+          },
+          "correct_answer": "B",
+          "explanation": "Handedness (left vs right) has distinct categories with no intermediates."
+        },
+        {
+          "question_number": 23,
+          "exam_reference": "1987:Q40",
+          "question": "A gene which expresses itself only in the homozygous condition is",
+          "has_diagram": false,
+          "options": {
+            "A": "a mutant",
+            "B": "dominant",
+            "C": "recessive",
+            "D": "lethal"
+          },
+          "correct_answer": "C",
+          "explanation": "Recessive alleles are masked in heterozygotes and expressed only when homozygous."
+        },
+        {
+          "question_number": 24,
+          "exam_reference": "1987:Q41",
+          "question": "An example of monohybrid inheritance in man is",
+          "has_diagram": false,
+          "options": {
+            "A": "astigmatism",
+            "B": "cretinism",
+            "C": "hyperthyroidism",
+            "D": "albinism"
+          },
+          "correct_answer": "D",
+          "explanation": "Albinism is controlled by a single pair of autosomal recessive alleles."
+        },
+        {
+          "question_number": 25,
+          "exam_reference": "1987:Q42",
+          "question": "If a plant, homozygous for round and yellow (RRYY), is crossed with a wrinkled green type (rryy), all of the resulting seeds will be",
+          "has_diagram": false,
+          "options": {
+            "A": "blue and wrinkled",
+            "B": "round and yellow",
+            "C": "wrinkled and yellow",
+            "D": "round and greenish-yellow"
+          },
+          "correct_answer": "B",
+          "explanation": "RRYY × rryy -> all F₁ are RrYy (round and yellow)."
+        },
+        {
+          "question_number": 26,
+          "exam_reference": "1987:Q43",
+          "question": "The ratio of carriers to sicklers in the F₁ generation derived from a parental cross of two carriers of haemoglobin S gene is",
+          "has_diagram": false,
+          "options": {
+            "A": "3:1",
+            "B": "1:3",
+            "C": "2:1",
+            "D": "1:2"
+          },
+          "correct_answer": "C",
+          "explanation": "AS × AS -> 1 AA : 2 AS (carriers) : 1 SS (sickler) -> ratio of carriers to sicklers = 2:1."
+        },
+        {
+          "question_number": 27,
+          "exam_reference": "1987:Q44",
+          "question": "In which of the following crosses will all the female offspring be colour blind?",
+          "has_diagram": false,
+          "options": {
+            "A": "Colour blind mother × colour blind father",
+            "B": "Colour blind mother × normal father",
+            "C": "Carrier mother × colour blind father",
+            "D": "Carrier mother × normal father"
+          },
+          "correct_answer": "A",
+          "explanation": "XⁿXⁿ × XⁿY -> all daughters are XⁿXⁿ (colour blind)."
+        },
+        {
+          "question_number": 28,
+          "exam_reference": "1988:Q36",
+          "question": "If a dark-skinned woman (Bb) marries an albino man (bb) and they have four children, how many of the children will be dark-skinned?",
+          "has_diagram": false,
+          "options": {
+            "A": "3",
+            "B": "2",
+            "C": "1",
+            "D": "0"
+          },
+          "correct_answer": "B",
+          "explanation": "Bb × bb -> 2 Bb (dark-skinned) : 2 bb (albino)."
+        },
+        {
+          "question_number": 29,
+          "exam_reference": "1988:Q37",
+          "question": "A red-coloured flower when crossed with a white-coloured one produced pink flowers. This is an example of",
+          "has_diagram": false,
+          "options": {
+            "A": "complete dominance",
+            "B": "blending inheritance",
+            "C": "interaction of genes",
+            "D": "back crossing"
+          },
+          "correct_answer": "B",
+          "explanation": "Incomplete dominance (blending inheritance)."
+        },
+        {
+          "question_number": 30,
+          "exam_reference": "1989:Q22",
+          "question": "There will be agglutination when the",
+          "has_diagram": false,
+          "options": {
+            "A": "Group A serum mixes with Group A erythrocytes",
+            "B": "Group A serum mixes with Group B erythrocytes",
+            "C": "Group AB serum mixes with Group O erythrocytes",
+            "D": "Group B serum mixes with Group B erythrocytes"
+          },
+          "correct_answer": "B",
+          "explanation": "Group A serum contains anti-B antibodies, which agglutinate Group B erythrocytes (carrying antigen B)."
+        },
+        {
+          "question_number": 31,
+          "exam_reference": "1989:Q37",
+          "question": "When the two alleles present in an organism are of the same type, the genotype is described as",
+          "has_diagram": false,
+          "options": {
+            "A": "heterozygous",
+            "B": "heterogamous",
+            "C": "homozygous",
+            "D": "homologous"
+          },
+          "correct_answer": "C",
+          "explanation": "Homozygous."
+        },
+        {
+          "question_number": 32,
+          "exam_reference": "1989:Q38",
+          "question": "If parents with blood groups B and OO produce six children,",
+          "has_diagram": false,
+          "options": {
+            "A": "three of them will have group B",
+            "B": "two of them will have group A",
+            "C": "all the offspring will have group O",
+            "D": "none of them will have group A"
+          },
+          "correct_answer": "D",
+          "explanation": "Neither parent carries allele Iᴬ, so none of the children can have blood group A (book key prints A assuming BO × OO 50% ratio, though D is always 100% certain)."
+        },
+        {
+          "question_number": 33,
+          "exam_reference": "1989:Q39",
+          "question": "Which of the following is a sex-linked character?",
+          "has_diagram": false,
+          "options": {
+            "A": "Sickle-cell anaemia",
+            "B": "Tongue rolling",
+            "C": "Skin colour",
+            "D": "Colour blindness"
+          },
+          "correct_answer": "D",
+          "explanation": "Red-green colour blindness is carried on the X chromosome."
+        },
+        {
+          "question_number": 34,
+          "exam_reference": "1990:Q36",
+          "question": "In an organism where the 2n number of chromosomes is 16, the number of chromosomes in each gamete will be",
+          "has_diagram": false,
+          "options": {
+            "A": "32",
+            "B": "16",
+            "C": "8",
+            "D": "4"
+          },
+          "correct_answer": "C",
+          "explanation": "Gametes are haploid (n = 16 / 2 = 8)."
+        },
+        {
+          "question_number": 35,
+          "exam_reference": "1990:Q37",
+          "question": "What would be the result of the first filial generation (F₁) and the second filial generation (F₂) of a monohybrid cross between pure line normal-winged Drosophila flies and pure line short-winged flies if the normal wing is dominant?",
+          "has_diagram": false,
+          "options": {
+            "A": "F₁ flies all short-winged and F₂ flies all normal-winged",
+            "B": "F₁ flies all normal-winged and F₂ flies all short-winged",
+            "C": "F₁ flies all short-winged and three-quarters of F₂ flies are short-winged",
+            "D": "F₁ flies all normal-winged and three-quarters of F₂ flies are normal-winged"
+          },
+          "correct_answer": "D",
+          "explanation": "F₁ are all heterozygous normal-winged; F₂ gives 3:1 (3/4 normal-winged : 1/4 short-winged)."
+        },
+        {
+          "question_number": 36,
+          "exam_reference": "1990:Q38",
+          "question": "What stage during cell division is represented in the figure above?",
+          "has_diagram": true,
+          "diagram_description": "Mitotic cell division diagram showing sister chromatids separating and moving toward opposite poles (anaphase).",
+          "options": {
+            "A": "Prophase",
+            "B": "Metaphase",
+            "C": "Anaphase",
+            "D": "Telophase"
+          },
+          "correct_answer": "C",
+          "explanation": "Separation and poleward migration of sister chromatids is anaphase."
+        },
+        {
+          "question_number": 37,
+          "exam_reference": "1990:Q39",
+          "question": "An individual in the AB blood group is a universal recipient for blood donation because",
+          "has_diagram": false,
+          "options": {
+            "A": "all the red blood cells do not carry antigen",
+            "B": "all the red blood cells carry antigen A",
+            "C": "all the red blood cells carry antigen B",
+            "D": "there are no anti-A and anti-B antibodies in the serum"
+          },
+          "correct_answer": "D",
+          "explanation": "Absence of anti-A and anti-B antibodies in AB plasma prevents agglutination of donor RBCs."
+        },
+        {
+          "question_number": 38,
+          "exam_reference": "1990:Q40",
+          "question": "Haemophilia results from the mutation of the genes",
+          "has_diagram": false,
+          "options": {
+            "A": "in the sex chromosomes",
+            "B": "which control skin colour",
+            "C": "which control the mechanism for blood-clotting",
+            "D": "which control the formation of haemoglobin"
+          },
+          "correct_answer": "C",
+          "explanation": "Haemophilia impairs synthesis of blood-clotting factors."
+        },
+        {
+          "question_number": 39,
+          "exam_reference": "1991:Q37",
+          "question": "The greatest contribution to genetic studies was made by",
+          "has_diagram": false,
+          "options": {
+            "A": "Thomas Morgan",
+            "B": "Gregor Mendel",
+            "C": "Charles Darwin",
+            "D": "Robert Hooke"
+          },
+          "correct_answer": "B",
+          "explanation": "Gregor Mendel is the father of modern genetics."
+        },
+        {
+          "question_number": 40,
+          "exam_reference": "1991:Q38",
+          "question": "The exchange of genes between homologous chromosomes is called",
+          "has_diagram": false,
+          "options": {
+            "A": "test cross",
+            "B": "back cross",
+            "C": "crossing-over",
+            "D": "mutation"
+          },
+          "correct_answer": "C",
+          "explanation": "Crossing-over occurs at chiasmata during prophase I of meiosis."
+        },
+        {
+          "question_number": 41,
+          "exam_reference": "1991:Q39",
+          "question": "When two heterozygotes mate, the dominant trait will appear in",
+          "has_diagram": false,
+          "options": {
+            "A": "the F₁ generation only",
+            "B": "the F₂ generation only",
+            "C": "both the F₁ and F₂ generations",
+            "D": "neither the F₁ nor F₂ generation"
+          },
+          "correct_answer": "C",
+          "explanation": "Dominant phenotypes appear in both F₁ and F₂ generations."
+        },
+        {
+          "question_number": 42,
+          "exam_reference": "1991:Q40",
+          "question": "Which of the following characters is NOT sex-linked?",
+          "has_diagram": false,
+          "options": {
+            "A": "River blindness",
+            "B": "Baldness",
+            "C": "Haemophilia",
+            "D": "Colour blindness"
+          },
+          "correct_answer": "A",
+          "explanation": "River blindness (onchocerciasis) is a parasitic infectious disease, not a genetic/sex-linked trait."
+        },
+        {
+          "question_number": 43,
+          "exam_reference": "1992:Q40",
+          "question": "Which of the following is true of the children of a haemophilic man who marries a woman that is not haemophilic and does not carry the trait?",
+          "has_diagram": false,
+          "options": {
+            "A": "All their sons will be haemophilic",
+            "B": "All their daughters will be haemophilic",
+            "C": "All their daughters will be carriers",
+            "D": "All their sons will be carriers"
+          },
+          "correct_answer": "C",
+          "explanation": "XʰY × XᴴXᴴ -> all daughters are XᴴXʰ (carriers) and all sons are XᴴY (normal)."
+        },
+        {
+          "question_number": 44,
+          "exam_reference": "1992:Q41",
+          "question": "A child with blood group genotype different from those of both parents and with a mother of genotype OO can only have a father of genotype",
+          "has_diagram": false,
+          "options": {
+            "A": "A",
+            "B": "B",
+            "C": "AB",
+            "D": "OO"
+          },
+          "correct_answer": "C",
+          "explanation": "OO × AB -> children are AO (group A) or BO (group B), both different from O and AB."
+        },
+        {
+          "question_number": 45,
+          "exam_reference": "1992:Q42",
+          "question": "If R and r denote the genes for a character, the offspring of the cross between RR and Rr are",
+          "has_diagram": false,
+          "options": {
+            "A": "RR, 2Rr, rr",
+            "B": "2RR, 2rr",
+            "C": "2RR, 2Rr",
+            "D": "4Rr"
+          },
+          "correct_answer": "C",
+          "explanation": "RR × Rr -> 2 RR : 2 Rr."
+        },
+        {
+          "question_number": 46,
+          "exam_reference": "1992:Q43",
+          "question": "A mammal with red fur and long ears was crossed with another having white fur and short ears. If the offspring had red fur and short ears, then the",
+          "has_diagram": false,
+          "options": {
+            "A": "characters are linked",
+            "B": "characters are not linked",
+            "C": "parents are related",
+            "D": "parents are not related"
+          },
+          "correct_answer": "B",
+          "explanation": "Independent assortment of fur colour and ear length shows the genes are not linked."
+        },
+        {
+          "question_number": 47,
+          "exam_reference": "1992:Q44",
+          "question": "Pawpaw seeds collected from a tree with many desirable agronomic qualities did not give rise to plants of desirable characters as the parent because",
+          "has_diagram": false,
+          "options": {
+            "A": "seeds are not reliable for propagating plants",
+            "B": "uncontrolled out-crossing can introduce unwanted variability",
+            "C": "vegetative propagation is the best form of reproduction for all crops",
+            "D": "seeds were not physiologically mature at harvest"
+          },
+          "correct_answer": "B",
+          "explanation": "Pawpaw is dioecious and cross-pollinated, so uncontrolled out-crossing introduces genetic variability."
+        },
+        {
+          "question_number": 48,
+          "exam_reference": "1992:Q45",
+          "question": "Women rarely suffer from colour blindness because",
+          "has_diagram": false,
+          "options": {
+            "A": "the trait is sex-linked",
+            "B": "only men are colour blind",
+            "C": "the genes are recessive and sex-linked",
+            "D": "the genes occur on both the X and Y chromosomes"
+          },
+          "correct_answer": "C",
+          "explanation": "Being X-linked recessive, a female must inherit two recessive alleles (XⁿXⁿ) to be affected."
+        },
+        {
+          "question_number": 49,
+          "exam_reference": "1992:Q46",
+          "question": "The hereditary material of the cell is",
+          "has_diagram": false,
+          "options": {
+            "A": "the RNA",
+            "B": "protein",
+            "C": "the DNA",
+            "D": "carbohydrate"
+          },
+          "correct_answer": "C",
+          "explanation": "DNA."
+        },
+        {
+          "question_number": 50,
+          "exam_reference": "1992:Q49",
+          "question": "The theory of natural selection was developed by",
+          "has_diagram": false,
+          "options": {
+            "A": "Lamarck and Darwin",
+            "B": "Darwin and Wallace",
+            "C": "Wallace and Mendel",
+            "D": "Mendel and Lamarck"
+          },
+          "correct_answer": "B",
+          "explanation": "Charles Darwin and Alfred Russel Wallace independently formulated the theory of natural selection."
+        },
+        {
+          "question_number": 51,
+          "exam_reference": "1992:Q50",
+          "question": "Fossil records found in sedimentary rocks offer some explanation for the theory of evolution because",
+          "has_diagram": false,
+          "options": {
+            "A": "the deposits have remains of organisms characteristic of when they were formed",
+            "B": "different strata have remains of organisms of the same kind",
+            "C": "only organisms with strong parts are fossilized",
+            "D": "most animal and plant fossils bear little resemblance to present day living specimens"
+          },
+          "correct_answer": "A",
+          "explanation": "Successive rock strata preserve organisms characteristic of each geological era, showing evolutionary progression."
+        },
+        {
+          "question_number": 52,
+          "exam_reference": "1993:Q1",
+          "question": "On what structures are the units of inheritance situated?",
+          "has_diagram": false,
+          "options": {
+            "A": "Golgi bodies",
+            "B": "Ribosomes",
+            "C": "Chromosomes",
+            "D": "Endoplasmic reticulum"
+          },
+          "correct_answer": "C",
+          "explanation": "Genes (units of inheritance) are arranged linearly along chromosomes."
+        },
+        {
+          "question_number": 53,
+          "exam_reference": "1993:Q46",
+          "question": "Which of the following is an example of discontinuous variation observed in man?",
+          "has_diagram": false,
+          "options": {
+            "A": "Skin colour",
+            "B": "Tongue rolling",
+            "C": "Body weight",
+            "D": "Height"
+          },
+          "correct_answer": "B",
+          "explanation": "Tongue rolling (roller vs non-roller) is discontinuous."
+        },
+        {
+          "question_number": 54,
+          "exam_reference": "1993:Q47",
+          "question": "During blood transfusion, agglutination may occur when",
+          "has_diagram": false,
+          "options": {
+            "A": "contrasting antigens react with contrasting antibodies",
+            "B": "similar antigens react with similar antibodies",
+            "C": "two different antigens react with each other",
+            "D": "two different antibodies react with each other"
+          },
+          "correct_answer": "B",
+          "explanation": "Agglutination occurs when corresponding antigen and antibody meet (e.g. Antigen A with Anti-A)."
+        },
+        {
+          "question_number": 55,
+          "exam_reference": "1993:Q48",
+          "question": "In the Punnett square illustration above (Ss × Ss, where S = smooth, s = wrinkled), the genotypes of the offspring are",
+          "has_diagram": true,
+          "diagram_description": "2×2 Punnett square crossing Ss × Ss giving SS, Ss, Ss, and ss.",
+          "options": {
+            "A": "1 heterozygous smooth : 2 homozygous smooth : 1 wrinkled",
+            "B": "1 homozygous smooth : 2 heterozygous smooth : 1 wrinkled",
+            "C": "2 homozygous smooth : 2 wrinkled",
+            "D": "3 heterozygous smooth : 1 wrinkled"
+          },
+          "correct_answer": "B",
+          "explanation": "1 SS (homozygous smooth) : 2 Ss (heterozygous smooth) : 1 ss (wrinkled)."
+        },
+        {
+          "question_number": 56,
+          "exam_reference": "1994:Q41",
+          "question": "The differences and similarities among living things account for",
+          "has_diagram": false,
+          "options": {
+            "A": "diversity",
+            "B": "stability",
+            "C": "competition",
+            "D": "evolution"
+          },
+          "correct_answer": "A",
+          "explanation": "Biological diversity (basis of taxonomy)."
+        },
+        {
+          "question_number": 57,
+          "exam_reference": "1994:Q42",
+          "question": "People with sickle-cell anaemia have haemoglobin",
+          "has_diagram": false,
+          "options": {
+            "A": "S and are homozygous recessive",
+            "B": "A and are heterozygous recessive",
+            "C": "S and are heterozygous recessive",
+            "D": "A and are homozygous recessive"
+          },
+          "correct_answer": "A",
+          "explanation": "Sicklers are homozygous recessive (HbˢHbˢ / SS)."
+        },
+        {
+          "question_number": 58,
+          "exam_reference": "1994:Q43",
+          "question": "In the gene locus for eye colour in humans, the allele for brown eyes is dominant over the allele for blue eyes. If a homozygous brown-eyed girl has a brother with blue eyes, what are the likely phenotypes of their parents' eye colour?",
+          "has_diagram": false,
+          "options": {
+            "A": "Both parents have blue eyes",
+            "B": "Their father has blue eyes and their mother has brown eyes",
+            "C": "Both parents have brown eyes",
+            "D": "Their mother has blue eyes and their father has brown eyes"
+          },
+          "correct_answer": "C",
+          "explanation": "To produce both BB (homozygous brown) and bb (blue), both parents must be Bb (both brown-eyed)."
+        },
+        {
+          "question_number": 59,
+          "exam_reference": "1994:Q44",
+          "question": "If a woman's genotype is Tt Qq Rr, what would be the gene content of her eggs?",
+          "has_diagram": false,
+          "options": {
+            "A": "TQr, tqr",
+            "B": "TQR, tqr",
+            "C": "TqR, tqr",
+            "D": "tqr, TQR"
+          },
+          "correct_answer": "B",
+          "explanation": "Each haploid egg carries one allele from each gene pair (e.g. TQR, tqr, etc.)."
+        },
+        {
+          "question_number": 60,
+          "exam_reference": "1994:Q45",
+          "question": "The sex-linked defect in which a very slight cut produces severe bleeding is known as",
+          "has_diagram": false,
+          "options": {
+            "A": "anaemia",
+            "B": "anorexia",
+            "C": "haemophilia",
+            "D": "haemolysis"
+          },
+          "correct_answer": "C",
+          "explanation": "Haemophilia (bleeder's disease)."
+        },
+        {
+          "question_number": 61,
+          "exam_reference": "1994:Q46",
+          "question": "A man who has the trait for colour blindness marries a normal (homozygous) woman. What percentage of their children would be sufferers, carriers and normal respectively?",
+          "has_diagram": false,
+          "options": {
+            "A": "0%, 50% and 50%",
+            "B": "25%, 50% and 25%",
+            "C": "50%, 25% and 25%",
+            "D": "25%, 37.5% and 37.5%"
+          },
+          "correct_answer": "A",
+          "explanation": "XⁿY × XᴺXᴺ -> 0% sufferers, 50% carrier daughters (XᴺXⁿ), 50% normal sons (XᴺY). (Book notes original print omitted 0% in A)."
+        },
+        {
+          "question_number": 62,
+          "exam_reference": "1994:Q50",
+          "question": "The anatomical evidence usually used in support of an evolutionary relationship among whales, humans, birds and dogs is the possession of",
+          "has_diagram": false,
+          "options": {
+            "A": "thick skin",
+            "B": "pentadactyl limb",
+            "C": "tail",
+            "D": "epidermal structures"
+          },
+          "correct_answer": "B",
+          "explanation": "Homologous pentadactyl (5-digit) limb plan across tetrapods indicates common ancestry."
+        },
+        {
+          "question_number": 63,
+          "exam_reference": "1995:Q39",
+          "question": "Human height is an example of a feature which depends on both",
+          "has_diagram": false,
+          "options": {
+            "A": "genotype and phenotype",
+            "B": "genetic and environmental factors",
+            "C": "mother's genotype and environmental factors",
+            "D": "phenotypic and environmental factors"
+          },
+          "correct_answer": "B",
+          "explanation": "Both polygenic inheritance and nutrition/environment determine height."
+        },
+        {
+          "question_number": 64,
+          "exam_reference": "1995:Q40",
+          "question": "A person with type O blood can donate to a patient with type A because the donor's blood",
+          "has_diagram": false,
+          "options": {
+            "A": "lacks antigens",
+            "B": "lacks anti-A antibodies",
+            "C": "lacks anti-B antibodies",
+            "D": "has both anti-A and anti-B antibodies"
+          },
+          "correct_answer": "A",
+          "explanation": "Group O RBCs carry neither A nor B antigens, so the recipient's antibodies cannot agglutinate them."
+        },
+        {
+          "question_number": 65,
+          "exam_reference": "1995:Q41",
+          "question": "The DNA molecule is a chain of repeating",
+          "has_diagram": false,
+          "options": {
+            "A": "nucleosides",
+            "B": "nitrogenous bases",
+            "C": "sugar phosphates",
+            "D": "nucleotides"
+          },
+          "correct_answer": "D",
+          "explanation": "DNA is a polynucleotide (each nucleotide = deoxyribose sugar + phosphate + nitrogenous base)."
+        },
+        {
+          "question_number": 66,
+          "exam_reference": "1995:Q42",
+          "question": "The specific number of chromosomes in each somatic cell is represented by",
+          "has_diagram": false,
+          "options": {
+            "A": "2N",
+            "B": "23",
+            "C": "2ᴺ",
+            "D": "N"
+          },
+          "correct_answer": "A",
+          "explanation": "Somatic (body) cells are diploid (2N); gametes are haploid (N)."
+        },
+        {
+          "question_number": 67,
+          "exam_reference": "1995:Q43",
+          "question": "A man with blood group A is married to a woman with blood group A. Which of the following group combinations is possible if the family has three children?",
+          "has_diagram": false,
+          "options": {
+            "A": "B, A, AB",
+            "B": "O, A, B",
+            "C": "B, AB, AB",
+            "D": "A, O, A"
+          },
+          "correct_answer": "D",
+          "explanation": "If both parents are IᴬIᴼ, children can only be blood group A or O (e.g. A, O, A)."
+        },
+        {
+          "question_number": 68,
+          "exam_reference": "1995:Q44",
+          "question": "The F₁ of a cross between a tall and a dwarf plant was tall. The F₁ was advanced to F₂. How many of 120 F₂ plants will be dwarf?",
+          "has_diagram": false,
+          "options": {
+            "A": "30",
+            "B": "60",
+            "C": "90",
+            "D": "120"
+          },
+          "correct_answer": "A",
+          "explanation": "1/4 of 120 = 30 dwarf plants."
+        },
+        {
+          "question_number": 69,
+          "exam_reference": "1995:Q45",
+          "question": "All sons of a colour-blind woman will be colour blind regardless of the state of the father because",
+          "has_diagram": false,
+          "options": {
+            "A": "the egg determines the phenotype of the son",
+            "B": "sons inherit the X sex chromosome from their mothers",
+            "C": "the father's sex chromosome is weaker in sons",
+            "D": "sex-linked traits express dominance in females"
+          },
+          "correct_answer": "B",
+          "explanation": "A son inherits his Y chromosome from his father and his sole X chromosome (carrying the recessive allele) from his mother."
+        },
+        {
+          "question_number": 70,
+          "exam_reference": "1995:Q49",
+          "question": "The least evidence in support of the theory of evolution is provided by the study of",
+          "has_diagram": false,
+          "options": {
+            "A": "anatomy",
+            "B": "ecology",
+            "C": "geology",
+            "D": "embryology"
+          },
+          "correct_answer": "B",
+          "explanation": "Ecology studies current organism-environment interactions rather than ancestral evolutionary history."
+        },
+        {
+          "question_number": 71,
+          "exam_reference": "1995:Q50",
+          "question": "From which group of animals are the mammals generally believed to have most recently evolved?",
+          "has_diagram": false,
+          "options": {
+            "A": "Reptiles",
+            "B": "Fishes",
+            "C": "Amphibians",
+            "D": "Birds"
+          },
+          "correct_answer": "A",
+          "explanation": "Mammals evolved from mammal-like reptiles (therapsids)."
+        },
+        {
+          "question_number": 72,
+          "exam_reference": "1997:Q43",
+          "question": "One reason for the success of Mendel's work is that he",
+          "has_diagram": false,
+          "options": {
+            "A": "was the first to carry out research work on modern genetics",
+            "B": "introduced quantitative and qualitative elements into his work",
+            "C": "selected two characteristics only at a time for study",
+            "D": "drew up his laws of inheritance based on his knowledge of chromosomes"
+          },
+          "correct_answer": "B",
+          "explanation": "Mendel applied rigorous quantitative (statistical counting) and qualitative analysis to contrasting traits."
+        },
+        {
+          "question_number": 73,
+          "exam_reference": "1997:Q44",
+          "question": "The homozygous condition HbˢHbˢ results in sickle cell anaemia whereas HbᴬHbˢ has the sickling trait. What is the probability that a couple with the sickling trait will give birth to one normal (HbᴬHbᴬ) child?",
+          "has_diagram": false,
+          "options": {
+            "A": "1/2",
+            "B": "1/4",
+            "C": "1/8",
+            "D": "0"
+          },
+          "correct_answer": "B",
+          "explanation": "HbᴬHbˢ × HbᴬHbˢ -> 1/4 HbᴬHbᴬ (normal)."
+        },
+        {
+          "question_number": 74,
+          "exam_reference": "1997:Q45",
+          "question": "Which of the following characters is NOT sex-linked?",
+          "has_diagram": false,
+          "options": {
+            "A": "Albinism",
+            "B": "Baldness",
+            "C": "Haemophilia",
+            "D": "Colour blindness"
+          },
+          "correct_answer": "A",
+          "explanation": "Albinism is autosomal recessive, not sex-linked."
+        },
+        {
+          "question_number": 75,
+          "exam_reference": "1997:Q49",
+          "question": "Fossil records found in sedimentary rocks offer some explanation for the theory of evolution because",
+          "has_diagram": false,
+          "options": {
+            "A": "the deposits have remains of organisms characteristic of when they were formed",
+            "B": "different strata have remains of organisms of the same kind",
+            "C": "only organisms with strong parts are fossilized",
+            "D": "most animal and plant fossils bear little resemblance to present day living specimens"
+          },
+          "correct_answer": "A",
+          "explanation": "See Q51."
+        },
+        {
+          "question_number": 76,
+          "exam_reference": "1997:Q50",
+          "question": "Long neck in giraffes is used to illustrate the theory of",
+          "has_diagram": false,
+          "options": {
+            "A": "use and disuse",
+            "B": "origin of species",
+            "C": "origin of life",
+            "D": "natural selection"
+          },
+          "correct_answer": "A",
+          "explanation": "Jean Lamarck famously used the giraffe's neck to illustrate his theory of use and disuse (Darwin also explained it via natural selection; book key: A)."
+        },
+        {
+          "question_number": 77,
+          "exam_reference": "1998:Q3",
+          "question": "The natural tendency of organisms as they evolve is to",
+          "has_diagram": false,
+          "options": {
+            "A": "decrease in size",
+            "B": "increase in number",
+            "C": "develop specialized structures",
+            "D": "feed indiscriminately"
+          },
+          "correct_answer": "C",
+          "explanation": "Evolution favours increasing structural specialization and adaptation."
+        },
+        {
+          "question_number": 78,
+          "exam_reference": "1998:Q35",
+          "question": "One of the ways in which body cells differ from gamete cells is in the",
+          "has_diagram": false,
+          "options": {
+            "A": "type of centromeres they contain",
+            "B": "number of chromosome pairs they contain",
+            "C": "type of chromatids they contain",
+            "D": "number of chromosomes they contain"
+          },
+          "correct_answer": "D",
+          "explanation": "Somatic (body) cells are diploid (2n); gametes are haploid (n)."
+        },
+        {
+          "question_number": 79,
+          "exam_reference": "1998:Q36",
+          "question": "In blood transfusion, agglutination occurs when",
+          "has_diagram": false,
+          "options": {
+            "A": "white blood cells from two individuals meet",
+            "B": "two different antibodies meet",
+            "C": "two different antigens meet",
+            "D": "contrasting antigens and antibodies meet"
+          },
+          "correct_answer": "D",
+          "explanation": "Incompatible/contrasting donor antigens and recipient antibodies clump RBCs."
+        },
+        {
+          "question_number": 80,
+          "exam_reference": "1998:Q39",
+          "question": "After one week of life, the weights of five chicks of the same sex hatched simultaneously from the eggs of the same hen and fed on the same diet were 45g, 40g, 35g, 33g and 30g. This is an example of",
+          "has_diagram": false,
+          "options": {
+            "A": "growth rate",
+            "B": "natural selection",
+            "C": "variation",
+            "D": "mutation"
+          },
+          "correct_answer": "C",
+          "explanation": "Continuous variation in weight among siblings."
+        },
+        {
+          "question_number": 81,
+          "exam_reference": "1998:Q40",
+          "question": "The phenotype of an individual can be summed up as the",
+          "has_diagram": false,
+          "options": {
+            "A": "totality of the expressed traits",
+            "B": "individual's physical appearance",
+            "C": "individual's entire genetic make-up",
+            "D": "physiological traits of the individual"
+          },
+          "correct_answer": "A",
+          "explanation": "Phenotype encompasses all expressed physical and physiological traits."
+        },
+        {
+          "question_number": 82,
+          "exam_reference": "1998:Q41",
+          "question": "The correct increasing order of size for the cell components responsible for heredity is",
+          "has_diagram": false,
+          "options": {
+            "A": "chromosome -> DNA -> nucleus -> gene",
+            "B": "DNA -> gene -> chromosome -> nucleus",
+            "C": "chromosome -> nucleus -> DNA -> gene",
+            "D": "DNA -> gene -> nucleus -> chromosome"
+          },
+          "correct_answer": "B",
+          "explanation": "DNA/gene -> chromosome -> nucleus."
+        },
+        {
+          "question_number": 83,
+          "exam_reference": "1998:Q42",
+          "question": "A sex-linked character cannot be passed on directly from",
+          "has_diagram": false,
+          "options": {
+            "A": "father to son",
+            "B": "mother to daughter",
+            "C": "mother to son",
+            "D": "father to daughter"
+          },
+          "correct_answer": "A",
+          "explanation": "A father passes his Y chromosome (which lacks X-linked genes) to his son, never his X chromosome."
+        },
+        {
+          "question_number": 84,
+          "exam_reference": "1998:Q49",
+          "question": "The best explanation for the theory of natural selection is that",
+          "has_diagram": false,
+          "options": {
+            "A": "all organisms have equal capacity for survival in their habitats",
+            "B": "organisms have varying capacities for survival in their habitats",
+            "C": "organisms compete for resources and better competitors survive and thrive",
+            "D": "habitats allow only organisms that will not have to compete for survival"
+          },
+          "correct_answer": "C",
+          "explanation": "Survival of the fittest: better-adapted competitors survive and reproduce."
+        },
+        {
+          "question_number": 85,
+          "exam_reference": "1998:Q50",
+          "question": "The basic point of impact by changes which produce mutation is the",
+          "has_diagram": false,
+          "options": {
+            "A": "gametes",
+            "B": "chromosomes",
+            "C": "phenotype",
+            "D": "zygote"
+          },
+          "correct_answer": "B",
+          "explanation": "Mutations are sudden changes in genes/DNA located on chromosomes."
+        },
+        {
+          "question_number": 86,
+          "exam_reference": "1999:Q43",
+          "question": "If the offspring of a cross between brown mouse (bb) and a black mouse (BB) are allowed to interbreed, how many different genotypes would result?",
+          "has_diagram": false,
+          "options": {
+            "A": "2",
+            "B": "3",
+            "C": "4",
+            "D": "5"
+          },
+          "correct_answer": "B",
+          "explanation": "F₁ are Bb; Bb × Bb yields 3 genotypes: BB, Bb, and bb."
+        },
+        {
+          "question_number": 87,
+          "exam_reference": "1999:Q44",
+          "question": "The biological factor that is unique to each individual is the",
+          "has_diagram": false,
+          "options": {
+            "A": "DNA",
+            "B": "eye colour",
+            "C": "blood group",
+            "D": "RNA"
+          },
+          "correct_answer": "A",
+          "explanation": "DNA sequence (DNA fingerprint) is unique to every individual except identical twins."
+        },
+        {
+          "question_number": 88,
+          "exam_reference": "1999:Q45",
+          "question": "From an evolutionary standpoint, the older a fossil-bearing rock is, the more likely it is to contain",
+          "has_diagram": false,
+          "options": {
+            "A": "Aves as opposed to amphibians",
+            "B": "invertebrates as opposed to vertebrates",
+            "C": "angiosperms as opposed to algae",
+            "D": "vertebrates as opposed to invertebrates"
+          },
+          "correct_answer": "B",
+          "explanation": "Invertebrates evolved long before vertebrates, so older strata contain invertebrates (book key prints D by typo)."
+        },
+        {
+          "question_number": 89,
+          "exam_reference": "1999:Q48",
+          "question": "Which of the following is one of Lamarck's theories?",
+          "has_diagram": false,
+          "options": {
+            "A": "Some variations are more favourable to existence in a given environment than others",
+            "B": "All living organisms are constantly involved in a struggle for existence",
+            "C": "The size of a given population remains fairly constant",
+            "D": "New species originate through the inheritance of acquired traits"
+          },
+          "correct_answer": "D",
+          "explanation": "Lamarck proposed use and disuse and the inheritance of acquired characteristics."
+        },
+        {
+          "question_number": 90,
+          "exam_reference": "2000:Q40",
+          "question": "A cross between an albino female and a genetically normal male will result in offspring that are",
+          "has_diagram": false,
+          "options": {
+            "A": "all albino",
+            "B": "all phenotypically normal",
+            "C": "all genetically normal",
+            "D": "half albino and half normal"
+          },
+          "correct_answer": "B",
+          "explanation": "aa × AA -> all Aa (phenotypically normal carriers)."
+        },
+        {
+          "question_number": 91,
+          "exam_reference": "2000:Q42",
+          "question": "The surest way to combine the best qualities of both parents in the offspring is by",
+          "has_diagram": false,
+          "options": {
+            "A": "cross-breeding",
+            "B": "inbreeding",
+            "C": "selective breeding",
+            "D": "pure breeding"
+          },
+          "correct_answer": "A",
+          "explanation": "Cross-breeding combines desirable traits from two different parent lines (book key prints B)."
+        },
+        {
+          "question_number": 92,
+          "exam_reference": "2000:Q43",
+          "question": "Blood grouping in human beings is derived from a combination of",
+          "has_diagram": false,
+          "options": {
+            "A": "two different alleles",
+            "B": "four different alleles",
+            "C": "three different alleles",
+            "D": "two different genes"
+          },
+          "correct_answer": "C",
+          "explanation": "The ABO system is controlled by 3 multiple alleles: Iᴬ, Iᴮ, and Iᴼ."
+        },
+        {
+          "question_number": 93,
+          "exam_reference": "2000:Q44",
+          "question": "The older fossil-bearing rocks, in contrast to the more recent ones, are more likely to contain",
+          "has_diagram": false,
+          "options": {
+            "A": "animals rather than plant remains",
+            "B": "invertebrates rather than birds",
+            "C": "flowering plants rather than mosses",
+            "D": "reptiles rather than fishes"
+          },
+          "correct_answer": "B",
+          "explanation": "Simpler invertebrates appeared far earlier in geological time than birds."
+        },
+        {
+          "question_number": 94,
+          "exam_reference": "2000:Q47",
+          "question": "The mutation theory of organic evolution was propounded by",
+          "has_diagram": false,
+          "options": {
+            "A": "Gregor Mendel",
+            "B": "Hugo de Vries",
+            "C": "Jean Lamarck",
+            "D": "Charles Darwin"
+          },
+          "correct_answer": "B",
+          "explanation": "Hugo de Vries."
+        },
+        {
+          "question_number": 95,
+          "exam_reference": "2001:Q38",
+          "question": "Both recessive and dominant characters are found",
+          "has_diagram": false,
+          "options": {
+            "A": "on different chromosomes in the cell",
+            "B": "at the same locus of a homologous chromosome",
+            "C": "in mother's sex cell",
+            "D": "on mother's X chromosome"
+          },
+          "correct_answer": "B",
+          "explanation": "Contrasting alleles occupy identical loci on homologous chromosomes."
+        },
+        {
+          "question_number": 96,
+          "exam_reference": "2001:Q39",
+          "question": "The probability of a baby being a boy or a girl depends on the condition of the",
+          "has_diagram": false,
+          "options": {
+            "A": "father's sex cell",
+            "B": "father's somatic chromosome",
+            "C": "mother's sex cell",
+            "D": "mother's X chromosome"
+          },
+          "correct_answer": "A",
+          "explanation": "The father's sperm carries either an X (girl) or Y (boy) chromosome."
+        },
+        {
+          "question_number": 97,
+          "exam_reference": "2001:Q40",
+          "question": "Which of the following statements is true of blood groups and blood transfusion?",
+          "has_diagram": false,
+          "options": {
+            "A": "Group O is the universal recipient",
+            "B": "Group A can donate to group A only",
+            "C": "Group AB is the universal recipient",
+            "D": "Group B can donate to group B only"
+          },
+          "correct_answer": "C",
+          "explanation": "Group AB has no anti-A or anti-B antibodies, making it the universal recipient."
+        },
+        {
+          "question_number": 98,
+          "exam_reference": "2001:Q42",
+          "question": "A tall plant crossed with a dwarf one produces offspring of which half are tall and half are dwarf. What are the genotypes of the parents?",
+          "has_diagram": false,
+          "options": {
+            "A": "TT, TT",
+            "B": "Tt, tt",
+            "C": "TT, tt",
+            "D": "Tt, Tt"
+          },
+          "correct_answer": "B",
+          "explanation": "Tt × tt -> 50% Tt (tall) and 50% tt (dwarf)."
+        },
+        {
+          "question_number": 99,
+          "exam_reference": "2001:Q43",
+          "question": "In man, the ability to roll the tongue is a variation classified as",
+          "has_diagram": false,
+          "options": {
+            "A": "anatomical",
+            "B": "physiological",
+            "C": "structural",
+            "D": "morphological"
+          },
+          "correct_answer": "B",
+          "explanation": "Tongue rolling, PTC tasting, and blood groups are physiological variations."
+        },
+        {
+          "question_number": 100,
+          "exam_reference": "2001:Q44",
+          "question": "Darwin is considered the first scientist who correctly explained the theory of",
+          "has_diagram": false,
+          "options": {
+            "A": "special creation",
+            "B": "spontaneous generation",
+            "C": "use and disuse",
+            "D": "organic evolution"
+          },
+          "correct_answer": "D",
+          "explanation": "Organic evolution by natural selection."
+        },
+        {
+          "question_number": 101,
+          "exam_reference": "2002:Q22",
+          "question": "In his theory of evolution, Darwin implied that",
+          "has_diagram": false,
+          "options": {
+            "A": "the struggle for existence among living organisms is sporadic",
+            "B": "the most successful organisms are those that best adapt to their environment",
+            "C": "organs of the body which are not regularly used by an organism will disappear",
+            "D": "any traits acquired by an organism during its lifetime can be passed on to its offspring"
+          },
+          "correct_answer": "B",
+          "explanation": "Survival of the fittest (best-adapted organisms survive and leave more offspring)."
+        },
+        {
+          "question_number": 102,
+          "exam_reference": "2002:Q25",
+          "question": "The structure that is common in the embryos of mammals, amphibians, birds, fishes and reptiles and which is an evidence of their common ancestry is the",
+          "has_diagram": false,
+          "options": {
+            "A": "eye",
+            "B": "chorion",
+            "C": "allantois",
+            "D": "gill slits"
+          },
+          "correct_answer": "D",
+          "explanation": "Pharyngeal gill slits in early vertebrate embryos provide embryological evidence of common ancestry."
+        },
+        {
+          "question_number": 103,
+          "exam_reference": "2002:Q45",
+          "question": "To select and retain the desirable trait of large body size which a farmer has observed in his herd, the farmer needs to",
+          "has_diagram": false,
+          "options": {
+            "A": "feed the animals in the herd with more food",
+            "B": "cross-breed his animals with a different herd",
+            "C": "inbreed the animals in his herd",
+            "D": "prevent diseases in his herd"
+          },
+          "correct_answer": "C",
+          "explanation": "Inbreeding (mating closely related individuals) fixes and retains pure-line desirable traits."
+        },
+        {
+          "question_number": 104,
+          "exam_reference": "2002:Q46",
+          "question": "In a population of living things, the parameters of size, height, weight and colour are examples of",
+          "has_diagram": false,
+          "options": {
+            "A": "discontinuous variations",
+            "B": "continuous variations",
+            "C": "physiological variations",
+            "D": "non-heritable variations"
+          },
+          "correct_answer": "B",
+          "explanation": "Continuous (quantitative) variations show gradual intermediates between extremes."
+        },
+        {
+          "question_number": 105,
+          "exam_reference": "2002:Q47",
+          "question": "If Xᴺ is the dominant allele for normal vision and Xⁿ the recessive allele for colour-blindness, a boy with the genotype YXⁿ will",
+          "has_diagram": false,
+          "options": {
+            "A": "have normal vision",
+            "B": "be colour-blind",
+            "C": "be totally blind",
+            "D": "be a carrier of colour-blindness"
+          },
+          "correct_answer": "B",
+          "explanation": "Males have only one X chromosome, so XⁿY expresses colour-blindness."
+        },
+        {
+          "question_number": 106,
+          "exam_reference": "2002:Q48",
+          "question": "The first four children of a couple were all girls. The probability that the fifth will also be a girl is",
+          "has_diagram": false,
+          "options": {
+            "A": "1/5",
+            "B": "1/4",
+            "C": "1/3",
+            "D": "1/2"
+          },
+          "correct_answer": "D",
+          "explanation": "Each fertilization is an independent event with a 50% (1/2) probability of being a girl."
+        },
+        {
+          "question_number": 107,
+          "exam_reference": "2002:Q49",
+          "question": "Genetic counseling is important when a marriage is planned between a",
+          "has_diagram": false,
+          "options": {
+            "A": "Rh⁻ woman and Rh⁺ man",
+            "B": "Rh⁺ woman and Rh⁻ man",
+            "C": "Rh⁺ woman and Rh⁺ man",
+            "D": "Rh⁻ woman and Rh⁻ man"
+          },
+          "correct_answer": "A",
+          "explanation": "A Rh⁻ mother carrying a Rh⁺ foetus risks Rhesus incompatibility (erythroblastosis foetalis) in subsequent pregnancies."
+        },
+        {
+          "question_number": 108,
+          "exam_reference": "2002:Q50",
+          "question": "What proportion of the offspring of a cross between two heterozygous parents will exhibit the recessive condition phenotypically?",
+          "has_diagram": false,
+          "options": {
+            "A": "1/4",
+            "B": "1/2",
+            "C": "3/4",
+            "D": "4/4"
+          },
+          "correct_answer": "A",
+          "explanation": "Tt × Tt -> 1/4 tt (recessive phenotype)."
+        },
+        {
+          "question_number": 109,
+          "exam_reference": "2003:Q26",
+          "question": "Homologous pairs of chromosomes separate during",
+          "has_diagram": false,
+          "options": {
+            "A": "cleavage",
+            "B": "cytolysis",
+            "C": "mitosis",
+            "D": "meiosis"
+          },
+          "correct_answer": "D",
+          "explanation": "Homologous chromosomes separate during anaphase I of meiosis (sister chromatids separate in mitosis)."
+        },
+        {
+          "question_number": 110,
+          "exam_reference": "2003:Q38",
+          "question": "If a DNA strand has a base sequence TCA, its complementary strand must be",
+          "has_diagram": false,
+          "options": {
+            "A": "ATG",
+            "B": "GAT",
+            "C": "TAG",
+            "D": "AGT"
+          },
+          "correct_answer": "D",
+          "explanation": "T pairs with A, C pairs with G, A pairs with T -> AGT."
+        },
+        {
+          "question_number": 111,
+          "exam_reference": "2003:Q39",
+          "question": "A man and his wife are both heterozygous for the sickle cell trait. The likely percentage of their offspring that will be either carriers or sicklers is",
+          "has_diagram": false,
+          "options": {
+            "A": "75%",
+            "B": "25%",
+            "C": "50%",
+            "D": "100%"
+          },
+          "correct_answer": "A",
+          "explanation": "AS × AS -> 25% AA, 50% AS (carriers), 25% SS (sicklers) -> carriers + sicklers = 75%."
+        },
+        {
+          "question_number": 112,
+          "exam_reference": "2003:Q40",
+          "question": "If the pair of alleles for baldness is given as Bb, a female carrier will be denoted by",
+          "has_diagram": false,
+          "options": {
+            "A": "XᴮY",
+            "B": "XᴮXᴮ",
+            "C": "XᵇY",
+            "D": "XᴮXᵇ"
+          },
+          "correct_answer": "D",
+          "explanation": "Heterozygous female carrier = XᴮXᵇ."
+        },
+        {
+          "question_number": 113,
+          "exam_reference": "2003:Q41",
+          "question": "An organism that has been extensively used to test the chromosome theory of heredity is",
+          "has_diagram": false,
+          "options": {
+            "A": "Drosophila melanogaster",
+            "B": "Homo sapiens",
+            "C": "Zea mays",
+            "D": "Musca domestica"
+          },
+          "correct_answer": "A",
+          "explanation": "The fruit fly (Drosophila melanogaster), famously used by Thomas Hunt Morgan."
+        },
+        {
+          "question_number": 114,
+          "exam_reference": "2003:Q42",
+          "question": "A feature associated with the Y-chromosome in humans is",
+          "has_diagram": false,
+          "options": {
+            "A": "long eyelashes",
+            "B": "prominent fingernails",
+            "C": "facial hairs",
+            "D": "enlarged breast"
+          },
+          "correct_answer": "C",
+          "explanation": "Male secondary sexual characteristics (e.g. facial hair/beard) are triggered by genes on the Y chromosome."
+        },
+        {
+          "question_number": 115,
+          "exam_reference": "2003:Q45",
+          "question": "An argument against Lamarck's theory of evolution is that",
+          "has_diagram": false,
+          "options": {
+            "A": "disused part is dropped off in the offspring",
+            "B": "disuse of body part cannot weaken the part",
+            "C": "acquired traits cannot be passed onto the offspring",
+            "D": "traits cannot be acquired through constant use of body parts"
+          },
+          "correct_answer": "C",
+          "explanation": "Somatic traits acquired during an organism's lifetime do not alter germ-line DNA and are not inherited."
+        },
+        {
+          "question_number": 116,
+          "exam_reference": "2003:Q49",
+          "question": "Which of the following requires the use of carbon dating to prove that evolution has occurred?",
+          "has_diagram": false,
+          "options": {
+            "A": "Biochemical similarities",
+            "B": "Molecular records",
+            "C": "Comparative anatomy",
+            "D": "Fossil records"
+          },
+          "correct_answer": "D",
+          "explanation": "Radiometric/carbon dating determines the age of fossils and rocks."
+        },
+        {
+          "question_number": 117,
+          "exam_reference": "2004:Q42",
+          "question": "Paternity disputes can most accurately be resolved through the use of",
+          "has_diagram": false,
+          "options": {
+            "A": "fingerprinting",
+            "B": "blood group typing",
+            "C": "DNA testing",
+            "D": "tongue-rolling"
+          },
+          "correct_answer": "C",
+          "explanation": "DNA profiling/testing provides definitive biological paternity identification."
+        },
+        {
+          "question_number": 118,
+          "exam_reference": "2004:Q43",
+          "question": "In a Mendelian cross of red and white varieties of the four o'clock plant, the F₁ generation expressed incomplete dominance by having flowers which are",
+          "has_diagram": false,
+          "options": {
+            "A": "white",
+            "B": "red",
+            "C": "pink",
+            "D": "multi-coloured"
+          },
+          "correct_answer": "C",
+          "explanation": "Red × white -> pink (incomplete dominance)."
+        },
+        {
+          "question_number": 119,
+          "exam_reference": "2004:Q44",
+          "question": "Identical twins inherit their genes from",
+          "has_diagram": false,
+          "options": {
+            "A": "different eggs and sperms",
+            "B": "the same egg and sperm",
+            "C": "two eggs and a sperm",
+            "D": "one egg and two sperms"
+          },
+          "correct_answer": "B",
+          "explanation": "Monozygotic twins develop from a single fertilized egg (one ovum + one sperm)."
+        },
+        {
+          "question_number": 120,
+          "exam_reference": "2004:Q45",
+          "question": "Sex-linked genes are located on",
+          "has_diagram": false,
+          "options": {
+            "A": "Y chromosomes",
+            "B": "X chromosomes and Y chromosomes",
+            "C": "homologous chromosomes",
+            "D": "X chromosomes"
+          },
+          "correct_answer": "D",
+          "explanation": "Most sex-linked genes (e.g. haemophilia, colour blindness) are carried on the X chromosome."
+        },
+        {
+          "question_number": 121,
+          "exam_reference": "2004:Q50",
+          "question": "Evidence of the relationship between living organisms and their extinct relatives can best be obtained from",
+          "has_diagram": false,
+          "options": {
+            "A": "embryology",
+            "B": "comparative anatomy",
+            "C": "comparative physiology",
+            "D": "paleontology"
+          },
+          "correct_answer": "D",
+          "explanation": "Paleontology is the study of fossilized remains of extinct organisms."
+        },
+        {
+          "question_number": 122,
+          "exam_reference": "2005:Q44",
+          "question": "Which of the following is the best explanation for a child who is phenotypically short and born of two tall parents?",
+          "has_diagram": false,
+          "options": {
+            "A": "The father possesses a gene for shortness",
+            "B": "The mother possesses a gene for shortness",
+            "C": "Nature makes the child short",
+            "D": "Both parents possess genes for shortness"
+          },
+          "correct_answer": "D",
+          "explanation": "Both tall parents are heterozygous (Tt), each passing a recessive 't' allele to produce a short (tt) child."
+        },
+        {
+          "question_number": 123,
+          "exam_reference": "2005:Q45",
+          "question": "A yellow maize is crossed with a white maize and the first filial generation produces yellow maize only. The white trait is said to exhibit",
+          "has_diagram": false,
+          "options": {
+            "A": "dominance",
+            "B": "recessiveness",
+            "C": "codominance",
+            "D": "incomplete dominance"
+          },
+          "correct_answer": "B",
+          "explanation": "The white trait is masked by dominant yellow -> recessiveness."
+        },
+        {
+          "question_number": 124,
+          "exam_reference": "2005:Q50",
+          "question": "Evidence of a common ancestry for fishes, amphibians, reptiles, birds and mammals is the",
+          "has_diagram": false,
+          "options": {
+            "A": "possession of wings by birds and bats",
+            "B": "cold-bloodedness of fishes, amphibians and reptiles",
+            "C": "presence of gill clefts in vertebrate embryos",
+            "D": "possession of scales by fishes and reptiles"
+          },
+          "correct_answer": "C",
+          "explanation": "Embryonic gill clefts/slits across all vertebrate classes."
+        },
+        {
+          "question_number": 125,
+          "exam_reference": "2006:Q18",
+          "question": "Identical twins Hassan and Hussain differ in height and weight. This is probably because",
+          "has_diagram": false,
+          "options": {
+            "A": "Hassan inherits genes for tallness and fatness from the father",
+            "B": "they have dissimilar genotypes",
+            "C": "Hussain is endowed with genes for shortness and thinness",
+            "D": "they are raised in different environments"
+          },
+          "correct_answer": "D",
+          "explanation": "Identical twins have identical genotypes, so phenotypic differences arise from environmental factors (e.g. nutrition)."
+        },
+        {
+          "question_number": 126,
+          "exam_reference": "2006:Q19",
+          "question": "The two normal types of sex chromosomes in humans are",
+          "has_diagram": false,
+          "options": {
+            "A": "XXY and XYY",
+            "B": "XX and XYY",
+            "C": "XY and XXY",
+            "D": "XX and XY"
+          },
+          "correct_answer": "D",
+          "explanation": "Normal human females are XX and males are XY (book prints 'XX and YY' by typo in D)."
+        },
+        {
+          "question_number": 127,
+          "exam_reference": "2006:Q20",
+          "question": "Use the double-helix diagram above to answer questions 127 and 128. The diagram represents the structure of",
+          "has_diagram": true,
+          "diagram_description": "DNA double helix diagram with horizontal rungs (base pairs) labelled I.",
+          "options": {
+            "A": "proteins",
+            "B": "chromosomes",
+            "C": "RNA",
+            "D": "DNA"
+          },
+          "correct_answer": "D",
+          "explanation": "Double-helical structure of DNA (Watson and Crick model)."
+        },
+        {
+          "question_number": 128,
+          "exam_reference": "2006:Q21",
+          "question": "The part labelled I represents the",
+          "has_diagram": true,
+          "diagram_description": "Same DNA double helix diagram as Q127.",
+          "options": {
+            "A": "base pairs",
+            "B": "ribose sugar",
+            "C": "phosphate linkage",
+            "D": "deoxyribose sugar"
+          },
+          "correct_answer": "A",
+          "explanation": "I points to the complementary nitrogenous base pairs (A-T, G-C) linked by hydrogen bonds."
+        },
+        {
+          "question_number": 129,
+          "exam_reference": "2006:Q22",
+          "question": "One advantage of variation in a species population is that individuals",
+          "has_diagram": false,
+          "options": {
+            "A": "with favoured traits become dominant",
+            "B": "easily reach their reproductive age",
+            "C": "are easily recognized by mates",
+            "D": "are better adapted to changes"
+          },
+          "correct_answer": "D",
+          "explanation": "Genetic variation enables some individuals to survive and adapt when environmental conditions change."
+        },
+        {
+          "question_number": 130,
+          "exam_reference": "2006:Q23",
+          "question": "Mendel's second law of inheritance states that",
+          "has_diagram": false,
+          "options": {
+            "A": "alleles combine randomly",
+            "B": "alleles segregate independently",
+            "C": "alleles separate predictably",
+            "D": "chromosomes segregate independently"
+          },
+          "correct_answer": "B",
+          "explanation": "Law of Independent Assortment: alleles of different traits segregate independently during gamete formation."
+        },
+        {
+          "question_number": 131,
+          "exam_reference": "2006:Q24",
+          "question": "Use the giraffe evolution diagram above to answer questions 131 and 132. The change in the length of the necks of the giraffes shown was brought about by",
+          "has_diagram": true,
+          "diagram_description": "Diagram comparing ancestral short-necked giraffes with new-generation long-necked giraffes browsing tall trees.",
+          "options": {
+            "A": "geographical isolation",
+            "B": "predation",
+            "C": "symbiosis",
+            "D": "natural selection"
+          },
+          "correct_answer": "D",
+          "explanation": "Natural selection favoured longer-necked giraffes that could reach higher foliage."
+        },
+        {
+          "question_number": 132,
+          "exam_reference": "2006:Q25",
+          "question": "The variation illustrated is",
+          "has_diagram": true,
+          "diagram_description": "Same giraffe neck evolution diagram as Q131.",
+          "options": {
+            "A": "discontinuous",
+            "B": "morphological",
+            "C": "physiological",
+            "D": "biochemical"
+          },
+          "correct_answer": "B",
+          "explanation": "Neck length is a structural/morphological variation."
+        },
+        {
+          "question_number": 133,
+          "exam_reference": "2006:Q34",
+          "question": "The evidence that supports the advancement of ferns over mosses is derived from",
+          "has_diagram": false,
+          "options": {
+            "A": "comparative anatomy",
+            "B": "molecular records",
+            "C": "biochemical similarities",
+            "D": "physiological records"
+          },
+          "correct_answer": "A",
+          "explanation": "Comparative anatomy shows ferns possess true vascular tissues, roots, stems, and leaves, unlike mosses."
+        },
+        {
+          "question_number": 134,
+          "exam_reference": "2006:Q35",
+          "question": "Which of the following vertebrates has the most simply structured heart?",
+          "has_diagram": false,
+          "options": {
+            "A": "Reptile",
+            "B": "Fish",
+            "C": "Mammal",
+            "D": "Amphibian"
+          },
+          "correct_answer": "B",
+          "explanation": "Fish have a simple 2-chambered heart (1 auricle, 1 ventricle)."
+        },
+        {
+          "question_number": 135,
+          "exam_reference": "2007:Q14",
+          "question": "The theory which supports the view that the large muscles developed by an athlete will be passed on to the offspring was proposed by",
+          "has_diagram": false,
+          "options": {
+            "A": "Lamarck",
+            "B": "Darwin",
+            "C": "Mendel",
+            "D": "Pasteur"
+          },
+          "correct_answer": "A",
+          "explanation": "Lamarck's theory of inheritance of acquired characteristics."
+        },
+        {
+          "question_number": 136,
+          "exam_reference": "2007:Q46",
+          "question": "An accurate identification of a rapist can be carried out by conducting a",
+          "has_diagram": false,
+          "options": {
+            "A": "RNA analysis",
+            "B": "DNA analysis",
+            "C": "blood group test",
+            "D": "behavioural traits test"
+          },
+          "correct_answer": "B",
+          "explanation": "DNA forensic analysis uniquely identifies individuals."
+        },
+        {
+          "question_number": 137,
+          "exam_reference": "2007:Q47",
+          "question": "Use the four-dogs diagram above to answer questions 137 and 138. If the dogs are offspring of a monohybrid cross and the gene G for grey head is dominant over its allele g, the individual whose genotype is likely to be gg is",
+          "has_diagram": true,
+          "diagram_description": "Four dogs labelled I, II (with amputated tail), III (grey head), and IV (non-grey/white head).",
+          "options": {
+            "A": "II",
+            "B": "I",
+            "C": "IV",
+            "D": "III"
+          },
+          "correct_answer": "C",
+          "explanation": "IV has a non-grey head, so it must be homozygous recessive (gg)."
+        },
+        {
+          "question_number": 138,
+          "exam_reference": "2007:Q48",
+          "question": "Which of the following will be true of dog II, which lost its tail in an accident, if it mates with dog III?",
+          "has_diagram": true,
+          "diagram_description": "Same four-dogs diagram as Q137.",
+          "options": {
+            "A": "None of its offspring will be born without a tail",
+            "B": "3/4 of its offspring will be born without tails",
+            "C": "All of its offspring will be born without tails",
+            "D": "1/2 of its offspring will be born without tails"
+          },
+          "correct_answer": "A",
+          "explanation": "Accidental loss of a tail is an acquired trait and is not inherited."
+        },
+        {
+          "question_number": 139,
+          "exam_reference": "2007:Q49",
+          "question": "Which of the following is true of cloning?",
+          "has_diagram": false,
+          "options": {
+            "A": "It is welcomed as an ethically and morally sound science",
+            "B": "Only one cell of the original organism is needed to initiate the process",
+            "C": "The clone is similar to but not exactly like the original organism",
+            "D": "It involves the asexual multiplication of the tissues of the original organism"
+          },
+          "correct_answer": "B",
+          "explanation": "Cloning can initiate a genetically identical organism from a single somatic cell."
+        },
+        {
+          "question_number": 140,
+          "exam_reference": "2007:Q50",
+          "question": "An example of a sex-linked trait is the",
+          "has_diagram": false,
+          "options": {
+            "A": "ability to grow long hair in females",
+            "B": "colour of the skin in humans",
+            "C": "ability to roll the tongue",
+            "D": "possession of facial hair in adult humans"
+          },
+          "correct_answer": "D",
+          "explanation": "Book key prints A (long hair) while D (facial hair in adult males) is Y-linked/sex-influenced."
+        },
+        {
+          "question_number": 141,
+          "exam_reference": "2008:Q40",
+          "question": "Which of the following is a major cause of variation among organisms?",
+          "has_diagram": false,
+          "options": {
+            "A": "Inbreeding",
+            "B": "Backcrossing",
+            "C": "Sexual reproduction",
+            "D": "Gene dominance"
+          },
+          "correct_answer": "C",
+          "explanation": "Sexual reproduction introduces variation via crossing-over, independent assortment, and random fertilization."
+        },
+        {
+          "question_number": 142,
+          "exam_reference": "2008:Q41",
+          "question": "The Rhesus factor of blood was first identified in a category of",
+          "has_diagram": false,
+          "options": {
+            "A": "monkeys",
+            "B": "human females",
+            "C": "human males",
+            "D": "chimpanzees"
+          },
+          "correct_answer": "A",
+          "explanation": "First discovered in Rhesus macaque monkeys."
+        },
+        {
+          "question_number": 143,
+          "exam_reference": "2008:Q42",
+          "question": "Use the genetic cross diagram above (Tt × Tt) to answer questions 143 and 144. Which of the four offspring of the cross will be short if T (tallness) is dominant to t?",
+          "has_diagram": true,
+          "diagram_description": "Genetic cross diagram of Tt × Tt producing offspring I (TT), II (Tt), III (Tt), and IV (tt).",
+          "options": {
+            "A": "I",
+            "B": "II",
+            "C": "III",
+            "D": "IV"
+          },
+          "correct_answer": "D",
+          "explanation": "IV (tt) is homozygous recessive and phenotypically short."
+        },
+        {
+          "question_number": 144,
+          "exam_reference": "2008:Q43",
+          "question": "The genotypic ratio of the offspring of the cross is",
+          "has_diagram": true,
+          "diagram_description": "Same genetic cross diagram as Q143.",
+          "options": {
+            "A": "1:2",
+            "B": "1:2:1",
+            "C": "1:1:1:1",
+            "D": "3:1"
+          },
+          "correct_answer": "B",
+          "explanation": "1 TT : 2 Tt : 1 tt = 1:2:1."
+        },
+        {
+          "question_number": 145,
+          "exam_reference": "2008:Q44",
+          "question": "Genetically modified food products have not become universally accepted because",
+          "has_diagram": false,
+          "options": {
+            "A": "they are not as tasty as others produced by conventional means",
+            "B": "they are usually costlier than others produced by conventional means",
+            "C": "their effects on human consumers are not yet fully understood",
+            "D": "the technology can be applied only in developed countries"
+          },
+          "correct_answer": "C",
+          "explanation": "Public concern persists over potential long-term health and ecological effects."
+        },
+        {
+          "question_number": 146,
+          "exam_reference": "2008:Q49",
+          "question": "Which of the following is the most advanced evolutionary development in plants?",
+          "has_diagram": false,
+          "options": {
+            "A": "Possession of unicellular structures",
+            "B": "Development of flowers",
+            "C": "Dispersal of spores",
+            "D": "Development of secondary thickening"
+          },
+          "correct_answer": "B",
+          "explanation": "Flowering plants (angiosperms) represent the pinnacle of plant evolution."
+        },
+        {
+          "question_number": 147,
+          "exam_reference": "2008:Q50",
+          "question": "The natural process that produces adaptive evolutionary changes is",
+          "has_diagram": false,
+          "options": {
+            "A": "mutation",
+            "B": "gene flow",
+            "C": "genetic drift",
+            "D": "natural selection"
+          },
+          "correct_answer": "D",
+          "explanation": "Natural selection."
+        },
+        {
+          "question_number": 148,
+          "exam_reference": "2009:Q39",
+          "question": "The uniqueness of an individual organism in a population is accounted for by",
+          "has_diagram": false,
+          "options": {
+            "A": "evolution",
+            "B": "variation",
+            "C": "adaptation",
+            "D": "mutation"
+          },
+          "correct_answer": "B",
+          "explanation": "Variation ensures no two individuals (except identical twins) are exactly alike."
+        },
+        {
+          "question_number": 149,
+          "exam_reference": "2009:Q40",
+          "question": "A phenotypic character with intermediate forms that can be graded from one extreme to the other is referred to as",
+          "has_diagram": false,
+          "options": {
+            "A": "discontinuous variation",
+            "B": "continuous variation",
+            "C": "a mutant",
+            "D": "a genome"
+          },
+          "correct_answer": "B",
+          "explanation": "Continuous variation."
+        },
+        {
+          "question_number": 150,
+          "exam_reference": "2009:Q41",
+          "question": "A farmer's assumption that the seed from a good harvest will produce a good yield is explained by the theory of",
+          "has_diagram": false,
+          "options": {
+            "A": "evolution",
+            "B": "adaptation",
+            "C": "variation",
+            "D": "heredity"
+          },
+          "correct_answer": "D",
+          "explanation": "Heredity (transmission of parental traits to offspring)."
+        },
+        {
+          "question_number": 151,
+          "exam_reference": "2009:Q42",
+          "question": "In Mendelian inheritance, discontinuous characters are controlled by the",
+          "has_diagram": false,
+          "options": {
+            "A": "centromeres",
+            "B": "alleles",
+            "C": "chromosomes",
+            "D": "chromatids"
+          },
+          "correct_answer": "B",
+          "explanation": "Single-factor discontinuous traits are controlled by a pair of alleles."
+        },
+        {
+          "question_number": 152,
+          "exam_reference": "2009:Q43",
+          "question": "A woman with the ability to roll her tongue (Tt) marries a man who cannot roll his tongue (tt). What is the probability of each of their children being a tongue roller?",
+          "has_diagram": false,
+          "options": {
+            "A": "100%",
+            "B": "75%",
+            "C": "50%",
+            "D": "25%"
+          },
+          "correct_answer": "C",
+          "explanation": "Tt × tt -> 2 Tt : 2 tt = 50%."
+        },
+        {
+          "question_number": 153,
+          "exam_reference": "2009:Q44",
+          "question": "A health condition that is known to have resulted from gene mutation is",
+          "has_diagram": false,
+          "options": {
+            "A": "haemophilia",
+            "B": "colour blindness",
+            "C": "sickle-cell anaemia",
+            "D": "anaemia"
+          },
+          "correct_answer": "C",
+          "explanation": "Point mutation substituting valine for glutamic acid in haemoglobin causes sickle-cell anaemia."
+        },
+        {
+          "question_number": 154,
+          "exam_reference": "2009:Q50",
+          "question": "According to Darwin, the driving force behind evolutionary change is",
+          "has_diagram": false,
+          "options": {
+            "A": "natural selection",
+            "B": "genetic drift",
+            "C": "mutation",
+            "D": "gene flow"
+          },
+          "correct_answer": "A",
+          "explanation": "Natural selection."
+        },
+        {
+          "question_number": 155,
+          "exam_reference": "2010:Q41",
+          "question": "A dilute solution of phenylthiocarbamide (PTC) tastes bitter to some people and is tasteless to others. This is an example of",
+          "has_diagram": false,
+          "options": {
+            "A": "discontinuous variation",
+            "B": "morphological variation",
+            "C": "continuous variation",
+            "D": "taste bud variation"
+          },
+          "correct_answer": "A",
+          "explanation": "PTC tasting (taster vs non-taster) is discontinuous physiological variation."
+        },
+        {
+          "question_number": 156,
+          "exam_reference": "2010:Q45",
+          "question": "A pair of genes that control a trait is referred to as",
+          "has_diagram": false,
+          "options": {
+            "A": "recessive",
+            "B": "dominant",
+            "C": "a hybrid",
+            "D": "an allele"
+          },
+          "correct_answer": "D",
+          "explanation": "Alleles (allelomorphic pair)."
+        },
+        {
+          "question_number": 157,
+          "exam_reference": "2010:Q46",
+          "question": "The chromosome number of a cell before and after the process of meiosis is conventionally represented as",
+          "has_diagram": false,
+          "options": {
+            "A": "n -> n",
+            "B": "n -> 2n",
+            "C": "2n -> n",
+            "D": "2n -> 2n"
+          },
+          "correct_answer": "C",
+          "explanation": "Meiosis is reduction division: diploid (2n) -> haploid (n)."
+        },
+        {
+          "question_number": 158,
+          "exam_reference": "2010:Q47",
+          "question": "If both parents are heterozygous for a trait, the probability that an offspring will be recessive for that trait is",
+          "has_diagram": false,
+          "options": {
+            "A": "1/2",
+            "B": "1/4",
+            "C": "1",
+            "D": "3/4"
+          },
+          "correct_answer": "B",
+          "explanation": "1/4 (25%)."
+        },
+        {
+          "question_number": 159,
+          "exam_reference": "2010:Q48",
+          "question": "At what stage in the life history of a mammal is the sex of an individual set?",
+          "has_diagram": false,
+          "options": {
+            "A": "At puberty",
+            "B": "At birth",
+            "C": "At conception",
+            "D": "At adolescence"
+          },
+          "correct_answer": "C",
+          "explanation": "At conception (fertilization)."
+        },
+        {
+          "question_number": 160,
+          "exam_reference": "2010:Q50",
+          "question": "The flippers of a whale and the fins of a fish are examples of",
+          "has_diagram": false,
+          "options": {
+            "A": "coevolution",
+            "B": "continuous variation",
+            "C": "convergent evolution",
+            "D": "divergent evolution"
+          },
+          "correct_answer": "C",
+          "explanation": "Unrelated ancestors evolving similar structures in the same aquatic environment -> convergent evolution."
+        },
+        {
+          "question_number": 161,
+          "exam_reference": "2011:Q42",
+          "question": "The inheritable characters that are determined by a gene located only on the X-chromosome are",
+          "has_diagram": false,
+          "options": {
+            "A": "homozygous",
+            "B": "dominant",
+            "C": "recessive",
+            "D": "sex-linked"
+          },
+          "correct_answer": "D",
+          "explanation": "Sex-linked characters."
+        },
+        {
+          "question_number": 162,
+          "exam_reference": "2011:Q43",
+          "question": "If the cross of a red-flowered plant with a white-flowered plant produces a pink-flowered plant, it is an example of",
+          "has_diagram": false,
+          "options": {
+            "A": "mutation",
+            "B": "linkage",
+            "C": "codominance",
+            "D": "incomplete dominance"
+          },
+          "correct_answer": "D",
+          "explanation": "Incomplete dominance."
+        },
+        {
+          "question_number": 163,
+          "exam_reference": "2011:Q44",
+          "question": "Which of the following theories was NOT considered by Darwin in his evolutionary theory?",
+          "has_diagram": false,
+          "options": {
+            "A": "Use and disuse",
+            "B": "Competition",
+            "C": "Variation",
+            "D": "Survival of the fittest"
+          },
+          "correct_answer": "A",
+          "explanation": "Use and disuse was Lamarck's theory, not Darwin's."
+        },
+        {
+          "question_number": 164,
+          "exam_reference": "2011:Q45",
+          "question": "The crossing of individuals of the same species with different genetic characters is",
+          "has_diagram": false,
+          "options": {
+            "A": "non-disjunction",
+            "B": "inbreeding",
+            "C": "cross-breeding",
+            "D": "polygenic inheritance"
+          },
+          "correct_answer": "C",
+          "explanation": "Cross-breeding."
+        },
+        {
+          "question_number": 165,
+          "exam_reference": "2011:Q46",
+          "question": "The number of alleles controlling blood groups in humans is",
+          "has_diagram": false,
+          "options": {
+            "A": "5",
+            "B": "2",
+            "C": "3",
+            "D": "4"
+          },
+          "correct_answer": "C",
+          "explanation": "3 alleles: Iᴬ, Iᴮ, Iᴼ."
+        },
+        {
+          "question_number": 166,
+          "exam_reference": "2011:Q47",
+          "question": "During blood transfusion, agglutination may occur as a result of the reaction between",
+          "has_diagram": false,
+          "options": {
+            "A": "two different antibodies",
+            "B": "similar antigens and antibodies",
+            "C": "contrasting antigens and antibodies",
+            "D": "two different antigens"
+          },
+          "correct_answer": "B",
+          "explanation": "Matching/similar antigen and antibody (e.g. Antigen A + Anti-A)."
+        },
+        {
+          "question_number": 167,
+          "exam_reference": "2011:Q48",
+          "question": "The fallacy in Lamarck's evolutionary theory was the assumption that",
+          "has_diagram": false,
+          "options": {
+            "A": "acquired traits are seldom formed",
+            "B": "traits are acquired through the use of body parts",
+            "C": "traits are acquired through disuse of body parts",
+            "D": "acquired traits are heritable"
+          },
+          "correct_answer": "D",
+          "explanation": "Acquired somatic traits are not heritable."
+        },
+        {
+          "question_number": 168,
+          "exam_reference": "2011:Q50",
+          "question": "The wings of a bat and those of a bird are examples of",
+          "has_diagram": false,
+          "options": {
+            "A": "continuous variation",
+            "B": "divergent evolution",
+            "C": "convergent evolution",
+            "D": "coevolution"
+          },
+          "correct_answer": "C",
+          "explanation": "Convergent evolution (analogous structures evolved independently for flight)."
+        },
+        {
+          "question_number": 169,
+          "exam_reference": "2012:Q38",
+          "question": "Use the cassava height frequency graph above to answer questions 169 and 170. The graph illustrates",
+          "has_diagram": true,
+          "diagram_description": "Bell-shaped normal distribution curve of Frequency vs Height of cassava in metres (1.0m to 2.0m, peaking at 1.6m).",
+          "options": {
+            "A": "the highest frequency for height of 2 metres",
+            "B": "a discontinuously varying character",
+            "C": "a continuously varying character",
+            "D": "total yield in a cassava farm"
+          },
+          "correct_answer": "C",
+          "explanation": "A smooth bell-shaped curve with intermediates from 1.0m to 2.0m illustrates continuous variation."
+        },
+        {
+          "question_number": 170,
+          "exam_reference": "2012:Q39",
+          "question": "The largest number of cassava plants has an approximate height of",
+          "has_diagram": true,
+          "diagram_description": "Same cassava height frequency graph as Q169.",
+          "options": {
+            "A": "1.4m",
+            "B": "1.6m",
+            "C": "1.8m",
+            "D": "2.0m"
+          },
+          "correct_answer": "B",
+          "explanation": "The peak frequency occurs at 1.6m."
+        },
+        {
+          "question_number": 171,
+          "exam_reference": "2012:Q40",
+          "question": "Which of the following is true in blood transfusion?",
+          "has_diagram": false,
+          "options": {
+            "A": "A person of blood group AB can donate blood only to another person of blood group AB",
+            "B": "Persons of blood groups A and B can donate or receive blood from each other",
+            "C": "A person of blood group AB can receive blood only from persons of blood group A or B",
+            "D": "A person of blood group O can donate only to a person of blood group O"
+          },
+          "correct_answer": "A",
+          "explanation": "Group AB RBCs carry both A and B antigens, so AB can donate only to AB."
+        },
+        {
+          "question_number": 172,
+          "exam_reference": "2012:Q41",
+          "question": "A yellow maize is planted and all the fruits obtained are of yellow seeds. When they are cross-bred, yellow seeds and white seeds are obtained in a ratio 3:1. The yellow seed is said to be",
+          "has_diagram": false,
+          "options": {
+            "A": "non-heritable",
+            "B": "sex-linked",
+            "C": "a recessive trait",
+            "D": "a dominant trait"
+          },
+          "correct_answer": "D",
+          "explanation": "Yellow masked white in F₁ and appeared in 3:1 ratio in F₂ -> dominant trait."
+        },
+        {
+          "question_number": 173,
+          "exam_reference": "2012:Q42",
+          "question": "When a colour-blind man marries a carrier woman, what is the probability of their offspring being colour blind?",
+          "has_diagram": false,
+          "options": {
+            "A": "25%",
+            "B": "50%",
+            "C": "75%",
+            "D": "100%"
+          },
+          "correct_answer": "B",
+          "explanation": "XⁿY × XᴺXⁿ -> XᴺXⁿ, XⁿXⁿ (colour-blind), XᴺY, XⁿY (colour-blind) = 2/4 = 50%."
+        },
+        {
+          "question_number": 174,
+          "exam_reference": "2012:Q43",
+          "question": "The correct base pairing for DNA is",
+          "has_diagram": false,
+          "options": {
+            "A": "adenine - thymine and guanine - cytosine",
+            "B": "adenine - guanine and thymine - cytosine",
+            "C": "adenine - cytosine and guanine - thymine",
+            "D": "adenine - adenine and cytosine - cytosine"
+          },
+          "correct_answer": "A",
+          "explanation": "A-T and G-C."
+        },
+        {
+          "question_number": 175,
+          "exam_reference": "2012:Q49",
+          "question": "The use and disuse of body parts and the inheritance of acquired traits were used to explain",
+          "has_diagram": false,
+          "options": {
+            "A": "Darwin's theory",
+            "B": "Lamarck's theory",
+            "C": "genetic drift",
+            "D": "gene flow"
+          },
+          "correct_answer": "B",
+          "explanation": "Lamarck's theory."
+        },
+        {
+          "question_number": 176,
+          "exam_reference": "2012:Q50",
+          "question": "From the study of Galapagos finches, Darwin derived his theory of evolution from",
+          "has_diagram": false,
+          "options": {
+            "A": "comparative anatomy",
+            "B": "comparative physiology",
+            "C": "fossil remains",
+            "D": "comparative embryology"
+          },
+          "correct_answer": "A",
+          "explanation": "Comparative anatomy of beak shapes and sizes adapted to different diets."
+        },
+        {
+          "question_number": 177,
+          "exam_reference": "2013:Q44",
+          "question": "To which blood group do universal recipients belong?",
+          "has_diagram": false,
+          "options": {
+            "A": "A",
+            "B": "O",
+            "C": "AB",
+            "D": "B"
+          },
+          "correct_answer": "C",
+          "explanation": "Group AB."
+        },
+        {
+          "question_number": 178,
+          "exam_reference": "2013:Q45",
+          "question": "The clumping together of red blood cells is",
+          "has_diagram": false,
+          "options": {
+            "A": "fusion",
+            "B": "transfusion",
+            "C": "compatibility",
+            "D": "agglutination"
+          },
+          "correct_answer": "D",
+          "explanation": "Agglutination."
+        },
+        {
+          "question_number": 179,
+          "exam_reference": "2014:Q28",
+          "question": "The genetic make-up of an organism is described as",
+          "has_diagram": false,
+          "options": {
+            "A": "allele",
+            "B": "chromosome",
+            "C": "phenotype",
+            "D": "genotype"
+          },
+          "correct_answer": "D",
+          "explanation": "Genotype."
+        },
+        {
+          "question_number": 180,
+          "exam_reference": "2014:Q42",
+          "question": "Whorls, arches, loops and compounds are types of variation in",
+          "has_diagram": false,
+          "options": {
+            "A": "eye colour",
+            "B": "fingerprints",
+            "C": "hair colour",
+            "D": "blood group"
+          },
+          "correct_answer": "B",
+          "explanation": "Human fingerprints fall into four discontinuous pattern classes: whorls, arches, loops, and compounds."
+        },
+        {
+          "question_number": 181,
+          "exam_reference": "2014:Q43",
+          "question": "Whorls, arches, loops and compounds are types of variation in",
+          "has_diagram": false,
+          "options": {
+            "A": "eye colour",
+            "B": "fingerprints",
+            "C": "hair colour",
+            "D": "blood group"
+          },
+          "correct_answer": "B",
+          "explanation": "Duplicate of Q180 in booklet (fingerprints)."
+        },
+        {
+          "question_number": 182,
+          "exam_reference": "2014:Q45",
+          "question": "One of the advantages of outbreeding is",
+          "has_diagram": false,
+          "options": {
+            "A": "pest tolerance",
+            "B": "disease tolerance",
+            "C": "fast growth",
+            "D": "tall height"
+          },
+          "correct_answer": "C",
+          "explanation": "Outbreeding produces hybrid vigour (heterosis), leading to fast growth, early maturity, and disease resistance (book key: C)."
+        },
+        {
+          "question_number": 183,
+          "exam_reference": "2014:Q46",
+          "question": "An individual with blood group AB can receive blood from those in blood group(s)",
+          "has_diagram": false,
+          "options": {
+            "A": "A, B, AB and O",
+            "B": "A, AB and O only",
+            "C": "AB only",
+            "D": "A and B only"
+          },
+          "correct_answer": "A",
+          "explanation": "AB is the universal recipient."
+        },
+        {
+          "question_number": 184,
+          "exam_reference": "2014:Q49",
+          "question": "All living organisms are constantly involved in a struggle for existence. This was proposed by",
+          "has_diagram": false,
+          "options": {
+            "A": "Morgan",
+            "B": "Darwin",
+            "C": "Lamarck",
+            "D": "Wallace"
+          },
+          "correct_answer": "B",
+          "explanation": "Charles Darwin."
+        },
+        {
+          "question_number": 185,
+          "exam_reference": "2014:Q50",
+          "question": "Adaptive radiation is illustrated in",
+          "has_diagram": false,
+          "options": {
+            "A": "modified insect mouthparts",
+            "B": "dentition in mammals",
+            "C": "wings in birds and bats",
+            "D": "appendages in insects"
+          },
+          "correct_answer": "A",
+          "explanation": "Modified insect mouthparts (and Darwin's finches) illustrate divergent adaptive radiation from a common ancestral plan."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3898 @@
+{
+  "book": "Jamb Series Remix - Past Questions and Answers on Biology",
+  "author": "Sam O. Adedara",
+  "part": 2,
+  "part_title": "(Chapters 5–9)",
+  "chapters_included": [
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "total_chapters": 5,
+  "total_questions": 266,
+  "chapters": [
+    {
+      "chapter": 5,
+      "title": "CLASSIFICATION III: HIGHER PLANTS - SPERMATOPHYTA",
+      "total_questions": 63,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "1978:Q35",
+          "question": "Use the figure above (section of a leaf) to answer questions 1 to 3. The number shown as 8 refers to",
+          "has_diagram": true,
+          "diagram_description": "Transverse section of a leaf with labels 1 (cuticle), 2 (upper epidermis), 3 (palisade mesophyll), 4–6 (spongy mesophyll), 7 (lower epidermis), 8 (guard cell), 9 (stoma).",
+          "options": {
+            "A": "upper epidermis",
+            "B": "cuticle",
+            "C": "stoma",
+            "D": "guard cell",
+            "E": "lower epidermis"
+          },
+          "correct_answer": "D",
+          "explanation": "8 points to the guard cell flanking the stoma (9)."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "1978:Q36",
+          "question": "The structure responsible for trapping the sun's energy during photosynthesis is",
+          "has_diagram": true,
+          "diagram_description": "Same leaf transverse section diagram as Q1.",
+          "options": {
+            "A": "5",
+            "B": "6",
+            "C": "3",
+            "D": "2",
+            "E": "8"
+          },
+          "correct_answer": "C",
+          "explanation": "3 is the palisade mesophyll layer, the main site of photosynthesis."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "1978:Q37",
+          "question": "Which of these plays no role in photosynthesis?",
+          "has_diagram": true,
+          "diagram_description": "Same leaf transverse section diagram as Q1.",
+          "options": {
+            "A": "9",
+            "B": "8",
+            "C": "5",
+            "D": "2",
+            "E": "3"
+          },
+          "correct_answer": "D",
+          "explanation": "2 is the upper epidermis, which contains no chloroplasts."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "1979:Q36",
+          "question": "In the above diagram (Fig. 1), the cell which controls the opening and closing of the stomatal pore is",
+          "has_diagram": true,
+          "diagram_description": "Leaf section diagram with numbered cells 1–5 (5: guard cell).",
+          "options": {
+            "A": "1",
+            "B": "2",
+            "C": "3",
+            "D": "4",
+            "E": "5"
+          },
+          "correct_answer": "E",
+          "explanation": "Guard cells (5) become turgid to open the stoma and flaccid to close it."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "1979:Q46",
+          "question": "Root hairs have their origin from",
+          "has_diagram": false,
+          "options": {
+            "A": "endodermis",
+            "B": "pericycle",
+            "C": "cortex",
+            "D": "epidermis",
+            "E": "xylem"
+          },
+          "correct_answer": "D",
+          "explanation": "Root hairs grow out from the epidermal (piliferous) layer of young roots."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "1979:Q49",
+          "question": "One significant difference between roots and stems is that",
+          "has_diagram": false,
+          "options": {
+            "A": "branch roots originate in the pericycle while branch stems do not",
+            "B": "stems are always above the ground while roots are always below the ground",
+            "C": "stems are positively geotropic while roots are negatively geotropic",
+            "D": "stems are sometimes used for storage while roots are never so used",
+            "E": "stems grow in both length and circumference while roots grow only in length"
+          },
+          "correct_answer": "A",
+          "explanation": "Lateral (branch) roots arise endogenously from the pericycle; branch stems arise exogenously from axillary buds."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "1981:Q10",
+          "question": "Which of the labelled tissues in Fig. 3 (T.S. Herbaceous Stem) is responsible for the transport of mineral salts and water in a living plant?",
+          "has_diagram": true,
+          "diagram_description": "Transverse section of a herbaceous dicot stem with labels 1–5 (3: xylem, 4: phloem).",
+          "options": {
+            "A": "1",
+            "B": "2",
+            "C": "3",
+            "D": "4",
+            "E": "5"
+          },
+          "correct_answer": "C",
+          "explanation": "3 is the xylem (located nearer the centre than phloem 4), which conducts water and mineral salts."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "1982:Q28",
+          "question": "Which of the following tissues are made up of dead cells?",
+          "has_diagram": false,
+          "options": {
+            "A": "Meristematic",
+            "B": "Xylem tissues",
+            "C": "Cambium",
+            "D": "Mesophyll",
+            "E": "Palisade"
+          },
+          "correct_answer": "B",
+          "explanation": "Xylem vessels, tracheids, and fibres consist of dead, lignified cells."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "1983:Q1",
+          "question": "Root hairs are developed from the",
+          "has_diagram": false,
+          "options": {
+            "A": "root apex",
+            "B": "epidermis of roots",
+            "C": "vascular bundles",
+            "D": "endodermis",
+            "E": "pericycle"
+          },
+          "correct_answer": "B",
+          "explanation": "Root hairs develop from the epidermis (piliferous layer)."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "1983:Q2",
+          "question": "Use Fig. 1 (cross-section of a part of a dicot plant) to answer questions 10–12. Which of the following features can be used to identify Fig. 1?",
+          "has_diagram": true,
+          "diagram_description": "Cross-section of a dicot root with labels 1 (epidermis), 2 (cortex), 3 (endodermis), 4 (pericycle), 5 (phloem), 6 (cambium), 7 (star-shaped central xylem).",
+          "options": {
+            "A": "Position of 7",
+            "B": "Its circular nature",
+            "C": "Number of 5",
+            "D": "Presence of 3",
+            "E": "Width of 2"
+          },
+          "correct_answer": "A",
+          "explanation": "Central star-shaped xylem (7) obliterating the pith identifies a dicot root."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "1983:Q3",
+          "question": "The main function of 6 is to",
+          "has_diagram": true,
+          "diagram_description": "Same dicot root cross-section as Q10.",
+          "options": {
+            "A": "separate 5 from 7",
+            "B": "produce more of 5 and 7",
+            "C": "produce cork",
+            "D": "translocate water and mineral salt",
+            "E": "conduct carbon dioxide to the other parts"
+          },
+          "correct_answer": "B",
+          "explanation": "6 is the cambium, a meristematic tissue that divides to produce more phloem (5) and xylem (7)."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "1983:Q4",
+          "question": "The main function of 4 is to",
+          "has_diagram": true,
+          "diagram_description": "Same dicot root cross-section as Q10.",
+          "options": {
+            "A": "surround the inner tissues",
+            "B": "produce cork",
+            "C": "produce root hairs",
+            "D": "produce lateral roots",
+            "E": "produce more of 3"
+          },
+          "correct_answer": "D",
+          "explanation": "4 is the pericycle, which gives rise to lateral roots."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "1983:Q5",
+          "question": "In a dicot leaf, guard cells differ from other epidermal cells because they",
+          "has_diagram": false,
+          "options": {
+            "A": "have no definite shape",
+            "B": "lack nuclei",
+            "C": "are smaller",
+            "D": "contain chloroplasts",
+            "E": "lack vacuole"
+          },
+          "correct_answer": "D",
+          "explanation": "Unlike other epidermal cells, guard cells contain chloroplasts."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "1983:Q7",
+          "question": "Herbs differ from shrubs because they",
+          "has_diagram": false,
+          "options": {
+            "A": "do not produce fruits",
+            "B": "are useful to herbalists",
+            "C": "do not become woody",
+            "D": "are only annuals",
+            "E": "are only perennials"
+          },
+          "correct_answer": "C",
+          "explanation": "Herbs have soft, non-woody stems; shrubs have woody stems."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "1983:Q41",
+          "question": "Which of the following is NOT a characteristic of monocot plants?",
+          "has_diagram": false,
+          "options": {
+            "A": "Occurrence of secondary thickening",
+            "B": "Parallel venation",
+            "C": "Scattered vascular bundles",
+            "D": "Floral parts arranged in threes",
+            "E": "Perianth is usually insignificant"
+          },
+          "correct_answer": "A",
+          "explanation": "Monocots lack vascular cambium and generally do not undergo secondary thickening."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "1984:Q27",
+          "question": "Which of the following statements is NOT true of the piliferous layer of a root? It",
+          "has_diagram": false,
+          "options": {
+            "A": "has a very thin cuticle",
+            "B": "is the outermost layer of the cortex",
+            "C": "may bear root hairs",
+            "D": "breaks down as the root ages",
+            "E": "is replaced by cork in old roots"
+          },
+          "correct_answer": "A",
+          "explanation": "The piliferous layer has no cuticle at all so as to facilitate water absorption."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "1985:Q3",
+          "question": "Which of the following is seed bearing?",
+          "has_diagram": false,
+          "options": {
+            "A": "Mosses",
+            "B": "Whistling pine",
+            "C": "Algal filaments",
+            "D": "Liverwort",
+            "E": "Fern fronds"
+          },
+          "correct_answer": "B",
+          "explanation": "Whistling pine is a conifer (gymnosperm, seed-bearing plant)."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "1985:Q11",
+          "question": "In an angiosperm leaf, the xylem is",
+          "has_diagram": false,
+          "options": {
+            "A": "beside the phloem",
+            "B": "surrounded by the phloem",
+            "C": "above the phloem",
+            "D": "around the phloem",
+            "E": "in separate bundles from the phloem"
+          },
+          "correct_answer": "C",
+          "explanation": "In leaf vascular bundles (veins), xylem lies on the upper (adaxial) side, above the phloem."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "1985:Q13",
+          "question": "Which of the following is common to a dicotyledonous stem and a monocotyledonous root?",
+          "has_diagram": false,
+          "options": {
+            "A": "Medullary rays",
+            "B": "Central pith",
+            "C": "Wide cortex",
+            "D": "Narrow cortex",
+            "E": "Pericyclic fibres"
+          },
+          "correct_answer": "B",
+          "explanation": "Both dicot stems and monocot roots possess a wide central pith."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "1986:Q2",
+          "question": "Which of the following pairs are fully adapted to terrestrial life?",
+          "has_diagram": false,
+          "options": {
+            "A": "Ferns and algae",
+            "B": "Ferns and mosses",
+            "C": "Bryophytes and flowering plants",
+            "D": "Flowering plants and conifers"
+          },
+          "correct_answer": "D",
+          "explanation": "Spermatophytes (flowering plants and conifers) do not require water for fertilization and are fully adapted to land."
+        },
+        {
+          "question_number": 21,
+          "exam_reference": "1986:Q4",
+          "question": "Which of the following has cones?",
+          "has_diagram": false,
+          "options": {
+            "A": "Angiosperm",
+            "B": "Gymnosperm",
+            "C": "Pteridophyte",
+            "D": "Bryophyte"
+          },
+          "correct_answer": "B",
+          "explanation": "Gymnosperms (conifers) bear naked seeds in cones."
+        },
+        {
+          "question_number": 22,
+          "exam_reference": "1986:Q13",
+          "question": "The stem differs from the root in having the xylem and phloem strands",
+          "has_diagram": false,
+          "options": {
+            "A": "on the same radii",
+            "B": "scattered",
+            "C": "on alternate radii",
+            "D": "towards the pith"
+          },
+          "correct_answer": "A",
+          "explanation": "In stems, xylem and phloem lie on the same radius (conjoint); in roots, they alternate on different radii."
+        },
+        {
+          "question_number": 23,
+          "exam_reference": "1987:Q15",
+          "question": "The correct sequence of tissues in the anatomy of a young dicotyledonous stem from the inside to the outside is",
+          "has_diagram": false,
+          "options": {
+            "A": "pith, phloem, cambium, xylem, parenchyma, collenchyma and epidermis",
+            "B": "xylem, phloem, cambium, cortex, endodermis, collenchyma and epidermis",
+            "C": "pith, xylem, cambium, phloem, collenchyma, parenchyma and epidermis",
+            "D": "phloem, xylem, cambium, cortex, endodermis, collenchyma and epidermis"
+          },
+          "correct_answer": "C",
+          "explanation": "From inside outwards: pith -> xylem -> cambium -> phloem -> cortex (parenchyma/collenchyma) -> epidermis."
+        },
+        {
+          "question_number": 24,
+          "exam_reference": "1987:Q16",
+          "question": "Secondary thickening is initiated in a dicotyledonous stem by the",
+          "has_diagram": false,
+          "options": {
+            "A": "xylem parenchyma",
+            "B": "secondary phloem",
+            "C": "endodermis",
+            "D": "cambium"
+          },
+          "correct_answer": "D",
+          "explanation": "Vascular cambium divides to produce secondary xylem and phloem."
+        },
+        {
+          "question_number": 25,
+          "exam_reference": "1988:Q16",
+          "question": "Which of the following statements gives the BEST description of bark?",
+          "has_diagram": false,
+          "options": {
+            "A": "Tissues outside the vascular cambium",
+            "B": "Cork-like tissues found only in stems",
+            "C": "Brown tissues never found in primary growth",
+            "D": "Cork-like tissues of old trees"
+          },
+          "correct_answer": "B",
+          "explanation": "Book key: B (noting cork in roots is thin and does not form true bark; botanically bark also refers to tissues outside the vascular cambium)."
+        },
+        {
+          "question_number": 26,
+          "exam_reference": "1988:Q17",
+          "question": "In the transverse section of the leaf of maize, vascular bundles are arranged in",
+          "has_diagram": false,
+          "options": {
+            "A": "a row",
+            "B": "one circle",
+            "C": "alternate positions",
+            "D": "two circles"
+          },
+          "correct_answer": "A",
+          "explanation": "Maize has parallel venation, so in T.S. the veins appear in a row (book key prints B)."
+        },
+        {
+          "question_number": 27,
+          "exam_reference": "1989:Q7",
+          "question": "Double fertilization is a unique feature of",
+          "has_diagram": false,
+          "options": {
+            "A": "angiosperms",
+            "B": "bryophytes",
+            "C": "pteridophytes",
+            "D": "algae"
+          },
+          "correct_answer": "A",
+          "explanation": "Angiosperms uniquely undergo double fertilization (forming diploid zygote + triploid endosperm)."
+        },
+        {
+          "question_number": 28,
+          "exam_reference": "1990:Q8",
+          "question": "Use the figure above to answer questions 28 and 29. The part labelled 3 is the",
+          "has_diagram": true,
+          "diagram_description": "Woody twig diagram with labels 1 (terminal bud), 2 (girdle scar), 3 (axillary bud), 4 & 5 (leaf scars).",
+          "options": {
+            "A": "leaf scar",
+            "B": "lenticel",
+            "C": "axillary bud",
+            "D": "girdle scar"
+          },
+          "correct_answer": "C",
+          "explanation": "3 is the dormant axillary (lateral) bud."
+        },
+        {
+          "question_number": 29,
+          "exam_reference": "1990:Q9",
+          "question": "Which part of the twig produces auxins?",
+          "has_diagram": true,
+          "diagram_description": "Same woody twig diagram as Q28.",
+          "options": {
+            "A": "4",
+            "B": "3",
+            "C": "2",
+            "D": "1"
+          },
+          "correct_answer": "D",
+          "explanation": "1 is the terminal bud (shoot apex), which produces auxins for apical growth."
+        },
+        {
+          "question_number": 30,
+          "exam_reference": "1991:Q3",
+          "question": "Angiosperms and gymnosperms belong to the plant group known as",
+          "has_diagram": false,
+          "options": {
+            "A": "Schizophyta",
+            "B": "Bryophyta",
+            "C": "Pteridophyta",
+            "D": "Spermatophyta"
+          },
+          "correct_answer": "D",
+          "explanation": "Spermatophyta = seed-bearing plants (angiosperms + gymnosperms)."
+        },
+        {
+          "question_number": 31,
+          "exam_reference": "1991:Q7",
+          "question": "To facilitate gaseous exchange, breathing roots have",
+          "has_diagram": false,
+          "options": {
+            "A": "stomata",
+            "B": "mitochondria",
+            "C": "cuticle",
+            "D": "lenticels"
+          },
+          "correct_answer": "D",
+          "explanation": "Pneumatophores (breathing roots of white mangrove) have lenticels for gaseous exchange."
+        },
+        {
+          "question_number": 32,
+          "exam_reference": "1991:Q16",
+          "question": "A wide pith with a ring of conducting tissue is characteristic of the root of",
+          "has_diagram": false,
+          "options": {
+            "A": "sunflower",
+            "B": "maize",
+            "C": "bean",
+            "D": "okra"
+          },
+          "correct_answer": "B",
+          "explanation": "Maize is a monocot; monocot roots have a wide central pith surrounded by a ring of vascular tissues."
+        },
+        {
+          "question_number": 33,
+          "exam_reference": "1991:Q11",
+          "question": "The flow of air and water in or out of the mesophyll layer of a leaf is controlled by the",
+          "has_diagram": false,
+          "options": {
+            "A": "stomata",
+            "B": "lenticels",
+            "C": "air spaces",
+            "D": "guard cells"
+          },
+          "correct_answer": "D",
+          "explanation": "Guard cells regulate the opening and closing of stomata."
+        },
+        {
+          "question_number": 34,
+          "exam_reference": "1992:Q13",
+          "question": "The major site of photosynthesis in the leaf is the",
+          "has_diagram": false,
+          "options": {
+            "A": "palisade parenchyma",
+            "B": "mesophyll parenchyma",
+            "C": "upper epidermis",
+            "D": "lower epidermis"
+          },
+          "correct_answer": "A",
+          "explanation": "Palisade parenchyma (mesophyll) is densely packed with chloroplasts near the upper surface."
+        },
+        {
+          "question_number": 35,
+          "exam_reference": "1993:Q2",
+          "question": "Production of naked seeds is a distinctive feature of the group of plants called",
+          "has_diagram": false,
+          "options": {
+            "A": "grasses",
+            "B": "conifers",
+            "C": "legumes",
+            "D": "palms"
+          },
+          "correct_answer": "B",
+          "explanation": "Conifers (gymnosperms) produce naked seeds in cones."
+        },
+        {
+          "question_number": 36,
+          "exam_reference": "1994:Q11",
+          "question": "Use the diagram above to answer questions 36 and 37. Which of the labelled parts allows for efficient absorption of water and minerals?",
+          "has_diagram": true,
+          "diagram_description": "Root cross-section with labels I, II (endodermis/cortex), III, IV (xylem/root hair).",
+          "options": {
+            "A": "I",
+            "B": "II",
+            "C": "III",
+            "D": "IV"
+          },
+          "correct_answer": "D",
+          "explanation": "Book key: D (IV)."
+        },
+        {
+          "question_number": 37,
+          "exam_reference": "1994:Q12",
+          "question": "Starch is usually stored in the part labelled",
+          "has_diagram": true,
+          "diagram_description": "Same root cross-section as Q36.",
+          "options": {
+            "A": "I",
+            "B": "II",
+            "C": "III",
+            "D": "IV"
+          },
+          "correct_answer": "B",
+          "explanation": "II is the cortex/endodermis (starch sheath) where starch is stored."
+        },
+        {
+          "question_number": 38,
+          "exam_reference": "1995:Q10",
+          "question": "Secondary thickening in dicotyledonous stem is controlled by the",
+          "has_diagram": false,
+          "options": {
+            "A": "xylem",
+            "B": "phloem",
+            "C": "cambium",
+            "D": "pericycle"
+          },
+          "correct_answer": "C",
+          "explanation": "Cambium."
+        },
+        {
+          "question_number": 39,
+          "exam_reference": "1997:Q20",
+          "question": "Stomata pores open when there is",
+          "has_diagram": false,
+          "options": {
+            "A": "an increase in the sugar content of guard cells",
+            "B": "a decrease in the osmotic concentration of guard cells",
+            "C": "a decrease in the sugar content of mesophyll cells",
+            "D": "an increase in the sugar content of mesophyll cells"
+          },
+          "correct_answer": "A",
+          "explanation": "Higher sugar concentration in guard cells increases osmotic pressure, drawing water in so guard cells become turgid and open the pore."
+        },
+        {
+          "question_number": 40,
+          "exam_reference": "1998:Q11",
+          "question": "Which of the following structures is capable of producing more tissues in the stem of a herbaceous flowering plant?",
+          "has_diagram": false,
+          "options": {
+            "A": "Epidermis",
+            "B": "Pericycle",
+            "C": "Xylem",
+            "D": "Cambium"
+          },
+          "correct_answer": "D",
+          "explanation": "Cambium is a meristematic tissue capable of active cell division."
+        },
+        {
+          "question_number": 41,
+          "exam_reference": "2000:Q3",
+          "question": "Which of the following features are all associated with monocots?",
+          "has_diagram": false,
+          "options": {
+            "A": "Fibrous root system, branched network of veins and one seed leaf",
+            "B": "Fibrous root system, two seed leaves and floral parts in threes",
+            "C": "One seed leaf, petals in threes or groups of threes and parallel venation of leaves",
+            "D": "One seed leaf, net-veined leaves and petals in three or multiples of three"
+          },
+          "correct_answer": "C",
+          "explanation": "Monocots have 1 cotyledon, floral parts in multiples of 3, parallel venation, and fibrous roots."
+        },
+        {
+          "question_number": 42,
+          "exam_reference": "2000:Q13",
+          "question": "Peripheral arrangement of vascular tissues in dicots is a characteristic of the internal structure of the",
+          "has_diagram": false,
+          "options": {
+            "A": "leaf",
+            "B": "petiole",
+            "C": "stem",
+            "D": "root"
+          },
+          "correct_answer": "C",
+          "explanation": "In dicot stems, vascular bundles are arranged in a peripheral ring around a wide pith."
+        },
+        {
+          "question_number": 43,
+          "exam_reference": "2001:Q6",
+          "question": "Most monocots are easily recognized by their",
+          "has_diagram": false,
+          "options": {
+            "A": "short leaves with petioles",
+            "B": "long and sword-like leaves",
+            "C": "long and palm-like leaves",
+            "D": "short leaves with many veinlets"
+          },
+          "correct_answer": "B",
+          "explanation": "Monocots typically have long, narrow, sword-like (grass-like) leaves with parallel veins."
+        },
+        {
+          "question_number": 44,
+          "exam_reference": "2002:Q41",
+          "question": "Use the diagram above to answer questions 44 and 45. The function of absorption is performed by the structure labelled",
+          "has_diagram": true,
+          "diagram_description": "Root cross-section with labels I (pericycle), II (root hair), III, IV.",
+          "options": {
+            "A": "I",
+            "B": "II",
+            "C": "III",
+            "D": "IV"
+          },
+          "correct_answer": "B",
+          "explanation": "II is the root hair arising from the piliferous layer."
+        },
+        {
+          "question_number": 45,
+          "exam_reference": "2002:Q42",
+          "question": "The structure labelled I represents the",
+          "has_diagram": true,
+          "diagram_description": "Same root cross-section as Q44.",
+          "options": {
+            "A": "phloem",
+            "B": "xylem",
+            "C": "cortex",
+            "D": "pericycle"
+          },
+          "correct_answer": "D",
+          "explanation": "I is the pericycle surrounding the vascular cylinder."
+        },
+        {
+          "question_number": 46,
+          "exam_reference": "2004:Q11",
+          "question": "In the internal structure of plants, a wide pith in the centre is common to",
+          "has_diagram": false,
+          "options": {
+            "A": "dicot stems and monocot stems",
+            "B": "dicot stems and monocot roots",
+            "C": "dicot roots and monocot roots",
+            "D": "dicot roots and monocot stems"
+          },
+          "correct_answer": "B",
+          "explanation": "See Q19. Dicot stems and monocot roots."
+        },
+        {
+          "question_number": 47,
+          "exam_reference": "2005:Q4",
+          "question": "Angiosperms and gymnosperms belong to the class",
+          "has_diagram": false,
+          "options": {
+            "A": "Schizophyta",
+            "B": "Spermatophyta",
+            "C": "Pteridophyta",
+            "D": "Bryophyta"
+          },
+          "correct_answer": "B",
+          "explanation": "Spermatophyta."
+        },
+        {
+          "question_number": 48,
+          "exam_reference": "2005:Q8",
+          "question": "Use the diagram above to answer questions 48 and 49. The angle between the parts labelled II and III is the",
+          "has_diagram": true,
+          "diagram_description": "Flowering plant diagram showing flower (I), stem (II), leaf (III), and root (IV).",
+          "options": {
+            "A": "bud",
+            "B": "node",
+            "C": "internode",
+            "D": "axil"
+          },
+          "correct_answer": "D",
+          "explanation": "The angle between stem (II) and leaf (III) is the axil."
+        },
+        {
+          "question_number": 49,
+          "exam_reference": "2005:Q9",
+          "question": "The part of the plant where photosynthesis is least likely to take place is",
+          "has_diagram": true,
+          "diagram_description": "Same flowering plant diagram as Q48.",
+          "options": {
+            "A": "I",
+            "B": "II",
+            "C": "III",
+            "D": "IV"
+          },
+          "correct_answer": "D",
+          "explanation": "IV is the underground root, lacking chlorophyll and sunlight."
+        },
+        {
+          "question_number": 50,
+          "exam_reference": "2006:Q17",
+          "question": "In the transverse section of a dicot stem, the region lying between the endodermis and the vascular bundle is the",
+          "has_diagram": false,
+          "options": {
+            "A": "parenchyma",
+            "B": "pericycle",
+            "C": "phloem",
+            "D": "hypodermis"
+          },
+          "correct_answer": "B",
+          "explanation": "Pericycle lies directly inside the endodermis and outside the vascular bundles."
+        },
+        {
+          "question_number": 51,
+          "exam_reference": "2007:Q23",
+          "question": "Monocot stems differ from dicot stems in that monocots have",
+          "has_diagram": false,
+          "options": {
+            "A": "no cambium",
+            "B": "no pith",
+            "C": "fewer vascular bundles",
+            "D": "phloems with parenchyma"
+          },
+          "correct_answer": "A",
+          "explanation": "Monocot stems lack cambium (hence no secondary thickening)."
+        },
+        {
+          "question_number": 52,
+          "exam_reference": "2007:Q24",
+          "question": "The opening and closing of the stoma are regulated by",
+          "has_diagram": false,
+          "options": {
+            "A": "transpiration",
+            "B": "respiration",
+            "C": "diffusion",
+            "D": "osmosis"
+          },
+          "correct_answer": "D",
+          "explanation": "Osmotic movement of water into and out of guard cells controls stomatal opening/closing."
+        },
+        {
+          "question_number": 53,
+          "exam_reference": "2008:Q13",
+          "question": "In a dicotyledonous stem, the zone between the epidermis and the pericycle is the",
+          "has_diagram": false,
+          "options": {
+            "A": "cortex",
+            "B": "stele",
+            "C": "xylem",
+            "D": "phloem"
+          },
+          "correct_answer": "A",
+          "explanation": "The cortex (whose innermost layer is the endodermis) lies between epidermis and pericycle."
+        },
+        {
+          "question_number": 54,
+          "exam_reference": "2009:Q13",
+          "question": "Use the diagram above to answer questions 54 and 55. The structure that controls loss of water vapour during transpiration is labelled",
+          "has_diagram": true,
+          "diagram_description": "Transverse section of a leaf with labels I (upper epidermis/cuticle), II (spongy mesophyll air space), III (lower epidermis), IV (guard cell/stoma).",
+          "options": {
+            "A": "I",
+            "B": "II",
+            "C": "III",
+            "D": "IV"
+          },
+          "correct_answer": "D",
+          "explanation": "IV is the guard cell/stoma controlling transpiration."
+        },
+        {
+          "question_number": 55,
+          "exam_reference": "2009:Q14",
+          "question": "The part labelled II is the",
+          "has_diagram": true,
+          "diagram_description": "Same leaf transverse section as Q54.",
+          "options": {
+            "A": "spongy mesophyll",
+            "B": "upper epidermis",
+            "C": "cuticle",
+            "D": "vein"
+          },
+          "correct_answer": "A",
+          "explanation": "II is the spongy mesophyll with large intercellular air spaces."
+        },
+        {
+          "question_number": 56,
+          "exam_reference": "2010:Q11",
+          "question": "Which of the following is true of the transverse section of a dicot stem?",
+          "has_diagram": false,
+          "options": {
+            "A": "The xylem is more interiorly located than the phloem",
+            "B": "The cambium lies between the cortex and the vascular bundles",
+            "C": "The vascular bundles are randomly scattered within the cortex",
+            "D": "The epidermis is completely encircled by the cortex"
+          },
+          "correct_answer": "A",
+          "explanation": "In a dicot stem, xylem lies towards the inside (pith) and phloem towards the outside."
+        },
+        {
+          "question_number": 57,
+          "exam_reference": "2011:Q4",
+          "question": "Seed plants are divided into",
+          "has_diagram": false,
+          "options": {
+            "A": "monocotyledons and dicotyledons",
+            "B": "tracheophytes and bryophytes",
+            "C": "tracheophytes and ferns",
+            "D": "angiosperms and gymnosperms"
+          },
+          "correct_answer": "D",
+          "explanation": "Spermatophyta = angiosperms and gymnosperms."
+        },
+        {
+          "question_number": 58,
+          "exam_reference": "2012:Q6",
+          "question": "Plants that show secondary growth are usually found among the",
+          "has_diagram": false,
+          "options": {
+            "A": "thallophytes",
+            "B": "pteridophytes",
+            "C": "monocotyledons",
+            "D": "dicotyledons"
+          },
+          "correct_answer": "D",
+          "explanation": "Dicotyledons possess vascular cambium for secondary growth."
+        },
+        {
+          "question_number": 59,
+          "exam_reference": "2012:Q13",
+          "question": "Which of the following plant structures lacks a waterproof cuticle?",
+          "has_diagram": false,
+          "options": {
+            "A": "Leaf",
+            "B": "Stem",
+            "C": "Root",
+            "D": "Shoot"
+          },
+          "correct_answer": "C",
+          "explanation": "Roots lack a waterproof cuticle so they can absorb water freely."
+        },
+        {
+          "question_number": 60,
+          "exam_reference": "2012:Q22",
+          "question": "Which of the following is involved in secondary thickening in plants?",
+          "has_diagram": false,
+          "options": {
+            "A": "Collenchyma and xylem cells",
+            "B": "Vascular cambium and collenchyma cells",
+            "C": "Vascular cambium and cork cambium",
+            "D": "Cork cambium and sclerenchyma"
+          },
+          "correct_answer": "C",
+          "explanation": "Vascular cambium produces secondary wood/phloem; cork cambium produces bark."
+        },
+        {
+          "question_number": 61,
+          "exam_reference": "2014:Q10",
+          "question": "Seed plants are the most dominant vegetation on land because of",
+          "has_diagram": false,
+          "options": {
+            "A": "their motile gametes",
+            "B": "their ability to photosynthesize",
+            "C": "efficient seed dispersal",
+            "D": "availability of water"
+          },
+          "correct_answer": "C",
+          "explanation": "Efficient seed dispersal and independence from water for fertilization make seed plants dominant on land."
+        },
+        {
+          "question_number": 62,
+          "exam_reference": "2014:Q12",
+          "question": "Use the diagram above to answer questions 62 and 63. The part labelled I is the",
+          "has_diagram": true,
+          "diagram_description": "Transverse section of a dicot root showing root hair (I), cortex (II), central star-shaped xylem (III), and phloem (IV).",
+          "options": {
+            "A": "xylem",
+            "B": "phloem",
+            "C": "root hairs",
+            "D": "cortex"
+          },
+          "correct_answer": "C",
+          "explanation": "I points to the root hair."
+        },
+        {
+          "question_number": 63,
+          "exam_reference": "2014:Q13",
+          "question": "The diagram is the transverse section of a",
+          "has_diagram": true,
+          "diagram_description": "Same dicot root T.S. diagram as Q62.",
+          "options": {
+            "A": "monocotyledonous stem",
+            "B": "dicotyledonous stem",
+            "C": "monocotyledonous root",
+            "D": "dicotyledonous root"
+          },
+          "correct_answer": "D",
+          "explanation": "Central star-shaped xylem obliterating the pith identifies a dicotyledonous root."
+        }
+      ]
+    },
+    {
+      "chapter": 6,
+      "title": "CLASSIFICATION IV: LOWER INVERTEBRATES",
+      "total_questions": 51,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "1980:Q5",
+          "question": "Which one of the following animals is NEVER a secondary host of tapeworms?",
+          "has_diagram": false,
+          "options": {
+            "A": "Cow",
+            "B": "Fish",
+            "C": "Pig",
+            "D": "Man",
+            "E": "Dog"
+          },
+          "correct_answer": "D",
+          "explanation": "Man is always the primary host (housing the adult tapeworm); pig/cow are secondary hosts."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "1981:Q23",
+          "question": "The two types of human tapeworm can be distinguished by the presence or absence of",
+          "has_diagram": false,
+          "options": {
+            "A": "scolex",
+            "B": "hook",
+            "C": "head",
+            "D": "sucker",
+            "E": "proglottis"
+          },
+          "correct_answer": "B",
+          "explanation": "Taenia solium (pork tapeworm) has hooks; Taenia saginata (beef tapeworm) has no hooks."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "1982:Q13",
+          "question": "A tapeworm has no alimentary canal because",
+          "has_diagram": false,
+          "options": {
+            "A": "it is autotrophic",
+            "B": "it does not feed",
+            "C": "it has no enzymes",
+            "D": "its body absorbs digested food",
+            "E": "the suckers on the scolex suck blood"
+          },
+          "correct_answer": "D",
+          "explanation": "Living in the host's ileum, it absorbs already-digested food directly through its body surface."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "1982:Q40",
+          "question": "Flatworms and roundworms are said to be invertebrates because",
+          "has_diagram": false,
+          "options": {
+            "A": "they are small animals",
+            "B": "they can live inside vertebrates",
+            "C": "some of them are unicellular",
+            "D": "they have no backbones",
+            "E": "they are parasitic"
+          },
+          "correct_answer": "D",
+          "explanation": "Invertebrates lack a backbone (vertebral column)."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "1983:Q31",
+          "question": "Which of these worms is beneficial to man?",
+          "has_diagram": false,
+          "options": {
+            "A": "Hookworm",
+            "B": "Tapeworm",
+            "C": "Roundworm",
+            "D": "Earthworm",
+            "E": "Guinea worm"
+          },
+          "correct_answer": "D",
+          "explanation": "Earthworms aerate soil, add humus, and improve soil texture/fertility."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "1984:Q15",
+          "question": "Exoskeleton is NOT found in the",
+          "has_diagram": false,
+          "options": {
+            "A": "maggot",
+            "B": "mosquito larva",
+            "C": "earthworm",
+            "D": "caterpillar",
+            "E": "termite"
+          },
+          "correct_answer": "C",
+          "explanation": "Earthworms have a hydrostatic skeleton, not a chitinous exoskeleton."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "1984:Q23",
+          "question": "The parts used by tapeworm to fasten itself to the host's intestine are the",
+          "has_diagram": false,
+          "options": {
+            "A": "neck and suckers",
+            "B": "hooks and suckers",
+            "C": "rostellum and suckers",
+            "D": "young proglottis and neck",
+            "E": "rostellum, hooks and suckers"
+          },
+          "correct_answer": "B",
+          "explanation": "Hooks and suckers on the scolex anchor the tapeworm to the intestinal wall."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "1986:Q3",
+          "question": "Which of these animals is radially symmetrical?",
+          "has_diagram": false,
+          "options": {
+            "A": "Squid",
+            "B": "Hydra",
+            "C": "Snail",
+            "D": "Cockroach"
+          },
+          "correct_answer": "B",
+          "explanation": "Coelenterates (like Hydra) and echinoderms are radially symmetrical."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "1986:Q7",
+          "question": "Which of the following lacks chaetae, tentacles and antennae?",
+          "has_diagram": false,
+          "options": {
+            "A": "Snail",
+            "B": "Crab",
+            "C": "Millipede",
+            "D": "Earthworm"
+          },
+          "correct_answer": "B",
+          "explanation": "Book key prints B (note: crab has antennae, snail has tentacles, earthworm has chaetae, millipede has antennae)."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "1987:Q6",
+          "question": "A good example of a diploblastic organism is",
+          "has_diagram": false,
+          "options": {
+            "A": "Amoeba",
+            "B": "Hydra",
+            "C": "Earthworm",
+            "D": "Roundworm"
+          },
+          "correct_answer": "B",
+          "explanation": "Hydra has only two germ layers: ectoderm and endoderm (separated by non-cellular mesogloea)."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "1987:Q7",
+          "question": "The function of the clitellum in the earthworm is to",
+          "has_diagram": false,
+          "options": {
+            "A": "aid digestion",
+            "B": "prevent desiccation",
+            "C": "assist locomotion",
+            "D": "secrete cocoon"
+          },
+          "correct_answer": "D",
+          "explanation": "The clitellum secretes a mucus cocoon that stores fertilized eggs."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "1987:Q12",
+          "question": "In tapeworm, the two structures that run through the length of the body are the",
+          "has_diagram": false,
+          "options": {
+            "A": "nerve cord and the excretory duct",
+            "B": "sperm duct and the nerve cord",
+            "C": "genital pore and the excretory duct",
+            "D": "sperm duct and the genital pore"
+          },
+          "correct_answer": "A",
+          "explanation": "Longitudinal nerve cords and excretory ducts run the entire length of the tapeworm."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "1987:Q13",
+          "question": "Which of the following is NOT a characteristic of snails?",
+          "has_diagram": false,
+          "options": {
+            "A": "Bilateral symmetry",
+            "B": "Chitinous exoskeleton",
+            "C": "Muscular foot",
+            "D": "Soft unsegmented body in a mantle"
+          },
+          "correct_answer": "B",
+          "explanation": "Snails have a calcareous (CaCO₃) shell, not a chitinous exoskeleton."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "1988:Q4",
+          "question": "The following organisms are hermaphrodites EXCEPT",
+          "has_diagram": false,
+          "options": {
+            "A": "snail",
+            "B": "Taenia",
+            "C": "Schistosoma",
+            "D": "earthworm"
+          },
+          "correct_answer": "C",
+          "explanation": "Schistosoma (blood fluke) has separate male and female sexes (dioecious)."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "1988:Q5",
+          "question": "Parasitic forms are NOT found among",
+          "has_diagram": false,
+          "options": {
+            "A": "platyhelminthes",
+            "B": "nematodes",
+            "C": "molluscs",
+            "D": "annelids"
+          },
+          "correct_answer": "C",
+          "explanation": "Tapeworms (platyhelminthes), Ascaris (nematodes), and leeches (annelids) are parasitic; molluscs are generally free-living."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "1988:Q6",
+          "question": "Which of the following sets of organisms represents the correct trend from simple to complex structural organization? 1. Mollusca 2. Platyhelminthes 3. Nematoda 4. Protozoa",
+          "has_diagram": false,
+          "options": {
+            "A": "4, 1, 2, 3",
+            "B": "4, 3, 2, 1",
+            "C": "4, 2, 1, 3",
+            "D": "4, 2, 3, 1"
+          },
+          "correct_answer": "D",
+          "explanation": "Protozoa (4) -> Platyhelminthes (2) -> Nematoda (3) -> Mollusca (1)."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "1988:Q10",
+          "question": "Use the diagram above (tapeworm life cycle) to answer questions 17 and 18. At which stage in this cycle can man be infected?",
+          "has_diagram": true,
+          "diagram_description": "Tapeworm life cycle diagram numbered 1–6 (4: bladderworm/cysticercus in pig muscle; 6: adult tapeworm in man).",
+          "options": {
+            "A": "2",
+            "B": "4",
+            "C": "5",
+            "D": "6"
+          },
+          "correct_answer": "B",
+          "explanation": "Man is infected by eating undercooked pork containing stage 4 (bladderworm/cysticercus)."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "1988:Q11",
+          "question": "Which stage is found in the muscle of an infected pig?",
+          "has_diagram": true,
+          "diagram_description": "Same tapeworm life cycle diagram as Q17.",
+          "options": {
+            "A": "3",
+            "B": "4",
+            "C": "5",
+            "D": "6"
+          },
+          "correct_answer": "B",
+          "explanation": "Stage 4 (bladderworm/cysticercus) encysts in pig muscle."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "1989:Q5",
+          "question": "A characteristic of the phylum Coelenterata is that",
+          "has_diagram": false,
+          "options": {
+            "A": "most of them are marine",
+            "B": "they possess a gut with a single opening",
+            "C": "they possess numerous pores on their body",
+            "D": "they are bilaterally symmetrical"
+          },
+          "correct_answer": "B",
+          "explanation": "Coelenterates have a sac-like enteron with a single opening serving as both mouth and anus."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "1989:Q8",
+          "question": "Which of the following phyla have members with both internal and external segmentation?",
+          "has_diagram": false,
+          "options": {
+            "A": "Platyhelminthes",
+            "B": "Nematoda",
+            "C": "Annelida",
+            "D": "Mollusca"
+          },
+          "correct_answer": "C",
+          "explanation": "Annelids (printed 'Algae' by typo in booklet option C) exhibit metameric segmentation (internal and external)."
+        },
+        {
+          "question_number": 21,
+          "exam_reference": "1989:Q12",
+          "question": "The body of a snail is divided into head,",
+          "has_diagram": false,
+          "options": {
+            "A": "thorax and abdomen",
+            "B": "visceral mass and abdomen",
+            "C": "thorax and foot",
+            "D": "visceral mass and foot"
+          },
+          "correct_answer": "D",
+          "explanation": "A mollusc/snail body consists of head, muscular foot, and visceral mass."
+        },
+        {
+          "question_number": 22,
+          "exam_reference": "1990:Q3",
+          "question": "Hydra removes undigested food by",
+          "has_diagram": false,
+          "options": {
+            "A": "passing it through the anus",
+            "B": "passing it through the mouth",
+            "C": "means of a contractile vacuole",
+            "D": "egesting it through the body surface"
+          },
+          "correct_answer": "B",
+          "explanation": "Hydra has a single opening (mouth) for both ingestion and egestion."
+        },
+        {
+          "question_number": 23,
+          "exam_reference": "1990:Q4",
+          "question": "Which of the following groups of invertebrates reproduces by budding?",
+          "has_diagram": false,
+          "options": {
+            "A": "Arthropoda",
+            "B": "Annelida",
+            "C": "Mollusca",
+            "D": "Coelenterata"
+          },
+          "correct_answer": "D",
+          "explanation": "Coelenterates (like Hydra) reproduce asexually by budding."
+        },
+        {
+          "question_number": 24,
+          "exam_reference": "1990:Q12",
+          "question": "In the tapeworm, the suckers on the scolex are used for",
+          "has_diagram": false,
+          "options": {
+            "A": "sucking the blood of the host",
+            "B": "holding fast to the host",
+            "C": "reproduction",
+            "D": "locomotion"
+          },
+          "correct_answer": "B",
+          "explanation": "Suckers anchor the tapeworm to the host's intestinal wall."
+        },
+        {
+          "question_number": 25,
+          "exam_reference": "1991:Q5",
+          "question": "Stinging cells are normally found in",
+          "has_diagram": false,
+          "options": {
+            "A": "Flatworms",
+            "B": "Hydra",
+            "C": "Snails",
+            "D": "Paramecium"
+          },
+          "correct_answer": "B",
+          "explanation": "Hydra (coelenterates) possess stinging cells called cnidoblasts/nematoblasts."
+        },
+        {
+          "question_number": 26,
+          "exam_reference": "1991:Q10",
+          "question": "In the earthworm, the cocoon is secreted by the",
+          "has_diagram": false,
+          "options": {
+            "A": "chaeta",
+            "B": "prostomium",
+            "C": "peristomium",
+            "D": "clitellum"
+          },
+          "correct_answer": "D",
+          "explanation": "Clitellum."
+        },
+        {
+          "question_number": 27,
+          "exam_reference": "1991:Q12",
+          "question": "The respiratory organ in the land snail is the",
+          "has_diagram": false,
+          "options": {
+            "A": "radula",
+            "B": "mantle",
+            "C": "tentacle",
+            "D": "foot"
+          },
+          "correct_answer": "B",
+          "explanation": "The vascularized mantle cavity acts as a lung in land snails (book key prints D)."
+        },
+        {
+          "question_number": 28,
+          "exam_reference": "1992:Q4",
+          "question": "A major difference between platyhelminthes and coelenterates is that platyhelminthes",
+          "has_diagram": false,
+          "options": {
+            "A": "are multicellular",
+            "B": "have developed a mesoderm",
+            "C": "reproduce sexually",
+            "D": "reproduce asexually"
+          },
+          "correct_answer": "B",
+          "explanation": "Platyhelminthes are triploblastic (have a mesoderm); coelenterates are diploblastic."
+        },
+        {
+          "question_number": 29,
+          "exam_reference": "1992:Q5",
+          "question": "The essential structural difference between Hydra and tapeworm is that while Hydra",
+          "has_diagram": false,
+          "options": {
+            "A": "has tentacles, tapeworm is parasitic",
+            "B": "is diploblastic, tapeworm is triploblastic",
+            "C": "has a mouth, tapeworm feeds by suckers",
+            "D": "has mesoderm, tapeworm has mesogloea"
+          },
+          "correct_answer": "B",
+          "explanation": "Hydra is diploblastic; tapeworm is triploblastic."
+        },
+        {
+          "question_number": 30,
+          "exam_reference": "1994:Q4",
+          "question": "The soil swallowed by the earthworm to form the worm cast is ground up in the",
+          "has_diagram": false,
+          "options": {
+            "A": "clitellum",
+            "B": "prostomium",
+            "C": "mouth",
+            "D": "gizzard"
+          },
+          "correct_answer": "D",
+          "explanation": "The muscular gizzard grinds swallowed soil and organic matter."
+        },
+        {
+          "question_number": 31,
+          "exam_reference": "1997:Q5",
+          "question": "The cnidoblast cells found in Hydra are used for",
+          "has_diagram": false,
+          "options": {
+            "A": "reproduction",
+            "B": "offence and defence",
+            "C": "locomotion and nutrition",
+            "D": "food collection"
+          },
+          "correct_answer": "B",
+          "explanation": "Cnidoblasts (stinging cells) paralyze prey and deter predators (offence and defence)."
+        },
+        {
+          "question_number": 32,
+          "exam_reference": "1997:Q6",
+          "question": "Annelids differ from nematodes in that they",
+          "has_diagram": false,
+          "options": {
+            "A": "exhibit bilateral symmetry",
+            "B": "are triploblastic",
+            "C": "are metamerically segmented",
+            "D": "possess complete digestive system"
+          },
+          "correct_answer": "C",
+          "explanation": "Annelids are metamerically segmented; nematodes are unsegmented."
+        },
+        {
+          "question_number": 33,
+          "exam_reference": "1998:Q4",
+          "question": "In snails, the hard calcareous shells are secreted by the",
+          "has_diagram": false,
+          "options": {
+            "A": "radula",
+            "B": "ctenidium",
+            "C": "pneumostome",
+            "D": "mantle"
+          },
+          "correct_answer": "D",
+          "explanation": "The mantle secretes the calcareous shell."
+        },
+        {
+          "question_number": 34,
+          "exam_reference": "1999:Q1",
+          "question": "The habitat of the Cysticercus of Taenia solium is",
+          "has_diagram": false,
+          "options": {
+            "A": "alimentary canal of cattle",
+            "B": "muscles of pig",
+            "C": "alimentary canal of pig",
+            "D": "muscles of cattle"
+          },
+          "correct_answer": "B",
+          "explanation": "Cysticercus (bladderworm) of Taenia solium encysts in pig muscles."
+        },
+        {
+          "question_number": 35,
+          "exam_reference": "1999:Q9",
+          "question": "The division of a body into two equal halves along a longitudinal plane is called",
+          "has_diagram": false,
+          "options": {
+            "A": "bilateral symmetry",
+            "B": "transverse section",
+            "C": "radial symmetry",
+            "D": "longitudinal section"
+          },
+          "correct_answer": "A",
+          "explanation": "Bilateral symmetry."
+        },
+        {
+          "question_number": 36,
+          "exam_reference": "2000:Q6",
+          "question": "Coelom is absent in the class of animals termed",
+          "has_diagram": false,
+          "options": {
+            "A": "Mollusca",
+            "B": "Reptilia",
+            "C": "Arthropoda",
+            "D": "Coelenterata"
+          },
+          "correct_answer": "D",
+          "explanation": "Coelenterates are diploblastic and lack a true body cavity (coelom)."
+        },
+        {
+          "question_number": 37,
+          "exam_reference": "2005:Q5",
+          "question": "An example of a radially symmetrical organism is",
+          "has_diagram": false,
+          "options": {
+            "A": "Planaria",
+            "B": "Hydra",
+            "C": "Tapeworm",
+            "D": "Roundworm"
+          },
+          "correct_answer": "B",
+          "explanation": "Hydra."
+        },
+        {
+          "question_number": 38,
+          "exam_reference": "2005:Q6",
+          "question": "The leech and the earthworm belong to the",
+          "has_diagram": false,
+          "options": {
+            "A": "molluscs",
+            "B": "crustaceans",
+            "C": "arachnids",
+            "D": "annelids"
+          },
+          "correct_answer": "D",
+          "explanation": "Both are segmented worms (Phylum Annelida)."
+        },
+        {
+          "question_number": 39,
+          "exam_reference": "2006:Q38",
+          "question": "One primitive feature of the coelenterates is the possession of",
+          "has_diagram": false,
+          "options": {
+            "A": "a dorsal mouth",
+            "B": "radial symmetry",
+            "C": "bilateral symmetry",
+            "D": "a false foot"
+          },
+          "correct_answer": "B",
+          "explanation": "Radial symmetry is more primitive than bilateral symmetry."
+        },
+        {
+          "question_number": 40,
+          "exam_reference": "2008:Q4",
+          "question": "Use the diagram above to answer questions 40 and 41. Which of the organisms is characterized by the possession of a chitinous exoskeleton?",
+          "has_diagram": true,
+          "diagram_description": "Four organisms I (insect/arthropod), II, III, IV (budding Hydra).",
+          "options": {
+            "A": "I",
+            "B": "II",
+            "C": "III",
+            "D": "IV"
+          },
+          "correct_answer": "A",
+          "explanation": "I is an insect (arthropod) with a chitinous exoskeleton."
+        },
+        {
+          "question_number": 41,
+          "exam_reference": "2008:Q5",
+          "question": "The type of reproduction illustrated in IV is",
+          "has_diagram": true,
+          "diagram_description": "Same four-organism diagram as Q40 showing budding Hydra (IV).",
+          "options": {
+            "A": "sexual",
+            "B": "conjugation",
+            "C": "binary fission",
+            "D": "budding"
+          },
+          "correct_answer": "D",
+          "explanation": "Hydra reproduces asexually by budding."
+        },
+        {
+          "question_number": 42,
+          "exam_reference": "2008:Q9",
+          "question": "Radial symmetry is a feature common to the",
+          "has_diagram": false,
+          "options": {
+            "A": "platyhelminthes",
+            "B": "nematodes",
+            "C": "coelenterates",
+            "D": "arthropods"
+          },
+          "correct_answer": "C",
+          "explanation": "Coelenterates."
+        },
+        {
+          "question_number": 43,
+          "exam_reference": "2009:Q8",
+          "question": "Use the diagram above to answer questions 43 and 44. The structure labelled X is for",
+          "has_diagram": true,
+          "diagram_description": "Tapeworm scolex diagram with X pointing to hooks/suckers.",
+          "options": {
+            "A": "attachment",
+            "B": "feeding",
+            "C": "seeing",
+            "D": "breathing"
+          },
+          "correct_answer": "A",
+          "explanation": "Hooks and suckers are for attachment to the host's intestinal wall."
+        },
+        {
+          "question_number": 44,
+          "exam_reference": "2009:Q9",
+          "question": "The habitat of the organism is",
+          "has_diagram": true,
+          "diagram_description": "Same tapeworm scolex diagram as Q43.",
+          "options": {
+            "A": "slow moving streams and marshes",
+            "B": "the stomach of large mammals",
+            "C": "under leaf litter on forest floor",
+            "D": "the small intestine of large vertebrates"
+          },
+          "correct_answer": "D",
+          "explanation": "Adult tapeworms live in the small intestine (ileum) of vertebrates."
+        },
+        {
+          "question_number": 45,
+          "exam_reference": "2012:Q4",
+          "question": "Which of the following is most advanced in the evolutionary trend of animals?",
+          "has_diagram": false,
+          "options": {
+            "A": "Liver fluke",
+            "B": "Earthworm",
+            "C": "Snail",
+            "D": "Cockroach"
+          },
+          "correct_answer": "D",
+          "explanation": "Cockroach (Arthropoda) is the most advanced among the listed invertebrates."
+        },
+        {
+          "question_number": 46,
+          "exam_reference": "2012:Q9",
+          "question": "An animal body that can be cut along its axis in any plane to give two identical parts is said to be",
+          "has_diagram": false,
+          "options": {
+            "A": "radially symmetrical",
+            "B": "bilaterally symmetrical",
+            "C": "asymmetrical",
+            "D": "symmetrical"
+          },
+          "correct_answer": "A",
+          "explanation": "Definition of radial symmetry."
+        },
+        {
+          "question_number": 47,
+          "exam_reference": "2013:Q5",
+          "question": "Taenia solium can be found in",
+          "has_diagram": false,
+          "options": {
+            "A": "goat",
+            "B": "dog",
+            "C": "pig",
+            "D": "cow"
+          },
+          "correct_answer": "C",
+          "explanation": "Pig is the secondary host of Taenia solium."
+        },
+        {
+          "question_number": 48,
+          "exam_reference": "2013:Q6",
+          "question": "Use the earthworm diagram to answer questions 48 and 49. The structure labelled II is the",
+          "has_diagram": true,
+          "diagram_description": "Earthworm diagram with II pointing to the clitellum.",
+          "options": {
+            "A": "cocoon",
+            "B": "clitellum",
+            "C": "chaetae",
+            "D": "spermathecal pore"
+          },
+          "correct_answer": "B",
+          "explanation": "II is the clitellum, a glandular band that secretes the egg cocoon."
+        },
+        {
+          "question_number": 49,
+          "exam_reference": "2013:Q7",
+          "question": "The organism is found in soils rich in",
+          "has_diagram": true,
+          "diagram_description": "Same earthworm diagram as Q48.",
+          "options": {
+            "A": "humus",
+            "B": "clay",
+            "C": "sand",
+            "D": "mud"
+          },
+          "correct_answer": "A",
+          "explanation": "Earthworms thrive in moist soils rich in humus (organic matter)."
+        },
+        {
+          "question_number": 50,
+          "exam_reference": "2014:Q6",
+          "question": "Use the diagram above to answer questions 50 and 51. The organs for attachment to the lining of the host's intestine are labelled",
+          "has_diagram": true,
+          "diagram_description": "Tapeworm scolex diagram with labels I (rostellum), II (hooks), III (suckers), IV (neck/young proglottides).",
+          "options": {
+            "A": "II and III",
+            "B": "III and IV",
+            "C": "I and II",
+            "D": "I and III"
+          },
+          "correct_answer": "A",
+          "explanation": "II (hooks) and III (suckers) attach the tapeworm to the intestinal wall."
+        },
+        {
+          "question_number": 51,
+          "exam_reference": "2014:Q7",
+          "question": "The young proglottides of the organism is represented by",
+          "has_diagram": true,
+          "diagram_description": "Same tapeworm scolex diagram as Q50.",
+          "options": {
+            "A": "III",
+            "B": "IV",
+            "C": "I",
+            "D": "II"
+          },
+          "correct_answer": "B",
+          "explanation": "IV is the neck region where young proglottides bud off."
+        }
+      ]
+    },
+    {
+      "chapter": 7,
+      "title": "CLASSIFICATION V: HIGHER INVERTEBRATES",
+      "total_questions": 62,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "1978:Q23",
+          "question": "Which of these is not true of the insect? The possession of",
+          "has_diagram": false,
+          "options": {
+            "A": "two pairs of antennae",
+            "B": "jointed appendages",
+            "C": "exoskeleton",
+            "D": "three pairs of legs",
+            "E": "segmented body"
+          },
+          "correct_answer": "A",
+          "explanation": "Insects have only ONE pair of antennae (crustaceans have two pairs)."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "1979:Q45",
+          "question": "Insects show considerable powers of water conservation. This is due to the fact that",
+          "has_diagram": false,
+          "options": {
+            "A": "the chitinous cuticle is impregnated with tanned proteins",
+            "B": "nitrogenous waste is eliminated as urea",
+            "C": "chitin is impermeable to water",
+            "D": "the Malpighian tubules are impermeable to water",
+            "E": "the cuticle is covered with wax"
+          },
+          "correct_answer": "C",
+          "explanation": "The waxy chitinous cuticle prevents water loss by evaporation (book key: C; E is also functionally accurate)."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "1980:Q48",
+          "question": "A mosquito which produces eggs with floats, and whose larvae lie horizontal to the water surface, also rests at an angle on a vertical surface. This type of mosquito is",
+          "has_diagram": false,
+          "options": {
+            "A": "Aedes",
+            "B": "Anopheles",
+            "C": "Culex",
+            "D": "Tiger mosquito",
+            "E": "none of the above"
+          },
+          "correct_answer": "B",
+          "explanation": "Anopheles eggs have air floats, larvae lie parallel/horizontal to the water surface, and adults rest at an angle."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "1981:Q11",
+          "question": "Which of the following insects has an incomplete metamorphosis during its life cycle?",
+          "has_diagram": false,
+          "options": {
+            "A": "Butterfly",
+            "B": "Bee",
+            "C": "Mosquito",
+            "D": "Housefly",
+            "E": "Grasshopper"
+          },
+          "correct_answer": "E",
+          "explanation": "Grasshopper (egg -> nymph -> adult) undergoes incomplete metamorphosis."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "1982:Q26",
+          "question": "Which of these statements is NOT true of insects?",
+          "has_diagram": false,
+          "options": {
+            "A": "They are arthropods",
+            "B": "Their body is divided into three distinct regions of head, thorax and abdomen",
+            "C": "Their thorax comprises three segments, only two of which bear a pair of appendages each",
+            "D": "Respiration is by means of trachea",
+            "E": "They undergo metamorphosis"
+          },
+          "correct_answer": "C",
+          "explanation": "All three thoracic segments (pro-, meso-, metathorax) bear a pair of legs (3 pairs total). (Book key prints D by typo)."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "1983:Q23",
+          "question": "A centipede differs from a millipede by its",
+          "has_diagram": false,
+          "options": {
+            "A": "colour",
+            "B": "numerous abdominal segments",
+            "C": "paired legs on each abdominal segment",
+            "D": "poison claws",
+            "E": "cylindrical body"
+          },
+          "correct_answer": "D",
+          "explanation": "Centipedes are carnivorous and possess poison claws on the first trunk segment; millipedes lack poison claws."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "1983:Q45",
+          "question": "'Jointed skeleton' is absent in the",
+          "has_diagram": false,
+          "options": {
+            "A": "cockroach",
+            "B": "spider",
+            "C": "millipede",
+            "D": "snail",
+            "E": "dragon fly"
+          },
+          "correct_answer": "D",
+          "explanation": "Snail is a mollusc, not an arthropod."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "1984:Q5",
+          "question": "Which of the following invertebrates does NOT possess antennae?",
+          "has_diagram": false,
+          "options": {
+            "A": "Centipede",
+            "B": "Crustacean",
+            "C": "Millipede",
+            "D": "Insect",
+            "E": "Spider"
+          },
+          "correct_answer": "E",
+          "explanation": "Arachnids (spiders) lack antennae; they have pedipalpi instead."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "1985:Q4",
+          "question": "Each of the following is an arthropod EXCEPT the",
+          "has_diagram": false,
+          "options": {
+            "A": "crab",
+            "B": "spider",
+            "C": "snail",
+            "D": "millipede",
+            "E": "cockroach"
+          },
+          "correct_answer": "C",
+          "explanation": "Snail is a mollusc."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "1986:Q8",
+          "question": "Incomplete metamorphosis occurs in the",
+          "has_diagram": false,
+          "options": {
+            "A": "butterfly",
+            "B": "grasshopper",
+            "C": "mosquito",
+            "D": "housefly"
+          },
+          "correct_answer": "B",
+          "explanation": "Grasshopper undergoes incomplete metamorphosis."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "1986:Q10",
+          "question": "When the original king and queen of termites die, they are replaced by",
+          "has_diagram": false,
+          "options": {
+            "A": "the king and queen of another colony",
+            "B": "some adult reproductives from the same colony",
+            "C": "some adult workers which are specially fed to breed",
+            "D": "developing nymphs nurtured as secondary reproductives"
+          },
+          "correct_answer": "D",
+          "explanation": "Developing nymphs are nurtured into secondary reproductives to maintain egg-laying."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "1986:Q11",
+          "question": "The male cockroach differs from the female by having",
+          "has_diagram": false,
+          "options": {
+            "A": "mandibles",
+            "B": "a pair of styles",
+            "C": "spiracles",
+            "D": "a pair of cerci"
+          },
+          "correct_answer": "B",
+          "explanation": "Only the male cockroach has a pair of anal styles; both sexes have cerci."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "1987:Q8",
+          "question": "The crayfish is an arthropod because",
+          "has_diagram": false,
+          "options": {
+            "A": "its body consists of a cephalothorax and an abdomen",
+            "B": "it has a pair each of antennae and antennules",
+            "C": "every segment of its body carries a pair of appendages",
+            "D": "its body is covered with an exoskeleton made of chitin"
+          },
+          "correct_answer": "D",
+          "explanation": "A chitinous exoskeleton (and jointed appendages) is a defining phylum-level feature of all arthropods."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "1987:Q14",
+          "question": "In the life history of a butterfly, destruction of crops is caused by the",
+          "has_diagram": false,
+          "options": {
+            "A": "maggot",
+            "B": "nymph",
+            "C": "caterpillar",
+            "D": "pupa"
+          },
+          "correct_answer": "C",
+          "explanation": "The caterpillar (larva) voraciously eats crop leaves."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "1988:Q14",
+          "question": "Insects and millipedes have many features in common EXCEPT",
+          "has_diagram": false,
+          "options": {
+            "A": "exoskeleton",
+            "B": "jointed appendages",
+            "C": "compound eyes",
+            "D": "segmented body"
+          },
+          "correct_answer": "C",
+          "explanation": "Insects have compound eyes, whereas millipedes typically have simple eyes (ocelli) or none."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "1989:Q10",
+          "question": "Which of the following is a common characteristic of crustaceans?",
+          "has_diagram": false,
+          "options": {
+            "A": "Possession of a pair of antennae",
+            "B": "Possession of two pairs of antennae",
+            "C": "Each segment has a pair of walking legs",
+            "D": "Four pairs of walking legs on the cephalothorax"
+          },
+          "correct_answer": "B",
+          "explanation": "Crustaceans characteristically have two pairs of antennae."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "1989:Q11",
+          "question": "The pedipalpi in spiders are used for",
+          "has_diagram": false,
+          "options": {
+            "A": "grasping",
+            "B": "walking",
+            "C": "feeling",
+            "D": "web spinning"
+          },
+          "correct_answer": "A",
+          "explanation": "Pedipalpi are used primarily for grasping prey (and also feeling)."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "1989:Q13",
+          "question": "Use the diagram above (Mouth parts of Butterfly) to answer questions 18 and 19. Which of the labelled parts is used for feeling?",
+          "has_diagram": true,
+          "diagram_description": "Head/mouthparts of a butterfly with labels 1 (antenna), 2 (labial palp), 3 (maxillary palp), 4 (proboscis).",
+          "options": {
+            "A": "1",
+            "B": "2",
+            "C": "3",
+            "D": "4"
+          },
+          "correct_answer": "A",
+          "explanation": "1 is the antenna, used for feeling and smell."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "1989:Q14",
+          "question": "The structure labelled 2 is the",
+          "has_diagram": true,
+          "diagram_description": "Same butterfly mouthparts diagram as Q18.",
+          "options": {
+            "A": "compound eye",
+            "B": "ocellus",
+            "C": "antenna",
+            "D": "labial palp"
+          },
+          "correct_answer": "D",
+          "explanation": "2 is the labial palp."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "1991:Q11",
+          "question": "The function of maxillipeds in crayfish is to aid",
+          "has_diagram": false,
+          "options": {
+            "A": "walking",
+            "B": "swimming",
+            "C": "feeding",
+            "D": "respiration"
+          },
+          "correct_answer": "C",
+          "explanation": "Maxillipeds hold, chop, and pass food into the mouth."
+        },
+        {
+          "question_number": 21,
+          "exam_reference": "1992:Q9",
+          "question": "Which of the following insects undergoes incomplete metamorphosis?",
+          "has_diagram": false,
+          "options": {
+            "A": "Mosquito",
+            "B": "Termite",
+            "C": "Housefly",
+            "D": "Moth"
+          },
+          "correct_answer": "B",
+          "explanation": "Termites undergo incomplete metamorphosis (egg -> nymph -> adult)."
+        },
+        {
+          "question_number": 22,
+          "exam_reference": "1993:Q12",
+          "question": "The butterfly is of great economic importance because",
+          "has_diagram": false,
+          "options": {
+            "A": "of its use in scientific studies",
+            "B": "it sucks nectar from flowers",
+            "C": "it adds to the beauty of the environment",
+            "D": "it pollinates flowers of crops and other plants"
+          },
+          "correct_answer": "D",
+          "explanation": "Adult butterflies are major pollinators of flowering plants and crops."
+        },
+        {
+          "question_number": 23,
+          "exam_reference": "1994:Q7",
+          "question": "Use the diagram above (Head of a cockroach) to answer questions 23 and 24. The part used for feeling is labelled",
+          "has_diagram": true,
+          "diagram_description": "Head of a cockroach with labels I (antenna), J, K, L.",
+          "options": {
+            "A": "I",
+            "B": "J",
+            "C": "K",
+            "D": "L"
+          },
+          "correct_answer": "A",
+          "explanation": "I is the antenna."
+        },
+        {
+          "question_number": 24,
+          "exam_reference": "1994:Q8",
+          "question": "The mouthpart of the insect is adapted for",
+          "has_diagram": true,
+          "diagram_description": "Same cockroach head diagram as Q23.",
+          "options": {
+            "A": "biting and chewing",
+            "B": "sucking and chewing",
+            "C": "biting and sucking",
+            "D": "piercing and sucking"
+          },
+          "correct_answer": "A",
+          "explanation": "Cockroaches and grasshoppers have biting and chewing (mandibulate) mouthparts."
+        },
+        {
+          "question_number": 25,
+          "exam_reference": "1995:Q7",
+          "question": "Which of the following insects lays its eggs in horny, purse-like cases?",
+          "has_diagram": false,
+          "options": {
+            "A": "Mosquito",
+            "B": "Butterfly",
+            "C": "Termite",
+            "D": "Cockroach"
+          },
+          "correct_answer": "D",
+          "explanation": "Cockroaches lay eggs in a horny, purse-like case called an ootheca."
+        },
+        {
+          "question_number": 26,
+          "exam_reference": "1997:Q9",
+          "question": "The group of insects that undergoes complete metamorphosis is",
+          "has_diagram": false,
+          "options": {
+            "A": "houseflies, beetles and cockroaches",
+            "B": "cockroaches, grasshoppers and bees",
+            "C": "houseflies, beetles and butterflies",
+            "D": "aphids, grasshoppers and butterflies"
+          },
+          "correct_answer": "C",
+          "explanation": "Houseflies, beetles, and butterflies all pass through egg -> larva -> pupa -> adult."
+        },
+        {
+          "question_number": 27,
+          "exam_reference": "1997:Q48",
+          "question": "The three castes in a termitarium are",
+          "has_diagram": false,
+          "options": {
+            "A": "soldiers, queen and workers",
+            "B": "workers, soldiers and reproductives",
+            "C": "soldiers, workers and kings",
+            "D": "kings, queen and soldiers"
+          },
+          "correct_answer": "B",
+          "explanation": "The three castes are workers, soldiers, and reproductives (king & queen)."
+        },
+        {
+          "question_number": 28,
+          "exam_reference": "1998:Q7",
+          "question": "The ability of the cockroach to live in cracks and crevices is enhanced by the possession of",
+          "has_diagram": false,
+          "options": {
+            "A": "wings and segmented body",
+            "B": "compound eyes",
+            "C": "claws on the legs",
+            "D": "dorso-ventrally flattened body"
+          },
+          "correct_answer": "D",
+          "explanation": "A dorso-ventrally flattened body allows cockroaches to squeeze into narrow crevices."
+        },
+        {
+          "question_number": 29,
+          "exam_reference": "1998:Q8",
+          "question": "The caste of termites that lacks pigmentation is the",
+          "has_diagram": false,
+          "options": {
+            "A": "king",
+            "B": "worker",
+            "C": "soldier",
+            "D": "queen"
+          },
+          "correct_answer": "B",
+          "explanation": "Workers are unpigmented (whitish), giving termites the nickname 'white ants'."
+        },
+        {
+          "question_number": 30,
+          "exam_reference": "1998:Q47",
+          "question": "In the honey bee colony, the drones are",
+          "has_diagram": false,
+          "options": {
+            "A": "sterile males with reduced mouth parts",
+            "B": "sterile males with well-developed mouth parts",
+            "C": "fertile males with reduced mouth parts",
+            "D": "fertile males with well-developed mouth parts"
+          },
+          "correct_answer": "C",
+          "explanation": "Drones are fertile males with reduced mouthparts whose sole role is mating with the queen."
+        },
+        {
+          "question_number": 31,
+          "exam_reference": "1999:Q4",
+          "question": "The group of Arthropods that has no antennae is the",
+          "has_diagram": false,
+          "options": {
+            "A": "Crustacea",
+            "B": "Chilopoda",
+            "C": "Arachnida",
+            "D": "Diplopoda"
+          },
+          "correct_answer": "C",
+          "explanation": "Arachnida (spiders, scorpions, ticks) have no antennae. (Book key prints D by typo while referencing Q17 Arachnids)."
+        },
+        {
+          "question_number": 32,
+          "exam_reference": "1999:Q7",
+          "question": "Use the diagram above to answer questions 32 and 33. The structure labelled II is used for",
+          "has_diagram": true,
+          "diagram_description": "Head of a housefly with labels I, II (antenna), III (proboscis).",
+          "options": {
+            "A": "tasting",
+            "B": "feeling",
+            "C": "biting",
+            "D": "sucking"
+          },
+          "correct_answer": "B",
+          "explanation": "II is the antenna, used for feeling."
+        },
+        {
+          "question_number": 33,
+          "exam_reference": "1999:Q8",
+          "question": "The structure labelled III represents the",
+          "has_diagram": true,
+          "diagram_description": "Same housefly head diagram as Q32.",
+          "options": {
+            "A": "mandible",
+            "B": "palp",
+            "C": "proboscis",
+            "D": "labium"
+          },
+          "correct_answer": "C",
+          "explanation": "III is the lapping/sponging proboscis."
+        },
+        {
+          "question_number": 34,
+          "exam_reference": "2000:Q1",
+          "question": "Use the diagram above (butterfly pupa/chrysalis) to answer questions 34 and 35. The part that will develop into an organ for feeling is labelled",
+          "has_diagram": true,
+          "diagram_description": "Chrysalis (pupa) of a butterfly suspended by silk thread (II) with labels I (head/antenna region), II (silk girdle), III (spiracle), IV (silken pad).",
+          "options": {
+            "A": "IV",
+            "B": "III",
+            "C": "II",
+            "D": "I"
+          },
+          "correct_answer": "D",
+          "explanation": "I is the head region that develops antennae."
+        },
+        {
+          "question_number": 35,
+          "exam_reference": "2000:Q2",
+          "question": "The part labelled II is the",
+          "has_diagram": true,
+          "diagram_description": "Same butterfly pupa diagram as Q34.",
+          "options": {
+            "A": "silk thread",
+            "B": "thorax",
+            "C": "forewing",
+            "D": "anchor"
+          },
+          "correct_answer": "A",
+          "explanation": "II is the silk thread/girdle suspending the pupa on the twig."
+        },
+        {
+          "question_number": 36,
+          "exam_reference": "2001:Q4",
+          "question": "The jointed structure in insects that bears organs which are sensitive to touch, smell and vibration is the",
+          "has_diagram": false,
+          "options": {
+            "A": "maxilla",
+            "B": "labium",
+            "C": "antenna",
+            "D": "abdomen"
+          },
+          "correct_answer": "C",
+          "explanation": "Antenna."
+        },
+        {
+          "question_number": 37,
+          "exam_reference": "2001:Q7",
+          "question": "Water fleas, wood lice and barnacles belong to the group",
+          "has_diagram": false,
+          "options": {
+            "A": "Arachnida",
+            "B": "Crustacea",
+            "C": "Insecta",
+            "D": "Chilopoda"
+          },
+          "correct_answer": "B",
+          "explanation": "They are all crustaceans."
+        },
+        {
+          "question_number": 38,
+          "exam_reference": "2001:Q46",
+          "question": "The role of the male adult honey bee is to",
+          "has_diagram": false,
+          "options": {
+            "A": "clean the hive",
+            "B": "ventilate the hive",
+            "C": "mate with the queen",
+            "D": "care for the young"
+          },
+          "correct_answer": "C",
+          "explanation": "Drones mate with the virgin queen during the nuptial flight."
+        },
+        {
+          "question_number": 39,
+          "exam_reference": "2002:Q6",
+          "question": "When oil is poured into the breeding site of mosquitoes, it",
+          "has_diagram": false,
+          "options": {
+            "A": "deprives the larvae of water",
+            "B": "kills the adults",
+            "C": "suffocates the pupae",
+            "D": "slows down egg development"
+          },
+          "correct_answer": "C",
+          "explanation": "The oil film cuts off atmospheric oxygen, suffocating the aquatic larvae and pupae."
+        },
+        {
+          "question_number": 40,
+          "exam_reference": "2002:Q24",
+          "question": "A feature of the caste systems of bees and termites is that",
+          "has_diagram": false,
+          "options": {
+            "A": "the workers are sterile",
+            "B": "the kings are bigger than the queens",
+            "C": "only the workers perform duties",
+            "D": "nuptial flight is performed by all members"
+          },
+          "correct_answer": "A",
+          "explanation": "Workers in both honeybee and termite colonies are sterile."
+        },
+        {
+          "question_number": 41,
+          "exam_reference": "2003:Q10",
+          "question": "'Jointed skeleton' is absent in the",
+          "has_diagram": false,
+          "options": {
+            "A": "cockroach",
+            "B": "spider",
+            "C": "millipede",
+            "D": "snail",
+            "E": "dragon fly"
+          },
+          "correct_answer": "D",
+          "explanation": "See Q7. Snail is a mollusc."
+        },
+        {
+          "question_number": 42,
+          "exam_reference": "2004:Q7",
+          "question": "Insects are considered the most successful among the invertebrates because they",
+          "has_diagram": false,
+          "options": {
+            "A": "possess exoskeletons",
+            "B": "survive in various environmental conditions",
+            "C": "have wings for flight",
+            "D": "possess the ability to change their forms"
+          },
+          "correct_answer": "B",
+          "explanation": "Their adaptability enables them to survive in almost all habitats on Earth."
+        },
+        {
+          "question_number": 43,
+          "exam_reference": "2004:Q8",
+          "question": "The larval stage of a mosquito is called",
+          "has_diagram": false,
+          "options": {
+            "A": "wriggler",
+            "B": "grub",
+            "C": "maggot",
+            "D": "caterpillar"
+          },
+          "correct_answer": "A",
+          "explanation": "Mosquito larva = wriggler; pupa = tumbler."
+        },
+        {
+          "question_number": 44,
+          "exam_reference": "2004:Q9",
+          "question": "The function of the long-winged reproductives in a termite colony is to",
+          "has_diagram": false,
+          "options": {
+            "A": "disperse the population",
+            "B": "feed the young",
+            "C": "participate in swarming",
+            "D": "protect the young"
+          },
+          "correct_answer": "A",
+          "explanation": "They swarm and disperse to establish new colonies."
+        },
+        {
+          "question_number": 45,
+          "exam_reference": "2005:Q10",
+          "question": "The stage in the life history of a moth responsible for the destruction of agricultural crops is the",
+          "has_diagram": false,
+          "options": {
+            "A": "nymph",
+            "B": "imago",
+            "C": "pupa",
+            "D": "caterpillar"
+          },
+          "correct_answer": "D",
+          "explanation": "Caterpillar (larval stage)."
+        },
+        {
+          "question_number": 46,
+          "exam_reference": "2005:Q49",
+          "question": "The only caste in the termite colony whose members can feed themselves are the",
+          "has_diagram": false,
+          "options": {
+            "A": "reproductives",
+            "B": "workers",
+            "C": "nymphs",
+            "D": "soldiers"
+          },
+          "correct_answer": "B",
+          "explanation": "Workers forage, digest cellulose, and feed all other castes."
+        },
+        {
+          "question_number": 47,
+          "exam_reference": "2006:Q31",
+          "question": "Use the diagram above to answer questions 47 and 48. The maxillary palp is labelled",
+          "has_diagram": true,
+          "diagram_description": "Insect head diagram with labels I (antenna), II (compound eye), III, IV (maxillary palp).",
+          "options": {
+            "A": "III",
+            "B": "IV",
+            "C": "I",
+            "D": "II"
+          },
+          "correct_answer": "B",
+          "explanation": "IV is the maxillary palp."
+        },
+        {
+          "question_number": 48,
+          "exam_reference": "2006:Q32",
+          "question": "The structure labelled I is sensitive to",
+          "has_diagram": true,
+          "diagram_description": "Same insect head diagram as Q47.",
+          "options": {
+            "A": "light and touch",
+            "B": "chemicals only",
+            "C": "light only",
+            "D": "chemicals and touch"
+          },
+          "correct_answer": "D",
+          "explanation": "The antenna (I) has olfactory (chemical) and tactile (touch) receptors."
+        },
+        {
+          "question_number": 49,
+          "exam_reference": "2007:Q42",
+          "question": "The process of shedding the exoskeleton of an arthropod is known as",
+          "has_diagram": false,
+          "options": {
+            "A": "metamorphosis",
+            "B": "instar formation",
+            "C": "ecdysis",
+            "D": "tagmosis"
+          },
+          "correct_answer": "C",
+          "explanation": "Ecdysis (moulting)."
+        },
+        {
+          "question_number": 50,
+          "exam_reference": "2007:Q43",
+          "question": "Which of the following is common to the mosquito, housefly and blackfly?",
+          "has_diagram": false,
+          "options": {
+            "A": "They undergo complete metamorphosis",
+            "B": "They are parasites of man",
+            "C": "Their immature stages are aquatic",
+            "D": "Their adults have two pairs of wings"
+          },
+          "correct_answer": "A",
+          "explanation": "All three are dipterans (1 pair of wings) that undergo complete metamorphosis."
+        },
+        {
+          "question_number": 51,
+          "exam_reference": "2008:Q8",
+          "question": "The most abundant group of organisms in the animal kingdom is",
+          "has_diagram": false,
+          "options": {
+            "A": "Mammalia",
+            "B": "Aves",
+            "C": "Annelida",
+            "D": "Insecta"
+          },
+          "correct_answer": "D",
+          "explanation": "Insects make up ~70% of all known animal species."
+        },
+        {
+          "question_number": 52,
+          "exam_reference": "2009:Q47",
+          "question": "Which of the following animals is most adapted for water conservation?",
+          "has_diagram": false,
+          "options": {
+            "A": "Earthworms",
+            "B": "Mammals",
+            "C": "Flatworms",
+            "D": "Insects"
+          },
+          "correct_answer": "D",
+          "explanation": "Insects have a waterproof waxy cuticle and excrete insoluble uric acid."
+        },
+        {
+          "question_number": 53,
+          "exam_reference": "2010:Q49",
+          "question": "The main distinguishing features between the soldier termite and other members of the caste are the",
+          "has_diagram": false,
+          "options": {
+            "A": "presence of wings, possession of a large thorax and a small head",
+            "B": "absence of wings, possession of strong mandibles and a large head",
+            "C": "absence of wings, possession of big head and the absence of mandible",
+            "D": "presence of wings, possession of a small head and large thorax"
+          },
+          "correct_answer": "B",
+          "explanation": "Soldier termites are wingless with a large armoured head and powerful mandibles."
+        },
+        {
+          "question_number": 54,
+          "exam_reference": "2011:Q6",
+          "question": "Use the diagram above to answer questions 54 to 56. Which of the organisms represented are notable agricultural pests?",
+          "has_diagram": true,
+          "diagram_description": "Four organisms I (grasshopper), II, III (mosquito pupa/tumbler), IV (caterpillar).",
+          "options": {
+            "A": "II and III",
+            "B": "I and III",
+            "C": "II and IV",
+            "D": "I and IV"
+          },
+          "correct_answer": "D",
+          "explanation": "Grasshopper (I) and caterpillar (IV) are major crop pests."
+        },
+        {
+          "question_number": 55,
+          "exam_reference": "2011:Q7",
+          "question": "An economic importance of the organism represented by IV is that",
+          "has_diagram": true,
+          "diagram_description": "Same four-organism diagram as Q54.",
+          "options": {
+            "A": "its faeces pollutes drinking water",
+            "B": "it helps in the control of mosquito larvae",
+            "C": "it transmits water-borne diseases to humans",
+            "D": "it is destructive to farm crops"
+          },
+          "correct_answer": "D",
+          "explanation": "Caterpillars destroy farm crops by eating leaves."
+        },
+        {
+          "question_number": 56,
+          "exam_reference": "2011:Q8",
+          "question": "The adult form of III is a vector of",
+          "has_diagram": true,
+          "diagram_description": "Same four-organism diagram as Q54 (III: mosquito pupa).",
+          "options": {
+            "A": "cholera",
+            "B": "elephantiasis",
+            "C": "sleeping sickness",
+            "D": "river blindness"
+          },
+          "correct_answer": "B",
+          "explanation": "Adult Culex/Anopheles mosquitoes transmit filarial worms causing elephantiasis (filariasis)."
+        },
+        {
+          "question_number": 57,
+          "exam_reference": "2011:Q9",
+          "question": "The adaptive importance of nuptial flight from termite colonies is to",
+          "has_diagram": false,
+          "options": {
+            "A": "ensure cross-breeding between members of one colony to another",
+            "B": "expel the reproductives so as to provide enough food for other members",
+            "C": "disperse the reproductives in order to establish new colonies",
+            "D": "provide abundant food for birds and other animals during the early rains"
+          },
+          "correct_answer": "C",
+          "explanation": "Dispersal of reproductives to establish new colonies."
+        },
+        {
+          "question_number": 58,
+          "exam_reference": "2012:Q8",
+          "question": "An arthropod that is destructive at the early stage of its life cycle is",
+          "has_diagram": false,
+          "options": {
+            "A": "butterfly",
+            "B": "mosquito",
+            "C": "bee",
+            "D": "millipede"
+          },
+          "correct_answer": "A",
+          "explanation": "Butterfly caterpillars destroy crops."
+        },
+        {
+          "question_number": 59,
+          "exam_reference": "2012:Q48",
+          "question": "The significance of a very large number of termites involved in nuptial swarming is to",
+          "has_diagram": false,
+          "options": {
+            "A": "provide birds with plenty of food",
+            "B": "ensure their perpetuation despite predatory pressure",
+            "C": "search for a favourable place to breed",
+            "D": "ensure that every individual gets a mate"
+          },
+          "correct_answer": "B",
+          "explanation": "Large numbers ensure enough pairs survive predation to establish new colonies."
+        },
+        {
+          "question_number": 60,
+          "exam_reference": "2013:Q8",
+          "question": "Which of the following describes a characteristic of arthropods?",
+          "has_diagram": false,
+          "options": {
+            "A": "The organism has a pair of jointed appendages",
+            "B": "The body is not divided into a number of segments",
+            "C": "The body is covered by chitin",
+            "D": "The organism finds it easy to grow freely"
+          },
+          "correct_answer": "C",
+          "explanation": "All arthropods have a chitinous exoskeleton."
+        },
+        {
+          "question_number": 61,
+          "exam_reference": "2013:Q9",
+          "question": "Which of the following distinguishes a butterfly from a moth?",
+          "has_diagram": false,
+          "options": {
+            "A": "Both are active during the day",
+            "B": "They have similar antennae",
+            "C": "The abdomen of a moth is fatter than that of a butterfly",
+            "D": "The wings of a butterfly rest horizontally but those of a moth rest vertically"
+          },
+          "correct_answer": "C",
+          "explanation": "Moths have fatter, hairier bodies than butterflies (and rest wings horizontally, while butterflies rest wings vertically)."
+        },
+        {
+          "question_number": 62,
+          "exam_reference": "2013:Q13",
+          "question": "Proboscis is a structure that is mostly found in",
+          "has_diagram": false,
+          "options": {
+            "A": "tapeworms",
+            "B": "amphibians",
+            "C": "molluscs",
+            "D": "insects"
+          },
+          "correct_answer": "D",
+          "explanation": "Insects such as butterflies, mosquitoes, and houseflies have a proboscis."
+        }
+      ]
+    },
+    {
+      "chapter": 8,
+      "title": "CLASSIFICATION VI: VERTEBRATES I - PISCES, AMPHIBIANS, REPTILES",
+      "total_questions": 55,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "1978:Q26",
+          "question": "Use the fish diagram above to answer questions 1 and 2. The part numbered 12 is",
+          "has_diagram": true,
+          "diagram_description": "Bony fish diagram with numbered parts 1–12 (10: scales, 12: operculum/opercular plate).",
+          "options": {
+            "A": "pectoral fin",
+            "B": "scale",
+            "C": "opercular plate",
+            "D": "gill plate",
+            "E": "pectoral girdle"
+          },
+          "correct_answer": "C",
+          "explanation": "12 is the operculum (opercular plate / gill cover)."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "1978:Q27",
+          "question": "During the movement of the fish from point A to target B, one of these parts is not involved:",
+          "has_diagram": true,
+          "diagram_description": "Same bony fish diagram as Q1.",
+          "options": {
+            "A": "7",
+            "B": "5",
+            "C": "3",
+            "D": "6",
+            "E": "10"
+          },
+          "correct_answer": "E",
+          "explanation": "10 represents scales, which provide protection and are not directly involved in propulsion/locomotion."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "1978:Q28",
+          "question": "The feature that distinguishes the toad or frog from a fish is the absence of",
+          "has_diagram": false,
+          "options": {
+            "A": "scales",
+            "B": "lungs",
+            "C": "paired appendages",
+            "D": "a tail",
+            "E": "skin glands"
+          },
+          "correct_answer": "A",
+          "explanation": "Amphibians (toad/frog) have naked moist/warty skin with no scales, whereas fish have scales."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "1978:Q29",
+          "question": "Which of these is not associated with the tadpole stages of the toad or frog?",
+          "has_diagram": false,
+          "options": {
+            "A": "V-shaped gland",
+            "B": "Operculum",
+            "C": "External gills",
+            "D": "Jelly",
+            "E": "Shell"
+          },
+          "correct_answer": "E",
+          "explanation": "Amphibian eggs are laid in jelly without calcareous shells."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "1980:Q6",
+          "question": "Some of the features of an animal are scales, teeth, nares and backbone. The animal is likely to be a",
+          "has_diagram": false,
+          "options": {
+            "A": "toad",
+            "B": "bird",
+            "C": "lizard",
+            "D": "rat",
+            "E": "bat"
+          },
+          "correct_answer": "C",
+          "explanation": "Lizards (reptiles) have scales, teeth, nostrils (nares), and a backbone."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "1981:Q4",
+          "question": "Which of the following animals is cold-blooded?",
+          "has_diagram": false,
+          "options": {
+            "A": "Cat",
+            "B": "Lizard",
+            "C": "Whale",
+            "D": "Bird",
+            "E": "Horse"
+          },
+          "correct_answer": "B",
+          "explanation": "Lizards (reptiles), amphibians, and fish are poikilothermic (cold-blooded); birds and mammals are homoiothermic."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "1982:Q17",
+          "question": "The main function of the swim-bladder is for",
+          "has_diagram": false,
+          "options": {
+            "A": "swimming",
+            "B": "detecting sound",
+            "C": "buoyancy",
+            "D": "breathing",
+            "E": "reproduction"
+          },
+          "correct_answer": "C",
+          "explanation": "The swim-bladder regulates buoyancy in bony fishes."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "1982:Q27",
+          "question": "When an operculate fish breathes it takes in water through the",
+          "has_diagram": false,
+          "options": {
+            "A": "mouth and passes it out through the same way",
+            "B": "mouth and passes it out through the operculum",
+            "C": "operculum and passes it out through the mouth",
+            "D": "operculum and passes it out through the nostrils",
+            "E": "nostrils and passes it out through the operculum"
+          },
+          "correct_answer": "B",
+          "explanation": "Water enters the mouth, flows over the gills, and exits through the operculum."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "1983:Q6",
+          "question": "Which of the following structures is NOT found in the female Agama lizard?",
+          "has_diagram": false,
+          "options": {
+            "A": "Pre-anal pads",
+            "B": "Ear drum",
+            "C": "Gular fold",
+            "D": "Nasal scale",
+            "E": "Nuchal crest"
+          },
+          "correct_answer": "A",
+          "explanation": "Pre-anal pads (associated with hemipenes) are found only in males."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "1984:Q2",
+          "question": "The male toad differs from the female by having",
+          "has_diagram": false,
+          "options": {
+            "A": "vocal sacs",
+            "B": "shorter hind limbs",
+            "C": "longer forelimbs",
+            "D": "bulging eyes",
+            "E": "nictitating membrane"
+          },
+          "correct_answer": "A",
+          "explanation": "Male toads possess vocal sacs for croaking (and nuptial pads on forelimbs)."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "1984:Q14",
+          "question": "The dorsal and anal fins of fish are used for",
+          "has_diagram": false,
+          "options": {
+            "A": "upward movements",
+            "B": "controlling rolling movements",
+            "C": "downward movements",
+            "D": "steering",
+            "E": "buoyancy"
+          },
+          "correct_answer": "B",
+          "explanation": "Median (dorsal and anal) fins stabilize the fish and prevent rolling."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "1985:Q5",
+          "question": "In fish, the sense organs which detect movements in the water are located within the",
+          "has_diagram": false,
+          "options": {
+            "A": "gills",
+            "B": "operculum",
+            "C": "nostrils",
+            "D": "median fins",
+            "E": "lateral line"
+          },
+          "correct_answer": "E",
+          "explanation": "The lateral line detects vibrations and pressure changes in water."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "1985:Q9",
+          "question": "At what stage in the life history of a toad is its mode of breathing similar to that of a fish?",
+          "has_diagram": false,
+          "options": {
+            "A": "Tadpole stage",
+            "B": "External gill stage",
+            "C": "Adult stage",
+            "D": "Internal gill stage",
+            "E": "Larval stage"
+          },
+          "correct_answer": "D",
+          "explanation": "During the internal gill stage (covered by an operculum), the tadpole breathes just like a bony fish."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "1986:Q9",
+          "question": "Fishes are cold-blooded because their body temperature is",
+          "has_diagram": false,
+          "options": {
+            "A": "constantly low",
+            "B": "constantly high",
+            "C": "dependent on that of their surroundings",
+            "D": "regulated at will"
+          },
+          "correct_answer": "C",
+          "explanation": "Poikilothermic animals have body temperatures that vary with the environment."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "1986:Q12",
+          "question": "The fins making the limbs of the bony fish are",
+          "has_diagram": false,
+          "options": {
+            "A": "caudal and ventral",
+            "B": "ventral and pelvic",
+            "C": "pelvic and pectoral",
+            "D": "pectoral and dorsal"
+          },
+          "correct_answer": "C",
+          "explanation": "Paired pectoral and pelvic fins correspond to forelimbs and hindlimbs of terrestrial vertebrates."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "1988:Q12",
+          "question": "The long and coiled intestine of a young tadpole is an adaptation to its",
+          "has_diagram": false,
+          "options": {
+            "A": "herbivorous diet",
+            "B": "carnivorous diet",
+            "C": "aquatic habitat",
+            "D": "insectivorous habit"
+          },
+          "correct_answer": "A",
+          "explanation": "Herbivores require a long coiled intestine to digest plant cellulose."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "1988:Q15",
+          "question": "The major function of the swim-bladder in fishes is",
+          "has_diagram": false,
+          "options": {
+            "A": "breathing",
+            "B": "buoyancy",
+            "C": "swimming",
+            "D": "diving"
+          },
+          "correct_answer": "B",
+          "explanation": "Buoyancy."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "1990:Q10",
+          "question": "Which of the following animals has homodont dentition?",
+          "has_diagram": false,
+          "options": {
+            "A": "Rat",
+            "B": "Man",
+            "C": "Lizard",
+            "D": "Pigeon"
+          },
+          "correct_answer": "C",
+          "explanation": "Lizards (reptiles) have uniform, conical homodont teeth; mammals are heterodont; birds lack teeth."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "1990:Q11",
+          "question": "In which of the following does external fertilization take place?",
+          "has_diagram": false,
+          "options": {
+            "A": "Toad",
+            "B": "Lizard",
+            "C": "Bird",
+            "D": "Cockroach"
+          },
+          "correct_answer": "A",
+          "explanation": "Toads shed eggs and sperm into water for external fertilization."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "1991:Q13",
+          "question": "Use the figure above (tadpole) to answer questions 20 and 21. The structure labelled 4 is for",
+          "has_diagram": true,
+          "diagram_description": "Tadpole diagram with labels including coiled intestine (4) and tail (5).",
+          "options": {
+            "A": "feeding",
+            "B": "attachment",
+            "C": "excretion",
+            "D": "respiration"
+          },
+          "correct_answer": "A",
+          "explanation": "4 is the coiled intestine (feeding/digestion)."
+        },
+        {
+          "question_number": 21,
+          "exam_reference": "1991:Q14",
+          "question": "As the tadpole develops, the structure labelled 5",
+          "has_diagram": true,
+          "diagram_description": "Same tadpole diagram as Q20.",
+          "options": {
+            "A": "grows longer",
+            "B": "becomes shorter",
+            "C": "becomes the hind legs",
+            "D": "remains unchanged"
+          },
+          "correct_answer": "B",
+          "explanation": "5 is the tail, which is reabsorbed and becomes shorter during metamorphosis."
+        },
+        {
+          "question_number": 22,
+          "exam_reference": "1991:Q15",
+          "question": "The gill rakers of fishes take part in",
+          "has_diagram": false,
+          "options": {
+            "A": "feeding",
+            "B": "respiration",
+            "C": "swimming",
+            "D": "diffusion"
+          },
+          "correct_answer": "A",
+          "explanation": "Gill rakers strain food particles and prevent them from entering the delicate gill filaments."
+        },
+        {
+          "question_number": 23,
+          "exam_reference": "1993:Q10",
+          "question": "Use the figures above (stages of toad metamorphosis) to answer questions 23 and 24. Which of the following is the correct order of the developmental stages?",
+          "has_diagram": true,
+          "diagram_description": "Five numbered developmental stages 1–5 of a toad from egg/young tadpole to adult.",
+          "options": {
+            "A": "1 -> 2 -> 3 -> 4 -> 5",
+            "B": "5 -> 1 -> 3 -> 2 -> 4",
+            "C": "2 -> 1 -> 3 -> 4 -> 5",
+            "D": "5 -> 3 -> 2 -> 1 -> 4"
+          },
+          "correct_answer": "D",
+          "explanation": "Correct chronological sequence is 5 -> 3 -> 2 -> 1 -> 4."
+        },
+        {
+          "question_number": 24,
+          "exam_reference": "1993:Q11",
+          "question": "Stage 3 breathes",
+          "has_diagram": true,
+          "diagram_description": "Same toad metamorphosis stages diagram as Q23.",
+          "options": {
+            "A": "with the lungs",
+            "B": "with the external gills",
+            "C": "with the internal gills",
+            "D": "through the skin"
+          },
+          "correct_answer": "C",
+          "explanation": "Stage 3 is the internal gill tadpole stage."
+        },
+        {
+          "question_number": 25,
+          "exam_reference": "1993:Q49",
+          "question": "Cold-blooded animals are referred to as",
+          "has_diagram": false,
+          "options": {
+            "A": "poikilothermic",
+            "B": "homoiothermic",
+            "C": "polythermic",
+            "D": "homeostasis"
+          },
+          "correct_answer": "A",
+          "explanation": "Poikilothermic."
+        },
+        {
+          "question_number": 26,
+          "exam_reference": "1993:Q50",
+          "question": "Which of the organisms has lost the pentadactyl limb structure?",
+          "has_diagram": false,
+          "options": {
+            "A": "Bat",
+            "B": "Fish",
+            "C": "Frog",
+            "D": "Pigeon"
+          },
+          "correct_answer": "B",
+          "explanation": "Fish have fins rather than pentadactyl (5-digit) limbs."
+        },
+        {
+          "question_number": 27,
+          "exam_reference": "1994:Q9",
+          "question": "Which of the following combinations differentiates a bony fish from a cartilaginous fish? I. Presence of gills II. Absence of gill slits III. Possession of bony skeleton IV. Possession of laterally compressed body V. Possession of dorso-ventrally compressed body",
+          "has_diagram": false,
+          "options": {
+            "A": "I, II and III",
+            "B": "I, III and IV",
+            "C": "II, III and IV",
+            "D": "II, III and V"
+          },
+          "correct_answer": "C",
+          "explanation": "Bony fishes have an operculum (no visible gill slits, II), bony skeleton (III), and laterally compressed body (IV)."
+        },
+        {
+          "question_number": 28,
+          "exam_reference": "1994:Q10",
+          "question": "Which is the most important adaptation of a bony fish to life in water?",
+          "has_diagram": false,
+          "options": {
+            "A": "The possession of a streamlined shape",
+            "B": "The presence of overlapping scales",
+            "C": "The covering of the body by thin film of slime",
+            "D": "The possession of a caudal fin"
+          },
+          "correct_answer": "A",
+          "explanation": "A streamlined shape minimizes water resistance during swimming."
+        },
+        {
+          "question_number": 29,
+          "exam_reference": "1995:Q8",
+          "question": "In which of the following vertebrates does the skin function as a respiratory surface?",
+          "has_diagram": false,
+          "options": {
+            "A": "Rat",
+            "B": "Lizard",
+            "C": "Fish",
+            "D": "Frog"
+          },
+          "correct_answer": "D",
+          "explanation": "Frogs carry out cutaneous respiration through their moist, vascularized skin."
+        },
+        {
+          "question_number": 30,
+          "exam_reference": "1997:Q25",
+          "question": "In which of the following groups of vertebrates would the largest amount of yolk be found in the egg?",
+          "has_diagram": false,
+          "options": {
+            "A": "Mammals",
+            "B": "Fishes",
+            "C": "Amphibians",
+            "D": "Reptiles"
+          },
+          "correct_answer": "D",
+          "explanation": "Reptiles lay large cleidoic/amniotic eggs with abundant yolk for full development on land."
+        },
+        {
+          "question_number": 31,
+          "exam_reference": "1998:Q9",
+          "question": "The structures that prevent food particles from escaping through the fish gills are called gill",
+          "has_diagram": false,
+          "options": {
+            "A": "arches",
+            "B": "filaments",
+            "C": "rakers",
+            "D": "lamellae"
+          },
+          "correct_answer": "C",
+          "explanation": "Gill rakers."
+        },
+        {
+          "question_number": 32,
+          "exam_reference": "1999:Q3",
+          "question": "The possession of scales, laying of eggs with shells and bony structure of the head are characteristics shared by",
+          "has_diagram": false,
+          "options": {
+            "A": "birds and reptiles",
+            "B": "fishes and birds",
+            "C": "reptiles and fishes",
+            "D": "birds and molluscs"
+          },
+          "correct_answer": "A",
+          "explanation": "Birds (scales on legs, shelled eggs) and reptiles share these evolutionary traits (book key prints B by typo while explaining birds and reptiles)."
+        },
+        {
+          "question_number": 33,
+          "exam_reference": "1999:Q11",
+          "question": "The key event in the transition of the amphibians from water to land is the",
+          "has_diagram": false,
+          "options": {
+            "A": "replacement of the gills with lungs",
+            "B": "possession of webbed limbs",
+            "C": "development of long hind limbs",
+            "D": "possession of tympanic membrane"
+          },
+          "correct_answer": "A",
+          "explanation": "Lungs replace gills to allow breathing of atmospheric oxygen on land."
+        },
+        {
+          "question_number": 34,
+          "exam_reference": "2000:Q4",
+          "question": "The pair of fins that controls steering, balancing and change of direction and pitch in fish is",
+          "has_diagram": false,
+          "options": {
+            "A": "dorsal and anal",
+            "B": "pectoral and pelvic",
+            "C": "caudal and dorsal",
+            "D": "anal and pelvic"
+          },
+          "correct_answer": "B",
+          "explanation": "Paired pectoral and pelvic fins control steering, balancing, pitching, and braking."
+        },
+        {
+          "question_number": 35,
+          "exam_reference": "2001:Q2",
+          "question": "Amphibians are normally found",
+          "has_diagram": false,
+          "options": {
+            "A": "on dry land and in water",
+            "B": "in water and on moist land",
+            "C": "on moist land",
+            "D": "in water"
+          },
+          "correct_answer": "B",
+          "explanation": "Amphibians have a dual habitat: in water (for breeding) and on moist land."
+        },
+        {
+          "question_number": 36,
+          "exam_reference": "2002:Q7",
+          "question": "Use the diagram above to answer questions 36 and 37. The correct evolutionary sequence of the organisms represented is",
+          "has_diagram": true,
+          "diagram_description": "Four vertebrates labelled I (mammal), II (bird), III (reptile/amphibian), IV (fish).",
+          "options": {
+            "A": "I -> II -> III -> IV",
+            "B": "II -> III -> IV -> I",
+            "C": "III -> II -> I -> IV",
+            "D": "IV -> III -> II -> I"
+          },
+          "correct_answer": "D",
+          "explanation": "Fish (IV) -> Amphibian/Reptile (III) -> Bird (II) -> Mammal (I)."
+        },
+        {
+          "question_number": 37,
+          "exam_reference": "2002:Q8",
+          "question": "Ovoviviparity is the type of fertilization exhibited by the organism labelled",
+          "has_diagram": true,
+          "diagram_description": "Same four-vertebrate diagram as Q36.",
+          "options": {
+            "A": "I",
+            "B": "II",
+            "C": "III",
+            "D": "IV"
+          },
+          "correct_answer": "D",
+          "explanation": "Certain fishes (IV, e.g. guppy, dogfish) exhibit ovoviviparity."
+        },
+        {
+          "question_number": 38,
+          "exam_reference": "2002:Q30",
+          "question": "The presence of endoskeleton is characteristic of",
+          "has_diagram": false,
+          "options": {
+            "A": "invertebrates",
+            "B": "vertebrates",
+            "C": "Insecta",
+            "D": "Coelenterata"
+          },
+          "correct_answer": "B",
+          "explanation": "Vertebrates have an internal bony/cartilaginous endoskeleton including a backbone."
+        },
+        {
+          "question_number": 39,
+          "exam_reference": "2003:Q5",
+          "question": "Use the figure above (frog/toad in water) to answer questions 39 and 40. A noticeable adaptation of the animal to its aquatic habitat is the possession of",
+          "has_diagram": true,
+          "diagram_description": "Amphibian (frog) in water with arrows I (water loss/evaporation) and II (water intake/osmosis) and webbed hind feet.",
+          "options": {
+            "A": "a wide mouth",
+            "B": "large eyes",
+            "C": "webbed digits",
+            "D": "fore limbs"
+          },
+          "correct_answer": "C",
+          "explanation": "Webbed digits on hind feet facilitate swimming."
+        },
+        {
+          "question_number": 40,
+          "exam_reference": "2003:Q6",
+          "question": "The processes of water loss and intake indicated by the arrows labelled I and II are respectively",
+          "has_diagram": true,
+          "diagram_description": "Same frog water-balance diagram as Q39.",
+          "options": {
+            "A": "exhalation and osmosis",
+            "B": "urination and diffusion",
+            "C": "osmosis and diffusion",
+            "D": "evaporation and osmosis"
+          },
+          "correct_answer": "D",
+          "explanation": "Water is lost by evaporation (I) and absorbed through the skin by osmosis (II)."
+        },
+        {
+          "question_number": 41,
+          "exam_reference": "2005:Q7",
+          "question": "I. Rattus rattus II. Agama agama III. Bufo regularis IV. Tilapia zilli. The order of evolutionary advancement of the above vertebrates is",
+          "has_diagram": false,
+          "options": {
+            "A": "I, II, III, IV",
+            "B": "I, IV, III, II",
+            "C": "II, III, IV, I",
+            "D": "IV, III, II, I"
+          },
+          "correct_answer": "D",
+          "explanation": "Fish (IV) -> Toad (III) -> Lizard (II) -> Rat (I)."
+        },
+        {
+          "question_number": 42,
+          "exam_reference": "2005:Q13",
+          "question": "The main function of the caudal fin in Tilapia is to",
+          "has_diagram": false,
+          "options": {
+            "A": "propel it forward in water",
+            "B": "steer it while changing direction",
+            "C": "balance it in water",
+            "D": "enable it to float in water"
+          },
+          "correct_answer": "A",
+          "explanation": "The caudal (tail) fin provides forward thrust/propulsion."
+        },
+        {
+          "question_number": 43,
+          "exam_reference": "2007:Q15",
+          "question": "In lizards, the lowering of the gular fold is used to",
+          "has_diagram": false,
+          "options": {
+            "A": "catch insects",
+            "B": "attract mates",
+            "C": "defend their territory",
+            "D": "frighten enemies"
+          },
+          "correct_answer": "B",
+          "explanation": "Lowering the gular fold (and head nodding) is a courtship display to attract mates."
+        },
+        {
+          "question_number": 44,
+          "exam_reference": "2007:Q16",
+          "question": "An example of a fish that aestivates is",
+          "has_diagram": false,
+          "options": {
+            "A": "shark",
+            "B": "croaker",
+            "C": "lung fish",
+            "D": "cat fish"
+          },
+          "correct_answer": "C",
+          "explanation": "Lungfish can breathe air via a modified swim-bladder and aestivate in mud during dry seasons."
+        },
+        {
+          "question_number": 45,
+          "exam_reference": "2007:Q18",
+          "question": "Use the figure above (mating toads with eggs) to answer questions 45 and 46. The diagram shows that the organisms are",
+          "has_diagram": true,
+          "diagram_description": "Male toad mounted on female toad's back laying a string of eggs in water.",
+          "options": {
+            "A": "hermaphrodite",
+            "B": "viviparous",
+            "C": "oviparous",
+            "D": "ovoviviparous"
+          },
+          "correct_answer": "C",
+          "explanation": "Egg-laying animals are oviparous."
+        },
+        {
+          "question_number": 46,
+          "exam_reference": "2007:Q19",
+          "question": "The breeding posture illustrated in the diagram is known as",
+          "has_diagram": true,
+          "diagram_description": "Same mating toads diagram as Q45.",
+          "options": {
+            "A": "mating",
+            "B": "amplexus",
+            "C": "courtship display",
+            "D": "reproductive swimming"
+          },
+          "correct_answer": "B",
+          "explanation": "The grasping embrace of the male toad on the female's back is called amplexus (book key prints A)."
+        },
+        {
+          "question_number": 47,
+          "exam_reference": "2008:Q10",
+          "question": "Which of the following is used mainly for balancing in fish?",
+          "has_diagram": false,
+          "options": {
+            "A": "The caudal fin",
+            "B": "The pectoral fin",
+            "C": "The anal fin",
+            "D": "The dorsal fin"
+          },
+          "correct_answer": "D",
+          "explanation": "Dorsal fin stabilizes/balances the fish against rolling (pectoral/pelvic also assist)."
+        },
+        {
+          "question_number": 48,
+          "exam_reference": "2008:Q12",
+          "question": "The most important characteristic that makes reptiles conquer terrestrial habitats is the possession of",
+          "has_diagram": false,
+          "options": {
+            "A": "long tail",
+            "B": "scaly skin",
+            "C": "sharp claw",
+            "D": "amniotic egg"
+          },
+          "correct_answer": "D",
+          "explanation": "Both dry scaly skin (prevents water loss; book key: B) and amniotic shelled egg (reproduction without water; D) enabled terrestrial conquest."
+        },
+        {
+          "question_number": 49,
+          "exam_reference": "2009:Q5",
+          "question": "The first terrestrial vertebrates evolved from",
+          "has_diagram": false,
+          "options": {
+            "A": "Pisces",
+            "B": "Reptilia",
+            "C": "Amphibia",
+            "D": "Mammalia"
+          },
+          "correct_answer": "A",
+          "explanation": "Amphibians (first land vertebrates) evolved from Pisces (lobe-finned fishes)."
+        },
+        {
+          "question_number": 50,
+          "exam_reference": "2009:Q10",
+          "question": "The feature that makes locomotion in water easy for fish is the",
+          "has_diagram": false,
+          "options": {
+            "A": "scaly body",
+            "B": "slimy body",
+            "C": "streamlined body",
+            "D": "lateral line"
+          },
+          "correct_answer": "C",
+          "explanation": "Streamlined body reduces drag."
+        },
+        {
+          "question_number": 51,
+          "exam_reference": "2010:Q6",
+          "question": "Use the figures above to answer questions 51 and 52. With respect to their decreasing dependence on aquatic conditions for reproduction, which of the following is the correct arrangement of the animals represented?",
+          "has_diagram": true,
+          "diagram_description": "Four vertebrates labelled I (mammal/bird), II (reptile), III (amphibian), IV (fish).",
+          "options": {
+            "A": "IV, III, II and I",
+            "B": "I, II, IV and III",
+            "C": "III, II, IV and I",
+            "D": "I, IV, II and III"
+          },
+          "correct_answer": "A",
+          "explanation": "Fish (IV) -> Amphibian (III) -> Reptile (II) -> Mammal/Bird (I)."
+        },
+        {
+          "question_number": 52,
+          "exam_reference": "2010:Q7",
+          "question": "Which of the animals represents the oldest creatures in terms of evolutionary history?",
+          "has_diagram": true,
+          "diagram_description": "Same four-vertebrate diagram as Q51.",
+          "options": {
+            "A": "II",
+            "B": "I",
+            "C": "IV",
+            "D": "III"
+          },
+          "correct_answer": "C",
+          "explanation": "Fish (IV) are the oldest/most primitive vertebrates."
+        },
+        {
+          "question_number": 53,
+          "exam_reference": "2011:Q2",
+          "question": "The function of the red head in male Agama lizards is to",
+          "has_diagram": false,
+          "options": {
+            "A": "attract female lizards for mating purposes",
+            "B": "warn predators of the distastefulness of the animal",
+            "C": "conceal and camouflage the animal from predators",
+            "D": "scare other males from the territory"
+          },
+          "correct_answer": "A",
+          "explanation": "Bright red/orange head colouration is a sexual display to attract females."
+        },
+        {
+          "question_number": 54,
+          "exam_reference": "2012:Q47",
+          "question": "The basking of Agama lizards in the sun is to",
+          "has_diagram": false,
+          "options": {
+            "A": "change the colour of their body",
+            "B": "raise their body temperature to become active",
+            "C": "fight to defend their territories",
+            "D": "attract the female for courtship"
+          },
+          "correct_answer": "B",
+          "explanation": "Being poikilothermic, lizards bask to absorb heat and raise metabolic activity."
+        },
+        {
+          "question_number": 55,
+          "exam_reference": "2014:Q48",
+          "question": "An example of a poikilothermic organism is a",
+          "has_diagram": false,
+          "options": {
+            "A": "lizard",
+            "B": "cockroach",
+            "C": "rabbit",
+            "D": "bird"
+          },
+          "correct_answer": "A",
+          "explanation": "Lizard (and cockroach too; book key: A)."
+        }
+      ]
+    },
+    {
+      "chapter": 9,
+      "title": "CLASSIFICATION VII: VERTEBRATES II - BIRDS AND MAMMALS",
+      "total_questions": 35,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "1978:Q8",
+          "question": "A trawler on a fishing trip landed a type of animal with hairs on its body. This animal could have been",
+          "has_diagram": false,
+          "options": {
+            "A": "an amphibian",
+            "B": "a reptile",
+            "C": "a shark",
+            "D": "a mammal",
+            "E": "a seagull"
+          },
+          "correct_answer": "D",
+          "explanation": "Hair/fur is a unique diagnostic feature of mammals."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "1978:Q31",
+          "question": "Which of these is not a part of the feather of a bird?",
+          "has_diagram": false,
+          "options": {
+            "A": "Wing",
+            "B": "Aftershaft",
+            "C": "Inferior umbilicus",
+            "D": "Vane",
+            "E": "Barbule"
+          },
+          "correct_answer": "A",
+          "explanation": "Wing is the modified forelimb of a bird, not a part of a feather."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "1982:Q3",
+          "question": "Which of these animals is NOT metamerically segmented?",
+          "has_diagram": false,
+          "options": {
+            "A": "Tapeworm",
+            "B": "Earthworm",
+            "C": "Centipede",
+            "D": "Crayfish",
+            "E": "Shark"
+          },
+          "correct_answer": "E",
+          "explanation": "Book key: E (shark is a vertebrate; tapeworm actually has pseudometamerism)."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "1982:Q7",
+          "question": "A homoiothermic animal kept in a room where the temperature is lower than the body temperature may lose heat by four physical processes. Which of the following is NOT a physical process connected with body temperature regulation?",
+          "has_diagram": false,
+          "options": {
+            "A": "Radiation",
+            "B": "Sweat",
+            "C": "Evaporation",
+            "D": "Conduction",
+            "E": "Convection"
+          },
+          "correct_answer": "B",
+          "explanation": "Sweat is a fluid substance, not a physical heat-transfer process (evaporation of sweat is the process)."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "1984:Q11",
+          "question": "Fig. 1 represents a quill feather. The structure labelled 'M' is the",
+          "has_diagram": true,
+          "diagram_description": "Quill feather diagram with labels J (vane), K (rachis/shaft), M (superior umbilicus), N (quill), O (inferior umbilicus).",
+          "options": {
+            "A": "quill",
+            "B": "rachis",
+            "C": "superior umbilicus",
+            "D": "inferior umbilicus",
+            "E": "aftershaft"
+          },
+          "correct_answer": "C",
+          "explanation": "M is the superior umbilicus at the base of the vane."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "1984:Q24",
+          "question": "Use Fig. 2 (transverse section of a fowl's egg) to answer questions 6 and 7. The young chick is formed from",
+          "has_diagram": true,
+          "diagram_description": "Fowl's egg cross-section with labels 1 (air space), 2 (germinal disc), 3 (yolk), 4 (albumen), 5 (chalaza), 6 (shell).",
+          "options": {
+            "A": "3",
+            "B": "3 and 4",
+            "C": "1, 3 and 5",
+            "D": "2",
+            "E": "4"
+          },
+          "correct_answer": "D",
+          "explanation": "2 is the germinal disc (blastoderm) which develops into the embryo/chick."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "1984:Q25",
+          "question": "Which parts provide food for the developing chick?",
+          "has_diagram": true,
+          "diagram_description": "Same fowl's egg cross-section as Q6.",
+          "options": {
+            "A": "2 and 3",
+            "B": "4 and 5",
+            "C": "3 and 4",
+            "D": "2 and 5",
+            "E": "1 and 2"
+          },
+          "correct_answer": "C",
+          "explanation": "Yolk (3) and albumen (4) nourish the developing embryo."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "1984:Q32",
+          "question": "Which of the following adaptations is NOT concerned with the flight of birds?",
+          "has_diagram": false,
+          "options": {
+            "A": "Streamlined shape",
+            "B": "Presence of powerful muscles",
+            "C": "Reduced body weight",
+            "D": "Broad sternum",
+            "E": "Webbed feet"
+          },
+          "correct_answer": "E",
+          "explanation": "Webbed feet are an adaptation for swimming (e.g. ducks), not flight."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "1985:Q24",
+          "question": "In mammals, the function of the sebaceous gland is to",
+          "has_diagram": false,
+          "options": {
+            "A": "produce sweat",
+            "B": "secrete sodium",
+            "C": "secrete water",
+            "D": "produce an oily substance",
+            "E": "manufacture vitamin D for the skin"
+          },
+          "correct_answer": "D",
+          "explanation": "Sebaceous glands secrete sebum (oily substance) to keep hair and skin waterproof and supple."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "1986:Q5",
+          "question": "For effective functioning of a bird's quill feather, hooks fit on the ridges of the",
+          "has_diagram": false,
+          "options": {
+            "A": "vane",
+            "B": "rachis",
+            "C": "barbules",
+            "D": "barbs"
+          },
+          "correct_answer": "C",
+          "explanation": "Hooks on upper barbules interlock with grooves/ridges on adjacent barbules."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "1990:Q13",
+          "question": "A feature which adapts birds to flight is the possession of",
+          "has_diagram": false,
+          "options": {
+            "A": "scaly legs",
+            "B": "light bones",
+            "C": "two walking legs",
+            "D": "a pointed beak"
+          },
+          "correct_answer": "B",
+          "explanation": "Hollow, light (pneumatic) bones reduce body weight for flight."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "1993:Q6",
+          "question": "In which of the following organisms would glycogen be stored?",
+          "has_diagram": false,
+          "options": {
+            "A": "Spirogyra",
+            "B": "Chlamydomonas",
+            "C": "Rattus",
+            "D": "Mangifera"
+          },
+          "correct_answer": "C",
+          "explanation": "Rattus (rat) is an animal and stores glucose as glycogen (plants store starch)."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "1995:Q9",
+          "question": "Birds maintain their body temperature with the help of their",
+          "has_diagram": false,
+          "options": {
+            "A": "blood which maintains constant temperature",
+            "B": "feathers which cover the body",
+            "C": "skin which conserves moisture",
+            "D": "veins which transport fluid of constant temperature to all body tissues"
+          },
+          "correct_answer": "B",
+          "explanation": "Feathers trap air and provide thermal insulation."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "1995:Q14",
+          "question": "The mammalian organ which acts as a digestive and as an endocrine organ is the",
+          "has_diagram": false,
+          "options": {
+            "A": "oesophagus",
+            "B": "liver",
+            "C": "pancreas",
+            "D": "spleen"
+          },
+          "correct_answer": "C",
+          "explanation": "Pancreas secretes digestive enzymes (exocrine) and insulin/glucagon (endocrine)."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "1998:Q10",
+          "question": "A distinguishing feature of mammals is the possession of",
+          "has_diagram": false,
+          "options": {
+            "A": "skin",
+            "B": "scale",
+            "C": "nail",
+            "D": "hair"
+          },
+          "correct_answer": "D",
+          "explanation": "Hair/fur is unique to mammals."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "1999:Q23",
+          "question": "In dissection, the rib cage of a mammal has to be opened in order to expose the",
+          "has_diagram": false,
+          "options": {
+            "A": "diaphragm",
+            "B": "liver",
+            "C": "heart",
+            "D": "sternum"
+          },
+          "correct_answer": "C",
+          "explanation": "The rib cage encloses the thoracic cavity containing the heart and lungs."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "1999:Q31",
+          "question": "In mammals, the organ which performs digestive and endocrine functions is the",
+          "has_diagram": false,
+          "options": {
+            "A": "liver",
+            "B": "pancreas",
+            "C": "gastric gland",
+            "D": "salivary gland"
+          },
+          "correct_answer": "B",
+          "explanation": "Pancreas."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "2000:Q7",
+          "question": "A characteristic of vertebrates that is unique to mammals is",
+          "has_diagram": false,
+          "options": {
+            "A": "the presence of pentadactyl limbs",
+            "B": "parental care",
+            "C": "the possession of scrotum",
+            "D": "pulmonary circulation"
+          },
+          "correct_answer": "C",
+          "explanation": "Only mammals possess a scrotum housing the testes outside the abdominal cavity."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "2000:Q49",
+          "question": "Complex social behaviour and organization are found mostly in",
+          "has_diagram": false,
+          "options": {
+            "A": "insects",
+            "B": "birds",
+            "C": "reptiles",
+            "D": "mammals"
+          },
+          "correct_answer": "D",
+          "explanation": "Book key: D (e.g. humans/primates; social insects also show complex caste systems)."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "2001:Q3",
+          "question": "Viviparity occurs mainly in the",
+          "has_diagram": false,
+          "options": {
+            "A": "mammals",
+            "B": "reptiles",
+            "C": "Aves",
+            "D": "amphibians"
+          },
+          "correct_answer": "A",
+          "explanation": "Most mammals give birth to live young (viviparity)."
+        },
+        {
+          "question_number": 21,
+          "exam_reference": "2002:Q35",
+          "question": "Which of the following pairs of organs is located in the anterior half of the mammalian body cavity?",
+          "has_diagram": false,
+          "options": {
+            "A": "Kidneys and lungs",
+            "B": "Heart and ovary",
+            "C": "Lungs and heart",
+            "D": "Kidneys and heart"
+          },
+          "correct_answer": "C",
+          "explanation": "Lungs and heart are in the anterior (thoracic) cavity."
+        },
+        {
+          "question_number": 22,
+          "exam_reference": "2004:Q10",
+          "question": "A peculiar characteristic of mammals is that they",
+          "has_diagram": false,
+          "options": {
+            "A": "have teeth",
+            "B": "are warm-blooded",
+            "C": "have lungs",
+            "D": "have sebaceous glands"
+          },
+          "correct_answer": "D",
+          "explanation": "Sebaceous and sweat glands in the skin are peculiar to mammals."
+        },
+        {
+          "question_number": 23,
+          "exam_reference": "2004:Q27",
+          "question": "The eggs of birds contain relatively larger quantities of yolk than those of amphibians and reptiles because",
+          "has_diagram": false,
+          "options": {
+            "A": "birds are generally bigger in size",
+            "B": "embryonic development is longer in birds",
+            "C": "those of birds are fertilized internally",
+            "D": "birds lay shelled eggs"
+          },
+          "correct_answer": "B",
+          "explanation": "Bird embryos develop completely inside the egg over a longer period, requiring abundant yolk."
+        },
+        {
+          "question_number": 24,
+          "exam_reference": "2006:Q36",
+          "question": "Use the figure above (domestic fowl) to answer questions 24 and 25. A unique characteristic that distinguishes the class of vertebrates represented from other vertebrates is the presence of",
+          "has_diagram": true,
+          "diagram_description": "Domestic fowl (cock) diagram with labels I (leg/spur), II (beak), III (comb), IV (tail).",
+          "options": {
+            "A": "two pairs of limbs",
+            "B": "scales on the lower legs",
+            "C": "a pair of wings",
+            "D": "a covering of feathers"
+          },
+          "correct_answer": "D",
+          "explanation": "Feathers are unique to Aves (birds)."
+        },
+        {
+          "question_number": 25,
+          "exam_reference": "2006:Q37",
+          "question": "The structures used for offence and defence are labelled",
+          "has_diagram": true,
+          "diagram_description": "Same domestic fowl diagram as Q24.",
+          "options": {
+            "A": "I and IV",
+            "B": "I and II",
+            "C": "II and III",
+            "D": "III and IV"
+          },
+          "correct_answer": "B",
+          "explanation": "I (leg/spur) and II (beak) are used for offence and defence."
+        },
+        {
+          "question_number": 26,
+          "exam_reference": "2006:Q39",
+          "question": "A characteristic that exemplifies the evolutionary advancement of mammals over other vertebrates is the",
+          "has_diagram": false,
+          "options": {
+            "A": "viviparous mode of reproduction",
+            "B": "possession of paired limbs",
+            "C": "terrestrial mode of life",
+            "D": "possession of a heart"
+          },
+          "correct_answer": "A",
+          "explanation": "Viviparity (internal development with placental nourishment) is an evolutionary advancement of mammals."
+        },
+        {
+          "question_number": 27,
+          "exam_reference": "2006:Q14",
+          "question": "Which of the following produces both hormones and enzymes?",
+          "has_diagram": false,
+          "options": {
+            "A": "Ileum",
+            "B": "Pancreas",
+            "C": "Gallbladder",
+            "D": "Kidney"
+          },
+          "correct_answer": "B",
+          "explanation": "Pancreas."
+        },
+        {
+          "question_number": 28,
+          "exam_reference": "2009:Q46",
+          "question": "The part of a domestic fowl responsible for preventing heat loss is the",
+          "has_diagram": false,
+          "options": {
+            "A": "filoplume",
+            "B": "contour feather",
+            "C": "down feather",
+            "D": "quill"
+          },
+          "correct_answer": "C",
+          "explanation": "Down feathers trap insulating air close to the body to prevent heat loss."
+        },
+        {
+          "question_number": 29,
+          "exam_reference": "2010:Q5",
+          "question": "Parental care is exhibited by",
+          "has_diagram": false,
+          "options": {
+            "A": "snails",
+            "B": "earthworms",
+            "C": "birds",
+            "D": "toads"
+          },
+          "correct_answer": "C",
+          "explanation": "Birds incubate eggs and feed/protect their chicks."
+        },
+        {
+          "question_number": 30,
+          "exam_reference": "2010:Q9",
+          "question": "Use the figure above (bird of prey) to answer questions 30 and 31. The main function of the feathers covering the part labelled I is to",
+          "has_diagram": true,
+          "diagram_description": "Bird of prey (hawk/eagle) with curved sharp beak, sharp claws, and label I on body feathers.",
+          "options": {
+            "A": "generate heat to keep the animal warm",
+            "B": "provide some power for flight",
+            "C": "serve as insulator to maintain body heat",
+            "D": "prevent ectoparasites from attacking the animal"
+          },
+          "correct_answer": "C",
+          "explanation": "Body feathers insulate the bird and maintain constant body temperature."
+        },
+        {
+          "question_number": 31,
+          "exam_reference": "2010:Q10",
+          "question": "Based on the shape and structure of the beak and feet, the bird represented is likely to feed mainly on",
+          "has_diagram": true,
+          "diagram_description": "Same bird of prey diagram as Q30.",
+          "options": {
+            "A": "fruits",
+            "B": "seeds",
+            "C": "nectar",
+            "D": "flesh"
+          },
+          "correct_answer": "D",
+          "explanation": "Sharp hooked beak and strong talons are adaptations for tearing flesh (carnivorous bird of prey)."
+        },
+        {
+          "question_number": 32,
+          "exam_reference": "2011:Q5",
+          "question": "In which of the following groups of vertebrates is parental care mostly exhibited?",
+          "has_diagram": false,
+          "options": {
+            "A": "Aves",
+            "B": "Mammalia",
+            "C": "Reptilia",
+            "D": "Amphibia"
+          },
+          "correct_answer": "B",
+          "explanation": "Mammals exhibit the longest and most complex parental care (including suckling)."
+        },
+        {
+          "question_number": 33,
+          "exam_reference": "2012:Q10",
+          "question": "Which of the following possesses mammary glands?",
+          "has_diagram": false,
+          "options": {
+            "A": "Dogfish",
+            "B": "Whale",
+            "C": "Shark",
+            "D": "Catfish"
+          },
+          "correct_answer": "B",
+          "explanation": "Whales are aquatic mammals."
+        },
+        {
+          "question_number": 34,
+          "exam_reference": "2012:Q11",
+          "question": "The feature that links birds to reptiles in evolution is the possession of",
+          "has_diagram": false,
+          "options": {
+            "A": "feathers",
+            "B": "beak",
+            "C": "skeleton",
+            "D": "scales"
+          },
+          "correct_answer": "D",
+          "explanation": "Birds retain reptilian scales on their lower legs and feet."
+        },
+        {
+          "question_number": 35,
+          "exam_reference": "2013:Q10",
+          "question": "Which of the following types of feathers is used for flight in birds?",
+          "has_diagram": false,
+          "options": {
+            "A": "Filoplume",
+            "B": "Covert",
+            "C": "Down",
+            "D": "Quill"
+          },
+          "correct_answer": "D",
+          "explanation": "Quill feathers (wing and tail feathers) are flight feathers."
+        }
+      ]
+    }
+  ]
+}

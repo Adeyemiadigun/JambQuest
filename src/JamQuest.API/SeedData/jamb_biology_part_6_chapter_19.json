@@ -1,0 +1,1236 @@
+{
+  "book": "Jamb Series Remix - Past Questions and Answers on Biology",
+  "author": "Sam O. Adedara",
+  "part": 6,
+  "part_title": "(Chapter 19)",
+  "chapters_included": [
+    19
+  ],
+  "total_chapters": 1,
+  "total_questions": 84,
+  "chapters": [
+    {
+      "chapter": 19,
+      "title": "THE NERVOUS SYSTEM",
+      "total_questions": 84,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "1978:Q5",
+          "question": "People suffering from myopia",
+          "has_diagram": false,
+          "options": {
+            "A": "can see near objects clearly",
+            "B": "can see far away objects clearly",
+            "C": "cannot see any objects clearly",
+            "D": "are colour blind",
+            "E": "are able to see better in the dark"
+          },
+          "correct_answer": "A",
+          "explanation": "Myopia (short-sightedness) allows clear vision of near objects, while distant objects appear blurred because rays focus in front of the retina."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "1978:Q39",
+          "question": "The figure shows diagrams for the correction of short-sightedness. If the unbroken lines represent light rays from the object and the broken lines the refracted rays through the lens, which of these is correct?",
+          "has_diagram": true,
+          "diagram_description": "Five ray diagrams A–E showing lenses correcting short-sightedness (myopia); D shows a concave lens diverging incoming parallel rays to focus on the retina.",
+          "options": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          },
+          "correct_answer": "D",
+          "explanation": "Myopia is corrected with a biconcave (diverging) lens that diverges incoming rays before they enter the eye so they focus on the retina."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "1978:Q44",
+          "question": "In a phototropic experiment, young seedlings in a box were subjected to light from one direction. The seedlings continued to grow erect. Which of the following statements is correct?",
+          "has_diagram": false,
+          "options": {
+            "A": "Only the tips of the seedlings received light",
+            "B": "The light was not strong enough",
+            "C": "The seedlings were rather too young",
+            "D": "The tips of the seedlings may have been covered",
+            "E": "The box containing the seedlings should have been placed on a laboratory bench"
+          },
+          "correct_answer": "D",
+          "explanation": "The shoot tip (coleoptile apex) perceives unilateral light and redistributes auxins; if covered or removed, the seedlings grow straight up."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "1979:Q17",
+          "question": "When the ciliary muscle of the eye contracts, the eye lens",
+          "has_diagram": false,
+          "options": {
+            "A": "bulges",
+            "B": "contracts",
+            "C": "rotates",
+            "D": "flattens",
+            "E": "is rounded"
+          },
+          "correct_answer": "A",
+          "explanation": "Contraction of the ciliary muscle slackens the suspensory ligaments, allowing the elastic lens to bulge (become thicker) for near vision."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "1979:Q20",
+          "question": "The part of the mammalian brain responsible for maintaining balance is",
+          "has_diagram": false,
+          "options": {
+            "A": "medulla oblongata",
+            "B": "cerebellum",
+            "C": "optic lobe",
+            "D": "cerebrum",
+            "E": "olfactory lobe"
+          },
+          "correct_answer": "B",
+          "explanation": "The cerebellum coordinates muscular activity, posture, and balance."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "1980:Q32",
+          "question": "Which part of the human brain is concerned with reflexes controlling the rate of heartbeat and breathing?",
+          "has_diagram": false,
+          "options": {
+            "A": "Medulla",
+            "B": "Cerebrum",
+            "C": "Pineal body",
+            "D": "Cerebellum",
+            "E": "Olfactory lobe"
+          },
+          "correct_answer": "A",
+          "explanation": "The medulla oblongata controls involuntary autonomic functions such as heartbeat, breathing, and peristalsis."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "1980:Q34",
+          "question": "The following are connected with the movement of a reflex action: (1) Central nervous system (2) Muscle (3) Skin (4) Sensory nerve (5) Motor nerve. Which of the following sequences indicates a correct path?",
+          "has_diagram": false,
+          "options": {
+            "A": "1-2-3-4-5",
+            "B": "2-1-4-5-3",
+            "C": "3-4-1-2-5",
+            "D": "4-1-5-2-3",
+            "E": "3-4-1-5-2"
+          },
+          "correct_answer": "E",
+          "explanation": "Receptor/Skin (3) -> Sensory nerve (4) -> CNS (1) -> Motor nerve (5) -> Effector/Muscle (2)."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "1980:Q36",
+          "question": "Biconcave lenses are used in the correction of an eye defect called",
+          "has_diagram": false,
+          "options": {
+            "A": "myopia",
+            "B": "colour blindness",
+            "C": "old age",
+            "D": "hypermetropia",
+            "E": "weakening of ciliary muscles"
+          },
+          "correct_answer": "A",
+          "explanation": "Biconcave (diverging) lenses correct myopia (short-sightedness)."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "1980:Q37",
+          "question": "The centre which controls respiratory activities in the mammalian brain is the",
+          "has_diagram": false,
+          "options": {
+            "A": "cerebrum",
+            "B": "olfactory lobes",
+            "C": "pituitary organ",
+            "D": "cerebellum",
+            "E": "medulla"
+          },
+          "correct_answer": "E",
+          "explanation": "Medulla oblongata."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "1980:Q40",
+          "question": "The tips of some rice seedlings were cut off while some were left intact. Both were covered with a container which had only one small hole to allow light through. After twenty-four hours it was observed that",
+          "has_diagram": false,
+          "options": {
+            "A": "the cut tips bent away from light",
+            "B": "the cut tips bent towards source of light",
+            "C": "the intact tips bent away from the light",
+            "D": "the intact tips bent towards light",
+            "E": "both tips bent away from light"
+          },
+          "correct_answer": "D",
+          "explanation": "Intact tips produce auxins that migrate to the shaded side, causing positive phototropism (bending toward light); decapitated tips cannot."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "1981:Q17",
+          "question": "Which of these instruments is used to demonstrate the response of roots and shoots to gravity?",
+          "has_diagram": false,
+          "options": {
+            "A": "Klinostat",
+            "B": "Manometer",
+            "C": "Potometer",
+            "D": "Photometer"
+          },
+          "correct_answer": "A",
+          "explanation": "A klinostat rotates seedlings slowly to equalize gravitational pull and demonstrate geotropism."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "1981:Q26",
+          "question": "Accommodation of the human eye is best described as the",
+          "has_diagram": false,
+          "options": {
+            "A": "ability to see distant objects",
+            "B": "movement of upper and lower eyelids",
+            "C": "focusing of near and distant objects",
+            "D": "changing of lens shape due to varying light intensities",
+            "E": "constant adjustment of the iris"
+          },
+          "correct_answer": "C",
+          "explanation": "Accommodation is the ability of the eye to adjust lens focal length to focus clearly on both near and distant objects."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "1981:Q42",
+          "question": "Growing yam tendrils climb for support. This growth response is",
+          "has_diagram": false,
+          "options": {
+            "A": "haptotropism",
+            "B": "geotropism",
+            "C": "phototropism",
+            "D": "hydrotropism",
+            "E": "chemotropism"
+          },
+          "correct_answer": "A",
+          "explanation": "Haptotropism (thigmotropism) is a directional growth response to touch/contact."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "1981:Q45",
+          "question": "Which of the labelled parts in the figure (mammalian brain) controls the muscles which maintain balance?",
+          "has_diagram": true,
+          "diagram_description": "Longitudinal section of the mammalian brain with labels 1 (pineal body), 2 (cerebrum), 3 (medulla oblongata), 4 (cerebellum), 5 (olfactory lobe).",
+          "options": {
+            "A": "5",
+            "B": "4",
+            "C": "3",
+            "D": "1",
+            "E": "2"
+          },
+          "correct_answer": "B",
+          "explanation": "4 is the cerebellum, which controls muscular coordination and balance."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "1982:Q16",
+          "question": "Roots of plants are normally",
+          "has_diagram": false,
+          "options": {
+            "A": "positively phototropic",
+            "B": "negatively geotropic",
+            "C": "negatively hydrotropic",
+            "D": "positively geotropic"
+          },
+          "correct_answer": "D",
+          "explanation": "Roots are positively geotropic, positively hydrotropic, and negatively phototropic (book prints 'negatively chemotropic' in D by typo)."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "1982:Q25",
+          "question": "The parts of the mammalian eye that strongly bend light rays are the",
+          "has_diagram": false,
+          "options": {
+            "A": "cornea and the lens",
+            "B": "cornea and aqueous humour",
+            "C": "cornea and vitreous humour",
+            "D": "lens and aqueous humour",
+            "E": "lens and vitreous humour"
+          },
+          "correct_answer": "A",
+          "explanation": "The cornea and the crystalline lens perform the strongest refraction of light rays (book key prints E)."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "1982:Q29",
+          "question": "External ear of mammals consists of",
+          "has_diagram": false,
+          "options": {
+            "A": "pinna and tympanum",
+            "B": "pinna only",
+            "C": "auditory meatus only",
+            "D": "auditory meatus and pinna",
+            "E": "auditory meatus and tympanum"
+          },
+          "correct_answer": "D",
+          "explanation": "The outer (external) ear comprises the pinna and the external auditory meatus (ear canal)."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "1982:Q33",
+          "question": "Which of these parts of the mammalian ear is directly concerned with the sense of balance?",
+          "has_diagram": false,
+          "options": {
+            "A": "Cochlea",
+            "B": "Eustachian tube",
+            "C": "Ear-drum",
+            "D": "Pinna",
+            "E": "Semicircular canals"
+          },
+          "correct_answer": "E",
+          "explanation": "Semicircular canals (and utriculus/sacculus) detect head movement and maintain balance."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "1983:Q15",
+          "question": "The movement of part of a plant in response to external stimulus of no particular direction is",
+          "has_diagram": false,
+          "options": {
+            "A": "taxism",
+            "B": "tropism",
+            "C": "haptotropic movement",
+            "D": "nastic movement",
+            "E": "phototropism"
+          },
+          "correct_answer": "D",
+          "explanation": "Nastic movement is a non-directional response of a plant part to a diffuse/non-directional stimulus (e.g. Mimosa pudica)."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "1983:Q16",
+          "question": "The part of the mammalian brain responsible for maintaining balance is the",
+          "has_diagram": false,
+          "options": {
+            "A": "medulla oblongata",
+            "B": "olfactory lobe",
+            "C": "cerebellum",
+            "D": "cerebrum",
+            "E": "frontal lobe"
+          },
+          "correct_answer": "C",
+          "explanation": "Cerebellum."
+        },
+        {
+          "question_number": 21,
+          "exam_reference": "1983:Q37",
+          "question": "In a positive phototropic response of a coleoptile, the region of greatest curvature is brought about by the",
+          "has_diagram": false,
+          "options": {
+            "A": "movement of auxins away from the region of curvature",
+            "B": "even distribution of auxins in all parts of the coleoptile",
+            "C": "inhibition of growth by auxins in the region of smaller curvature",
+            "D": "concentration of auxins in the region of curvature",
+            "E": "absence of auxins in the coleoptile"
+          },
+          "correct_answer": "D",
+          "explanation": "Auxins accumulate on the shaded side, stimulating faster cell elongation there and causing curvature toward light."
+        },
+        {
+          "question_number": 22,
+          "exam_reference": "1983:Q39",
+          "question": "The function of the ossicles (malleus, incus and stapes) in the mammalian ear is the",
+          "has_diagram": false,
+          "options": {
+            "A": "transmission of vibrations",
+            "B": "regulation of pressures",
+            "C": "support of the inner ear",
+            "D": "maintenance of balance during motion",
+            "E": "secretion of oil"
+          },
+          "correct_answer": "A",
+          "explanation": "Ear ossicles transmit and amplify sound vibrations from the eardrum to the oval window."
+        },
+        {
+          "question_number": 23,
+          "exam_reference": "1984:Q37",
+          "question": "If an animal is very active and has good muscular control, it is likely to have well-developed",
+          "has_diagram": false,
+          "options": {
+            "A": "olfactory lobes",
+            "B": "cerebral hemispheres",
+            "C": "optic lobes",
+            "D": "cerebellum",
+            "E": "spinal cord"
+          },
+          "correct_answer": "D",
+          "explanation": "The cerebellum coordinates precise muscular control and balance."
+        },
+        {
+          "question_number": 24,
+          "exam_reference": "1985:Q28",
+          "question": "Movements and positions of the head in man are detected by the",
+          "has_diagram": false,
+          "options": {
+            "A": "cochlea",
+            "B": "malleus",
+            "C": "utriculus",
+            "D": "semicircular canals",
+            "E": "outer ear"
+          },
+          "correct_answer": "D",
+          "explanation": "Semicircular canals detect rotational head movements (and utriculus/sacculus detect static position)."
+        },
+        {
+          "question_number": 25,
+          "exam_reference": "1985:Q39",
+          "question": "An old man is likely to be long-sighted because age affects the",
+          "has_diagram": false,
+          "options": {
+            "A": "optic nerves",
+            "B": "retina",
+            "C": "ciliary muscles",
+            "D": "cornea",
+            "E": "aqueous humour"
+          },
+          "correct_answer": "C",
+          "explanation": "Weakening of the ciliary muscles (and loss of lens elasticity) causes presbyopia (age-related long-sightedness)."
+        },
+        {
+          "question_number": 26,
+          "exam_reference": "1985:Q40",
+          "question": "In a mammal, stimulus is transferred from the receptor to the central nervous system through the",
+          "has_diagram": false,
+          "options": {
+            "A": "motor neurons",
+            "B": "effector muscles",
+            "C": "dendrites",
+            "D": "sensory neurons",
+            "E": "synapses"
+          },
+          "correct_answer": "D",
+          "explanation": "Sensory (afferent) neurons carry impulses from receptors to the CNS."
+        },
+        {
+          "question_number": 27,
+          "exam_reference": "1986:Q33",
+          "question": "Nastic movement is",
+          "has_diagram": false,
+          "options": {
+            "A": "response to light stimulus",
+            "B": "non-directional",
+            "C": "directional",
+            "D": "response to internal stimulus"
+          },
+          "correct_answer": "B",
+          "explanation": "Nastic movements are non-directional."
+        },
+        {
+          "question_number": 28,
+          "exam_reference": "1986:Q41",
+          "question": "An instrument that can be used to demonstrate phototropism and geotropism in plants is the",
+          "has_diagram": false,
+          "options": {
+            "A": "auxanometer",
+            "B": "potometer",
+            "C": "klinostat",
+            "D": "photometer"
+          },
+          "correct_answer": "C",
+          "explanation": "Klinostat."
+        },
+        {
+          "question_number": 29,
+          "exam_reference": "1987:Q36",
+          "question": "The growth of a coleoptile towards unilateral light source is due to",
+          "has_diagram": false,
+          "options": {
+            "A": "rapid rate of photosynthesis",
+            "B": "unequal distribution of auxins",
+            "C": "the effect of geotropism",
+            "D": "the effect of photolysis"
+          },
+          "correct_answer": "B",
+          "explanation": "Auxins migrate to the shaded side, creating unequal growth."
+        },
+        {
+          "question_number": 30,
+          "exam_reference": "1987:Q37",
+          "question": "The sequence of ear ossicles from the fenestra ovalis is",
+          "has_diagram": false,
+          "options": {
+            "A": "malleus, incus and stapes",
+            "B": "malleus, stapes and incus",
+            "C": "stapes, incus and malleus",
+            "D": "stapes, malleus and incus"
+          },
+          "correct_answer": "C",
+          "explanation": "From the oval window (fenestra ovalis) outwards to the eardrum: stapes -> incus -> malleus."
+        },
+        {
+          "question_number": 31,
+          "exam_reference": "1987:Q38",
+          "question": "The centre for controlling body temperature in the brain is the",
+          "has_diagram": false,
+          "options": {
+            "A": "cerebrum",
+            "B": "cerebellum",
+            "C": "medulla",
+            "D": "hypothalamus"
+          },
+          "correct_answer": "D",
+          "explanation": "Hypothalamus is the thermoregulatory centre."
+        },
+        {
+          "question_number": 32,
+          "exam_reference": "1988:Q27",
+          "question": "Taxism differs from tropism because",
+          "has_diagram": false,
+          "options": {
+            "A": "the whole organism is affected",
+            "B": "it is a directional movement",
+            "C": "it is a response to multi-directional stimuli",
+            "D": "part of the organism is affected"
+          },
+          "correct_answer": "A",
+          "explanation": "In taxism, the whole motile organism moves; in tropism, only a fixed part of a plant grows toward/away from the stimulus."
+        },
+        {
+          "question_number": 33,
+          "exam_reference": "1988:Q34",
+          "question": "The main function of the choroid is",
+          "has_diagram": false,
+          "options": {
+            "A": "protection of the eye ball",
+            "B": "transmission of light",
+            "C": "supply of nutrients to tissues of the eye",
+            "D": "converging light"
+          },
+          "correct_answer": "C",
+          "explanation": "The vascularized choroid nourishes the retina (and its dark pigment prevents internal light reflection)."
+        },
+        {
+          "question_number": 34,
+          "exam_reference": "1988:Q35",
+          "question": "What part of the central nervous system is concerned with answering an examination question?",
+          "has_diagram": false,
+          "options": {
+            "A": "Cerebrum",
+            "B": "Cerebellum",
+            "C": "Medulla oblongata",
+            "D": "Spinal cord"
+          },
+          "correct_answer": "A",
+          "explanation": "The cerebrum is the seat of intelligence, memory, reasoning, and voluntary actions."
+        },
+        {
+          "question_number": 35,
+          "exam_reference": "1989:Q35",
+          "question": "The region that controls most of the unconscious processes of a mammalian body is the",
+          "has_diagram": false,
+          "options": {
+            "A": "cerebellum",
+            "B": "cerebrum",
+            "C": "spinal cord",
+            "D": "medulla oblongata"
+          },
+          "correct_answer": "C",
+          "explanation": "The spinal cord mediates spinal reflexes (unconscious processes), along with the medulla oblongata (book key: C)."
+        },
+        {
+          "question_number": 36,
+          "exam_reference": "1990:Q33",
+          "question": "Use the figure above (A reflex arc) to answer questions 36 and 37. All the cell bodies in the spinal cord are found in",
+          "has_diagram": true,
+          "diagram_description": "Cross-section of spinal cord showing reflex arc: sensory neuron (1), relay/intermediate neuron (2), central grey matter (3), and motor neuron (4).",
+          "options": {
+            "A": "1",
+            "B": "2",
+            "C": "3",
+            "D": "4"
+          },
+          "correct_answer": "C",
+          "explanation": "3 is the central grey matter of the spinal cord where neuronal cell bodies are located."
+        },
+        {
+          "question_number": 37,
+          "exam_reference": "1990:Q34",
+          "question": "In a reflex action, impulse flows from",
+          "has_diagram": true,
+          "diagram_description": "Same reflex arc diagram as Q36.",
+          "options": {
+            "A": "1 to 2",
+            "B": "2 to 1",
+            "C": "4 to 1",
+            "D": "4 to 2"
+          },
+          "correct_answer": "A",
+          "explanation": "Impulse flows from sensory neuron (1) -> relay neuron (2) -> motor neuron (4)."
+        },
+        {
+          "question_number": 38,
+          "exam_reference": "1990:Q35",
+          "question": "The part of the ear that is concerned with balance is the",
+          "has_diagram": false,
+          "options": {
+            "A": "semi-circular canals",
+            "B": "incus",
+            "C": "malleus",
+            "D": "Eustachian tube"
+          },
+          "correct_answer": "A",
+          "explanation": "Semi-circular canals."
+        },
+        {
+          "question_number": 39,
+          "exam_reference": "1991:Q30",
+          "question": "The movement of the whole organism to an external stimulus is termed",
+          "has_diagram": false,
+          "options": {
+            "A": "a tropism",
+            "B": "a taxis",
+            "C": "a nastic movement",
+            "D": "a phototropic movement"
+          },
+          "correct_answer": "B",
+          "explanation": "Taxis (taxism)."
+        },
+        {
+          "question_number": 40,
+          "exam_reference": "1992:Q31",
+          "question": "Neurons that receive stimuli from the body or internal organs are called",
+          "has_diagram": false,
+          "options": {
+            "A": "sensory neurons",
+            "B": "efferent neurons",
+            "C": "motor neurons",
+            "D": "relay neurons"
+          },
+          "correct_answer": "A",
+          "explanation": "Sensory (afferent) neurons."
+        },
+        {
+          "question_number": 41,
+          "exam_reference": "1993:Q23",
+          "question": "The response shown by the tips of the root and shoot of a plant to the stimulus of gravity is",
+          "has_diagram": false,
+          "options": {
+            "A": "haptotropism",
+            "B": "phototropism",
+            "C": "hydrotropism",
+            "D": "geotropism"
+          },
+          "correct_answer": "D",
+          "explanation": "Geotropism."
+        },
+        {
+          "question_number": 42,
+          "exam_reference": "1993:Q28",
+          "question": "In the mammal, the autonomic nervous system consists of",
+          "has_diagram": false,
+          "options": {
+            "A": "sympathetic and parasympathetic systems",
+            "B": "brain and spinal nerves",
+            "C": "brain and cranial nerves",
+            "D": "spinal cord and spinal nerves"
+          },
+          "correct_answer": "A",
+          "explanation": "The autonomic nervous system has two antagonistic divisions: sympathetic and parasympathetic."
+        },
+        {
+          "question_number": 43,
+          "exam_reference": "1993:Q32",
+          "question": "Which path does sound entering the human ear follow?",
+          "has_diagram": false,
+          "options": {
+            "A": "Oval window -> ossicles -> ear drum",
+            "B": "Ear drum -> oval window -> ossicles",
+            "C": "Ear drum -> ossicles -> oval window",
+            "D": "Ossicles -> ear drum -> oval window"
+          },
+          "correct_answer": "C",
+          "explanation": "Pinna -> ear canal -> ear drum -> ossicles -> oval window -> cochlea."
+        },
+        {
+          "question_number": 44,
+          "exam_reference": "1994:Q27",
+          "question": "When a short-sighted person views a distant object without spectacles, the image is formed",
+          "has_diagram": false,
+          "options": {
+            "A": "on the retina",
+            "B": "in front of the retina",
+            "C": "behind the retina",
+            "D": "on the blind spot"
+          },
+          "correct_answer": "B",
+          "explanation": "In myopia, parallel rays from distant objects converge in front of the retina."
+        },
+        {
+          "question_number": 45,
+          "exam_reference": "1994:Q29",
+          "question": "The part of the brain that controls heartbeat and breathing is the",
+          "has_diagram": false,
+          "options": {
+            "A": "olfactory lobe",
+            "B": "cerebellum",
+            "C": "cerebral hemisphere",
+            "D": "medulla oblongata"
+          },
+          "correct_answer": "D",
+          "explanation": "Medulla oblongata."
+        },
+        {
+          "question_number": 46,
+          "exam_reference": "1995:Q20",
+          "question": "When a healthy shoot of a flowering plant is illuminated from one side, auxins accumulate on the",
+          "has_diagram": false,
+          "options": {
+            "A": "non-illuminated side of the shoot",
+            "B": "illuminated side of the shoot",
+            "C": "upper side of the shoot",
+            "D": "lower side of the shoot"
+          },
+          "correct_answer": "A",
+          "explanation": "Auxins migrate away from light to the shaded (non-illuminated) side."
+        },
+        {
+          "question_number": 47,
+          "exam_reference": "1995:Q26",
+          "question": "The process of walking is under the control of the part of the brain called",
+          "has_diagram": false,
+          "options": {
+            "A": "optic lobe",
+            "B": "olfactory lobe",
+            "C": "cerebellum",
+            "D": "medulla oblongata"
+          },
+          "correct_answer": "C",
+          "explanation": "Cerebellum coordinates balance and locomotion (walking)."
+        },
+        {
+          "question_number": 48,
+          "exam_reference": "1995:Q28",
+          "question": "Use the neuron diagram above to answer questions 48 and 49. The diagram represents a",
+          "has_diagram": true,
+          "diagram_description": "Motor (multipolar) neuron diagram with cell body/soma labelled X and long myelinated axon.",
+          "options": {
+            "A": "sensory neurone",
+            "B": "relay neurone",
+            "C": "afferent neurone",
+            "D": "motor neurone"
+          },
+          "correct_answer": "D",
+          "explanation": "A multipolar neuron with a terminal cell body and long axon to an effector is a motor neurone (book key prints A by typo while writing 'Motor neuron taking impulses to an effector')."
+        },
+        {
+          "question_number": 49,
+          "exam_reference": "1995:Q29",
+          "question": "The part labelled X is the",
+          "has_diagram": true,
+          "diagram_description": "Same motor neuron diagram as Q48.",
+          "options": {
+            "A": "axon",
+            "B": "cell body",
+            "C": "terminal dendrites",
+            "D": "synapse"
+          },
+          "correct_answer": "B",
+          "explanation": "X is the cell body (soma)."
+        },
+        {
+          "question_number": 50,
+          "exam_reference": "1995:Q30",
+          "question": "Which of the following ions is involved in the conduction of the nerve impulse?",
+          "has_diagram": false,
+          "options": {
+            "A": "Ca²⁺",
+            "B": "K⁺",
+            "C": "H⁺",
+            "D": "Mg²⁺"
+          },
+          "correct_answer": "B",
+          "explanation": "Na⁺ and K⁺ ions generate action potentials along nerve fibres."
+        },
+        {
+          "question_number": 51,
+          "exam_reference": "1997:Q31",
+          "question": "The part of the brain that regulates most biological cycles in humans is",
+          "has_diagram": false,
+          "options": {
+            "A": "olfactory lobe",
+            "B": "optic lobe",
+            "C": "medulla oblongata",
+            "D": "pineal body"
+          },
+          "correct_answer": "D",
+          "explanation": "The pineal body secretes melatonin, regulating circadian rhythms (biological clock)."
+        },
+        {
+          "question_number": 52,
+          "exam_reference": "1997:Q32",
+          "question": "The ability of the eye to focus on both near and distant objects is termed",
+          "has_diagram": false,
+          "options": {
+            "A": "image formation",
+            "B": "refraction",
+            "C": "hypermetropia",
+            "D": "accommodation"
+          },
+          "correct_answer": "D",
+          "explanation": "Accommodation."
+        },
+        {
+          "question_number": 53,
+          "exam_reference": "1998:Q27",
+          "question": "The small masses of nervous tissues in which many neurons have their nuclei are called",
+          "has_diagram": false,
+          "options": {
+            "A": "dorsal roots",
+            "B": "ventral roots",
+            "C": "ganglia",
+            "D": "synapses"
+          },
+          "correct_answer": "C",
+          "explanation": "Ganglia (singular: ganglion) are clusters of neuronal cell bodies outside the CNS."
+        },
+        {
+          "question_number": 54,
+          "exam_reference": "1999:Q28",
+          "question": "The correct sequence for the operation of smell in mammals is",
+          "has_diagram": false,
+          "options": {
+            "A": "chemicals -> olfactory nerve endings -> brain",
+            "B": "dissolved chemicals -> nasal sensory cell -> brain",
+            "C": "chemicals -> mucus membrane -> sensory cells -> brain",
+            "D": "dissolved chemicals -> sensory cells -> olfactory nerve -> brain"
+          },
+          "correct_answer": "D",
+          "explanation": "Odour chemicals dissolve in nasal mucus -> stimulate olfactory sensory cells -> impulses via olfactory nerve -> brain."
+        },
+        {
+          "question_number": 55,
+          "exam_reference": "2000:Q12",
+          "question": "The part of the brain that controls body posture in mammals is the",
+          "has_diagram": false,
+          "options": {
+            "A": "thalamus",
+            "B": "cerebellum",
+            "C": "spinal cord",
+            "D": "cerebrum"
+          },
+          "correct_answer": "B",
+          "explanation": "Cerebellum (book prints 'cerebrum' twice in B and D by typo; answer is cerebellum)."
+        },
+        {
+          "question_number": 56,
+          "exam_reference": "2000:Q18",
+          "question": "Short-sightedness can be corrected by lenses which are",
+          "has_diagram": false,
+          "options": {
+            "A": "convex",
+            "B": "biconvex",
+            "C": "planoconvex",
+            "D": "concave"
+          },
+          "correct_answer": "D",
+          "explanation": "Concave (diverging) lenses."
+        },
+        {
+          "question_number": 57,
+          "exam_reference": "2000:Q19",
+          "question": "The inner ear contains two main organs, namely, the",
+          "has_diagram": false,
+          "options": {
+            "A": "eardrum and Eustachian tube",
+            "B": "cochlea and semi-circular canals",
+            "C": "oval window and ossicles",
+            "D": "pinna and cochlea"
+          },
+          "correct_answer": "B",
+          "explanation": "Cochlea (hearing) and semi-circular canals (balance)."
+        },
+        {
+          "question_number": 58,
+          "exam_reference": "2001:Q12",
+          "question": "The centre for learning and memory in the human brain is the",
+          "has_diagram": false,
+          "options": {
+            "A": "medulla oblongata",
+            "B": "cerebellum",
+            "C": "cerebrum",
+            "D": "olfactory lobe"
+          },
+          "correct_answer": "C",
+          "explanation": "Cerebrum."
+        },
+        {
+          "question_number": 59,
+          "exam_reference": "2001:Q22",
+          "question": "Use the mammalian ear diagram above to answer questions 59 and 60. The parts which function together to bring about hearing are labelled",
+          "has_diagram": true,
+          "diagram_description": "Mammalian ear diagram with labels I (external auditory meatus), II (ear ossicles), III (sacculus/oval window), IV (cochlea), V (Eustachian tube), VI (bone).",
+          "options": {
+            "A": "IV, V and VI",
+            "B": "I, II, IV and VI",
+            "C": "I, II, III and IV",
+            "D": "I, II and IV"
+          },
+          "correct_answer": "C",
+          "explanation": "I (ear canal), II (ossicles), III (oval window/sacculus), and IV (cochlea) conduct and transduce sound."
+        },
+        {
+          "question_number": 60,
+          "exam_reference": "2001:Q23",
+          "question": "The part labelled II is the",
+          "has_diagram": true,
+          "diagram_description": "Same mammalian ear diagram as Q59.",
+          "options": {
+            "A": "fenestra ovalis",
+            "B": "middle ear canal",
+            "C": "internal auditory meatus",
+            "D": "ear ossicles"
+          },
+          "correct_answer": "D",
+          "explanation": "II represents the ear ossicles (malleus, incus, stapes)."
+        },
+        {
+          "question_number": 61,
+          "exam_reference": "2003:Q24",
+          "question": "Use the neuron diagram above to answer questions 61 and 62. The structure can be found in the",
+          "has_diagram": true,
+          "diagram_description": "Myelinated motor neuron showing constriction on the myelin sheath labelled I (node of Ranvier).",
+          "options": {
+            "A": "sympathetic and parasympathetic nervous systems",
+            "B": "peripheral and central nervous systems",
+            "C": "peripheral nervous system only",
+            "D": "central nervous system only"
+          },
+          "correct_answer": "B",
+          "explanation": "A motor neuron has its cell body in the CNS and its axon extending through the PNS."
+        },
+        {
+          "question_number": 62,
+          "exam_reference": "2003:Q25",
+          "question": "The point marked I is referred to as",
+          "has_diagram": true,
+          "diagram_description": "Same myelinated neuron diagram as Q61.",
+          "options": {
+            "A": "myelin sheath",
+            "B": "dendrites",
+            "C": "axon",
+            "D": "node of Ranvier"
+          },
+          "correct_answer": "D",
+          "explanation": "I is the node of Ranvier (gap between myelin sheath segments)."
+        },
+        {
+          "question_number": 63,
+          "exam_reference": "2003:Q28",
+          "question": "The response of plants to external stimulus in a non-directional manner is known as",
+          "has_diagram": false,
+          "options": {
+            "A": "tactic movement",
+            "B": "phototropism",
+            "C": "geotropism",
+            "D": "nastic movement"
+          },
+          "correct_answer": "D",
+          "explanation": "Nastic movement."
+        },
+        {
+          "question_number": 64,
+          "exam_reference": "2004:Q29",
+          "question": "Nervous control differs from hormonal control in that the former",
+          "has_diagram": false,
+          "options": {
+            "A": "involves only chemical transmission",
+            "B": "is a slower process",
+            "C": "produces short-term changes",
+            "D": "has no specific pathway"
+          },
+          "correct_answer": "C",
+          "explanation": "Nervous responses are rapid, localized, and short-lived; hormonal responses are slower, widespread, and long-lasting."
+        },
+        {
+          "question_number": 65,
+          "exam_reference": "2004:Q31",
+          "question": "The two key cations involved in the action potential of nervous transmissions are",
+          "has_diagram": false,
+          "options": {
+            "A": "Na⁺ and Fe²⁺",
+            "B": "Mg²⁺ and K⁺",
+            "C": "Na⁺ and K⁺",
+            "D": "Fe²⁺ and Mg²⁺"
+          },
+          "correct_answer": "C",
+          "explanation": "Sodium (Na⁺) and potassium (K⁺) ions."
+        },
+        {
+          "question_number": 66,
+          "exam_reference": "2005:Q23",
+          "question": "When bacteria swim from cold to warm regions, this is known as",
+          "has_diagram": false,
+          "options": {
+            "A": "negative chemotaxis",
+            "B": "positive thermotaxis",
+            "C": "positive phototaxis",
+            "D": "negative phototaxis"
+          },
+          "correct_answer": "B",
+          "explanation": "Movement of a whole organism toward heat/warmth is positive thermotaxis."
+        },
+        {
+          "question_number": 67,
+          "exam_reference": "2005:Q29",
+          "question": "Use the middle/inner ear diagram above to answer questions 67 and 68. The structure labelled I is the",
+          "has_diagram": true,
+          "diagram_description": "Middle and inner ear diagram showing stapes (I) abutting the oval window, and Eustachian tube (II).",
+          "options": {
+            "A": "incus",
+            "B": "malleus",
+            "C": "hammer",
+            "D": "stapes"
+          },
+          "correct_answer": "D",
+          "explanation": "I is the stapes (stirrup) attached to the oval window."
+        },
+        {
+          "question_number": 68,
+          "exam_reference": "2005:Q30",
+          "question": "A function of the part labelled II is to",
+          "has_diagram": true,
+          "diagram_description": "Same ear diagram as Q67 (II: Eustachian tube).",
+          "options": {
+            "A": "equalise pressure on both sides of the tympanum",
+            "B": "conduct sound waves to the brain",
+            "C": "help the animal maintain balance or posture",
+            "D": "transform sound waves into electric impulses"
+          },
+          "correct_answer": "A",
+          "explanation": "The Eustachian tube (II) equalizes air pressure on both sides of the eardrum."
+        },
+        {
+          "question_number": 69,
+          "exam_reference": "2006:Q6",
+          "question": "One basic similarity between nervous and endocrine systems is that they both",
+          "has_diagram": false,
+          "options": {
+            "A": "produce widespread effects",
+            "B": "transmit very fast impulses",
+            "C": "involve the use of chemical substances",
+            "D": "produce precise and short-lived effects"
+          },
+          "correct_answer": "C",
+          "explanation": "Both use chemical messengers (neurotransmitters / hormones)."
+        },
+        {
+          "question_number": 70,
+          "exam_reference": "2007:Q33",
+          "question": "Use the tropism experiment diagram above to answer questions 70 and 71. The experiment demonstrates",
+          "has_diagram": true,
+          "diagram_description": "Horizontal seedling showing downward bending of radicle and upward bending of plumule with lower side labelled I.",
+          "options": {
+            "A": "geotropism",
+            "B": "thigmotropism",
+            "C": "phototropism",
+            "D": "hydrotropism"
+          },
+          "correct_answer": "A",
+          "explanation": "Response of root and shoot to gravity (geotropism)."
+        },
+        {
+          "question_number": 71,
+          "exam_reference": "2007:Q34",
+          "question": "The part marked I will contain a high concentration of",
+          "has_diagram": true,
+          "diagram_description": "Same geotropism experiment diagram as Q70.",
+          "options": {
+            "A": "ascorbic acid",
+            "B": "abscisic acid",
+            "C": "ethylene",
+            "D": "auxin"
+          },
+          "correct_answer": "D",
+          "explanation": "Gravity causes auxins to accumulate on the lower side (I)."
+        },
+        {
+          "question_number": 72,
+          "exam_reference": "2008:Q28",
+          "question": "The transmission of impulses along a nerve fibre is characterised by",
+          "has_diagram": false,
+          "options": {
+            "A": "hormonal and temperature changes",
+            "B": "electrical and ionic changes",
+            "C": "hormonal changes",
+            "D": "electrostatic changes"
+          },
+          "correct_answer": "B",
+          "explanation": "Action potentials involve electrical depolarization driven by Na⁺/K⁺ ionic fluxes."
+        },
+        {
+          "question_number": 73,
+          "exam_reference": "2009:Q27",
+          "question": "Use the eye defect diagram above to answer questions 73 and 74. The eye defect illustrated is",
+          "has_diagram": true,
+          "diagram_description": "Eye ray diagram showing rays focusing behind the retina, corrected by a convex (converging) lens.",
+          "options": {
+            "A": "myopia",
+            "B": "hypermetropia",
+            "C": "astigmatism",
+            "D": "cataract"
+          },
+          "correct_answer": "B",
+          "explanation": "Rays focusing behind the retina indicate hypermetropia (long-sightedness)."
+        },
+        {
+          "question_number": 74,
+          "exam_reference": "2009:Q28",
+          "question": "The function of the correcting lens is to",
+          "has_diagram": true,
+          "diagram_description": "Same hypermetropia correction diagram as Q73.",
+          "options": {
+            "A": "diverge incoming rays",
+            "B": "converge incoming rays",
+            "C": "reflect incoming rays",
+            "D": "screen incoming rays"
+          },
+          "correct_answer": "B",
+          "explanation": "A convex lens converges incoming rays so they focus cleanly on the retina."
+        },
+        {
+          "question_number": 75,
+          "exam_reference": "2010:Q23",
+          "question": "Which of the following stimuli is likely to elicit a nastic response in an organism?",
+          "has_diagram": false,
+          "options": {
+            "A": "Light intensity",
+            "B": "Chemical substances",
+            "C": "Gravity",
+            "D": "Touch"
+          },
+          "correct_answer": "D",
+          "explanation": "Touch (e.g. Mimosa pudica leaves folding on touch; light intensity also causes photonasty; book key: D)."
+        },
+        {
+          "question_number": 76,
+          "exam_reference": "2011:Q15",
+          "question": "The ability of a living organism to detect and respond to changes in the environment is referred to as",
+          "has_diagram": false,
+          "options": {
+            "A": "growth",
+            "B": "taxis",
+            "C": "locomotion",
+            "D": "irritability"
+          },
+          "correct_answer": "D",
+          "explanation": "Irritability (sensitivity)."
+        },
+        {
+          "question_number": 77,
+          "exam_reference": "2011:Q21",
+          "question": "The part of the mammalian ear responsible for the maintenance of balance is the",
+          "has_diagram": false,
+          "options": {
+            "A": "perilymph",
+            "B": "ossicles",
+            "C": "cochlea",
+            "D": "pinna"
+          },
+          "correct_answer": "A",
+          "explanation": "Fluid (perilymph/endolymph) movement in the semicircular canals stimulates balance receptors."
+        },
+        {
+          "question_number": 78,
+          "exam_reference": "2011:Q23",
+          "question": "The movement response of a cockroach away from a light source can be described as",
+          "has_diagram": false,
+          "options": {
+            "A": "negative phototropism",
+            "B": "positive phototropism",
+            "C": "positive phototaxism",
+            "D": "negative phototaxism"
+          },
+          "correct_answer": "D",
+          "explanation": "Movement of the whole organism away from light is negative phototaxism."
+        },
+        {
+          "question_number": 79,
+          "exam_reference": "2012:Q27",
+          "question": "The autonomic nervous system consists of neurons that control the",
+          "has_diagram": false,
+          "options": {
+            "A": "voluntary muscles",
+            "B": "heartbeat",
+            "C": "tongue",
+            "D": "hands"
+          },
+          "correct_answer": "B",
+          "explanation": "The autonomic nervous system controls involuntary smooth and cardiac muscles (e.g. heartbeat)."
+        },
+        {
+          "question_number": 80,
+          "exam_reference": "2013:Q36",
+          "question": "The sensory cell that responds to dim light is referred to as the",
+          "has_diagram": false,
+          "options": {
+            "A": "lens",
+            "B": "rod",
+            "C": "iris",
+            "D": "cone"
+          },
+          "correct_answer": "B",
+          "explanation": "Rods detect dim light (black/white); cones detect bright light and colour."
+        },
+        {
+          "question_number": 81,
+          "exam_reference": "2013:Q39",
+          "question": "The eye defect caused by the development of cloudy areas in the lenses is",
+          "has_diagram": false,
+          "options": {
+            "A": "glaucoma",
+            "B": "cataract",
+            "C": "astigmatism",
+            "D": "presbyopia"
+          },
+          "correct_answer": "B",
+          "explanation": "Cataract."
+        },
+        {
+          "question_number": 82,
+          "exam_reference": "2014:Q23",
+          "question": "Coordination and regulation of body activities in mammals are achieved by the",
+          "has_diagram": false,
+          "options": {
+            "A": "nerves and muscles",
+            "B": "nerves and hormones",
+            "C": "nerves only",
+            "D": "hormones only"
+          },
+          "correct_answer": "B",
+          "explanation": "The nervous and endocrine (hormonal) systems coordinate body activities."
+        },
+        {
+          "question_number": 83,
+          "exam_reference": "2014:Q24",
+          "question": "The cerebellum of the brain controls",
+          "has_diagram": false,
+          "options": {
+            "A": "reflex actions",
+            "B": "muscular activity",
+            "C": "emotional expressions",
+            "D": "the endocrine system"
+          },
+          "correct_answer": "B",
+          "explanation": "Cerebellum coordinates voluntary muscular activity, posture, and balance."
+        },
+        {
+          "question_number": 84,
+          "exam_reference": "2014:Q25",
+          "question": "The part of the brain responsible for peristalsis is the",
+          "has_diagram": false,
+          "options": {
+            "A": "olfactory lobe",
+            "B": "medulla oblongata",
+            "C": "hypothalamus",
+            "D": "thalamus"
+          },
+          "correct_answer": "B",
+          "explanation": "Medulla oblongata controls involuntary digestive movements (peristalsis), breathing, and heartbeat."
+        }
+      ]
+    }
+  ]
+}
