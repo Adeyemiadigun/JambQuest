@@ -52,6 +52,7 @@ public class GeminiStudyNoteAiService : IStudyNoteAiService
         Output contract (strict):
         - Respond with JSON only: no prose before or after, no markdown fences, no meta-commentary (never write things like "as an AI").
         - The JSON object must have exactly these fields: title, content, keyConcepts, keyFormulas, workedExample, videoSearchQuery.
+        - title, content, keyConcepts, keyFormulas and workedExample MUST each be a single JSON string (newline-separated lines for bullets), never a JSON array or object.
         - Length limits in characters: title at most 200, content at most 10000, keyConcepts at most 4000, keyFormulas at most 2000, workedExample at most 4000, videoSearchQuery at most 100.
         - Write no URLs anywhere. videoSearchQuery is a plain search phrase for finding a teaching video, never a URL.
 
@@ -473,10 +474,25 @@ public class GeminiStudyNoteAiService : IStudyNoteAiService
     {
         if (!TryGetProperty(root, name, out var element) || element.ValueKind == JsonValueKind.Null)
             return null;
-        if (element.ValueKind != JsonValueKind.String)
-            throw InvalidJson($"field '{name}' is not a string");
+        if (element.ValueKind == JsonValueKind.String)
+            return element.GetString();
+        // Tolerate models returning bullets as a JSON array of strings despite
+        // the prompt contract: join with newlines. Non-string elements still fail.
+        if (element.ValueKind == JsonValueKind.Array)
+        {
+            var lines = new List<string>();
+            foreach (var item in element.EnumerateArray())
+            {
+                if (item.ValueKind != JsonValueKind.String)
+                    throw InvalidJson($"field '{name}' is not a string");
 
-        return element.GetString();
+                lines.Add(item.GetString()!);
+            }
+
+            return string.Join("\n", lines);
+        }
+
+        throw InvalidJson($"field '{name}' is not a string");
     }
 
     private static string GetRequiredString(JsonElement root, string name)

@@ -115,6 +115,91 @@ public class StudyNoteAiServicesTests
     }
 
     [Fact]
+    public async Task GenerateAsync_ArrayValuedKeyConcepts_ParsesAsNewlineJoinedString()
+    {
+        var inner = JsonSerializer.Serialize(new
+        {
+            title = "Motion Basics",
+            content = "Motion is described by velocity and acceleration.",
+            keyConcepts = new[] { "- velocity", "- acceleration" },
+            keyFormulas = "v = u + at",
+            workedExample = "A car accelerates from rest...",
+            videoSearchQuery = "Physics Motion JAMB past questions explained"
+        });
+        var handler = new RecordingHandler(BuildGeminiResponse(inner));
+        var service = CreateService(handler);
+
+        var note = await service.GenerateAsync(SharedContext(), revisionCriticisms: null);
+
+        note.KeyConcepts.Should().Be("- velocity\n- acceleration");
+        handler.RequestBody.Should().Contain("MUST each be a single JSON string");
+        handler.RequestBody.Should().Contain("never a JSON array or object");
+    }
+
+    [Fact]
+    public async Task GenerateAsync_ArrayValuedWorkedExample_ParsesAsNewlineJoinedString()
+    {
+        var inner = JsonSerializer.Serialize(new
+        {
+            title = "Motion Basics",
+            content = "Motion is described by velocity and acceleration.",
+            keyConcepts = "- velocity\n- acceleration",
+            keyFormulas = "v = u + at",
+            workedExample = new[] { "Example 1: a = 5 m/s2, t = 4s, v = 20 m/s.", "Example 2: check the steps and answer." },
+            videoSearchQuery = "Physics Motion JAMB past questions explained"
+        });
+        var handler = new RecordingHandler(BuildGeminiResponse(inner));
+        var service = CreateService(handler);
+
+        var note = await service.GenerateAsync(SharedContext(), revisionCriticisms: null);
+
+        note.WorkedExample.Should().Be("Example 1: a = 5 m/s2, t = 4s, v = 20 m/s.\nExample 2: check the steps and answer.");
+    }
+
+    [Fact]
+    public async Task GenerateAsync_MixedContentStringAndArrayKeyConcepts_Parses()
+    {
+        var inner = JsonSerializer.Serialize(new
+        {
+            title = "Motion Basics",
+            content = "Motion is described by velocity and acceleration.",
+            keyConcepts = new[] { "- displacement", "- speed", "- velocity" },
+            keyFormulas = "v = u + at",
+            workedExample = "A car accelerates from rest...",
+            videoSearchQuery = "Physics Motion JAMB past questions explained"
+        });
+        var handler = new RecordingHandler(BuildGeminiResponse(inner));
+        var service = CreateService(handler);
+
+        var note = await service.GenerateAsync(SharedContext(), revisionCriticisms: null);
+
+        note.Title.Should().Be("Motion Basics");
+        note.Content.Should().Be("Motion is described by velocity and acceleration.");
+        note.KeyConcepts.Should().Be("- displacement\n- speed\n- velocity");
+    }
+
+    [Fact]
+    public async Task GenerateAsync_ArrayWithNonStringElement_ThrowsInvalidJson()
+    {
+        var inner = JsonSerializer.Serialize(new
+        {
+            title = "Motion Basics",
+            content = "Motion is described by velocity and acceleration.",
+            keyConcepts = new object[] { "- velocity", 42 },
+            keyFormulas = "v = u + at",
+            workedExample = "A car accelerates from rest...",
+            videoSearchQuery = "Physics Motion JAMB past questions explained"
+        });
+        var handler = new RecordingHandler(BuildGeminiResponse(inner));
+        var service = CreateService(handler);
+
+        var act = () => service.GenerateAsync(SharedContext(), revisionCriticisms: null);
+
+        await act.Should().ThrowAsync<InvalidOperationException>()
+            .WithMessage("*invalid JSON*");
+    }
+
+    [Fact]
     public async Task GenerateAsync_OverlongContent_ThrowsExceeds()
     {
         var inner = JsonSerializer.Serialize(new
