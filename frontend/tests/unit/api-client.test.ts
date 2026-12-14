@@ -4,6 +4,7 @@ import {
   apiRequest,
   resetRefreshMutexForTests,
 } from "@/lib/api/client";
+import { studyNotesApi } from "@/lib/api/learning";
 import { useAuthStore } from "@/stores/auth-store";
 
 describe("apiRequest HTTP client", () => {
@@ -158,5 +159,44 @@ describe("apiRequest HTTP client", () => {
       expect((error as ApiError).status).toBe(429);
       expect((error as ApiError).retryAfterSeconds).toBe(45);
     }
+  });
+});
+
+describe("studyNotesApi.requestPersonal focus body", () => {
+  const fetchMock = vi.fn<typeof fetch>();
+
+  beforeEach(() => {
+    vi.stubGlobal("fetch", fetchMock);
+    resetRefreshMutexForTests();
+    useAuthStore.getState().clearSession();
+    fetchMock.mockReset();
+    // Fresh Response per call: a consumed body cannot be read twice.
+    fetchMock.mockImplementation(async () =>
+      new Response(JSON.stringify({ id: 5, status: "processing" }), {
+        status: 202,
+        headers: { "Content-Type": "application/json" },
+      })
+    );
+  });
+
+  afterEach(() => {
+    vi.unstubAllGlobals();
+  });
+
+  it("posts the trimmed focusText when a focus is supplied", async () => {
+    await studyNotesApi.requestPersonal(21, "  vernier calliper readings  ");
+
+    const [url, init] = fetchMock.mock.calls[0]!;
+    expect(String(url)).toContain("/study-notes/topic/21/request-personal");
+    expect(init?.method).toBe("POST");
+    expect(init?.body).toBe(JSON.stringify({ focusText: "vernier calliper readings" }));
+  });
+
+  it("posts no body when the focus is omitted or blank", async () => {
+    await studyNotesApi.requestPersonal(21);
+    await studyNotesApi.requestPersonal(21, "   ");
+
+    expect(fetchMock.mock.calls[0]?.[1]?.body).toBeUndefined();
+    expect(fetchMock.mock.calls[1]?.[1]?.body).toBeUndefined();
   });
 });

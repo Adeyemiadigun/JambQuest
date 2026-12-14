@@ -64,11 +64,15 @@ export const studyNotesApi = {
       method: "GET",
     }),
 
-  requestPersonal: (topicId: number) =>
-    apiRequest<StudentStudyNoteDto>(
+  requestPersonal: (topicId: number, focusText?: string) => {
+    const trimmedFocus = focusText?.trim() ?? "";
+    return apiRequest<StudentStudyNoteDto>(
       `/study-notes/topic/${topicId}/request-personal`,
-      { method: "POST" }
-    ),
+      trimmedFocus
+        ? { method: "POST", body: { focusText: trimmedFocus } }
+        : { method: "POST" }
+    );
+  },
 
   getMine: (page = 1, pageSize = 20) =>
     apiRequest<PagedResult<StudentStudyNoteDto>>("/study-notes/mine", {
