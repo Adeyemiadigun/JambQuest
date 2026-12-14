@@ -23,7 +23,7 @@ public sealed class AiStudyNotesOptions
     public int MaxPersonalGenerationsPerDayPerStudent { get; set; } = 5;
     public int MaxGenerationsPerDay { get; set; } = 200;
     public int MaxYouTubeSearchesPerDay { get; set; } = 100;
-    public int SampleQuestionCount { get; set; } = 12;
+    public int SampleQuestionCount { get; set; } = 20;
 
     public bool IsConfigured =>
         Enabled

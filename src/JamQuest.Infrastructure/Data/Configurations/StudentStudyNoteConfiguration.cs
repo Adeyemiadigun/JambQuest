@@ -19,6 +19,7 @@ public sealed class StudentStudyNoteConfiguration : IEntityTypeConfiguration<Stu
         builder.Property(n => n.VideoUrl).HasMaxLength(500);
         builder.Property(n => n.SuggestedVideosJson).HasMaxLength(4000);
         builder.Property(n => n.SuggestedSearchQuery).HasMaxLength(200);
+        builder.Property(n => n.RequestFocus).HasMaxLength(500);
         builder.Property(n => n.Status).IsRequired().HasMaxLength(20);
         builder.Property(n => n.AiGrade);
         builder.Property(n => n.AiGradeBreakdownJson).HasMaxLength(2000);

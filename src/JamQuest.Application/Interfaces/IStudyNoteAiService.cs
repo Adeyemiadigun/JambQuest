@@ -15,7 +15,8 @@ public sealed record PersonalStudyContext(
     double? BestScorePercentage,
     int AttemptsInTopic,
     IReadOnlyList<string> TopErrorCategories,
-    IReadOnlyList<string> RecentMissedStems);
+    IReadOnlyList<string> RecentMissedStems,
+    string? FocusText = null);
 
 /// <summary>Everything the generator/verifier needs to draft or grade a note for one topic.</summary>
 public sealed record StudyNoteGenerationContext(
@@ -29,7 +30,7 @@ public sealed record StudyNoteGenerationContext(
 
 /// <summary>
 /// A generated draft. <see cref="PromptVersion"/> identifies the template that produced
-/// it (<c>study-note-v1</c> shared, <c>study-note-personal-v1</c> personal) so callers can
+/// it (<c>study-note-v2</c> shared, <c>study-note-personal-v2</c> personal) so callers can
 /// persist exactly which template produced the draft.
 /// </summary>
 public sealed record GeneratedStudyNote(

@@ -86,10 +86,23 @@ public class ProcessStudyNoteGenerationJobCommandHandler(
 
         try
         {
+            // Personal jobs load the tracked note first so the student's
+            // requested focus can be carried into the generation context;
+            // routing below reuses this same tracked instance. Shared jobs
+            // pass a null focus.
+            StudentStudyNote? personalNote = null;
+            string? focusText = null;
+            if (isPersonal && job.StudentStudyNoteId is int studentStudyNoteIdForFocus)
+            {
+                personalNote = await studentStudyNoteRepository.GetTrackedByIdAsync(studentStudyNoteIdForFocus, ct);
+                focusText = personalNote?.RequestFocus;
+            }
+
             var ctx = await studyNoteRepository.BuildGenerationContextAsync(
                 job.TopicId,
                 isPersonal ? job.RequestedByUserId : null,
                 options.SampleQuestionCount,
+                focusText,
                 ct);
 
             if (ctx is null)
@@ -163,9 +176,6 @@ public class ProcessStudyNoteGenerationJobCommandHandler(
 
             if (isPersonal)
             {
-                var personalNote = job.StudentStudyNoteId is int studentStudyNoteId
-                    ? await studentStudyNoteRepository.GetTrackedByIdAsync(studentStudyNoteId, ct)
-                    : null;
                 if (personalNote is null)
                     throw new InvalidOperationException("The personal study note linked to this generation job was not found.");
 

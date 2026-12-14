@@ -34,8 +34,11 @@ public class StudyNotesController : JamQuestControllerBase
     [HttpPost("topic/{topicId:int}/request-personal")]
     [ProducesResponseType(typeof(StudentStudyNoteDto), StatusCodes.Status202Accepted)]
     [ProducesResponseType(typeof(ValidationProblemDetails), StatusCodes.Status400BadRequest)]
-    public async Task<IActionResult> RequestPersonal([FromRoute] int topicId, CancellationToken ct) =>
-        Accepted(await _sender.Send(new RequestPersonalStudyNoteCommand(CurrentUserId, topicId), ct));
+    public async Task<IActionResult> RequestPersonal(
+        [FromRoute] int topicId,
+        [FromBody] RequestPersonalStudyNoteRequest? request,
+        CancellationToken ct) =>
+        Accepted(await _sender.Send(new RequestPersonalStudyNoteCommand(CurrentUserId, topicId, request?.FocusText), ct));
 
     [HttpGet("mine")]
     [ProducesResponseType(typeof(PagedResult<StudentStudyNoteDto>), StatusCodes.Status200OK)]

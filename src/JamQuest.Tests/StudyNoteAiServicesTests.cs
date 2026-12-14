@@ -30,7 +30,7 @@ public class StudyNoteAiServicesTests
         note.KeyFormulas.Should().Be("v = u + at");
         note.WorkedExample.Should().Contain("car");
         note.VideoSearchQuery.Should().Be("Physics Motion JAMB past questions explained");
-        note.PromptVersion.Should().Be("study-note-v1");
+        note.PromptVersion.Should().Be("study-note-v2");
 
         handler.RequestUri.Should().Be(
             $"https://generativelanguage.googleapis.com/v1beta/models/{GeneratorModel}:generateContent");
@@ -39,6 +39,13 @@ public class StudyNoteAiServicesTests
         handler.RequestBody.Should().Contain("Motion");
         handler.RequestBody.Should().Contain("A car accelerates uniformly from rest");
         handler.RequestBody.Should().Contain("20 m/s");
+        // v2 completeness markers: substantial dossier target, concept count,
+        // two worked examples, and the coverage areas named in the brief.
+        handler.RequestBody.Should().Contain("2,500-4,500");
+        handler.RequestBody.Should().Contain("6-10");
+        handler.RequestBody.Should().Contain("Example 2");
+        handler.RequestBody.Should().Contain("SI units");
+        handler.RequestBody.Should().Contain("JAMB traps");
     }
 
     [Fact]
@@ -52,15 +59,47 @@ public class StudyNoteAiServicesTests
                 BestScorePercentage: 55.0,
                 AttemptsInTopic: 9,
                 TopErrorCategories: ["sign_errors"],
-                RecentMissedStems: ["A ball is thrown vertically upwards"])
+                RecentMissedStems: ["A ball is thrown vertically upwards"],
+                FocusText: "focus on unit conversions and graph slopes")
         };
 
         var note = await service.GenerateAsync(ctx, revisionCriticisms: null);
 
-        note.PromptVersion.Should().Be("study-note-personal-v1");
+        note.PromptVersion.Should().Be("study-note-personal-v2");
         handler.RequestBody.Should().Contain("sign_errors");
+        // Assert on the decoded user prompt: the default JSON encoder escapes
+        // '<'/'>' in the raw request body, so the markers are only literal
+        // once the payload is parsed.
+        var userPrompt = GetUserPromptText(handler.RequestBody!);
+        userPrompt.Should().Contain("<<<STUDENT_FOCUS>>>");
+        userPrompt.Should().Contain("<<<END_STUDENT_FOCUS>>>");
+        userPrompt.Should().Contain("focus on unit conversions and graph slopes");
+        userPrompt.Should().Contain("Address this focus explicitly");
         // PersonalStudyContext carries no identifiers, so no email/account data can reach the provider.
         handler.RequestBody.Should().NotContain("@");
+    }
+
+    [Fact]
+    public async Task GenerateAsync_PersonalWithoutFocus_OmitsStudentFocusBlock()
+    {
+        var handler = new RecordingHandler(BuildGeminiResponse(ValidNoteInnerJson()));
+        var service = CreateService(handler);
+        var ctx = SharedContext() with
+        {
+            Personal = new PersonalStudyContext(
+                BestScorePercentage: 55.0,
+                AttemptsInTopic: 9,
+                TopErrorCategories: ["sign_errors"],
+                RecentMissedStems: ["A ball is thrown vertically upwards"],
+                FocusText: null)
+        };
+
+        var note = await service.GenerateAsync(ctx, revisionCriticisms: null);
+
+        note.PromptVersion.Should().Be("study-note-personal-v2");
+        var userPrompt = GetUserPromptText(handler.RequestBody!);
+        userPrompt.Should().NotContain("<<<STUDENT_FOCUS>>>");
+        userPrompt.Should().NotContain("<<<END_STUDENT_FOCUS>>>");
     }
 
     [Fact]
@@ -115,7 +154,7 @@ public class StudyNoteAiServicesTests
         var service = CreateService(handler);
         var draft = new GeneratedStudyNote(
             "Motion Basics", "Some content", "kc", "kf", "we",
-            "Physics Motion JAMB past questions explained", "study-note-v1");
+            "Physics Motion JAMB past questions explained", "study-note-v2");
         var videos = new[] { new VideoCandidate("Motion lecture", candidateUrl, "Physics Channel", 750) };
 
         var grade = await service.GradeAsync(SharedContext(), draft, videos);
@@ -134,6 +173,18 @@ public class StudyNoteAiServicesTests
         var temperature = requestDoc.RootElement
             .GetProperty("generationConfig").GetProperty("temperature").GetDouble();
         temperature.Should().Be(0.2);
+
+        // v2 verifier strictness: independent recompute plus hard caps.
+        handler.RequestBody.Should().Contain("recompute");
+        handler.RequestBody.Should().Contain("caps");
+        handler.RequestBody.Should().Contain("15/35");
+        handler.RequestBody.Should().Contain("8/20");
+    }
+
+    [Fact]
+    public void AiStudyNotesOptions_DefaultSampleQuestionCount_Is20()
+    {
+        new AiStudyNotesOptions().SampleQuestionCount.Should().Be(20);
     }
 
     [Fact]
@@ -163,7 +214,7 @@ public class StudyNoteAiServicesTests
         var service = CreateService(handler);
         var draft = new GeneratedStudyNote(
             "Motion Basics", "Some content", "kc", "kf", "we",
-            "Physics Motion JAMB past questions explained", "study-note-v1");
+            "Physics Motion JAMB past questions explained", "study-note-v2");
 
         var grade = await service.GradeAsync(SharedContext(), draft, []);
 
@@ -409,6 +460,15 @@ public class StudyNoteAiServicesTests
                 VerifierModel = VerifierModel
             }),
             NullLogger<YouTubeSearchService>.Instance);
+
+    private static string GetUserPromptText(string requestBody)
+    {
+        using var doc = JsonDocument.Parse(requestBody);
+        return doc.RootElement
+            .GetProperty("contents")[0]
+            .GetProperty("parts")[0]
+            .GetProperty("text").GetString()!;
+    }
 
     private static string? GetQueryParameter(Uri uri, string name)
     {

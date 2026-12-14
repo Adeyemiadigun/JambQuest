@@ -22,9 +22,10 @@ public interface IStudyNoteRepository
     /// Everything generation needs for one topic: subject/topic names, prerequisite
     /// names, a grounding sample of bank questions and — when
     /// <paramref name="userId"/> is given — the student's mistake context in the
-    /// topic. Returns null when the topic does not exist.
+    /// topic (carrying <paramref name="focusText"/> through when supplied).
+    /// Returns null when the topic does not exist.
     /// </summary>
-    Task<StudyNoteGenerationContext?> BuildGenerationContextAsync(int topicId, int? userId, int sampleCount, CancellationToken ct = default);
+    Task<StudyNoteGenerationContext?> BuildGenerationContextAsync(int topicId, int? userId, int sampleCount, string? focusText = null, CancellationToken ct = default);
 
     Task<bool> IsSavedAsync(int userId, int topicId, CancellationToken ct = default);
     Task SaveAsync(StudentSavedStudyNote save, CancellationToken ct = default);

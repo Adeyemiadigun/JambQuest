@@ -6,14 +6,19 @@ public class StudentStudyNote
 {
     private StudentStudyNote() { } // EF Core
 
-    public StudentStudyNote(int userId, int topicId, DateTime utcNow)
+    public StudentStudyNote(int userId, int topicId, DateTime utcNow, string? requestFocus = null)
     {
         if (userId <= 0) throw new ArgumentOutOfRangeException(nameof(userId), "User ID must be positive.");
         if (topicId <= 0) throw new ArgumentOutOfRangeException(nameof(topicId), "Topic ID must be positive.");
         EnsureUtc(utcNow);
 
+        var normalizedFocus = string.IsNullOrWhiteSpace(requestFocus) ? null : requestFocus.Trim();
+        if (normalizedFocus is not null && normalizedFocus.Length > 500)
+            throw new ArgumentException("Request focus must be at most 500 characters.", nameof(requestFocus));
+
         UserId = userId;
         TopicId = topicId;
+        RequestFocus = normalizedFocus;
         Status = StudentStudyNoteStatus.Processing;
         CreatedAtUtc = utcNow;
         UpdatedAtUtc = utcNow;
@@ -30,6 +35,7 @@ public class StudentStudyNote
     public string? VideoUrl { get; private set; }
     public string? SuggestedVideosJson { get; private set; }
     public string? SuggestedSearchQuery { get; private set; }
+    public string? RequestFocus { get; private set; }
     public string Status { get; private set; } = StudentStudyNoteStatus.Processing;
     public int? AiGrade { get; private set; }
     public string? AiGradeBreakdownJson { get; private set; }
