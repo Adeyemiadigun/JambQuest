@@ -535,6 +535,7 @@
           "exam_reference": "1990:Q33",
           "question": "Use the figure above (A reflex arc) to answer questions 36 and 37. All the cell bodies in the spinal cord are found in",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634313/jamquest/questions/4955.jpg",
           "diagram_description": "Cross-section of spinal cord showing reflex arc: sensory neuron (1), relay/intermediate neuron (2), central grey matter (3), and motor neuron (4).",
           "options": {
             "A": "1",
@@ -550,6 +551,7 @@
           "exam_reference": "1990:Q34",
           "question": "In a reflex action, impulse flows from",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634315/jamquest/questions/4956.jpg",
           "diagram_description": "Same reflex arc diagram as Q36.",
           "options": {
             "A": "1 to 2",
@@ -705,6 +707,7 @@
           "exam_reference": "1995:Q28",
           "question": "Use the neuron diagram above to answer questions 48 and 49. The diagram represents a",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634316/jamquest/questions/4967.jpg",
           "diagram_description": "Motor (multipolar) neuron diagram with cell body/soma labelled X and long myelinated axon.",
           "options": {
             "A": "sensory neurone",
@@ -720,6 +723,7 @@
           "exam_reference": "1995:Q29",
           "question": "The part labelled X is the",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634317/jamquest/questions/4968.jpg",
           "diagram_description": "Same motor neuron diagram as Q48.",
           "options": {
             "A": "axon",
@@ -861,6 +865,7 @@
           "exam_reference": "2001:Q22",
           "question": "Use the mammalian ear diagram above to answer questions 59 and 60. The parts which function together to bring about hearing are labelled",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634318/jamquest/questions/4978.jpg",
           "diagram_description": "Mammalian ear diagram with labels I (external auditory meatus), II (ear ossicles), III (sacculus/oval window), IV (cochlea), V (Eustachian tube), VI (bone).",
           "options": {
             "A": "IV, V and VI",
@@ -876,6 +881,7 @@
           "exam_reference": "2001:Q23",
           "question": "The part labelled II is the",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634319/jamquest/questions/4979.jpg",
           "diagram_description": "Same mammalian ear diagram as Q59.",
           "options": {
             "A": "fenestra ovalis",
@@ -891,6 +897,7 @@
           "exam_reference": "2003:Q24",
           "question": "Use the neuron diagram above to answer questions 61 and 62. The structure can be found in the",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634319/jamquest/questions/4980.jpg",
           "diagram_description": "Myelinated motor neuron showing constriction on the myelin sheath labelled I (node of Ranvier).",
           "options": {
             "A": "sympathetic and parasympathetic nervous systems",
@@ -906,6 +913,7 @@
           "exam_reference": "2003:Q25",
           "question": "The point marked I is referred to as",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634320/jamquest/questions/4981.jpg",
           "diagram_description": "Same myelinated neuron diagram as Q61.",
           "options": {
             "A": "myelin sheath",
@@ -977,6 +985,7 @@
           "exam_reference": "2005:Q29",
           "question": "Use the middle/inner ear diagram above to answer questions 67 and 68. The structure labelled I is the",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634321/jamquest/questions/4986.jpg",
           "diagram_description": "Middle and inner ear diagram showing stapes (I) abutting the oval window, and Eustachian tube (II).",
           "options": {
             "A": "incus",
@@ -992,6 +1001,7 @@
           "exam_reference": "2005:Q30",
           "question": "A function of the part labelled II is to",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634782/jamquest/questions/4987.jpg",
           "diagram_description": "Same ear diagram as Q67 (II: Eustachian tube).",
           "options": {
             "A": "equalise pressure on both sides of the tympanum",
@@ -1021,6 +1031,7 @@
           "exam_reference": "2007:Q33",
           "question": "Use the tropism experiment diagram above to answer questions 70 and 71. The experiment demonstrates",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634347/jamquest/questions/4989.jpg",
           "diagram_description": "Horizontal seedling showing downward bending of radicle and upward bending of plumule with lower side labelled I.",
           "options": {
             "A": "geotropism",
@@ -1036,6 +1047,7 @@
           "exam_reference": "2007:Q34",
           "question": "The part marked I will contain a high concentration of",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634350/jamquest/questions/4990.jpg",
           "diagram_description": "Same geotropism experiment diagram as Q70.",
           "options": {
             "A": "ascorbic acid",
@@ -1065,6 +1077,7 @@
           "exam_reference": "2009:Q27",
           "question": "Use the eye defect diagram above to answer questions 73 and 74. The eye defect illustrated is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634351/jamquest/questions/4992.jpg",
           "diagram_description": "Eye ray diagram showing rays focusing behind the retina, corrected by a convex (converging) lens.",
           "options": {
             "A": "myopia",
@@ -1080,6 +1093,7 @@
           "exam_reference": "2009:Q28",
           "question": "The function of the correcting lens is to",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634352/jamquest/questions/4993.jpg",
           "diagram_description": "Same hypermetropia correction diagram as Q73.",
           "options": {
             "A": "diverge incoming rays",

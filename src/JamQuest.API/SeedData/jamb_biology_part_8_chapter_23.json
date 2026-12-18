@@ -1935,6 +1935,7 @@
           "exam_reference": "2012:Q34",
           "question": "Use the Paramecium competition graph above to answer questions 136 and 137. The type of interaction shown is referred to as",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634400/jamquest/questions/5340.jpg",
           "diagram_description": "Population vs Time graph of Paramecium aurelia (rising) and Paramecium caudatum (declining to extinction) grown together.",
           "options": {
             "A": "interspecific competition",
@@ -1950,6 +1951,7 @@
           "exam_reference": "2012:Q44",
           "question": "Which of the following statements is true of the interaction?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634475/jamquest/questions/5341.jpg",
           "diagram_description": "Same Paramecium competition graph as Q136.",
           "options": {
             "A": "P. aurelia is better adapted for obtaining food than P. caudatum",

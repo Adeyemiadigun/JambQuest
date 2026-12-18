@@ -198,6 +198,7 @@
           "exam_reference": "1989:Q1",
           "question": "Use the figure above to answer questions 13 to 15. The structure labelled 5 is the",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797290196/jamquest/questions/3862.jpg",
           "diagram_description": "Animal cell diagram with numbered organelles 1–6 (1: cell membrane, 2: RER, 3: nucleolus, 4: mitochondrion, 5: Golgi body, 6: nuclear envelope).",
           "options": {
             "A": "nucleolus",
@@ -213,6 +214,7 @@
           "exam_reference": "1989:Q2",
           "question": "Which of the labelled parts of the cell contains ribonucleic acid?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797290197/jamquest/questions/3863.jpg",
           "diagram_description": "Same animal cell diagram as Q13.",
           "options": {
             "A": "1",
@@ -228,6 +230,7 @@
           "exam_reference": "1989:Q3",
           "question": "Which structure is known as the power house of the cell?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797290198/jamquest/questions/3864.jpg",
           "diagram_description": "Same animal cell diagram as Q13.",
           "options": {
             "A": "6",
@@ -243,6 +246,7 @@
           "exam_reference": "1991:Q1",
           "question": "Use the figure above (Animal Cell) to answer questions 16 and 17. Which of the following structures is associated with aerobic respiration?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797290200/jamquest/questions/3865.jpg",
           "diagram_description": "Animal cell diagram with labelled structures 1–5 (4: mitochondrion, 5: Golgi body).",
           "options": {
             "A": "1",
@@ -258,6 +262,7 @@
           "exam_reference": "1991:Q2",
           "question": "The structure labelled 5 is used for",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797290201/jamquest/questions/3866.jpg",
           "diagram_description": "Same animal cell diagram as Q16.",
           "options": {
             "A": "protein synthesis",
@@ -329,6 +334,7 @@
           "exam_reference": "1997:Q1",
           "question": "Use the diagram above to answer questions 22 and 23. The structure labelled I is the",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797290202/jamquest/questions/3871.jpg",
           "diagram_description": "Cell ultrastructure diagram with labels I (ER), II (free ribosomes), III, IV.",
           "options": {
             "A": "Golgi body",
@@ -344,6 +350,7 @@
           "exam_reference": "1997:Q2",
           "question": "Protein is synthesized in the part labelled",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797290204/jamquest/questions/3872.jpg",
           "diagram_description": "Same cell ultrastructure diagram as Q22.",
           "options": {
             "A": "I",
@@ -457,6 +464,7 @@
           "exam_reference": "2004:Q1",
           "question": "Use the diagram above to answer questions 31 and 32. The endoplasmic reticulum is represented by the part labelled",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797290205/jamquest/questions/3880.jpg",
           "diagram_description": "Cell diagram with labels I, II (mitochondrion), III, IV (endoplasmic reticulum).",
           "options": {
             "A": "I",
@@ -472,6 +480,7 @@
           "exam_reference": "2004:Q2",
           "question": "The part labelled II is responsible for",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797290206/jamquest/questions/3881.jpg",
           "diagram_description": "Same cell diagram as Q31.",
           "options": {
             "A": "photosynthesis",
@@ -543,6 +552,7 @@
           "exam_reference": "2007:Q40",
           "question": "Use the diagram above to answer questions 37 and 38. The organelle responsible for heredity is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797290208/jamquest/questions/3886.jpg",
           "diagram_description": "Plant cell diagram with labels I (cell wall), II (nuclear membrane), III (chromatin/nucleus), IV (nucleolus).",
           "options": {
             "A": "III",
@@ -558,6 +568,7 @@
           "exam_reference": "2007:Q41",
           "question": "The part labelled I is the",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797290209/jamquest/questions/3887.jpg",
           "diagram_description": "Same plant cell diagram as Q37.",
           "options": {
             "A": "nuclear membrane",
@@ -671,6 +682,7 @@
           "exam_reference": "2012:Q2",
           "question": "Use the diagram above to answer questions 46 and 47. The organelle responsible for heredity is labelled",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633782/jamquest/questions/3895.jpg",
           "diagram_description": "Cell diagram with labels I, II (nucleus), III, IV (endoplasmic reticulum).",
           "options": {
             "A": "I",
@@ -686,6 +698,7 @@
           "exam_reference": "2012:Q3",
           "question": "The part labelled IV is the",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633783/jamquest/questions/3896.jpg",
           "diagram_description": "Same cell diagram as Q46.",
           "options": {
             "A": "mitochondrion",
@@ -913,6 +926,7 @@
           "exam_reference": "1991:Q25",
           "question": "Use the figure above to answer questions 11 and 12. After 30 minutes, the level of sugar solution in the above figure will",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633785/jamquest/questions/3911.jpg",
           "diagram_description": "U-tube divided by a semi-permeable membrane with dilute/water arm X and concentrated sugar solution arm Y.",
           "options": {
             "A": "rise in X only",
@@ -928,6 +942,7 @@
           "exam_reference": "1991:Q26",
           "question": "The process by which water moves from X to Y through the semi-permeable membrane is called",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633786/jamquest/questions/3912.jpg",
           "diagram_description": "Same U-tube osmosis diagram as Q11.",
           "options": {
             "A": "diffusion",
@@ -1351,6 +1366,7 @@
           "exam_reference": "1992:Q7",
           "question": "Use the figure above to answer questions 21 and 22. The structure labelled X is used by the organism in the same way as man uses his",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633787/jamquest/questions/3941.jpg",
           "diagram_description": "Paramecium diagram with X pointing to the gullet and Y pointing to the macronucleus.",
           "options": {
             "A": "oesophagus",
@@ -1366,6 +1382,7 @@
           "exam_reference": "1992:Q8",
           "question": "The structure labelled Y is the",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633788/jamquest/questions/3942.jpg",
           "diagram_description": "Same Paramecium diagram as Q21.",
           "options": {
             "A": "food vacuole",
@@ -1493,6 +1510,7 @@
           "exam_reference": "1998:Q5",
           "question": "Use the diagram above to answer questions 31 and 32. The structure labelled I is formed as a result of the fusion of",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633789/jamquest/questions/3951.jpg",
           "diagram_description": "Conjugation in Rhizopus showing zygospore (I) supported by suspensors (II).",
           "options": {
             "A": "two pairs of nuclei",
@@ -1508,6 +1526,7 @@
           "exam_reference": "1998:Q6",
           "question": "The special name of the part labelled II is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633790/jamquest/questions/3952.jpg",
           "diagram_description": "Same Rhizopus conjugation diagram as Q31.",
           "options": {
             "A": "gametangium",
@@ -1931,6 +1950,7 @@
           "exam_reference": "1982:Q45",
           "question": "In fig. 1, the structure labelled X is the",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633790/jamquest/questions/3981.jpg",
           "diagram_description": "Spirogyra cell diagram with X pointing to the outer slimy mucilage sheath.",
           "options": {
             "A": "cellulose cell wall",
@@ -2290,6 +2310,7 @@
           "exam_reference": "1995:Q4",
           "question": "Use the diagram above to answer questions 29 and 30. Protein-like bodies are borne on the part labelled",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633791/jamquest/questions/4006.jpg",
           "diagram_description": "Spirogyra cell diagram with labels I, II (spiral chloroplast), III (nucleus), IV, V.",
           "options": {
             "A": "II",
@@ -2305,6 +2326,7 @@
           "exam_reference": "1995:Q5",
           "question": "The sexual reproductive function is performed by the part labelled",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633792/jamquest/questions/4007.jpg",
           "diagram_description": "Same Spirogyra cell diagram as Q29.",
           "options": {
             "A": "I",
@@ -2362,6 +2384,7 @@
           "exam_reference": "2001:Q10",
           "question": "Use the diagram above to answer questions 34 and 35. The structures labelled II and III respectively are",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633793/jamquest/questions/4011.jpg",
           "diagram_description": "Heart-shaped fern prothallus with labels I (archegonia/female organs), II (antheridia/male organs), III (rhizoids).",
           "options": {
             "A": "female organs and rhizoid",
@@ -2377,6 +2400,7 @@
           "exam_reference": "2001:Q11",
           "question": "In ferns, the structure above is equivalent to the",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633794/jamquest/questions/4012.jpg",
           "diagram_description": "Same fern prothallus diagram as Q34.",
           "options": {
             "A": "zygote of a moss",
@@ -2392,6 +2416,7 @@
           "exam_reference": "2003:Q2",
           "question": "Use the diagram above to answer questions 36 and 37. The structures that are common to both plant and animal cells are labelled",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633795/jamquest/questions/4013.jpg",
           "diagram_description": "Spirogyra cell diagram with labels I (cell wall), II (vacuole), III (nucleus), IV (pyrenoid).",
           "options": {
             "A": "IV and I",
@@ -2407,6 +2432,7 @@
           "exam_reference": "2003:Q3",
           "question": "Food is stored in the structure labelled",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633796/jamquest/questions/4014.jpg",
           "diagram_description": "Same Spirogyra cell diagram as Q36.",
           "options": {
             "A": "III",

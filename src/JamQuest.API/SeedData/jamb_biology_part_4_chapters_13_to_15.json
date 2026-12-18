@@ -128,6 +128,7 @@
           "exam_reference": "1981:Q47",
           "question": "What is the part marked X in Fig. 7 called?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634770/jamquest/questions/4524.jpg",
           "diagram_description": "Longitudinal section of the heart showing main aorta labelled X.",
           "options": {
             "A": "Pulmonary artery",
@@ -478,6 +479,7 @@
           "exam_reference": "1993:Q19",
           "question": "Use the heart diagram above to answer questions 32 and 33. Blood is pumped into the right ventricle by the contraction of the auricle wall through",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634226/jamquest/questions/4548.jpg",
           "diagram_description": "Heart diagram with labels 1 (SVC), 2 (pulmonary artery), 3 (tricuspid valve), 4 (left ventricle), 5 (pulmonary vein), 6 (aorta).",
           "options": {
             "A": "1",
@@ -493,6 +495,7 @@
           "exam_reference": "1993:Q20",
           "question": "After circulation in the lungs, the blood returns to the left auricle through",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634227/jamquest/questions/4549.jpg",
           "diagram_description": "Same heart diagram as Q32.",
           "options": {
             "A": "1",
@@ -858,6 +861,7 @@
           "exam_reference": "2007:Q29",
           "question": "Use the heart diagram above to answer questions 59 and 60. Oxygenated blood is pumped to the entire body from the part labelled",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634228/jamquest/questions/4575.jpg",
           "diagram_description": "Mammalian heart diagram with labels I (aorta), II, III, IV (left ventricle).",
           "options": {
             "A": "IV",
@@ -873,6 +877,7 @@
           "exam_reference": "2007:Q30",
           "question": "The part labelled I is the",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634229/jamquest/questions/4576.jpg",
           "diagram_description": "Same mammalian heart diagram as Q59.",
           "options": {
             "A": "pulmonary artery",
@@ -888,6 +893,7 @@
           "exam_reference": "2008:Q16",
           "question": "Use the circulatory/organ schematic diagram above to answer questions 61 and 62. Water reabsorption takes place in",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634230/jamquest/questions/4577.jpg",
           "diagram_description": "Schematic of mammalian circulation linking heart (I), lungs (II), colon (III), and kidney (IV).",
           "options": {
             "A": "II and III",
@@ -903,6 +909,7 @@
           "exam_reference": "2008:Q17",
           "question": "The vessel that carries blood from I to II is the",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634231/jamquest/questions/4578.jpg",
           "diagram_description": "Same circulatory schematic as Q61.",
           "options": {
             "A": "pulmonary artery",
@@ -946,6 +953,7 @@
           "exam_reference": "2010:Q12",
           "question": "Use the plant transport diagram above to answer questions 65 and 66. The movement of material in the xylem and phloem tissues of the plant are represented by the arrows labelled",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634233/jamquest/questions/4581.jpg",
           "diagram_description": "Flowering plant diagram with arrows I, II (oxygen release), III (downward phloem transport), IV (upward xylem transport).",
           "options": {
             "A": "II and I respectively",
@@ -961,6 +969,7 @@
           "exam_reference": "2010:Q13",
           "question": "During photosynthesis, the arrow labelled II represents the",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634235/jamquest/questions/4582.jpg",
           "diagram_description": "Same plant transport diagram as Q65.",
           "options": {
             "A": "absorption of energy from the sun",
@@ -1060,6 +1069,7 @@
           "exam_reference": "2012:Q19",
           "question": "Use the plant transport diagram above to answer questions 73 and 74. Transportation in the xylem is represented by",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634236/jamquest/questions/4589.jpg",
           "diagram_description": "Plant diagram with arrows I, II (oxygen release), III (phloem), IV (upward xylem flow).",
           "options": {
             "A": "I",
@@ -1075,6 +1085,7 @@
           "exam_reference": "2012:Q20",
           "question": "The arrow labelled II represents the",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634237/jamquest/questions/4590.jpg",
           "diagram_description": "Same plant transport diagram as Q73.",
           "options": {
             "A": "release of oxygen",
@@ -1682,6 +1693,7 @@
           "exam_reference": "1990:Q27",
           "question": "Use the figure above (nephron) to answer questions 33 and 34. Which structure is the glomerulus?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634239/jamquest/questions/4631.jpg",
           "diagram_description": "Nephron diagram with labels 1–5 (2: Bowman's capsule, 3: glomerulus, 4: distal convoluted tubule).",
           "options": {
             "A": "5",
@@ -1697,6 +1709,7 @@
           "exam_reference": "1990:Q28",
           "question": "If the blood is too concentrated, more water is absorbed from",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634242/jamquest/questions/4632.jpg",
           "diagram_description": "Same nephron diagram as Q33.",
           "options": {
             "A": "5",
@@ -1740,6 +1753,7 @@
           "exam_reference": "1992:Q19",
           "question": "Use the figure above (mammalian skin section) to answer questions 37 and 38. The structure labelled 5 is the",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634244/jamquest/questions/4635.jpg",
           "diagram_description": "Vertical section of mammalian skin with labels 1 (hair), 2 (Malpighian layer), 3 (sweat duct), 4 (sebaceous gland), 5 (sweat gland).",
           "options": {
             "A": "sweat gland",
@@ -1755,6 +1769,7 @@
           "exam_reference": "1992:Q20",
           "question": "Melanin and keratin are produced in the part labelled",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634246/jamquest/questions/4636.jpg",
           "diagram_description": "Same mammalian skin diagram as Q37.",
           "options": {
             "A": "2",
@@ -1868,6 +1883,7 @@
           "exam_reference": "2000:Q10",
           "question": "Use the diagram above (nephron) to answer questions 46 and 47. The parts labelled I and II make up the",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634247/jamquest/questions/4644.jpg",
           "diagram_description": "Nephron diagram showing glomerulus (I), Bowman's capsule (II), distal convoluted tubule (III), and collecting duct (IV).",
           "options": {
             "A": "glomerulus",
@@ -1883,6 +1899,7 @@
           "exam_reference": "2000:Q11",
           "question": "In mammals, re-absorption of salt takes place in",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634249/jamquest/questions/4645.jpg",
           "diagram_description": "Same nephron diagram as Q46.",
           "options": {
             "A": "IV",
@@ -1898,6 +1915,7 @@
           "exam_reference": "2003:Q17",
           "question": "Use the diagram above (transpiration set-up with leafy vs leafless shoot) to answer questions 48 and 49. The experiment is used to demonstrate that",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634251/jamquest/questions/4646.jpg",
           "diagram_description": "Two bell jars: one enclosing a fresh leafy shoot (with water droplets on inner wall) and another enclosing a leafless shoot, each in water topped with a layer of oil.",
           "options": {
             "A": "plants lose water through guttation",
@@ -1913,6 +1931,7 @@
           "exam_reference": "2003:Q18",
           "question": "In the experiment, the layer of oil serves to prevent water loss by",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634253/jamquest/questions/4647.jpg",
           "diagram_description": "Same transpiration bell-jar experiment diagram as Q48.",
           "options": {
             "A": "transpiration",
@@ -1942,6 +1961,7 @@
           "exam_reference": "2004:Q20",
           "question": "Use the diagram above (mammalian skin) to answer questions 51 and 52. The sweat gland is the structure labelled",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634256/jamquest/questions/4649.jpg",
           "diagram_description": "Mammalian skin section with labels I, II, III (nerve ending/hair papilla), IV (sweat gland).",
           "options": {
             "A": "I",
@@ -1957,6 +1977,7 @@
           "exam_reference": "2004:Q21",
           "question": "The function of the part labelled III is to",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634259/jamquest/questions/4650.jpg",
           "diagram_description": "Same mammalian skin diagram as Q51.",
           "options": {
             "A": "contract to pull the hair erect",
@@ -2204,6 +2225,7 @@
           "exam_reference": "1980:Q35",
           "question": "Use the respiration set-up diagram above to answer this question. The lime water in container C turned milky because",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634261/jamquest/questions/4667.jpg",
           "diagram_description": "Respiration experiment train: air -> soda lime -> lime water A -> darkened plant B -> lime water C -> filter pump.",
           "options": {
             "A": "carbon dioxide was produced by plant B during respiration",
@@ -2511,6 +2533,7 @@
           "exam_reference": "1994:Q19",
           "question": "Use the diagram above to answer questions 23 and 24. The most appropriate title for the set-up is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634264/jamquest/questions/4688.jpg",
           "diagram_description": "Respirometer/manometer J connecting two flasks with NaOH: one containing a living animal specimen and the other a living plant specimen.",
           "options": {
             "A": "quantitative measurement of respiration in plants and animals",
@@ -2526,6 +2549,7 @@
           "exam_reference": "1994:Q20",
           "question": "The part labelled J is called",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634265/jamquest/questions/4689.jpg",
           "diagram_description": "Same comparative respirometer diagram as Q23.",
           "options": {
             "A": "porosimeter",

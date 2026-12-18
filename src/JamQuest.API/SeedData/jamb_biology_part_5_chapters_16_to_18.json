@@ -249,6 +249,7 @@
           "exam_reference": "1981:Q1",
           "question": "Use the carpel/ovule diagram above to answer questions 16 and 17. The correct figured sequence for the following labelled parts (stigma, ovary wall, embryo sac, integument and micropyle) is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634267/jamquest/questions/4734.jpg",
           "diagram_description": "Longitudinal section of a pistil during fertilization with labels 1 (ovary wall), 2 (stigma), 3 (integument), 4 (embryo sac), 5 (micropyle).",
           "options": {
             "A": "1, 2, 4, 5, 3",
@@ -265,6 +266,7 @@
           "exam_reference": "1981:Q2",
           "question": "Which structure becomes the seed coat after fertilization?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634268/jamquest/questions/4735.jpg",
           "diagram_description": "Same pistil/ovule diagram as Q16.",
           "options": {
             "A": "1",
@@ -627,6 +629,7 @@
           "exam_reference": "1986:Q34",
           "question": "Use the figure above (Vertical section of a maize grain) to answer questions 41 to 43. Which of the labelled parts will develop into a new maize plant?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634269/jamquest/questions/4759.jpg",
           "diagram_description": "Vertical section of a maize grain with labels 1 (fused pericarp/seed coat), 2 (endosperm), 3 (embryo), 4, 5.",
           "options": {
             "A": "2",
@@ -642,6 +645,7 @@
           "exam_reference": "1986:Q35",
           "question": "The structure labelled 1 is the",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634270/jamquest/questions/4760.jpg",
           "diagram_description": "Same maize grain section as Q41.",
           "options": {
             "A": "plumule",
@@ -657,6 +661,7 @@
           "exam_reference": "1986:Q36",
           "question": "The main function of the structure labelled 2 is to",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634271/jamquest/questions/4761.jpg",
           "diagram_description": "Same maize grain section as Q41.",
           "options": {
             "A": "protect the inner parts of the seed",
@@ -686,6 +691,7 @@
           "exam_reference": "1987:Q29",
           "question": "The flower shown above is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634272/jamquest/questions/4763.jpg",
           "diagram_description": "Half-flower diagram showing all four whorls (sepals, petals, stamens, carpels) with an inferior ovary.",
           "options": {
             "A": "complete, regular, hermaphroditic with superior ovary",
@@ -1054,6 +1060,7 @@
           "exam_reference": "1995:Q21",
           "question": "Use the diagram above (placentation) to answer questions 71 and 72. The type of placentation shown is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634273/jamquest/questions/4789.jpg",
           "diagram_description": "Cross-section of a legume pod showing ovules attached along one margin (marginal placentation).",
           "options": {
             "A": "axial",
@@ -1069,6 +1076,7 @@
           "exam_reference": "1995:Q22",
           "question": "An example of a plant having the placentation shown is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634289/jamquest/questions/4790.jpg",
           "diagram_description": "Same marginal placentation diagram as Q71.",
           "options": {
             "A": "Allamanda",
@@ -1098,6 +1106,7 @@
           "exam_reference": "1997:Q26",
           "question": "Use the diagram above (ovule) to answer questions 74 and 75. The function of the part labelled V is for the passage of",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634291/jamquest/questions/4792.jpg",
           "diagram_description": "Longitudinal section of an ovule showing integument (I), definitive nucleus (II), egg cell/ovum (III), synergids (IV), and micropyle (V).",
           "options": {
             "A": "pollen tube and pollen nucleus",
@@ -1113,6 +1122,7 @@
           "exam_reference": "1997:Q27",
           "question": "The female gamete is represented by",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634292/jamquest/questions/4793.jpg",
           "diagram_description": "Same ovule diagram as Q74.",
           "options": {
             "A": "I",
@@ -1128,6 +1138,7 @@
           "exam_reference": "1997:Q28",
           "question": "The type of vegetative reproduction illustrated in the diagram above is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634293/jamquest/questions/4794.jpg",
           "diagram_description": "Bryophyllum leaf with tiny plantlets growing from notches along the leaf margin.",
           "options": {
             "A": "grafting",
@@ -1171,6 +1182,7 @@
           "exam_reference": "1998:Q22",
           "question": "Use the diagram above (half-flower) to answer questions 79 and 80. The ovary represented is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634294/jamquest/questions/4797.jpg",
           "diagram_description": "Longitudinal section of an epigynous flower with labels I (petal/corolla), II (stamen), III (pistil), IV (sepal/calyx) above an inferior ovary.",
           "options": {
             "A": "half-superior",
@@ -1186,6 +1198,7 @@
           "exam_reference": "1998:Q23",
           "question": "The corolla is partly represented by",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634295/jamquest/questions/4798.jpg",
           "diagram_description": "Same half-flower diagram as Q79.",
           "options": {
             "A": "I",
@@ -1473,6 +1486,7 @@
           "exam_reference": "2008:Q23",
           "question": "Use the maize plant diagram above to answer questions 100 and 101. The illustration is a typical example of a plant pollinated by",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634296/jamquest/questions/4818.jpg",
           "diagram_description": "Maize plant diagram showing terminal male tassel (I), silky styles (II), axial female cob (III), and parallel-veined leaves (IV).",
           "options": {
             "A": "wind",
@@ -1488,6 +1502,7 @@
           "exam_reference": "2008:Q24",
           "question": "The male inflorescence is labelled",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634298/jamquest/questions/4819.jpg",
           "diagram_description": "Same maize plant diagram as Q100.",
           "options": {
             "A": "I",
@@ -1653,6 +1668,7 @@
           "exam_reference": "1978:Q24",
           "question": "During reproduction of the organism in this Fig. (Amoeba), the first structure to divide is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634299/jamquest/questions/4830.jpg",
           "diagram_description": "Amoeba diagram with numbered parts 1–5 (2: cytoplasm, 3: nucleus).",
           "options": {
             "A": "1",
@@ -1900,6 +1916,7 @@
           "exam_reference": "1992:Q29",
           "question": "Use the growth curve figure above to answer questions 19 and 20. Which part of the curve represents the fastest rate of growth?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634300/jamquest/questions/4847.jpg",
           "diagram_description": "Sigmoid growth curve (growth vs time) showing total grand period K, initial lag phase N, steep exponential phase M, and deceleration phase L.",
           "options": {
             "A": "K",
@@ -1915,6 +1932,7 @@
           "exam_reference": "1992:Q30",
           "question": "The grand period of growth is represented by",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634301/jamquest/questions/4848.jpg",
           "diagram_description": "Same sigmoid growth curve as Q19.",
           "options": {
             "A": "N",
@@ -2098,6 +2116,7 @@
           "exam_reference": "2005:Q25",
           "question": "Use the male urogenital system diagram above to answer questions 33 and 34. The structure labelled I originates from the",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634302/jamquest/questions/4861.jpg",
           "diagram_description": "Male mammalian urogenital system showing ureter (I), seminal vesicle (II), sperm duct/vas deferens (III), and urethra (IV).",
           "options": {
             "A": "liver",
@@ -2113,6 +2132,7 @@
           "exam_reference": "2005:Q26",
           "question": "Birth control by vasectomy is achieved by severing the structure labelled",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634303/jamquest/questions/4862.jpg",
           "diagram_description": "Same male urogenital system diagram as Q33.",
           "options": {
             "A": "I",
@@ -2158,6 +2178,7 @@
           "exam_reference": "2006:Q10",
           "question": "Use the human foetus in uterus diagram above to answer questions 37 and 38. The part labelled IV is for",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634304/jamquest/questions/4865.jpg",
           "diagram_description": "Human foetus in uterus showing oviduct (I), placenta (II), uterine wall/myometrium (III), and amnion/amniotic fluid (IV).",
           "options": {
             "A": "excretion",
@@ -2173,6 +2194,7 @@
           "exam_reference": "2006:Q11",
           "question": "The organ through which the embryo receives food, water and oxygen is labelled",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634305/jamquest/questions/4866.jpg",
           "diagram_description": "Same human foetus in uterus diagram as Q37.",
           "options": {
             "A": "III",
@@ -2202,6 +2224,7 @@
           "exam_reference": "2008:Q26",
           "question": "Use the yeast population growth curve above to answer questions 40 and 41. The part labelled I represents the",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634306/jamquest/questions/4868.jpg",
           "diagram_description": "Sigmoid population growth curve of yeast (Population vs Time) showing I (lag phase), II (acceleration/log phase), III (steady/exponential phase), and IV (stationary phase).",
           "options": {
             "A": "stationary phase",
@@ -2217,6 +2240,7 @@
           "exam_reference": "2008:Q27",
           "question": "The part labelled IV indicates that the yeast population has",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634307/jamquest/questions/4869.jpg",
           "diagram_description": "Same yeast population growth curve as Q40.",
           "options": {
             "A": "reached its maximum size",
@@ -2640,6 +2664,7 @@
           "exam_reference": "1999:Q29",
           "question": "Use the mammalian skin diagram above to answer questions 21 and 22. The part labelled III is for",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634308/jamquest/questions/4898.jpg",
           "diagram_description": "Mammalian skin section showing nerve endings (I, IV), sweat gland (II), and subcutaneous fat layer (III).",
           "options": {
             "A": "protection",
@@ -2655,6 +2680,7 @@
           "exam_reference": "1999:Q30",
           "question": "The structure labelled II is known as",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634310/jamquest/questions/4899.jpg",
           "diagram_description": "Same mammalian skin diagram as Q21.",
           "options": {
             "A": "sweat gland",
@@ -2826,6 +2852,7 @@
           "exam_reference": "2007:Q21",
           "question": "Use the human endocrine system diagram above to answer questions 34 and 35. Insulin is produced by the endocrine organ labelled",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634311/jamquest/questions/4911.jpg",
           "diagram_description": "Human endocrine system diagram with labels I (pituitary), II (thyroid), III (pancreas), IV (gonads).",
           "options": {
             "A": "IV",
@@ -2841,6 +2868,7 @@
           "exam_reference": "2007:Q22",
           "question": "The function of the structure labelled I is to",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634312/jamquest/questions/4912.jpg",
           "diagram_description": "Same human endocrine system diagram as Q34.",
           "options": {
             "A": "stimulate the development of secondary sexual characters",

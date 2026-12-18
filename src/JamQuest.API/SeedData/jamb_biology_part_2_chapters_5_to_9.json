@@ -23,6 +23,7 @@
           "exam_reference": "1978:Q35",
           "question": "Use the figure above (section of a leaf) to answer questions 1 to 3. The number shown as 8 refers to",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633797/jamquest/questions/4023.jpg",
           "diagram_description": "Transverse section of a leaf with labels 1 (cuticle), 2 (upper epidermis), 3 (palisade mesophyll), 4–6 (spongy mesophyll), 7 (lower epidermis), 8 (guard cell), 9 (stoma).",
           "options": {
             "A": "upper epidermis",
@@ -39,6 +40,7 @@
           "exam_reference": "1978:Q36",
           "question": "The structure responsible for trapping the sun's energy during photosynthesis is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633798/jamquest/questions/4024.jpg",
           "diagram_description": "Same leaf transverse section diagram as Q1.",
           "options": {
             "A": "5",
@@ -55,6 +57,7 @@
           "exam_reference": "1978:Q37",
           "question": "Which of these plays no role in photosynthesis?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633800/jamquest/questions/4025.jpg",
           "diagram_description": "Same leaf transverse section diagram as Q1.",
           "options": {
             "A": "9",
@@ -71,6 +74,7 @@
           "exam_reference": "1979:Q36",
           "question": "In the above diagram (Fig. 1), the cell which controls the opening and closing of the stomatal pore is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633801/jamquest/questions/4026.jpg",
           "diagram_description": "Leaf section diagram with numbered cells 1–5 (5: guard cell).",
           "options": {
             "A": "1",
@@ -117,6 +121,7 @@
           "exam_reference": "1981:Q10",
           "question": "Which of the labelled tissues in Fig. 3 (T.S. Herbaceous Stem) is responsible for the transport of mineral salts and water in a living plant?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633802/jamquest/questions/4029.jpg",
           "diagram_description": "Transverse section of a herbaceous dicot stem with labels 1–5 (3: xylem, 4: phloem).",
           "options": {
             "A": "1",
@@ -163,6 +168,7 @@
           "exam_reference": "1983:Q2",
           "question": "Use Fig. 1 (cross-section of a part of a dicot plant) to answer questions 10–12. Which of the following features can be used to identify Fig. 1?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633804/jamquest/questions/4032.jpg",
           "diagram_description": "Cross-section of a dicot root with labels 1 (epidermis), 2 (cortex), 3 (endodermis), 4 (pericycle), 5 (phloem), 6 (cambium), 7 (star-shaped central xylem).",
           "options": {
             "A": "Position of 7",
@@ -179,6 +185,7 @@
           "exam_reference": "1983:Q3",
           "question": "The main function of 6 is to",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633806/jamquest/questions/4033.jpg",
           "diagram_description": "Same dicot root cross-section as Q10.",
           "options": {
             "A": "separate 5 from 7",
@@ -195,6 +202,7 @@
           "exam_reference": "1983:Q4",
           "question": "The main function of 4 is to",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633808/jamquest/questions/4034.jpg",
           "diagram_description": "Same dicot root cross-section as Q10.",
           "options": {
             "A": "surround the inner tissues",
@@ -542,6 +550,7 @@
           "exam_reference": "1994:Q11",
           "question": "Use the diagram above to answer questions 36 and 37. Which of the labelled parts allows for efficient absorption of water and minerals?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633809/jamquest/questions/4058.jpg",
           "diagram_description": "Root cross-section with labels I, II (endodermis/cortex), III, IV (xylem/root hair).",
           "options": {
             "A": "I",
@@ -557,6 +566,7 @@
           "exam_reference": "1994:Q12",
           "question": "Starch is usually stored in the part labelled",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633811/jamquest/questions/4059.jpg",
           "diagram_description": "Same root cross-section as Q36.",
           "options": {
             "A": "I",
@@ -656,6 +666,7 @@
           "exam_reference": "2002:Q41",
           "question": "Use the diagram above to answer questions 44 and 45. The function of absorption is performed by the structure labelled",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633812/jamquest/questions/4066.jpg",
           "diagram_description": "Root cross-section with labels I (pericycle), II (root hair), III, IV.",
           "options": {
             "A": "I",
@@ -671,6 +682,7 @@
           "exam_reference": "2002:Q42",
           "question": "The structure labelled I represents the",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633813/jamquest/questions/4067.jpg",
           "diagram_description": "Same root cross-section as Q44.",
           "options": {
             "A": "phloem",
@@ -714,6 +726,7 @@
           "exam_reference": "2005:Q8",
           "question": "Use the diagram above to answer questions 48 and 49. The angle between the parts labelled II and III is the",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633814/jamquest/questions/4070.jpg",
           "diagram_description": "Flowering plant diagram showing flower (I), stem (II), leaf (III), and root (IV).",
           "options": {
             "A": "bud",
@@ -729,6 +742,7 @@
           "exam_reference": "2005:Q9",
           "question": "The part of the plant where photosynthesis is least likely to take place is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633815/jamquest/questions/4071.jpg",
           "diagram_description": "Same flowering plant diagram as Q48.",
           "options": {
             "A": "I",
@@ -800,6 +814,7 @@
           "exam_reference": "2009:Q13",
           "question": "Use the diagram above to answer questions 54 and 55. The structure that controls loss of water vapour during transpiration is labelled",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634768/jamquest/questions/4076.jpg",
           "diagram_description": "Transverse section of a leaf with labels I (upper epidermis/cuticle), II (spongy mesophyll air space), III (lower epidermis), IV (guard cell/stoma).",
           "options": {
             "A": "I",
@@ -815,6 +830,7 @@
           "exam_reference": "2009:Q14",
           "question": "The part labelled II is the",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633846/jamquest/questions/4077.jpg",
           "diagram_description": "Same leaf transverse section as Q54.",
           "options": {
             "A": "spongy mesophyll",
@@ -1506,6 +1522,7 @@
           "exam_reference": "2008:Q4",
           "question": "Use the diagram above to answer questions 40 and 41. Which of the organisms is characterized by the possession of a chitinous exoskeleton?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633848/jamquest/questions/4125.jpg",
           "diagram_description": "Four organisms I (insect/arthropod), II, III, IV (budding Hydra).",
           "options": {
             "A": "I",
@@ -1521,6 +1538,7 @@
           "exam_reference": "2008:Q5",
           "question": "The type of reproduction illustrated in IV is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633850/jamquest/questions/4126.jpg",
           "diagram_description": "Same four-organism diagram as Q40 showing budding Hydra (IV).",
           "options": {
             "A": "sexual",
@@ -1550,6 +1568,7 @@
           "exam_reference": "2009:Q8",
           "question": "Use the diagram above to answer questions 43 and 44. The structure labelled X is for",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633851/jamquest/questions/4128.jpg",
           "diagram_description": "Tapeworm scolex diagram with X pointing to hooks/suckers.",
           "options": {
             "A": "attachment",
@@ -1565,6 +1584,7 @@
           "exam_reference": "2009:Q9",
           "question": "The habitat of the organism is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633852/jamquest/questions/4129.jpg",
           "diagram_description": "Same tapeworm scolex diagram as Q43.",
           "options": {
             "A": "slow moving streams and marshes",
@@ -1622,6 +1642,7 @@
           "exam_reference": "2013:Q6",
           "question": "Use the earthworm diagram to answer questions 48 and 49. The structure labelled II is the",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633853/jamquest/questions/4133.jpg",
           "diagram_description": "Earthworm diagram with II pointing to the clitellum.",
           "options": {
             "A": "cocoon",
@@ -1637,6 +1658,7 @@
           "exam_reference": "2013:Q7",
           "question": "The organism is found in soils rich in",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633853/jamquest/questions/4134.jpg",
           "diagram_description": "Same earthworm diagram as Q48.",
           "options": {
             "A": "humus",
@@ -1652,6 +1674,7 @@
           "exam_reference": "2014:Q6",
           "question": "Use the diagram above to answer questions 50 and 51. The organs for attachment to the lining of the host's intestine are labelled",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633855/jamquest/questions/4135.jpg",
           "diagram_description": "Tapeworm scolex diagram with labels I (rostellum), II (hooks), III (suckers), IV (neck/young proglottides).",
           "options": {
             "A": "II and III",
@@ -1667,6 +1690,7 @@
           "exam_reference": "2014:Q7",
           "question": "The young proglottides of the organism is represented by",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633856/jamquest/questions/4136.jpg",
           "diagram_description": "Same tapeworm scolex diagram as Q50.",
           "options": {
             "A": "III",
@@ -1936,6 +1960,7 @@
           "exam_reference": "1989:Q13",
           "question": "Use the diagram above (Mouth parts of Butterfly) to answer questions 18 and 19. Which of the labelled parts is used for feeling?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633858/jamquest/questions/4154.jpg",
           "diagram_description": "Head/mouthparts of a butterfly with labels 1 (antenna), 2 (labial palp), 3 (maxillary palp), 4 (proboscis).",
           "options": {
             "A": "1",
@@ -1951,6 +1976,7 @@
           "exam_reference": "1989:Q14",
           "question": "The structure labelled 2 is the",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633858/jamquest/questions/4155.jpg",
           "diagram_description": "Same butterfly mouthparts diagram as Q18.",
           "options": {
             "A": "compound eye",
@@ -2008,6 +2034,7 @@
           "exam_reference": "1994:Q7",
           "question": "Use the diagram above (Head of a cockroach) to answer questions 23 and 24. The part used for feeling is labelled",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633859/jamquest/questions/4159.jpg",
           "diagram_description": "Head of a cockroach with labels I (antenna), J, K, L.",
           "options": {
             "A": "I",
@@ -2023,6 +2050,7 @@
           "exam_reference": "1994:Q8",
           "question": "The mouthpart of the insect is adapted for",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633860/jamquest/questions/4160.jpg",
           "diagram_description": "Same cockroach head diagram as Q23.",
           "options": {
             "A": "biting and chewing",
@@ -2136,6 +2164,7 @@
           "exam_reference": "1999:Q7",
           "question": "Use the diagram above to answer questions 32 and 33. The structure labelled II is used for",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633861/jamquest/questions/4168.jpg",
           "diagram_description": "Head of a housefly with labels I, II (antenna), III (proboscis).",
           "options": {
             "A": "tasting",
@@ -2151,6 +2180,7 @@
           "exam_reference": "1999:Q8",
           "question": "The structure labelled III represents the",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633862/jamquest/questions/4169.jpg",
           "diagram_description": "Same housefly head diagram as Q32.",
           "options": {
             "A": "mandible",
@@ -2166,6 +2196,7 @@
           "exam_reference": "2000:Q1",
           "question": "Use the diagram above (butterfly pupa/chrysalis) to answer questions 34 and 35. The part that will develop into an organ for feeling is labelled",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633864/jamquest/questions/4170.jpg",
           "diagram_description": "Chrysalis (pupa) of a butterfly suspended by silk thread (II) with labels I (head/antenna region), II (silk girdle), III (spiracle), IV (silken pad).",
           "options": {
             "A": "IV",
@@ -2181,6 +2212,7 @@
           "exam_reference": "2000:Q2",
           "question": "The part labelled II is the",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633865/jamquest/questions/4171.jpg",
           "diagram_description": "Same butterfly pupa diagram as Q34.",
           "options": {
             "A": "silk thread",
@@ -2351,6 +2383,7 @@
           "exam_reference": "2006:Q31",
           "question": "Use the diagram above to answer questions 47 and 48. The maxillary palp is labelled",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633867/jamquest/questions/4183.jpg",
           "diagram_description": "Insect head diagram with labels I (antenna), II (compound eye), III, IV (maxillary palp).",
           "options": {
             "A": "III",
@@ -2366,6 +2399,7 @@
           "exam_reference": "2006:Q32",
           "question": "The structure labelled I is sensitive to",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633868/jamquest/questions/4184.jpg",
           "diagram_description": "Same insect head diagram as Q47.",
           "options": {
             "A": "light and touch",
@@ -3140,6 +3174,7 @@
           "exam_reference": "2003:Q5",
           "question": "Use the figure above (frog/toad in water) to answer questions 39 and 40. A noticeable adaptation of the animal to its aquatic habitat is the possession of",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633870/jamquest/questions/4237.jpg",
           "diagram_description": "Amphibian (frog) in water with arrows I (water loss/evaporation) and II (water intake/osmosis) and webbed hind feet.",
           "options": {
             "A": "a wide mouth",
@@ -3155,6 +3190,7 @@
           "exam_reference": "2003:Q6",
           "question": "The processes of water loss and intake indicated by the arrows labelled I and II are respectively",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633871/jamquest/questions/4238.jpg",
           "diagram_description": "Same frog water-balance diagram as Q39.",
           "options": {
             "A": "exhalation and osmosis",
@@ -3226,6 +3262,7 @@
           "exam_reference": "2007:Q18",
           "question": "Use the figure above (mating toads with eggs) to answer questions 45 and 46. The diagram shows that the organisms are",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633873/jamquest/questions/4243.jpg",
           "diagram_description": "Male toad mounted on female toad's back laying a string of eggs in water.",
           "options": {
             "A": "hermaphrodite",
@@ -3241,6 +3278,7 @@
           "exam_reference": "2007:Q19",
           "question": "The breeding posture illustrated in the diagram is known as",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633874/jamquest/questions/4244.jpg",
           "diagram_description": "Same mating toads diagram as Q45.",
           "options": {
             "A": "mating",
@@ -3467,6 +3505,7 @@
           "exam_reference": "1984:Q24",
           "question": "Use Fig. 2 (transverse section of a fowl's egg) to answer questions 6 and 7. The young chick is formed from",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633875/jamquest/questions/4259.jpg",
           "diagram_description": "Fowl's egg cross-section with labels 1 (air space), 2 (germinal disc), 3 (yolk), 4 (albumen), 5 (chalaza), 6 (shell).",
           "options": {
             "A": "3",
@@ -3483,6 +3522,7 @@
           "exam_reference": "1984:Q25",
           "question": "Which parts provide food for the developing chick?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633876/jamquest/questions/4260.jpg",
           "diagram_description": "Same fowl's egg cross-section as Q6.",
           "options": {
             "A": "2 and 3",
@@ -3725,6 +3765,7 @@
           "exam_reference": "2006:Q36",
           "question": "Use the figure above (domestic fowl) to answer questions 24 and 25. A unique characteristic that distinguishes the class of vertebrates represented from other vertebrates is the presence of",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633877/jamquest/questions/4277.jpg",
           "diagram_description": "Domestic fowl (cock) diagram with labels I (leg/spur), II (beak), III (comb), IV (tail).",
           "options": {
             "A": "two pairs of limbs",
@@ -3740,6 +3781,7 @@
           "exam_reference": "2006:Q37",
           "question": "The structures used for offence and defence are labelled",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634103/jamquest/questions/4278.jpg",
           "diagram_description": "Same domestic fowl diagram as Q24.",
           "options": {
             "A": "I and IV",
@@ -3811,6 +3853,7 @@
           "exam_reference": "2010:Q9",
           "question": "Use the figure above (bird of prey) to answer questions 30 and 31. The main function of the feathers covering the part labelled I is to",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634124/jamquest/questions/4283.jpg",
           "diagram_description": "Bird of prey (hawk/eagle) with curved sharp beak, sharp claws, and label I on body feathers.",
           "options": {
             "A": "generate heat to keep the animal warm",
@@ -3826,6 +3869,7 @@
           "exam_reference": "2010:Q10",
           "question": "Based on the shape and structure of the beak and feet, the bird represented is likely to feed mainly on",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634162/jamquest/questions/4284.jpg",
           "diagram_description": "Same bird of prey diagram as Q30.",
           "options": {
             "A": "fruits",

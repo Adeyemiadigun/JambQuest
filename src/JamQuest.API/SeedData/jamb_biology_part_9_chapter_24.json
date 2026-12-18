@@ -1863,6 +1863,7 @@
           "exam_reference": "2006:Q24",
           "question": "Use the giraffe evolution diagram above to answer questions 131 and 132. The change in the length of the necks of the giraffes shown was brought about by",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634540/jamquest/questions/5486.jpg",
           "diagram_description": "Diagram comparing ancestral short-necked giraffes with new-generation long-necked giraffes browsing tall trees.",
           "options": {
             "A": "geographical isolation",
@@ -1878,6 +1879,7 @@
           "exam_reference": "2006:Q25",
           "question": "The variation illustrated is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634559/jamquest/questions/5487.jpg",
           "diagram_description": "Same giraffe neck evolution diagram as Q131.",
           "options": {
             "A": "discontinuous",

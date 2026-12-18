@@ -47,6 +47,22 @@ public class BiologyQuestionBankTests
         { PartTen, 8 }
     };
 
+    // Diagram art is attached for 180 of the 282 diagram questions; the rest stay
+    // text-only until their figures are cropped (see the biology diagram plan).
+    public static TheoryData<string, int> ImageCounts => new()
+    {
+        { PartOne, 26 },
+        { PartTwo, 44 },
+        { PartThree, 30 },
+        { PartFour, 24 },
+        { PartFive, 28 },
+        { PartSix, 14 },
+        { PartSeven, 10 },
+        { PartEight, 2 },
+        { PartNine, 2 },
+        { PartTen, 0 }
+    };
+
     public static TheoryData<string> BankFiles => new()
     {
         PartOne, PartTwo, PartThree, PartFour, PartFive,
@@ -119,12 +135,41 @@ public class BiologyQuestionBankTests
             .Where(question => question.HasDiagram)
             .ToList();
 
-        // Every diagram question in this delivery carries a text description and no image;
-        // the description is what keeps the question answerable until/unless diagram art
-        // is attached in a follow-up (the Chemistry pattern).
+        // Every diagram question carries a text description, and the description is not
+        // replaced by the delivered art: it is the fallback that keeps the question
+        // answerable when the image is slow, blocked or unavailable offline.
         diagramQuestions.Should().HaveCount(diagramQuestionCount);
         diagramQuestions.Should().OnlyContain(question => !string.IsNullOrWhiteSpace(question.DiagramDescription));
-        diagramQuestions.Should().OnlyContain(question => string.IsNullOrWhiteSpace(question.ImageUrl));
+    }
+
+    [Theory]
+    [MemberData(nameof(ImageCounts))]
+    public void BiologyBank_ServesItsDiagramImagesFromCloudinary(string fileName, int imageCount)
+    {
+        var questions = LoadBank(fileName)!.Chapters.SelectMany(chapter => chapter.Questions).ToList();
+        var withImages = questions
+            .Where(question => !string.IsNullOrWhiteSpace(question.ImageUrl))
+            .ToList();
+
+        withImages.Should().HaveCount(imageCount);
+
+        if (withImages.Count == 0)
+        {
+            // Part Ten's UTME papers delivered no art; OnlyContain is meaningless on an empty set.
+            return;
+        }
+
+        // Only diagram questions carry art; an image on a text-only question would render a
+        // block the stem never refers to.
+        withImages.Should().OnlyContain(question => question.HasDiagram);
+
+        // ADR 0003 stores the Cloudinary secure_url, so every reference must be an absolute
+        // HTTPS Cloudinary address rather than a local path or a relative one.
+        withImages.Should().OnlyContain(question => question.ImageUrl!.StartsWith("https://res.cloudinary.com/"));
+        withImages.Should().OnlyContain(question => IsAbsoluteHttpsUrl(question.ImageUrl));
+
+        // Two questions sharing one asset would mean a mis-mapped upload.
+        withImages.Select(question => question.ImageUrl).Should().OnlyHaveUniqueItems();
     }
 
     [Fact]
@@ -143,8 +188,17 @@ public class BiologyQuestionBankTests
         questions.Where(question => question.HasDiagram).Should().HaveCount(282);
         questions.Where(question => question.HasDiagram)
             .Should().OnlyContain(question => !string.IsNullOrWhiteSpace(question.DiagramDescription));
-        questions.Should().OnlyContain(question => string.IsNullOrWhiteSpace(question.ImageUrl));
+
+        // 180 of the 282 diagram questions now serve Cloudinary art; the remainder keep
+        // their text description until the figure is cropped.
+        var withImages = questions.Where(question => !string.IsNullOrWhiteSpace(question.ImageUrl)).ToList();
+        withImages.Should().HaveCount(180);
+        withImages.Should().OnlyContain(question => question.HasDiagram);
+        withImages.Select(question => question.ImageUrl).Should().OnlyHaveUniqueItems();
     }
+
+    private static bool IsAbsoluteHttpsUrl(string? value) =>
+        Uri.TryCreate(value, UriKind.Absolute, out var uri) && uri.Scheme == Uri.UriSchemeHttps;
 
     private static QuestionBankImportDto? LoadBank(string fileName)
     {

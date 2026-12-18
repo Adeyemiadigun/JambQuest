@@ -45,6 +45,23 @@ Per file, rewrite only the envelope to the Chemistry seed convention:
 - `dotnet build src/JamQuest.slnx` clean; full non-Docker test filter green.
 - Import operationally via `POST /api/v1/admin/question-bank/upload` per file against the running API; verify via syllabus that BIO appears with 27 topics totalling 1,821 questions, and re-import one file to confirm idempotency (0 new).
 
+## Diagram art (follow-up, `feature/biology-diagram-images`)
+
+The delivery shipped the 282 biology figures only as `diagram_description` text. The source is the same book as a 102-page CamScanner scan (`Jamb remix series Biology.pdf`) with no text layer, so artwork had to be recovered from the page images.
+
+Pipeline (kept outside the repo; documented in `bio_v3_findings.md`):
+
+1. OCR every page at 150 dpi for word boxes, then scale to the 200 dpi render.
+2. Figure blobs = ink **not** covered by OCR text, page margins masked, closed, filtered for size/aspect, merged within a column (gutter-straddling figures kept whole).
+3. Blob → question mapping, in priority order: intro lines ("Use the diagram below … questions N to M", shared by every question they name), proximity (the question number occurs once in the chapter), gap fill (questions and figures line up one-to-one between two anchored figures), printed exam reference, and finally the "same diagram as Qn" followers inheriting the leader's crop.
+4. Crop render: erase OCR'd body text, restore short label lines so `I/II/III/IV` survive, drop scan specks and page-edge shadows, trim to ink, then reject blank/text-only/sliver crops.
+
+Outcome: 180 of 282 questions got a crop that is recognisably the right figure. The other 102 are sparse line art (Punnett squares, food webs, life-cycle arrows), figures the scan cut in half, or pages where the figure sits in a column the mapper could not anchor — those stay text-only rather than shipping a wrong picture.
+
+Attach path: each crop was posted to `POST /api/v1/admin/questions/{id}/image`, so the asset lives at the deterministic public id `jamquest/questions/{questionId}.jpg` exactly like the chemistry art; the returned `secure_url` is what the seed files now carry. The three transient `429` rate-limit responses were retried after the window and all succeeded.
+
+Live verification: for all 180 questions the seed `image_url` equals the URL the API delivers for that question text, every image is Cloudinary HTTPS, every image sits on a `has_diagram` question, and no two questions share an asset. 431 non-Docker tests pass.
+
 ## Tracker
 
 | # | Task | Status |
@@ -56,3 +73,10 @@ Per file, rewrite only the envelope to the Chemistry seed convention:
 | 5 | Import into DB + verify syllabus/idempotency | DONE (1,821 imported; BIO 27 topics; re-import = 0) |
 | 6 | README bank list | DONE |
 | 7 | Commit, push, PR | DONE (PR opened by user from compare URL) |
+| 8 | OCR + crop pipeline for the 282 figures | DONE (180 crops; 102 stay text-only) |
+| 9 | Attach crops through the admin image endpoint | DONE (180/180, no failures) |
+| 10 | Write returned URLs into the seed banks | DONE (180 `image_url` values) |
+| 11 | `BiologyQuestionBankTests` image assertions | DONE (Cloudinary, diagram-only, unique) |
+| 12 | Verify live delivery matches the seeds | DONE (180/180 exact match) |
+| 13 | README + plan doc for diagram art | DONE |
+| 14 | Commit, push, PR | DONE (compare URL handed to user) |

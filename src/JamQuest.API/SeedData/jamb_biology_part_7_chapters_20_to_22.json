@@ -21,6 +21,7 @@
           "exam_reference": "1978:Q50",
           "question": "The fig represents an experiment with two types of soil. The experiment demonstrates",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634352/jamquest/questions/5004.jpg",
           "diagram_description": "Two glass tubes packed with different soil types standing in a trough of water showing different water rise levels (capillarity).",
           "options": {
             "A": "soil attraction of water",
@@ -572,6 +573,7 @@
           "exam_reference": "2000:Q31",
           "question": "Use the graph above to answer questions 39 and 40. The soil becomes toxic to plants when the concentration of its essential elements is in the range labelled",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634354/jamquest/questions/5042.jpg",
           "diagram_description": "Graph of plant growth vs concentration of essential soil elements divided into four zones I (deficient), II (optimal peak), III (declining), and IV (toxic).",
           "options": {
             "A": "IV",
@@ -587,6 +589,7 @@
           "exam_reference": "2000:Q32",
           "question": "The range at which soil essential element concentration is recorded for optimal plant growth is marked",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634355/jamquest/questions/5043.jpg",
           "diagram_description": "Same plant growth vs mineral concentration graph as Q39.",
           "options": {
             "A": "IV",
@@ -2167,6 +2170,7 @@
           "exam_reference": "1989:Q49",
           "question": "Use the vegetation profile figure above to answer questions 38 and 39. In which of the habitats will the plants show xeromorphic features most prominently?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634358/jamquest/questions/5152.jpg",
           "diagram_description": "Four vegetation profiles P (dense rainforest), Q, R, and X (sparse treeless desert/arid scrub).",
           "options": {
             "A": "X",
@@ -2182,6 +2186,7 @@
           "exam_reference": "1989:Q50",
           "question": "Which ecological factor exerts the greatest influence on the structure of the profiles?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634361/jamquest/questions/5153.jpg",
           "diagram_description": "Same vegetation profiles diagram as Q38.",
           "options": {
             "A": "Topographic",
@@ -2211,6 +2216,7 @@
           "exam_reference": "1990:Q42",
           "question": "Use the food web figure above to answer questions 41 and 42. Which organism is an omnivore?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634365/jamquest/questions/5155.jpg",
           "diagram_description": "Food web showing cowpea/maize eaten by grasshopper, weevils, and mouse; mouse also eats grasshopper/weevils; praying mantis eats grasshopper; hawk eats mouse and praying mantis.",
           "options": {
             "A": "Praying mantis",
@@ -2226,6 +2232,7 @@
           "exam_reference": "1990:Q43",
           "question": "Which of the organisms will have the lowest population in an ecosystem?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634392/jamquest/questions/5156.jpg",
           "diagram_description": "Same food web diagram as Q41.",
           "options": {
             "A": "Hawk",
@@ -2297,6 +2304,7 @@
           "exam_reference": "1991:Q43",
           "question": "The above diagram represents a competitive interaction between organisms in communities I and II. Which of the following statements is CORRECT?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634393/jamquest/questions/5161.jpg",
           "diagram_description": "Population vs Time graph showing curve I rising and stabilizing while curve II declines to zero on the time axis.",
           "options": {
             "A": "The population of I was higher than II at the beginning of the experiment",
@@ -2807,6 +2815,7 @@
           "exam_reference": "1999:Q40",
           "question": "Use the food web diagram above to answer questions 83 and 84. Primary consumers are found in",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634394/jamquest/questions/5197.jpg",
           "diagram_description": "Numbered food web diagram (1: producer/plant, 2, 3, 7: herbivores/primary consumers, 4: lizard, 5: top consumer).",
           "options": {
             "A": "1, 2 and 3",
@@ -2822,6 +2831,7 @@
           "exam_reference": "1999:Q41",
           "question": "The biomass is likely to increase in the sequence",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634397/jamquest/questions/5198.jpg",
           "diagram_description": "Same numbered food web diagram as Q83.",
           "options": {
             "A": "1 -> 2 -> 4 -> 5",

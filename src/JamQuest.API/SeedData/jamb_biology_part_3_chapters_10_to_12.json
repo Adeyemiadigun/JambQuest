@@ -987,6 +987,7 @@
           "exam_reference": "2000:Q14",
           "question": "Use the diagram above (oxygen evolution from Elodea) to answer questions 68 and 69. The substance labelled II originates from",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634165/jamquest/questions/4356.jpg",
           "diagram_description": "Inverted funnel over aquatic plant Elodea (III) in water (IV) with gas bubbles (II) collecting at the top of a test tube (I).",
           "options": {
             "A": "III only",
@@ -1002,6 +1003,7 @@
           "exam_reference": "2000:Q15",
           "question": "The gas occupying the space labelled I is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634166/jamquest/questions/4357.jpg",
           "diagram_description": "Same Elodea photosynthesis apparatus as Q68.",
           "options": {
             "A": "carbon(IV) oxide",
@@ -1087,6 +1089,7 @@
           "exam_reference": "2002:Q32",
           "question": "Use the diagram above (leaf enclosed in conical flask with caustic soda solution) to answer questions 75 and 76. Which of the following statements is correct about the experiment?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634167/jamquest/questions/4363.jpg",
           "diagram_description": "Live plant with one leaf enclosed inside a conical flask containing caustic soda (NaOH) solution, supported by a retort stand.",
           "options": {
             "A": "The flask must be of the conical type",
@@ -1102,6 +1105,7 @@
           "exam_reference": "2002:Q33",
           "question": "The experimental set-up can be used to demonstrate that",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634168/jamquest/questions/4364.jpg",
           "diagram_description": "Same photosynthesis CO₂ experiment diagram as Q75.",
           "options": {
             "A": "light is necessary for photosynthesis",
@@ -1921,6 +1925,7 @@
           "exam_reference": "1991:Q18",
           "question": "Use the figure above (Dissection showing the Abdominal Cavity of a rat) to answer questions 37 and 38. In the digestive system, absorption of nutrients into the blood takes place in the part labelled",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634170/jamquest/questions/4420.jpg",
           "diagram_description": "Dissection of rat abdominal cavity with numbered organs 1–6 (3: small intestine/ileum, 4: pancreas).",
           "options": {
             "A": "1",
@@ -1936,6 +1941,7 @@
           "exam_reference": "1991:Q19",
           "question": "The gland which produces trypsin, amylase and lipase is labelled",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634171/jamquest/questions/4421.jpg",
           "diagram_description": "Same rat abdominal cavity dissection as Q37.",
           "options": {
             "A": "6",
@@ -1993,6 +1999,7 @@
           "exam_reference": "1993:Q16",
           "question": "Use the figure above (herbivore lower jaw) to answer questions 42 and 43. Which of the labelled parts is the diastema?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634172/jamquest/questions/4425.jpg",
           "diagram_description": "Lower jaw of a sheep showing incisors, diastema (3), and premolars/molars.",
           "options": {
             "A": "2",
@@ -2008,6 +2015,7 @@
           "exam_reference": "1993:Q17",
           "question": "The lower jaw is typical of a",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634173/jamquest/questions/4426.jpg",
           "diagram_description": "Same herbivore lower jaw diagram as Q42.",
           "options": {
             "A": "sheep",
@@ -2079,6 +2087,7 @@
           "exam_reference": "1997:Q14",
           "question": "Use the diagram above (vertical section of a tooth) to answer questions 48 and 49. The part that is similar to bone is labelled",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634174/jamquest/questions/4431.jpg",
           "diagram_description": "Vertical section of a mammalian tooth with labels I (enamel), II (dentine), III (gum), IV (pulp cavity).",
           "options": {
             "A": "IV",
@@ -2094,6 +2103,7 @@
           "exam_reference": "1997:Q15",
           "question": "The parts labelled I and II constitute the",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634176/jamquest/questions/4432.jpg",
           "diagram_description": "Same tooth section diagram as Q48.",
           "options": {
             "A": "crown",
@@ -2249,6 +2259,7 @@
           "exam_reference": "2005:Q15",
           "question": "Use the diagram above to answer questions 60 and 61. The part labelled IV represents the",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634177/jamquest/questions/4443.jpg",
           "diagram_description": "Digestive organs diagram showing liver (I), gall bladder (II), pancreas (III), and duodenum (IV).",
           "options": {
             "A": "colon",
@@ -2264,6 +2275,7 @@
           "exam_reference": "2005:Q16",
           "question": "The bile is stored in the part labelled",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634178/jamquest/questions/4444.jpg",
           "diagram_description": "Same digestive organs diagram as Q60.",
           "options": {
             "A": "I",
@@ -2335,6 +2347,7 @@
           "exam_reference": "2009:Q16",
           "question": "Use the diagram above to answer questions 66 and 67. Emulsification of fats takes place in the part labelled",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634181/jamquest/questions/4449.jpg",
           "diagram_description": "Human upper digestive tract diagram with labels I (gall bladder), II, III (stomach), IV (duodenum).",
           "options": {
             "A": "I",
@@ -2350,6 +2363,7 @@
           "exam_reference": "2009:Q17",
           "question": "The content of the part labelled III is usually",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634185/jamquest/questions/4450.jpg",
           "diagram_description": "Same digestive tract diagram as Q66.",
           "options": {
             "A": "neutral",
@@ -2648,6 +2662,7 @@
           "exam_reference": "1981:Q19",
           "question": "Use the forelimb diagram above to answer questions 10 and 11. The bone labelled X in the figure is the",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634186/jamquest/questions/4470.jpg",
           "diagram_description": "Mammalian forelimb skeleton showing humerus (X), elbow joint (Y), radius, and ulna.",
           "options": {
             "A": "ulna",
@@ -2664,6 +2679,7 @@
           "exam_reference": "1981:Q20",
           "question": "The joint at Y in the figure is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634187/jamquest/questions/4471.jpg",
           "diagram_description": "Same forelimb skeleton diagram as Q10 (Y: elbow joint).",
           "options": {
             "A": "ball and socket",
@@ -2724,6 +2740,7 @@
           "exam_reference": "1982:Q46",
           "question": "Which of the parts are used to recognize the bone in the above figure (cervical vertebra)?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634188/jamquest/questions/4475.jpg",
           "diagram_description": "Cervical vertebra diagram with labels 1 (neural spine), 2 & 3 (prezygapophyses), 4 (vertebrarterial canal), 5 (centrum), 6 (transverse process/cervical rib).",
           "options": {
             "A": "1 and 4",
@@ -2842,6 +2859,7 @@
           "exam_reference": "1989:Q24",
           "question": "Use the figure above (forelimb bones) to answer questions 23–25. The type of joint at the point labelled 5 is the",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634189/jamquest/questions/4483.jpg",
           "diagram_description": "Forelimb skeleton showing head of humerus (1), olecranon process (2), ulna (3), radius (4), and elbow joint/trochlea (5).",
           "options": {
             "A": "pivot joint",
@@ -2857,6 +2875,7 @@
           "exam_reference": "1989:Q25",
           "question": "Which of the labelled bones is the ulna?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634190/jamquest/questions/4484.jpg",
           "diagram_description": "Same forelimb bones diagram as Q23.",
           "options": {
             "A": "1",
@@ -2872,6 +2891,7 @@
           "exam_reference": "1989:Q26",
           "question": "What is the name of the structure labelled 2?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634191/jamquest/questions/4485.jpg",
           "diagram_description": "Same forelimb bones diagram as Q23.",
           "options": {
             "A": "Odontoid process",
@@ -2943,6 +2963,7 @@
           "exam_reference": "1992:Q23",
           "question": "Use the figure above (synovial joint) to answer questions 30 and 31. The part labelled 3 is the",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634192/jamquest/questions/4490.jpg",
           "diagram_description": "Synovial joint diagram with labels 1 (ligament/capsule), 2 (cartilage), 3 (synovial fluid).",
           "options": {
             "A": "cartilage",
@@ -2958,6 +2979,7 @@
           "exam_reference": "1992:Q24",
           "question": "The function of the part labelled 1 is to",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634193/jamquest/questions/4491.jpg",
           "diagram_description": "Same synovial joint diagram as Q30.",
           "options": {
             "A": "secrete a fluid which lubricates the joint",
@@ -3001,6 +3023,7 @@
           "exam_reference": "1994:Q23",
           "question": "Use the diagram above to answer questions 34 and 35. The vertebra illustrated is",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634194/jamquest/questions/4494.jpg",
           "diagram_description": "Cervical vertebra diagram with labels I (neural spine), II (neural arch), III (cervical rib/transverse process), IV (centrum).",
           "options": {
             "A": "lumbar",
@@ -3016,6 +3039,7 @@
           "exam_reference": "1994:Q24",
           "question": "The neural arch is labelled",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634195/jamquest/questions/4495.jpg",
           "diagram_description": "Same cervical vertebra diagram as Q34.",
           "options": {
             "A": "I",
@@ -3115,6 +3139,7 @@
           "exam_reference": "1999:Q33",
           "question": "Use the diagram above (forelimb bones) to answer questions 42 and 43. The structure labelled II articulates with III to form a",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634197/jamquest/questions/4502.jpg",
           "diagram_description": "Forelimb skeleton showing humerus (I), trochlea/elbow end (II), ulna (III), and radius (IV).",
           "options": {
             "A": "sliding joint",
@@ -3130,6 +3155,7 @@
           "exam_reference": "1999:Q34",
           "question": "Which of the bones is the radius?",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634199/jamquest/questions/4503.jpg",
           "diagram_description": "Same forelimb bones diagram as Q42.",
           "options": {
             "A": "I",
@@ -3159,6 +3185,7 @@
           "exam_reference": "2001:Q25",
           "question": "Use the vertebra diagram above to answer questions 45 and 46. The structure above represents a",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634200/jamquest/questions/4505.jpg",
           "diagram_description": "Cervical vertebra diagram with labels I–V (V: vertebrarterial canal).",
           "options": {
             "A": "caudal vertebra",
@@ -3174,6 +3201,7 @@
           "exam_reference": "2001:Q26",
           "question": "Blood vessels usually pass through the structure labelled",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634201/jamquest/questions/4506.jpg",
           "diagram_description": "Same cervical vertebra diagram as Q45.",
           "options": {
             "A": "III",
@@ -3189,6 +3217,7 @@
           "exam_reference": "2004:Q22",
           "question": "Use the vertebral column diagram above to answer questions 47 and 48. The bones labelled II are called",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634201/jamquest/questions/4507.jpg",
           "diagram_description": "Vertebral column showing cervical region (I), thoracic region, and lumbar region (II).",
           "options": {
             "A": "cervical vertebrae",
@@ -3204,6 +3233,7 @@
           "exam_reference": "2004:Q23",
           "question": "The type of joint between adjacent bones in the part labelled II is the",
           "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634202/jamquest/questions/4508.jpg",
           "diagram_description": "Same vertebral column diagram as Q47.",
           "options": {
             "A": "ball-and-socket joint",
