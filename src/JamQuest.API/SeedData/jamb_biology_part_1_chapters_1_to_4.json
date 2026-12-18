@@ -1,0 +1,2561 @@
+{
+  "book": "Jamb Series Remix - Past Questions and Answers on Biology",
+  "author": "Sam O. Adedara",
+  "part": 1,
+  "part_title": "(Chapters 1–4)",
+  "chapters_included": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "total_chapters": 4,
+  "total_questions": 173,
+  "chapters": [
+    {
+      "chapter": 1,
+      "title": "THE CELL, ORGANIZATION OF LIFE",
+      "total_questions": 51,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "1978:Q13",
+          "question": "Which of the following is characteristic of the animal cell?",
+          "has_diagram": false,
+          "options": {
+            "A": "Presence of chloroplasts",
+            "B": "Possession of a cellulose cell wall",
+            "C": "Absence of large vacuoles",
+            "D": "Presence of large vacuoles",
+            "E": "Presence of chromosomes"
+          },
+          "correct_answer": "C",
+          "explanation": "Animal cells have few, small scattered vacuoles (absence of a large central vacuole); chromosomes are common to all cells."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "1979:Q1",
+          "question": "All living organisms",
+          "has_diagram": false,
+          "options": {
+            "A": "photosynthesize",
+            "B": "respire",
+            "C": "move",
+            "D": "feed",
+            "E": "transpire"
+          },
+          "correct_answer": "B",
+          "explanation": "All living organisms respire (and feed; book key lists D, though B is universally true for all living organisms including viruses/plants/animals)."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "1980:Q4",
+          "question": "The vacuole of a plant cell is",
+          "has_diagram": false,
+          "options": {
+            "A": "a large empty space",
+            "B": "smaller than that of an animal cell",
+            "C": "filled with air",
+            "D": "an ordinary vacuum",
+            "E": "surrounded by a membrane"
+          },
+          "correct_answer": "E",
+          "explanation": "The plant vacuole contains cell sap and is bounded by a membrane called the tonoplast."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "1980:Q27",
+          "question": "The part of the cell solely responsible for respiration is the",
+          "has_diagram": false,
+          "options": {
+            "A": "nucleus",
+            "B": "nucleolus",
+            "C": "mitochondria",
+            "D": "Golgi apparatus",
+            "E": "endoplasmic reticulum"
+          },
+          "correct_answer": "C",
+          "explanation": "Mitochondria are the sites of aerobic respiration and energy release (powerhouse of the cell)."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "1982:Q2",
+          "question": "Which of these combinations is common to plant and animal cells?",
+          "has_diagram": false,
+          "options": {
+            "A": "Centriole, middle lamella, Golgi bodies, mitochondrion",
+            "B": "Cytoplasm, sap vacuole, starch grains, leucoplasts",
+            "C": "Plasma membranes, chromosomes, mitochondria, lysosomes",
+            "D": "Nucleus, nucleolus, cellulose cell wall, endoplasmic reticulum",
+            "E": "Cytoplasm, centriole, cellulose cell wall, nucleolus"
+          },
+          "correct_answer": "C",
+          "explanation": "Plasma membranes, chromosomes, mitochondria, and lysosomes are common to both plant and animal cells."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "1982:Q41",
+          "question": "Where is energy produced in a cell?",
+          "has_diagram": false,
+          "options": {
+            "A": "Nucleus",
+            "B": "Nucleolus",
+            "C": "Lysosomes",
+            "D": "Chloroplast",
+            "E": "Mitochondria"
+          },
+          "correct_answer": "E",
+          "explanation": "Mitochondria release cellular energy (ATP) during respiration."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "1984:Q7",
+          "question": "Which of the following cell constituents is NOT common to both plants and animals?",
+          "has_diagram": false,
+          "options": {
+            "A": "Mitochondria",
+            "B": "Chloroplasts",
+            "C": "Ribosomes",
+            "D": "Golgi apparatus",
+            "E": "Vacuoles"
+          },
+          "correct_answer": "B",
+          "explanation": "Chloroplasts are present in green plant cells and absent in animal cells."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "1985:Q12",
+          "question": "A group of similar cells performing the same function is",
+          "has_diagram": false,
+          "options": {
+            "A": "an organ",
+            "B": "a system",
+            "C": "a tissue",
+            "D": "an organelle",
+            "E": "an enzyme"
+          },
+          "correct_answer": "C",
+          "explanation": "Organization of life: Cells -> Tissues -> Organs -> Systems -> Organism."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "1987:Q1",
+          "question": "The function of endoplasmic reticulum is",
+          "has_diagram": false,
+          "options": {
+            "A": "protein synthesis",
+            "B": "intracellular transport of materials",
+            "C": "digestion and destruction of foreign bodies",
+            "D": "production of energy from glucose"
+          },
+          "correct_answer": "B",
+          "explanation": "Endoplasmic reticulum transports materials within the cell (RER transports proteins; SER synthesizes lipids)."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "1987:Q22",
+          "question": "The oxidative part of the respiration process takes place in the",
+          "has_diagram": false,
+          "options": {
+            "A": "mitochondria",
+            "B": "ribosomes",
+            "C": "endoplasmic reticulum",
+            "D": "Golgi bodies"
+          },
+          "correct_answer": "A",
+          "explanation": "Krebs cycle and oxidative phosphorylation occur in the mitochondria (glycolysis occurs in cytoplasm)."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "1988:Q1",
+          "question": "The function of ribosomes in cells is",
+          "has_diagram": false,
+          "options": {
+            "A": "protein synthesis",
+            "B": "starch synthesis",
+            "C": "transport of materials",
+            "D": "lipid storage"
+          },
+          "correct_answer": "A",
+          "explanation": "Ribosomes are the sites of protein synthesis."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "1988:Q2",
+          "question": "Which of the following structures is common to Euglena, white blood cell and Amoeba?",
+          "has_diagram": false,
+          "options": {
+            "A": "Vacuole",
+            "B": "Cell wall",
+            "C": "Cilia",
+            "D": "Cell membrane"
+          },
+          "correct_answer": "D",
+          "explanation": "All living cells are bounded by a cell membrane (plasma membrane / plasmalemma)."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "1989:Q1",
+          "question": "Use the figure above to answer questions 13 to 15. The structure labelled 5 is the",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797290196/jamquest/questions/3862.jpg",
+          "diagram_description": "Animal cell diagram with numbered organelles 1–6 (1: cell membrane, 2: RER, 3: nucleolus, 4: mitochondrion, 5: Golgi body, 6: nuclear envelope).",
+          "options": {
+            "A": "nucleolus",
+            "B": "Golgi body",
+            "C": "mitochondrion",
+            "D": "vacuole"
+          },
+          "correct_answer": "B",
+          "explanation": "5 is the Golgi body (apparatus)."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "1989:Q2",
+          "question": "Which of the labelled parts of the cell contains ribonucleic acid?",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797290197/jamquest/questions/3863.jpg",
+          "diagram_description": "Same animal cell diagram as Q13.",
+          "options": {
+            "A": "1",
+            "B": "2",
+            "C": "3",
+            "D": "5"
+          },
+          "correct_answer": "C",
+          "explanation": "3 is the nucleolus, which contains RNA and synthesizes ribosomes."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "1989:Q3",
+          "question": "Which structure is known as the power house of the cell?",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797290198/jamquest/questions/3864.jpg",
+          "diagram_description": "Same animal cell diagram as Q13.",
+          "options": {
+            "A": "6",
+            "B": "5",
+            "C": "4",
+            "D": "3"
+          },
+          "correct_answer": "C",
+          "explanation": "4 is the mitochondrion (powerhouse of the cell)."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "1991:Q1",
+          "question": "Use the figure above (Animal Cell) to answer questions 16 and 17. Which of the following structures is associated with aerobic respiration?",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797290200/jamquest/questions/3865.jpg",
+          "diagram_description": "Animal cell diagram with labelled structures 1–5 (4: mitochondrion, 5: Golgi body).",
+          "options": {
+            "A": "1",
+            "B": "2",
+            "C": "3",
+            "D": "4"
+          },
+          "correct_answer": "D",
+          "explanation": "4 is the mitochondrion, site of aerobic respiration."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "1991:Q2",
+          "question": "The structure labelled 5 is used for",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797290201/jamquest/questions/3866.jpg",
+          "diagram_description": "Same animal cell diagram as Q16.",
+          "options": {
+            "A": "protein synthesis",
+            "B": "energy production",
+            "C": "secretion",
+            "D": "excretion"
+          },
+          "correct_answer": "C",
+          "explanation": "5 is the Golgi body, involved in processing, packaging, and secretion."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "1992:Q1",
+          "question": "The organelle involved in tissue respiration is the",
+          "has_diagram": false,
+          "options": {
+            "A": "endoplasmic reticulum",
+            "B": "ribosome",
+            "C": "Golgi body",
+            "D": "mitochondrion"
+          },
+          "correct_answer": "D",
+          "explanation": "Mitochondrion."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "1992:Q2",
+          "question": "A tissue can best be defined as",
+          "has_diagram": false,
+          "options": {
+            "A": "an aggregate of similar cells",
+            "B": "an aggregate of cells performing a similar function",
+            "C": "an aggregate of similar cells performing the same function",
+            "D": "a mixture of different cell types performing the same function"
+          },
+          "correct_answer": "C",
+          "explanation": "A tissue is an aggregate of similar cells performing the same specific function."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "1994:Q1",
+          "question": "The membrane surrounding the vacuole in a plant cell is called the",
+          "has_diagram": false,
+          "options": {
+            "A": "plasmalemma",
+            "B": "tonoplast",
+            "C": "nuclear membrane",
+            "D": "endoplasmic reticulum"
+          },
+          "correct_answer": "B",
+          "explanation": "Tonoplast."
+        },
+        {
+          "question_number": 21,
+          "exam_reference": "1995:Q2",
+          "question": "Which of the following organelles are likely to be present in cells that are actively respiring and photosynthesizing?",
+          "has_diagram": false,
+          "options": {
+            "A": "Nucleolus and centrioles",
+            "B": "Mitochondria and chloroplast",
+            "C": "Lysosomes and ribosomes",
+            "D": "Golgi apparatus and endoplasmic reticulum"
+          },
+          "correct_answer": "B",
+          "explanation": "Mitochondria carry out respiration; chloroplasts carry out photosynthesis."
+        },
+        {
+          "question_number": 22,
+          "exam_reference": "1997:Q1",
+          "question": "Use the diagram above to answer questions 22 and 23. The structure labelled I is the",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797290202/jamquest/questions/3871.jpg",
+          "diagram_description": "Cell ultrastructure diagram with labels I (ER), II (free ribosomes), III, IV.",
+          "options": {
+            "A": "Golgi body",
+            "B": "mitochondrion",
+            "C": "endoplasmic reticulum",
+            "D": "vacuole"
+          },
+          "correct_answer": "C",
+          "explanation": "I is the rough endoplasmic reticulum (ER with attached ribosomes)."
+        },
+        {
+          "question_number": 23,
+          "exam_reference": "1997:Q2",
+          "question": "Protein is synthesized in the part labelled",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797290204/jamquest/questions/3872.jpg",
+          "diagram_description": "Same cell ultrastructure diagram as Q22.",
+          "options": {
+            "A": "I",
+            "B": "II",
+            "C": "III",
+            "D": "IV"
+          },
+          "correct_answer": "B",
+          "explanation": "II represents ribosomes, the sites of protein synthesis."
+        },
+        {
+          "question_number": 24,
+          "exam_reference": "1998:Q1",
+          "question": "The nucleus is considered the control organelle of a cell because it",
+          "has_diagram": false,
+          "options": {
+            "A": "contains the genetic material",
+            "B": "contains the nuclear sap",
+            "C": "is bounded by the nuclear membrane",
+            "D": "is located at the centre of the cell"
+          },
+          "correct_answer": "A",
+          "explanation": "The nucleus contains DNA (genetic material) that directs all cellular activities."
+        },
+        {
+          "question_number": 25,
+          "exam_reference": "1999:Q5",
+          "question": "The structure that is most commonly identified in all living cells under the light microscope is the",
+          "has_diagram": false,
+          "options": {
+            "A": "mitochondrion",
+            "B": "chloroplast",
+            "C": "nucleus",
+            "D": "ribosome"
+          },
+          "correct_answer": "C",
+          "explanation": "The nucleus stains readily (chromatin) and is large enough to be clearly seen under a light microscope."
+        },
+        {
+          "question_number": 26,
+          "exam_reference": "1999:Q6",
+          "question": "Which of the following is an organ?",
+          "has_diagram": false,
+          "options": {
+            "A": "guard cell",
+            "B": "liver",
+            "C": "xylem bundle",
+            "D": "blood"
+          },
+          "correct_answer": "B",
+          "explanation": "Liver is an organ; guard cell is a cell; xylem bundle and blood are tissues."
+        },
+        {
+          "question_number": 27,
+          "exam_reference": "1999:Q12",
+          "question": "In plant cells, the chloroplasts are located",
+          "has_diagram": false,
+          "options": {
+            "A": "inside the cell wall",
+            "B": "outside the protoplasm",
+            "C": "within the vacuole",
+            "D": "within the cytoplasm"
+          },
+          "correct_answer": "D",
+          "explanation": "Cell organelles including chloroplasts are suspended within the cytoplasm."
+        },
+        {
+          "question_number": 28,
+          "exam_reference": "2001:Q9",
+          "question": "Which of the following organisms does not exist as a single free living cell?",
+          "has_diagram": false,
+          "options": {
+            "A": "Paramecium",
+            "B": "Volvox",
+            "C": "Amoeba",
+            "D": "Chlamydomonas"
+          },
+          "correct_answer": "B",
+          "explanation": "Volvox exists as a spherical colony of cells; the others are free-living unicellular organisms."
+        },
+        {
+          "question_number": 29,
+          "exam_reference": "2002:Q1",
+          "question": "An Amoeba and an unlaid chicken egg are",
+          "has_diagram": false,
+          "options": {
+            "A": "animal tissues",
+            "B": "organelles",
+            "C": "single cells",
+            "D": "organisms"
+          },
+          "correct_answer": "C",
+          "explanation": "Both represent the cellular level of organization (single cells)."
+        },
+        {
+          "question_number": 30,
+          "exam_reference": "2002:Q4",
+          "question": "The structures found only in plant cells are",
+          "has_diagram": false,
+          "options": {
+            "A": "cell membrane and cytoplasm",
+            "B": "chromatin and nucleolus",
+            "C": "cell wall and chloroplast",
+            "D": "cell membrane and lysosome"
+          },
+          "correct_answer": "C",
+          "explanation": "Cellulose cell wall and chloroplasts are unique to plant cells."
+        },
+        {
+          "question_number": 31,
+          "exam_reference": "2004:Q1",
+          "question": "Use the diagram above to answer questions 31 and 32. The endoplasmic reticulum is represented by the part labelled",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797290205/jamquest/questions/3880.jpg",
+          "diagram_description": "Cell diagram with labels I, II (mitochondrion), III, IV (endoplasmic reticulum).",
+          "options": {
+            "A": "I",
+            "B": "II",
+            "C": "III",
+            "D": "IV"
+          },
+          "correct_answer": "D",
+          "explanation": "IV is the endoplasmic reticulum."
+        },
+        {
+          "question_number": 32,
+          "exam_reference": "2004:Q2",
+          "question": "The part labelled II is responsible for",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797290206/jamquest/questions/3881.jpg",
+          "diagram_description": "Same cell diagram as Q31.",
+          "options": {
+            "A": "photosynthesis",
+            "B": "respiration",
+            "C": "protein synthesis",
+            "D": "excretion"
+          },
+          "correct_answer": "B",
+          "explanation": "II is the mitochondrion, responsible for respiration."
+        },
+        {
+          "question_number": 33,
+          "exam_reference": "2004:Q3",
+          "question": "The rods in the retina of the eye are examples of",
+          "has_diagram": false,
+          "options": {
+            "A": "cells",
+            "B": "tissues",
+            "C": "organs",
+            "D": "systems"
+          },
+          "correct_answer": "A",
+          "explanation": "Rods and cones are photosensitive photoreceptor cells."
+        },
+        {
+          "question_number": 34,
+          "exam_reference": "2005:Q1",
+          "question": "The organelle common to both plant and animal cell is the",
+          "has_diagram": false,
+          "options": {
+            "A": "centriole",
+            "B": "plasmalemma",
+            "C": "cell wall",
+            "D": "chloroplast"
+          },
+          "correct_answer": "B",
+          "explanation": "Plasmalemma (cell surface membrane) is common to both."
+        },
+        {
+          "question_number": 35,
+          "exam_reference": "2005:Q2",
+          "question": "Which of the following is likely to have a higher concentration of mitochondria?",
+          "has_diagram": false,
+          "options": {
+            "A": "Sperm cell",
+            "B": "White blood cell",
+            "C": "Egg cell",
+            "D": "Red blood cell"
+          },
+          "correct_answer": "A",
+          "explanation": "Sperm cells require large amounts of energy to swim, supplied by numerous mitochondria in the midpiece."
+        },
+        {
+          "question_number": 36,
+          "exam_reference": "2006:Q30",
+          "question": "The role of the Golgi complex in a eukaryotic cell is to",
+          "has_diagram": false,
+          "options": {
+            "A": "conduct ions in and out of the cell",
+            "B": "transport genetic material out of the cell",
+            "C": "provide attachment for ribosomal granules",
+            "D": "transport organic material in and out of the cell"
+          },
+          "correct_answer": "D",
+          "explanation": "Golgi complex packages and transports secretory/organic materials in vesicles."
+        },
+        {
+          "question_number": 37,
+          "exam_reference": "2007:Q40",
+          "question": "Use the diagram above to answer questions 37 and 38. The organelle responsible for heredity is",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797290208/jamquest/questions/3886.jpg",
+          "diagram_description": "Plant cell diagram with labels I (cell wall), II (nuclear membrane), III (chromatin/nucleus), IV (nucleolus).",
+          "options": {
+            "A": "III",
+            "B": "IV",
+            "C": "II",
+            "D": "I"
+          },
+          "correct_answer": "A",
+          "explanation": "III represents chromatin/chromosomes carrying hereditary genes."
+        },
+        {
+          "question_number": 38,
+          "exam_reference": "2007:Q41",
+          "question": "The part labelled I is the",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797290209/jamquest/questions/3887.jpg",
+          "diagram_description": "Same plant cell diagram as Q37.",
+          "options": {
+            "A": "nuclear membrane",
+            "B": "cell wall",
+            "C": "endoplasmic reticulum",
+            "D": "plasmalemma"
+          },
+          "correct_answer": "B",
+          "explanation": "I is the outermost cellulose cell wall."
+        },
+        {
+          "question_number": 39,
+          "exam_reference": "2008:Q2",
+          "question": "A characteristic that can possibly be shared by both living and non-living organisms is",
+          "has_diagram": false,
+          "options": {
+            "A": "locomotion",
+            "B": "irritability",
+            "C": "increase in biomass",
+            "D": "increase in size"
+          },
+          "correct_answer": "D",
+          "explanation": "Both living things (by internal assimilation) and non-living crystals/stalagmites (by external accretion) can increase in size."
+        },
+        {
+          "question_number": 40,
+          "exam_reference": "2008:Q3",
+          "question": "The cell of an onion bulb can be differentiated from a cheek cell by the presence of",
+          "has_diagram": false,
+          "options": {
+            "A": "plasmalemma",
+            "B": "chloroplast",
+            "C": "cell wall",
+            "D": "nucleus"
+          },
+          "correct_answer": "C",
+          "explanation": "Onion bulb is a non-green plant cell (has a cell wall, no chloroplasts); cheek cell is an animal cell."
+        },
+        {
+          "question_number": 41,
+          "exam_reference": "2009:Q1",
+          "question": "What is the level of organization of an onion bulb?",
+          "has_diagram": false,
+          "options": {
+            "A": "Tissue",
+            "B": "Organ",
+            "C": "Systemic",
+            "D": "Organismal"
+          },
+          "correct_answer": "D",
+          "explanation": "An entire onion bulb comprises root and shoot systems -> organismal level (sometimes classified as an organ; book key: D)."
+        },
+        {
+          "question_number": 42,
+          "exam_reference": "2009:Q2",
+          "question": "A characteristic exhibited by all living organisms is",
+          "has_diagram": false,
+          "options": {
+            "A": "sexual reproduction",
+            "B": "aerobic respiration",
+            "C": "the ability to move from one place to another",
+            "D": "the ability to remove unwanted substances"
+          },
+          "correct_answer": "D",
+          "explanation": "Excretion (removal of metabolic wastes) is exhibited by all living organisms."
+        },
+        {
+          "question_number": 43,
+          "exam_reference": "2009:Q3",
+          "question": "In a cell, the genes are carried by",
+          "has_diagram": false,
+          "options": {
+            "A": "nuclear membranes",
+            "B": "chromatin threads",
+            "C": "lysosomes",
+            "D": "mitochondria"
+          },
+          "correct_answer": "B",
+          "explanation": "Chromatin threads condense into chromosomes bearing genes."
+        },
+        {
+          "question_number": 44,
+          "exam_reference": "2010:Q2",
+          "question": "Which of the following characterizes a mature plant cell?",
+          "has_diagram": false,
+          "options": {
+            "A": "The nucleus is pushed to the centre of the cell",
+            "B": "The cell wall is made up of cellulose",
+            "C": "The nucleus is small and irregular in shape",
+            "D": "The cytoplasm fills up the entire cell space"
+          },
+          "correct_answer": "B",
+          "explanation": "Plant cell walls are made of cellulose (note: book key prints 44B/D)."
+        },
+        {
+          "question_number": 45,
+          "exam_reference": "2010:Q3",
+          "question": "Which of the following is NOT a function of the nucleus of a cell?",
+          "has_diagram": false,
+          "options": {
+            "A": "It translates genetic information for the manufacture of proteins",
+            "B": "It stores and carries hereditary information",
+            "C": "It is a reservoir of energy for the cell",
+            "D": "It controls the life processes of the cell"
+          },
+          "correct_answer": "C",
+          "explanation": "Energy production/storage is a mitochondrial function, not a nuclear function."
+        },
+        {
+          "question_number": 46,
+          "exam_reference": "2012:Q2",
+          "question": "Use the diagram above to answer questions 46 and 47. The organelle responsible for heredity is labelled",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633782/jamquest/questions/3895.jpg",
+          "diagram_description": "Cell diagram with labels I, II (nucleus), III, IV (endoplasmic reticulum).",
+          "options": {
+            "A": "I",
+            "B": "II",
+            "C": "III",
+            "D": "IV"
+          },
+          "correct_answer": "B",
+          "explanation": "II is the nucleus/chromatin responsible for heredity."
+        },
+        {
+          "question_number": 47,
+          "exam_reference": "2012:Q3",
+          "question": "The part labelled IV is the",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633783/jamquest/questions/3896.jpg",
+          "diagram_description": "Same cell diagram as Q46.",
+          "options": {
+            "A": "mitochondrion",
+            "B": "cell wall",
+            "C": "endoplasmic reticulum",
+            "D": "nucleus"
+          },
+          "correct_answer": "C",
+          "explanation": "IV is the endoplasmic reticulum."
+        },
+        {
+          "question_number": 48,
+          "exam_reference": "2013:Q4",
+          "question": "The organelles present in cells that are actively respiring and photosynthesizing are",
+          "has_diagram": false,
+          "options": {
+            "A": "Golgi apparatus and endoplasmic reticulum",
+            "B": "nucleus and centrioles",
+            "C": "mitochondria and chloroplast",
+            "D": "lysosomes and ribosomes"
+          },
+          "correct_answer": "C",
+          "explanation": "Mitochondria (respiration) and chloroplasts (photosynthesis)."
+        },
+        {
+          "question_number": 49,
+          "exam_reference": "2014:Q4",
+          "question": "The lowest level of organization in living organisms is",
+          "has_diagram": false,
+          "options": {
+            "A": "organ",
+            "B": "cell",
+            "C": "system",
+            "D": "tissue"
+          },
+          "correct_answer": "B",
+          "explanation": "Cell -> Tissue -> Organ -> System."
+        },
+        {
+          "question_number": 50,
+          "exam_reference": "2014:Q5",
+          "question": "Which of the following is the most complex according to their cellular level of organization?",
+          "has_diagram": false,
+          "options": {
+            "A": "Heart",
+            "B": "Hair",
+            "C": "Euglena",
+            "D": "Hydra"
+          },
+          "correct_answer": "A",
+          "explanation": "Heart is an organ; Hydra is at tissue level; Euglena is cellular."
+        },
+        {
+          "question_number": 51,
+          "exam_reference": "2014:Q8",
+          "question": "Which of the following organisms is multicellular?",
+          "has_diagram": false,
+          "options": {
+            "A": "Chlamydomonas",
+            "B": "Spirogyra",
+            "C": "Amoeba",
+            "D": "Euglena"
+          },
+          "correct_answer": "B",
+          "explanation": "Spirogyra is a filamentous (multicellular) green alga; the others are unicellular."
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "title": "THE CELL AND ITS ENVIRONMENT",
+      "total_questions": 20,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "1978:Q41",
+          "question": "A Spirogyra cell was placed in a solution. After 1 minute the cell had been plasmolysed. The solution was",
+          "has_diagram": false,
+          "options": {
+            "A": "tap water",
+            "B": "a very strong sugar solution",
+            "C": "a weak sugar solution",
+            "D": "a very weak salt solution",
+            "E": "distilled water"
+          },
+          "correct_answer": "B",
+          "explanation": "A hypertonic (very strong sugar) solution causes ex-osmosis, shrinking the cytoplasm away from the cell wall (plasmolysis)."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "1979:Q7",
+          "question": "The movement of molecules from a region of higher concentration to one of lower concentration is",
+          "has_diagram": false,
+          "options": {
+            "A": "diffusion",
+            "B": "transpiration",
+            "C": "osmosis",
+            "D": "translocation",
+            "E": "plasmolysis"
+          },
+          "correct_answer": "A",
+          "explanation": "Definition of diffusion."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "1980:Q13",
+          "question": "A fresh kolanut weighing 1g was put into salt solution. After 3 hours, the kolanut weighed 1.2g. This simple experiment demonstrates that",
+          "has_diagram": false,
+          "options": {
+            "A": "the salt solution is more concentrated than the cell sap of the kolanut",
+            "B": "the cell sap of the kolanut is more concentrated than the salt solution",
+            "C": "the salt solution has the same concentration as the cell sap of the kolanut",
+            "D": "kolanut cells can multiply in water",
+            "E": "the kolanut lost some water molecules to the salt solution"
+          },
+          "correct_answer": "B",
+          "explanation": "Water entered the kolanut by endo-osmosis because its cell sap was hypertonic (more concentrated) than the salt solution."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "1980:Q31",
+          "question": "The filaments of Spirogyra were put into equal volumes of sugar solutions X and Y. After 5 minutes, filaments from solution X had their cell contents rounded up while those from Y were unaffected. The experiment shows that",
+          "has_diagram": false,
+          "options": {
+            "A": "solution X was stronger than solution Y",
+            "B": "solution Y was stronger than solution X",
+            "C": "Spirogyra uses sugar in solution Y",
+            "D": "solution X is good for stimulating sexual reproduction in Spirogyra",
+            "E": "solution Y was less contaminated than X"
+          },
+          "correct_answer": "A",
+          "explanation": "Plasmolysis in X shows X is hypertonic (stronger), while Y is isotonic."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "1982:Q1",
+          "question": "If an isolated living plant cell is left in distilled water for two hours, it is likely to",
+          "has_diagram": false,
+          "options": {
+            "A": "lose some of its water to the surrounding water",
+            "B": "lose all of its water to the surrounding water",
+            "C": "reproduce by binary fission",
+            "D": "become more turgid",
+            "E": "die due to excess water"
+          },
+          "correct_answer": "D",
+          "explanation": "Water enters by endo-osmosis and the rigid cell wall resists bursting, making the cell turgid."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "1983:Q8",
+          "question": "If an isolated living cell [animal cell] is left in distilled water for two hours, it is likely to",
+          "has_diagram": false,
+          "options": {
+            "A": "lose some of its water to the surrounding water",
+            "B": "lose all of its water to the surrounding water",
+            "C": "reproduce by binary fission",
+            "D": "become more turgid",
+            "E": "die due to excess water"
+          },
+          "correct_answer": "E",
+          "explanation": "Without a cell wall, continuous endo-osmosis in hypotonic distilled water causes the cell to swell, burst, and die."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "1983:Q35",
+          "question": "Which of the following will NOT allow osmosis to take place?",
+          "has_diagram": false,
+          "options": {
+            "A": "Pig's bladder",
+            "B": "Cellophane",
+            "C": "Parchment paper",
+            "D": "Transparent polythene",
+            "E": "Cow's bladder"
+          },
+          "correct_answer": "D",
+          "explanation": "Polythene is completely impermeable; the others are semi-permeable membranes."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "1983:Q47",
+          "question": "When a Spirogyra cell is immersed in a salt solution more concentrated than its cell sap, it",
+          "has_diagram": false,
+          "options": {
+            "A": "remains unchanged",
+            "B": "takes up water and bursts",
+            "C": "absorbs a little water",
+            "D": "loses water and shrivels",
+            "E": "becomes turgid"
+          },
+          "correct_answer": "D",
+          "explanation": "Ex-osmosis in a hypertonic medium causes water loss and shrivelling (plasmolysis)."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "1984:Q12",
+          "question": "Osmosis can be defined as the movement of",
+          "has_diagram": false,
+          "options": {
+            "A": "molecules from solution of high concentration to low concentration",
+            "B": "molecules from solution of low concentration to high concentration",
+            "C": "water from solution of high concentration to low concentration",
+            "D": "water across a semi-permeable membrane from solution of low concentration to high concentration",
+            "E": "water across a semi-permeable membrane from solution of high concentration to low concentration"
+          },
+          "correct_answer": "D",
+          "explanation": "Osmosis is the movement of water across a semi-permeable membrane from a dilute (low solute) solution to a concentrated (high solute) solution."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "1989:Q9",
+          "question": "Mineral salts can be absorbed into the roots by",
+          "has_diagram": false,
+          "options": {
+            "A": "osmosis only",
+            "B": "osmosis and diffusion",
+            "C": "diffusion and active transport",
+            "D": "diffusion only"
+          },
+          "correct_answer": "C",
+          "explanation": "Mineral ions enter roots by passive diffusion (down a gradient) and active transport (against a gradient using ATP)."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "1991:Q25",
+          "question": "Use the figure above to answer questions 11 and 12. After 30 minutes, the level of sugar solution in the above figure will",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633785/jamquest/questions/3911.jpg",
+          "diagram_description": "U-tube divided by a semi-permeable membrane with dilute/water arm X and concentrated sugar solution arm Y.",
+          "options": {
+            "A": "rise in X only",
+            "B": "rise in Y only",
+            "C": "be the same in X and Y",
+            "D": "fall in Y"
+          },
+          "correct_answer": "B",
+          "explanation": "Water moves by osmosis from X into the more concentrated sugar solution Y, raising the level in Y."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "1991:Q26",
+          "question": "The process by which water moves from X to Y through the semi-permeable membrane is called",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633786/jamquest/questions/3912.jpg",
+          "diagram_description": "Same U-tube osmosis diagram as Q11.",
+          "options": {
+            "A": "diffusion",
+            "B": "osmosis",
+            "C": "active diffusion",
+            "D": "osmoregulation"
+          },
+          "correct_answer": "B",
+          "explanation": "Osmosis."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "1994:Q18",
+          "question": "The process by which a red blood cell placed in distilled water absorbs water until it bursts and releases its contents into the surroundings is known as",
+          "has_diagram": false,
+          "options": {
+            "A": "osmosis",
+            "B": "plasmolysis",
+            "C": "turgidity",
+            "D": "haemolysis"
+          },
+          "correct_answer": "D",
+          "explanation": "Bursting of red blood cells in a hypotonic solution is haemolysis."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "2001:Q27",
+          "question": "Salts and water are absorbed in the roots and transported to the leaves by",
+          "has_diagram": false,
+          "options": {
+            "A": "diffusion through the xylem tissues",
+            "B": "osmosis through the phloem tissues",
+            "C": "diffusion through the phloem tissues",
+            "D": "osmosis through the xylem tissues"
+          },
+          "correct_answer": "D",
+          "explanation": "Water is absorbed by osmosis and transported upward with dissolved salts through xylem."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "2002:Q34",
+          "question": "When a marine fish was taken from the ocean and put in a tank of fresh water, it died after a short period because",
+          "has_diagram": false,
+          "options": {
+            "A": "the tank was too small compared to the large ocean",
+            "B": "the body cells of the fish swelled and burst as a result of the hypotonic fresh water",
+            "C": "the body cells of the fish shrank as their sap was hypertonic to the fresh water",
+            "D": "there was no food in the tank"
+          },
+          "correct_answer": "B",
+          "explanation": "Fresh water is hypotonic to marine fish cells, causing excessive water intake, swelling, and bursting."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "2004:Q15",
+          "question": "Use the diagram above to answer questions 16 and 17. Yam is used in this set-up because it",
+          "has_diagram": true,
+          "diagram_description": "Living yam cup containing salt solution placed in a dish/beaker of water.",
+          "options": {
+            "A": "is permeable to the salt solution",
+            "B": "is a plant material",
+            "C": "acts as a storage organ",
+            "D": "acts as a semi-permeable membrane"
+          },
+          "correct_answer": "D",
+          "explanation": "Living yam tissue acts as a semi-permeable membrane."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "2004:Q16",
+          "question": "Which of the following results is to be expected if the set-up is left for several hours?",
+          "has_diagram": true,
+          "diagram_description": "Same yam osmometer diagram as Q16.",
+          "options": {
+            "A": "Decrease in the size of the yam",
+            "B": "Movement of the salt solution into the water",
+            "C": "Decrease in the volume of water in the beaker",
+            "D": "Movement of water from the salt solution into the yam"
+          },
+          "correct_answer": "C",
+          "explanation": "Water moves from the beaker into the salt solution inside the yam cup, decreasing the beaker water volume."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "2006:Q18",
+          "question": "What will happen when two equal-sized pieces of unripe pawpaw labelled X and Y are dropped into concentrated salt solution and distilled water respectively?",
+          "has_diagram": false,
+          "options": {
+            "A": "Pawpaw X will become turgid",
+            "B": "Both will increase in size",
+            "C": "Pawpaw Y will become turgid",
+            "D": "Both will decrease in size"
+          },
+          "correct_answer": "C",
+          "explanation": "Pawpaw Y in distilled water absorbs water by endo-osmosis and becomes turgid; X shrinks."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "2008:Q19",
+          "question": "A marine protozoan is likely to have no contractile vacuole mainly because the cytoplasm is",
+          "has_diagram": false,
+          "options": {
+            "A": "isotonic to sea water",
+            "B": "hypotonic to sea water",
+            "C": "hypertonic to sea water",
+            "D": "impervious to sea water"
+          },
+          "correct_answer": "A",
+          "explanation": "Being isotonic to sea water, there is no net influx of excess water to expel."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "2010:Q1",
+          "question": "Which of the following can cause shrinkage of living cells?",
+          "has_diagram": false,
+          "options": {
+            "A": "Deionized water",
+            "B": "Hypertonic solution",
+            "C": "Hypotonic solution",
+            "D": "Isotonic solution"
+          },
+          "correct_answer": "B",
+          "explanation": "Hypertonic solutions draw water out of cells by ex-osmosis, causing shrinkage."
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "title": "CLASSIFICATION I: VIRUSES, MONERA, PROTISTA, FUNGI",
+      "total_questions": 57,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "1978:Q7",
+          "question": "Euglena may be classified as a plant because it",
+          "has_diagram": false,
+          "options": {
+            "A": "has chloroplast",
+            "B": "has a gullet",
+            "C": "lives in a pond",
+            "D": "possesses a flagellum",
+            "E": "has a pellicle"
+          },
+          "correct_answer": "A",
+          "explanation": "Possession of chloroplasts enables Euglena to photosynthesize like a plant."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "1978:Q25",
+          "question": "Rhizopus (or Mucor) obtains its food from dead organic matter extracellularly. It is said to be",
+          "has_diagram": false,
+          "options": {
+            "A": "a facultative parasite",
+            "B": "a saprophyte",
+            "C": "an obligate parasite",
+            "D": "a commensal",
+            "E": "an autotroph"
+          },
+          "correct_answer": "B",
+          "explanation": "Organisms that feed extracellularly on dead decaying organic matter are saprophytes (bacteria and fungi)."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "1979:Q12",
+          "question": "Which one of the following options is not true for Mucor or Rhizopus? It",
+          "has_diagram": false,
+          "options": {
+            "A": "grows on moist dead organic matter",
+            "B": "is a plant",
+            "C": "has cellulose cell wall",
+            "D": "reproduces asexually by producing spores"
+          },
+          "correct_answer": "C",
+          "explanation": "Fungal cell walls are made of chitin, not cellulose."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "1979:Q21",
+          "question": "Which of the following statements is not true of Paramecium?",
+          "has_diagram": false,
+          "options": {
+            "A": "It is slipper-shaped",
+            "B": "The anterior end is blunt",
+            "C": "The gullet is lined with cilia",
+            "D": "It has an anal pore",
+            "E": "Its food vacuole is not stationary"
+          },
+          "correct_answer": "E",
+          "explanation": "Book notes all five statements A–E are actually true of Paramecium (food vacuole circulates along a fixed path to the anal pore)."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "1979:Q32",
+          "question": "One of the following statements is not true of viruses.",
+          "has_diagram": false,
+          "options": {
+            "A": "They are micro-organisms",
+            "B": "They are smaller than bacteria",
+            "C": "They can be seen with an ordinary light microscope",
+            "D": "They cause tobacco disease"
+          },
+          "correct_answer": "C",
+          "explanation": "Viruses are sub-microscopic and can only be seen with an electron microscope."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "1980:Q1",
+          "question": "In Mucor or Rhizopus carbohydrate is absorbed in the form of",
+          "has_diagram": false,
+          "options": {
+            "A": "starch",
+            "B": "sucrose",
+            "C": "glucose",
+            "D": "glycogen",
+            "E": "arabinose"
+          },
+          "correct_answer": "C",
+          "explanation": "After extracellular digestion, carbohydrates are absorbed as simple soluble glucose (and stored as glycogen)."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "1983:Q43",
+          "question": "In Rhizopus, carbohydrate is stored in the form of",
+          "has_diagram": false,
+          "options": {
+            "A": "glucose",
+            "B": "paramylum",
+            "C": "glycogen",
+            "D": "starch",
+            "E": "oil"
+          },
+          "correct_answer": "C",
+          "explanation": "Fungi store carbohydrates as glycogen (like animals, unlike plants which store starch)."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "1985:Q2",
+          "question": "In which of the following groups of animals are flagella and cilia found?",
+          "has_diagram": false,
+          "options": {
+            "A": "Flatworms",
+            "B": "Annelids",
+            "C": "Coelenterates",
+            "D": "Protozoa",
+            "E": "Nematodes"
+          },
+          "correct_answer": "D",
+          "explanation": "Protozoa/Protista include flagellates (Euglena, Chlamydomonas) and ciliates (Paramecium)."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "1985:Q7",
+          "question": "Which of the following is NOT true of Mucor? It",
+          "has_diagram": false,
+          "options": {
+            "A": "contains chlorophyll",
+            "B": "grows saprophytically",
+            "C": "bears spores in a sporangium",
+            "D": "consists of hyphae",
+            "E": "reproduces by conjugation"
+          },
+          "correct_answer": "A",
+          "explanation": "Fungi lack chlorophyll and are heterotrophic."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "1986:Q1",
+          "question": "Viruses are regarded as non-living because they",
+          "has_diagram": false,
+          "options": {
+            "A": "can neither reproduce asexually nor sexually",
+            "B": "cannot survive in their respective environments",
+            "C": "do not possess characteristics that can be transmitted from one generation to the next",
+            "D": "can neither respire nor excrete"
+          },
+          "correct_answer": "D",
+          "explanation": "Viruses lack cellular structures and cannot respire, excrete, or metabolize independently."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "1987:Q2",
+          "question": "Which of the following features of Euglena is found only in animals?",
+          "has_diagram": false,
+          "options": {
+            "A": "Paramylum granules",
+            "B": "Flagellum",
+            "C": "Pellicle",
+            "D": "Pyrenoid"
+          },
+          "correct_answer": "C",
+          "explanation": "Euglena has a flexible proteinaceous pellicle instead of a cellulose cell wall."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "1987:Q9",
+          "question": "The hypha of Rhizopus is said to be coenocytic because it",
+          "has_diagram": false,
+          "options": {
+            "A": "does not contain chlorophyll",
+            "B": "has no cross walls",
+            "C": "is vacuolated",
+            "D": "stores oil globules"
+          },
+          "correct_answer": "B",
+          "explanation": "Coenocytic (aseptate) hyphae lack cross walls and are multinucleate."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "1988:Q7",
+          "question": "Spirogyra, Euglena and Chlamydomonas share many characteristics EXCEPT",
+          "has_diagram": false,
+          "options": {
+            "A": "nutrition",
+            "B": "reproduction",
+            "C": "mobility",
+            "D": "irritability"
+          },
+          "correct_answer": "C",
+          "explanation": "Euglena and Chlamydomonas are motile (flagellated), while Spirogyra is non-motile."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "1988:Q9",
+          "question": "What is the function of trichocyst in Paramecium?",
+          "has_diagram": false,
+          "options": {
+            "A": "Movement",
+            "B": "Defence",
+            "C": "Excretion",
+            "D": "Reproduction"
+          },
+          "correct_answer": "B",
+          "explanation": "Trichocysts discharge threads used for defence and anchorage (book key prints D by typo)."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "1989:Q4",
+          "question": "When a virus is placed in a non-living medium it",
+          "has_diagram": false,
+          "options": {
+            "A": "becomes dehydrated",
+            "B": "forms spores",
+            "C": "forms flagella",
+            "D": "becomes crystallized"
+          },
+          "correct_answer": "D",
+          "explanation": "Outside a living host cell, viruses crystallize like non-living chemicals."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "1989:Q6",
+          "question": "A multinucleate body without internal cell boundaries is characteristic of",
+          "has_diagram": false,
+          "options": {
+            "A": "bryophytes",
+            "B": "fungi",
+            "C": "algae",
+            "D": "gymnosperms"
+          },
+          "correct_answer": "B",
+          "explanation": "Aseptate (coenocytic) fungi such as Rhizopus and Mucor have multinucleate hyphae without cross walls."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "1990:Q1",
+          "question": "Viruses are considered to be living organisms because they",
+          "has_diagram": false,
+          "options": {
+            "A": "possess transmittable characters",
+            "B": "move from one place to another",
+            "C": "respond to stimulation",
+            "D": "ingest food materials"
+          },
+          "correct_answer": "A",
+          "explanation": "Viruses contain DNA or RNA carrying transmittable hereditary characters and replicate inside hosts."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "1990:Q2",
+          "question": "Which of the following characteristics is common to Amoeba and Paramecium?",
+          "has_diagram": false,
+          "options": {
+            "A": "Oral groove",
+            "B": "Trichocyst",
+            "C": "Contractile vacuole",
+            "D": "Cilia"
+          },
+          "correct_answer": "C",
+          "explanation": "Both freshwater protozoans use contractile vacuoles for osmoregulation."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "1991:Q4",
+          "question": "Which of the following are non-green plants?",
+          "has_diagram": false,
+          "options": {
+            "A": "Euglena",
+            "B": "Fungi",
+            "C": "Spirogyra",
+            "D": "Angiosperms"
+          },
+          "correct_answer": "B",
+          "explanation": "Fungi lack chlorophyll (traditionally called non-green plants)."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "1991:Q9",
+          "question": "One of the features which adapts Paramecium to its environment is the possession of",
+          "has_diagram": false,
+          "options": {
+            "A": "a regular shape",
+            "B": "two nuclei",
+            "C": "cilia",
+            "D": "a pellicle"
+          },
+          "correct_answer": "C",
+          "explanation": "Cilia enable swimming towards food and away from danger."
+        },
+        {
+          "question_number": 21,
+          "exam_reference": "1992:Q7",
+          "question": "Use the figure above to answer questions 21 and 22. The structure labelled X is used by the organism in the same way as man uses his",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633787/jamquest/questions/3941.jpg",
+          "diagram_description": "Paramecium diagram with X pointing to the gullet and Y pointing to the macronucleus.",
+          "options": {
+            "A": "oesophagus",
+            "B": "trachea",
+            "C": "stomach",
+            "D": "intestine"
+          },
+          "correct_answer": "A",
+          "explanation": "X is the gullet (cytopharynx), analogous to the oesophagus."
+        },
+        {
+          "question_number": 22,
+          "exam_reference": "1992:Q8",
+          "question": "The structure labelled Y is the",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633788/jamquest/questions/3942.jpg",
+          "diagram_description": "Same Paramecium diagram as Q21.",
+          "options": {
+            "A": "food vacuole",
+            "B": "nucleolus",
+            "C": "macronucleus",
+            "D": "contractile vacuole"
+          },
+          "correct_answer": "C",
+          "explanation": "Y is the large kidney-shaped macronucleus."
+        },
+        {
+          "question_number": 23,
+          "exam_reference": "1993:Q5",
+          "question": "In which of the following organisms does a single cell perform all the functions of movement, nutrition, growth, excretion and photosynthesis?",
+          "has_diagram": false,
+          "options": {
+            "A": "Paramecium",
+            "B": "Euglena",
+            "C": "Amoeba",
+            "D": "Spirogyra"
+          },
+          "correct_answer": "B",
+          "explanation": "Euglena is unicellular, motile, and photosynthetic."
+        },
+        {
+          "question_number": 24,
+          "exam_reference": "1993:Q9",
+          "question": "The spores of Mucor are dispersed by",
+          "has_diagram": false,
+          "options": {
+            "A": "water",
+            "B": "wind",
+            "C": "insects",
+            "D": "explosive mechanism"
+          },
+          "correct_answer": "B",
+          "explanation": "Light fungal spores are carried away by wind currents."
+        },
+        {
+          "question_number": 25,
+          "exam_reference": "1993:Q22",
+          "question": "Members of the phylum Protozoa use the contractile vacuole",
+          "has_diagram": false,
+          "options": {
+            "A": "to remove excess food",
+            "B": "for movement",
+            "C": "for digestion",
+            "D": "to remove excess water"
+          },
+          "correct_answer": "D",
+          "explanation": "Osmoregulation (removal of excess water)."
+        },
+        {
+          "question_number": 26,
+          "exam_reference": "1993:Q25",
+          "question": "Which of the following is TRUE of the process of conjugation in Paramecium?",
+          "has_diagram": false,
+          "options": {
+            "A": "Micronucleus disintegrates",
+            "B": "Each ex-conjugant divides only once",
+            "C": "Macronucleus undergoes division",
+            "D": "Each micronucleus divides twice"
+          },
+          "correct_answer": "D",
+          "explanation": "During conjugation, micronuclei divide meiotically (twice) and after separation each ex-conjugant divides twice to form 4 daughter cells."
+        },
+        {
+          "question_number": 27,
+          "exam_reference": "1994:Q2",
+          "question": "The smallest living organisms which share the characteristics of both living and non-living matter are",
+          "has_diagram": false,
+          "options": {
+            "A": "bacteria",
+            "B": "fungi",
+            "C": "viruses",
+            "D": "protozoa"
+          },
+          "correct_answer": "C",
+          "explanation": "Viruses lie on the borderline between living and non-living matter."
+        },
+        {
+          "question_number": 28,
+          "exam_reference": "1995:Q1",
+          "question": "Which of the following does a virus have in common with animal cells?",
+          "has_diagram": false,
+          "options": {
+            "A": "Nucleus",
+            "B": "DNA",
+            "C": "Glycogen",
+            "D": "Cytoplasm"
+          },
+          "correct_answer": "B",
+          "explanation": "Both viruses (DNA viruses) and animal cells contain DNA."
+        },
+        {
+          "question_number": 29,
+          "exam_reference": "1997:Q4",
+          "question": "Viruses differ from all forms of life because they",
+          "has_diagram": false,
+          "options": {
+            "A": "have a thick cell wall",
+            "B": "feed on waste products of other organisms",
+            "C": "cause infectious diseases",
+            "D": "require other living cells to multiply"
+          },
+          "correct_answer": "D",
+          "explanation": "Viruses are obligate intracellular parasites requiring a host cell's machinery to replicate."
+        },
+        {
+          "question_number": 30,
+          "exam_reference": "1998:Q2",
+          "question": "The prokaryotic cell type is characterized by a",
+          "has_diagram": false,
+          "options": {
+            "A": "complex cytoplasm in which different regions are poorly defined",
+            "B": "localization of different regions of the cell into tissues",
+            "C": "collection of organelles and macromolecular complexes",
+            "D": "simple cytoplasm with well-defined regions"
+          },
+          "correct_answer": "A",
+          "explanation": "Prokaryotes lack membrane-bound organelles and a nuclear envelope, so internal regions are poorly defined."
+        },
+        {
+          "question_number": 31,
+          "exam_reference": "1998:Q5",
+          "question": "Use the diagram above to answer questions 31 and 32. The structure labelled I is formed as a result of the fusion of",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633789/jamquest/questions/3951.jpg",
+          "diagram_description": "Conjugation in Rhizopus showing zygospore (I) supported by suspensors (II).",
+          "options": {
+            "A": "two pairs of nuclei",
+            "B": "several pairs of nuclei",
+            "C": "a pair of nuclei",
+            "D": "two pairs of nucleoli"
+          },
+          "correct_answer": "B",
+          "explanation": "Coenocytic gametangia of Rhizopus are multinucleate, so several pairs of nuclei fuse to form the zygospore (I)."
+        },
+        {
+          "question_number": 32,
+          "exam_reference": "1998:Q6",
+          "question": "The special name of the part labelled II is",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633790/jamquest/questions/3952.jpg",
+          "diagram_description": "Same Rhizopus conjugation diagram as Q31.",
+          "options": {
+            "A": "gametangium",
+            "B": "hypha",
+            "C": "suspensor",
+            "D": "zygospore"
+          },
+          "correct_answer": "C",
+          "explanation": "II is the suspensor supporting the zygospore."
+        },
+        {
+          "question_number": 33,
+          "exam_reference": "2000:Q5",
+          "question": "The most recently evolved structure in animals is the",
+          "has_diagram": false,
+          "options": {
+            "A": "hair",
+            "B": "cilium",
+            "C": "scale",
+            "D": "feather"
+          },
+          "correct_answer": "A",
+          "explanation": "Hair is unique to mammals, which are at the apex of vertebrate evolution."
+        },
+        {
+          "question_number": 34,
+          "exam_reference": "2000:Q8",
+          "question": "The order in which organic evolution has progressed in plants is",
+          "has_diagram": false,
+          "options": {
+            "A": "Thallophyta, Schizophyta, Bryophyta, Pteridophyta and Spermatophyta",
+            "B": "Schizophyta, Thallophyta, Bryophyta, Pteridophyta and Spermatophyta",
+            "C": "Pteridophyta, Spermatophyta, Thallophyta, Schizophyta and Bryophyta",
+            "D": "Bryophyta, Pteridophyta, Spermatophyta, Thallophyta and Schizophyta"
+          },
+          "correct_answer": "B",
+          "explanation": "Schizophyta (Monera) -> Thallophyta -> Bryophyta -> Pteridophyta -> Spermatophyta."
+        },
+        {
+          "question_number": 35,
+          "exam_reference": "2001:Q5",
+          "question": "Which of the following groups is the most advanced?",
+          "has_diagram": false,
+          "options": {
+            "A": "Pteridophytes",
+            "B": "Bryophytes",
+            "C": "Thallophytes",
+            "D": "Gymnosperms"
+          },
+          "correct_answer": "D",
+          "explanation": "Gymnosperms are seed plants (Spermatophyta), more advanced than spore-bearing groups."
+        },
+        {
+          "question_number": 36,
+          "exam_reference": "2002:Q3",
+          "question": "The organisms that move by means of flagella include",
+          "has_diagram": false,
+          "options": {
+            "A": "Chlamydomonas and Euglena",
+            "B": "Planaria and Amoeba",
+            "C": "Amoeba and Hydra",
+            "D": "Paramecium and Planaria"
+          },
+          "correct_answer": "A",
+          "explanation": "Both Chlamydomonas and Euglena are flagellates."
+        },
+        {
+          "question_number": 37,
+          "exam_reference": "2003:Q7",
+          "question": "The umbrella-shaped fruiting body of a fully developed mushroom is the",
+          "has_diagram": false,
+          "options": {
+            "A": "pileus",
+            "B": "mycelium",
+            "C": "basidium",
+            "D": "stipe"
+          },
+          "correct_answer": "A",
+          "explanation": "The cap is the pileus (note: book key prints B, explaining the whole fruiting body is a compacted mycelium of stipe + pileus)."
+        },
+        {
+          "question_number": 38,
+          "exam_reference": "2003:Q8",
+          "question": "The similarity among organisms belonging to the same group will be least within each",
+          "has_diagram": false,
+          "options": {
+            "A": "family",
+            "B": "order",
+            "C": "kingdom",
+            "D": "species"
+          },
+          "correct_answer": "C",
+          "explanation": "Kingdom is the broadest, most diverse taxon with the least similarity among members."
+        },
+        {
+          "question_number": 39,
+          "exam_reference": "2003:Q11",
+          "question": "The cell component that is present in a prokaryotic cell is the",
+          "has_diagram": false,
+          "options": {
+            "A": "chloroplast",
+            "B": "ribosome",
+            "C": "mitochondrion",
+            "D": "nuclear envelope"
+          },
+          "correct_answer": "B",
+          "explanation": "Prokaryotes possess 70S ribosomes for protein synthesis but lack membrane-bound organelles."
+        },
+        {
+          "question_number": 40,
+          "exam_reference": "2004:Q5",
+          "question": "A plant-like feature in Euglena is the",
+          "has_diagram": false,
+          "options": {
+            "A": "pellicle",
+            "B": "pigment spot",
+            "C": "large spot",
+            "D": "gullet"
+          },
+          "correct_answer": "B",
+          "explanation": "Book key: B (chloroplast / photosynthetic pigment)."
+        },
+        {
+          "question_number": 41,
+          "exam_reference": "2004:Q6",
+          "question": "The most common characteristic of the fungal hyphae is the possession of",
+          "has_diagram": false,
+          "options": {
+            "A": "cell-like compartments with one nucleus each",
+            "B": "cell walls that are both rigid and chitinous",
+            "C": "a multicellular mycelium in the substrate",
+            "D": "cell-like partitions formed by cross-walls"
+          },
+          "correct_answer": "B",
+          "explanation": "Fungal hyphae characteristically have rigid chitinous cell walls."
+        },
+        {
+          "question_number": 42,
+          "exam_reference": "2005:Q3",
+          "question": "The hyphal wall of fungi is rigid owing to the presence of",
+          "has_diagram": false,
+          "options": {
+            "A": "cell wall",
+            "B": "lignin",
+            "C": "cellulose",
+            "D": "chitin"
+          },
+          "correct_answer": "D",
+          "explanation": "Chitin provides rigidity to fungal cell walls."
+        },
+        {
+          "question_number": 43,
+          "exam_reference": "2007:Q36",
+          "question": "Use the diagram above to answer questions 43 and 44. The part labelled IV is responsible for",
+          "has_diagram": true,
+          "diagram_description": "Paramecium diagram with labels I (macronucleus), II (micronucleus), III, IV (contractile vacuole).",
+          "options": {
+            "A": "osmoregulation",
+            "B": "respiration",
+            "C": "ingestion",
+            "D": "locomotion"
+          },
+          "correct_answer": "A",
+          "explanation": "IV is the contractile vacuole, responsible for osmoregulation."
+        },
+        {
+          "question_number": 44,
+          "exam_reference": "2007:Q37",
+          "question": "The organelle responsible for sexual reproduction is",
+          "has_diagram": true,
+          "diagram_description": "Same Paramecium diagram as Q43.",
+          "options": {
+            "A": "III",
+            "B": "IV",
+            "C": "II",
+            "D": "I"
+          },
+          "correct_answer": "C",
+          "explanation": "II is the micronucleus, which controls sexual reproduction (conjugation)."
+        },
+        {
+          "question_number": 45,
+          "exam_reference": "2007:Q39",
+          "question": "The chromosomes of members of the kingdom Monera are within the",
+          "has_diagram": false,
+          "options": {
+            "A": "nucleoplasm",
+            "B": "cytoplasm",
+            "C": "nucleus",
+            "D": "nucleolus"
+          },
+          "correct_answer": "B",
+          "explanation": "Monerans are prokaryotes with no nuclear membrane, so their DNA lies freely in the cytoplasm."
+        },
+        {
+          "question_number": 46,
+          "exam_reference": "2007:Q44",
+          "question": "Use the diagram above to answer questions 46 and 47. The process illustrated is",
+          "has_diagram": true,
+          "diagram_description": "Conjugation in Rhizopus showing zygospore (I) between two hyphae.",
+          "options": {
+            "A": "gametogenesis",
+            "B": "sporulation",
+            "C": "sexual reproduction in Spirogyra",
+            "D": "sexual reproduction in Rhizopus"
+          },
+          "correct_answer": "D",
+          "explanation": "Sexual reproduction (conjugation) in Rhizopus."
+        },
+        {
+          "question_number": 47,
+          "exam_reference": "2007:Q45",
+          "question": "The structure labelled I is the",
+          "has_diagram": true,
+          "diagram_description": "Same Rhizopus conjugation diagram as Q46.",
+          "options": {
+            "A": "sporangium",
+            "B": "hypha",
+            "C": "zygospore",
+            "D": "conidiospore"
+          },
+          "correct_answer": "C",
+          "explanation": "I is the thick-walled zygospore."
+        },
+        {
+          "question_number": 48,
+          "exam_reference": "2008:Q1",
+          "question": "In terms of the number of individuals, which of the following taxa is most inclusive?",
+          "has_diagram": false,
+          "options": {
+            "A": "Order",
+            "B": "Family",
+            "C": "Class",
+            "D": "Species"
+          },
+          "correct_answer": "C",
+          "explanation": "Hierarchy: Kingdom > Phylum > Class > Order > Family > Genus > Species -> Class is most inclusive here."
+        },
+        {
+          "question_number": 49,
+          "exam_reference": "2009:Q7",
+          "question": "A blue-green alga is not a protophyte because",
+          "has_diagram": false,
+          "options": {
+            "A": "it is aquatic",
+            "B": "its cells are prokaryotic",
+            "C": "it cannot move",
+            "D": "it is not a green plant"
+          },
+          "correct_answer": "B",
+          "explanation": "Blue-green algae (cyanobacteria) are prokaryotic (Kingdom Monera), whereas protophytes are eukaryotic Protista."
+        },
+        {
+          "question_number": 50,
+          "exam_reference": "2010:Q8",
+          "question": "Which of the following groups of cells is devoid of true nuclei?",
+          "has_diagram": false,
+          "options": {
+            "A": "Algae",
+            "B": "Monera",
+            "C": "Fungi",
+            "D": "Viruses"
+          },
+          "correct_answer": "B",
+          "explanation": "Monerans (bacteria and cyanobacteria) are prokaryotic cells devoid of true nuclei."
+        },
+        {
+          "question_number": 51,
+          "exam_reference": "2012:Q5",
+          "question": "Which of the following is the lowest category of classification?",
+          "has_diagram": false,
+          "options": {
+            "A": "Class",
+            "B": "Species",
+            "C": "Family",
+            "D": "Genus"
+          },
+          "correct_answer": "B",
+          "explanation": "Species is the lowest basic unit of classification."
+        },
+        {
+          "question_number": 52,
+          "exam_reference": "2012:Q7",
+          "question": "The fungi are a distinct group of eukaryotes mainly because they have",
+          "has_diagram": false,
+          "options": {
+            "A": "spores",
+            "B": "no chlorophyll",
+            "C": "many fruiting bodies",
+            "D": "sexual and asexual reproduction"
+          },
+          "correct_answer": "C",
+          "explanation": "Book key: C (fruiting bodies made of branching hyphae; also lack chlorophyll unlike plants)."
+        },
+        {
+          "question_number": 53,
+          "exam_reference": "2013:Q3",
+          "question": "The organ which is sensitive to light in Euglena is the",
+          "has_diagram": false,
+          "options": {
+            "A": "flagellum",
+            "B": "chloroplast",
+            "C": "eyespot",
+            "D": "gullet"
+          },
+          "correct_answer": "C",
+          "explanation": "The eyespot (stigma) detects light direction."
+        },
+        {
+          "question_number": 54,
+          "exam_reference": "2013:Q12",
+          "question": "Which of the following is the simplest living organism?",
+          "has_diagram": false,
+          "options": {
+            "A": "Virus",
+            "B": "Amoeba",
+            "C": "Chlamydomonas",
+            "D": "Paramecium"
+          },
+          "correct_answer": "A",
+          "explanation": "Virus is the simplest acellular form among the given options."
+        },
+        {
+          "question_number": 55,
+          "exam_reference": "2013:Q21",
+          "question": "Fungi are referred to as heterotrophs because they",
+          "has_diagram": false,
+          "options": {
+            "A": "lack chlorophyll",
+            "B": "have mycelium",
+            "C": "lack roots",
+            "D": "are filamentous"
+          },
+          "correct_answer": "A",
+          "explanation": "Lacking chlorophyll, fungi cannot manufacture their own food."
+        },
+        {
+          "question_number": 56,
+          "exam_reference": "2014:Q2",
+          "question": "Use the diagram above to answer questions 56 and 57. The part labelled II is the",
+          "has_diagram": true,
+          "diagram_description": "Euglena diagram with labels I (gullet), II (contractile vacuole), III (chloroplast), IV (nucleus).",
+          "options": {
+            "A": "nucleus",
+            "B": "eyespot",
+            "C": "basal granule",
+            "D": "contractile vacuole"
+          },
+          "correct_answer": "D",
+          "explanation": "II is the contractile vacuole."
+        },
+        {
+          "question_number": 57,
+          "exam_reference": "2014:Q3",
+          "question": "The part responsible for photosynthesis is labelled",
+          "has_diagram": true,
+          "diagram_description": "Same Euglena diagram as Q56.",
+          "options": {
+            "A": "III",
+            "B": "IV",
+            "C": "I",
+            "D": "II"
+          },
+          "correct_answer": "A",
+          "explanation": "III is the star-shaped chloroplast responsible for photosynthesis."
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "title": "CLASSIFICATION II: PLANTAE - THALLOPHYTA, BRYOPHYTA, PTERIDOPHYTA",
+      "total_questions": 45,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "1978:Q12",
+          "question": "The following events take place during conjugation in Spirogyra: 1. The protoplasm in each of the conjugating cells separates from the cell wall to form a gamete; the gamete of one filament passes through the conjugation tube to meet the gamete of the other filament 2. The zygote soon becomes surrounded by a thick brown wall to become zygospore which bursts after a short rest and germinates to produce a new filament 3. The nuclei of the gametes fuse to form a zygote 4. The protuberances meet and where they touch the cell-wall disappears so that a conjugation tube joining the two cells is formed 5. Protuberances appear on the walls of cells of two filaments of Spirogyra lying side by side opposite one another. What is the correct sequence?",
+          "has_diagram": false,
+          "options": {
+            "A": "1, 2, 3, 4, 5",
+            "B": "1, 2, 4, 5, 3",
+            "C": "3, 4, 5, 2, 1",
+            "D": "5, 4, 1, 3, 2",
+            "E": "5, 4, 3, 1, 2"
+          },
+          "correct_answer": "D",
+          "explanation": "Protuberances (5) -> conjugation tube (4) -> gamete migration (1) -> fusion/zygote (3) -> zygospore germination (2)."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "1980:Q2",
+          "question": "One of the following statements is NOT true of Spirogyra.",
+          "has_diagram": false,
+          "options": {
+            "A": "It is a simple multicellular plant",
+            "B": "During conjugation, its gametes, which are structurally and physiologically similar, fuse to form a zygote",
+            "C": "It possesses spiral chloroplast which enables the plant to photosynthesize",
+            "D": "Its cells are protected externally by a layer of mucilage",
+            "E": "There are pyrenoids along the chloroplast"
+          },
+          "correct_answer": "B",
+          "explanation": "The gametes are structurally similar (isogamous) but physiologically different (one is motile/male, the other stationary/female)."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "1981:Q39",
+          "question": "One common feature of the fungi, algae, mosses and ferns is that they",
+          "has_diagram": false,
+          "options": {
+            "A": "are photosynthetic",
+            "B": "show alternation of generation",
+            "C": "reproduce by means of conjugation",
+            "D": "can survive dry conditions",
+            "E": "have no seeds"
+          },
+          "correct_answer": "E",
+          "explanation": "All four groups are seedless (only spermatophytes produce seeds)."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "1982:Q45",
+          "question": "In fig. 1, the structure labelled X is the",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633790/jamquest/questions/3981.jpg",
+          "diagram_description": "Spirogyra cell diagram with X pointing to the outer slimy mucilage sheath.",
+          "options": {
+            "A": "cellulose cell wall",
+            "B": "plasma membrane",
+            "C": "nuclear membrane",
+            "D": "mucilage wall",
+            "E": "ectoplasm"
+          },
+          "correct_answer": "D",
+          "explanation": "X is the outer mucilage layer."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "1983:Q34",
+          "question": "Which of the following represents the evolutionary sequence in these plants? 1. Flowering plants 2. Ferns 3. Mosses 4. Algae 5. Conifers",
+          "has_diagram": false,
+          "options": {
+            "A": "2-1-4-3-5",
+            "B": "5-4-3-2-1",
+            "C": "2-4-5-1-3",
+            "D": "3-2-4-5-1",
+            "E": "4-3-2-5-1"
+          },
+          "correct_answer": "E",
+          "explanation": "Algae (4) -> Mosses (3) -> Ferns (2) -> Conifers (5) -> Flowering plants (1)."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "1984:Q3",
+          "question": "Mosses, liverworts and ferns can be grouped together because they",
+          "has_diagram": false,
+          "options": {
+            "A": "are all aquatic plants",
+            "B": "all grow in deserts",
+            "C": "are seedless plants",
+            "D": "have undifferentiated plant bodies",
+            "E": "all produce colourless flowers"
+          },
+          "correct_answer": "C",
+          "explanation": "They are all seedless spore-bearing plants."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "1984:Q4",
+          "question": "Spirogyra and Mucor can be grouped together as Thallophyta because",
+          "has_diagram": false,
+          "options": {
+            "A": "they are unicellular organisms",
+            "B": "their spores could be dispersed by wind",
+            "C": "they are capable of living independent lives",
+            "D": "they reproduce sexually only",
+            "E": "their bodies are made up of thallus and filaments alternatively"
+          },
+          "correct_answer": "E",
+          "explanation": "Thallophytes have simple undifferentiated bodies (thallus/filaments) without true roots, stems, or leaves."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "1984:Q6",
+          "question": "Which of the following is INCORRECT? The prothallus of a fern",
+          "has_diagram": false,
+          "options": {
+            "A": "is a flattened heart-shaped structure",
+            "B": "is green because its cells contain chloroplasts",
+            "C": "is the dominant plant",
+            "D": "bears the sexual organs",
+            "E": "is attached to the ground by numerous rhizoids"
+          },
+          "correct_answer": "C",
+          "explanation": "In ferns, the sporophyte is the dominant plant; the prothallus (gametophyte) is small and short-lived."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "1985:Q1",
+          "question": "In Spirogyra, the pyrenoid",
+          "has_diagram": false,
+          "options": {
+            "A": "excretes waste products",
+            "B": "is suspended by cytoplasmic strands",
+            "C": "is mainly used for respiration",
+            "D": "usually contains starch",
+            "E": "makes the plant slimy to touch"
+          },
+          "correct_answer": "D",
+          "explanation": "Pyrenoids are proteinaceous bodies on the chloroplast that synthesize and store starch."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "1985:Q8",
+          "question": "Bryophytes are different from flowering plants because they",
+          "has_diagram": false,
+          "options": {
+            "A": "live in moist habitats",
+            "B": "are small plants",
+            "C": "reproduce sexually and asexually",
+            "D": "have small leaves",
+            "E": "have no vascular tissues"
+          },
+          "correct_answer": "E",
+          "explanation": "Bryophytes are non-vascular (lack xylem and phloem)."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "1985:Q10",
+          "question": "In lower plants like mosses, the structure which performs the functions of roots of higher plants is called",
+          "has_diagram": false,
+          "options": {
+            "A": "root hairs",
+            "B": "rootlets",
+            "C": "hyphae",
+            "D": "rhizoids",
+            "E": "thalli"
+          },
+          "correct_answer": "D",
+          "explanation": "Rhizoids anchor mosses and liverworts to the substrate."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "1986:Q6",
+          "question": "Which of the following is NOT true of Spirogyra?",
+          "has_diagram": false,
+          "options": {
+            "A": "Reproduces by conjugation",
+            "B": "Reproduces by fragmentation",
+            "C": "Consists of branched filaments",
+            "D": "Consists of unbranched filaments"
+          },
+          "correct_answer": "C",
+          "explanation": "Spirogyra consists of unbranched filaments."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "1987:Q4",
+          "question": "In a plant exhibiting alternation of generations, the diploid multicellular stage is known as",
+          "has_diagram": false,
+          "options": {
+            "A": "gametophyte",
+            "B": "spermatophyte",
+            "C": "holophyte",
+            "D": "sporophyte"
+          },
+          "correct_answer": "D",
+          "explanation": "The diploid (2n) stage is the sporophyte; the haploid (n) stage is the gametophyte."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "1987:Q5",
+          "question": "A characteristic that distinguishes bryophytes from flowering plants is the",
+          "has_diagram": false,
+          "options": {
+            "A": "possession of true stems and leaves",
+            "B": "ability to reproduce asexually",
+            "C": "absence of vascular tissues",
+            "D": "ability to grow in moist habitats"
+          },
+          "correct_answer": "C",
+          "explanation": "Bryophytes lack vascular tissues (xylem and phloem)."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "1987:Q10",
+          "question": "In most true ferns sporangia are grouped into",
+          "has_diagram": false,
+          "options": {
+            "A": "indusium",
+            "B": "fronds",
+            "C": "prothalli",
+            "D": "sori"
+          },
+          "correct_answer": "D",
+          "explanation": "Clusters of sporangia on the underside of fern fronds are called sori (singular: sorus)."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "1987:Q11",
+          "question": "In the reproduction of mosses, water is essential because",
+          "has_diagram": false,
+          "options": {
+            "A": "they live in moist habitats",
+            "B": "they cannot reproduce without water",
+            "C": "the male gametes must swim to fertilize the ovum",
+            "D": "they produce spores"
+          },
+          "correct_answer": "C",
+          "explanation": "Motile flagellated male gametes (antherozoids) require a film of water to swim to the archegonium."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "1988:Q3",
+          "question": "The term 'Thallophyta' refers to",
+          "has_diagram": false,
+          "options": {
+            "A": "ferns and mosses",
+            "B": "algae and fungi",
+            "C": "mosses and liverworts",
+            "D": "fungi and ferns"
+          },
+          "correct_answer": "B",
+          "explanation": "Traditionally, Thallophyta comprised algae and fungi."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "1988:Q8",
+          "question": "The prothallus of a fern is equivalent to the gametophyte generation of a moss because it",
+          "has_diagram": false,
+          "options": {
+            "A": "is inconspicuous",
+            "B": "has rhizoids",
+            "C": "bears sexual organs",
+            "D": "is multicellular"
+          },
+          "correct_answer": "C",
+          "explanation": "Both bear the sexual organs (antheridia and archegonia) producing gametes."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "1990:Q5",
+          "question": "The algae, bryophytes and pteridophytes are similar in that they",
+          "has_diagram": false,
+          "options": {
+            "A": "are sea weeds",
+            "B": "have no vascular tissues",
+            "C": "require moisture for fertilization",
+            "D": "are microscopic plants"
+          },
+          "correct_answer": "C",
+          "explanation": "All three groups require water for motile male gametes to reach the egg."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "1990:Q6",
+          "question": "The spores of ferns are dispersed by",
+          "has_diagram": false,
+          "options": {
+            "A": "wind",
+            "B": "water",
+            "C": "insects",
+            "D": "explosive mechanism"
+          },
+          "correct_answer": "D",
+          "explanation": "The annulus of the sporangium ruptures and catapults spores out by an explosive mechanism (and then wind carries them)."
+        },
+        {
+          "question_number": 21,
+          "exam_reference": "1990:Q7",
+          "question": "In bryophytes, sex organs are produced in the",
+          "has_diagram": false,
+          "options": {
+            "A": "gametophyte",
+            "B": "rhizoid",
+            "C": "protonema",
+            "D": "sporophyte"
+          },
+          "correct_answer": "A",
+          "explanation": "Antheridia and archegonia are borne on the gametophyte."
+        },
+        {
+          "question_number": 22,
+          "exam_reference": "1991:Q6",
+          "question": "Which of the following are differentiated into true roots, stems and leaves?",
+          "has_diagram": false,
+          "options": {
+            "A": "Algae",
+            "B": "Schizophyta",
+            "C": "Pteridophyta",
+            "D": "Bryophyta"
+          },
+          "correct_answer": "C",
+          "explanation": "Pteridophytes (ferns) are vascular plants (tracheophytes) with true roots, stems, and leaves."
+        },
+        {
+          "question_number": 23,
+          "exam_reference": "1991:Q8",
+          "question": "The annulus of fern sporangium helps in",
+          "has_diagram": false,
+          "options": {
+            "A": "spore dispersal",
+            "B": "conduction of mineral salt",
+            "C": "trapping of light energy",
+            "D": "water retention"
+          },
+          "correct_answer": "A",
+          "explanation": "The thick-walled annulus contracts on drying to burst the sporangium and disperse spores."
+        },
+        {
+          "question_number": 24,
+          "exam_reference": "1992:Q3",
+          "question": "Which of the following correctly summarizes the life cycle of a fern plant?",
+          "has_diagram": false,
+          "options": {
+            "A": "Spore -> prothallus -> thallus -> sporangium",
+            "B": "Male and female gametangia -> zygospore -> sporangium -> spores",
+            "C": "Spore -> thallus -> spermatozoa -> ovum -> sporangium",
+            "D": "Prothallus -> spermatozoid + egg cell -> leafy plant -> sporangia -> spore"
+          },
+          "correct_answer": "D",
+          "explanation": "Gametophyte (prothallus) -> gametes -> zygote -> sporophyte (leafy plant) -> sporangia -> spores."
+        },
+        {
+          "question_number": 25,
+          "exam_reference": "1993:Q3",
+          "question": "In which of these features do bryophytes differ from pteridophytes?",
+          "has_diagram": false,
+          "options": {
+            "A": "Absence of flower",
+            "B": "Alternation of generation",
+            "C": "Dependence on water for reproduction",
+            "D": "Presence of a vascular system"
+          },
+          "correct_answer": "D",
+          "explanation": "Pteridophytes have a vascular system; bryophytes do not."
+        },
+        {
+          "question_number": 26,
+          "exam_reference": "1993:Q4",
+          "question": "Which of the following organs or cell components are common to both the sporophyte and the gametophyte of a fern?",
+          "has_diagram": false,
+          "options": {
+            "A": "Rhizoids",
+            "B": "Roots",
+            "C": "Chloroplasts",
+            "D": "Leaves"
+          },
+          "correct_answer": "C",
+          "explanation": "Both the leafy sporophyte and the green heart-shaped prothallus contain chloroplasts."
+        },
+        {
+          "question_number": 27,
+          "exam_reference": "1994:Q5",
+          "question": "Which is the correct order in an evolutionary sequence for the following plant groups?",
+          "has_diagram": false,
+          "options": {
+            "A": "Bacteria -> ferns -> algae -> mosses -> seed plants",
+            "B": "Bacteria -> ferns -> mosses -> algae -> seed plants",
+            "C": "Bacteria -> algae -> mosses -> ferns -> seed plants",
+            "D": "Bacteria -> mosses -> algae -> ferns -> seed plants"
+          },
+          "correct_answer": "C",
+          "explanation": "Bacteria -> algae -> mosses -> ferns -> seed plants."
+        },
+        {
+          "question_number": 28,
+          "exam_reference": "1995:Q3",
+          "question": "One common characteristic of fungi, algae, mosses and ferns is that they",
+          "has_diagram": false,
+          "options": {
+            "A": "show alternation of generations",
+            "B": "reproduce sexually by conjugation",
+            "C": "produce spores that are dispersed",
+            "D": "possess chlorophyll in their tissues"
+          },
+          "correct_answer": "C",
+          "explanation": "All four groups produce spores rather than seeds."
+        },
+        {
+          "question_number": 29,
+          "exam_reference": "1995:Q4",
+          "question": "Use the diagram above to answer questions 29 and 30. Protein-like bodies are borne on the part labelled",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633791/jamquest/questions/4006.jpg",
+          "diagram_description": "Spirogyra cell diagram with labels I, II (spiral chloroplast), III (nucleus), IV, V.",
+          "options": {
+            "A": "II",
+            "B": "III",
+            "C": "IV",
+            "D": "V"
+          },
+          "correct_answer": "A",
+          "explanation": "Pyrenoids (protein-like bodies) are borne along the spiral chloroplast (II)."
+        },
+        {
+          "question_number": 30,
+          "exam_reference": "1995:Q5",
+          "question": "The sexual reproductive function is performed by the part labelled",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633792/jamquest/questions/4007.jpg",
+          "diagram_description": "Same Spirogyra cell diagram as Q29.",
+          "options": {
+            "A": "I",
+            "B": "II",
+            "C": "IV",
+            "D": "III"
+          },
+          "correct_answer": "D",
+          "explanation": "III is the nucleus suspended by cytoplasmic strands."
+        },
+        {
+          "question_number": 31,
+          "exam_reference": "1997:Q7",
+          "question": "Which of the following perform similar functions?",
+          "has_diagram": false,
+          "options": {
+            "A": "Ascospores and ascocarp",
+            "B": "Antherozoids and rhizoid",
+            "C": "Sorus and indusium",
+            "D": "Strobili and inflorescence"
+          },
+          "correct_answer": "C",
+          "explanation": "Book key: C (both package/protect sporangia; D strobili and inflorescence also both bear reproductive structures)."
+        },
+        {
+          "question_number": 32,
+          "exam_reference": "1997:Q8",
+          "question": "In ferns, the sporophyte",
+          "has_diagram": false,
+          "options": {
+            "A": "develops from a haploid zygote",
+            "B": "reproduces sexually to produce spores",
+            "C": "is haploid and dependent on the gametophyte",
+            "D": "is diploid and independent of the gametophyte"
+          },
+          "correct_answer": "D",
+          "explanation": "The fern sporophyte is diploid (2n), photosynthetic, and independent of the gametophyte."
+        },
+        {
+          "question_number": 33,
+          "exam_reference": "1999:Q10",
+          "question": "In which of the following organisms does each cell combine the function of nutrition, reproduction and growth?",
+          "has_diagram": false,
+          "options": {
+            "A": "Rhizopus",
+            "B": "Dryopteris",
+            "C": "Brachymenium",
+            "D": "Spirogyra"
+          },
+          "correct_answer": "D",
+          "explanation": "Each cell in a Spirogyra filament is physiologically independent."
+        },
+        {
+          "question_number": 34,
+          "exam_reference": "2001:Q10",
+          "question": "Use the diagram above to answer questions 34 and 35. The structures labelled II and III respectively are",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633793/jamquest/questions/4011.jpg",
+          "diagram_description": "Heart-shaped fern prothallus with labels I (archegonia/female organs), II (antheridia/male organs), III (rhizoids).",
+          "options": {
+            "A": "female organs and rhizoid",
+            "B": "male organs and rhizoid",
+            "C": "sporophyte and sori",
+            "D": "annulus and stalk of sporangium"
+          },
+          "correct_answer": "B",
+          "explanation": "II = male organs (antheridia, lower down); III = rhizoids."
+        },
+        {
+          "question_number": 35,
+          "exam_reference": "2001:Q11",
+          "question": "In ferns, the structure above is equivalent to the",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633794/jamquest/questions/4012.jpg",
+          "diagram_description": "Same fern prothallus diagram as Q34.",
+          "options": {
+            "A": "zygote of a moss",
+            "B": "gametophyte generation of a moss",
+            "C": "sporophyte generation of a moss",
+            "D": "sporophyte of a moss"
+          },
+          "correct_answer": "B",
+          "explanation": "The fern prothallus is the gametophyte generation."
+        },
+        {
+          "question_number": 36,
+          "exam_reference": "2003:Q2",
+          "question": "Use the diagram above to answer questions 36 and 37. The structures that are common to both plant and animal cells are labelled",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633795/jamquest/questions/4013.jpg",
+          "diagram_description": "Spirogyra cell diagram with labels I (cell wall), II (vacuole), III (nucleus), IV (pyrenoid).",
+          "options": {
+            "A": "IV and I",
+            "B": "III and IV",
+            "C": "II and III",
+            "D": "I and II"
+          },
+          "correct_answer": "C",
+          "explanation": "II (vacuole) and III (nucleus) are common to both plant and animal cells."
+        },
+        {
+          "question_number": 37,
+          "exam_reference": "2003:Q3",
+          "question": "Food is stored in the structure labelled",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797633796/jamquest/questions/4014.jpg",
+          "diagram_description": "Same Spirogyra cell diagram as Q36.",
+          "options": {
+            "A": "III",
+            "B": "I",
+            "C": "IV",
+            "D": "II"
+          },
+          "correct_answer": "C",
+          "explanation": "IV is the pyrenoid, which stores starch."
+        },
+        {
+          "question_number": 38,
+          "exam_reference": "2003:Q4",
+          "question": "One distinctive feature in the life history of liverworts is that they exhibit",
+          "has_diagram": false,
+          "options": {
+            "A": "alternation of generation",
+            "B": "vegetative reproduction",
+            "C": "asexual reproduction",
+            "D": "sexual reproduction"
+          },
+          "correct_answer": "A",
+          "explanation": "Bryophytes (liverworts and mosses) exhibit distinct alternation of generations."
+        },
+        {
+          "question_number": 39,
+          "exam_reference": "2004:Q4",
+          "question": "The absence of special food and water-conducting systems restricts the body size in",
+          "has_diagram": false,
+          "options": {
+            "A": "algae, liverworts and mosses",
+            "B": "liverworts, mosses and ferns",
+            "C": "the bryophytes and the pteridophytes",
+            "D": "the thallophytes and the pteridophytes"
+          },
+          "correct_answer": "A",
+          "explanation": "Algae, liverworts, and mosses lack vascular tissues, restricting their size."
+        },
+        {
+          "question_number": 40,
+          "exam_reference": "2006:Q33",
+          "question": "The dominant phase in the life cycle of a bryophyte is the",
+          "has_diagram": false,
+          "options": {
+            "A": "gametangium",
+            "B": "sporophyte",
+            "C": "gametophyte",
+            "D": "prothallus"
+          },
+          "correct_answer": "C",
+          "explanation": "In bryophytes, the gametophyte is the dominant photosynthetic phase."
+        },
+        {
+          "question_number": 41,
+          "exam_reference": "2008:Q38",
+          "question": "A water medium is necessary for fertilization in",
+          "has_diagram": false,
+          "options": {
+            "A": "fungi",
+            "B": "conifers",
+            "C": "ferns",
+            "D": "angiosperms"
+          },
+          "correct_answer": "C",
+          "explanation": "Ferns (pteridophytes) and bryophytes require water for swimming male gametes."
+        },
+        {
+          "question_number": 42,
+          "exam_reference": "2009:Q4",
+          "question": "Alternation of asexual and sexual modes of reproduction is found in",
+          "has_diagram": false,
+          "options": {
+            "A": "blue-green algae",
+            "B": "Euglena",
+            "C": "fern",
+            "D": "maize"
+          },
+          "correct_answer": "C",
+          "explanation": "Ferns exhibit alternation of generations."
+        },
+        {
+          "question_number": 43,
+          "exam_reference": "2010:Q4",
+          "question": "The dominant phase in the life cycle of a fern is the",
+          "has_diagram": false,
+          "options": {
+            "A": "prothallus",
+            "B": "sporophyte",
+            "C": "antheridium",
+            "D": "gametophyte"
+          },
+          "correct_answer": "B",
+          "explanation": "The leafy sporophyte is dominant in ferns."
+        },
+        {
+          "question_number": 44,
+          "exam_reference": "2014:Q9",
+          "question": "In bryophytes, sex organs are produced in the",
+          "has_diagram": false,
+          "options": {
+            "A": "protonema",
+            "B": "sporophyte",
+            "C": "gametophyte",
+            "D": "rhizoid"
+          },
+          "correct_answer": "C",
+          "explanation": "Gametophyte."
+        },
+        {
+          "question_number": 45,
+          "exam_reference": "2014:Q21",
+          "question": "Alternation of generation is a feature shown in",
+          "has_diagram": false,
+          "options": {
+            "A": "mosses",
+            "B": "fungi",
+            "C": "grasses",
+            "D": "conifers"
+          },
+          "correct_answer": "A",
+          "explanation": "Mosses (bryophytes) prominently display alternation of generations."
+        }
+      ]
+    }
+  ]
+}

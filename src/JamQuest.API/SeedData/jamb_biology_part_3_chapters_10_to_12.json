@@ -1,0 +1,3362 @@
+{
+  "book": "Jamb Series Remix - Past Questions and Answers on Biology",
+  "author": "Sam O. Adedara",
+  "part": 3,
+  "part_title": "(Chapters 10–12)",
+  "chapters_included": [
+    10,
+    11,
+    12
+  ],
+  "total_chapters": 3,
+  "total_questions": 228,
+  "chapters": [
+    {
+      "chapter": 10,
+      "title": "NUTRITION, FOOD SUBSTANCES",
+      "total_questions": 95,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "1978:Q2",
+          "question": "6CO₂ + 6H₂O -> C₆H₁₂O₆ + 6O₂. The process represented by the above equation is",
+          "has_diagram": false,
+          "options": {
+            "A": "protein-synthesis",
+            "B": "respiration",
+            "C": "photosynthesis",
+            "D": "transpiration",
+            "E": "translocation"
+          },
+          "correct_answer": "C",
+          "explanation": "Green plants convert CO₂ and H₂O into glucose and O₂ using sunlight (photosynthesis)."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "1978:Q3",
+          "question": "The oxygen given off during the process above is derived from",
+          "has_diagram": false,
+          "options": {
+            "A": "sunlight",
+            "B": "chlorophyll",
+            "C": "carbon dioxide",
+            "D": "atmosphere",
+            "E": "water"
+          },
+          "correct_answer": "E",
+          "explanation": "Oxygen liberated during photosynthesis comes from the photolysis of water."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "1978:Q33",
+          "question": "Which of these elements is required by plants in small quantities only?",
+          "has_diagram": false,
+          "options": {
+            "A": "Boron",
+            "B": "Nitrogen",
+            "C": "Phosphorus",
+            "D": "Magnesium",
+            "E": "Potassium"
+          },
+          "correct_answer": "A",
+          "explanation": "Boron is a micro-nutrient (trace element); N, P, Mg, and K are macro-nutrients."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "1978:Q34",
+          "question": "Which of these is a direct photosynthetic product?",
+          "has_diagram": false,
+          "options": {
+            "A": "Glucose",
+            "B": "Starch",
+            "C": "Protein",
+            "D": "Fats",
+            "E": "Latex"
+          },
+          "correct_answer": "A",
+          "explanation": "Glucose is the direct product; it is subsequently converted to starch for storage."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "1979:Q5",
+          "question": "An organism which lives on the remains of a dead plant is",
+          "has_diagram": false,
+          "options": {
+            "A": "an endoparasite",
+            "B": "a saprophyte",
+            "C": "a commensal",
+            "D": "a symbiont",
+            "E": "an ectoparasite"
+          },
+          "correct_answer": "B",
+          "explanation": "Saprophytes (bacteria and fungi) feed on dead organic remains."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "1979:Q6",
+          "question": "Which of the substances listed below is a trace element for plants?",
+          "has_diagram": false,
+          "options": {
+            "A": "Potassium",
+            "B": "Sodium",
+            "C": "Copper",
+            "D": "Phosphate",
+            "E": "Nitrate"
+          },
+          "correct_answer": "C",
+          "explanation": "Copper (Cu), along with Mo, B, Mn, and Zn, is a trace element."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "1979:Q22",
+          "question": "A sugar solution was boiled with Fehling's solutions A and B and the colour remained blue. The sugar tested was",
+          "has_diagram": false,
+          "options": {
+            "A": "glucose",
+            "B": "maltose",
+            "C": "fructose",
+            "D": "sucrose",
+            "E": "lactose"
+          },
+          "correct_answer": "D",
+          "explanation": "Sucrose is a non-reducing sugar and does not reduce Fehling's solution unless first hydrolyzed with acid."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "1979:Q23",
+          "question": "Alkaline pyrogallol was used in an experiment. That experiment must have been connected with",
+          "has_diagram": false,
+          "options": {
+            "A": "excretion",
+            "B": "germination",
+            "C": "transpiration",
+            "D": "digestion",
+            "E": "photosynthesis"
+          },
+          "correct_answer": "E",
+          "explanation": "Alkaline pyrogallol absorbs oxygen (used in photosynthesis/respiration experiments; book key: E)."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "1979:Q47",
+          "question": "The element nitrogen is utilized in",
+          "has_diagram": false,
+          "options": {
+            "A": "formation of ATP",
+            "B": "formation of glucose",
+            "C": "formation of amino acids",
+            "D": "photosynthesis",
+            "E": "none of the above"
+          },
+          "correct_answer": "C",
+          "explanation": "All amino acids (building blocks of proteins) contain nitrogen."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "1979:Q48",
+          "question": "Magnesium is utilized in the formation of",
+          "has_diagram": false,
+          "options": {
+            "A": "ATP",
+            "B": "glucose",
+            "C": "amino acids",
+            "D": "chlorophyll",
+            "E": "fats"
+          },
+          "correct_answer": "D",
+          "explanation": "Magnesium is the central metallic atom in the chlorophyll molecule."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "1980:Q18",
+          "question": "In testing for glucose, the necessary reagent and the condition under which the reagent reacts best are",
+          "has_diagram": false,
+          "options": {
+            "A": "Fehling's reagent, in the cold",
+            "B": "Millon's reagent, boiled",
+            "C": "Fehling's reagent in acid medium, heated",
+            "D": "iodine solution, boiled",
+            "E": "Fehling's reagent in neutral or alkaline medium, boiled"
+          },
+          "correct_answer": "E",
+          "explanation": "Fehling's test requires boiling in a neutral or alkaline medium to yield a brick-red precipitate."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "1980:Q26",
+          "question": "A green plant growing in a compost pit is feeding",
+          "has_diagram": false,
+          "options": {
+            "A": "holozoically",
+            "B": "parasitically",
+            "C": "saprophytically",
+            "D": "holophytically",
+            "E": "in none of the above ways"
+          },
+          "correct_answer": "D",
+          "explanation": "A green plant manufactures its own food by photosynthesis (holophytic/autotrophic nutrition)."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "1981:Q12",
+          "question": "The mushroom is an organism which feeds",
+          "has_diagram": false,
+          "options": {
+            "A": "parasitically",
+            "B": "saprophytically",
+            "C": "holozoically",
+            "D": "symbiotically",
+            "E": "autotrophically"
+          },
+          "correct_answer": "B",
+          "explanation": "Mushrooms are saprophytic fungi."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "1981:Q30",
+          "question": "If Benedict's solution gives a positive result in a food test, the food contains",
+          "has_diagram": false,
+          "options": {
+            "A": "sugar",
+            "B": "protein",
+            "C": "oil",
+            "D": "fat",
+            "E": "cellulose"
+          },
+          "correct_answer": "A",
+          "explanation": "Benedict's solution tests for reducing sugars."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "1981:Q40",
+          "question": "The deficiency of Vitamin D leads to",
+          "has_diagram": false,
+          "options": {
+            "A": "scurvy",
+            "B": "pellagra",
+            "C": "rickets",
+            "D": "beriberi",
+            "E": "polio"
+          },
+          "correct_answer": "C",
+          "explanation": "Vitamin D deficiency causes rickets in children and osteomalacia in adults."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "1981:Q41",
+          "question": "Which of these substances is likely to be deficient in the diet of a person having goitre?",
+          "has_diagram": false,
+          "options": {
+            "A": "Potassium",
+            "B": "Calcium",
+            "C": "Iodine",
+            "D": "Sodium",
+            "E": "Phosphorus"
+          },
+          "correct_answer": "C",
+          "explanation": "Iodine is required for thyroxine synthesis; deficiency causes enlargement of the thyroid gland (goitre)."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "1982:Q4",
+          "question": "Some of the major elements required by plants are",
+          "has_diagram": false,
+          "options": {
+            "A": "Potassium, nitrogen, phosphorus, sodium, calcium",
+            "B": "Nitrogen, phosphorus, molybdenum, sodium, calcium",
+            "C": "Potassium, phosphorus, molybdenum, sodium, calcium",
+            "D": "Potassium, nitrogen, iron, sodium, calcium",
+            "E": "Potassium, nitrogen, phosphorus, silicon, cadmium"
+          },
+          "correct_answer": "A",
+          "explanation": "K, N, P, and Ca are major macro-nutrients (note: book notes sodium is included in error, but A has no trace elements unlike B, C, E)."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "1982:Q6",
+          "question": "Kwashiorkor is caused by severe deficiency of",
+          "has_diagram": false,
+          "options": {
+            "A": "water",
+            "B": "oil",
+            "C": "drugs",
+            "D": "proteins",
+            "E": "sugars"
+          },
+          "correct_answer": "D",
+          "explanation": "Kwashiorkor is a severe protein deficiency disorder in children."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "1982:Q18",
+          "question": "Which of the following pairs are the products of sucrose hydrolysis?",
+          "has_diagram": false,
+          "options": {
+            "A": "Glucose + glucose",
+            "B": "Fructose + fructose",
+            "C": "Glucose + fructose",
+            "D": "Galactose + fructose",
+            "E": "Fructose + galactose"
+          },
+          "correct_answer": "C",
+          "explanation": "Sucrose hydrolyzes to glucose and fructose."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "1983:Q9",
+          "question": "If an organic compound has its Hydrogen : Oxygen ratio as 2 : 1, it is likely to be",
+          "has_diagram": false,
+          "options": {
+            "A": "a protein",
+            "B": "a carbohydrate",
+            "C": "a fat",
+            "D": "a fatty acid and glycerol",
+            "E": "an amino acid"
+          },
+          "correct_answer": "B",
+          "explanation": "Carbohydrates have the general formula Cₓ(H₂O)ᵧ (H:O = 2:1)."
+        },
+        {
+          "question_number": 21,
+          "exam_reference": "1983:Q10",
+          "question": "Which of the following elements are necessary for the formation of chlorophyll in a plant?",
+          "has_diagram": false,
+          "options": {
+            "A": "Magnesium and iron",
+            "B": "Calcium and potassium",
+            "C": "Calcium and sulphur",
+            "D": "Potassium and sulphur",
+            "E": "Phosphorus and potassium"
+          },
+          "correct_answer": "A",
+          "explanation": "Both magnesium and iron (and nitrogen) are essential for chlorophyll formation."
+        },
+        {
+          "question_number": 22,
+          "exam_reference": "1983:Q30",
+          "question": "Which of the following statements is NOT true of insectivorous plants?",
+          "has_diagram": false,
+          "options": {
+            "A": "They obtain part of their food by trapping and feeding on insects",
+            "B": "They attract insects simply because of pollination",
+            "C": "They can grow in soils poor in nitrogenous salts",
+            "D": "They can supplement the nitrogen supply by feeding on insects",
+            "E": "Examples include butterworts, sundews and pitcher plants"
+          },
+          "correct_answer": "B",
+          "explanation": "Insectivorous plants trap insects primarily to supplement nitrogen in nitrogen-poor soils, not merely for pollination."
+        },
+        {
+          "question_number": 23,
+          "exam_reference": "1984:Q9",
+          "question": "A mixture of mercurous and mercuric nitrates is added to a food substance. A white precipitate is formed which on gentle heating turns red. The food substance is",
+          "has_diagram": false,
+          "options": {
+            "A": "protein",
+            "B": "oil",
+            "C": "carbohydrate",
+            "D": "fat",
+            "E": "fatty acid"
+          },
+          "correct_answer": "A",
+          "explanation": "Millon's test (mercurous/mercuric nitrates) gives a red precipitate on heating with proteins."
+        },
+        {
+          "question_number": 24,
+          "exam_reference": "1984:Q21",
+          "question": "In a Biuret test, some protein was mixed with sodium hydroxide solution. Which of the following chemicals should be added to the mixture for a positive result?",
+          "has_diagram": false,
+          "options": {
+            "A": "Mercurous nitrate",
+            "B": "Copper sulphate",
+            "C": "Mercuric nitrate",
+            "D": "Sodium carbonate",
+            "E": "Ammonium hydroxide"
+          },
+          "correct_answer": "B",
+          "explanation": "Biuret test uses NaOH and 1% CuSO₄ solution to produce a violet/purple colour with proteins."
+        },
+        {
+          "question_number": 25,
+          "exam_reference": "1984:Q35",
+          "question": "Fehling's solution will readily change colour from blue to reddish colour when it is",
+          "has_diagram": false,
+          "options": {
+            "A": "mixed with sugar solution in the cold",
+            "B": "warmed or heated by itself",
+            "C": "mixed with reducing sugar in the cold",
+            "D": "warmed or heated with a complex solution",
+            "E": "warmed with a solution of reducing sugar"
+          },
+          "correct_answer": "E",
+          "explanation": "Warming/boiling Fehling's solution with a reducing sugar gives a brick-red precipitate of Cu₂O."
+        },
+        {
+          "question_number": 26,
+          "exam_reference": "1985:Q15",
+          "question": "A food substance which produces red colouration with Sudan III contains",
+          "has_diagram": false,
+          "options": {
+            "A": "protein",
+            "B": "sugar",
+            "C": "starch",
+            "D": "cellulose",
+            "E": "fat"
+          },
+          "correct_answer": "E",
+          "explanation": "Sudan III stains fats and oils red."
+        },
+        {
+          "question_number": 27,
+          "exam_reference": "1985:Q16",
+          "question": "If calcium is deficient in food this may cause",
+          "has_diagram": false,
+          "options": {
+            "A": "anaemia",
+            "B": "retarded growth",
+            "C": "sterility",
+            "D": "goitre",
+            "E": "beriberi"
+          },
+          "correct_answer": "B",
+          "explanation": "Calcium is essential for bone and teeth development in growing animals."
+        },
+        {
+          "question_number": 28,
+          "exam_reference": "1985:Q36",
+          "question": "A young plant showing yellow leaves is likely to be deficient in",
+          "has_diagram": false,
+          "options": {
+            "A": "calcium",
+            "B": "magnesium",
+            "C": "potassium",
+            "D": "boron",
+            "E": "molybdenum"
+          },
+          "correct_answer": "B",
+          "explanation": "Magnesium deficiency causes chlorosis (yellowing of leaves)."
+        },
+        {
+          "question_number": 29,
+          "exam_reference": "1986:Q14",
+          "question": "Oxygen liberated during photosynthesis has been demonstrated to come from",
+          "has_diagram": false,
+          "options": {
+            "A": "carbon dioxide",
+            "B": "air",
+            "C": "water",
+            "D": "chlorophyll"
+          },
+          "correct_answer": "C",
+          "explanation": "Photolysis of water produces O₂."
+        },
+        {
+          "question_number": 30,
+          "exam_reference": "1986:Q15",
+          "question": "Which of these is a trace element?",
+          "has_diagram": false,
+          "options": {
+            "A": "Iron",
+            "B": "Copper",
+            "C": "Calcium",
+            "D": "Sulphur"
+          },
+          "correct_answer": "B",
+          "explanation": "Copper is a micro-nutrient (trace element)."
+        },
+        {
+          "question_number": 31,
+          "exam_reference": "1986:Q16",
+          "question": "The main organic substances found in the human body are",
+          "has_diagram": false,
+          "options": {
+            "A": "carbohydrates, proteins and salts",
+            "B": "salts, fats and proteins",
+            "C": "fats, carbohydrates and proteins",
+            "D": "salts, fats and carbohydrates"
+          },
+          "correct_answer": "C",
+          "explanation": "Carbohydrates, proteins, and fats/lipids are organic; mineral salts are inorganic."
+        },
+        {
+          "question_number": 32,
+          "exam_reference": "1986:Q17",
+          "question": "Which of the following elements is essential for the formation of haemoglobin?",
+          "has_diagram": false,
+          "options": {
+            "A": "Sodium",
+            "B": "Potassium",
+            "C": "Calcium",
+            "D": "Iron"
+          },
+          "correct_answer": "D",
+          "explanation": "Iron is a key component of the haem group in haemoglobin."
+        },
+        {
+          "question_number": 33,
+          "exam_reference": "1986:Q18",
+          "question": "The severe deficiency of vitamin C leads to",
+          "has_diagram": false,
+          "options": {
+            "A": "kwashiorkor",
+            "B": "beriberi",
+            "C": "pellagra",
+            "D": "scurvy"
+          },
+          "correct_answer": "D",
+          "explanation": "Vitamin C (ascorbic acid) deficiency causes scurvy."
+        },
+        {
+          "question_number": 34,
+          "exam_reference": "1986:Q19",
+          "question": "In addition to the high calories derived from fats and oils, they are",
+          "has_diagram": false,
+          "options": {
+            "A": "used in producing new cells",
+            "B": "necessary for enzyme formation",
+            "C": "used as insulators from cold",
+            "D": "required for growth"
+          },
+          "correct_answer": "C",
+          "explanation": "Subcutaneous fat acts as a thermal insulator against cold."
+        },
+        {
+          "question_number": 35,
+          "exam_reference": "1986:Q20",
+          "question": "The extract from a food substance reacting with sodium hydroxide and copper sulphate solutions will produce violet to purple coloration if",
+          "has_diagram": false,
+          "options": {
+            "A": "fats are present",
+            "B": "carbohydrate is present",
+            "C": "protein is present",
+            "D": "reducing sugar is present"
+          },
+          "correct_answer": "C",
+          "explanation": "Biuret test for protein."
+        },
+        {
+          "question_number": 36,
+          "exam_reference": "1987:Q17",
+          "question": "In demonstrating the importance of mineral elements in plants, the culture bottle must be darkened to",
+          "has_diagram": false,
+          "options": {
+            "A": "prevent algal growth in culture solution",
+            "B": "allow root growth",
+            "C": "prevent breakdown of mineral elements",
+            "D": "prevent photosynthesis in the root"
+          },
+          "correct_answer": "A",
+          "explanation": "Darkening prevents algae from growing in the nutrient solution and competing for minerals/oxygen."
+        },
+        {
+          "question_number": 37,
+          "exam_reference": "1987:Q18",
+          "question": "The vitamin which is important in the formation of the retina pigments is",
+          "has_diagram": false,
+          "options": {
+            "A": "vitamin A",
+            "B": "vitamin B",
+            "C": "vitamin C",
+            "D": "vitamin D"
+          },
+          "correct_answer": "A",
+          "explanation": "Vitamin A (retinol) forms visual purple (rhodopsin) in the retina."
+        },
+        {
+          "question_number": 38,
+          "exam_reference": "1987:Q20",
+          "question": "In the standard experiment to show that oxygen is given off during photosynthesis, sodium bicarbonate is used to",
+          "has_diagram": false,
+          "options": {
+            "A": "neutralize the acid in water",
+            "B": "supply mineral salts to water plant",
+            "C": "supply carbon dioxide for photosynthesis",
+            "D": "kill micro-organisms in water"
+          },
+          "correct_answer": "C",
+          "explanation": "NaHCO₃ dissolves and releases CO₂ for the aquatic plant."
+        },
+        {
+          "question_number": 39,
+          "exam_reference": "1988:Q39",
+          "question": "The most important substances necessary for the maintenance of life are carbon, oxygen,",
+          "has_diagram": false,
+          "options": {
+            "A": "hydrogen, soil and enzymes",
+            "B": "hydrogen, salt and water",
+            "C": "nitrogen, salt and soil",
+            "D": "nitrogen, salt and water"
+          },
+          "correct_answer": "D",
+          "explanation": "Book key: D (C, O, N, mineral salts, and water combine to form carbohydrates, proteins, and lipids)."
+        },
+        {
+          "question_number": 40,
+          "exam_reference": "1989:Q18",
+          "question": "If a healthy potted plant is continuously kept in dim light",
+          "has_diagram": false,
+          "options": {
+            "A": "the rate of respiration may equal that of photosynthesis",
+            "B": "more carbon dioxide and water are taken in",
+            "C": "respiration may be halted",
+            "D": "the volume of oxygen released increases"
+          },
+          "correct_answer": "A",
+          "explanation": "In dim light, photosynthesis slows down until it equals respiration (compensation point)."
+        },
+        {
+          "question_number": 41,
+          "exam_reference": "1989:Q21",
+          "question": "The seedlings in a rice field were found to have thin lanky growth with reddish leaves and poor root development. This is because the soil lacks",
+          "has_diagram": false,
+          "options": {
+            "A": "sulphur",
+            "B": "phosphorus",
+            "C": "potassium",
+            "D": "iron"
+          },
+          "correct_answer": "B",
+          "explanation": "Phosphorus deficiency causes reddish/purplish leaves and poor root development."
+        },
+        {
+          "question_number": 42,
+          "exam_reference": "1990:Q17",
+          "question": "The mode of nutrition in which digestion is extracellular is",
+          "has_diagram": false,
+          "options": {
+            "A": "holophytic",
+            "B": "parasitic",
+            "C": "holozoic",
+            "D": "saprophytic"
+          },
+          "correct_answer": "D",
+          "explanation": "Saprophytes secrete digestive enzymes externally onto dead organic matter and absorb the digested products."
+        },
+        {
+          "question_number": 43,
+          "exam_reference": "1990:Q18",
+          "question": "The first step in the process of photosynthesis is the",
+          "has_diagram": false,
+          "options": {
+            "A": "activation of the chlorophyll",
+            "B": "photolysis of water",
+            "C": "reduction of carbon dioxide",
+            "D": "formation of sugar"
+          },
+          "correct_answer": "A",
+          "explanation": "Light energy first energizes/activates chlorophyll, which then drives photolysis of water."
+        },
+        {
+          "question_number": 44,
+          "exam_reference": "1990:Q19",
+          "question": "Which of the following food substances will produce a brick-red colour when warmed with Benedict's solution?",
+          "has_diagram": false,
+          "options": {
+            "A": "Glucose",
+            "B": "Starch",
+            "C": "Egg white",
+            "D": "Maltose"
+          },
+          "correct_answer": "A",
+          "explanation": "Glucose is a reducing monosaccharide (maltose is also a reducing disaccharide; book key: A)."
+        },
+        {
+          "question_number": 45,
+          "exam_reference": "1990:Q25",
+          "question": "Etiolation is caused by the influence of",
+          "has_diagram": false,
+          "options": {
+            "A": "mineral salts",
+            "B": "water",
+            "C": "carbon dioxide",
+            "D": "light"
+          },
+          "correct_answer": "D",
+          "explanation": "Absence of light causes etiolation (pale, tall, spindly growth)."
+        },
+        {
+          "question_number": 46,
+          "exam_reference": "1991:Q17",
+          "question": "Which of the following is formed immediately after the first product of photosynthesis?",
+          "has_diagram": false,
+          "options": {
+            "A": "Lipid",
+            "B": "Starch",
+            "C": "Oxygen",
+            "D": "Sugar"
+          },
+          "correct_answer": "B",
+          "explanation": "Glucose (first product) is immediately converted to insoluble starch for temporary storage."
+        },
+        {
+          "question_number": 47,
+          "exam_reference": "1991:Q21",
+          "question": "The element common to protein, carbohydrate and lipid is",
+          "has_diagram": false,
+          "options": {
+            "A": "hydrogen",
+            "B": "sulphur",
+            "C": "nitrogen",
+            "D": "phosphorus"
+          },
+          "correct_answer": "A",
+          "explanation": "C, H, and O are common to all three classes."
+        },
+        {
+          "question_number": 48,
+          "exam_reference": "1992:Q14",
+          "question": "5cm³ dilute sodium hydroxide solution and 5cm³ one percent copper sulphate solution are added to a solution of food specimen. The purple colour which is observed shows the presence of",
+          "has_diagram": false,
+          "options": {
+            "A": "glucose",
+            "B": "starch",
+            "C": "fat",
+            "D": "protein"
+          },
+          "correct_answer": "D",
+          "explanation": "Biuret test confirms protein."
+        },
+        {
+          "question_number": 49,
+          "exam_reference": "1993:Q14",
+          "question": "Interveinal chlorosis is normally associated with the deficiency of",
+          "has_diagram": false,
+          "options": {
+            "A": "magnesium",
+            "B": "potassium",
+            "C": "iron",
+            "D": "calcium"
+          },
+          "correct_answer": "A",
+          "explanation": "Magnesium deficiency causes yellowing between leaf veins."
+        },
+        {
+          "question_number": 50,
+          "exam_reference": "1993:Q15",
+          "question": "Osmic acid boiled with a solution of food substance gave a black precipitate. This indicated the presence of",
+          "has_diagram": false,
+          "options": {
+            "A": "fats and oils",
+            "B": "proteins",
+            "C": "amino acids",
+            "D": "starch"
+          },
+          "correct_answer": "A",
+          "explanation": "Osmic acid turns fats and oils black on boiling."
+        },
+        {
+          "question_number": 51,
+          "exam_reference": "1993:Q34",
+          "question": "Carnivorous plants are usually found in areas",
+          "has_diagram": false,
+          "options": {
+            "A": "which are deficient in nitrate",
+            "B": "which are deficient in oxygen",
+            "C": "with low pH",
+            "D": "where insects are abundant"
+          },
+          "correct_answer": "A",
+          "explanation": "They trap insects to supplement nitrogen in nitrate-deficient soils."
+        },
+        {
+          "question_number": 52,
+          "exam_reference": "1994:Q3",
+          "question": "Green plants are distinguished from other living organisms by their ability to",
+          "has_diagram": false,
+          "options": {
+            "A": "make use of water",
+            "B": "make use of oxygen",
+            "C": "respond to sunlight",
+            "D": "manufacture their own food"
+          },
+          "correct_answer": "D",
+          "explanation": "Photosynthesis (autotrophic nutrition)."
+        },
+        {
+          "question_number": 53,
+          "exam_reference": "1994:Q13",
+          "question": "The failure of transport and respiratory systems in plants as well as the presence of reddish colour in stems and leaves result from the deficiency of",
+          "has_diagram": false,
+          "options": {
+            "A": "magnesium",
+            "B": "nitrogen",
+            "C": "potassium",
+            "D": "phosphorus"
+          },
+          "correct_answer": "D",
+          "explanation": "Phosphorus deficiency causes purplish/reddish leaves and impaired energy/respiratory metabolism."
+        },
+        {
+          "question_number": 54,
+          "exam_reference": "1994:Q38",
+          "question": "In a drought situation, plants suffer from water stress which could result in",
+          "has_diagram": false,
+          "options": {
+            "A": "reduced biochemical activities",
+            "B": "enhanced chemical activities",
+            "C": "enhanced microbial activities",
+            "D": "reduced phototropic activities"
+          },
+          "correct_answer": "A",
+          "explanation": "Water is the medium for all metabolic/biochemical reactions."
+        },
+        {
+          "question_number": 55,
+          "exam_reference": "1995:Q11",
+          "question": "2H₂O -> 4H⁺ + 4e⁻ + O₂(g). The equation above represents a part of the light stage of photosynthesis. Which of the following must be present for this reaction to occur?",
+          "has_diagram": false,
+          "options": {
+            "A": "Enzyme and light energy",
+            "B": "Carbon dioxide and light energy",
+            "C": "Light energy and chlorophyll",
+            "D": "Chlorophyll and enzyme"
+          },
+          "correct_answer": "C",
+          "explanation": "Photolysis of water requires light energy trapped by chlorophyll."
+        },
+        {
+          "question_number": 56,
+          "exam_reference": "1995:Q12",
+          "question": "In an experiment to investigate the effect of nitrogen on the growth of plants, the substrate should be a medium of",
+          "has_diagram": false,
+          "options": {
+            "A": "washed sand",
+            "B": "sawdust",
+            "C": "cow dung",
+            "D": "clay soil"
+          },
+          "correct_answer": "A",
+          "explanation": "Washed sand is inert and nutrient-free so nitrogen can be controlled accurately (book key prints C, though washed sand is the standard control medium)."
+        },
+        {
+          "question_number": 57,
+          "exam_reference": "1995:Q13",
+          "question": "Which vitamin plays an important role in blood clotting?",
+          "has_diagram": false,
+          "options": {
+            "A": "Vitamin A",
+            "B": "Vitamin K",
+            "C": "Vitamin B₁₂",
+            "D": "Vitamin C"
+          },
+          "correct_answer": "B",
+          "explanation": "Vitamin K is essential for synthesizing clotting factors (prothrombin)."
+        },
+        {
+          "question_number": 58,
+          "exam_reference": "1997:Q13",
+          "question": "Trace elements are required by plants mainly for the",
+          "has_diagram": false,
+          "options": {
+            "A": "formation of pigments and enzymes",
+            "B": "production of energy and hormones",
+            "C": "manufacture of carbohydrates",
+            "D": "manufacture of proteins"
+          },
+          "correct_answer": "A",
+          "explanation": "Trace elements act as enzyme cofactors and aid pigment formation."
+        },
+        {
+          "question_number": 59,
+          "exam_reference": "1997:Q16",
+          "question": "A food substance was treated with a few drops of Sudan III solution and a red coloration was obtained. The food contained",
+          "has_diagram": false,
+          "options": {
+            "A": "protein",
+            "B": "starch",
+            "C": "fat",
+            "D": "mineral salt"
+          },
+          "correct_answer": "C",
+          "explanation": "Sudan III tests for fats and oils."
+        },
+        {
+          "question_number": 60,
+          "exam_reference": "1997:Q18",
+          "question": "The element that is essential for the coagulation of blood is",
+          "has_diagram": false,
+          "options": {
+            "A": "potassium",
+            "B": "calcium",
+            "C": "phosphorus",
+            "D": "iron"
+          },
+          "correct_answer": "B",
+          "explanation": "Calcium ions (Ca²⁺) are essential for blood clotting."
+        },
+        {
+          "question_number": 61,
+          "exam_reference": "1998:Q12",
+          "question": "The manufacture of carbohydrates by plants takes place only in",
+          "has_diagram": false,
+          "options": {
+            "A": "the leaves",
+            "B": "the green stems",
+            "C": "chlorophyllous parts",
+            "D": "flowering plants"
+          },
+          "correct_answer": "C",
+          "explanation": "Any part containing chlorophyll (leaves, green stems, sepals) can photosynthesize."
+        },
+        {
+          "question_number": 62,
+          "exam_reference": "1998:Q13",
+          "question": "In a water culture experiment, a plant showed poor growth and yellowing of the leaves. These may be due to deficiency of",
+          "has_diagram": false,
+          "options": {
+            "A": "copper",
+            "B": "iron",
+            "C": "magnesium",
+            "D": "calcium"
+          },
+          "correct_answer": "C",
+          "explanation": "Magnesium deficiency produces pronounced chlorosis and poor growth."
+        },
+        {
+          "question_number": 63,
+          "exam_reference": "1998:Q14",
+          "question": "In Millon's test, when the reagent is added to a protein food item, a white precipitate is produced which turns",
+          "has_diagram": false,
+          "options": {
+            "A": "blue on heating",
+            "B": "yellow on heating",
+            "C": "green on heating",
+            "D": "red on heating"
+          },
+          "correct_answer": "D",
+          "explanation": "Turns brick-red on heating."
+        },
+        {
+          "question_number": 64,
+          "exam_reference": "1999:Q16",
+          "question": "The dark reaction of photosynthesis involves",
+          "has_diagram": false,
+          "options": {
+            "A": "fixation of carbon(IV) oxide to give a six-carbon sugar",
+            "B": "fixation of carbon(IV) oxide with the help of oxygen",
+            "C": "use of carbon(IV) oxide to produce glucose using ATP",
+            "D": "the fixation of carbon(IV) oxide on chlorophyll using hydrogen"
+          },
+          "correct_answer": "C",
+          "explanation": "Dark reaction (Calvin cycle) reduces CO₂ to glucose using ATP and NADPH from the light stage (book key: D/C)."
+        },
+        {
+          "question_number": 65,
+          "exam_reference": "1999:Q18",
+          "question": "The modes of nutrition in Nitrobacter, Ascaris and Homo sapiens respectively are",
+          "has_diagram": false,
+          "options": {
+            "A": "photosynthetic, parasitic and holozoic",
+            "B": "chemosynthetic, parasitic and holozoic",
+            "C": "photosynthetic, parasitic and heterophytic",
+            "D": "chemosynthetic, holophytic and holozoic"
+          },
+          "correct_answer": "B",
+          "explanation": "Nitrobacter = chemosynthetic; Ascaris = parasitic; Homo sapiens = holozoic."
+        },
+        {
+          "question_number": 66,
+          "exam_reference": "1999:Q19",
+          "question": "The richest sources of vitamin A are",
+          "has_diagram": false,
+          "options": {
+            "A": "palm oil and groundnut oil",
+            "B": "palm oil and carrots",
+            "C": "rice and groundnut oil",
+            "D": "oranges and carrots"
+          },
+          "correct_answer": "B",
+          "explanation": "Red palm oil and carrots are rich in β-carotene (precursor of vitamin A)."
+        },
+        {
+          "question_number": 67,
+          "exam_reference": "1999:Q21",
+          "question": "Yellowing of leaves is a symptom associated with deficiency of",
+          "has_diagram": false,
+          "options": {
+            "A": "iron, calcium and magnesium",
+            "B": "nitrogen, sulphur and potassium",
+            "C": "sulphur, phosphorus and iron",
+            "D": "magnesium, nitrogen and iron"
+          },
+          "correct_answer": "D",
+          "explanation": "Mg, N, and Fe are all required for chlorophyll synthesis."
+        },
+        {
+          "question_number": 68,
+          "exam_reference": "2000:Q14",
+          "question": "Use the diagram above (oxygen evolution from Elodea) to answer questions 68 and 69. The substance labelled II originates from",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634165/jamquest/questions/4356.jpg",
+          "diagram_description": "Inverted funnel over aquatic plant Elodea (III) in water (IV) with gas bubbles (II) collecting at the top of a test tube (I).",
+          "options": {
+            "A": "III only",
+            "B": "IV only",
+            "C": "I and IV",
+            "D": "III and IV"
+          },
+          "correct_answer": "A",
+          "explanation": "Gas bubbles (II) are evolved from the photosynthesizing water plant Elodea (III)."
+        },
+        {
+          "question_number": 69,
+          "exam_reference": "2000:Q15",
+          "question": "The gas occupying the space labelled I is",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634166/jamquest/questions/4357.jpg",
+          "diagram_description": "Same Elodea photosynthesis apparatus as Q68.",
+          "options": {
+            "A": "carbon(IV) oxide",
+            "B": "nitrogen",
+            "C": "hydrogen",
+            "D": "oxygen"
+          },
+          "correct_answer": "D",
+          "explanation": "Oxygen is released as a by-product of photosynthesis."
+        },
+        {
+          "question_number": 70,
+          "exam_reference": "2000:Q21",
+          "question": "The production of violet colouration, when dilute NaOH solution is added to a solution of food substance, followed by drops of 1% CuSO₄ solution while shaking indicates the presence of",
+          "has_diagram": false,
+          "options": {
+            "A": "protein",
+            "B": "carbohydrates",
+            "C": "fats",
+            "D": "reducing sugar"
+          },
+          "correct_answer": "A",
+          "explanation": "Biuret test for protein."
+        },
+        {
+          "question_number": 71,
+          "exam_reference": "2000:Q22",
+          "question": "The greatest amount of energy will be obtained by the oxidation of 100kg of",
+          "has_diagram": false,
+          "options": {
+            "A": "meat",
+            "B": "butter",
+            "C": "sugar",
+            "D": "biscuits"
+          },
+          "correct_answer": "B",
+          "explanation": "Fats (butter) yield ~twice as much energy per gram as carbohydrates or proteins."
+        },
+        {
+          "question_number": 72,
+          "exam_reference": "2001:Q8",
+          "question": "The mode of feeding in Amoeba and Hydra is",
+          "has_diagram": false,
+          "options": {
+            "A": "heterotrophic",
+            "B": "holophytic",
+            "C": "autotrophic",
+            "D": "symbiotic"
+          },
+          "correct_answer": "A",
+          "explanation": "Both ingest ready-made food (heterotrophic/holozoic)."
+        },
+        {
+          "question_number": 73,
+          "exam_reference": "2001:Q17",
+          "question": "A seedling grown in the dark is likely to be",
+          "has_diagram": false,
+          "options": {
+            "A": "etiolated",
+            "B": "dormant",
+            "C": "sturdy",
+            "D": "stunted"
+          },
+          "correct_answer": "A",
+          "explanation": "Seedlings grown without light become pale, tall, and weak (etiolated)."
+        },
+        {
+          "question_number": 74,
+          "exam_reference": "2001:Q24",
+          "question": "When specimen X is mixed with few drops of iodine solution, the appearance of a blue-black colour confirms that X is",
+          "has_diagram": false,
+          "options": {
+            "A": "galactose",
+            "B": "starch",
+            "C": "sucrose",
+            "D": "glucose"
+          },
+          "correct_answer": "B",
+          "explanation": "Iodine turns starch blue-black."
+        },
+        {
+          "question_number": 75,
+          "exam_reference": "2002:Q32",
+          "question": "Use the diagram above (leaf enclosed in conical flask with caustic soda solution) to answer questions 75 and 76. Which of the following statements is correct about the experiment?",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634167/jamquest/questions/4363.jpg",
+          "diagram_description": "Live plant with one leaf enclosed inside a conical flask containing caustic soda (NaOH) solution, supported by a retort stand.",
+          "options": {
+            "A": "The flask must be of the conical type",
+            "B": "Caustic soda can be replaced with distilled water",
+            "C": "The enclosed leaf will lose its green colour",
+            "D": "The leaves outside the flask serve as control"
+          },
+          "correct_answer": "D",
+          "explanation": "Leaves outside receive CO₂ and test positive for starch (control), while the enclosed leaf does not."
+        },
+        {
+          "question_number": 76,
+          "exam_reference": "2002:Q33",
+          "question": "The experimental set-up can be used to demonstrate that",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634168/jamquest/questions/4364.jpg",
+          "diagram_description": "Same photosynthesis CO₂ experiment diagram as Q75.",
+          "options": {
+            "A": "light is necessary for photosynthesis",
+            "B": "oxygen is necessary for photosynthesis",
+            "C": "photosynthesis occurs in the leaves of plants",
+            "D": "carbon(IV) oxide is necessary for photosynthesis"
+          },
+          "correct_answer": "D",
+          "explanation": "Caustic soda (NaOH) absorbs CO₂ inside the flask, proving CO₂ is essential for photosynthesis."
+        },
+        {
+          "question_number": 77,
+          "exam_reference": "2002:Q31",
+          "question": "The capture and digestion of insects by a pitcher plant is a special form of nutrition termed",
+          "has_diagram": false,
+          "options": {
+            "A": "autotrophic",
+            "B": "heterotrophic",
+            "C": "chemosynthetic",
+            "D": "saprophytic"
+          },
+          "correct_answer": "B",
+          "explanation": "Trapping and digesting animals is a heterotrophic (carnivorous) mode supplementing photosynthesis."
+        },
+        {
+          "question_number": 78,
+          "exam_reference": "2002:Q39",
+          "question": "A person that is obese must avoid meals containing",
+          "has_diagram": false,
+          "options": {
+            "A": "carrots and oranges",
+            "B": "margarine and butter",
+            "C": "beef and beans",
+            "D": "rice and yam"
+          },
+          "correct_answer": "B",
+          "explanation": "Margarine and butter are high in fats/calories, which worsen obesity."
+        },
+        {
+          "question_number": 79,
+          "exam_reference": "2003:Q16",
+          "question": "The dark reaction of photosynthesis involves the",
+          "has_diagram": false,
+          "options": {
+            "A": "reduction of carbon(IV) oxide to organic compounds",
+            "B": "release of oxygen and the splitting of water",
+            "C": "photolysis of water and the production of starch",
+            "D": "splitting of water into hydrogen ions"
+          },
+          "correct_answer": "A",
+          "explanation": "CO₂ is reduced to organic compounds (glucose) during the dark stage."
+        },
+        {
+          "question_number": 80,
+          "exam_reference": "2004:Q13",
+          "question": "All living cells require water because it",
+          "has_diagram": false,
+          "options": {
+            "A": "is a medium for all metabolic reactions",
+            "B": "is a medium that neutralizes acids in cells",
+            "C": "is the main source of energy for the cells",
+            "D": "prevents the development of diseases in cells"
+          },
+          "correct_answer": "A",
+          "explanation": "Water is the universal solvent and medium for cellular metabolism."
+        },
+        {
+          "question_number": 81,
+          "exam_reference": "2006:Q1",
+          "question": "Night-blindness results from a deficiency of",
+          "has_diagram": false,
+          "options": {
+            "A": "vitamin E",
+            "B": "vitamin A",
+            "C": "vitamin K",
+            "D": "vitamin C"
+          },
+          "correct_answer": "B",
+          "explanation": "Vitamin A deficiency causes night-blindness."
+        },
+        {
+          "question_number": 82,
+          "exam_reference": "2007:Q20",
+          "question": "The photosynthetic pigments include",
+          "has_diagram": false,
+          "options": {
+            "A": "chlorophyll and carotenoids",
+            "B": "chlorophyll and cytochromes",
+            "C": "melanin and haemoglobin",
+            "D": "carotenoids and haemoglobin"
+          },
+          "correct_answer": "A",
+          "explanation": "Chlorophyll (primary) and carotenoids (accessory) are photosynthetic pigments."
+        },
+        {
+          "question_number": 83,
+          "exam_reference": "2007:Q25",
+          "question": "Stunted growth and poor root development are a result of a deficiency in",
+          "has_diagram": false,
+          "options": {
+            "A": "sulphur",
+            "B": "phosphorus",
+            "C": "calcium",
+            "D": "iron"
+          },
+          "correct_answer": "C",
+          "explanation": "Calcium (and phosphorus) deficiency causes weak, stunted growth and poor root development (book key: C)."
+        },
+        {
+          "question_number": 84,
+          "exam_reference": "2008:Q15",
+          "question": "Insectivorous plants trap and kill their prey to derive",
+          "has_diagram": false,
+          "options": {
+            "A": "phosphorus",
+            "B": "calcium",
+            "C": "nitrogen",
+            "D": "zinc"
+          },
+          "correct_answer": "C",
+          "explanation": "Nitrogen."
+        },
+        {
+          "question_number": 85,
+          "exam_reference": "2009:Q15",
+          "question": "Which of the following is an example of a carnivorous plant?",
+          "has_diagram": false,
+          "options": {
+            "A": "Hydra",
+            "B": "Bladderwort",
+            "C": "Yeast",
+            "D": "Spirogyra"
+          },
+          "correct_answer": "B",
+          "explanation": "Bladderwort (Utricularia) is an aquatic carnivorous plant."
+        },
+        {
+          "question_number": 86,
+          "exam_reference": "2010:Q14",
+          "question": "Which of the following is lacking in the diet of a person with kwashiorkor?",
+          "has_diagram": false,
+          "options": {
+            "A": "Proteins",
+            "B": "Carbohydrates",
+            "C": "Minerals",
+            "D": "Vitamins"
+          },
+          "correct_answer": "A",
+          "explanation": "Proteins."
+        },
+        {
+          "question_number": 87,
+          "exam_reference": "2010:Q15",
+          "question": "The mode of nutrition of sundew and bladderwort can be described as",
+          "has_diagram": false,
+          "options": {
+            "A": "saprophytic",
+            "B": "holozoic",
+            "C": "chemosynthetic",
+            "D": "autotrophic"
+          },
+          "correct_answer": "B",
+          "explanation": "Book key: B (holozoic/heterotrophic trapping of insects, though they are also autotrophic)."
+        },
+        {
+          "question_number": 88,
+          "exam_reference": "2010:Q16",
+          "question": "When a mixture of a food substance and Benedict's solution was warmed, the solution changed from blue to brick-red. This indicates the presence of",
+          "has_diagram": false,
+          "options": {
+            "A": "fatty acid",
+            "B": "sucrose",
+            "C": "amino acid",
+            "D": "reducing sugar"
+          },
+          "correct_answer": "D",
+          "explanation": "Reducing sugar."
+        },
+        {
+          "question_number": 89,
+          "exam_reference": "2010:Q25",
+          "question": "Chemosynthetic organisms are capable of manufacturing their food from simple inorganic substances through the process of",
+          "has_diagram": false,
+          "options": {
+            "A": "denitrification",
+            "B": "reduction",
+            "C": "phosphorylation",
+            "D": "oxidation"
+          },
+          "correct_answer": "D",
+          "explanation": "Chemosynthetic bacteria obtain energy by oxidizing inorganic compounds (e.g. NH₃, NO₂⁻, Fe²⁺, H₂S)."
+        },
+        {
+          "question_number": 90,
+          "exam_reference": "2011:Q18",
+          "question": "I. Parasitism - Sundew II. Autotrophism - Amoeba III. Saprophytism - Alga IV. Heterotrophism - Agama. Which of the above modes of nutrition is correctly matched with the organism that exhibits it?",
+          "has_diagram": false,
+          "options": {
+            "A": "IV",
+            "B": "I",
+            "C": "II",
+            "D": "III"
+          },
+          "correct_answer": "A",
+          "explanation": "Agama lizard is heterotrophic (IV)."
+        },
+        {
+          "question_number": 91,
+          "exam_reference": "2012:Q15",
+          "question": "In plants, which of the following is required in minute quantities for growth?",
+          "has_diagram": false,
+          "options": {
+            "A": "Copper",
+            "B": "Potassium",
+            "C": "Phosphorus",
+            "D": "Sodium"
+          },
+          "correct_answer": "A",
+          "explanation": "Copper is a trace element (micro-nutrient)."
+        },
+        {
+          "question_number": 92,
+          "exam_reference": "2012:Q16",
+          "question": "Which of the following organisms is both parasitic and autotrophic?",
+          "has_diagram": false,
+          "options": {
+            "A": "Sundew",
+            "B": "Loranthus",
+            "C": "Rhizopus",
+            "D": "Tapeworm"
+          },
+          "correct_answer": "B",
+          "explanation": "Loranthus (mistletoe) is a green partial parasite: it photosynthesizes while tapping water/minerals from its host."
+        },
+        {
+          "question_number": 93,
+          "exam_reference": "2012:Q18",
+          "question": "Which of the following is a polysaccharide?",
+          "has_diagram": false,
+          "options": {
+            "A": "Glucose",
+            "B": "Sucrose",
+            "C": "Maltose",
+            "D": "Cellulose"
+          },
+          "correct_answer": "D",
+          "explanation": "Cellulose (along with starch, glycogen, and chitin) is a polysaccharide."
+        },
+        {
+          "question_number": 94,
+          "exam_reference": "2013:Q16",
+          "question": "During the manufacture of food by plants, which of the following organisms use energy from the sun?",
+          "has_diagram": false,
+          "options": {
+            "A": "Sulphur bacteria",
+            "B": "Nitrosomonas sp.",
+            "C": "Nitrobacter sp.",
+            "D": "Anabaena"
+          },
+          "correct_answer": "D",
+          "explanation": "Anabaena is a photosynthetic cyanobacterium; the others are chemosynthetic bacteria."
+        },
+        {
+          "question_number": 95,
+          "exam_reference": "2013:Q19",
+          "question": "Plants that have special devices for trapping and digesting insects are",
+          "has_diagram": false,
+          "options": {
+            "A": "symbiotic",
+            "B": "parasitic",
+            "C": "saprophytic",
+            "D": "carnivorous"
+          },
+          "correct_answer": "D",
+          "explanation": "Carnivorous (insectivorous) plants."
+        }
+      ]
+    },
+    {
+      "chapter": 11,
+      "title": "DIGESTIVE SYSTEM, DIGESTIVE ENZYMES, DENTITION",
+      "total_questions": 77,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "1978:Q10",
+          "question": "When proteins are broken down they also provide",
+          "has_diagram": false,
+          "options": {
+            "A": "oxygen",
+            "B": "carbohydrates",
+            "C": "energy",
+            "D": "amino acids",
+            "E": "enzymes"
+          },
+          "correct_answer": "D",
+          "explanation": "Protein hydrolysis yields amino acids."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "1978:Q40",
+          "question": "The mammalian stomach can carry out a number of processes except",
+          "has_diagram": false,
+          "options": {
+            "A": "absorption of glucose",
+            "B": "secretion of hydrochloric acid",
+            "C": "secretion of gastric juice",
+            "D": "churning of food",
+            "E": "production of trypsin"
+          },
+          "correct_answer": "E",
+          "explanation": "Trypsin is produced by the pancreas, not the stomach (note: book notes both A and E are technically not stomach functions, printing A)."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "1979:Q4",
+          "question": "Which of these is the terminal portion of the alimentary canal of a mammal?",
+          "has_diagram": false,
+          "options": {
+            "A": "Oesophagus",
+            "B": "Stomach",
+            "C": "Rectum",
+            "D": "Colon",
+            "E": "Appendix"
+          },
+          "correct_answer": "C",
+          "explanation": "The rectum is the terminal portion leading to the anus."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "1979:Q13",
+          "question": "Which of these is not an enzyme?",
+          "has_diagram": false,
+          "options": {
+            "A": "Pepsin",
+            "B": "Gastrin",
+            "C": "Amylase",
+            "D": "Chymotrypsin",
+            "E": "Trypsin"
+          },
+          "correct_answer": "B",
+          "explanation": "Gastrin is a hormone secreted by the stomach wall, not an enzyme."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "1979:Q34",
+          "question": "The digestive enzyme that coagulates proteins in milk is",
+          "has_diagram": false,
+          "options": {
+            "A": "ptyalin",
+            "B": "pepsin",
+            "C": "rennin",
+            "D": "trypsin",
+            "E": "amylase"
+          },
+          "correct_answer": "C",
+          "explanation": "Rennin curdles soluble milk protein (caseinogen) into insoluble casein."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "1979:Q50",
+          "question": "The arrangements below are steps in protein digestion: a-polypeptides, b-protein, c-amino acids, d-peptones. Which is the correct sequence?",
+          "has_diagram": false,
+          "options": {
+            "A": "a, b, c, d",
+            "B": "c, d, a, b",
+            "C": "b, c, a, d",
+            "D": "b, d, a, c",
+            "E": "b, a, c, d"
+          },
+          "correct_answer": "D",
+          "explanation": "Protein (b) -> peptones (d) -> polypeptides (a) -> amino acids (c)."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "1980:Q9",
+          "question": "Which of the following organs produces bile?",
+          "has_diagram": false,
+          "options": {
+            "A": "Gall bladder",
+            "B": "Pancreas",
+            "C": "Spleen",
+            "D": "Liver",
+            "E": "Stomach"
+          },
+          "correct_answer": "D",
+          "explanation": "Bile is produced by the liver and stored in the gall bladder."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "1980:Q15",
+          "question": "Which of the following food substances is digested in the stomach?",
+          "has_diagram": false,
+          "options": {
+            "A": "Carbohydrates",
+            "B": "Fats and oils",
+            "C": "Fats and proteins",
+            "D": "Proteins",
+            "E": "Carbohydrates and fats"
+          },
+          "correct_answer": "D",
+          "explanation": "Gastric juice contains pepsin and rennin, which digest proteins."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "1981:Q7",
+          "question": "Which of the following is the dental formula of man?",
+          "has_diagram": false,
+          "options": {
+            "A": "i 2/2, c 0/1, pm 2/2, m 3/3",
+            "B": "i 2/2, c 1/1, pm 2/0, m 3/3",
+            "C": "i 2/2, c 1/1, pm 2/2, m 3/3",
+            "D": "i 2/2, c 1/1, pm 3/3, m 2/2",
+            "E": "i 2/2, c 1/1, pm 2/2, m 3/3"
+          },
+          "correct_answer": "C",
+          "explanation": "Adult human dental formula: 2[i 2/2, c 1/1, pm 2/2, m 3/3] = 32 teeth."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "1981:Q8",
+          "question": "The kind of teeth used for tearing food materials is the",
+          "has_diagram": false,
+          "options": {
+            "A": "fang",
+            "B": "canine",
+            "C": "premolar",
+            "D": "carnassial",
+            "E": "incisor"
+          },
+          "correct_answer": "B",
+          "explanation": "Canines are sharp and pointed for seizing and tearing flesh."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "1981:Q18",
+          "question": "Milk protein is hydrolysed by",
+          "has_diagram": false,
+          "options": {
+            "A": "rennin",
+            "B": "amylase",
+            "C": "lipase",
+            "D": "lactase",
+            "E": "pepsin"
+          },
+          "correct_answer": "E",
+          "explanation": "Rennin coagulates milk protein into casein, and pepsin hydrolyzes (digests) it into peptones."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "1981:Q24",
+          "question": "All the following are digestive enzymes except",
+          "has_diagram": false,
+          "options": {
+            "A": "bile",
+            "B": "lipase",
+            "C": "maltase",
+            "D": "pepsin",
+            "E": "ptyalin"
+          },
+          "correct_answer": "A",
+          "explanation": "Bile contains bile salts for emulsifying fats, not digestive enzymes."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "1981:Q49",
+          "question": "The correct route for a piece of bread eaten by a mammal is",
+          "has_diagram": false,
+          "options": {
+            "A": "oral cavity - oesophagus - stomach - duodenum - ileum - rectum",
+            "B": "oral cavity - stomach - oesophagus - duodenum - ileum - rectum",
+            "C": "oral cavity - oesophagus - duodenum - stomach - ileum - rectum",
+            "D": "oral cavity - oesophagus - ileum - stomach - duodenum - rectum",
+            "E": "oral cavity - oesophagus - stomach - ileum - duodenum - rectum"
+          },
+          "correct_answer": "A",
+          "explanation": "Mouth -> oesophagus -> stomach -> duodenum -> ileum -> colon -> rectum."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "1982:Q22",
+          "question": "In the enzyme reaction: starch --(amylase)--> sugar, starch is referred to as the",
+          "has_diagram": false,
+          "options": {
+            "A": "substrate",
+            "B": "product",
+            "C": "enzyme",
+            "D": "enzyme-substrate complex",
+            "E": "reaction mixture"
+          },
+          "correct_answer": "A",
+          "explanation": "The substance acted upon by an enzyme is called the substrate."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "1982:Q39",
+          "question": "If the gall bladder of a man is removed by surgery, which of the following processes will be most seriously affected?",
+          "has_diagram": false,
+          "options": {
+            "A": "Digestion of fats and oil",
+            "B": "Formation of urea",
+            "C": "Digestion of starch",
+            "D": "Conversion of proteins",
+            "E": "Storage and release of urine"
+          },
+          "correct_answer": "A",
+          "explanation": "Bile stored in the gall bladder emulsifies fats and oils for lipase digestion."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "1982:Q43",
+          "question": "The mammalian pancreas is involved with the",
+          "has_diagram": false,
+          "options": {
+            "A": "digestion of food only",
+            "B": "digestion and absorption of food",
+            "C": "digestion of food and regulation of blood sugar",
+            "D": "digestion of food, production of hormones and the regulation of blood sugar",
+            "E": "digestion of food, and the production of insulin"
+          },
+          "correct_answer": "D",
+          "explanation": "The pancreas produces pancreatic digestive enzymes and hormones (insulin/glucagon) that regulate blood sugar."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "1983:Q29",
+          "question": "The dental formula i 3/3, c 1/1, pm 4/4, m 2/3 = 42 represents that of a",
+          "has_diagram": false,
+          "options": {
+            "A": "rabbit",
+            "B": "full grown man",
+            "C": "young child",
+            "D": "dog",
+            "E": "sheep"
+          },
+          "correct_answer": "D",
+          "explanation": "42 teeth with 3/3 incisors and 4/4 premolars is the dental formula of a dog."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "1983:Q46",
+          "question": "Which of the following statements about the dentition of man is INCORRECT? Man has",
+          "has_diagram": false,
+          "options": {
+            "A": "more molars than incisors",
+            "B": "no diastema",
+            "C": "the same number of teeth on upper and lower jaws",
+            "D": "a total of thirty-two teeth",
+            "E": "a total of six molars"
+          },
+          "correct_answer": "E",
+          "explanation": "Adult humans have 12 molars (6 upper + 6 lower), not 6."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "1984:Q1",
+          "question": "The mouthparts of the housefly are adapted for",
+          "has_diagram": false,
+          "options": {
+            "A": "lapping and sponging",
+            "B": "sucking and chewing",
+            "C": "piercing and sucking",
+            "D": "chewing and lapping",
+            "E": "biting and chewing"
+          },
+          "correct_answer": "A",
+          "explanation": "Houseflies have a sponging/lapping proboscis."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "1984:Q13",
+          "question": "Which of the following statements is NOT true of enzymes? They",
+          "has_diagram": false,
+          "options": {
+            "A": "are proteins",
+            "B": "need cofactors to activate them",
+            "C": "are sensitive to hydrogen ion concentration",
+            "D": "are specific in action",
+            "E": "can withstand high temperatures"
+          },
+          "correct_answer": "E",
+          "explanation": "Being proteins, enzymes are denatured by high temperatures."
+        },
+        {
+          "question_number": 21,
+          "exam_reference": "1984:Q17",
+          "question": "Pepsin is a digestive enzyme which breaks",
+          "has_diagram": false,
+          "options": {
+            "A": "cellulose into glucose molecules",
+            "B": "carbohydrates into simple sugars",
+            "C": "protein into peptones",
+            "D": "fats into glycerol and fatty acids",
+            "E": "sucrose into glucose and fructose"
+          },
+          "correct_answer": "C",
+          "explanation": "Pepsin breaks down proteins into proteoses and peptones in the stomach."
+        },
+        {
+          "question_number": 22,
+          "exam_reference": "1984:Q22",
+          "question": "The removal of a man's pancreas by surgical operation can affect the digestion of",
+          "has_diagram": false,
+          "options": {
+            "A": "starch",
+            "B": "starch, protein and fats",
+            "C": "oils and fats",
+            "D": "proteins",
+            "E": "carbohydrate and fats"
+          },
+          "correct_answer": "B",
+          "explanation": "Pancreatic juice contains amylase (starch), trypsin (protein), and lipase (fats)."
+        },
+        {
+          "question_number": 23,
+          "exam_reference": "1984:Q36",
+          "question": "The presence of diastema in the jawbone indicates that the mammal lacks the teeth suitable for",
+          "has_diagram": false,
+          "options": {
+            "A": "tearing",
+            "B": "chewing",
+            "C": "cutting",
+            "D": "chewing and tearing",
+            "E": "cutting and grinding"
+          },
+          "correct_answer": "A",
+          "explanation": "Diastema is the toothless gap in herbivores where canines (for tearing flesh) are absent."
+        },
+        {
+          "question_number": 24,
+          "exam_reference": "1985:Q14",
+          "question": "Which of the following represents the sequence of protein hydrolysis? 1. Polypeptides 2. Amino acids 3. Proteins 4. Peptones",
+          "has_diagram": false,
+          "options": {
+            "A": "3-1-2-4",
+            "B": "3-2-4-1",
+            "C": "3-4-2-1",
+            "D": "3-4-1-2",
+            "E": "3-1-4-2"
+          },
+          "correct_answer": "D",
+          "explanation": "Proteins (3) -> Peptones (4) -> Polypeptides (1) -> Amino acids (2)."
+        },
+        {
+          "question_number": 25,
+          "exam_reference": "1985:Q17",
+          "question": "Partially digested food ready to leave the stomach is referred to as",
+          "has_diagram": false,
+          "options": {
+            "A": "chyme",
+            "B": "curd",
+            "C": "glycogen",
+            "D": "paste",
+            "E": "roughage"
+          },
+          "correct_answer": "A",
+          "explanation": "Chyme leaves the stomach into the duodenum (where it becomes chyle)."
+        },
+        {
+          "question_number": 26,
+          "exam_reference": "1986:Q21",
+          "question": "The three important organs that are situated close to the stomach are",
+          "has_diagram": false,
+          "options": {
+            "A": "kidney, liver and gall bladder",
+            "B": "pancreas, liver and kidney",
+            "C": "liver, kidney and spleen",
+            "D": "gall bladder, pancreas and spleen"
+          },
+          "correct_answer": "D",
+          "explanation": "Gall bladder, pancreas, and spleen lie immediately adjacent to the stomach."
+        },
+        {
+          "question_number": 27,
+          "exam_reference": "1986:Q22",
+          "question": "Evidence that a tooth is a living part of the mammalian body can be found within the",
+          "has_diagram": false,
+          "options": {
+            "A": "gum",
+            "B": "pulp cavity",
+            "C": "cement",
+            "D": "enamel"
+          },
+          "correct_answer": "B",
+          "explanation": "The pulp cavity contains living blood capillaries and sensory nerve endings."
+        },
+        {
+          "question_number": 28,
+          "exam_reference": "1987:Q19",
+          "question": "Which of the following lists of organs is directly involved in nutrition?",
+          "has_diagram": false,
+          "options": {
+            "A": "Oesophagus, bronchus, stomach, pancreas and anus",
+            "B": "Spleen, pharynx, duodenum, jejunum and rectum",
+            "C": "Teeth, oesophagus, ileum, lungs and large intestine",
+            "D": "Salivary gland, liver, stomach, villi and colon"
+          },
+          "correct_answer": "D",
+          "explanation": "All five structures in D are part of the digestive/nutritive system (A has bronchus, B has spleen, C has lungs)."
+        },
+        {
+          "question_number": 29,
+          "exam_reference": "1988:Q18",
+          "question": "If an animal has diastema, it would NOT possess",
+          "has_diagram": false,
+          "options": {
+            "A": "incisors",
+            "B": "canines",
+            "C": "premolars",
+            "D": "molars"
+          },
+          "correct_answer": "B",
+          "explanation": "Canines are absent in herbivores with a diastema."
+        },
+        {
+          "question_number": 30,
+          "exam_reference": "1988:Q19",
+          "question": "If the gall bladder of a mammal is damaged, which of the following will be most seriously affected?",
+          "has_diagram": false,
+          "options": {
+            "A": "Glycolysis",
+            "B": "Digestion of starch",
+            "C": "Digestion of fats and oils",
+            "D": "Digestion of proteins"
+          },
+          "correct_answer": "C",
+          "explanation": "Bile emulsifies fats and oils."
+        },
+        {
+          "question_number": 31,
+          "exam_reference": "1988:Q20",
+          "question": "Which of the following will be first digested if ingested at the same time?",
+          "has_diagram": false,
+          "options": {
+            "A": "Cooked beans",
+            "B": "Cooked rice",
+            "C": "Cod liver oil",
+            "D": "Roasted beef"
+          },
+          "correct_answer": "B",
+          "explanation": "Cooked rice (starch) begins digestion immediately in the mouth by salivary amylase (ptyalin)."
+        },
+        {
+          "question_number": 32,
+          "exam_reference": "1989:Q16",
+          "question": "Use the diagram above (four types of teeth) to answer questions 32 and 33. Which of the structures is the molar?",
+          "has_diagram": true,
+          "diagram_description": "Four mammalian teeth labelled 1 (molar with 3 roots), 2 (premolar), 3 (canine), 4 (incisor).",
+          "options": {
+            "A": "1",
+            "B": "2",
+            "C": "3",
+            "D": "4"
+          },
+          "correct_answer": "A",
+          "explanation": "1 is the molar (broad crown, multiple roots)."
+        },
+        {
+          "question_number": 33,
+          "exam_reference": "1989:Q17",
+          "question": "What is the function of 3?",
+          "has_diagram": true,
+          "diagram_description": "Same four teeth diagram as Q32 (3: canine).",
+          "options": {
+            "A": "Cutting off large pieces of food",
+            "B": "Seizure and tearing of prey",
+            "C": "Grinding of food",
+            "D": "Tearing of flesh only"
+          },
+          "correct_answer": "B",
+          "explanation": "Canines (3) are used for seizing and tearing prey."
+        },
+        {
+          "question_number": 34,
+          "exam_reference": "1989:Q19",
+          "question": "The pancreatic juice contains the enzymes amylopsin,",
+          "has_diagram": false,
+          "options": {
+            "A": "pepsin and trypsinogen",
+            "B": "rennin and steapsin",
+            "C": "steapsin and trypsinogen",
+            "D": "steapsin and ptyalin"
+          },
+          "correct_answer": "C",
+          "explanation": "Pancreatic juice contains amylopsin (amylase), steapsin (lipase), and trypsinogen."
+        },
+        {
+          "question_number": 35,
+          "exam_reference": "1990:Q20",
+          "question": "The organ which secretes digestive enzymes as well as hormones is the",
+          "has_diagram": false,
+          "options": {
+            "A": "liver",
+            "B": "salivary gland",
+            "C": "pancreas",
+            "D": "spleen"
+          },
+          "correct_answer": "C",
+          "explanation": "Pancreas."
+        },
+        {
+          "question_number": 36,
+          "exam_reference": "1990:Q21",
+          "question": "The villus in the small intestine is significant because it",
+          "has_diagram": false,
+          "options": {
+            "A": "increases the surface area for absorption",
+            "B": "increases the surface area for digestion",
+            "C": "assists in mixing digested food",
+            "D": "assists in filtering undigested food"
+          },
+          "correct_answer": "A",
+          "explanation": "Villi vastly increase the internal absorptive surface area of the ileum."
+        },
+        {
+          "question_number": 37,
+          "exam_reference": "1991:Q18",
+          "question": "Use the figure above (Dissection showing the Abdominal Cavity of a rat) to answer questions 37 and 38. In the digestive system, absorption of nutrients into the blood takes place in the part labelled",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634170/jamquest/questions/4420.jpg",
+          "diagram_description": "Dissection of rat abdominal cavity with numbered organs 1–6 (3: small intestine/ileum, 4: pancreas).",
+          "options": {
+            "A": "1",
+            "B": "2",
+            "C": "3",
+            "D": "4"
+          },
+          "correct_answer": "C",
+          "explanation": "3 is the small intestine (ileum), the main site of nutrient absorption."
+        },
+        {
+          "question_number": 38,
+          "exam_reference": "1991:Q19",
+          "question": "The gland which produces trypsin, amylase and lipase is labelled",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634171/jamquest/questions/4421.jpg",
+          "diagram_description": "Same rat abdominal cavity dissection as Q37.",
+          "options": {
+            "A": "6",
+            "B": "4",
+            "C": "2",
+            "D": "1"
+          },
+          "correct_answer": "B",
+          "explanation": "4 is the pancreas nestled in the duodenal loop."
+        },
+        {
+          "question_number": 39,
+          "exam_reference": "1991:Q20",
+          "question": "One of the accessory organs of the digestive system is the",
+          "has_diagram": false,
+          "options": {
+            "A": "kidney",
+            "B": "spleen",
+            "C": "liver",
+            "D": "lung"
+          },
+          "correct_answer": "C",
+          "explanation": "Liver, gall bladder, pancreas, and salivary glands are accessory digestive organs."
+        },
+        {
+          "question_number": 40,
+          "exam_reference": "1991:Q22",
+          "question": "The crown of the mammalian tooth is covered with",
+          "has_diagram": false,
+          "options": {
+            "A": "cement",
+            "B": "dentine",
+            "C": "caries",
+            "D": "enamel"
+          },
+          "correct_answer": "D",
+          "explanation": "Hard, non-living enamel covers the crown of the tooth."
+        },
+        {
+          "question_number": 41,
+          "exam_reference": "1992:Q22",
+          "question": "Which enzymes are contained in the pancreatic juice?",
+          "has_diagram": false,
+          "options": {
+            "A": "Ptyalin, lipase and pepsin",
+            "B": "Maltase, erepsin and trypsin",
+            "C": "Rennin, sucrase and lipase",
+            "D": "Amylase, lipase and trypsin"
+          },
+          "correct_answer": "D",
+          "explanation": "Pancreatic amylase, lipase, and trypsin."
+        },
+        {
+          "question_number": 42,
+          "exam_reference": "1993:Q16",
+          "question": "Use the figure above (herbivore lower jaw) to answer questions 42 and 43. Which of the labelled parts is the diastema?",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634172/jamquest/questions/4425.jpg",
+          "diagram_description": "Lower jaw of a sheep showing incisors, diastema (3), and premolars/molars.",
+          "options": {
+            "A": "2",
+            "B": "3",
+            "C": "4",
+            "D": "6"
+          },
+          "correct_answer": "B",
+          "explanation": "3 is the diastema (toothless gap)."
+        },
+        {
+          "question_number": 43,
+          "exam_reference": "1993:Q17",
+          "question": "The lower jaw is typical of a",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634173/jamquest/questions/4426.jpg",
+          "diagram_description": "Same herbivore lower jaw diagram as Q42.",
+          "options": {
+            "A": "sheep",
+            "B": "rabbit",
+            "C": "dog",
+            "D": "cat"
+          },
+          "correct_answer": "A",
+          "explanation": "Sheep (ruminant herbivore)."
+        },
+        {
+          "question_number": 44,
+          "exam_reference": "1993:Q18",
+          "question": "The end products of the digestion of fats and oils in mammals are",
+          "has_diagram": false,
+          "options": {
+            "A": "maltose and fatty acids",
+            "B": "amino acids and glucose",
+            "C": "fatty acids and fructose",
+            "D": "fatty acids and glycerin"
+          },
+          "correct_answer": "D",
+          "explanation": "Fats/oils -> fatty acids and glycerol (glycerin)."
+        },
+        {
+          "question_number": 45,
+          "exam_reference": "1994:Q14",
+          "question": "The dental formula i 3/3, c 1/1, pm 4/4, m 2/3 is that of a",
+          "has_diagram": false,
+          "options": {
+            "A": "goat",
+            "B": "rabbit",
+            "C": "man",
+            "D": "dog"
+          },
+          "correct_answer": "D",
+          "explanation": "See Q17. Dog."
+        },
+        {
+          "question_number": 46,
+          "exam_reference": "1994:Q16",
+          "question": "The activity of ptyalin is likely to decrease with an increase in the concentration of",
+          "has_diagram": false,
+          "options": {
+            "A": "oxygen",
+            "B": "starch",
+            "C": "protein",
+            "D": "acid"
+          },
+          "correct_answer": "D",
+          "explanation": "Ptyalin works best in slightly alkaline/neutral pH and is inactivated by stomach acid (HCl)."
+        },
+        {
+          "question_number": 47,
+          "exam_reference": "1997:Q12",
+          "question": "The part of the stomach nearer the gullet is called the",
+          "has_diagram": false,
+          "options": {
+            "A": "epiglottis",
+            "B": "cardiac sphincter",
+            "C": "duodenum",
+            "D": "pyloric sphincter"
+          },
+          "correct_answer": "B",
+          "explanation": "The cardiac sphincter guards the entry from the gullet into the stomach."
+        },
+        {
+          "question_number": 48,
+          "exam_reference": "1997:Q14",
+          "question": "Use the diagram above (vertical section of a tooth) to answer questions 48 and 49. The part that is similar to bone is labelled",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634174/jamquest/questions/4431.jpg",
+          "diagram_description": "Vertical section of a mammalian tooth with labels I (enamel), II (dentine), III (gum), IV (pulp cavity).",
+          "options": {
+            "A": "IV",
+            "B": "III",
+            "C": "II",
+            "D": "I"
+          },
+          "correct_answer": "C",
+          "explanation": "II is dentine, which is a bone-like tissue."
+        },
+        {
+          "question_number": 49,
+          "exam_reference": "1997:Q15",
+          "question": "The parts labelled I and II constitute the",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634176/jamquest/questions/4432.jpg",
+          "diagram_description": "Same tooth section diagram as Q48.",
+          "options": {
+            "A": "crown",
+            "B": "neck",
+            "C": "root",
+            "D": "gum"
+          },
+          "correct_answer": "A",
+          "explanation": "Enamel (I) and upper dentine (II) above the gum form the crown."
+        },
+        {
+          "question_number": 50,
+          "exam_reference": "1998:Q44",
+          "question": "The group of insects that have mouthparts adapted for both piercing and sucking is",
+          "has_diagram": false,
+          "options": {
+            "A": "cockroaches, aphids and mosquitoes",
+            "B": "aphids, houseflies and moths",
+            "C": "mosquitoes, tsetse flies and aphids",
+            "D": "aphids, beetles and grasshoppers"
+          },
+          "correct_answer": "C",
+          "explanation": "Mosquitoes, tsetse flies, and aphids all have piercing and sucking mouthparts."
+        },
+        {
+          "question_number": 51,
+          "exam_reference": "2000:Q18",
+          "question": "The enzyme invertase will hydrolyze sucrose to give",
+          "has_diagram": false,
+          "options": {
+            "A": "maltose and glucose",
+            "B": "glycerol and fatty acid",
+            "C": "glucose and fructose",
+            "D": "mannose and galactose"
+          },
+          "correct_answer": "C",
+          "explanation": "Sucrose -> glucose + fructose."
+        },
+        {
+          "question_number": 52,
+          "exam_reference": "2002:Q23",
+          "question": "The carnassial teeth of a carnivorous animal consist of the",
+          "has_diagram": false,
+          "options": {
+            "A": "last upper premolar and the first lower molar",
+            "B": "last upper molar and the last lower molar",
+            "C": "first upper premolar and the first lower molar",
+            "D": "first upper molar and the first lower molar"
+          },
+          "correct_answer": "A",
+          "explanation": "Last upper premolar (LUP) and first lower molar (FLM) shear flesh and crush bone."
+        },
+        {
+          "question_number": 53,
+          "exam_reference": "2002:Q28",
+          "question": "Examples of organisms in which extracellular digestion occurs are",
+          "has_diagram": false,
+          "options": {
+            "A": "Fungus, Loranthus and housefly",
+            "B": "Rhizopus, sponges and earthworm",
+            "C": "Roundworm, tapeworm and Hydra",
+            "D": "Rhizopus, housefly and Hydra"
+          },
+          "correct_answer": "D",
+          "explanation": "Rhizopus, housefly (saliva onto solid food), and Hydra (in enteron) perform extracellular digestion."
+        },
+        {
+          "question_number": 54,
+          "exam_reference": "2002:Q37",
+          "question": "The organ located within the duodenal loop in the mammal is the",
+          "has_diagram": false,
+          "options": {
+            "A": "spleen",
+            "B": "pancreas",
+            "C": "liver",
+            "D": "gall bladder"
+          },
+          "correct_answer": "B",
+          "explanation": "The pancreas lies inside the U-shaped loop of the duodenum."
+        },
+        {
+          "question_number": 55,
+          "exam_reference": "2003:Q20",
+          "question": "The part of the mammalian digestive system where absorption of nutrients takes place is the",
+          "has_diagram": false,
+          "options": {
+            "A": "ileum",
+            "B": "colon",
+            "C": "oesophagus",
+            "D": "duodenum"
+          },
+          "correct_answer": "A",
+          "explanation": "Ileum (lined with villi)."
+        },
+        {
+          "question_number": 56,
+          "exam_reference": "2003:Q44",
+          "question": "An insect with a mandibulate mouthpart will obtain its food by",
+          "has_diagram": false,
+          "options": {
+            "A": "biting and chewing",
+            "B": "chewing and sucking",
+            "C": "chewing",
+            "D": "sucking"
+          },
+          "correct_answer": "A",
+          "explanation": "Mandibulate insects (grasshoppers, cockroaches) bite and chew."
+        },
+        {
+          "question_number": 57,
+          "exam_reference": "2004:Q12",
+          "question": "The gall bladder of a mammal has a duct connected to the",
+          "has_diagram": false,
+          "options": {
+            "A": "liver",
+            "B": "duodenum",
+            "C": "small intestine",
+            "D": "pancreas"
+          },
+          "correct_answer": "B",
+          "explanation": "The bile duct empties bile into the duodenum."
+        },
+        {
+          "question_number": 58,
+          "exam_reference": "2004:Q14",
+          "question": "The breakdown of fats and oils into simpler absorbable compounds is catalyzed by the group of enzymes called",
+          "has_diagram": false,
+          "options": {
+            "A": "lipases",
+            "B": "hydrolases",
+            "C": "amylases",
+            "D": "peptidases"
+          },
+          "correct_answer": "A",
+          "explanation": "Lipases digest lipids (fats and oils)."
+        },
+        {
+          "question_number": 59,
+          "exam_reference": "2004:Q48",
+          "question": "Rodents gnaw on food with their",
+          "has_diagram": false,
+          "options": {
+            "A": "molar teeth",
+            "B": "strong jaws",
+            "C": "flat-ridged teeth",
+            "D": "chisel-like front teeth"
+          },
+          "correct_answer": "D",
+          "explanation": "Chisel-like incisors grow continuously for gnawing."
+        },
+        {
+          "question_number": 60,
+          "exam_reference": "2005:Q15",
+          "question": "Use the diagram above to answer questions 60 and 61. The part labelled IV represents the",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634177/jamquest/questions/4443.jpg",
+          "diagram_description": "Digestive organs diagram showing liver (I), gall bladder (II), pancreas (III), and duodenum (IV).",
+          "options": {
+            "A": "colon",
+            "B": "ileum",
+            "C": "caecum",
+            "D": "duodenum"
+          },
+          "correct_answer": "D",
+          "explanation": "IV is the duodenum (first part of the small intestine)."
+        },
+        {
+          "question_number": 61,
+          "exam_reference": "2005:Q16",
+          "question": "The bile is stored in the part labelled",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634178/jamquest/questions/4444.jpg",
+          "diagram_description": "Same digestive organs diagram as Q60.",
+          "options": {
+            "A": "I",
+            "B": "II",
+            "C": "III",
+            "D": "IV"
+          },
+          "correct_answer": "B",
+          "explanation": "II is the gall bladder."
+        },
+        {
+          "question_number": 62,
+          "exam_reference": "2007:Q26",
+          "question": "The pancreas secretes enzymes for the digestion of",
+          "has_diagram": false,
+          "options": {
+            "A": "fats, proteins and carbohydrates",
+            "B": "fats, vitamins and cellulose",
+            "C": "fats, carbohydrates and vitamins",
+            "D": "proteins, cellulose and minerals"
+          },
+          "correct_answer": "A",
+          "explanation": "Lipase (fats), trypsin (proteins), and amylase (carbohydrates)."
+        },
+        {
+          "question_number": 63,
+          "exam_reference": "2008:Q14",
+          "question": "The order of passage of food in the digestive system is",
+          "has_diagram": false,
+          "options": {
+            "A": "ileum - caecum - large intestine - rectum",
+            "B": "ileum - colon - caecum - rectum",
+            "C": "large intestine - ileum - rectum",
+            "D": "colon - caecum - ileum - rectum"
+          },
+          "correct_answer": "A",
+          "explanation": "Ileum -> caecum -> colon (large intestine) -> rectum."
+        },
+        {
+          "question_number": 64,
+          "exam_reference": "2008:Q18",
+          "question": "In the alimentary system of a bird, the function of teeth is carried out by the",
+          "has_diagram": false,
+          "options": {
+            "A": "crop",
+            "B": "beak",
+            "C": "gizzard",
+            "D": "tongue"
+          },
+          "correct_answer": "C",
+          "explanation": "The muscular gizzard containing grit/small stones grinds food."
+        },
+        {
+          "question_number": 65,
+          "exam_reference": "2009:Q12",
+          "question": "Chewing the cud is an adaptation peculiar to",
+          "has_diagram": false,
+          "options": {
+            "A": "herbivores",
+            "B": "omnivores",
+            "C": "rodents",
+            "D": "ruminants"
+          },
+          "correct_answer": "D",
+          "explanation": "Ruminants (e.g. cow, sheep, goat) have four-chambered stomachs and chew the cud."
+        },
+        {
+          "question_number": 66,
+          "exam_reference": "2009:Q16",
+          "question": "Use the diagram above to answer questions 66 and 67. Emulsification of fats takes place in the part labelled",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634181/jamquest/questions/4449.jpg",
+          "diagram_description": "Human upper digestive tract diagram with labels I (gall bladder), II, III (stomach), IV (duodenum).",
+          "options": {
+            "A": "I",
+            "B": "II",
+            "C": "III",
+            "D": "IV"
+          },
+          "correct_answer": "D",
+          "explanation": "Bile from the gall bladder (I) emulsifies fats in the duodenum (IV)."
+        },
+        {
+          "question_number": 67,
+          "exam_reference": "2009:Q17",
+          "question": "The content of the part labelled III is usually",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634185/jamquest/questions/4450.jpg",
+          "diagram_description": "Same digestive tract diagram as Q66.",
+          "options": {
+            "A": "neutral",
+            "B": "alkaline",
+            "C": "acidic",
+            "D": "saline"
+          },
+          "correct_answer": "C",
+          "explanation": "III is the stomach, which secretes hydrochloric acid (acidic pH)."
+        },
+        {
+          "question_number": 68,
+          "exam_reference": "2009:Q18",
+          "question": "The part of the alimentary system of a bird where food is ground into small particles is the",
+          "has_diagram": false,
+          "options": {
+            "A": "cloaca",
+            "B": "stomach",
+            "C": "crop",
+            "D": "gizzard"
+          },
+          "correct_answer": "D",
+          "explanation": "Gizzard."
+        },
+        {
+          "question_number": 69,
+          "exam_reference": "2010:Q26",
+          "question": "The part of the human gut that has an acidic content is the",
+          "has_diagram": false,
+          "options": {
+            "A": "duodenum",
+            "B": "ileum",
+            "C": "colon",
+            "D": "stomach"
+          },
+          "correct_answer": "D",
+          "explanation": "Stomach."
+        },
+        {
+          "question_number": 70,
+          "exam_reference": "2011:Q14",
+          "question": "The conversion of a nutrient into a molecule in the body of a consumer is referred to as",
+          "has_diagram": false,
+          "options": {
+            "A": "absorption",
+            "B": "inhibition",
+            "C": "digestion",
+            "D": "assimilation"
+          },
+          "correct_answer": "D",
+          "explanation": "Assimilation is the incorporation of absorbed nutrients into body tissues/molecules."
+        },
+        {
+          "question_number": 71,
+          "exam_reference": "2011:Q19",
+          "question": "Use the information below to answer questions 71 and 72: I. Test tube containing cane sugar and water II. Test tube containing cane sugar and dilute acid III. Test tube containing cane sugar and its degrading enzyme. In which of the test tubes will glucose be detected after complete hydrolysis?",
+          "has_diagram": false,
+          "options": {
+            "A": "I only",
+            "B": "I, II and III",
+            "C": "I and II only",
+            "D": "II and III only"
+          },
+          "correct_answer": "D",
+          "explanation": "Both dilute acid (II) and sucrase enzyme (III) hydrolyze cane sugar (sucrose) into glucose and fructose."
+        },
+        {
+          "question_number": 72,
+          "exam_reference": "2011:Q20",
+          "question": "The enzyme involved in the hydrolysis is",
+          "has_diagram": false,
+          "options": {
+            "A": "sucrase",
+            "B": "maltase",
+            "C": "rennin",
+            "D": "erepsin"
+          },
+          "correct_answer": "A",
+          "explanation": "Sucrase (invertase) hydrolyzes sucrose."
+        },
+        {
+          "question_number": 73,
+          "exam_reference": "2011:Q30",
+          "question": "An example of a filter-feeding animal is",
+          "has_diagram": false,
+          "options": {
+            "A": "whale",
+            "B": "mosquito",
+            "C": "shark",
+            "D": "butterfly"
+          },
+          "correct_answer": "A",
+          "explanation": "Baleen whales (and oysters, flamingoes, mosquito larvae) are filter feeders."
+        },
+        {
+          "question_number": 74,
+          "exam_reference": "2012:Q17",
+          "question": "A function of the hydrochloric acid produced in the human stomach during digestion is to",
+          "has_diagram": false,
+          "options": {
+            "A": "neutralize the effect of bile",
+            "B": "coagulate milk protein and emulsify fats",
+            "C": "stop the action of ptyalin",
+            "D": "break up food into smaller particles"
+          },
+          "correct_answer": "C",
+          "explanation": "HCl stops ptyalin action, kills bacteria, and provides acidic pH for pepsin."
+        },
+        {
+          "question_number": 75,
+          "exam_reference": "2013:Q2",
+          "question": "The process in which complex substances are broken down into simpler ones is referred to as",
+          "has_diagram": false,
+          "options": {
+            "A": "catabolism",
+            "B": "metabolism",
+            "C": "tropism",
+            "D": "anabolism"
+          },
+          "correct_answer": "A",
+          "explanation": "Catabolism (e.g. digestion and respiration)."
+        },
+        {
+          "question_number": 76,
+          "exam_reference": "2013:Q18",
+          "question": "The enzyme that is present in the saliva is",
+          "has_diagram": false,
+          "options": {
+            "A": "lipase",
+            "B": "pepsin",
+            "C": "ptyalin",
+            "D": "rennin"
+          },
+          "correct_answer": "C",
+          "explanation": "Salivary amylase (ptyalin)."
+        },
+        {
+          "question_number": 77,
+          "exam_reference": "2014:Q14",
+          "question": "i 0/3, c 0/1, pm 3/3, m 3/3 [or i 2/1, c 0/0, pm 3/2, m 3/3]. The dental formula above represents that of",
+          "has_diagram": false,
+          "options": {
+            "A": "an omnivore",
+            "B": "a detritus feeder",
+            "C": "a carnivore",
+            "D": "a herbivore"
+          },
+          "correct_answer": "D",
+          "explanation": "Absence of upper incisors/canines indicates a herbivore."
+        }
+      ]
+    },
+    {
+      "chapter": 12,
+      "title": "SUPPORTING TISSUES, MUSCULOSKELETAL SYSTEM, MOVEMENT",
+      "total_questions": 56,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "1978:Q4",
+          "question": "One of the functions of the xylem is",
+          "has_diagram": false,
+          "options": {
+            "A": "strengthening the stem",
+            "B": "manufacturing food",
+            "C": "reducing loss of water",
+            "D": "conducting manufactured food",
+            "E": "storing unused sugar"
+          },
+          "correct_answer": "A",
+          "explanation": "Lignified xylem (wood) strengthens/supports the stem in addition to conducting water and mineral salts."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "1978:Q6",
+          "question": "The cilia in Paramecium are used for",
+          "has_diagram": false,
+          "options": {
+            "A": "respiring",
+            "B": "locomotion",
+            "C": "protection",
+            "D": "regulating food intake",
+            "E": "excretion"
+          },
+          "correct_answer": "B",
+          "explanation": "Cilia beat rhythmically to propel Paramecium through water (locomotion)."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "1978:Q9",
+          "question": "Which of these skeletons is most appropriate to the cockroach?",
+          "has_diagram": false,
+          "options": {
+            "A": "Hydrostatic skeleton",
+            "B": "Exoskeleton",
+            "C": "Endoskeleton",
+            "D": "Cartilaginous skeleton",
+            "E": "Bony skeleton"
+          },
+          "correct_answer": "B",
+          "explanation": "Cockroaches (arthropods) have a chitinous exoskeleton."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "1978:Q30",
+          "question": "Which of these is not associated with the movement of toad, reptile or birds?",
+          "has_diagram": false,
+          "options": {
+            "A": "Hopping",
+            "B": "Bopping",
+            "C": "Flapping",
+            "D": "Gliding",
+            "E": "Pecking"
+          },
+          "correct_answer": "E",
+          "explanation": "Pecking is a feeding action in birds, not a mode of locomotion."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "1979:Q3",
+          "question": "Which of these tissues serves the function of support and water conduction?",
+          "has_diagram": false,
+          "options": {
+            "A": "Parenchyma",
+            "B": "Collenchyma",
+            "C": "Sclerenchyma",
+            "D": "Xylem",
+            "E": "Phloem"
+          },
+          "correct_answer": "D",
+          "explanation": "Xylem conducts water/mineral salts and provides mechanical support."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "1979:Q8",
+          "question": "Which of the following is characteristic of the axis vertebra?",
+          "has_diagram": false,
+          "options": {
+            "A": "Odontoid process",
+            "B": "Anterior zygapophysis",
+            "C": "Posterior zygapophysis",
+            "D": "Lateral spine",
+            "E": "Centrum"
+          },
+          "correct_answer": "A",
+          "explanation": "The odontoid process projects forward from the centrum of the axis vertebra."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "1980:Q14",
+          "question": "The joint between the atlas and axis vertebrae allows for",
+          "has_diagram": false,
+          "options": {
+            "A": "rotary movements only",
+            "B": "up and down or nodding movements only",
+            "C": "rotatory and nodding movements",
+            "D": "no movement at all",
+            "E": "slight movement"
+          },
+          "correct_answer": "A",
+          "explanation": "The atlas-axis pivot joint permits side-to-side rotary movement (shaking the head); nodding occurs at the skull-atlas joint."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "1980:Q17",
+          "question": "In Fig. 1 (synovial joint), the structure which prevents friction between the bones is",
+          "has_diagram": true,
+          "diagram_description": "Synovial joint diagram with labels 1 (bone), 2 (synovial fluid), 3 (articular cartilage), 4 (ligament), 5 (tendon).",
+          "options": {
+            "A": "1",
+            "B": "2",
+            "C": "3",
+            "D": "4",
+            "E": "5"
+          },
+          "correct_answer": "B",
+          "explanation": "Synovial fluid (2) lubricates the joint to prevent friction (articular cartilage 3 also cushions)."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "1980:Q50",
+          "question": "In animals, cilia, flagella, pseudopodia, and chaetae can be used for",
+          "has_diagram": false,
+          "options": {
+            "A": "reproduction",
+            "B": "fighting enemies",
+            "C": "attachment to plants",
+            "D": "locomotion",
+            "E": "sensation"
+          },
+          "correct_answer": "D",
+          "explanation": "All four are locomotory structures."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "1981:Q19",
+          "question": "Use the forelimb diagram above to answer questions 10 and 11. The bone labelled X in the figure is the",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634186/jamquest/questions/4470.jpg",
+          "diagram_description": "Mammalian forelimb skeleton showing humerus (X), elbow joint (Y), radius, and ulna.",
+          "options": {
+            "A": "ulna",
+            "B": "fibula",
+            "C": "radius",
+            "D": "humerus",
+            "E": "tibia"
+          },
+          "correct_answer": "D",
+          "explanation": "X is the humerus (upper arm bone)."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "1981:Q20",
+          "question": "The joint at Y in the figure is",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634187/jamquest/questions/4471.jpg",
+          "diagram_description": "Same forelimb skeleton diagram as Q10 (Y: elbow joint).",
+          "options": {
+            "A": "ball and socket",
+            "B": "hinge",
+            "C": "pivot",
+            "D": "rivet",
+            "E": "none of the above"
+          },
+          "correct_answer": "B",
+          "explanation": "The elbow (Y) is a hinge joint allowing movement in one plane."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "1981:Q34",
+          "question": "The tissue which connects a muscle to a bone is a",
+          "has_diagram": false,
+          "options": {
+            "A": "cartilage",
+            "B": "muscle fibre",
+            "C": "tendon",
+            "D": "ligament",
+            "E": "connecting fibre"
+          },
+          "correct_answer": "C",
+          "explanation": "Tendons attach muscles to bones; ligaments connect bone to bone."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "1981:Q50",
+          "question": "The thoracic vertebra of a mammal is characterized by the",
+          "has_diagram": false,
+          "options": {
+            "A": "vertebrarterial canal",
+            "B": "prominent neural arch",
+            "C": "prominent transverse process",
+            "D": "prominent neural spine",
+            "E": "prominent centrum"
+          },
+          "correct_answer": "D",
+          "explanation": "Thoracic vertebrae have a long, prominent neural spine projecting upwards and backwards."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "1982:Q19",
+          "question": "Which vertebra has a projection called odontoid process?",
+          "has_diagram": false,
+          "options": {
+            "A": "Atlas",
+            "B": "Axis",
+            "C": "Thoracic",
+            "D": "Caudal"
+          },
+          "correct_answer": "B",
+          "explanation": "Axis vertebra."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "1982:Q46",
+          "question": "Which of the parts are used to recognize the bone in the above figure (cervical vertebra)?",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634188/jamquest/questions/4475.jpg",
+          "diagram_description": "Cervical vertebra diagram with labels 1 (neural spine), 2 & 3 (prezygapophyses), 4 (vertebrarterial canal), 5 (centrum), 6 (transverse process/cervical rib).",
+          "options": {
+            "A": "1 and 4",
+            "B": "2 and 3",
+            "C": "3 and 5",
+            "D": "1, 2 and 6",
+            "E": "4 and 5"
+          },
+          "correct_answer": "A",
+          "explanation": "Vertebrarterial canal (4) and short neural spine (1) / cervical rib (6) identify a cervical vertebra."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "1983:Q32",
+          "question": "Starting from the skull end, the vertebrae are arranged in the following order:",
+          "has_diagram": false,
+          "options": {
+            "A": "axis, atlas, cervical, thoracic and lumbar",
+            "B": "atlas, cervical, axis, thoracic and lumbar",
+            "C": "atlas, axis, thoracic, cervical and lumbar",
+            "D": "atlas, axis, cervical, thoracic and lumbar",
+            "E": "atlas, thoracic, cervical, axis and lumbar"
+          },
+          "correct_answer": "D",
+          "explanation": "Atlas (C1) -> Axis (C2) -> remaining Cervical (C3–C7) -> Thoracic -> Lumbar."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "1984:Q26",
+          "question": "Which of the following types of vertebrae occur in equal numbers in the rabbit, rat and man?",
+          "has_diagram": false,
+          "options": {
+            "A": "Caudal",
+            "B": "Thoracic",
+            "C": "Lumbar",
+            "D": "Cervical",
+            "E": "Sacral"
+          },
+          "correct_answer": "D",
+          "explanation": "Almost all mammals (including rabbit, rat, man, and giraffe) have 7 cervical vertebrae."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "1984:Q39",
+          "question": "The axial skeleton of a mammal does not include the bones of the",
+          "has_diagram": false,
+          "options": {
+            "A": "skull",
+            "B": "tail",
+            "C": "limbs",
+            "D": "back",
+            "E": "neck"
+          },
+          "correct_answer": "C",
+          "explanation": "Limbs and girdles belong to the appendicular skeleton."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "1985:Q29",
+          "question": "The appendicular skeleton is made up of the",
+          "has_diagram": false,
+          "options": {
+            "A": "limbs",
+            "B": "skull and limbs",
+            "C": "phalanges",
+            "D": "ulna and radius",
+            "E": "girdles and limbs"
+          },
+          "correct_answer": "E",
+          "explanation": "Appendicular skeleton = pectoral girdle, pelvic girdle, forelimbs, and hindlimbs."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "1986:Q32",
+          "question": "Two main distinguishing features of the cervical vertebra are the presence of",
+          "has_diagram": false,
+          "options": {
+            "A": "short neural spine and vertebrarterial canal",
+            "B": "prezygapophysis and cervical ribs",
+            "C": "large centrum and cervical ribs",
+            "D": "vertebrarterial canal and large centrum"
+          },
+          "correct_answer": "A",
+          "explanation": "Cervical vertebrae are distinguished by vertebrarterial canals and a short neural spine."
+        },
+        {
+          "question_number": 21,
+          "exam_reference": "1987:Q27",
+          "question": "Sclerenchyma cells are lignified to",
+          "has_diagram": false,
+          "options": {
+            "A": "strengthen and support the plant",
+            "B": "transport synthesized food",
+            "C": "conduct water and salt",
+            "D": "protect the plant from injury"
+          },
+          "correct_answer": "A",
+          "explanation": "Lignification makes sclerenchyma rigid for mechanical support."
+        },
+        {
+          "question_number": 22,
+          "exam_reference": "1988:Q26",
+          "question": "Parenchyma cells serve as supporting tissue when they",
+          "has_diagram": false,
+          "options": {
+            "A": "contain chloroplasts",
+            "B": "have crystals",
+            "C": "become flaccid",
+            "D": "become turgid"
+          },
+          "correct_answer": "D",
+          "explanation": "Turgid parenchyma provides hydrostatic support in herbaceous plants."
+        },
+        {
+          "question_number": 23,
+          "exam_reference": "1989:Q24",
+          "question": "Use the figure above (forelimb bones) to answer questions 23–25. The type of joint at the point labelled 5 is the",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634189/jamquest/questions/4483.jpg",
+          "diagram_description": "Forelimb skeleton showing head of humerus (1), olecranon process (2), ulna (3), radius (4), and elbow joint/trochlea (5).",
+          "options": {
+            "A": "pivot joint",
+            "B": "gliding joint",
+            "C": "ball and socket",
+            "D": "hinge joint"
+          },
+          "correct_answer": "D",
+          "explanation": "5 is the elbow hinge joint."
+        },
+        {
+          "question_number": 24,
+          "exam_reference": "1989:Q25",
+          "question": "Which of the labelled bones is the ulna?",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634190/jamquest/questions/4484.jpg",
+          "diagram_description": "Same forelimb bones diagram as Q23.",
+          "options": {
+            "A": "1",
+            "B": "3",
+            "C": "4",
+            "D": "5"
+          },
+          "correct_answer": "B",
+          "explanation": "3 is the ulna (longer forearm bone bearing the olecranon process 2)."
+        },
+        {
+          "question_number": 25,
+          "exam_reference": "1989:Q26",
+          "question": "What is the name of the structure labelled 2?",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634191/jamquest/questions/4485.jpg",
+          "diagram_description": "Same forelimb bones diagram as Q23.",
+          "options": {
+            "A": "Odontoid process",
+            "B": "Olecranon process",
+            "C": "Patella",
+            "D": "Condyle"
+          },
+          "correct_answer": "B",
+          "explanation": "2 is the olecranon process at the elbow end of the ulna."
+        },
+        {
+          "question_number": 26,
+          "exam_reference": "1989:Q27",
+          "question": "The lumbar vertebra when compared with a thoracic vertebra has a",
+          "has_diagram": false,
+          "options": {
+            "A": "longer neural spine",
+            "B": "wider neural canal",
+            "C": "thicker centrum",
+            "D": "shorter transverse process"
+          },
+          "correct_answer": "C",
+          "explanation": "Lumbar vertebrae bear more body weight and have a larger, thicker centrum."
+        },
+        {
+          "question_number": 27,
+          "exam_reference": "1990:Q26",
+          "question": "Muscles are indirectly attached to bones by means of",
+          "has_diagram": false,
+          "options": {
+            "A": "ligaments",
+            "B": "membranes",
+            "C": "tendons",
+            "D": "sutures"
+          },
+          "correct_answer": "C",
+          "explanation": "Tendons."
+        },
+        {
+          "question_number": 28,
+          "exam_reference": "1991:Q31",
+          "question": "Which of the following vertebrae lacks a centrum?",
+          "has_diagram": false,
+          "options": {
+            "A": "Atlas",
+            "B": "Axis",
+            "C": "Thoracic",
+            "D": "Lumbar"
+          },
+          "correct_answer": "A",
+          "explanation": "The atlas (C1) has no centrum; its space accommodates the odontoid process of the axis."
+        },
+        {
+          "question_number": 29,
+          "exam_reference": "1992:Q21",
+          "question": "The bone of the neck on which the skull rests is known as the",
+          "has_diagram": false,
+          "options": {
+            "A": "odontoid process",
+            "B": "axis",
+            "C": "atlas",
+            "D": "occipital condyle"
+          },
+          "correct_answer": "C",
+          "explanation": "The skull rests on the atlas via the occipital condyles."
+        },
+        {
+          "question_number": 30,
+          "exam_reference": "1992:Q23",
+          "question": "Use the figure above (synovial joint) to answer questions 30 and 31. The part labelled 3 is the",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634192/jamquest/questions/4490.jpg",
+          "diagram_description": "Synovial joint diagram with labels 1 (ligament/capsule), 2 (cartilage), 3 (synovial fluid).",
+          "options": {
+            "A": "cartilage",
+            "B": "ligament",
+            "C": "synovial fluid",
+            "D": "bone"
+          },
+          "correct_answer": "C",
+          "explanation": "3 is the synovial fluid."
+        },
+        {
+          "question_number": 31,
+          "exam_reference": "1992:Q24",
+          "question": "The function of the part labelled 1 is to",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634193/jamquest/questions/4491.jpg",
+          "diagram_description": "Same synovial joint diagram as Q30.",
+          "options": {
+            "A": "secrete a fluid which lubricates the joint",
+            "B": "attach muscles to the bones at the joint",
+            "C": "bend the bones at the joint",
+            "D": "hold the joint in place"
+          },
+          "correct_answer": "D",
+          "explanation": "1 is the ligament/fibrous capsule holding the bones of the joint in place."
+        },
+        {
+          "question_number": 32,
+          "exam_reference": "1993:Q24",
+          "question": "Which of the following is the correct order of the vertebrae along the spinal column?",
+          "has_diagram": false,
+          "options": {
+            "A": "Axis, atlas, thoracic, lumbar, cervical, sacral",
+            "B": "Atlas, cervical, axis, thoracic, lumbar, sacral",
+            "C": "Atlas, axis, cervical, thoracic, lumbar, sacral",
+            "D": "Axis, cervical, thoracic, sacral, lumbar"
+          },
+          "correct_answer": "C",
+          "explanation": "Atlas -> axis -> cervical -> thoracic -> lumbar -> sacral."
+        },
+        {
+          "question_number": 33,
+          "exam_reference": "1994:Q17",
+          "question": "The phloem parenchyma is sometimes used for",
+          "has_diagram": false,
+          "options": {
+            "A": "food storage",
+            "B": "supporting the stem",
+            "C": "production of the sieve tube",
+            "D": "transporting water"
+          },
+          "correct_answer": "A",
+          "explanation": "Phloem parenchyma stores food and acts as packing tissue."
+        },
+        {
+          "question_number": 34,
+          "exam_reference": "1994:Q23",
+          "question": "Use the diagram above to answer questions 34 and 35. The vertebra illustrated is",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634194/jamquest/questions/4494.jpg",
+          "diagram_description": "Cervical vertebra diagram with labels I (neural spine), II (neural arch), III (cervical rib/transverse process), IV (centrum).",
+          "options": {
+            "A": "lumbar",
+            "B": "thoracic",
+            "C": "caudal",
+            "D": "cervical"
+          },
+          "correct_answer": "D",
+          "explanation": "Vertebrarterial canals and flattened cervical ribs identify a cervical vertebra."
+        },
+        {
+          "question_number": 35,
+          "exam_reference": "1994:Q24",
+          "question": "The neural arch is labelled",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634195/jamquest/questions/4495.jpg",
+          "diagram_description": "Same cervical vertebra diagram as Q34.",
+          "options": {
+            "A": "I",
+            "B": "II",
+            "C": "III",
+            "D": "IV"
+          },
+          "correct_answer": "B",
+          "explanation": "II is the neural arch enclosing the neural canal."
+        },
+        {
+          "question_number": 36,
+          "exam_reference": "1995:Q19",
+          "question": "During the bending of the arm, the biceps muscle",
+          "has_diagram": false,
+          "options": {
+            "A": "contracts and the triceps muscle relaxes",
+            "B": "relaxes and the triceps muscle contracts",
+            "C": "and the triceps muscle contract",
+            "D": "and the triceps muscle relax"
+          },
+          "correct_answer": "A",
+          "explanation": "Biceps (flexor) contracts while antagonistic triceps (extensor) relaxes to bend the arm."
+        },
+        {
+          "question_number": 37,
+          "exam_reference": "1997:Q22",
+          "question": "A band of connective tissue linking two bones in a joint is known as",
+          "has_diagram": false,
+          "options": {
+            "A": "tendon",
+            "B": "cartilage",
+            "C": "synovial membrane",
+            "D": "ligament"
+          },
+          "correct_answer": "D",
+          "explanation": "Ligament connects bone to bone."
+        },
+        {
+          "question_number": 38,
+          "exam_reference": "1997:Q23",
+          "question": "The appendicular skeleton is composed of the pectoral girdle,",
+          "has_diagram": false,
+          "options": {
+            "A": "pelvic girdle, fore and hind limbs",
+            "B": "pelvic girdle and fore limbs",
+            "C": "lumbar vertebrae and pelvic girdle",
+            "D": "lumbar vertebrae, fore and hind limbs"
+          },
+          "correct_answer": "A",
+          "explanation": "Pectoral girdle, pelvic girdle, forelimbs, and hindlimbs."
+        },
+        {
+          "question_number": 39,
+          "exam_reference": "1998:Q21",
+          "question": "Which of the following is not a function of the mammalian skeleton?",
+          "has_diagram": false,
+          "options": {
+            "A": "Protection",
+            "B": "Respiration",
+            "C": "Transportation",
+            "D": "Support"
+          },
+          "correct_answer": "C",
+          "explanation": "Transportation of materials is a circulatory function, not a skeletal function."
+        },
+        {
+          "question_number": 40,
+          "exam_reference": "1999:Q2",
+          "question": "The organism that has a hydrostatic skeleton is",
+          "has_diagram": false,
+          "options": {
+            "A": "Tilapia",
+            "B": "Hydra",
+            "C": "Mosquito larva",
+            "D": "Earthworm"
+          },
+          "correct_answer": "D",
+          "explanation": "Earthworm (fluid-filled coelom acts as hydrostatic skeleton)."
+        },
+        {
+          "question_number": 41,
+          "exam_reference": "1999:Q32",
+          "question": "The chitin in the exoskeleton of many arthropods is strengthened by",
+          "has_diagram": false,
+          "options": {
+            "A": "calcium compounds",
+            "B": "organic salts",
+            "C": "lipids",
+            "D": "proteins"
+          },
+          "correct_answer": "A",
+          "explanation": "Calcium salts (e.g. CaCO₃) harden the chitinous exoskeleton, especially in crustaceans."
+        },
+        {
+          "question_number": 42,
+          "exam_reference": "1999:Q33",
+          "question": "Use the diagram above (forelimb bones) to answer questions 42 and 43. The structure labelled II articulates with III to form a",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634197/jamquest/questions/4502.jpg",
+          "diagram_description": "Forelimb skeleton showing humerus (I), trochlea/elbow end (II), ulna (III), and radius (IV).",
+          "options": {
+            "A": "sliding joint",
+            "B": "hinge joint",
+            "C": "pivot joint",
+            "D": "ball-and-socket joint"
+          },
+          "correct_answer": "B",
+          "explanation": "Elbow hinge joint."
+        },
+        {
+          "question_number": 43,
+          "exam_reference": "1999:Q34",
+          "question": "Which of the bones is the radius?",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634199/jamquest/questions/4503.jpg",
+          "diagram_description": "Same forelimb bones diagram as Q42.",
+          "options": {
+            "A": "I",
+            "B": "II",
+            "C": "III",
+            "D": "IV"
+          },
+          "correct_answer": "D",
+          "explanation": "IV is the shorter forearm bone (radius)."
+        },
+        {
+          "question_number": 44,
+          "exam_reference": "2000:Q16",
+          "question": "The scapula and the ischium are part of the",
+          "has_diagram": false,
+          "options": {
+            "A": "pectoral girdle",
+            "B": "pelvic girdle",
+            "C": "appendicular skeleton",
+            "D": "hind limb"
+          },
+          "correct_answer": "C",
+          "explanation": "Scapula (pectoral girdle) and ischium (pelvic girdle) both belong to the appendicular skeleton."
+        },
+        {
+          "question_number": 45,
+          "exam_reference": "2001:Q25",
+          "question": "Use the vertebra diagram above to answer questions 45 and 46. The structure above represents a",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634200/jamquest/questions/4505.jpg",
+          "diagram_description": "Cervical vertebra diagram with labels I–V (V: vertebrarterial canal).",
+          "options": {
+            "A": "caudal vertebra",
+            "B": "lumbar vertebra",
+            "C": "thoracic vertebra",
+            "D": "cervical vertebra"
+          },
+          "correct_answer": "D",
+          "explanation": "Presence of vertebrarterial canals (V) identifies a cervical vertebra."
+        },
+        {
+          "question_number": 46,
+          "exam_reference": "2001:Q26",
+          "question": "Blood vessels usually pass through the structure labelled",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634201/jamquest/questions/4506.jpg",
+          "diagram_description": "Same cervical vertebra diagram as Q45.",
+          "options": {
+            "A": "III",
+            "B": "II",
+            "C": "V",
+            "D": "IV"
+          },
+          "correct_answer": "C",
+          "explanation": "Vertebral blood vessels pass through the vertebrarterial canals (V)."
+        },
+        {
+          "question_number": 47,
+          "exam_reference": "2004:Q22",
+          "question": "Use the vertebral column diagram above to answer questions 47 and 48. The bones labelled II are called",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634201/jamquest/questions/4507.jpg",
+          "diagram_description": "Vertebral column showing cervical region (I), thoracic region, and lumbar region (II).",
+          "options": {
+            "A": "cervical vertebrae",
+            "B": "sacral vertebrae",
+            "C": "thoracic vertebrae",
+            "D": "lumbar vertebrae"
+          },
+          "correct_answer": "D",
+          "explanation": "II is the lumbar region of the vertebral column."
+        },
+        {
+          "question_number": 48,
+          "exam_reference": "2004:Q23",
+          "question": "The type of joint between adjacent bones in the part labelled II is the",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634202/jamquest/questions/4508.jpg",
+          "diagram_description": "Same vertebral column diagram as Q47.",
+          "options": {
+            "A": "ball-and-socket joint",
+            "B": "sliding joint",
+            "C": "hinge joint",
+            "D": "suture joint"
+          },
+          "correct_answer": "B",
+          "explanation": "Adjacent vertebrae articulate via gliding/sliding joints."
+        },
+        {
+          "question_number": 49,
+          "exam_reference": "2005:Q12",
+          "question": "The transition from amphibians to mammals involves the limbs becoming arranged to support the weight more effectively, requiring modifications in the",
+          "has_diagram": false,
+          "options": {
+            "A": "collar bones and coccyx",
+            "B": "pectoral and pelvic girdles",
+            "C": "scapulae and clavicles",
+            "D": "vertebrae and sternum"
+          },
+          "correct_answer": "B",
+          "explanation": "Limbs attach to the pectoral and pelvic girdles."
+        },
+        {
+          "question_number": 50,
+          "exam_reference": "2005:Q24",
+          "question": "Hydrostatic skeleton is the type of supporting system found in",
+          "has_diagram": false,
+          "options": {
+            "A": "mammals",
+            "B": "reptiles",
+            "C": "oligochaetes",
+            "D": "arthropods"
+          },
+          "correct_answer": "C",
+          "explanation": "Earthworms are oligochaetes (Annelida) with a hydrostatic skeleton."
+        },
+        {
+          "question_number": 51,
+          "exam_reference": "2006:Q8",
+          "question": "A unique characteristic of the cervical vertebrae is the presence of",
+          "has_diagram": false,
+          "options": {
+            "A": "large centrum",
+            "B": "long transverse processes",
+            "C": "zygapophysis",
+            "D": "vertebrarterial canal"
+          },
+          "correct_answer": "D",
+          "explanation": "Vertebrarterial canals are unique to cervical vertebrae."
+        },
+        {
+          "question_number": 52,
+          "exam_reference": "2008:Q22",
+          "question": "A plant parenchyma cell also acts as a supporting tissue when it",
+          "has_diagram": false,
+          "options": {
+            "A": "becomes flaccid",
+            "B": "contains crystals",
+            "C": "becomes turgid",
+            "D": "is pigmented"
+          },
+          "correct_answer": "C",
+          "explanation": "Turgid parenchyma."
+        },
+        {
+          "question_number": 53,
+          "exam_reference": "2009:Q22",
+          "question": "The axial skeleton is found in the",
+          "has_diagram": false,
+          "options": {
+            "A": "skull, ribs, vertebral column and breast bone",
+            "B": "skull, humerus, vertebral column and ribs",
+            "C": "breastbone, clavicle, ribs and vertebral column",
+            "D": "femur, sternum, ulna and skull"
+          },
+          "correct_answer": "A",
+          "explanation": "Axial skeleton = skull, vertebral column, ribs, and sternum (breastbone)."
+        },
+        {
+          "question_number": 54,
+          "exam_reference": "2010:Q33",
+          "question": "The two halves of the pelvic girdle are joined together at the",
+          "has_diagram": false,
+          "options": {
+            "A": "ilium",
+            "B": "pubis",
+            "C": "obturator foramen",
+            "D": "pubic symphysis"
+          },
+          "correct_answer": "D",
+          "explanation": "Pubic symphysis."
+        },
+        {
+          "question_number": 55,
+          "exam_reference": "2013:Q30",
+          "question": "The main structure in vertebrates that supports and protects the body is the",
+          "has_diagram": false,
+          "options": {
+            "A": "ligament",
+            "B": "muscle",
+            "C": "joint",
+            "D": "skeleton"
+          },
+          "correct_answer": "D",
+          "explanation": "Skeleton."
+        },
+        {
+          "question_number": 56,
+          "exam_reference": "2013:Q31",
+          "question": "The chitin in the exoskeleton of many arthropods is strengthened by",
+          "has_diagram": false,
+          "options": {
+            "A": "proteins",
+            "B": "calcium compounds",
+            "C": "organic salts",
+            "D": "lipids"
+          },
+          "correct_answer": "B",
+          "explanation": "See Q41. Calcium compounds."
+        }
+      ]
+    }
+  ]
+}

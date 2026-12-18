@@ -1,0 +1,1864 @@
+{
+  "book": "Jamb Series Remix - Past Questions and Answers on Biology",
+  "author": "Sam O. Adedara",
+  "part": 10,
+  "part_title": "UTME Past Questions 2016–2019",
+  "chapters_included": [
+    25,
+    26,
+    27
+  ],
+  "total_chapters": 3,
+  "total_questions": 130,
+  "chapters": [
+    {
+      "chapter": 25,
+      "title": "UTME 2016 BIOLOGY (COMPUTER BASED TEST)",
+      "total_questions": 50,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "2016:Q1",
+          "question": "Which of the following conditions is NOT necessary for photosynthesis to take place?",
+          "has_diagram": false,
+          "options": {
+            "A": "Chlorophyll",
+            "B": "Light",
+            "C": "Carbon(II) oxide",
+            "D": "Carbon(IV) oxide"
+          },
+          "correct_answer": "C",
+          "explanation": "Carbon(II) oxide (CO) is a toxic air pollutant; photosynthesis requires CO₂, water, light, and chlorophyll."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "2016:Q2",
+          "question": "An insect in which the maxillae are modified into a long coiled proboscis is",
+          "has_diagram": false,
+          "options": {
+            "A": "housefly",
+            "B": "butterfly",
+            "C": "mosquito",
+            "D": "grasshopper"
+          },
+          "correct_answer": "B",
+          "explanation": "Butterfly has a coiled sucking proboscis for sucking nectar from flowers."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "2016:Q3",
+          "question": "When a cell is placed in a solution and the size of the cell increases, the concentration of the solution is said to be",
+          "has_diagram": false,
+          "options": {
+            "A": "isotonic",
+            "B": "dilute",
+            "C": "hypotonic",
+            "D": "hypertonic"
+          },
+          "correct_answer": "C",
+          "explanation": "Water moves into the cell by endo-osmosis from a hypotonic solution, causing it to swell."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "2016:Q4",
+          "question": "Which of the following plant hormones is responsible for ripening of fruits?",
+          "has_diagram": false,
+          "options": {
+            "A": "Gibberellins",
+            "B": "Abscisic acid",
+            "C": "Ethylene",
+            "D": "Cytokinins"
+          },
+          "correct_answer": "C",
+          "explanation": "Ethylene (ethene) gas induces fruit ripening."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "2016:Q5",
+          "question": "The ability of a living organism to detect and respond to changes in the environment is referred to as",
+          "has_diagram": false,
+          "options": {
+            "A": "locomotion",
+            "B": "taxis",
+            "C": "irritability",
+            "D": "growth"
+          },
+          "correct_answer": "C",
+          "explanation": "Irritability (sensitivity)."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "2016:Q6",
+          "question": "An example of an endospermous seed is",
+          "has_diagram": false,
+          "options": {
+            "A": "bean seed",
+            "B": "cashew nut",
+            "C": "cotton seed",
+            "D": "maize grain"
+          },
+          "correct_answer": "D",
+          "explanation": "Maize grain stores food in a prominent endosperm."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "2016:Q7",
+          "question": "Which of the following theories was NOT considered by Darwin in his evolutionary theory?",
+          "has_diagram": false,
+          "options": {
+            "A": "Variation",
+            "B": "Survival of the fittest",
+            "C": "Use and disuse",
+            "D": "Competition"
+          },
+          "correct_answer": "C",
+          "explanation": "Use and disuse was Jean Lamarck's theory."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "2016:Q8",
+          "question": "Which of the following protects the essential parts of the flower at bud stage?",
+          "has_diagram": false,
+          "options": {
+            "A": "Stamens",
+            "B": "Sepals",
+            "C": "Petals",
+            "D": "Carpels"
+          },
+          "correct_answer": "B",
+          "explanation": "Sepals (calyx) enclose and protect the inner floral whorls in the bud stage."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "2016:Q9",
+          "question": "Which of the following is an agent of a sexually transmitted disease?",
+          "has_diagram": false,
+          "options": {
+            "A": "Entamoeba histolytica",
+            "B": "Salmonella typhi",
+            "C": "Treponema pallidum",
+            "D": "Clostridium tetani"
+          },
+          "correct_answer": "C",
+          "explanation": "Treponema pallidum causes syphilis (an STI)."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "2016:Q10",
+          "question": "Which of the following animals has homodont dentition?",
+          "has_diagram": false,
+          "options": {
+            "A": "Rat",
+            "B": "Man",
+            "C": "Lizard",
+            "D": "Pigeon"
+          },
+          "correct_answer": "C",
+          "explanation": "Lizards (reptiles), fish, and amphibians have uniform homodont teeth; mammals are heterodont; birds have no teeth."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "2016:Q11",
+          "question": "The movement of blood between the heart and all other parts of the body besides the lungs is known as",
+          "has_diagram": false,
+          "options": {
+            "A": "systemic circulation",
+            "B": "closed circulatory system",
+            "C": "pulmonary circulation",
+            "D": "single circulation system"
+          },
+          "correct_answer": "A",
+          "explanation": "Systemic circulation supplies the body; pulmonary circulation supplies the lungs."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "2016:Q12",
+          "question": "If the cross of a red-flowered plant with a white-flowered plant produces a pink-flowered plant, it is an example of",
+          "has_diagram": false,
+          "options": {
+            "A": "codominance",
+            "B": "incomplete dominance",
+            "C": "mutation",
+            "D": "linkage"
+          },
+          "correct_answer": "B",
+          "explanation": "Incomplete dominance (blending inheritance)."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "2016:Q13",
+          "question": "The largest amount of yolk is found in the egg of",
+          "has_diagram": false,
+          "options": {
+            "A": "amphibians",
+            "B": "pisces",
+            "C": "reptiles",
+            "D": "aves"
+          },
+          "correct_answer": "D",
+          "explanation": "Birds (Aves) lay large eggs with the greatest amount of yolk."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "2016:Q14",
+          "question": "Fibrinogen and prothrombin play important roles in the",
+          "has_diagram": false,
+          "options": {
+            "A": "deamination of proteins",
+            "B": "clotting of blood",
+            "C": "detoxication of substances",
+            "D": "storage of vitamins"
+          },
+          "correct_answer": "B",
+          "explanation": "Both are plasma clotting proteins."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "2016:Q15",
+          "question": "The pathogen that causes smallpox is",
+          "has_diagram": false,
+          "options": {
+            "A": "rotavirus",
+            "B": "paramyxovirus",
+            "C": "herpesvirus",
+            "D": "poxvirus"
+          },
+          "correct_answer": "D",
+          "explanation": "Variola virus (a poxvirus) causes smallpox."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "2016:Q16",
+          "question": "The vector for the malaria parasite is a",
+          "has_diagram": false,
+          "options": {
+            "A": "female Aedes mosquito",
+            "B": "female Anopheles mosquito",
+            "C": "female Culex mosquito",
+            "D": "male Anopheles mosquito"
+          },
+          "correct_answer": "B",
+          "explanation": "Female Anopheles mosquito transmits Plasmodium."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "2016:Q17",
+          "question": "Which of the following pairs are social insects?",
+          "has_diagram": false,
+          "options": {
+            "A": "Termite and locust",
+            "B": "Ants and wasp",
+            "C": "Cockroach and bee",
+            "D": "Termite and bee"
+          },
+          "correct_answer": "D",
+          "explanation": "Termites and honey bees live in organized colonies with specialized castes."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "2016:Q18",
+          "question": "Which of the following is NOT a method of conserving wildlife?",
+          "has_diagram": false,
+          "options": {
+            "A": "Indiscriminate poaching",
+            "B": "Establishment of zoological gardens",
+            "C": "Enacting wildlife conservation laws",
+            "D": "Establishment of game reserves"
+          },
+          "correct_answer": "A",
+          "explanation": "Indiscriminate poaching destroys wildlife rather than conserving it."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "2016:Q19",
+          "question": "The importance of the mouth-brooding behaviour in Tilapia is that it",
+          "has_diagram": false,
+          "options": {
+            "A": "helps in keeping the young fish warm",
+            "B": "affords protection from predation for the young fish",
+            "C": "provides regurgitated nourishment to the young fish",
+            "D": "helps the fish to live in a social group"
+          },
+          "correct_answer": "B",
+          "explanation": "Holding eggs/fry in the mouth protects them from predators."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "2016:Q20",
+          "question": "The type of asexual reproduction that is common to both Paramecium and protists is",
+          "has_diagram": false,
+          "options": {
+            "A": "fragmentation",
+            "B": "budding",
+            "C": "sporulation",
+            "D": "fission"
+          },
+          "correct_answer": "D",
+          "explanation": "Binary fission."
+        },
+        {
+          "question_number": 21,
+          "exam_reference": "2016:Q21",
+          "question": "The micro-organism that causes typhoid disease is",
+          "has_diagram": false,
+          "options": {
+            "A": "Trypanosoma gambiense",
+            "B": "Salmonella typhi",
+            "C": "Entamoeba histolytica",
+            "D": "Plasmodium sp."
+          },
+          "correct_answer": "B",
+          "explanation": "Salmonella typhi."
+        },
+        {
+          "question_number": 22,
+          "exam_reference": "2016:Q22",
+          "question": "A collection of populations of all living organisms that exist in a habitat is referred to as",
+          "has_diagram": false,
+          "options": {
+            "A": "niche",
+            "B": "ecosystem",
+            "C": "community",
+            "D": "environment"
+          },
+          "correct_answer": "C",
+          "explanation": "Community."
+        },
+        {
+          "question_number": 23,
+          "exam_reference": "2016:Q23",
+          "question": "The theory of use and disuse of organs was promulgated by",
+          "has_diagram": false,
+          "options": {
+            "A": "Alfred Wallace",
+            "B": "Charles Darwin",
+            "C": "Jean Lamarck",
+            "D": "Robert Hooke"
+          },
+          "correct_answer": "C",
+          "explanation": "Jean-Baptiste Lamarck."
+        },
+        {
+          "question_number": 24,
+          "exam_reference": "2016:Q24",
+          "question": "The theory of natural selection was postulated by",
+          "has_diagram": false,
+          "options": {
+            "A": "Gregor Mendel",
+            "B": "Matthias Schleiden",
+            "C": "Charles Darwin",
+            "D": "Robert Hooke"
+          },
+          "correct_answer": "C",
+          "explanation": "Charles Darwin."
+        },
+        {
+          "question_number": 25,
+          "exam_reference": "2016:Q25",
+          "question": "The movement response of a cockroach away from a light source is",
+          "has_diagram": false,
+          "options": {
+            "A": "negative phototaxism",
+            "B": "positive phototaxism",
+            "C": "negative phototropism",
+            "D": "positive phototropism"
+          },
+          "correct_answer": "A",
+          "explanation": "Whole organism moving away from light is negative phototaxism."
+        },
+        {
+          "question_number": 26,
+          "exam_reference": "2016:Q26",
+          "question": "Which of the following can cause shrinkage of living cells?",
+          "has_diagram": false,
+          "options": {
+            "A": "Deionized water",
+            "B": "Hypotonic solution",
+            "C": "Isotonic solution",
+            "D": "Hypertonic solution"
+          },
+          "correct_answer": "D",
+          "explanation": "Hypertonic solution draws water out by ex-osmosis."
+        },
+        {
+          "question_number": 27,
+          "exam_reference": "2016:Q27",
+          "question": "The ability of a chameleon to change its colour rapidly is an adaptation for",
+          "has_diagram": false,
+          "options": {
+            "A": "obtaining food",
+            "B": "attracting mate",
+            "C": "communication",
+            "D": "escaping detection"
+          },
+          "correct_answer": "D",
+          "explanation": "Camouflage to escape detection by predators."
+        },
+        {
+          "question_number": 28,
+          "exam_reference": "2016:Q28",
+          "question": "The function of the red head in male Agama lizards is to",
+          "has_diagram": false,
+          "options": {
+            "A": "scare other males from the territory",
+            "B": "warn predators of the distastefulness of the animal",
+            "C": "attract female lizards for mating purposes",
+            "D": "conceal and camouflage the animal from predators"
+          },
+          "correct_answer": "C",
+          "explanation": "Sexual dimorphism/courtship display to attract females."
+        },
+        {
+          "question_number": 29,
+          "exam_reference": "2016:Q29",
+          "question": "The activity of ptyalin is likely to decrease with an increase in the concentration of",
+          "has_diagram": false,
+          "options": {
+            "A": "oxygen",
+            "B": "starch",
+            "C": "protein",
+            "D": "acid"
+          },
+          "correct_answer": "D",
+          "explanation": "Ptyalin works best in slightly alkaline saliva and is inactivated by stomach acid."
+        },
+        {
+          "question_number": 30,
+          "exam_reference": "2016:Q30",
+          "question": "Seed plants are divided into",
+          "has_diagram": false,
+          "options": {
+            "A": "monocotyledons and dicotyledons",
+            "B": "tracheophytes and ferns",
+            "C": "angiosperms and gymnosperms",
+            "D": "thallophytes and bryophytes"
+          },
+          "correct_answer": "C",
+          "explanation": "Spermatophytes = angiosperms + gymnosperms."
+        },
+        {
+          "question_number": 31,
+          "exam_reference": "2016:Q31",
+          "question": "The adaptive importance of the nuptial flight from termite colonies is to",
+          "has_diagram": false,
+          "options": {
+            "A": "ensure cross-breeding between members of one colony and another",
+            "B": "disperse the reproductives in order to establish new colonies",
+            "C": "provide abundant food for birds and other animals during the early rains",
+            "D": "expel the reproductives so as to provide enough food for other members"
+          },
+          "correct_answer": "B",
+          "explanation": "Dispersal to establish new termite colonies."
+        },
+        {
+          "question_number": 32,
+          "exam_reference": "2016:Q32",
+          "question": "Use the diagram above (four arthropods/stages) to answer this question. Which of the organisms represented are notable agricultural pests?",
+          "has_diagram": true,
+          "diagram_description": "Four arthropods/stages labelled I (grasshopper), II, III (mosquito pupa), IV (caterpillar).",
+          "options": {
+            "A": "I and IV",
+            "B": "II and IV",
+            "C": "I and III",
+            "D": "II and III"
+          },
+          "correct_answer": "A",
+          "explanation": "Grasshopper (I) and caterpillar (IV) are major crop pests."
+        },
+        {
+          "question_number": 33,
+          "exam_reference": "2016:Q33",
+          "question": "The sequence of the one-way gaseous exchange mechanism in a fish is",
+          "has_diagram": false,
+          "options": {
+            "A": "gills -> operculum -> mouth",
+            "B": "mouth -> gills -> operculum",
+            "C": "operculum -> mouth -> gills",
+            "D": "mouth -> operculum -> gills"
+          },
+          "correct_answer": "B",
+          "explanation": "Water enters the mouth, passes over the gills, and exits through the operculum."
+        },
+        {
+          "question_number": 34,
+          "exam_reference": "2016:Q34",
+          "question": "In the nitrogen cycle, the nitrates in the soil are converted to atmospheric nitrogen by",
+          "has_diagram": false,
+          "options": {
+            "A": "putrefying bacteria",
+            "B": "nitrogen-fixing bacteria",
+            "C": "nitrifying bacteria",
+            "D": "denitrifying bacteria"
+          },
+          "correct_answer": "D",
+          "explanation": "Denitrifying bacteria."
+        },
+        {
+          "question_number": 35,
+          "exam_reference": "2016:Q35",
+          "question": "The relationship between a termite and the protozoan in its intestine is described as",
+          "has_diagram": false,
+          "options": {
+            "A": "predation",
+            "B": "saprophytism",
+            "C": "symbiosis",
+            "D": "parasitism"
+          },
+          "correct_answer": "C",
+          "explanation": "Symbiosis (mutualism)."
+        },
+        {
+          "question_number": 36,
+          "exam_reference": "2016:Q36",
+          "question": "Exo-erythrocytic phase of the life cycle of malaria parasite occurs in the",
+          "has_diagram": false,
+          "options": {
+            "A": "liver of humans",
+            "B": "reticuloendothelial cells of humans",
+            "C": "Malpighian tubules of mosquito",
+            "D": "brain of humans"
+          },
+          "correct_answer": "A",
+          "explanation": "Occurs in human liver cells before invading RBCs."
+        },
+        {
+          "question_number": 37,
+          "exam_reference": "2016:Q37",
+          "question": "Which of the following organs regulates the levels of water, salts, hydrogen ions, and urea in mammals?",
+          "has_diagram": false,
+          "options": {
+            "A": "Kidney",
+            "B": "Colon",
+            "C": "Bladder",
+            "D": "Liver"
+          },
+          "correct_answer": "A",
+          "explanation": "Kidney."
+        },
+        {
+          "question_number": 38,
+          "exam_reference": "2016:Q38",
+          "question": "The rate of transpiration is NOT affected by",
+          "has_diagram": false,
+          "options": {
+            "A": "the weight of the stomata pores",
+            "B": "humidity",
+            "C": "temperature",
+            "D": "the size of the stomata pores"
+          },
+          "correct_answer": "A",
+          "explanation": "Weight of stomatal pores is meaningless; humidity, temperature, and pore size all affect transpiration."
+        },
+        {
+          "question_number": 39,
+          "exam_reference": "2016:Q39",
+          "question": "The crossing of individuals of the same species with different genetic characters is",
+          "has_diagram": false,
+          "options": {
+            "A": "cross breeding",
+            "B": "polygenic inheritance",
+            "C": "non-disjunction",
+            "D": "inbreeding"
+          },
+          "correct_answer": "A",
+          "explanation": "Cross breeding."
+        },
+        {
+          "question_number": 40,
+          "exam_reference": "2016:Q40",
+          "question": "The hereditary characters in plants and animals are located on the",
+          "has_diagram": false,
+          "options": {
+            "A": "gene",
+            "B": "nucleus",
+            "C": "chromosome",
+            "D": "cell"
+          },
+          "correct_answer": "A",
+          "explanation": "Genes (located at loci on chromosomes)."
+        },
+        {
+          "question_number": 41,
+          "exam_reference": "2016:Q41",
+          "question": "The arrangement of ovules attached to the sides of a syncarpous ovary with a single chamber is referred to as",
+          "has_diagram": false,
+          "options": {
+            "A": "free-central placentation",
+            "B": "axile placentation",
+            "C": "parietal placentation",
+            "D": "marginal placentation"
+          },
+          "correct_answer": "C",
+          "explanation": "Parietal placentation (e.g. pawpaw)."
+        },
+        {
+          "question_number": 42,
+          "exam_reference": "2016:Q42",
+          "question": "When a sickle cell carrier marries a normal woman, the probability of them having a normal (AA) offspring is",
+          "has_diagram": false,
+          "options": {
+            "A": "0.25",
+            "B": "0.75",
+            "C": "0.5",
+            "D": "1"
+          },
+          "correct_answer": "C",
+          "explanation": "AS × AA -> 2 AA : 2 AS -> probability of AA = 0.5."
+        },
+        {
+          "question_number": 43,
+          "exam_reference": "2016:Q43",
+          "question": "In which of the following groups of vertebrates is parental care mostly exhibited?",
+          "has_diagram": false,
+          "options": {
+            "A": "Aves",
+            "B": "Reptilia",
+            "C": "Amphibia",
+            "D": "Mammalia"
+          },
+          "correct_answer": "D",
+          "explanation": "Mammalia."
+        },
+        {
+          "question_number": 44,
+          "exam_reference": "2016:Q44",
+          "question": "An example of a non-biodegradable pollutant is",
+          "has_diagram": false,
+          "options": {
+            "A": "dung",
+            "B": "bones",
+            "C": "ceramics",
+            "D": "woods"
+          },
+          "correct_answer": "C",
+          "explanation": "Ceramics (and plastics/glass) are non-biodegradable (book key notes B/C)."
+        },
+        {
+          "question_number": 45,
+          "exam_reference": "2016:Q45",
+          "question": "The bacterium that is found in the root nodules of leguminous plants is",
+          "has_diagram": false,
+          "options": {
+            "A": "Clostridium",
+            "B": "Rhizobium",
+            "C": "Nostoc",
+            "D": "Azotobacter"
+          },
+          "correct_answer": "B",
+          "explanation": "Rhizobium."
+        },
+        {
+          "question_number": 46,
+          "exam_reference": "2016:Q46",
+          "question": "Which of these organisms partly digests its food extracellularly?",
+          "has_diagram": false,
+          "options": {
+            "A": "Housefly",
+            "B": "Cockroach",
+            "C": "Termite",
+            "D": "Mosquito"
+          },
+          "correct_answer": "A",
+          "explanation": "Housefly vomits saliva onto solid food to dissolve it externally before sponging it up."
+        },
+        {
+          "question_number": 47,
+          "exam_reference": "2016:Q47",
+          "question": "A short, thick, conical beak adapted to pick and crush seeds is an adaptive feature of",
+          "has_diagram": false,
+          "options": {
+            "A": "duck",
+            "B": "owl",
+            "C": "weaver bird",
+            "D": "hawk"
+          },
+          "correct_answer": "C",
+          "explanation": "Weaver bird (granivore/seed-eater)."
+        },
+        {
+          "question_number": 48,
+          "exam_reference": "2016:Q48",
+          "question": "The path followed by air as it passes through the lungs in mammals is",
+          "has_diagram": false,
+          "options": {
+            "A": "bronchi -> trachea -> alveoli -> bronchioles",
+            "B": "bronchioles -> alveoli -> bronchi -> trachea",
+            "C": "trachea -> bronchi -> bronchioles -> alveoli",
+            "D": "trachea -> bronchioles -> bronchi -> alveoli"
+          },
+          "correct_answer": "C",
+          "explanation": "Trachea -> bronchi -> bronchioles -> alveoli."
+        },
+        {
+          "question_number": 49,
+          "exam_reference": "2016:Q49",
+          "question": "The part of the mammalian ear responsible for the maintenance of balance is the",
+          "has_diagram": false,
+          "options": {
+            "A": "cochlea",
+            "B": "pinna",
+            "C": "perilymph",
+            "D": "ossicles"
+          },
+          "correct_answer": "C",
+          "explanation": "Perilymph/endolymph in the semicircular canals."
+        },
+        {
+          "question_number": 50,
+          "exam_reference": "2016:Q50",
+          "question": "In which of the following species is the biomass of an individual the smallest?",
+          "has_diagram": false,
+          "options": {
+            "A": "Tilapia sp.",
+            "B": "Agama sp.",
+            "C": "Bufo sp.",
+            "D": "Spirogyra sp."
+          },
+          "correct_answer": "D",
+          "explanation": "Spirogyra is a microscopic filamentous alga with the smallest individual biomass."
+        }
+      ]
+    },
+    {
+      "chapter": 26,
+      "title": "UTME 2017 BIOLOGY (COMPUTER BASED TEST)",
+      "total_questions": 40,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "2017:Q1",
+          "question": "The piercing and sucking mouthparts are found in",
+          "has_diagram": false,
+          "options": {
+            "A": "grasshoppers",
+            "B": "mosquitoes",
+            "C": "termites",
+            "D": "cockroaches"
+          },
+          "correct_answer": "B",
+          "explanation": "Mosquitoes have piercing and sucking proboscis; the others are biting/chewing."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "2017:Q2",
+          "question": "The hormones that regulate plant growth are",
+          "has_diagram": false,
+          "options": {
+            "A": "ethylene and auxins",
+            "B": "auxins and gibberellins",
+            "C": "cytokinins and abscisic acid",
+            "D": "ethylene and gibberellins"
+          },
+          "correct_answer": "B",
+          "explanation": "Auxins and gibberellins are primary growth-promoting plant hormones."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "2017:Q3",
+          "question": "Which of the following pairs of organisms exhibit parasitic association?",
+          "has_diagram": false,
+          "options": {
+            "A": "Insect and plant",
+            "B": "Cattle and egret",
+            "C": "Shark and remora",
+            "D": "Tsetse-fly and cattle"
+          },
+          "correct_answer": "D",
+          "explanation": "Tsetse fly feeds on cattle blood and transmits trypanosomiasis (parasitism)."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "2017:Q4",
+          "question": "Which of the following groups of animals can withstand the rigour of the arid land?",
+          "has_diagram": false,
+          "options": {
+            "A": "Locust, camel, lizard and snakes",
+            "B": "Monkeys, chameleon, earthworm and grasshopper",
+            "C": "Monkeys, grasshopper, snail and snakes",
+            "D": "Lungfish, duck, butterfly and lizards"
+          },
+          "correct_answer": "A",
+          "explanation": "Locusts, camels, lizards, and snakes are well adapted to desert/arid habitats."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "2017:Q5",
+          "question": "Suture joint is found in the",
+          "has_diagram": false,
+          "options": {
+            "A": "hip",
+            "B": "ankle",
+            "C": "skull",
+            "D": "elbow"
+          },
+          "correct_answer": "C",
+          "explanation": "Immovable suture joints fuse the bones of the skull."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "2017:Q6",
+          "question": "The organelle responsible for osmoregulation in Paramecium is",
+          "has_diagram": false,
+          "options": {
+            "A": "flame cell",
+            "B": "nephridia",
+            "C": "contractile vacuole",
+            "D": "Malpighian tubule"
+          },
+          "correct_answer": "C",
+          "explanation": "Contractile vacuole."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "2017:Q7",
+          "question": "Use the excretory organs diagram above to answer this question (and Q19). The excretory organ of an earthworm is represented by",
+          "has_diagram": true,
+          "diagram_description": "Four excretory organs labelled I, II, III (nephridium), IV (mammalian kidney).",
+          "options": {
+            "A": "I",
+            "B": "II",
+            "C": "III",
+            "D": "IV"
+          },
+          "correct_answer": "C",
+          "explanation": "III is the nephridium of an earthworm."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "2017:Q8",
+          "question": "The platelets in mammalian blood are responsible for",
+          "has_diagram": false,
+          "options": {
+            "A": "transporting oxygen",
+            "B": "initiating clotting",
+            "C": "removing carbon(IV) oxide",
+            "D": "destroying micro-organisms"
+          },
+          "correct_answer": "B",
+          "explanation": "Platelets (thrombocytes) initiate blood clotting."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "2017:Q9",
+          "question": "The most important factor that determines the different types of vegetation is",
+          "has_diagram": false,
+          "options": {
+            "A": "light",
+            "B": "wind",
+            "C": "temperature",
+            "D": "rainfall"
+          },
+          "correct_answer": "D",
+          "explanation": "Rainfall is the primary climatic determinant of vegetation belts."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "2017:Q10",
+          "question": "When testing for the presence of starch in a leaf, the reason for dipping the decolourized leaf in hot water is to",
+          "has_diagram": false,
+          "options": {
+            "A": "detect the starch",
+            "B": "kill the leaf",
+            "C": "soften the leaf",
+            "D": "remove the chlorophyll"
+          },
+          "correct_answer": "C",
+          "explanation": "Alcohol makes the leaf brittle; dipping in hot water softens it before adding iodine."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "2017:Q11",
+          "question": "The relationship between remora and shark can best be described as",
+          "has_diagram": false,
+          "options": {
+            "A": "parasitism",
+            "B": "amensalism",
+            "C": "mutualism",
+            "D": "commensalism"
+          },
+          "correct_answer": "D",
+          "explanation": "Commensalism (+, 0)."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "2017:Q12",
+          "question": "The major characteristic of a fresh water habitat is the possession of",
+          "has_diagram": false,
+          "options": {
+            "A": "high turbidity",
+            "B": "high density",
+            "C": "low salinity",
+            "D": "high current"
+          },
+          "correct_answer": "C",
+          "explanation": "Low salinity."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "2017:Q13",
+          "question": "The causative organism of cholera is",
+          "has_diagram": false,
+          "options": {
+            "A": "Clostridium sp.",
+            "B": "Shigella sp.",
+            "C": "Vibrio sp.",
+            "D": "Salmonella typhi"
+          },
+          "correct_answer": "C",
+          "explanation": "Vibrio cholerae."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "2017:Q14",
+          "question": "The process that takes place in the dark stage of photosynthesis is",
+          "has_diagram": false,
+          "options": {
+            "A": "oxidation of water",
+            "B": "photolysis of water",
+            "C": "oxidation of carbon(IV) oxide",
+            "D": "reduction of carbon(IV) oxide"
+          },
+          "correct_answer": "D",
+          "explanation": "Reduction of CO₂ to glucose using ATP and NADPH."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "2017:Q15",
+          "question": "Chlorofluorocarbons are air pollutants that originate from",
+          "has_diagram": false,
+          "options": {
+            "A": "crude oil refining",
+            "B": "coal mining",
+            "C": "motor vehicle exhaust",
+            "D": "cooling systems"
+          },
+          "correct_answer": "D",
+          "explanation": "CFCs (Freons) originate from refrigerators and air-conditioning cooling systems."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "2017:Q16",
+          "question": "Which of the following is at the organ level of organization?",
+          "has_diagram": false,
+          "options": {
+            "A": "Volvox sp.",
+            "B": "Paramecium caudatum",
+            "C": "Hydra viridis",
+            "D": "Onion bulb"
+          },
+          "correct_answer": "D",
+          "explanation": "Onion bulb (modified shoot/organ); Hydra is tissue level, Volvox is colonial, Paramecium is cellular."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "2017:Q17",
+          "question": "The simplest form of reproduction is",
+          "has_diagram": false,
+          "options": {
+            "A": "conjugation",
+            "B": "budding",
+            "C": "spore formation",
+            "D": "binary fission"
+          },
+          "correct_answer": "D",
+          "explanation": "Binary fission."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "2017:Q18",
+          "question": "Which of the following is a characteristic of wind-pollinated flowers?",
+          "has_diagram": false,
+          "options": {
+            "A": "Flowers lack nectar",
+            "B": "Flowers are conspicuous",
+            "C": "Flowers have perianths",
+            "D": "Flowers are bisexual"
+          },
+          "correct_answer": "A",
+          "explanation": "Wind-pollinated flowers lack nectar and scent."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "2017:Q19",
+          "question": "From the excretory organs diagram above, the most efficient in terms of water conservation is represented by",
+          "has_diagram": true,
+          "diagram_description": "Same four excretory organs diagram as Q7 (IV: mammalian kidney).",
+          "options": {
+            "A": "I",
+            "B": "II",
+            "C": "III",
+            "D": "IV"
+          },
+          "correct_answer": "D",
+          "explanation": "The mammalian kidney (IV) with loop of Henle conserves water efficiently."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "2017:Q20",
+          "question": "The process required for formation of gametes in sexual reproduction is",
+          "has_diagram": false,
+          "options": {
+            "A": "implantation",
+            "B": "fertilization",
+            "C": "mitosis",
+            "D": "meiosis"
+          },
+          "correct_answer": "D",
+          "explanation": "Meiosis produces haploid gametes."
+        },
+        {
+          "question_number": 21,
+          "exam_reference": "2017:Q21",
+          "question": "In an experiment to determine the humus in a soil sample: Mass of dish = 20.0g; Mass of dry soil = 7.5g; Mass of dish + soil after burning = 25.0g. The percentage of humus in the given sample is",
+          "has_diagram": false,
+          "options": {
+            "A": "9.1",
+            "B": "37.5",
+            "C": "12.5",
+            "D": "33.3"
+          },
+          "correct_answer": "D",
+          "explanation": "Initial = 20 + 7.5 = 27.5g; humus burnt = 27.5 - 25.0 = 2.5g; % = (2.5 / 7.5) × 100% = 33.3%."
+        },
+        {
+          "question_number": 22,
+          "exam_reference": "2017:Q22",
+          "question": "The presence of termites and earthworms in soil promotes",
+          "has_diagram": false,
+          "options": {
+            "A": "porosity and fertility",
+            "B": "porosity and aeration",
+            "C": "aeration and fertility",
+            "D": "acidity and aeration"
+          },
+          "correct_answer": "C",
+          "explanation": "Burrowing aerates the soil and organic breakdown improves fertility."
+        },
+        {
+          "question_number": 23,
+          "exam_reference": "2017:Q23",
+          "question": "In a 15m² habitat, the total number of Tridax counted using a 1.6m² quadrat thrown randomly 50 times was 400. What is the population density of Tridax?",
+          "has_diagram": false,
+          "options": {
+            "A": "12",
+            "B": "16",
+            "C": "8",
+            "D": "5"
+          },
+          "correct_answer": "D",
+          "explanation": "Average per throw = 400 / 50 = 8 per 1.6m² -> density = 8 / 1.6 = 5 plants/m²."
+        },
+        {
+          "question_number": 24,
+          "exam_reference": "2017:Q24",
+          "question": "Which of the following is a sex-linked character?",
+          "has_diagram": false,
+          "options": {
+            "A": "Dwarfism",
+            "B": "Albinism",
+            "C": "Tongue rolling",
+            "D": "Colour blindness"
+          },
+          "correct_answer": "D",
+          "explanation": "Colour blindness."
+        },
+        {
+          "question_number": 25,
+          "exam_reference": "2017:Q25",
+          "question": "The outermost tissue of herbaceous roots is the",
+          "has_diagram": false,
+          "options": {
+            "A": "cuticle",
+            "B": "pericycle",
+            "C": "epidermis",
+            "D": "endodermis"
+          },
+          "correct_answer": "C",
+          "explanation": "Epidermis (piliferous layer; roots lack a cuticle)."
+        },
+        {
+          "question_number": 26,
+          "exam_reference": "2017:Q26",
+          "question": "The respective tissues that transport water and manufactured food in plants are",
+          "has_diagram": false,
+          "options": {
+            "A": "xylem and phloem",
+            "B": "phloem and tracheid",
+            "C": "phloem and xylem",
+            "D": "xylem and tracheid"
+          },
+          "correct_answer": "A",
+          "explanation": "Xylem transports water; phloem transports manufactured food."
+        },
+        {
+          "question_number": 27,
+          "exam_reference": "2017:Q27",
+          "question": "An adaptive feature of plants in the savanna is",
+          "has_diagram": false,
+          "options": {
+            "A": "fissured bark",
+            "B": "few grasses",
+            "C": "tall trees",
+            "D": "long lifespan"
+          },
+          "correct_answer": "A",
+          "explanation": "Thick fissured/corky bark resists seasonal bush fires."
+        },
+        {
+          "question_number": 28,
+          "exam_reference": "2017:Q28",
+          "question": "A grasshopper's cuticle becomes green during the rainy season and black after fire. The reason for the change is to",
+          "has_diagram": false,
+          "options": {
+            "A": "obtain food",
+            "B": "hunt predators",
+            "C": "secure mates",
+            "D": "escape detection"
+          },
+          "correct_answer": "D",
+          "explanation": "Camouflage to escape detection by predators."
+        },
+        {
+          "question_number": 29,
+          "exam_reference": "2017:Q29",
+          "question": "Which of the following is the most advanced plant?",
+          "has_diagram": false,
+          "options": {
+            "A": "Marchantia",
+            "B": "Dryopteris",
+            "C": "Chlamydomonas",
+            "D": "Spirogyra"
+          },
+          "correct_answer": "B",
+          "explanation": "Dryopteris is a fern (vascular pteridophyte), more advanced than bryophytes (Marchantia) and algae."
+        },
+        {
+          "question_number": 30,
+          "exam_reference": "2017:Q30",
+          "question": "The soil type with the least ability to retain nutrients is",
+          "has_diagram": false,
+          "options": {
+            "A": "sandy loam",
+            "B": "clayey loam",
+            "C": "loam",
+            "D": "sand"
+          },
+          "correct_answer": "D",
+          "explanation": "Nutrients leach out rapidly from porous sandy soil."
+        },
+        {
+          "question_number": 31,
+          "exam_reference": "2017:Q31",
+          "question": "A humming bird is able to feed on nectar because its beak is",
+          "has_diagram": false,
+          "options": {
+            "A": "short, slender and ridged",
+            "B": "short, strong and conical",
+            "C": "long, slender and slightly curved",
+            "D": "long, wide and slightly curved"
+          },
+          "correct_answer": "C",
+          "explanation": "Long, slender, slightly curved beak reaches flower nectaries."
+        },
+        {
+          "question_number": 32,
+          "exam_reference": "2017:Q32",
+          "question": "Use the fish gill diagram above to answer questions 32 and 33. The part labelled III acts as",
+          "has_diagram": true,
+          "diagram_description": "Fish gill structure showing gill arch (I), gill raker (II), and gill filaments (III).",
+          "options": {
+            "A": "water outlet",
+            "B": "food strainer",
+            "C": "exchange surface",
+            "D": "blood transporter"
+          },
+          "correct_answer": "C",
+          "explanation": "III represents the richly vascularized gill filaments (gaseous exchange surface)."
+        },
+        {
+          "question_number": 33,
+          "exam_reference": "2017:Q33",
+          "question": "The part labelled II is the",
+          "has_diagram": true,
+          "diagram_description": "Same fish gill diagram as Q32.",
+          "options": {
+            "A": "arch",
+            "B": "filament",
+            "C": "slit",
+            "D": "raker"
+          },
+          "correct_answer": "D",
+          "explanation": "II is the gill raker for straining food particles."
+        },
+        {
+          "question_number": 34,
+          "exam_reference": "2017:Q34",
+          "question": "The effect of overcrowding is",
+          "has_diagram": false,
+          "options": {
+            "A": "immigration",
+            "B": "reduced competition",
+            "C": "emigration",
+            "D": "reduced mortality"
+          },
+          "correct_answer": "C",
+          "explanation": "Overcrowding drives individuals to emigrate to less crowded areas."
+        },
+        {
+          "question_number": 35,
+          "exam_reference": "2017:Q35",
+          "question": "The vertebrae that allow the skull to nod and rotate are",
+          "has_diagram": false,
+          "options": {
+            "A": "axis and cervical",
+            "B": "atlas and thoracic",
+            "C": "axis and atlas",
+            "D": "atlas and cervical"
+          },
+          "correct_answer": "C",
+          "explanation": "Atlas (nodding) and axis (rotation)."
+        },
+        {
+          "question_number": 36,
+          "exam_reference": "2017:Q36",
+          "question": "The component of the cell that determines paternity resides in the",
+          "has_diagram": false,
+          "options": {
+            "A": "centrosome",
+            "B": "ribosome",
+            "C": "nucleus",
+            "D": "mitochondria"
+          },
+          "correct_answer": "C",
+          "explanation": "Nuclear DNA determines paternity."
+        },
+        {
+          "question_number": 37,
+          "exam_reference": "2017:Q37",
+          "question": "Which of the following beak types is an adaptation for aquatic feeding?",
+          "has_diagram": true,
+          "diagram_description": "Four bird beak diagrams A–D; B shows the long straight spear-like beak of a heron/aquatic feeder.",
+          "options": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D"
+          },
+          "correct_answer": "B",
+          "explanation": "B is the long pointed beak of a heron/water bird."
+        },
+        {
+          "question_number": 38,
+          "exam_reference": "2017:Q38",
+          "question": "The insect-trapping by the leaves of Venus flytrap is an example of",
+          "has_diagram": false,
+          "options": {
+            "A": "adaptive coloration",
+            "B": "structural adaptation",
+            "C": "environmental adaptation",
+            "D": "behavioural adaptation"
+          },
+          "correct_answer": "B",
+          "explanation": "Modified hinged leaves with trigger hairs are a structural adaptation (also shows rapid nastic response)."
+        },
+        {
+          "question_number": 39,
+          "exam_reference": "2017:Q39",
+          "question": "Morphological variation in humans includes",
+          "has_diagram": false,
+          "options": {
+            "A": "height, skin colour and tongue rolling",
+            "B": "weight, fingerprints and body shape",
+            "C": "height, weight and blood group",
+            "D": "skin colour, blood group and height"
+          },
+          "correct_answer": "B",
+          "explanation": "Weight, fingerprints, and body shape are all physical/morphological traits (tongue rolling and blood group are physiological)."
+        },
+        {
+          "question_number": 40,
+          "exam_reference": "2017:Q40",
+          "question": "Which of the following is correct about blood transfusion?",
+          "has_diagram": false,
+          "options": {
+            "A": "Group AB can only receive from groups A and B and not from group O",
+            "B": "Group O can receive from groups A and B and from AB",
+            "C": "Group B can only donate to blood group B not to AB and O",
+            "D": "Group O can donate to groups A, B and AB but cannot receive from them"
+          },
+          "correct_answer": "D",
+          "explanation": "Group O is the universal donor but can only receive group O blood."
+        }
+      ]
+    },
+    {
+      "chapter": 27,
+      "title": "BIOLOGY: 2019 UTME STRUCTURED QUESTIONS",
+      "total_questions": 40,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "2019:Q1",
+          "question": "A plant which grows in a soil that lacks nitrogen is likely to be",
+          "has_diagram": false,
+          "options": {
+            "A": "epiphytic",
+            "B": "saprophytic",
+            "C": "carnivorous",
+            "D": "parasitic"
+          },
+          "correct_answer": "C",
+          "explanation": "Carnivorous plants trap insects to supplement nitrogen."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "2019:Q2",
+          "question": "The bright colours of the comb and feathers in the peacock are for",
+          "has_diagram": false,
+          "options": {
+            "A": "sex differentiation",
+            "B": "beauty",
+            "C": "courtship",
+            "D": "defence"
+          },
+          "correct_answer": "C",
+          "explanation": "Courtship display to attract the peahen."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "2019:Q3",
+          "question": "A gene which expresses itself only in the homozygous condition is",
+          "has_diagram": false,
+          "options": {
+            "A": "mutant",
+            "B": "dominant",
+            "C": "recessive",
+            "D": "lethal"
+          },
+          "correct_answer": "C",
+          "explanation": "Recessive."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "2019:Q4",
+          "question": "The theory of mutation as the basis of heredity was propounded by",
+          "has_diagram": false,
+          "options": {
+            "A": "Charles Darwin",
+            "B": "Hugo de Vries",
+            "C": "Gregor Mendel",
+            "D": "Jean Lamarck"
+          },
+          "correct_answer": "B",
+          "explanation": "Hugo de Vries."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "2019:Q5",
+          "question": "Which of the following characters is NOT sex-linked?",
+          "has_diagram": false,
+          "options": {
+            "A": "Albinism",
+            "B": "Baldness",
+            "C": "Haemophilia",
+            "D": "Colour blindness"
+          },
+          "correct_answer": "A",
+          "explanation": "Albinism is autosomal recessive."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "2019:Q6",
+          "question": "Which of these instruments is used to demonstrate the response of roots and shoots to gravity?",
+          "has_diagram": false,
+          "options": {
+            "A": "Klinostat",
+            "B": "Manometer",
+            "C": "Potometer",
+            "D": "Photometer"
+          },
+          "correct_answer": "A",
+          "explanation": "Klinostat."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "2019:Q7",
+          "question": "The part of the brain that regulates most biological cycles in humans is",
+          "has_diagram": false,
+          "options": {
+            "A": "olfactory lobe",
+            "B": "optic lobe",
+            "C": "medulla oblongata",
+            "D": "pineal body"
+          },
+          "correct_answer": "D",
+          "explanation": "Pineal body."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "2019:Q8",
+          "question": "A severe deficiency of thyroxin results in",
+          "has_diagram": false,
+          "options": {
+            "A": "diabetes mellitus",
+            "B": "sexual underdevelopment",
+            "C": "cretinism",
+            "D": "gigantism"
+          },
+          "correct_answer": "C",
+          "explanation": "Cretinism."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "2019:Q9",
+          "question": "In which part of the human body does the secretion of the growth hormone occur?",
+          "has_diagram": false,
+          "options": {
+            "A": "Head region",
+            "B": "Waist region",
+            "C": "Neck region",
+            "D": "Gonads"
+          },
+          "correct_answer": "A",
+          "explanation": "Pituitary gland in the head region."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "2019:Q10",
+          "question": "The hormone involved in parturition is",
+          "has_diagram": false,
+          "options": {
+            "A": "glucagon",
+            "B": "thyronine",
+            "C": "oxytocin",
+            "D": "secretin"
+          },
+          "correct_answer": "C",
+          "explanation": "Oxytocin stimulates uterine contractions during labour (parturition)."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "2019:Q11",
+          "question": "Fertilization occurs in which part of the mammalian reproductive tract?",
+          "has_diagram": false,
+          "options": {
+            "A": "Cervix",
+            "B": "Vagina",
+            "C": "Uterus",
+            "D": "Oviduct"
+          },
+          "correct_answer": "D",
+          "explanation": "Oviduct (Fallopian tube)."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "2019:Q12",
+          "question": "A pair of monozygotic twins have",
+          "has_diagram": false,
+          "options": {
+            "A": "same placenta and same umbilical cord",
+            "B": "different placentae and different umbilical cords",
+            "C": "same placenta but different umbilical cords",
+            "D": "different placentae but same umbilical cord"
+          },
+          "correct_answer": "C",
+          "explanation": "Identical twins share one placenta but each has its own umbilical cord."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "2019:Q13",
+          "question": "Asexual reproduction in Spirogyra is by",
+          "has_diagram": false,
+          "options": {
+            "A": "fragmentation",
+            "B": "binary fission",
+            "C": "conjugation",
+            "D": "budding"
+          },
+          "correct_answer": "A",
+          "explanation": "Fragmentation."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "2019:Q14",
+          "question": "The part of the cell where respiration occurs is the",
+          "has_diagram": false,
+          "options": {
+            "A": "mitochondria",
+            "B": "ribosome",
+            "C": "Golgi body",
+            "D": "lysosome"
+          },
+          "correct_answer": "A",
+          "explanation": "Mitochondria."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "2019:Q15",
+          "question": "The oxygen released during photosynthesis comes from",
+          "has_diagram": false,
+          "options": {
+            "A": "carbon dioxide",
+            "B": "sunlight",
+            "C": "chlorophyll",
+            "D": "water"
+          },
+          "correct_answer": "D",
+          "explanation": "Photolysis of water."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "2019:Q16",
+          "question": "A leaf to be tested for starch is placed in alcohol to",
+          "has_diagram": false,
+          "options": {
+            "A": "soften it",
+            "B": "decolourize it",
+            "C": "harden it",
+            "D": "cool it"
+          },
+          "correct_answer": "B",
+          "explanation": "Boiling in alcohol removes chlorophyll (decolourizes the leaf)."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "2019:Q17",
+          "question": "The nitrogenous base not found in DNA is",
+          "has_diagram": false,
+          "options": {
+            "A": "cytosine",
+            "B": "adenine",
+            "C": "thymine",
+            "D": "uracil"
+          },
+          "correct_answer": "D",
+          "explanation": "Uracil is found in RNA; DNA has thymine instead."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "2019:Q18",
+          "question": "One of the following contains digestive enzymes in the cell:",
+          "has_diagram": false,
+          "options": {
+            "A": "endoplasmic reticulum",
+            "B": "nucleus",
+            "C": "lysosome",
+            "D": "centrosome"
+          },
+          "correct_answer": "C",
+          "explanation": "Lysosomes contain hydrolytic digestive enzymes."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "2019:Q19",
+          "question": "A flower with inferior ovary is said to be",
+          "has_diagram": false,
+          "options": {
+            "A": "perigynous",
+            "B": "epigynous",
+            "C": "hypogynous",
+            "D": "progynous"
+          },
+          "correct_answer": "B",
+          "explanation": "Epigynous flower has an inferior ovary."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "2019:Q20",
+          "question": "Which of the following is not necessary for germination?",
+          "has_diagram": false,
+          "options": {
+            "A": "Light",
+            "B": "Water",
+            "C": "Air",
+            "D": "Temperature"
+          },
+          "correct_answer": "A",
+          "explanation": "Seeds germinate underground in the dark; water, oxygen (air), and suitable temperature are required."
+        },
+        {
+          "question_number": 21,
+          "exam_reference": "2019:Q21",
+          "question": "The figure (Fig. 2) is a section of a drupe. The part numbered 2 is",
+          "has_diagram": true,
+          "diagram_description": "Longitudinal section of a drupe (mango) showing epicarp (1), mesocarp (2), endocarp (3), and seed (4).",
+          "options": {
+            "A": "epicarp",
+            "B": "endocarp",
+            "C": "mesocarp",
+            "D": "pericarp"
+          },
+          "correct_answer": "C",
+          "explanation": "2 is the fleshy mesocarp."
+        },
+        {
+          "question_number": 22,
+          "exam_reference": "2019:Q22",
+          "question": "The type of vegetative reproduction illustrated in the diagram is",
+          "has_diagram": true,
+          "diagram_description": "Bryophyllum leaf with tiny plantlets sprouting from marginal notches.",
+          "options": {
+            "A": "grafting",
+            "B": "adventitious bud",
+            "C": "sucker",
+            "D": "aerial layering"
+          },
+          "correct_answer": "B",
+          "explanation": "Foliar adventitious buds on Bryophyllum."
+        },
+        {
+          "question_number": 23,
+          "exam_reference": "2019:Q23",
+          "question": "Which of the following is not an excretory organ?",
+          "has_diagram": false,
+          "options": {
+            "A": "Lungs",
+            "B": "Kidney",
+            "C": "Leaf",
+            "D": "Large intestine"
+          },
+          "correct_answer": "D",
+          "explanation": "Large intestine egests undigested faeces."
+        },
+        {
+          "question_number": 24,
+          "exam_reference": "2019:Q24",
+          "question": "The nephridia in the earthworm form part of the",
+          "has_diagram": false,
+          "options": {
+            "A": "reproductive system",
+            "B": "respiratory system",
+            "C": "circulatory system",
+            "D": "excretory system"
+          },
+          "correct_answer": "D",
+          "explanation": "Excretory system."
+        },
+        {
+          "question_number": 25,
+          "exam_reference": "2019:Q25",
+          "question": "One of the following is also known as mitral valve:",
+          "has_diagram": false,
+          "options": {
+            "A": "tricuspid valve",
+            "B": "aortic valve",
+            "C": "semilunar valve",
+            "D": "bicuspid valve"
+          },
+          "correct_answer": "D",
+          "explanation": "Bicuspid valve."
+        },
+        {
+          "question_number": 26,
+          "exam_reference": "2019:Q26",
+          "question": "Prolonged bleeding can arise from deficiency of the following except",
+          "has_diagram": false,
+          "options": {
+            "A": "iron",
+            "B": "calcium",
+            "C": "platelet",
+            "D": "vitamin K"
+          },
+          "correct_answer": "A",
+          "explanation": "Iron is for haemoglobin, not blood clotting."
+        },
+        {
+          "question_number": 27,
+          "exam_reference": "2019:Q27",
+          "question": "Blood supply to the heart tissue itself is via",
+          "has_diagram": false,
+          "options": {
+            "A": "renal artery",
+            "B": "ovarian artery",
+            "C": "carotid artery",
+            "D": "coronary artery"
+          },
+          "correct_answer": "D",
+          "explanation": "Coronary artery."
+        },
+        {
+          "question_number": 28,
+          "exam_reference": "2019:Q28",
+          "question": "A plant that grows in brackish waters can be described as",
+          "has_diagram": false,
+          "options": {
+            "A": "mesophyte",
+            "B": "halophyte",
+            "C": "hydrophyte",
+            "D": "xerophyte"
+          },
+          "correct_answer": "B",
+          "explanation": "Halophyte (salt-tolerant plant)."
+        },
+        {
+          "question_number": 29,
+          "exam_reference": "2019:Q29",
+          "question": "Which of the following vertebrae is entirely centrum?",
+          "has_diagram": false,
+          "options": {
+            "A": "Cervical",
+            "B": "Caudal",
+            "C": "Thoracic",
+            "D": "Lumbar"
+          },
+          "correct_answer": "B",
+          "explanation": "Caudal vertebrae are solid pieces of centrum."
+        },
+        {
+          "question_number": 30,
+          "exam_reference": "2019:Q30",
+          "question": "The numbers of pairs of cranial and spinal nerves in man are respectively",
+          "has_diagram": false,
+          "options": {
+            "A": "12 and 33",
+            "B": "33 and 12",
+            "C": "31 and 12",
+            "D": "12 and 31"
+          },
+          "correct_answer": "D",
+          "explanation": "Humans have 12 pairs of cranial nerves and 31 pairs of spinal nerves."
+        },
+        {
+          "question_number": 31,
+          "exam_reference": "2019:Q31",
+          "question": "The digestive enzyme found in the ileum is",
+          "has_diagram": false,
+          "options": {
+            "A": "trypsin",
+            "B": "pepsin",
+            "C": "erepsin",
+            "D": "renin"
+          },
+          "correct_answer": "C",
+          "explanation": "Erepsin (peptidase) is in intestinal juice (ileum)."
+        },
+        {
+          "question_number": 32,
+          "exam_reference": "2019:Q32",
+          "question": "One of the symptoms that arise from Rhesus incompatibility in the newborn is",
+          "has_diagram": false,
+          "options": {
+            "A": "oedema",
+            "B": "jaundice",
+            "C": "cough",
+            "D": "haemorrhage"
+          },
+          "correct_answer": "B",
+          "explanation": "Rapid haemolysis of foetal RBCs causes neonatal jaundice (erythroblastosis foetalis)."
+        },
+        {
+          "question_number": 33,
+          "exam_reference": "2019:Q33",
+          "question": "Which of the following is known as cyanocobalamin?",
+          "has_diagram": false,
+          "options": {
+            "A": "Vitamin B6",
+            "B": "Vitamin C",
+            "C": "Vitamin B12",
+            "D": "Vitamin D"
+          },
+          "correct_answer": "C",
+          "explanation": "Vitamin B₁₂."
+        },
+        {
+          "question_number": 34,
+          "exam_reference": "2019:Q34",
+          "question": "A plant that becomes pale because it does not receive enough light is said to be",
+          "has_diagram": false,
+          "options": {
+            "A": "variegated",
+            "B": "evergreen",
+            "C": "etiolated",
+            "D": "malnourished"
+          },
+          "correct_answer": "C",
+          "explanation": "Etiolated."
+        },
+        {
+          "question_number": 35,
+          "exam_reference": "2019:Q35",
+          "question": "A reptile always lays its eggs",
+          "has_diagram": false,
+          "options": {
+            "A": "on trees",
+            "B": "on land",
+            "C": "in water",
+            "D": "in swamps"
+          },
+          "correct_answer": "B",
+          "explanation": "Even aquatic reptiles (turtles, crocodiles) come onto land to lay shelled amniotic eggs."
+        },
+        {
+          "question_number": 36,
+          "exam_reference": "2019:Q36",
+          "question": "The pupal stage of the butterfly is known as",
+          "has_diagram": false,
+          "options": {
+            "A": "larva",
+            "B": "maggot",
+            "C": "grub",
+            "D": "chrysalis"
+          },
+          "correct_answer": "D",
+          "explanation": "Chrysalis."
+        },
+        {
+          "question_number": 37,
+          "exam_reference": "2019:Q37",
+          "question": "Which of the following is a viral disease?",
+          "has_diagram": false,
+          "options": {
+            "A": "Common cold",
+            "B": "Leprosy",
+            "C": "Syphilis",
+            "D": "Gonorrhoea"
+          },
+          "correct_answer": "A",
+          "explanation": "Common cold (rhinovirus); leprosy, syphilis, and gonorrhoea are bacterial."
+        },
+        {
+          "question_number": 38,
+          "exam_reference": "2019:Q38",
+          "question": "A moss belongs to the group called",
+          "has_diagram": false,
+          "options": {
+            "A": "Pteridophyta",
+            "B": "Bryophyta",
+            "C": "Schizophyta",
+            "D": "Spermatophyta"
+          },
+          "correct_answer": "B",
+          "explanation": "Bryophyta."
+        },
+        {
+          "question_number": 39,
+          "exam_reference": "2019:Q39",
+          "question": "The cell of a bacterium is described as",
+          "has_diagram": false,
+          "options": {
+            "A": "unicellular",
+            "B": "eukaryotic",
+            "C": "prokaryotic",
+            "D": "multicellular"
+          },
+          "correct_answer": "C",
+          "explanation": "Prokaryotic."
+        },
+        {
+          "question_number": 40,
+          "exam_reference": "2019:Q40",
+          "question": "A red blood cell placed in distilled water undergoes haemolysis because of",
+          "has_diagram": false,
+          "options": {
+            "A": "ex-osmosis",
+            "B": "endo-osmosis",
+            "C": "diffusion",
+            "D": "capillarity"
+          },
+          "correct_answer": "B",
+          "explanation": "Endo-osmosis of water from hypotonic distilled water into the cell causes it to swell and burst."
+        }
+      ]
+    }
+  ]
+}

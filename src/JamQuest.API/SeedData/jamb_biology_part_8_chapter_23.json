@@ -1,0 +1,2164 @@
+{
+  "book": "Jamb Series Remix - Past Questions and Answers on Biology",
+  "author": "Sam O. Adedara",
+  "part": 8,
+  "part_title": "(Chapter 23)",
+  "chapters_included": [
+    23
+  ],
+  "total_chapters": 1,
+  "total_questions": 151,
+  "chapters": [
+    {
+      "chapter": 23,
+      "title": "ECOLOGY II: SUCCESSION, ADAPTATION, NUTRIENT RECYCLING",
+      "total_questions": 151,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "1978:Q1",
+          "question": "A plant which grows on another plant without apparent harm to the host plant is called",
+          "has_diagram": false,
+          "options": {
+            "A": "a parasite",
+            "B": "an epiphyte",
+            "C": "a saprophyte",
+            "D": "a predator",
+            "E": "a hermaphrodite"
+          },
+          "correct_answer": "B",
+          "explanation": "An epiphyte uses the host plant only for physical support and makes its own food by photosynthesis."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "1979:Q19",
+          "question": "In which of these associations is much harm done to one of the partners?",
+          "has_diagram": false,
+          "options": {
+            "A": "Symbiosis",
+            "B": "Epiphytism",
+            "C": "Commensalism",
+            "D": "Parasitism",
+            "E": "Mutualism"
+          },
+          "correct_answer": "D",
+          "explanation": "In parasitism (+, -), the parasite benefits while harming the host."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "1980:Q38",
+          "question": "A student trying to find out the order in which organisms appear on a cleared plot is studying one of the following:",
+          "has_diagram": false,
+          "options": {
+            "A": "Ecosystem",
+            "B": "Food chain",
+            "C": "Food web",
+            "D": "Succession",
+            "E": "Community"
+          },
+          "correct_answer": "D",
+          "explanation": "Ecological succession is the orderly, predictable sequence of community changes over time."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "1980:Q39",
+          "question": "An organism X lives entirely on the waste products in another organism Y. In this association X is a",
+          "has_diagram": false,
+          "options": {
+            "A": "symbiont",
+            "B": "commensal",
+            "C": "saprophyte",
+            "D": "parasite",
+            "E": "epiphyte"
+          },
+          "correct_answer": "B",
+          "explanation": "Feeding on waste products without harming Y is commensalism (book key prints C for saprophyte)."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "1981:Q28",
+          "question": "Which of the following statements is NOT true of symbiosis?",
+          "has_diagram": false,
+          "options": {
+            "A": "Symbionts must be living",
+            "B": "It is an association of 'give and take'",
+            "C": "The association may involve two plants",
+            "D": "Association between two similar species",
+            "E": "Symbionts derive mutual benefit"
+          },
+          "correct_answer": "D",
+          "explanation": "Symbiosis occurs between organisms of different species; interaction between members of the same species is intraspecific competition."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "1982:Q42",
+          "question": "In which part of a leguminous plant can you find nitrogen-fixing bacteria (like Rhizobium)?",
+          "has_diagram": false,
+          "options": {
+            "A": "Spongy mesophyll of leaf",
+            "B": "At the nodes",
+            "C": "At the internodes",
+            "D": "In root nodules",
+            "E": "Palisade mesophyll of leaf"
+          },
+          "correct_answer": "D",
+          "explanation": "Symbiotic nitrogen-fixing bacteria live in root nodules (book notes Azotobacter in the original print is actually free-living in soil)."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "1982:Q50",
+          "question": "The absence of stomata shows that a leaf may be",
+          "has_diagram": false,
+          "options": {
+            "A": "from a floating plant",
+            "B": "from a submerged plant",
+            "C": "variegated",
+            "D": "from a terrestrial plant",
+            "E": "from a parasitic green plant"
+          },
+          "correct_answer": "B",
+          "explanation": "Submerged hydrophytes lack stomata and cuticle, exchanging gases directly across their thin epidermis."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "1983:Q25",
+          "question": "Plants which can survive in places where the water supply is limited are",
+          "has_diagram": false,
+          "options": {
+            "A": "bryophytes",
+            "B": "mesophytes",
+            "C": "xerophytes",
+            "D": "hydrophytes",
+            "E": "pteridophytes"
+          },
+          "correct_answer": "C",
+          "explanation": "Xerophytes are adapted to arid/desert conditions."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "1984:Q43",
+          "question": "Which of the following is NOT regarded as a pollutant on land or in the air?",
+          "has_diagram": false,
+          "options": {
+            "A": "Noise",
+            "B": "Smoke",
+            "C": "Sulphur dioxide",
+            "D": "Carbon monoxide",
+            "E": "Nitrogen"
+          },
+          "correct_answer": "E",
+          "explanation": "Nitrogen gas (N₂) is a normal, harmless major constituent (~78%) of air."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "1985:Q41",
+          "question": "A relationship between living organisms which is of mutual benefit is",
+          "has_diagram": false,
+          "options": {
+            "A": "parasitism",
+            "B": "saprophytism",
+            "C": "ecosystem",
+            "D": "symbiosis",
+            "E": "commensalism"
+          },
+          "correct_answer": "D",
+          "explanation": "Symbiosis (mutualism)."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "1987:Q3",
+          "question": "An organism found on a bare rock surface has features of algae and fungi. The organism is",
+          "has_diagram": false,
+          "options": {
+            "A": "an epiphyte",
+            "B": "a lichen",
+            "C": "a bryophyte",
+            "D": "a fern"
+          },
+          "correct_answer": "B",
+          "explanation": "Lichens are mutualistic associations of algae and fungi and act as pioneer colonizers on bare rocks."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "1987:Q25",
+          "question": "Use the transpiration rate graph above (Plants R, S, T, U vs Time of day) to answer questions 12 and 13. Which of the plants is likely to have broad leaves with thin cuticle?",
+          "has_diagram": true,
+          "diagram_description": "Graph of rate of transpiration vs time of day (10am–4pm) for four plants R (highest peak), S, T, and U (lowest curve).",
+          "options": {
+            "A": "R",
+            "B": "S",
+            "C": "T",
+            "D": "U"
+          },
+          "correct_answer": "A",
+          "explanation": "Plant R loses water fastest by transpiration, indicating broad leaves and thin cuticle."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "1987:Q26",
+          "question": "Which of the plants is likely to be a desert species?",
+          "has_diagram": true,
+          "diagram_description": "Same transpiration rate graph as Q12.",
+          "options": {
+            "A": "U",
+            "B": "T",
+            "C": "S",
+            "D": "R"
+          },
+          "correct_answer": "A",
+          "explanation": "Plant U loses the least water, characteristic of a desert xerophyte."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "1987:Q46",
+          "question": "Epiphytes growing on the branches of trees provide an example of the relationship known as",
+          "has_diagram": false,
+          "options": {
+            "A": "parasitism",
+            "B": "commensalism",
+            "C": "saprophytism",
+            "D": "holophytism"
+          },
+          "correct_answer": "B",
+          "explanation": "Commensalism (+, 0): the epiphyte gains support/light while the tree is unaffected."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "1988:Q40",
+          "question": "If an organism obtains its food by means of haustoria, it is said to be",
+          "has_diagram": false,
+          "options": {
+            "A": "holophytic",
+            "B": "heterophytic",
+            "C": "saprophytic",
+            "D": "parasitic"
+          },
+          "correct_answer": "D",
+          "explanation": "Parasitic plants (like mistletoe and dodder) penetrate host vascular tissues using haustoria."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "1988:Q41",
+          "question": "Which of the following relationships involves only one living organism?",
+          "has_diagram": false,
+          "options": {
+            "A": "Saprophytism",
+            "B": "Commensalism",
+            "C": "Parasitism",
+            "D": "Symbiosis"
+          },
+          "correct_answer": "A",
+          "explanation": "A saprophyte feeds on dead, non-living organic matter."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "1988:Q46",
+          "question": "Which of the following causes pollution?",
+          "has_diagram": false,
+          "options": {
+            "A": "Consumption of canned drinks",
+            "B": "The addition of fertilizer to farmland",
+            "C": "Respiration of living organisms",
+            "D": "Burning of refuse"
+          },
+          "correct_answer": "D",
+          "explanation": "Burning of refuse directly releases smoke, CO, SO₂, and particulates into the air."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "1989:Q41",
+          "question": "Lichen is an example of",
+          "has_diagram": false,
+          "options": {
+            "A": "a saprophytic organism",
+            "B": "a symbiotic association",
+            "C": "an epiphytic plant",
+            "D": "a carnivorous plant"
+          },
+          "correct_answer": "B",
+          "explanation": "Symbiotic (mutualistic) association between an alga and a fungus."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "1989:Q42",
+          "question": "A physiological adaptation of plants to the problem of excessive water loss is",
+          "has_diagram": false,
+          "options": {
+            "A": "reduction in the number of stomata",
+            "B": "reversal of the normal stomatal rhythm",
+            "C": "possession of shallow roots",
+            "D": "possession of waxy cuticle"
+          },
+          "correct_answer": "B",
+          "explanation": "Opening stomata at night and closing them by day (CAM / reversed stomatal rhythm) is a physiological adaptation; the others are structural."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "1989:Q45",
+          "question": "Which of the following is a dangerous product of coal burning?",
+          "has_diagram": false,
+          "options": {
+            "A": "Sulphur dioxide",
+            "B": "Carbon dioxide",
+            "C": "Carbon",
+            "D": "Nitrogen"
+          },
+          "correct_answer": "A",
+          "explanation": "Sulphur dioxide (SO₂) causes respiratory irritation and acid rain."
+        },
+        {
+          "question_number": 21,
+          "exam_reference": "1990:Q45",
+          "question": "Physiological adaptation to very dry conditions in animals is called",
+          "has_diagram": false,
+          "options": {
+            "A": "hibernation",
+            "B": "aestivation",
+            "C": "rejuvenation",
+            "D": "xeromorphism"
+          },
+          "correct_answer": "B",
+          "explanation": "Aestivation is dry-season dormancy (hibernation is cold-season dormancy)."
+        },
+        {
+          "question_number": 22,
+          "exam_reference": "1990:Q47",
+          "question": "Which of the following constitutes pollution?",
+          "has_diagram": false,
+          "options": {
+            "A": "Droppings from birds",
+            "B": "Loud disco music",
+            "C": "A pack of cigarettes",
+            "D": "Refuse in an incinerator"
+          },
+          "correct_answer": "B",
+          "explanation": "Loud disco music constitutes noise pollution."
+        },
+        {
+          "question_number": 23,
+          "exam_reference": "1990:Q49",
+          "question": "What do bacteria in root nodules derive from the host plant?",
+          "has_diagram": false,
+          "options": {
+            "A": "Protection and minerals",
+            "B": "Water and minerals",
+            "C": "Carbohydrates and water",
+            "D": "Protection and carbohydrates"
+          },
+          "correct_answer": "D",
+          "explanation": "The legume provides shelter/protection and carbohydrates; Rhizobium supplies fixed nitrogen."
+        },
+        {
+          "question_number": 24,
+          "exam_reference": "1991:Q45",
+          "question": "Which of the following is likely to occur in a deciduous forest during the dry season?",
+          "has_diagram": false,
+          "options": {
+            "A": "New leaves are formed",
+            "B": "The trees die off",
+            "C": "The undergrowth increases",
+            "D": "The ground becomes bare"
+          },
+          "correct_answer": "D",
+          "explanation": "Deciduous trees shed their leaves in the dry season to conserve water, leaving the ground bare/covered in dry litter."
+        },
+        {
+          "question_number": 25,
+          "exam_reference": "1991:Q46",
+          "question": "Which of these is NOT an adaptive feature for arboreal life?",
+          "has_diagram": false,
+          "options": {
+            "A": "Possession of a long tail",
+            "B": "Possession of claws",
+            "C": "Possession of teeth",
+            "D": "Counter shading in coat colour"
+          },
+          "correct_answer": "C",
+          "explanation": "Teeth are for feeding, not specifically for tree-dwelling (arboreal) life."
+        },
+        {
+          "question_number": 26,
+          "exam_reference": "1991:Q48",
+          "question": "Sources of air pollutants are",
+          "has_diagram": false,
+          "options": {
+            "A": "industrial chimneys, burning fossil oils and river dams",
+            "B": "sulphur dioxide, acid rain and pesticides",
+            "C": "sulphur mines, vehicle exhausts and aerosols",
+            "D": "sewage, smoke and old vehicles"
+          },
+          "correct_answer": "C",
+          "explanation": "Sulphur mines, vehicle exhausts, and aerosols are direct sources of air pollutants."
+        },
+        {
+          "question_number": 27,
+          "exam_reference": "1991:Q50",
+          "question": "Nitrogen-fixing micro-organisms in leguminous plants live symbiotically in the",
+          "has_diagram": false,
+          "options": {
+            "A": "root nodules",
+            "B": "tap roots",
+            "C": "branch roots",
+            "D": "root hairs"
+          },
+          "correct_answer": "A",
+          "explanation": "Root nodules."
+        },
+        {
+          "question_number": 28,
+          "exam_reference": "1992:Q32",
+          "question": "Which of the following is true of a climax community?",
+          "has_diagram": false,
+          "options": {
+            "A": "It persists until the environment or climate changes",
+            "B": "It changes drastically from one year to the next",
+            "C": "It is the first stage in succession",
+            "D": "It is made up of the tallest trees and the smallest animals"
+          },
+          "correct_answer": "A",
+          "explanation": "A climax community is in dynamic equilibrium and persists unless disturbed by climatic or environmental change."
+        },
+        {
+          "question_number": 29,
+          "exam_reference": "1992:Q47",
+          "question": "An example of plant adaptation to a xerophytic environment is represented by the development of",
+          "has_diagram": false,
+          "options": {
+            "A": "fleshy tissues and reduced leaves",
+            "B": "broad canopy and extensive surface root system",
+            "C": "thick barks and broad leaves",
+            "D": "rough leaves and shallow root system"
+          },
+          "correct_answer": "A",
+          "explanation": "Succulent water-storing stems/tissues and reduced/spiny leaves minimize transpiration."
+        },
+        {
+          "question_number": 30,
+          "exam_reference": "1993:Q39",
+          "question": "Two organisms of different species, living in close association but not dependent on each other are referred to as",
+          "has_diagram": false,
+          "options": {
+            "A": "parasites",
+            "B": "commensals",
+            "C": "symbionts",
+            "D": "autotrophs"
+          },
+          "correct_answer": "B",
+          "explanation": "Commensals."
+        },
+        {
+          "question_number": 31,
+          "exam_reference": "1993:Q41",
+          "question": "Plants adapted for life in salty marsh are called",
+          "has_diagram": false,
+          "options": {
+            "A": "hydrophytes",
+            "B": "xerophytes",
+            "C": "halophytes",
+            "D": "epiphytes"
+          },
+          "correct_answer": "C",
+          "explanation": "Halophytes (salt-tolerant plants, e.g. mangroves)."
+        },
+        {
+          "question_number": 32,
+          "exam_reference": "1993:Q42",
+          "question": "Which group of plants would be the first colonizers in an ecological succession changing rocks to soil?",
+          "has_diagram": false,
+          "options": {
+            "A": "Mosses",
+            "B": "Ferns",
+            "C": "Lichens",
+            "D": "Grasses"
+          },
+          "correct_answer": "C",
+          "explanation": "Lichens are pioneer colonizers on bare rocks."
+        },
+        {
+          "question_number": 33,
+          "exam_reference": "1993:Q45",
+          "question": "Carbon monoxide poisons tissues by",
+          "has_diagram": false,
+          "options": {
+            "A": "constricting the blood vessels",
+            "B": "killing the cells",
+            "C": "combining with haemoglobin",
+            "D": "rupturing the blood vessels"
+          },
+          "correct_answer": "C",
+          "explanation": "CO binds irreversibly with haemoglobin to form carboxyhaemoglobin, preventing oxygen transport."
+        },
+        {
+          "question_number": 34,
+          "exam_reference": "1993:Q26",
+          "question": "The bright colours of the comb and feathers in the peacock are for",
+          "has_diagram": false,
+          "options": {
+            "A": "sex differentiation",
+            "B": "beauty",
+            "C": "courtship",
+            "D": "defence"
+          },
+          "correct_answer": "C",
+          "explanation": "Courtship display to attract the peahen."
+        },
+        {
+          "question_number": 35,
+          "exam_reference": "1994:Q37",
+          "question": "Ecological succession ends with the formation of a stable",
+          "has_diagram": false,
+          "options": {
+            "A": "niche",
+            "B": "population",
+            "C": "pioneer community",
+            "D": "climax community"
+          },
+          "correct_answer": "D",
+          "explanation": "Climax community."
+        },
+        {
+          "question_number": 36,
+          "exam_reference": "1994:Q40",
+          "question": "People who suck petrol with their mouths run the risk of increasing in their blood the concentration of",
+          "has_diagram": false,
+          "options": {
+            "A": "iron",
+            "B": "lead",
+            "C": "calcium",
+            "D": "magnesium"
+          },
+          "correct_answer": "B",
+          "explanation": "Leaded petrol contains tetraethyllead (anti-knock agent), causing lead poisoning."
+        },
+        {
+          "question_number": 37,
+          "exam_reference": "1994:Q47",
+          "question": "Breathing root is an adaptation for survival in the",
+          "has_diagram": false,
+          "options": {
+            "A": "mangrove swamp",
+            "B": "desert",
+            "C": "arboreal habitat",
+            "D": "savanna"
+          },
+          "correct_answer": "A",
+          "explanation": "Pneumatophores (breathing roots) obtain oxygen in waterlogged anaerobic mangrove mud."
+        },
+        {
+          "question_number": 38,
+          "exam_reference": "1994:Q48",
+          "question": "Red coloration on the head of a male lizard helps it to",
+          "has_diagram": false,
+          "options": {
+            "A": "mark its territory",
+            "B": "camouflage in the environment",
+            "C": "secure its mate",
+            "D": "defend itself"
+          },
+          "correct_answer": "C",
+          "explanation": "Sexual display to attract females (secure mates)."
+        },
+        {
+          "question_number": 39,
+          "exam_reference": "1994:Q49",
+          "question": "A phenomenon by which an animal goes into a state of dormancy during the dry season is called",
+          "has_diagram": false,
+          "options": {
+            "A": "hibernation",
+            "B": "aestivation",
+            "C": "incubation",
+            "D": "deactivation"
+          },
+          "correct_answer": "B",
+          "explanation": "Aestivation."
+        },
+        {
+          "question_number": 40,
+          "exam_reference": "1995:Q35",
+          "question": "Colonization of a bare rock surface is termed",
+          "has_diagram": false,
+          "options": {
+            "A": "evolution",
+            "B": "speciation",
+            "C": "primary succession",
+            "D": "secondary succession"
+          },
+          "correct_answer": "C",
+          "explanation": "Primary succession begins on lifeless surfaces with no pre-existing soil."
+        },
+        {
+          "question_number": 41,
+          "exam_reference": "1995:Q45",
+          "question": "Environmental pollutants which can work through the media of water, soil and air include",
+          "has_diagram": false,
+          "options": {
+            "A": "carbon monoxide",
+            "B": "noise",
+            "C": "sulphur(IV) oxide",
+            "D": "smoke"
+          },
+          "correct_answer": "C",
+          "explanation": "SO₂ pollutes air directly, forms acid rain that acidifies soil, and leaches toxic metals into water bodies."
+        },
+        {
+          "question_number": 42,
+          "exam_reference": "1995:Q46",
+          "question": "The slender, long and slightly curved beak of the sunbird is an adaptation for feeding on",
+          "has_diagram": false,
+          "options": {
+            "A": "nectar",
+            "B": "small seeds",
+            "C": "big seeds",
+            "D": "insects"
+          },
+          "correct_answer": "A",
+          "explanation": "Reaches deep into floral tubes to suck nectar."
+        },
+        {
+          "question_number": 43,
+          "exam_reference": "1995:Q47",
+          "question": "Scales on reptiles are a feature for",
+          "has_diagram": false,
+          "options": {
+            "A": "conserving water",
+            "B": "conserving food",
+            "C": "protecting the skin",
+            "D": "locomotion"
+          },
+          "correct_answer": "A",
+          "explanation": "Dry keratinous scales prevent desiccation (water loss) on land."
+        },
+        {
+          "question_number": 44,
+          "exam_reference": "1995:Q48",
+          "question": "The colour of the ventral surface of a fish is lighter than that of the dorsal. This is mainly",
+          "has_diagram": false,
+          "options": {
+            "A": "an adaptation for movement",
+            "B": "an adaptation for camouflage",
+            "C": "for attracting mates",
+            "D": "for regulating body temperature"
+          },
+          "correct_answer": "B",
+          "explanation": "Countershading camouflages the fish from predators looking from above or below."
+        },
+        {
+          "question_number": 45,
+          "exam_reference": "1997:Q35",
+          "question": "Toads and lizards in an ecosystem depend on a limited quantity of food. This is an example of",
+          "has_diagram": false,
+          "options": {
+            "A": "parasitism",
+            "B": "intraspecific competition",
+            "C": "predation",
+            "D": "interspecific competition"
+          },
+          "correct_answer": "D",
+          "explanation": "Competition between two different species is interspecific competition."
+        },
+        {
+          "question_number": 46,
+          "exam_reference": "1995:Q38",
+          "question": "Adaptive features of plants to desert conditions include",
+          "has_diagram": false,
+          "options": {
+            "A": "thick barks, succulent stems and sunken stomata",
+            "B": "thin barks, succulent stems and sunken stomata",
+            "C": "thin barks, air floats on stems and sunken stomata",
+            "D": "air spaces in tissues, adventitious roots and thick barks"
+          },
+          "correct_answer": "A",
+          "explanation": "Thick bark, succulent water-storing stems, and sunken stomata minimize water loss."
+        },
+        {
+          "question_number": 47,
+          "exam_reference": "1995:Q46b",
+          "question": "Which is the most important pollutant of the marine environment in Nigeria?",
+          "has_diagram": false,
+          "options": {
+            "A": "Insecticides",
+            "B": "Sewage",
+            "C": "Oil",
+            "D": "Inorganic fertilizers"
+          },
+          "correct_answer": "C",
+          "explanation": "Crude oil spillage in the Niger Delta / coastal waters."
+        },
+        {
+          "question_number": 48,
+          "exam_reference": "1997:Q46",
+          "question": "Water loss is regulated in plants and animals by both the",
+          "has_diagram": false,
+          "options": {
+            "A": "scales and the skin",
+            "B": "scales and the hair",
+            "C": "thick leaves and the feathers",
+            "D": "leathery cuticle and the feathers"
+          },
+          "correct_answer": "D",
+          "explanation": "Leathery/waxy cuticle in plants and feathers/scales/skin in animals reduce water loss."
+        },
+        {
+          "question_number": 49,
+          "exam_reference": "1997:Q47",
+          "question": "What combination of characters should a prey develop to survive in the environment of its predator?",
+          "has_diagram": false,
+          "options": {
+            "A": "Camouflage, well developed limbs and effective vision",
+            "B": "Showy colour, big body and well developed limbs",
+            "C": "Camouflage, big body and effective vision",
+            "D": "Showy colour, well developed muscles and an acute sense of smell"
+          },
+          "correct_answer": "A",
+          "explanation": "Camouflage avoids detection, keen vision spots predators early, and strong limbs enable rapid escape."
+        },
+        {
+          "question_number": 50,
+          "exam_reference": "1998:Q31",
+          "question": "A freshwater plant such as water lily can solve the problem of buoyancy by the possession of",
+          "has_diagram": false,
+          "options": {
+            "A": "aerenchymatous tissues",
+            "B": "dissected leaves",
+            "C": "thin cell walls of the epidermis",
+            "D": "water-repelling epidermis"
+          },
+          "correct_answer": "A",
+          "explanation": "Aerenchyma contains large air spaces that provide buoyancy and oxygen storage."
+        },
+        {
+          "question_number": 51,
+          "exam_reference": "1998:Q43",
+          "question": "The biological association that contributes directly to succession in a community is",
+          "has_diagram": false,
+          "options": {
+            "A": "competition",
+            "B": "predation",
+            "C": "parasitism",
+            "D": "commensalism"
+          },
+          "correct_answer": "A",
+          "explanation": "Competition drives replacement of earlier pioneer species by better-adapted later species."
+        },
+        {
+          "question_number": 52,
+          "exam_reference": "1998:Q45",
+          "question": "Use the bird bills diagram above to answer questions 52 and 53. The bird's bill adapted for fishing is labelled",
+          "has_diagram": true,
+          "diagram_description": "Four bird beaks labelled I (weaverbird/seed-eater), II (eagle/hooked carnivore), III (sunbird/nectar), IV (heron/long straight pointed fishing bill).",
+          "options": {
+            "A": "I",
+            "B": "II",
+            "C": "III",
+            "D": "IV"
+          },
+          "correct_answer": "D",
+          "explanation": "IV is the long, straight, spear-like bill of a heron adapted for catching fish."
+        },
+        {
+          "question_number": 53,
+          "exam_reference": "1998:Q46",
+          "question": "Toes of the feet ending in sharp, curved hooks suitable for holding and tearing are most likely to belong to the bird with the bill in",
+          "has_diagram": true,
+          "diagram_description": "Same four bird bills diagram as Q52.",
+          "options": {
+            "A": "I",
+            "B": "II",
+            "C": "III",
+            "D": "IV"
+          },
+          "correct_answer": "B",
+          "explanation": "II is the hooked beak of a bird of prey (eagle/hawk), which also has sharp talons."
+        },
+        {
+          "question_number": 54,
+          "exam_reference": "1998:Q8",
+          "question": "In the whistling pine, leaves are reduced to brown scales and young stems are green. This is an adaptation for",
+          "has_diagram": false,
+          "options": {
+            "A": "obtaining food",
+            "B": "conserving nutrients",
+            "C": "storing water",
+            "D": "reducing transpiration"
+          },
+          "correct_answer": "D",
+          "explanation": "Reduced scale-like leaves drastically cut down transpirational water loss while green stems photosynthesize."
+        },
+        {
+          "question_number": 55,
+          "exam_reference": "1999:Q39",
+          "question": "The sign + is used to indicate an association where an organism gains, while 0 is used where an organism is unaffected. An association indicated as + 0 is known as",
+          "has_diagram": false,
+          "options": {
+            "A": "predation",
+            "B": "commensalism",
+            "C": "parasitism",
+            "D": "competition"
+          },
+          "correct_answer": "B",
+          "explanation": "Commensalism (+, 0)."
+        },
+        {
+          "question_number": 56,
+          "exam_reference": "1999:Q46",
+          "question": "The very bright colours in some types of mushroom",
+          "has_diagram": false,
+          "options": {
+            "A": "are a warning that they may be poisonous",
+            "B": "indicate that they are very tasty",
+            "C": "attract potential transporters of their spores",
+            "D": "perform the same function as bright colours in flowers"
+          },
+          "correct_answer": "A",
+          "explanation": "Warning colouration (aposematism) signals toxicity to deter grazing animals."
+        },
+        {
+          "question_number": 57,
+          "exam_reference": "1999:Q47",
+          "question": "The least adaptive feature for arboreal life is the",
+          "has_diagram": false,
+          "options": {
+            "A": "possession of four limbs",
+            "B": "possession of claws",
+            "C": "development of a long tail",
+            "D": "counter shading of coat colour"
+          },
+          "correct_answer": "A",
+          "explanation": "Four limbs are common to nearly all terrestrial tetrapods, not a specific arboreal adaptation."
+        },
+        {
+          "question_number": 58,
+          "exam_reference": "1999:Q49",
+          "question": "The loud cry made by a brooding hen when a predator is around is meant to",
+          "has_diagram": false,
+          "options": {
+            "A": "alert the poultry attendants",
+            "B": "attract cocks to come and fight the predator",
+            "C": "advertise the boundaries of its territory to intruders",
+            "D": "warn its chicks and other chickens of impending danger"
+          },
+          "correct_answer": "D",
+          "explanation": "Alarm call is part of parental care to warn chicks to take cover."
+        },
+        {
+          "question_number": 59,
+          "exam_reference": "2000:Q28",
+          "question": "An ecological succession often leads to",
+          "has_diagram": false,
+          "options": {
+            "A": "an increase in species diversity",
+            "B": "a decrease in species diversity",
+            "C": "an unstable community",
+            "D": "the dispersal of species"
+          },
+          "correct_answer": "A",
+          "explanation": "Succession progresses from simple pioneer communities to a complex, diverse climax community."
+        },
+        {
+          "question_number": 60,
+          "exam_reference": "2000:Q34",
+          "question": "Which of the following are adaptations of animals to aquatic habitats?",
+          "has_diagram": false,
+          "options": {
+            "A": "Gills, streamlined bodies and lateral line",
+            "B": "Lateral line, streamlined bodies and lungs",
+            "C": "Gills, scaly skin and lungs",
+            "D": "Gills, streamlined bodies and spiracles"
+          },
+          "correct_answer": "A",
+          "explanation": "Gills (dissolved O₂), streamlined body (reduced drag), and lateral line (pressure/vibrations) are classic aquatic adaptations (book key prints C by typo while explaining A)."
+        },
+        {
+          "question_number": 61,
+          "exam_reference": "2000:Q35",
+          "question": "Which of the following is an adaptation of forest species?",
+          "has_diagram": false,
+          "options": {
+            "A": "Few stomata",
+            "B": "Thick bark",
+            "C": "Buttress roots",
+            "D": "Reduced leaves"
+          },
+          "correct_answer": "C",
+          "explanation": "Tall rainforest trees develop buttress roots for anchorage in shallow forest soils."
+        },
+        {
+          "question_number": 62,
+          "exam_reference": "2000:Q45",
+          "question": "In a group of male Agama lizards, the one with the brightest head colour is the",
+          "has_diagram": false,
+          "options": {
+            "A": "dominant",
+            "B": "youngest",
+            "C": "oldest",
+            "D": "largest"
+          },
+          "correct_answer": "A",
+          "explanation": "The dominant territorial male displays the brightest red/orange head colour."
+        },
+        {
+          "question_number": 63,
+          "exam_reference": "2000:Q48",
+          "question": "A certain savanna grasshopper changes colour from green during the rainy season to brown during the dry season bush fires. The reason for these colour changes is that the",
+          "has_diagram": false,
+          "options": {
+            "A": "grasshopper is getting older",
+            "B": "environment temperature is changing",
+            "C": "grasshopper is avoiding predation",
+            "D": "grasshopper is frequently moulting"
+          },
+          "correct_answer": "C",
+          "explanation": "Seasonal camouflage helps it blend into green grass or burnt dry grass to avoid predators."
+        },
+        {
+          "question_number": 64,
+          "exam_reference": "2000:Q49",
+          "question": "Complex social behaviour and organization are found mostly in",
+          "has_diagram": false,
+          "options": {
+            "A": "insects",
+            "B": "birds",
+            "C": "reptiles",
+            "D": "mammals"
+          },
+          "correct_answer": "D",
+          "explanation": "Book key: D (especially humans/primates)."
+        },
+        {
+          "question_number": 65,
+          "exam_reference": "2000:Q50",
+          "question": "Which of the following structural features are adapted for uses other than water conservation?",
+          "has_diagram": false,
+          "options": {
+            "A": "Succulent stems",
+            "B": "Scales in animals",
+            "C": "Spines in plants",
+            "D": "Feathers in birds"
+          },
+          "correct_answer": "D",
+          "explanation": "Feathers are adapted for flight and thermal insulation, not water conservation."
+        },
+        {
+          "question_number": 66,
+          "exam_reference": "2001:Q1",
+          "question": "An association between the root nodule of a leguminous plant and Rhizobium sp. is known as",
+          "has_diagram": false,
+          "options": {
+            "A": "commensalism",
+            "B": "mycorrhiza",
+            "C": "parasitism",
+            "D": "symbiosis"
+          },
+          "correct_answer": "D",
+          "explanation": "Symbiosis (mutualism)."
+        },
+        {
+          "question_number": 67,
+          "exam_reference": "2001:Q29",
+          "question": "Carbon(IV) oxide content of the atmosphere is least affected by",
+          "has_diagram": false,
+          "options": {
+            "A": "cutting down and clearing of forest",
+            "B": "forest fires",
+            "C": "burning of fossil fuels",
+            "D": "plant and animal respiration"
+          },
+          "correct_answer": "D",
+          "explanation": "Natural respiration is balanced by photosynthesis; A, B, and C are anthropogenic disruptions that elevate CO₂."
+        },
+        {
+          "question_number": 68,
+          "exam_reference": "2001:Q45",
+          "question": "The stem of a typical aquatic plant usually has many",
+          "has_diagram": false,
+          "options": {
+            "A": "air cavities",
+            "B": "intercellular spaces",
+            "C": "water cavities",
+            "D": "water-conducting cells"
+          },
+          "correct_answer": "A",
+          "explanation": "Air cavities (aerenchyma) provide buoyancy."
+        },
+        {
+          "question_number": 69,
+          "exam_reference": "2001:Q47",
+          "question": "The ability of an organism to live successfully in an environment is known as",
+          "has_diagram": false,
+          "options": {
+            "A": "resistance",
+            "B": "competition",
+            "C": "succession",
+            "D": "adaptation"
+          },
+          "correct_answer": "D",
+          "explanation": "Adaptation."
+        },
+        {
+          "question_number": 70,
+          "exam_reference": "2001:Q48",
+          "question": "The most important adaptation of xerophytes is the ability of the protoplasm to",
+          "has_diagram": false,
+          "options": {
+            "A": "resist being damaged by loss of water",
+            "B": "store sugar and minerals in the vacuoles",
+            "C": "absorb water and swell",
+            "D": "shrink from the cell wall"
+          },
+          "correct_answer": "A",
+          "explanation": "Desiccation tolerance of the protoplasm allows survival through prolonged drought."
+        },
+        {
+          "question_number": 71,
+          "exam_reference": "2001:Q49",
+          "question": "A green snake in green grass is able to escape notice from predators because of its",
+          "has_diagram": false,
+          "options": {
+            "A": "disruptive colouration",
+            "B": "countershading",
+            "C": "warning colouration",
+            "D": "cryptic colouration"
+          },
+          "correct_answer": "D",
+          "explanation": "Cryptic (concealing) colouration blends the animal into its background."
+        },
+        {
+          "question_number": 72,
+          "exam_reference": "2001:Q50",
+          "question": "For heterotrophic organisms, competition is least caused by the inadequacy of",
+          "has_diagram": false,
+          "options": {
+            "A": "mates",
+            "B": "space",
+            "C": "light",
+            "D": "nutrients"
+          },
+          "correct_answer": "C",
+          "explanation": "Only autotrophs (plants) compete for light for photosynthesis."
+        },
+        {
+          "question_number": 73,
+          "exam_reference": "2002:Q10",
+          "question": "One of the adaptations to life on trees by a monkey is its possession of digits which are",
+          "has_diagram": false,
+          "options": {
+            "A": "extensible",
+            "B": "big",
+            "C": "opposable",
+            "D": "long"
+          },
+          "correct_answer": "C",
+          "explanation": "Opposable thumbs/digits enable firm grasping of tree branches."
+        },
+        {
+          "question_number": 74,
+          "exam_reference": "2002:Q11",
+          "question": "The community of plants in which the same species occur from year to year is the",
+          "has_diagram": false,
+          "options": {
+            "A": "annual species",
+            "B": "pioneer vegetation",
+            "C": "perennial species",
+            "D": "climax vegetation"
+          },
+          "correct_answer": "D",
+          "explanation": "Climax vegetation is stable and self-perpetuating (book key prints C for perennial species)."
+        },
+        {
+          "question_number": 75,
+          "exam_reference": "2002:Q18",
+          "question": "The supporting tissue of xylem is most poorly developed in",
+          "has_diagram": false,
+          "options": {
+            "A": "mangrove swamp plants",
+            "B": "grassland plants",
+            "C": "submerged water plants",
+            "D": "desert plants"
+          },
+          "correct_answer": "C",
+          "explanation": "Water provides buoyant support for submerged hydrophytes, so lignified xylem is poorly developed."
+        },
+        {
+          "question_number": 76,
+          "exam_reference": "2002:Q26",
+          "question": "Animals aestivate when the environment in which they live becomes",
+          "has_diagram": false,
+          "options": {
+            "A": "hot and dry",
+            "B": "cold and wet",
+            "C": "warm and humid",
+            "D": "windy and snowy"
+          },
+          "correct_answer": "A",
+          "explanation": "Aestivation is dormancy during hot, dry conditions (book prints 'restive' by typo for 'aestivate')."
+        },
+        {
+          "question_number": 77,
+          "exam_reference": "2002:Q27",
+          "question": "Birds which are large with long straight pointed beaks, long necks and long legs are likely to be",
+          "has_diagram": false,
+          "options": {
+            "A": "insect eaters",
+            "B": "fish catchers",
+            "C": "nectar feeders",
+            "D": "fruit eaters"
+          },
+          "correct_answer": "B",
+          "explanation": "Wading birds like herons and egrets have long legs, necks, and spear-like beaks for catching fish."
+        },
+        {
+          "question_number": 78,
+          "exam_reference": "2003:Q31",
+          "question": "One example of fossil fuels is",
+          "has_diagram": false,
+          "options": {
+            "A": "coral",
+            "B": "limestone",
+            "C": "coal",
+            "D": "firewood"
+          },
+          "correct_answer": "C",
+          "explanation": "Coal, petroleum, and natural gas are fossil fuels."
+        },
+        {
+          "question_number": 79,
+          "exam_reference": "2003:Q32",
+          "question": "The most effective method of dealing with non-biodegradable pollution is by",
+          "has_diagram": false,
+          "options": {
+            "A": "burying",
+            "B": "recycling",
+            "C": "incineration",
+            "D": "dumping"
+          },
+          "correct_answer": "B",
+          "explanation": "Recycling converts non-biodegradable waste (plastics, glass, metals) into reusable materials."
+        },
+        {
+          "question_number": 80,
+          "exam_reference": "2003:Q34",
+          "question": "Mycorrhiza is an association between fungi and",
+          "has_diagram": false,
+          "options": {
+            "A": "filamentous algae",
+            "B": "roots of higher plants",
+            "C": "bacteria",
+            "D": "protozoans"
+          },
+          "correct_answer": "B",
+          "explanation": "Mycorrhiza is a mutualistic association between soil fungi and the roots of higher plants."
+        },
+        {
+          "question_number": 81,
+          "exam_reference": "2003:Q37",
+          "question": "The pioneer organisms in ecological succession are usually the",
+          "has_diagram": false,
+          "options": {
+            "A": "algae",
+            "B": "lichens",
+            "C": "ferns",
+            "D": "mosses"
+          },
+          "correct_answer": "B",
+          "explanation": "Lichens colonize bare rock first in primary succession."
+        },
+        {
+          "question_number": 82,
+          "exam_reference": "2003:Q46",
+          "question": "The presence of sunken stomata and the folding of leaves are adaptations to",
+          "has_diagram": false,
+          "options": {
+            "A": "prevent entry of pathogens",
+            "B": "reduce water loss",
+            "C": "remove excess water",
+            "D": "prevent guttation"
+          },
+          "correct_answer": "B",
+          "explanation": "Xerophytic adaptations to reduce transpiration (water loss)."
+        },
+        {
+          "question_number": 83,
+          "exam_reference": "2003:Q48",
+          "question": "Spines and shells on animals are adaptations for",
+          "has_diagram": false,
+          "options": {
+            "A": "chemical defence",
+            "B": "camouflage",
+            "C": "physical defence",
+            "D": "mimicry"
+          },
+          "correct_answer": "C",
+          "explanation": "Hard shells (tortoise, snail) and spines (porcupine, hedgehog) provide physical defence against predators."
+        },
+        {
+          "question_number": 84,
+          "exam_reference": "2003:Q47",
+          "question": "An example of cryptic colouration is the",
+          "has_diagram": false,
+          "options": {
+            "A": "mottled colours on moths that rest on lichens",
+            "B": "bright colour of an insect-pollinated flower",
+            "C": "bright marks on a poisonous tropical frog on variegated leaves",
+            "D": "green colour of a plant"
+          },
+          "correct_answer": "A",
+          "explanation": "Mottled moths blending into lichen-covered tree bark is classic cryptic (concealing) colouration."
+        },
+        {
+          "question_number": 85,
+          "exam_reference": "2003:Q47b",
+          "question": "The inactive state exhibited by an animal during hot dry seasons is termed",
+          "has_diagram": false,
+          "options": {
+            "A": "aestivation",
+            "B": "dormancy",
+            "C": "resting",
+            "D": "hibernation"
+          },
+          "correct_answer": "A",
+          "explanation": "Aestivation."
+        },
+        {
+          "question_number": 86,
+          "exam_reference": "2004:Q35",
+          "question": "The association between termites and the cellulose-digesting protozoans in their guts is an example of",
+          "has_diagram": false,
+          "options": {
+            "A": "saprophytism",
+            "B": "mutualism",
+            "C": "parasitism",
+            "D": "commensalism"
+          },
+          "correct_answer": "B",
+          "explanation": "Mutualism (+, +): protozoans digest wood cellulose for termites while receiving food and shelter."
+        },
+        {
+          "question_number": 87,
+          "exam_reference": "2004:Q37",
+          "question": "One adaptation of reptiles to water loss is the presence of",
+          "has_diagram": false,
+          "options": {
+            "A": "keratinous scales",
+            "B": "claws on limbs",
+            "C": "long tails",
+            "D": "long sticky tongues"
+          },
+          "correct_answer": "A",
+          "explanation": "Dry keratinous scales prevent desiccation."
+        },
+        {
+          "question_number": 88,
+          "exam_reference": "2004:Q39",
+          "question": "The scarcity of food causes a sudden decrease in population size by",
+          "has_diagram": false,
+          "options": {
+            "A": "decreasing the reproductive rate",
+            "B": "bringing about immigration",
+            "C": "raising the mortality rate",
+            "D": "minimizing the rate of competition"
+          },
+          "correct_answer": "C",
+          "explanation": "Starvation raises the mortality (death) rate."
+        },
+        {
+          "question_number": 89,
+          "exam_reference": "2004:Q46",
+          "question": "Which of the following is an example of intraspecific competition?",
+          "has_diagram": false,
+          "options": {
+            "A": "A lizard and an ant-eater chasing an insect",
+            "B": "A worker termite and a soldier in a limited space",
+            "C": "A hawk and an eagle targeting the same chicken",
+            "D": "Yam and potato shoots growing out through the same window"
+          },
+          "correct_answer": "B",
+          "explanation": "Worker and soldier termites belong to the same species (intraspecific); A, C, and D involve different species."
+        },
+        {
+          "question_number": 90,
+          "exam_reference": "2004:Q47",
+          "question": "Plants survive hot dry conditions by",
+          "has_diagram": false,
+          "options": {
+            "A": "storing water in large parenchyma cells",
+            "B": "producing numerous leaves",
+            "C": "having numerous stomata",
+            "D": "having evergreen leaves"
+          },
+          "correct_answer": "A",
+          "explanation": "Succulent xerophytes store water in large parenchyma tissues."
+        },
+        {
+          "question_number": 91,
+          "exam_reference": "2004:Q49",
+          "question": "The spots and stripes of the leopard and tiger are examples of",
+          "has_diagram": false,
+          "options": {
+            "A": "cryptic colouration",
+            "B": "warning colouration",
+            "C": "disruptive colouration",
+            "D": "countershading"
+          },
+          "correct_answer": "C",
+          "explanation": "Disruptive colouration breaks up the body outline against dappled light/vegetation."
+        },
+        {
+          "question_number": 92,
+          "exam_reference": "2005:Q32",
+          "question": "Use the cockroach breeding graph above to answer questions 92 and 93. The optimal temperature for breeding cockroaches is",
+          "has_diagram": true,
+          "diagram_description": "Graph of Number of cockroaches vs Time (days 2–14) at four temperatures: 15°C, 19°C, 24°C (highest peak ~500), and 33°C.",
+          "options": {
+            "A": "15°C",
+            "B": "19°C",
+            "C": "24°C",
+            "D": "33°C"
+          },
+          "correct_answer": "C",
+          "explanation": "The population reaches its maximum at 24°C."
+        },
+        {
+          "question_number": 93,
+          "exam_reference": "2005:Q33",
+          "question": "At which temperature will cockroaches not survive after 10 days?",
+          "has_diagram": true,
+          "diagram_description": "Same cockroach breeding graph as Q92.",
+          "options": {
+            "A": "15°C",
+            "B": "19°C",
+            "C": "24°C",
+            "D": "33°C"
+          },
+          "correct_answer": "A",
+          "explanation": "The 15°C curve drops to zero by day 10."
+        },
+        {
+          "question_number": 94,
+          "exam_reference": "2005:Q34",
+          "question": "Use the water cycle diagram above to answer questions 94 and 95. Evaporation and transpiration are respectively represented by the components labelled",
+          "has_diagram": true,
+          "diagram_description": "Hydrological (water) cycle diagram showing arrows I (evaporation from ocean/water), II (transpiration from plants), III (precipitation from clouds), IV (surface runoff).",
+          "options": {
+            "A": "I and II",
+            "B": "II and III",
+            "C": "III and IV",
+            "D": "IV and I"
+          },
+          "correct_answer": "A",
+          "explanation": "I = evaporation from water bodies; II = transpiration from plants."
+        },
+        {
+          "question_number": 95,
+          "exam_reference": "2005:Q35",
+          "question": "The main reservoir of water in the cycle is the",
+          "has_diagram": true,
+          "diagram_description": "Same water cycle diagram as Q94.",
+          "options": {
+            "A": "cloud",
+            "B": "groundwater",
+            "C": "plant",
+            "D": "ocean"
+          },
+          "correct_answer": "D",
+          "explanation": "Oceans hold the vast majority of Earth's water."
+        },
+        {
+          "question_number": 96,
+          "exam_reference": "2005:Q37",
+          "question": "Secondary succession is much faster than primary succession because",
+          "has_diagram": false,
+          "options": {
+            "A": "pioneer colonizers are more in number",
+            "B": "soil is already present",
+            "C": "secondary seres require less nutrients",
+            "D": "species competition is increased"
+          },
+          "correct_answer": "B",
+          "explanation": "Soil, humus, and seed banks are already established in secondary succession."
+        },
+        {
+          "question_number": 97,
+          "exam_reference": "2005:Q42",
+          "question": "The recycling method of solid waste disposal is unsuitable for",
+          "has_diagram": false,
+          "options": {
+            "A": "organic matter",
+            "B": "glass",
+            "C": "plastics",
+            "D": "metal scraps"
+          },
+          "correct_answer": "A",
+          "explanation": "Organic matter is biodegradable and better composted/decomposed rather than industrially recycled like glass, plastics, and metals."
+        },
+        {
+          "question_number": 98,
+          "exam_reference": "2005:Q43",
+          "question": "A non-renewable alternative source of energy is",
+          "has_diagram": false,
+          "options": {
+            "A": "wind generators",
+            "B": "solar panels",
+            "C": "nuclear energy",
+            "D": "hydroelectric power"
+          },
+          "correct_answer": "C",
+          "explanation": "Nuclear energy relies on finite uranium/thorium mineral deposits."
+        },
+        {
+          "question_number": 99,
+          "exam_reference": "2005:Q46",
+          "question": "The association in which one member benefits and the other is relatively unaffected by the interaction is termed",
+          "has_diagram": false,
+          "options": {
+            "A": "symbiosis",
+            "B": "parasitism",
+            "C": "commensalism",
+            "D": "mutualism"
+          },
+          "correct_answer": "C",
+          "explanation": "Commensalism (+, 0)."
+        },
+        {
+          "question_number": 100,
+          "exam_reference": "2005:Q47",
+          "question": "When a peacock displays its colourful feathers, it is",
+          "has_diagram": false,
+          "options": {
+            "A": "ready for a fight",
+            "B": "protecting itself from predators",
+            "C": "protecting its mate from predators",
+            "D": "courting a female"
+          },
+          "correct_answer": "D",
+          "explanation": "Courtship display to attract a peahen."
+        },
+        {
+          "question_number": 101,
+          "exam_reference": "2005:Q48",
+          "question": "When an animal has dark-coloured dorsal surface and a light-coloured ventral surface, this is an adaptation called",
+          "has_diagram": false,
+          "options": {
+            "A": "concealment coloration",
+            "B": "countershading",
+            "C": "colour blending",
+            "D": "disruptive coloration"
+          },
+          "correct_answer": "B",
+          "explanation": "Countershading."
+        },
+        {
+          "question_number": 102,
+          "exam_reference": "2006:Q26",
+          "question": "The intensity of competition among animals in a given area will increase with",
+          "has_diagram": false,
+          "options": {
+            "A": "an increase in the frequency of disease outbreaks",
+            "B": "an increase in population size",
+            "C": "a decrease in the immigration rate",
+            "D": "an increase in the emigration rate"
+          },
+          "correct_answer": "B",
+          "explanation": "Higher population density intensifies competition for limited food and space."
+        },
+        {
+          "question_number": 103,
+          "exam_reference": "2006:Q27",
+          "question": "Use the larva-on-leaf diagram above to answer questions 103 and 104. The economic importance of the larva is that it",
+          "has_diagram": true,
+          "diagram_description": "Caterpillar/larva resting on a leaf mimicking the leaf's appearance.",
+          "options": {
+            "A": "is eaten by birds",
+            "B": "develops into a moth",
+            "C": "resembles the plant on which it lives",
+            "D": "feeds on the leaves of crops"
+          },
+          "correct_answer": "D",
+          "explanation": "Caterpillars are destructive agricultural pests that feed on crop leaves."
+        },
+        {
+          "question_number": 104,
+          "exam_reference": "2006:Q28",
+          "question": "The type of adaptation shown by the larva is",
+          "has_diagram": true,
+          "diagram_description": "Same larva-on-leaf diagram as Q103.",
+          "options": {
+            "A": "mimicry",
+            "B": "countershading",
+            "C": "flash coloration",
+            "D": "disruptive coloration"
+          },
+          "correct_answer": "A",
+          "explanation": "Resembling a twig/leaf to escape predators is mimicry."
+        },
+        {
+          "question_number": 105,
+          "exam_reference": "2006:Q47",
+          "question": "Use the lichen cross-section diagram above to answer questions 105 and 106. The importance of the association to the fungus is that it obtains",
+          "has_diagram": true,
+          "diagram_description": "Cross-section of a lichen showing upper fungal hyphae layer, algal cells with chloroplasts, and lower fungal hyphae.",
+          "options": {
+            "A": "a partner for reproduction",
+            "B": "anchorage from the algae",
+            "C": "oxygen and carbohydrates from the algae",
+            "D": "water and mineral salts from the algae"
+          },
+          "correct_answer": "C",
+          "explanation": "Photosynthetic algae supply carbohydrates and oxygen to the fungus."
+        },
+        {
+          "question_number": 106,
+          "exam_reference": "2006:Q48",
+          "question": "The association illustrated demonstrates",
+          "has_diagram": true,
+          "diagram_description": "Same lichen cross-section diagram as Q105.",
+          "options": {
+            "A": "parasitism",
+            "B": "commensalism",
+            "C": "saprophytism",
+            "D": "mutualism"
+          },
+          "correct_answer": "D",
+          "explanation": "Mutualism (+, +)."
+        },
+        {
+          "question_number": 107,
+          "exam_reference": "2007:Q4",
+          "question": "Which of the following is an example of parasitism?",
+          "has_diagram": false,
+          "options": {
+            "A": "Fungi growing on a dead tree branch",
+            "B": "A squirrel living in an abandoned nest of a bird",
+            "C": "Mistletoe growing on an orange tree",
+            "D": "Cattle egrets taking ticks from the body of cattle"
+          },
+          "correct_answer": "C",
+          "explanation": "Mistletoe is a partial parasite tapping water and minerals from the host tree via haustoria."
+        },
+        {
+          "question_number": 108,
+          "exam_reference": "2007:Q5",
+          "question": "One adaptation shown by hydrophytes in freshwater habitats is the",
+          "has_diagram": false,
+          "options": {
+            "A": "leaves reduced to spines",
+            "B": "poor development of roots and xylem tissues",
+            "C": "waxy cuticle on shoot surface",
+            "D": "well-developed roots and supporting system"
+          },
+          "correct_answer": "B",
+          "explanation": "Surrounded by water, hydrophytes have poorly developed roots and lignified xylem."
+        },
+        {
+          "question_number": 109,
+          "exam_reference": "2007:Q11",
+          "question": "Use the fish/catfish diagram above to answer questions 109 and 110. The type of protective adaptation exhibited by the animal is",
+          "has_diagram": true,
+          "diagram_description": "Fish/animal with dark dorsal surface, light ventral surface, and sensory barbels/whiskers labelled I.",
+          "options": {
+            "A": "disruptive colouration",
+            "B": "flash colouration",
+            "C": "countershading colouration",
+            "D": "warning colouration"
+          },
+          "correct_answer": "C",
+          "explanation": "Dark dorsal and light ventral surfaces illustrate countershading."
+        },
+        {
+          "question_number": 110,
+          "exam_reference": "2007:Q12",
+          "question": "The structure labelled I is",
+          "has_diagram": true,
+          "diagram_description": "Same fish/animal diagram as Q109 (I: whiskers/barbels).",
+          "options": {
+            "A": "photosensitive",
+            "B": "radiosensitive",
+            "C": "chemoreceptive",
+            "D": "tactile"
+          },
+          "correct_answer": "D",
+          "explanation": "Whiskers/barbels (vibrissae) are tactile (sensitive to touch)."
+        },
+        {
+          "question_number": 111,
+          "exam_reference": "2007:Q13",
+          "question": "Which of the following factors can bring about competition in a population?",
+          "has_diagram": false,
+          "options": {
+            "A": "Dispersion",
+            "B": "Emigration",
+            "C": "Drought",
+            "D": "Mortality"
+          },
+          "correct_answer": "C",
+          "explanation": "Drought creates water and food scarcity, intensifying competition."
+        },
+        {
+          "question_number": 112,
+          "exam_reference": "2008:Q11",
+          "question": "The beak of a duck is structurally adapted for",
+          "has_diagram": false,
+          "options": {
+            "A": "scooping and sieving food",
+            "B": "catching and grasping food",
+            "C": "picking and cracking food",
+            "D": "boring and sucking food"
+          },
+          "correct_answer": "A",
+          "explanation": "Flat, grooved/serrated duck bills scoop and sieve mud/water for food."
+        },
+        {
+          "question_number": 113,
+          "exam_reference": "2008:Q29",
+          "question": "The major consequence of bush burning in an ecosystem is",
+          "has_diagram": false,
+          "options": {
+            "A": "the loss of water absorbing ability of the soil",
+            "B": "the loss of biological diversity",
+            "C": "a decrease in animal population",
+            "D": "an increase in soil fertility"
+          },
+          "correct_answer": "B",
+          "explanation": "Bush burning destroys habitats, flora, and fauna, causing severe loss of biodiversity."
+        },
+        {
+          "question_number": 114,
+          "exam_reference": "2008:Q30",
+          "question": "Which of the following associations is an example of mutualism?",
+          "has_diagram": false,
+          "options": {
+            "A": "Hydra viridis and Zoochlorella",
+            "B": "Human and lice",
+            "C": "Shark and Remora fish",
+            "D": "Bread and Rhizopus stolonifer"
+          },
+          "correct_answer": "A",
+          "explanation": "Green algae (Zoochlorella) photosynthesize inside Hydra viridis, both benefiting mutually."
+        },
+        {
+          "question_number": 115,
+          "exam_reference": "2008:Q33",
+          "question": "Stomata of some plants are sunken and protected by hairs. These are features of",
+          "has_diagram": false,
+          "options": {
+            "A": "mesophytes",
+            "B": "epiphytes",
+            "C": "hydrophytes",
+            "D": "xerophytes"
+          },
+          "correct_answer": "D",
+          "explanation": "Xerophytes."
+        },
+        {
+          "question_number": 116,
+          "exam_reference": "2008:Q39",
+          "question": "The easiest way to establish the level of pollution in a local stream is to measure the level of",
+          "has_diagram": false,
+          "options": {
+            "A": "oxygen",
+            "B": "carbon(IV) oxide",
+            "C": "ammonia",
+            "D": "alkalinity"
+          },
+          "correct_answer": "A",
+          "explanation": "Dissolved oxygen (and BOD) drops sharply in polluted water."
+        },
+        {
+          "question_number": 117,
+          "exam_reference": "2008:Q45",
+          "question": "A major adaptive feature of endoparasites is the",
+          "has_diagram": false,
+          "options": {
+            "A": "loss of the organ of movement",
+            "B": "presence of claws",
+            "C": "loss of the central nervous system",
+            "D": "presence of piercing mouthparts"
+          },
+          "correct_answer": "A",
+          "explanation": "Endoparasites live inside host tissues/gut and lose unnecessary locomotory organs."
+        },
+        {
+          "question_number": 118,
+          "exam_reference": "2008:Q46",
+          "question": "Use the body temperature vs external temperature graph above to answer questions 118 and 119. From the graph above, it can be appropriately deduced that",
+          "has_diagram": true,
+          "diagram_description": "Graph of body temperature (°C) vs external temperature (10–40°C) showing horizontal line I (homoiotherm) and upward-sloping line II (poikilotherm).",
+          "options": {
+            "A": "the body temperature in II varies with that in I",
+            "B": "the body temperature in I is independent of external temperature",
+            "C": "I and II maintain constant body temperature",
+            "D": "external temperatures affect the body temperature of I and II"
+          },
+          "correct_answer": "B",
+          "explanation": "Horizontal line I shows constant body temperature independent of ambient temperature."
+        },
+        {
+          "question_number": 119,
+          "exam_reference": "2008:Q47",
+          "question": "The animal represented by I is a",
+          "has_diagram": true,
+          "diagram_description": "Same thermoregulation graph as Q118.",
+          "options": {
+            "A": "poikilotherm",
+            "B": "homoiotherm",
+            "C": "carnivore",
+            "D": "herbivore"
+          },
+          "correct_answer": "B",
+          "explanation": "I is a homoiotherm (warm-blooded); II is a poikilotherm."
+        },
+        {
+          "question_number": 120,
+          "exam_reference": "2008:Q48",
+          "question": "The ability of a chameleon to change its colour is an adaptive feature for",
+          "has_diagram": false,
+          "options": {
+            "A": "attraction",
+            "B": "defence",
+            "C": "display",
+            "D": "attack"
+          },
+          "correct_answer": "B",
+          "explanation": "Camouflage protects the chameleon from predators (defence)."
+        },
+        {
+          "question_number": 121,
+          "exam_reference": "2009:Q30",
+          "question": "The association between bacteria residing in the caecum and the ruminant is",
+          "has_diagram": false,
+          "options": {
+            "A": "parasitism",
+            "B": "predation",
+            "C": "saprophytism",
+            "D": "mutualism"
+          },
+          "correct_answer": "D",
+          "explanation": "Mutualism: bacteria digest cellulose and receive shelter/food."
+        },
+        {
+          "question_number": 122,
+          "exam_reference": "2009:Q38",
+          "question": "The major cause of global warming is the",
+          "has_diagram": false,
+          "options": {
+            "A": "burning of fossil fuel",
+            "B": "construction of dams",
+            "C": "use of electricity",
+            "D": "exploration of space"
+          },
+          "correct_answer": "A",
+          "explanation": "Burning fossil fuels releases greenhouse CO₂ that traps heat."
+        },
+        {
+          "question_number": 123,
+          "exam_reference": "2009:Q45",
+          "question": "Plants that grow in an area that is neither too wet nor too dry are",
+          "has_diagram": false,
+          "options": {
+            "A": "xerophytes",
+            "B": "mesophytes",
+            "C": "epiphytes",
+            "D": "hydrophytes"
+          },
+          "correct_answer": "B",
+          "explanation": "Mesophytes."
+        },
+        {
+          "question_number": 124,
+          "exam_reference": "2009:Q48",
+          "question": "The specialized pigment cells that are involved in colouration and colour change in animals are the",
+          "has_diagram": false,
+          "options": {
+            "A": "xanthophyll",
+            "B": "chromatophores",
+            "C": "chlorophyll",
+            "D": "melanin"
+          },
+          "correct_answer": "B",
+          "explanation": "Chromatophores."
+        },
+        {
+          "question_number": 125,
+          "exam_reference": "2009:Q49",
+          "question": "During the dry season in the tropics, the body metabolism of some animals slows to a minimal level in a process referred to as",
+          "has_diagram": false,
+          "options": {
+            "A": "hibernation",
+            "B": "aestivation",
+            "C": "dormancy",
+            "D": "senescence"
+          },
+          "correct_answer": "B",
+          "explanation": "Aestivation."
+        },
+        {
+          "question_number": 126,
+          "exam_reference": "2010:Q29",
+          "question": "Mycorrhizae promote plant growth by",
+          "has_diagram": false,
+          "options": {
+            "A": "protecting it from infection",
+            "B": "helping it to utilize atmospheric nitrogen",
+            "C": "serving as a growth regulator",
+            "D": "absorbing inorganic ions from the soil"
+          },
+          "correct_answer": "D",
+          "explanation": "Fungal hyphae vastly increase root surface area for absorbing water and inorganic mineral ions."
+        },
+        {
+          "question_number": 127,
+          "exam_reference": "2010:Q34",
+          "question": "I. Adoption of appropriate nocturnal habits II. Burrowing III. Adjusting their internal body temperature IV. Possession of many sweat pores. Which of the above are ways in which desert animals adapt to extreme heat of the environment?",
+          "has_diagram": false,
+          "options": {
+            "A": "II and III only",
+            "B": "I and II only",
+            "C": "I, II and III only",
+            "D": "I and IV only"
+          },
+          "correct_answer": "B",
+          "explanation": "Nocturnal habits (I) and burrowing underground by day (II) avoid extreme desert heat; desert animals have few/no sweat glands to conserve water."
+        },
+        {
+          "question_number": 128,
+          "exam_reference": "2011:Q28",
+          "question": "In nature, plants and animals are perpetually engaged in mutualism because",
+          "has_diagram": false,
+          "options": {
+            "A": "they utilize respiratory wastes of each other",
+            "B": "they are neighbours",
+            "C": "they are rivals",
+            "D": "all animals rely on food produced by plants"
+          },
+          "correct_answer": "A",
+          "explanation": "Plants release O₂ used by animals in respiration, while animals release CO₂ used by plants in photosynthesis."
+        },
+        {
+          "question_number": 129,
+          "exam_reference": "2011:Q41",
+          "question": "Lack of space in a population could lead to an increase in",
+          "has_diagram": false,
+          "options": {
+            "A": "disease rate",
+            "B": "drought",
+            "C": "water scarcity",
+            "D": "birth rate"
+          },
+          "correct_answer": "A",
+          "explanation": "Overcrowding facilitates rapid transmission of infectious diseases."
+        },
+        {
+          "question_number": 130,
+          "exam_reference": "2011:Q49",
+          "question": "The brightly coloured eye spots on the hind wings of a moth are an example of",
+          "has_diagram": false,
+          "options": {
+            "A": "crypsis",
+            "B": "mimicry",
+            "C": "warning colouration",
+            "D": "disruptive colouration"
+          },
+          "correct_answer": "C",
+          "explanation": "Startles/warns predators (warning/flash colouration)."
+        },
+        {
+          "question_number": 131,
+          "exam_reference": "2012:Q12",
+          "question": "Countershading is an adaptive feature that enables animals to",
+          "has_diagram": false,
+          "options": {
+            "A": "fight enemies",
+            "B": "remain undetected",
+            "C": "warn enemies",
+            "D": "attract mates"
+          },
+          "correct_answer": "B",
+          "explanation": "Camouflage to remain undetected by predators or prey."
+        },
+        {
+          "question_number": 132,
+          "exam_reference": "2012:Q28",
+          "question": "The water cycle is maintained mainly by",
+          "has_diagram": false,
+          "options": {
+            "A": "evaporation of water in the environment",
+            "B": "evaporation and condensation of water in the environment",
+            "C": "condensation of water in the environment",
+            "D": "transpiration only"
+          },
+          "correct_answer": "B",
+          "explanation": "Continuous evaporation and condensation/precipitation drive the water cycle."
+        },
+        {
+          "question_number": 133,
+          "exam_reference": "2012:Q29",
+          "question": "Which of the following animals can exist solely on the water they get from food and metabolic reactions?",
+          "has_diagram": false,
+          "options": {
+            "A": "Forest arboreal dwellers",
+            "B": "Desert dwellers",
+            "C": "Forest ground dwellers",
+            "D": "Rainforest dwellers"
+          },
+          "correct_answer": "B",
+          "explanation": "Desert mammals (e.g. kangaroo rat) rely on metabolic water and extreme water conservation."
+        },
+        {
+          "question_number": 134,
+          "exam_reference": "2012:Q32",
+          "question": "The most likely first colonizers of a bare rock are",
+          "has_diagram": false,
+          "options": {
+            "A": "mosses",
+            "B": "ferns",
+            "C": "lichen",
+            "D": "fungi"
+          },
+          "correct_answer": "C",
+          "explanation": "Lichens."
+        },
+        {
+          "question_number": 135,
+          "exam_reference": "2012:Q33",
+          "question": "The carrying capacity of a habitat is reached when the population growth begins to",
+          "has_diagram": false,
+          "options": {
+            "A": "increase slowly",
+            "B": "increase exponentially",
+            "C": "slow down",
+            "D": "remain steady"
+          },
+          "correct_answer": "D",
+          "explanation": "At carrying capacity, birth rate equals death rate and population size remains steady."
+        },
+        {
+          "question_number": 136,
+          "exam_reference": "2012:Q34",
+          "question": "Use the Paramecium competition graph above to answer questions 136 and 137. The type of interaction shown is referred to as",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634400/jamquest/questions/5340.jpg",
+          "diagram_description": "Population vs Time graph of Paramecium aurelia (rising) and Paramecium caudatum (declining to extinction) grown together.",
+          "options": {
+            "A": "interspecific competition",
+            "B": "intraspecific competition",
+            "C": "mutualism",
+            "D": "cooperation"
+          },
+          "correct_answer": "A",
+          "explanation": "Two different species (P. aurelia and P. caudatum) competing for the same resource -> interspecific competition."
+        },
+        {
+          "question_number": 137,
+          "exam_reference": "2012:Q44",
+          "question": "Which of the following statements is true of the interaction?",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634475/jamquest/questions/5341.jpg",
+          "diagram_description": "Same Paramecium competition graph as Q136.",
+          "options": {
+            "A": "P. aurelia is better adapted for obtaining food than P. caudatum",
+            "B": "P. caudatum is better adapted for obtaining food than P. aurelia",
+            "C": "Both organisms cannot coexist",
+            "D": "Both organisms cannot reproduce"
+          },
+          "correct_answer": "A",
+          "explanation": "P. aurelia outcompetes P. caudatum, which declines toward extinction."
+        },
+        {
+          "question_number": 138,
+          "exam_reference": "2012:Q45",
+          "question": "The short thick beak in birds is an adaptation for",
+          "has_diagram": false,
+          "options": {
+            "A": "crushing seeds",
+            "B": "sucking nectar",
+            "C": "tearing flesh",
+            "D": "straining mud"
+          },
+          "correct_answer": "A",
+          "explanation": "Seed-eating birds (sparrows, weaverbirds) have short, thick, conical beaks for cracking seeds."
+        },
+        {
+          "question_number": 139,
+          "exam_reference": "2012:Q46",
+          "question": "The plants that grow in deserts or very dry areas are referred to as",
+          "has_diagram": false,
+          "options": {
+            "A": "hydrophytes",
+            "B": "epiphytes",
+            "C": "xerophytes",
+            "D": "mesophytes"
+          },
+          "correct_answer": "C",
+          "explanation": "Xerophytes."
+        },
+        {
+          "question_number": 140,
+          "exam_reference": "2013:Q11",
+          "question": "The structural adaptation of desert plants for water conservation is",
+          "has_diagram": false,
+          "options": {
+            "A": "spongy mesophyll",
+            "B": "spiny leaves",
+            "C": "prominent stomata in leaves",
+            "D": "broad leaves with numerous stomata"
+          },
+          "correct_answer": "B",
+          "explanation": "Leaves reduced to spines minimize transpirational surface area."
+        },
+        {
+          "question_number": 141,
+          "exam_reference": "2013:Q14",
+          "question": "The long and sharp clawed feet of birds is an adaptation for",
+          "has_diagram": false,
+          "options": {
+            "A": "scooping mud",
+            "B": "tearing flesh",
+            "C": "grasping prey",
+            "D": "crushing seeds"
+          },
+          "correct_answer": "C",
+          "explanation": "Talons of eagles/hawks grasp and carry prey."
+        },
+        {
+          "question_number": 142,
+          "exam_reference": "2013:Q15",
+          "question": "A pollutant that is biodegradable is",
+          "has_diagram": false,
+          "options": {
+            "A": "heavy metals",
+            "B": "cellophane",
+            "C": "sewage",
+            "D": "crude oil"
+          },
+          "correct_answer": "C",
+          "explanation": "Domestic sewage is organic and broken down by decomposer microbes."
+        },
+        {
+          "question_number": 143,
+          "exam_reference": "2013:Q40",
+          "question": "Physiological adaptation to very dry conditions in animals demonstrates",
+          "has_diagram": false,
+          "options": {
+            "A": "xeromorphism",
+            "B": "hibernation",
+            "C": "aestivation",
+            "D": "rejuvenation"
+          },
+          "correct_answer": "C",
+          "explanation": "Aestivation."
+        },
+        {
+          "question_number": 144,
+          "exam_reference": "2013:Q46",
+          "question": "One adaptation of Cactus opuntia to conserve water is the reduction of",
+          "has_diagram": false,
+          "options": {
+            "A": "stem to leaves",
+            "B": "leaves to spine",
+            "C": "flower size",
+            "D": "internodes"
+          },
+          "correct_answer": "B",
+          "explanation": "Leaves reduced to spines."
+        },
+        {
+          "question_number": 145,
+          "exam_reference": "2013:Q47",
+          "question": "Which of the following structures is adapted for feeding in a bird of prey?",
+          "has_diagram": false,
+          "options": {
+            "A": "Smooth beak and strong claws",
+            "B": "Big beaks and strong feet",
+            "C": "Pointed beak and strong claws",
+            "D": "Hooked beak and sharp claws"
+          },
+          "correct_answer": "D",
+          "explanation": "Hooked beak for tearing flesh and sharp talons for seizing prey."
+        },
+        {
+          "question_number": 146,
+          "exam_reference": "2013:Q48",
+          "question": "The special pigment cell for colour change in chameleon is",
+          "has_diagram": false,
+          "options": {
+            "A": "carotenoid",
+            "B": "chromatin",
+            "C": "chromatophore",
+            "D": "melanin"
+          },
+          "correct_answer": "C",
+          "explanation": "Chromatophores."
+        },
+        {
+          "question_number": 147,
+          "exam_reference": "2013:Q49",
+          "question": "The behavioural adaptation in social insects could best be described as",
+          "has_diagram": false,
+          "options": {
+            "A": "saprophytism",
+            "B": "parasitism",
+            "C": "commensalism",
+            "D": "symbiosis"
+          },
+          "correct_answer": "D",
+          "explanation": "Cooperative mutual interdependence among castes (symbiosis/division of labour)."
+        },
+        {
+          "question_number": 148,
+          "exam_reference": "2013:Q50",
+          "question": "One of the ways of controlling noise pollution in urban areas is",
+          "has_diagram": false,
+          "options": {
+            "A": "by siting industries away from residential areas",
+            "B": "that fuel should be completely combusted by engines",
+            "C": "by planting trees on both sides of the road",
+            "D": "by wearing ear devices"
+          },
+          "correct_answer": "A",
+          "explanation": "Zoning noisy industries away from residential areas."
+        },
+        {
+          "question_number": 149,
+          "exam_reference": "2014:Q37",
+          "question": "A constituent of the exhaust fumes from electricity generating sets which causes serious air pollution is",
+          "has_diagram": false,
+          "options": {
+            "A": "carbon(II) oxide",
+            "B": "water vapour",
+            "C": "ozone",
+            "D": "carbon(IV) oxide"
+          },
+          "correct_answer": "A",
+          "explanation": "Carbon(II) oxide (CO) is a deadly toxic gas from incomplete combustion."
+        },
+        {
+          "question_number": 150,
+          "exam_reference": "2014:Q38",
+          "question": "A pollutant that is mostly associated with acid rain is",
+          "has_diagram": false,
+          "options": {
+            "A": "nitrogen(IV) oxide",
+            "B": "ozone",
+            "C": "fluorine",
+            "D": "carbon(IV) oxide"
+          },
+          "correct_answer": "A",
+          "explanation": "NO₂ (and SO₂) dissolve in rainwater to form nitric/sulphuric acids (acid rain)."
+        },
+        {
+          "question_number": 151,
+          "exam_reference": "2014:Q47",
+          "question": "The streamlined shape of fishes is an adaptation for",
+          "has_diagram": false,
+          "options": {
+            "A": "securing mates",
+            "B": "easy movement",
+            "C": "obtaining food",
+            "D": "defence and attack"
+          },
+          "correct_answer": "B",
+          "explanation": "Reduces water resistance for effortless swimming."
+        }
+      ]
+    }
+  ]
+}

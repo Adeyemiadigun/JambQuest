@@ -1,0 +1,2932 @@
+{
+  "book": "Jamb Series Remix - Past Questions and Answers on Biology",
+  "author": "Sam O. Adedara",
+  "part": 7,
+  "part_title": "(Chapters 20–22)",
+  "chapters_included": [
+    20,
+    21,
+    22
+  ],
+  "total_chapters": 3,
+  "total_questions": 201,
+  "chapters": [
+    {
+      "chapter": 20,
+      "title": "AGRICULTURE, SOIL SCIENCE",
+      "total_questions": 57,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "1978:Q50",
+          "question": "The fig represents an experiment with two types of soil. The experiment demonstrates",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634352/jamquest/questions/5004.jpg",
+          "diagram_description": "Two glass tubes packed with different soil types standing in a trough of water showing different water rise levels (capillarity).",
+          "options": {
+            "A": "soil attraction of water",
+            "B": "soil porosity",
+            "C": "soil capillarity",
+            "D": "draining capacity of soils",
+            "E": "soil permeability"
+          },
+          "correct_answer": "C",
+          "explanation": "Capillarity is the rise of water through narrow pore spaces in soil."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "1979:Q26",
+          "question": "Which of these is not a type of soil?",
+          "has_diagram": false,
+          "options": {
+            "A": "Sand",
+            "B": "Granite",
+            "C": "Loam",
+            "D": "Clay",
+            "E": "Sandy loam"
+          },
+          "correct_answer": "B",
+          "explanation": "Granite is an igneous rock, not a soil type."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "1979:Q27",
+          "question": "The farmer cannot check soil erosion effectively by",
+          "has_diagram": false,
+          "options": {
+            "A": "constructing his ridges for planting across the slope",
+            "B": "cultivating cover crops",
+            "C": "practicing strip cropping",
+            "D": "clearing the land of vegetation",
+            "E": "constructing terraces"
+          },
+          "correct_answer": "D",
+          "explanation": "Clearing vegetation exposes topsoil to wind and water erosion."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "1980:Q41",
+          "question": "If three 30 cm lengths of glass tubing are tightly packed with clay, sand and loamy soils respectively and then stood in a beaker of water for one week, the level of water will be",
+          "has_diagram": false,
+          "options": {
+            "A": "lowest in the tube with clay",
+            "B": "the same in all the tubes",
+            "C": "lowest in the tube with loamy soil",
+            "D": "highest in the tube with sandy soil",
+            "E": "lowest in the tube with sandy soil"
+          },
+          "correct_answer": "E",
+          "explanation": "Sandy soil has large pore spaces and the lowest capillarity, so water rises least in it (highest in clay)."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "1980:Q43",
+          "question": "Leguminous plants, e.g. Mucuna, are usually planted in cultivated farmlands because they",
+          "has_diagram": false,
+          "options": {
+            "A": "enrich the soil with phosphates",
+            "B": "provide animals with food",
+            "C": "enrich the soil with organic nitrogen",
+            "D": "protect the soil from being over-heated",
+            "E": "protect the microorganisms in the soil"
+          },
+          "correct_answer": "C",
+          "explanation": "Symbiotic Rhizobium bacteria in root nodules fix atmospheric nitrogen into nitrates."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "1980:Q45",
+          "question": "A few grams of dried soil were first heated until red hot and then further heated until no more smoke was released. This experiment was to determine the",
+          "has_diagram": false,
+          "options": {
+            "A": "amount of water in soil",
+            "B": "percentage of water in soil",
+            "C": "presence of humus in soil",
+            "D": "resistance of laterites to heat",
+            "E": "release of smoke from the soil"
+          },
+          "correct_answer": "C",
+          "explanation": "Strong heating (roasting) burns off organic matter (humus) as smoke."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "1981:Q38",
+          "question": "In which of the following plants is swollen shoot disease common?",
+          "has_diagram": false,
+          "options": {
+            "A": "Groundnut",
+            "B": "Cocoa",
+            "C": "Corn",
+            "D": "Cotton",
+            "E": "Rubber"
+          },
+          "correct_answer": "B",
+          "explanation": "Swollen shoot disease of cocoa is caused by a virus transmitted by mealybugs."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "1981:Q43",
+          "question": "Soil is said to be fertile if",
+          "has_diagram": false,
+          "options": {
+            "A": "it is black",
+            "B": "it can supply usable nutrients to plants",
+            "C": "the oxygen content is very high",
+            "D": "artificial manure is added to it",
+            "E": "it is not waterlogged"
+          },
+          "correct_answer": "B",
+          "explanation": "Fertile soil supplies essential mineral nutrients in forms readily usable by plants."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "1982:Q21",
+          "question": "Treatment of a poor soil with lime supplies",
+          "has_diagram": false,
+          "options": {
+            "A": "sulphur",
+            "B": "calcium",
+            "C": "phosphorus",
+            "D": "sodium"
+          },
+          "correct_answer": "B",
+          "explanation": "Liming materials (CaCO₃, CaO, Ca(OH)₂) supply calcium, neutralize acidity, and flocculate clay."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "1982:Q35",
+          "question": "If a farmer left his land uncultivated for five years before returning to it, this is",
+          "has_diagram": false,
+          "options": {
+            "A": "modern agriculture",
+            "B": "strip cropping",
+            "C": "contour ridging",
+            "D": "crop rotation",
+            "E": "the bush fallow system"
+          },
+          "correct_answer": "E",
+          "explanation": "Bush fallowing (shifting cultivation) allows soil to naturally regain fertility."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "1983:Q21",
+          "question": "A 28g soil sample was heated to a constant weight of 24g. When further heated to red hot and cooled, it weighed 18g. What is the percentage of humus in the soil?",
+          "has_diagram": false,
+          "options": {
+            "A": "22.2",
+            "B": "55.6",
+            "C": "75.0",
+            "D": "25.9",
+            "E": "35.7"
+          },
+          "correct_answer": "A",
+          "explanation": "Humus = 24 - 18 = 6g. % humus = (6/28) × 100% = 21.4% (closest option: 22.2%)."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "1984:Q46",
+          "question": "Erosion can be reduced along a slope by",
+          "has_diagram": false,
+          "options": {
+            "A": "ridging across slope",
+            "B": "ridging up slope",
+            "C": "ridging down slope",
+            "D": "crop rotation",
+            "E": "bush fallowing system"
+          },
+          "correct_answer": "A",
+          "explanation": "Contour ridging (ridging across the slope) slows runoff and reduces erosion."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "1984:Q47",
+          "question": "If a handful of soil is shaken with water and left to settle, the soil particles will settle from light to heavy particles as follows:",
+          "has_diagram": false,
+          "options": {
+            "A": "humus, clay, silt, sand, stones",
+            "B": "humus, silt, clay, sand, stones",
+            "C": "humus, clay, silt, stones, sand",
+            "D": "humus, sand, silt, clay, stones",
+            "E": "clay, humus, silt, sand, stones"
+          },
+          "correct_answer": "A",
+          "explanation": "Lightest (top) to heaviest (bottom): humus -> clay -> silt -> sand -> stones/gravel."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "1984:Q49",
+          "question": "Leaching is",
+          "has_diagram": false,
+          "options": {
+            "A": "washing away of humus from the soil surface",
+            "B": "reduction of soil aeration by pressure",
+            "C": "soil erosion by means other than rainfall",
+            "D": "loss of organic matter due to exposure to direct sunlight",
+            "E": "washing out of chalk and limestone from upper layers of soil by heavy rains"
+          },
+          "correct_answer": "E",
+          "explanation": "Leaching is the downward washing of soluble minerals (lime, potash, nitrates) beyond plant roots by heavy rain."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "1984:Q50",
+          "question": "The process of soil erosion is usually from",
+          "has_diagram": false,
+          "options": {
+            "A": "rill -> sheet -> gully",
+            "B": "gully -> rill -> sheet",
+            "C": "sheet -> gully -> rill",
+            "D": "sheet -> rill -> gully",
+            "E": "rill -> gully -> sheet"
+          },
+          "correct_answer": "D",
+          "explanation": "Sheet erosion -> rill erosion -> gully erosion."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "1985:Q46",
+          "question": "Soil erosion CANNOT be controlled by",
+          "has_diagram": false,
+          "options": {
+            "A": "planting cover crops",
+            "B": "contouring of sloping ground",
+            "C": "terracing of slopes",
+            "D": "laying of mulch",
+            "E": "burning of bush"
+          },
+          "correct_answer": "E",
+          "explanation": "Bush burning destroys vegetation cover and accelerates erosion."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "1985:Q47",
+          "question": "Water retention is highest in soils which are rich in",
+          "has_diagram": false,
+          "options": {
+            "A": "sand, poor in humus and devoid of clay",
+            "B": "clay and sand, but poor in humus",
+            "C": "clay and humus, but poor in sand",
+            "D": "clay, poor in humus and devoid of sand",
+            "E": "sand and humus, but poor in clay"
+          },
+          "correct_answer": "C",
+          "explanation": "Clay and humus retain water strongly; sand drains water rapidly (book key prints D)."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "1985:Q48",
+          "question": "The origin of mineral particles in the soil is",
+          "has_diagram": false,
+          "options": {
+            "A": "humus",
+            "B": "water",
+            "C": "micro-organisms",
+            "D": "weathered rock",
+            "E": "organic matter"
+          },
+          "correct_answer": "D",
+          "explanation": "Physical and chemical weathering of parent rocks produces soil mineral particles."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "1985:Q50",
+          "question": "The initial volume of water poured into a bag of dry soil was 50ml and the amount that drained through was 35ml. The percentage water content of the fully soaked soil is therefore",
+          "has_diagram": false,
+          "options": {
+            "A": "46.7",
+            "B": "25.0",
+            "C": "20.0",
+            "D": "30.0",
+            "E": "58.3"
+          },
+          "correct_answer": "D",
+          "explanation": "Water retained = 50 - 35 = 15ml. % = (15 / 50) × 100% = 30.0%."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "1986:Q47",
+          "question": "The swollen shoot disease of cocoa tree is caused by a",
+          "has_diagram": false,
+          "options": {
+            "A": "virus",
+            "B": "fungus",
+            "C": "bacterium",
+            "D": "protozoan"
+          },
+          "correct_answer": "A",
+          "explanation": "Virus."
+        },
+        {
+          "question_number": 21,
+          "exam_reference": "1986:Q48",
+          "question": "A large percentage of tropical soils tend to be acidic because they",
+          "has_diagram": false,
+          "options": {
+            "A": "contain large quantities of potash",
+            "B": "contain large quantities of lime",
+            "C": "lose a high proportion of their organic matter to running water",
+            "D": "lose lime and potash from the top soil through rain action"
+          },
+          "correct_answer": "D",
+          "explanation": "Heavy tropical rainfall leaches basic cations (lime/Ca²⁺ and potash/K⁺), leaving acidic soils."
+        },
+        {
+          "question_number": 22,
+          "exam_reference": "1986:Q49",
+          "question": "The following are methods of soil conservation EXCEPT",
+          "has_diagram": false,
+          "options": {
+            "A": "contour terracing",
+            "B": "strip cropping",
+            "C": "contour ploughing",
+            "D": "mixed grazing"
+          },
+          "correct_answer": "D",
+          "explanation": "Grazing can lead to overgrazing and erosion; A, B, and C conserve soil."
+        },
+        {
+          "question_number": 23,
+          "exam_reference": "1986:Q50",
+          "question": "Samples of different soil types are packed in glass tubes whose lower ends are plugged with cotton wool. If these tubes are suspended in a trough of water, water will rise highest after a few hours in",
+          "has_diagram": false,
+          "options": {
+            "A": "sand",
+            "B": "loam",
+            "C": "clay",
+            "D": "humus"
+          },
+          "correct_answer": "C",
+          "explanation": "Clay has the finest particles and narrowest pores, giving the highest capillarity."
+        },
+        {
+          "question_number": 24,
+          "exam_reference": "1987:Q50",
+          "question": "The process by which lime is added to clay soils is known as",
+          "has_diagram": false,
+          "options": {
+            "A": "sedimentation",
+            "B": "flocculation",
+            "C": "leaching",
+            "D": "manuring"
+          },
+          "correct_answer": "B",
+          "explanation": "Lime aggregates fine clay particles into larger crumbs (flocculation)."
+        },
+        {
+          "question_number": 25,
+          "exam_reference": "1988:Q47",
+          "question": "The mineral nutrient that is most bound to the soil is",
+          "has_diagram": false,
+          "options": {
+            "A": "phosphorus",
+            "B": "calcium",
+            "C": "iron",
+            "D": "potassium"
+          },
+          "correct_answer": "C",
+          "explanation": "Iron (as insoluble Fe₂O₃) and phosphorus are tightly bound in tropical soils (book key: C)."
+        },
+        {
+          "question_number": 26,
+          "exam_reference": "1988:Q48",
+          "question": "The mineral nutrient that easily gets leached out of the soil is",
+          "has_diagram": false,
+          "options": {
+            "A": "phosphorus",
+            "B": "calcium",
+            "C": "magnesium",
+            "D": "nitrate"
+          },
+          "correct_answer": "D",
+          "explanation": "Nitrates (NO₃⁻) are highly soluble and readily leached by rain."
+        },
+        {
+          "question_number": 27,
+          "exam_reference": "1988:Q49",
+          "question": "Most commercial fertilizers are rich in salts of",
+          "has_diagram": false,
+          "options": {
+            "A": "sodium, iron and calcium",
+            "B": "nitrogen, phosphorus and potassium",
+            "C": "iron, copper and nitrogen",
+            "D": "calcium, sodium and phosphorus"
+          },
+          "correct_answer": "B",
+          "explanation": "NPK fertilizers supply Nitrogen, Phosphorus, and Potassium."
+        },
+        {
+          "question_number": 28,
+          "exam_reference": "1989:Q46",
+          "question": "5g of oven-dried soil was heated in a furnace for 24 hours; after cooling, it weighed 4.8g. What is the amount of humus in the soil?",
+          "has_diagram": false,
+          "options": {
+            "A": "40.0g per 100g dry soil",
+            "B": "4.4g per 100g dry soil",
+            "C": "4.0g per 100g dry soil",
+            "D": "0.4g per 100g dry soil"
+          },
+          "correct_answer": "C",
+          "explanation": "Humus = 5.0 - 4.8 = 0.2g. Per 100g dry soil = (0.2 / 5.0) × 100 = 4.0g."
+        },
+        {
+          "question_number": 29,
+          "exam_reference": "1989:Q47",
+          "question": "Most irrigated lands often become unproductive in later years because of",
+          "has_diagram": false,
+          "options": {
+            "A": "loss of fertility",
+            "B": "increase in salinity",
+            "C": "soil erosion",
+            "D": "loss of water"
+          },
+          "correct_answer": "B",
+          "explanation": "Evaporation of irrigation water leaves dissolved salts behind (salinization; book key prints A)."
+        },
+        {
+          "question_number": 30,
+          "exam_reference": "1989:Q48",
+          "question": "Farmers practice crop rotation because it",
+          "has_diagram": false,
+          "options": {
+            "A": "helps to prevent soil erosion",
+            "B": "allows two crops to be planted at the same time",
+            "C": "helps to conserve soil fertility",
+            "D": "is an alternative to shifting cultivation"
+          },
+          "correct_answer": "C",
+          "explanation": "Alternating deep/shallow-rooted crops and legumes conserves soil fertility and breaks pest cycles."
+        },
+        {
+          "question_number": 31,
+          "exam_reference": "1990:Q48",
+          "question": "An acidic soil can be improved upon by",
+          "has_diagram": false,
+          "options": {
+            "A": "sedimentation",
+            "B": "leaching",
+            "C": "flocculation",
+            "D": "watering"
+          },
+          "correct_answer": "C",
+          "explanation": "Liming/flocculation neutralizes soil acidity."
+        },
+        {
+          "question_number": 32,
+          "exam_reference": "1991:Q41",
+          "question": "Fertilizers are lost from the soil through",
+          "has_diagram": false,
+          "options": {
+            "A": "sheet erosion and evaporation",
+            "B": "leaching, underground seepages and run-off",
+            "C": "sheet erosion, gully erosion and wind erosion",
+            "D": "wind erosion and heavy rainfall"
+          },
+          "correct_answer": "B",
+          "explanation": "Dissolved fertilizers are washed away by leaching, seepage, and surface run-off (causing eutrophication)."
+        },
+        {
+          "question_number": 33,
+          "exam_reference": "1992:Q38",
+          "question": "Soil with the finest particles is called",
+          "has_diagram": false,
+          "options": {
+            "A": "silt",
+            "B": "clay",
+            "C": "sand",
+            "D": "gravel"
+          },
+          "correct_answer": "B",
+          "explanation": "Clay particles (< 0.002 mm) are the finest."
+        },
+        {
+          "question_number": 34,
+          "exam_reference": "1993:Q43",
+          "question": "Soil fertility can be conserved and renewed by",
+          "has_diagram": false,
+          "options": {
+            "A": "yearly monocropping",
+            "B": "crop rotation and cover crops",
+            "C": "bush burning to remove unwanted debris",
+            "D": "avoiding artificial manures"
+          },
+          "correct_answer": "B",
+          "explanation": "Crop rotation and leguminous cover crops maintain and renew soil nutrients."
+        },
+        {
+          "question_number": 35,
+          "exam_reference": "1994:Q39",
+          "question": "The water-retention capacity of a soil indicates its",
+          "has_diagram": false,
+          "options": {
+            "A": "fertility",
+            "B": "capillarity",
+            "C": "aeration level",
+            "D": "pH level"
+          },
+          "correct_answer": "B",
+          "explanation": "High capillarity corresponds to high water-retention capacity."
+        },
+        {
+          "question_number": 36,
+          "exam_reference": "1997:Q39",
+          "question": "In a soil sample, the relative amounts of the different soil particles can best be determined by the process of",
+          "has_diagram": false,
+          "options": {
+            "A": "filtration",
+            "B": "centrifugation",
+            "C": "precipitation",
+            "D": "sedimentation"
+          },
+          "correct_answer": "D",
+          "explanation": "Shaking soil with water in a measuring cylinder separates particles into distinct layers by sedimentation."
+        },
+        {
+          "question_number": 37,
+          "exam_reference": "1998:Q33",
+          "question": "Soil micro-organisms are beneficial because of their involvement in",
+          "has_diagram": false,
+          "options": {
+            "A": "photosynthesis",
+            "B": "translocation",
+            "C": "cycling of nutrients",
+            "D": "respiration using soil air"
+          },
+          "correct_answer": "C",
+          "explanation": "Decomposers and nitrifying/nitrogen-fixing microbes recycle nutrients."
+        },
+        {
+          "question_number": 38,
+          "exam_reference": "1999:Q38",
+          "question": "A soil consisting of alumina and iron(III) oxide is known as",
+          "has_diagram": false,
+          "options": {
+            "A": "loamy soil",
+            "B": "clayey soil",
+            "C": "laterite",
+            "D": "podzol"
+          },
+          "correct_answer": "C",
+          "explanation": "Laterite is reddish tropical soil rich in Al₂O₃ and Fe₂O₃ formed by heavy leaching."
+        },
+        {
+          "question_number": 39,
+          "exam_reference": "2000:Q31",
+          "question": "Use the graph above to answer questions 39 and 40. The soil becomes toxic to plants when the concentration of its essential elements is in the range labelled",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634354/jamquest/questions/5042.jpg",
+          "diagram_description": "Graph of plant growth vs concentration of essential soil elements divided into four zones I (deficient), II (optimal peak), III (declining), and IV (toxic).",
+          "options": {
+            "A": "IV",
+            "B": "III",
+            "C": "II",
+            "D": "I"
+          },
+          "correct_answer": "A",
+          "explanation": "In range IV, excessive mineral concentration becomes toxic and growth drops sharply."
+        },
+        {
+          "question_number": 40,
+          "exam_reference": "2000:Q32",
+          "question": "The range at which soil essential element concentration is recorded for optimal plant growth is marked",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634355/jamquest/questions/5043.jpg",
+          "diagram_description": "Same plant growth vs mineral concentration graph as Q39.",
+          "options": {
+            "A": "IV",
+            "B": "III",
+            "C": "II",
+            "D": "I"
+          },
+          "correct_answer": "C",
+          "explanation": "Growth peaks in range II (optimal concentration)."
+        },
+        {
+          "question_number": 41,
+          "exam_reference": "2002:Q19",
+          "question": "The addition of lime to clay soil serves to",
+          "has_diagram": false,
+          "options": {
+            "A": "aid water retention",
+            "B": "close up the texture",
+            "C": "prevent water-logging",
+            "D": "improve capillary action"
+          },
+          "correct_answer": "C",
+          "explanation": "Lime flocculates clay into coarser crumbs, improving drainage and preventing water-logging."
+        },
+        {
+          "question_number": 42,
+          "exam_reference": "2002:Q20",
+          "question": "The excessive use of agro-chemicals could lead to the pollution of",
+          "has_diagram": false,
+          "options": {
+            "A": "the lithosphere",
+            "B": "the atmosphere",
+            "C": "fresh water",
+            "D": "space"
+          },
+          "correct_answer": "C",
+          "explanation": "Runoff of fertilizers and pesticides pollutes freshwater bodies and causes eutrophication."
+        },
+        {
+          "question_number": 43,
+          "exam_reference": "2003:Q12",
+          "question": "The stunted growth of a leguminous plant suffering from nitrogen deficiency may be corrected by inoculating the soil with",
+          "has_diagram": false,
+          "options": {
+            "A": "denitrifying bacteria",
+            "B": "saprophytic bacteria",
+            "C": "Rhizobium",
+            "D": "Nitrosomonas"
+          },
+          "correct_answer": "C",
+          "explanation": "Rhizobium forms nitrogen-fixing root nodules in legumes."
+        },
+        {
+          "question_number": 44,
+          "exam_reference": "2003:Q36",
+          "question": "Soil fertility can best be conserved and renewed by the activities of",
+          "has_diagram": false,
+          "options": {
+            "A": "earthworms",
+            "B": "man",
+            "C": "rodents",
+            "D": "microbes"
+          },
+          "correct_answer": "D",
+          "explanation": "Soil microbes (decomposers and nitrogen-fixing/nitrifying bacteria) recycle nutrients."
+        },
+        {
+          "question_number": 45,
+          "exam_reference": "2004:Q40",
+          "question": "The soil type that will be most difficult to plough in a wet season is one that is",
+          "has_diagram": false,
+          "options": {
+            "A": "loamy",
+            "B": "clayey",
+            "C": "sandy",
+            "D": "silty"
+          },
+          "correct_answer": "B",
+          "explanation": "Clayey soil becomes sticky, heavy, and waterlogged when wet."
+        },
+        {
+          "question_number": 46,
+          "exam_reference": "2004:Q41",
+          "question": "A farm practice that results in the loss of soil fertility is",
+          "has_diagram": false,
+          "options": {
+            "A": "mixed farming",
+            "B": "bush fallowing",
+            "C": "shifting cultivation",
+            "D": "continuous cropping"
+          },
+          "correct_answer": "D",
+          "explanation": "Continuous cropping exhausts soil nutrients without allowing recovery."
+        },
+        {
+          "question_number": 47,
+          "exam_reference": "2005:Q41",
+          "question": "Which of the following is used to test for the presence of lime in a soil sample?",
+          "has_diagram": false,
+          "options": {
+            "A": "H₂SO₄(aq)",
+            "B": "NaOH(aq)",
+            "C": "HCl(aq)",
+            "D": "HNO₃(aq)"
+          },
+          "correct_answer": "C",
+          "explanation": "Dilute HCl reacts with lime/CaCO₃ to produce effervescence of CO₂ gas."
+        },
+        {
+          "question_number": 48,
+          "exam_reference": "2005:Q42",
+          "question": "The importance of practicing crop rotation in agriculture is to",
+          "has_diagram": false,
+          "options": {
+            "A": "maintain soil fertility",
+            "B": "improve the nutritional value of crops",
+            "C": "control soil erosion",
+            "D": "ensure the growth of crops"
+          },
+          "correct_answer": "A",
+          "explanation": "Maintains soil fertility."
+        },
+        {
+          "question_number": 49,
+          "exam_reference": "2006:Q46",
+          "question": "The soil type that contains nutrients which are not readily available for plants is",
+          "has_diagram": false,
+          "options": {
+            "A": "alluvial",
+            "B": "clayey",
+            "C": "sandy",
+            "D": "loamy"
+          },
+          "correct_answer": "B",
+          "explanation": "Clay holds water and mineral ions very tightly, making them less readily available."
+        },
+        {
+          "question_number": 50,
+          "exam_reference": "2007:Q2",
+          "question": "The increasing order of the particle size in the following soil types is",
+          "has_diagram": false,
+          "options": {
+            "A": "clay -> sand -> silt -> gravel",
+            "B": "silt -> sand -> clay -> gravel",
+            "C": "clay -> silt -> sand -> gravel",
+            "D": "silt -> clay -> sand -> gravel"
+          },
+          "correct_answer": "C",
+          "explanation": "Clay (<0.002mm) < Silt (0.002–0.02mm) < Sand (0.02–2.0mm) < Gravel (>2.0mm)."
+        },
+        {
+          "question_number": 51,
+          "exam_reference": "2007:Q6",
+          "question": "A crucible of 5g weighed 10g after filling with fresh soil. It is then heated in an oven at 100°C for 1 hour. After cooling in a desiccator, the weight was 8g. The percentage of water in the soil is",
+          "has_diagram": false,
+          "options": {
+            "A": "80%",
+            "B": "60%",
+            "C": "20%",
+            "D": "40%"
+          },
+          "correct_answer": "D",
+          "explanation": "Fresh soil = 10 - 5 = 5g; water lost = 10 - 8 = 2g; % water = (2/5) × 100% = 40%."
+        },
+        {
+          "question_number": 52,
+          "exam_reference": "2008:Q37",
+          "question": "In an experiment to determine the percentage of air in a soil sample: Volume of water = 500cm³; Volume of soil added = 350cm³; Volume of water and soil after stirring = 800cm³. The percentage of air in the soil sample is",
+          "has_diagram": false,
+          "options": {
+            "A": "6.25%",
+            "B": "10.36%",
+            "C": "14.28%",
+            "D": "43.28%"
+          },
+          "correct_answer": "C",
+          "explanation": "Air volume = (500 + 350) - 800 = 50cm³. % air = (50 / 350) × 100% = 14.29%."
+        },
+        {
+          "question_number": 53,
+          "exam_reference": "2009:Q36",
+          "question": "Mass of a crucible = 10g; Mass of crucible and soil before heating = 29g; Mass of crucible and soil after heating = 18g. Determine the percentage of water in the given soil sample.",
+          "has_diagram": false,
+          "options": {
+            "A": "20%",
+            "B": "25%",
+            "C": "40%",
+            "D": "50%"
+          },
+          "correct_answer": "D",
+          "explanation": "Water = 29 - 18 = 11g; soil = 29 - 10 = 19g; % = (11/19)×100% = 57.9% (book notes no option is exact; D is closest)."
+        },
+        {
+          "question_number": 54,
+          "exam_reference": "2010:Q38",
+          "question": "The loss of soil through erosion can be reduced by",
+          "has_diagram": false,
+          "options": {
+            "A": "crop rotation",
+            "B": "manuring",
+            "C": "irrigation",
+            "D": "watering"
+          },
+          "correct_answer": "A",
+          "explanation": "Crop rotation (with cover crops) helps protect topsoil from erosion."
+        },
+        {
+          "question_number": 55,
+          "exam_reference": "2011:Q29",
+          "question": "In an experiment to determine the percentage of humus in a soil sample: Weight of evaporating basin = 80.5g; Basin + soil = 101.5g; After drying in oven = 99.0g; Basin + roasted soil = 95.5g. What is the percentage of humus?",
+          "has_diagram": false,
+          "options": {
+            "A": "11.9%",
+            "B": "14.3%",
+            "C": "16.7%",
+            "D": "21.0%"
+          },
+          "correct_answer": "C",
+          "explanation": "Soil = 101.5 - 80.5 = 21.0g; humus = 99.0 - 95.5 = 3.5g; % humus = (3.5 / 21.0) × 100% = 16.7%."
+        },
+        {
+          "question_number": 56,
+          "exam_reference": "2012:Q36",
+          "question": "An indigenous method of renewing and maintaining soil fertility is by",
+          "has_diagram": false,
+          "options": {
+            "A": "clearing farms by burning",
+            "B": "planting one crop type",
+            "C": "adding inorganic fertilizers yearly",
+            "D": "crop rotation and shifting cultivation"
+          },
+          "correct_answer": "D",
+          "explanation": "Crop rotation and shifting cultivation (bush fallowing)."
+        },
+        {
+          "question_number": 57,
+          "exam_reference": "2014:Q35",
+          "question": "The soil with the highest water-retaining capacity is",
+          "has_diagram": false,
+          "options": {
+            "A": "clayey soil",
+            "B": "stony soil",
+            "C": "sandy soil",
+            "D": "loamy soil"
+          },
+          "correct_answer": "A",
+          "explanation": "Clayey soil has the finest particles and highest water retention."
+        }
+      ]
+    },
+    {
+      "chapter": 21,
+      "title": "COMMON DISEASES, INSECT VECTORS",
+      "total_questions": 54,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "1978:Q15",
+          "question": "In the life history of Schistosoma (Bilharzia), one of the following is the intermediate host:",
+          "has_diagram": false,
+          "options": {
+            "A": "Man",
+            "B": "Snail",
+            "C": "Mosquito larva",
+            "D": "Crayfish",
+            "E": "Fish"
+          },
+          "correct_answer": "B",
+          "explanation": "Freshwater snail is the secondary (intermediate) host; man is the primary host."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "1978:Q42",
+          "question": "A farmer X working in a swamp did not eat any food nor drink any water. Which of these diseases can he NOT contract?",
+          "has_diagram": false,
+          "options": {
+            "A": "Cholera",
+            "B": "Bilharzia",
+            "C": "River blindness",
+            "D": "Malaria",
+            "E": "Sleeping sickness"
+          },
+          "correct_answer": "A",
+          "explanation": "Cholera is contracted by ingesting contaminated food or water; the others enter via skin penetration (bilharzia) or insect bites."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "1979:Q19",
+          "question": "Which of these diseases cannot be controlled by killing the vectors?",
+          "has_diagram": false,
+          "options": {
+            "A": "River blindness",
+            "B": "Malaria",
+            "C": "Polio",
+            "D": "Cholera",
+            "E": "Bilharzia (Schistosomiasis)"
+          },
+          "correct_answer": "C",
+          "explanation": "Poliomyelitis is spread directly via faecal-oral contamination/droplets, not by an insect/animal vector."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "1979:Q32",
+          "question": "One of the following statements is not true of viruses:",
+          "has_diagram": false,
+          "options": {
+            "A": "They are micro-organisms",
+            "B": "They are smaller than bacteria",
+            "C": "They can be seen with an ordinary light microscope",
+            "D": "They cause tobacco disease",
+            "E": "They cause polio and smallpox"
+          },
+          "correct_answer": "C",
+          "explanation": "Viruses require an electron microscope to be seen."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "1980:Q37",
+          "question": "The centre which controls respiratory activities in the mammalian brain is the",
+          "has_diagram": false,
+          "options": {
+            "A": "cerebrum",
+            "B": "olfactory lobes",
+            "C": "pituitary organ",
+            "D": "cerebellum",
+            "E": "medulla"
+          },
+          "correct_answer": "E",
+          "explanation": "Medulla oblongata."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "1980:Q7",
+          "question": "Which group of diseases is caused by bacteria?",
+          "has_diagram": false,
+          "options": {
+            "A": "Tuberculosis, smallpox",
+            "B": "Gonorrhea, measles",
+            "C": "Tuberculosis, polio",
+            "D": "Sleeping sickness, measles",
+            "E": "Syphilis, gonorrhea"
+          },
+          "correct_answer": "E",
+          "explanation": "Syphilis (Treponema pallidum) and gonorrhea (Neisseria gonorrhoeae) are both bacterial."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "1980:Q47",
+          "question": "Refrigeration, as a method of food preservation, has one of the following characteristics: it",
+          "has_diagram": false,
+          "options": {
+            "A": "kills all the bacteria",
+            "B": "kills most of the bacteria",
+            "C": "makes the bacteria inactive",
+            "D": "dries food",
+            "E": "hydrolyzes food"
+          },
+          "correct_answer": "C",
+          "explanation": "Low temperatures slow down enzyme activity and make bacteria inactive/dormant without killing them."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "1982:Q20",
+          "question": "The blackfly is a vector of",
+          "has_diagram": false,
+          "options": {
+            "A": "malaria",
+            "B": "trypanosomiasis",
+            "C": "onchocerciasis",
+            "D": "yellow fever"
+          },
+          "correct_answer": "C",
+          "explanation": "Blackfly (Simulium) transmits Onchocerca volvulus, causing onchocerciasis (river blindness)."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "1983:Q22",
+          "question": "Which of the following diseases is NOT caused by a virus?",
+          "has_diagram": false,
+          "options": {
+            "A": "Rinderpest",
+            "B": "Maize rust",
+            "C": "Newcastle disease",
+            "D": "Swine fever",
+            "E": "Cassava mosaic disease"
+          },
+          "correct_answer": "B",
+          "explanation": "Maize rust is a fungal disease; the others are viral."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "1983:Q27",
+          "question": "One disease NOT caused directly by bacteria is",
+          "has_diagram": false,
+          "options": {
+            "A": "malaria",
+            "B": "tuberculosis",
+            "C": "pneumonia",
+            "D": "tetanus",
+            "E": "cholera"
+          },
+          "correct_answer": "A",
+          "explanation": "Malaria is caused by a protozoan (Plasmodium)."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "1983:Q33",
+          "question": "Which of the following diseases could be exclusively associated with a river basin?",
+          "has_diagram": false,
+          "options": {
+            "A": "Malaria",
+            "B": "Syphilis",
+            "C": "Onchocerciasis",
+            "D": "Cholera",
+            "E": "Poliomyelitis"
+          },
+          "correct_answer": "C",
+          "explanation": "Onchocerciasis (river blindness) is transmitted by blackflies breeding in fast-flowing rivers."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "1984:Q45",
+          "question": "Which of the following lists of diseases, their causes and transmission is CORRECT?",
+          "has_diagram": false,
+          "options": {
+            "A": "Cholera, virus, severe diarrhoea, infected water",
+            "B": "Malaria, protozoan, high fever, contact with infected person",
+            "C": "Syphilis, virus, venereal disease, sexual intercourse",
+            "D": "Smallpox, virus, skin with blister, close contact with infected person",
+            "E": "Sleeping sickness, bacteria, tiredness, headaches and dozing, tsetse fly bite"
+          },
+          "correct_answer": "D",
+          "explanation": "Smallpox is a contagious viral skin disease spread by close contact."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "1985:Q43",
+          "question": "The primary and secondary hosts respectively of bilharzia are",
+          "has_diagram": false,
+          "options": {
+            "A": "fish and man",
+            "B": "man and dog",
+            "C": "snail and man",
+            "D": "man and snail",
+            "E": "fish and snail"
+          },
+          "correct_answer": "D",
+          "explanation": "Man (primary) and freshwater snail (secondary)."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "1985:Q44",
+          "question": "Which of the following is NOT caused by bacteria?",
+          "has_diagram": false,
+          "options": {
+            "A": "Cholera",
+            "B": "Gonorrhea",
+            "C": "Tuberculosis",
+            "D": "Onchocerciasis",
+            "E": "Typhoid"
+          },
+          "correct_answer": "D",
+          "explanation": "Onchocerciasis is caused by a filarial nematode worm (Onchocerca volvulus)."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "1985:Q45",
+          "question": "Tsetse fly is harmful to man because it is associated with the spread of",
+          "has_diagram": false,
+          "options": {
+            "A": "river blindness",
+            "B": "malaria",
+            "C": "sleeping sickness",
+            "D": "leprosy",
+            "E": "dysentery"
+          },
+          "correct_answer": "C",
+          "explanation": "Tsetse fly transmits Trypanosoma, causing sleeping sickness (trypanosomiasis)."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "1986:Q29",
+          "question": "If a person is bitten by a snake on the leg, it is advisable for the person to",
+          "has_diagram": false,
+          "options": {
+            "A": "keep moving so that the venom will ooze out with bleeding",
+            "B": "wash the wound with water containing antiseptic",
+            "C": "bandage the wound so that germs do not get in through it",
+            "D": "keep still and apply a tourniquet above the wound"
+          },
+          "correct_answer": "D",
+          "explanation": "Keeping still slows circulation of venom; a band/tourniquet above the bite slows venous spread (book key: D)."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "1986:Q44",
+          "question": "Which of these diseases CANNOT be prevented by immunization?",
+          "has_diagram": false,
+          "options": {
+            "A": "Poliomyelitis",
+            "B": "Tuberculosis",
+            "C": "Cholera",
+            "D": "Onchocerciasis"
+          },
+          "correct_answer": "D",
+          "explanation": "There is no vaccine for onchocerciasis; it is controlled by vector control and ivermectin."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "1987:Q47",
+          "question": "Poliomyelitis is an infectious disease caused by a",
+          "has_diagram": false,
+          "options": {
+            "A": "virus",
+            "B": "protozoan",
+            "C": "bacterium",
+            "D": "fungus"
+          },
+          "correct_answer": "A",
+          "explanation": "Poliovirus."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "1987:Q48",
+          "question": "One of the functions of UNICEF is to",
+          "has_diagram": false,
+          "options": {
+            "A": "prevent and control major diseases",
+            "B": "prevent disease outbreak by administering vaccines",
+            "C": "improve the health and nutrition of children and nursing mothers",
+            "D": "monitor environmental pollution"
+          },
+          "correct_answer": "C",
+          "explanation": "United Nations Children's Fund (UNICEF) focuses on the health, nutrition, and welfare of children and mothers."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "1988:Q45",
+          "question": "Which of the following diseases can be contracted in areas with fast flowing rivers?",
+          "has_diagram": false,
+          "options": {
+            "A": "Schistosomiasis",
+            "B": "Elephantiasis",
+            "C": "Syphilis",
+            "D": "Onchocerciasis"
+          },
+          "correct_answer": "D",
+          "explanation": "Blackfly larvae require well-oxygenated fast-flowing rivers."
+        },
+        {
+          "question_number": 21,
+          "exam_reference": "1989:Q43",
+          "question": "Which of the ways of controlling bilharzia can result in pollution?",
+          "has_diagram": false,
+          "options": {
+            "A": "Clearing water weeds on which the snails feed",
+            "B": "Treating infected people with drugs",
+            "C": "Preventing contamination of water by infected urine and faeces",
+            "D": "Applying chemicals to kill the snails"
+          },
+          "correct_answer": "D",
+          "explanation": "Chemical molluscicides pollute water bodies and harm non-target aquatic life like fish."
+        },
+        {
+          "question_number": 22,
+          "exam_reference": "1989:Q44",
+          "question": "Which of the following diseases can be caused by a bacterium?",
+          "has_diagram": false,
+          "options": {
+            "A": "Ringworm",
+            "B": "Poliomyelitis",
+            "C": "Malaria",
+            "D": "Syphilis"
+          },
+          "correct_answer": "D",
+          "explanation": "Syphilis (Treponema pallidum)."
+        },
+        {
+          "question_number": 23,
+          "exam_reference": "1990:Q15",
+          "question": "Which of the following diseases is rarely spread by a housefly?",
+          "has_diagram": false,
+          "options": {
+            "A": "Yellow fever",
+            "B": "Dysentery",
+            "C": "Typhoid fever",
+            "D": "Poliomyelitis"
+          },
+          "correct_answer": "A",
+          "explanation": "Yellow fever is transmitted strictly by Aedes mosquitoes."
+        },
+        {
+          "question_number": 24,
+          "exam_reference": "1990:Q46",
+          "question": "Which set of diseases is spread mainly by insect vectors?",
+          "has_diagram": false,
+          "options": {
+            "A": "Cholera, taenia and gonorrhea",
+            "B": "Poliomyelitis, tuberculosis and syphilis",
+            "C": "Cholera, malaria and tuberculosis",
+            "D": "Malaria, cholera and river blindness"
+          },
+          "correct_answer": "D",
+          "explanation": "Malaria (Anopheles), cholera (housefly), and river blindness (blackfly)."
+        },
+        {
+          "question_number": 25,
+          "exam_reference": "1991:Q47",
+          "question": "Which of the following diseases can be prevented by inoculation?",
+          "has_diagram": false,
+          "options": {
+            "A": "Syphilis",
+            "B": "Malaria fever",
+            "C": "Tuberculosis",
+            "D": "Acquired Immune Deficiency Syndrome"
+          },
+          "correct_answer": "C",
+          "explanation": "Tuberculosis is prevented by BCG vaccination (inoculation)."
+        },
+        {
+          "question_number": 26,
+          "exam_reference": "1992:Q39",
+          "question": "Malaria symptoms are caused by",
+          "has_diagram": false,
+          "options": {
+            "A": "toxins released into the blood as a result of the destruction of red blood cells",
+            "B": "the multiplication of the malarial sporozoites in the liver",
+            "C": "the invasion of the red blood cells by the trophozoites",
+            "D": "the development of merozoites into gametocytes"
+          },
+          "correct_answer": "A",
+          "explanation": "Rupture of infected red blood cells releases merozoites and toxins, triggering cyclical fever and chills."
+        },
+        {
+          "question_number": 27,
+          "exam_reference": "1993:Q44",
+          "question": "What ecological condition favours the breeding of blackflies?",
+          "has_diagram": false,
+          "options": {
+            "A": "Fresh water habitat",
+            "B": "Water in ponds and swamps",
+            "C": "Water in small containers",
+            "D": "Fast flowing stream"
+          },
+          "correct_answer": "D",
+          "explanation": "Fast-flowing, well-oxygenated streams/rivers."
+        },
+        {
+          "question_number": 28,
+          "exam_reference": "1995:Q6",
+          "question": "Which of the following is transmitted through mosquito bite?",
+          "has_diagram": false,
+          "options": {
+            "A": "Filariasis",
+            "B": "Typhus",
+            "C": "Plague",
+            "D": "Schistosomiasis"
+          },
+          "correct_answer": "A",
+          "explanation": "Filariasis (elephantiasis) is transmitted by Culex/Anopheles mosquitoes."
+        },
+        {
+          "question_number": 29,
+          "exam_reference": "1995:Q36",
+          "question": "Which of the following is a measure for the control of bilharzia?",
+          "has_diagram": false,
+          "options": {
+            "A": "Cutting low bushes around homes",
+            "B": "Application of molluscicides in water bodies",
+            "C": "Screening windows and doors with mosquito nets",
+            "D": "Application of herbicides in water bodies"
+          },
+          "correct_answer": "B",
+          "explanation": "Molluscicides kill the intermediate water snail hosts."
+        },
+        {
+          "question_number": 30,
+          "exam_reference": "1995:Q37",
+          "question": "Some of the diseases caused by bacteria are",
+          "has_diagram": false,
+          "options": {
+            "A": "tuberculosis, gonorrhea and syphilis",
+            "B": "tuberculosis, gonorrhea and AIDS",
+            "C": "poliomyelitis, syphilis and gonorrhea",
+            "D": "AIDS, cholera and tuberculosis"
+          },
+          "correct_answer": "A",
+          "explanation": "TB, gonorrhea, and syphilis are all bacterial; AIDS and polio are viral."
+        },
+        {
+          "question_number": 31,
+          "exam_reference": "1997:Q41",
+          "question": "One of the most effective ways of controlling guinea worm is by",
+          "has_diagram": false,
+          "options": {
+            "A": "treating the disease",
+            "B": "public enlightenment campaigns",
+            "C": "accelerating rural development",
+            "D": "provision of potable drinking water"
+          },
+          "correct_answer": "D",
+          "explanation": "Clean potable water prevents drinking Cyclops (water fleas) carrying guinea worm larvae."
+        },
+        {
+          "question_number": 32,
+          "exam_reference": "1998:Q34",
+          "question": "Which of the following groups of diseases are associated with water? I. Onchocerciasis II. Schistosomiasis III. Dracunculiasis IV. Elephantiasis V. Taeniasis",
+          "has_diagram": false,
+          "options": {
+            "A": "I, II and III",
+            "B": "II, IV and V",
+            "C": "II, III and IV",
+            "D": "I, II and V"
+          },
+          "correct_answer": "A",
+          "explanation": "Onchocerciasis (river blackfly), schistosomiasis (pond snails), and dracunculiasis (guinea worm in drinking water)."
+        },
+        {
+          "question_number": 33,
+          "exam_reference": "1999:Q35",
+          "question": "The construction of dams may lead to an increase in the prevalence of",
+          "has_diagram": false,
+          "options": {
+            "A": "typhoid fever, measles and yellow fever",
+            "B": "tuberculosis, leprosy and trypanosomiasis",
+            "C": "guinea worm, malaria and tuberculosis",
+            "D": "malaria, bilharziasis and onchocerciasis"
+          },
+          "correct_answer": "D",
+          "explanation": "Stagnant dam reservoirs breed mosquitoes and snails, while fast-flowing spillways breed blackflies."
+        },
+        {
+          "question_number": 34,
+          "exam_reference": "1999:Q37",
+          "question": "Vaccination is carried out in order to",
+          "has_diagram": false,
+          "options": {
+            "A": "check the production of poison",
+            "B": "increase the activity of white blood cells",
+            "C": "increase the number of red blood cells",
+            "D": "stimulate the production of antibodies"
+          },
+          "correct_answer": "D",
+          "explanation": "Vaccines introduce harmless antigens to stimulate active immunity (antibody production)."
+        },
+        {
+          "question_number": 35,
+          "exam_reference": "2000:Q46",
+          "question": "Examples of water-borne and sex-linked diseases are",
+          "has_diagram": false,
+          "options": {
+            "A": "taeniasis and malaria",
+            "B": "cholera and gonorrhea",
+            "C": "typhoid and syphilis",
+            "D": "dracunculiasis and haemophilia"
+          },
+          "correct_answer": "D",
+          "explanation": "Dracunculiasis (guinea worm) is water-borne; haemophilia is X-linked (sex-linked)."
+        },
+        {
+          "question_number": 36,
+          "exam_reference": "2002:Q13",
+          "question": "The most common means of transmitting Acquired Immune Deficiency Syndrome (AIDS) is",
+          "has_diagram": false,
+          "options": {
+            "A": "from mother to child",
+            "B": "through blood transfusion",
+            "C": "through sexual intercourse",
+            "D": "through the sharing of needles"
+          },
+          "correct_answer": "C",
+          "explanation": "Unprotected sexual intercourse is the most common route of HIV transmission."
+        },
+        {
+          "question_number": 37,
+          "exam_reference": "2005:Q11",
+          "question": "The blackfly is a vector of",
+          "has_diagram": false,
+          "options": {
+            "A": "malaria",
+            "B": "trypanosomiasis",
+            "C": "onchocerciasis",
+            "D": "yellow fever"
+          },
+          "correct_answer": "C",
+          "explanation": "Onchocerciasis."
+        },
+        {
+          "question_number": 38,
+          "exam_reference": "2006:Q41",
+          "question": "The causative agent of typhoid fever is",
+          "has_diagram": false,
+          "options": {
+            "A": "Salmonella",
+            "B": "Entamoeba",
+            "C": "Escherichia",
+            "D": "Shigella"
+          },
+          "correct_answer": "A",
+          "explanation": "Salmonella typhi."
+        },
+        {
+          "question_number": 39,
+          "exam_reference": "2007:Q3",
+          "question": "The causative agent of bird flu is a",
+          "has_diagram": false,
+          "options": {
+            "A": "protozoan",
+            "B": "virus",
+            "C": "bacterium",
+            "D": "fungus"
+          },
+          "correct_answer": "B",
+          "explanation": "Avian influenza virus."
+        },
+        {
+          "question_number": 40,
+          "exam_reference": "2008:Q7",
+          "question": "The bacteria type that are arranged in chains are the",
+          "has_diagram": false,
+          "options": {
+            "A": "Staphylococci",
+            "B": "Clostridia",
+            "C": "Streptococci",
+            "D": "Bacilli"
+          },
+          "correct_answer": "C",
+          "explanation": "Streptococci form chains; staphylococci form grape-like clusters."
+        },
+        {
+          "question_number": 41,
+          "exam_reference": "2008:Q38",
+          "question": "A boy who is fond of swimming in a pond finds himself passing urine with traces of blood. He is likely to have contracted",
+          "has_diagram": false,
+          "options": {
+            "A": "schistosomiasis",
+            "B": "onchocerciasis",
+            "C": "poliomyelitis",
+            "D": "salmonellosis"
+          },
+          "correct_answer": "A",
+          "explanation": "Haematuria (blood in urine) after swimming in snail-infested ponds is classic for schistosomiasis (bilharzia)."
+        },
+        {
+          "question_number": 42,
+          "exam_reference": "2009:Q37",
+          "question": "I. Onchocerciasis II. Schistosomiasis III. Salmonellosis IV. Meningitis. Which of the diseases listed above are associated with water?",
+          "has_diagram": false,
+          "options": {
+            "A": "I and II only",
+            "B": "II, III and IV",
+            "C": "I, II and III",
+            "D": "II and IV"
+          },
+          "correct_answer": "C",
+          "explanation": "Onchocerciasis, schistosomiasis, and salmonellosis (typhoid) are all water-associated."
+        },
+        {
+          "question_number": 43,
+          "exam_reference": "2010:Q39",
+          "question": "The vector for yellow fever is",
+          "has_diagram": false,
+          "options": {
+            "A": "Anopheles mosquito",
+            "B": "tsetse fly",
+            "C": "blackfly",
+            "D": "Aedes mosquito"
+          },
+          "correct_answer": "D",
+          "explanation": "Aedes aegypti mosquito."
+        },
+        {
+          "question_number": 44,
+          "exam_reference": "2010:Q40",
+          "question": "The protozoan Plasmodium falciparum is transmitted by",
+          "has_diagram": false,
+          "options": {
+            "A": "female Aedes mosquitoes",
+            "B": "female Culex mosquitoes",
+            "C": "female blackfly",
+            "D": "female Anopheles mosquitoes"
+          },
+          "correct_answer": "D",
+          "explanation": "Female Anopheles mosquito."
+        },
+        {
+          "question_number": 45,
+          "exam_reference": "2011:Q33",
+          "question": "The vector of the malaria parasite is a",
+          "has_diagram": false,
+          "options": {
+            "A": "male Culex mosquito",
+            "B": "female Culex mosquito",
+            "C": "female Aedes mosquito",
+            "D": "female Anopheles mosquito"
+          },
+          "correct_answer": "D",
+          "explanation": "Female Anopheles mosquito."
+        },
+        {
+          "question_number": 46,
+          "exam_reference": "2011:Q35",
+          "question": "Exo-erythrocytic phase of the life cycle of malaria parasite occurs in the",
+          "has_diagram": false,
+          "options": {
+            "A": "Malpighian tubules of mosquito",
+            "B": "brain of humans",
+            "C": "liver of humans",
+            "D": "reticuloendothelial cells of humans"
+          },
+          "correct_answer": "C",
+          "explanation": "Sporozoites first multiply in human liver cells (exo-erythrocytic phase) before invading red blood cells."
+        },
+        {
+          "question_number": 47,
+          "exam_reference": "2011:Q37",
+          "question": "Dracunculiasis can be contracted through",
+          "has_diagram": false,
+          "options": {
+            "A": "bathing in contaminated water",
+            "B": "bites of blackfly",
+            "C": "eating contaminated food",
+            "D": "drinking contaminated water"
+          },
+          "correct_answer": "D",
+          "explanation": "Drinking unfiltered water containing infected Cyclops water fleas."
+        },
+        {
+          "question_number": 48,
+          "exam_reference": "2012:Q37",
+          "question": "The diseases caused by waterborne pathogens include",
+          "has_diagram": false,
+          "options": {
+            "A": "gonorrhea and poliomyelitis",
+            "B": "typhoid and syphilis",
+            "C": "tuberculosis and cholera",
+            "D": "typhoid and cholera"
+          },
+          "correct_answer": "D",
+          "explanation": "Both typhoid and cholera are classic waterborne bacterial diseases."
+        },
+        {
+          "question_number": 49,
+          "exam_reference": "2013:Q22",
+          "question": "An example of a parasitic protozoan is",
+          "has_diagram": false,
+          "options": {
+            "A": "Plasmodium",
+            "B": "Euglena",
+            "C": "Chlamydomonas",
+            "D": "Paramecium"
+          },
+          "correct_answer": "A",
+          "explanation": "Plasmodium (malaria parasite)."
+        },
+        {
+          "question_number": 50,
+          "exam_reference": "2013:Q41",
+          "question": "A tropical disease caused by Trypanosoma is",
+          "has_diagram": false,
+          "options": {
+            "A": "river blindness",
+            "B": "yellow fever",
+            "C": "malaria",
+            "D": "sleeping sickness"
+          },
+          "correct_answer": "D",
+          "explanation": "Sleeping sickness (trypanosomiasis)."
+        },
+        {
+          "question_number": 51,
+          "exam_reference": "2013:Q43",
+          "question": "Which of the following is caused by Treponema pallidum?",
+          "has_diagram": false,
+          "options": {
+            "A": "Leprosy",
+            "B": "Tuberculosis",
+            "C": "Syphilis",
+            "D": "Gonorrhea"
+          },
+          "correct_answer": "C",
+          "explanation": "Syphilis."
+        },
+        {
+          "question_number": 52,
+          "exam_reference": "2014:Q36",
+          "question": "The causative agent of poliomyelitis is",
+          "has_diagram": false,
+          "options": {
+            "A": "virus",
+            "B": "fungus",
+            "C": "protozoan",
+            "D": "bacterium"
+          },
+          "correct_answer": "A",
+          "explanation": "Poliovirus."
+        },
+        {
+          "question_number": 53,
+          "exam_reference": "2014:Q39",
+          "question": "Which of the following is true of smallpox?",
+          "has_diagram": false,
+          "options": {
+            "A": "It is transmitted by bacteria",
+            "B": "It can effectively be controlled with antibiotics",
+            "C": "It can effectively be controlled by vaccination",
+            "D": "It is a waterborne infection"
+          },
+          "correct_answer": "C",
+          "explanation": "Smallpox was eradicated globally through vaccination."
+        },
+        {
+          "question_number": 54,
+          "exam_reference": "2014:Q44",
+          "question": "A biological agent with antiviral property is",
+          "has_diagram": false,
+          "options": {
+            "A": "interferon",
+            "B": "enzyme",
+            "C": "antibiotic",
+            "D": "disinfectant"
+          },
+          "correct_answer": "A",
+          "explanation": "Interferons are antiviral proteins produced by host cells in response to viral infection."
+        }
+      ]
+    },
+    {
+      "chapter": 22,
+      "title": "ECOLOGY I: BASIC CONCEPTS, ECOLOGICAL MANAGEMENT",
+      "total_questions": 90,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "1978:Q14",
+          "question": "Nitrifying bacteria keep the soil fertile by",
+          "has_diagram": false,
+          "options": {
+            "A": "converting nitrate to nitrogen",
+            "B": "converting ammonium salts to nitrates",
+            "C": "converting atmospheric nitrogen to plant protein",
+            "D": "converting nitrates to nitrous oxide",
+            "E": "converting atmospheric nitrogen to nitrates"
+          },
+          "correct_answer": "B",
+          "explanation": "Nitrosomonas oxidizes ammonium salts to nitrites, and Nitrobacter oxidizes nitrites to nitrates."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "1978:Q18",
+          "question": "The study of the organism and the environment of an abandoned farmland is the ecology of",
+          "has_diagram": false,
+          "options": {
+            "A": "a community",
+            "B": "a population",
+            "C": "a species",
+            "D": "a habitat",
+            "E": "an ecosystem"
+          },
+          "correct_answer": "E",
+          "explanation": "An abandoned farmland with its biotic community and abiotic environment forms a self-supporting ecosystem."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "1978:Q48",
+          "question": "In the food chain shown in Fig. 5 above [1: Soil -> 2: Grass -> 3: Insects -> 4: Toads -> 5: Snakes -> 6: Dead/Bacteria], the secondary consumer is",
+          "has_diagram": true,
+          "diagram_description": "Food chain diagram numbered 1 (Soil), 2 (Grass), 3 (Insects), 4 (Toads), 5 (Snakes), 6 (Bacteria/Decomposers).",
+          "options": {
+            "A": "6",
+            "B": "2",
+            "C": "3",
+            "D": "5",
+            "E": "4"
+          },
+          "correct_answer": "E",
+          "explanation": "Grass (2) = producer; Insects (3) = primary consumer; Toads (4) = secondary consumer."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "1979:Q9",
+          "question": "The complex relationship between the members of a community and between the community as a whole and its physical environment is",
+          "has_diagram": false,
+          "options": {
+            "A": "ecosystem",
+            "B": "habitat",
+            "C": "environment",
+            "D": "niche",
+            "E": "microhabitat"
+          },
+          "correct_answer": "A",
+          "explanation": "Definition of an ecosystem."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "1979:Q10",
+          "question": "A Secchi disc is used in the determination of",
+          "has_diagram": false,
+          "options": {
+            "A": "rainfall",
+            "B": "tides",
+            "C": "waves",
+            "D": "turbidity",
+            "E": "current velocity"
+          },
+          "correct_answer": "D",
+          "explanation": "A Secchi disc measures water turbidity (transparency/depth of light penetration)."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "1979:Q31",
+          "question": "Bacteria inhabiting legume root nodules and which add atmospheric nitrogen to the soil are referred to as",
+          "has_diagram": false,
+          "options": {
+            "A": "denitrifying bacteria",
+            "B": "nitrifying bacteria",
+            "C": "nitrogen-fixing bacteria",
+            "D": "nitrogen putrefying bacteria"
+          },
+          "correct_answer": "C",
+          "explanation": "Symbiotic nitrogen-fixing bacteria (Rhizobium)."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "1979:Q43",
+          "question": "Grasses -> grasshoppers -> lizards -> snakes -> hawks. In the above food chain, the organisms which are the least in number are",
+          "has_diagram": false,
+          "options": {
+            "A": "grasses",
+            "B": "grasshoppers",
+            "C": "lizards",
+            "D": "snakes",
+            "E": "hawks"
+          },
+          "correct_answer": "E",
+          "explanation": "In a pyramid of numbers, top predators (hawks) are fewest in number."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "1979:Q44",
+          "question": "Which of these is not true? Grasses in the above food chain",
+          "has_diagram": false,
+          "options": {
+            "A": "trap all the sun's energy",
+            "B": "trap a small percent of the sun's energy",
+            "C": "are primary producers",
+            "D": "are eaten by primary consumers",
+            "E": "contain chlorophyll"
+          },
+          "correct_answer": "A",
+          "explanation": "Green plants trap only about 1% of incident solar energy."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "1980:Q43",
+          "question": "Leguminous plants, e.g. Mucuna, are usually planted in cultivated farmlands because they",
+          "has_diagram": false,
+          "options": {
+            "A": "enrich the soil with phosphates",
+            "B": "provide animals with food",
+            "C": "enrich the soil with organic nitrogen",
+            "D": "protect the soil from being over-heated",
+            "E": "protect the micro-organisms in the soil"
+          },
+          "correct_answer": "C",
+          "explanation": "Root nodule bacteria fix atmospheric nitrogen into organic nitrogen/nitrates."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "1980:Q44",
+          "question": "During thunderstorms the energy of lightning discharge causes",
+          "has_diagram": false,
+          "options": {
+            "A": "oxygen and nitrogen to combine",
+            "B": "more carbon dioxide to be formed",
+            "C": "nitrites to be converted to nitrates",
+            "D": "nitrates to be converted to nitrogen",
+            "E": "death"
+          },
+          "correct_answer": "A",
+          "explanation": "Lightning provides energy for atmospheric N₂ and O₂ to combine into nitrogen oxides, which dissolve in rain to form soil nitrates."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "1981:Q14",
+          "question": "Choose the sequence which represents the correct order of organisms in a food chain.",
+          "has_diagram": false,
+          "options": {
+            "A": "Grass, snake, toad, grasshopper, hawk",
+            "B": "Grass, grasshopper, toad, snake, hawk",
+            "C": "Grass, grasshopper, snake, toad, hawk",
+            "D": "Grass, snake, grasshopper, toad, hawk",
+            "E": "Grass, toad, snake, grasshopper, hawk"
+          },
+          "correct_answer": "B",
+          "explanation": "Grass -> grasshopper -> toad -> snake -> hawk."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "1981:Q32",
+          "question": "Nitrification means",
+          "has_diagram": false,
+          "options": {
+            "A": "conversion of nitrates to nitrogen",
+            "B": "fixing nitrogen into plants",
+            "C": "conversion of nitrates to nitrites",
+            "D": "changing of ammonia to nitrites, then nitrates",
+            "E": "nitrogen cycle"
+          },
+          "correct_answer": "D",
+          "explanation": "Ammonia/ammonium -> nitrites (Nitrosomonas) -> nitrates (Nitrobacter)."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "1981:Q37",
+          "question": "An instrument used in measuring the speed of wind is",
+          "has_diagram": false,
+          "options": {
+            "A": "a barometer",
+            "B": "a wind gauge",
+            "C": "a wind vane",
+            "D": "an anemometer",
+            "E": "a hydrometer"
+          },
+          "correct_answer": "D",
+          "explanation": "Anemometer measures wind speed; wind vane shows wind direction."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "1982:Q1",
+          "question": "A population is defined as the collection of",
+          "has_diagram": false,
+          "options": {
+            "A": "similar organisms that are found in the same habitat",
+            "B": "similar organisms that breed in the same habitat",
+            "C": "similar organisms that interbreed freely in the same habitat",
+            "D": "similar organisms in the same habitat",
+            "E": "different organisms in the same habitat"
+          },
+          "correct_answer": "C",
+          "explanation": "Members of the same species (capable of interbreeding freely) occupying the same habitat."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "1982:Q8",
+          "question": "Which of the food chains is NOT possible in a forest?",
+          "has_diagram": false,
+          "options": {
+            "A": "Diatom -> fly -> toad -> snake",
+            "B": "Fly -> toad -> snake -> hawk",
+            "C": "Leaves -> antelope -> man -> lion",
+            "D": "Leaves -> caterpillar -> bird -> lion",
+            "E": "Leaves -> goat -> man -> lion"
+          },
+          "correct_answer": "A",
+          "explanation": "Diatoms are aquatic phytoplankton and do not occur in a terrestrial forest."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "1982:Q36",
+          "question": "A pyramid of numbers can be defined as",
+          "has_diagram": false,
+          "options": {
+            "A": "the number of plants and animals in an ecosystem",
+            "B": "an arrangement of organisms according to their habitats",
+            "C": "the numerical relationships of a food chain",
+            "D": "the number of plants and animals in a population",
+            "E": "the total number of species and genera in a community"
+          },
+          "correct_answer": "C",
+          "explanation": "Shows the number of organisms at each successive trophic level of a food chain."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "1983:Q40",
+          "question": "Which of the following instruments is used for determining turbidity of water?",
+          "has_diagram": false,
+          "options": {
+            "A": "Thermometer",
+            "B": "Secchi disc",
+            "C": "Rain gauge",
+            "D": "Hygrometer",
+            "E": "Wind vane"
+          },
+          "correct_answer": "B",
+          "explanation": "Secchi disc."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "1983:Q42",
+          "question": "Which sequence represents the correct order of organisms in a food chain? 1. Toad 2. Mucuna 3. Grasshopper 4. Snake 5. Hawk",
+          "has_diagram": false,
+          "options": {
+            "A": "5, 4, 1, 3, 2",
+            "B": "1, 2, 3, 4, 5",
+            "C": "2, 1, 3, 4, 5",
+            "D": "2, 3, 1, 5, 4",
+            "E": "2, 3, 1, 4, 5"
+          },
+          "correct_answer": "E",
+          "explanation": "Mucuna (2) -> Grasshopper (3) -> Toad (1) -> Snake (4) -> Hawk (5)."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "1984:Q33",
+          "question": "The transect method can be used in ecology to show the",
+          "has_diagram": false,
+          "options": {
+            "A": "number of plants and animals in a habitat",
+            "B": "population of a plant species",
+            "C": "distribution of organisms along a line",
+            "D": "heights of trees in a section of a forest",
+            "E": "number of young plants across a forest"
+          },
+          "correct_answer": "C",
+          "explanation": "A line transect samples the distribution of plants/organisms along a straight line across a habitat (book key prints B)."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "1984:Q41",
+          "question": "Green plants are important in the ecosystem because they are",
+          "has_diagram": false,
+          "options": {
+            "A": "primary consumers",
+            "B": "producers",
+            "C": "decomposers",
+            "D": "secondary consumers",
+            "E": "scavengers"
+          },
+          "correct_answer": "B",
+          "explanation": "Producers convert solar energy into chemical food energy for the entire ecosystem."
+        },
+        {
+          "question_number": 21,
+          "exam_reference": "1984:Q42",
+          "question": "An anemometer is an instrument for measuring",
+          "has_diagram": false,
+          "options": {
+            "A": "relative humidity",
+            "B": "altitude",
+            "C": "wind speed",
+            "D": "turbidity",
+            "E": "salinity"
+          },
+          "correct_answer": "C",
+          "explanation": "Wind speed."
+        },
+        {
+          "question_number": 22,
+          "exam_reference": "1984:Q44",
+          "question": "Which of the following groups of factors is completely abiotic?",
+          "has_diagram": false,
+          "options": {
+            "A": "Salinity, tide, plankton, turbidity",
+            "B": "Temperature, pH, soil, insect",
+            "C": "Wind, altitude, humidity, light",
+            "D": "Conifers, winds, pH, rainfall",
+            "E": "Soil, water, bacteria, salinity"
+          },
+          "correct_answer": "C",
+          "explanation": "Wind, altitude, humidity, and light are all non-living (abiotic); A has plankton, B has insect, D has conifers, E has bacteria."
+        },
+        {
+          "question_number": 23,
+          "exam_reference": "1984:Q48",
+          "question": "Denitrifying bacteria in nature liberate gaseous nitrogen directly from",
+          "has_diagram": false,
+          "options": {
+            "A": "ammonium salts",
+            "B": "soil nitrates",
+            "C": "thunderstorms",
+            "D": "soil nitrites",
+            "E": "plant and animal proteins"
+          },
+          "correct_answer": "B",
+          "explanation": "Denitrifying bacteria reduce soil nitrates back to atmospheric N₂ gas."
+        },
+        {
+          "question_number": 24,
+          "exam_reference": "1985:Q42",
+          "question": "Which of the following food chains is in the correct sequence?",
+          "has_diagram": false,
+          "options": {
+            "A": "Weeds -> Tadpoles -> Beetles -> Fish -> Man",
+            "B": "Weeds -> Tadpoles -> Fish -> Beetles -> Man",
+            "C": "Tadpoles -> Beetles -> Weeds -> Man -> Fish",
+            "D": "Man -> Fish -> Beetles -> Tadpoles -> Weeds",
+            "E": "Fish -> Beetles -> Tadpoles -> Weeds -> Man"
+          },
+          "correct_answer": "A",
+          "explanation": "Weeds (producer) -> Tadpoles -> Beetles -> Fish -> Man (book key prints B)."
+        },
+        {
+          "question_number": 25,
+          "exam_reference": "1985:Q49",
+          "question": "Atmospheric nitrogen is directly replenished in nature through",
+          "has_diagram": false,
+          "options": {
+            "A": "the activities of denitrifying bacteria",
+            "B": "the breakdown of ammonium salts in the soil",
+            "C": "the activities of nitrifying bacteria",
+            "D": "the activities of nitrogen-fixing bacteria in root nodules",
+            "E": "egestion, death and decay"
+          },
+          "correct_answer": "A",
+          "explanation": "Denitrifying bacteria release N₂ back into the atmosphere."
+        },
+        {
+          "question_number": 26,
+          "exam_reference": "1986:Q42",
+          "question": "In an ecosystem, animals which feed directly on plants are called",
+          "has_diagram": false,
+          "options": {
+            "A": "secondary consumers",
+            "B": "primary consumers",
+            "C": "producers",
+            "D": "predators"
+          },
+          "correct_answer": "B",
+          "explanation": "Herbivores are primary consumers."
+        },
+        {
+          "question_number": 27,
+          "exam_reference": "1986:Q43",
+          "question": "In an agricultural ecosystem, the biotic component consists of",
+          "has_diagram": false,
+          "options": {
+            "A": "crops, pests and beneficial insects",
+            "B": "crops, temperature and humidity",
+            "C": "pests, beneficial insects and water",
+            "D": "crops, water and soil"
+          },
+          "correct_answer": "A",
+          "explanation": "Biotic = living components only."
+        },
+        {
+          "question_number": 28,
+          "exam_reference": "1986:Q45",
+          "question": "Which of the following ecological factors are common to both terrestrial and aquatic habitats?",
+          "has_diagram": false,
+          "options": {
+            "A": "Rainfall, temperature, light and wind",
+            "B": "Salinity, rainfall, temperature and light",
+            "C": "Tides, wind, rainfall and altitude",
+            "D": "pH, salinity, rainfall and humidity"
+          },
+          "correct_answer": "A",
+          "explanation": "Rainfall, temperature, light, and wind affect both land and water habitats."
+        },
+        {
+          "question_number": 29,
+          "exam_reference": "1986:Q46",
+          "question": "In a community, bacteria and fungi are referred to as",
+          "has_diagram": false,
+          "options": {
+            "A": "producers",
+            "B": "decomposers",
+            "C": "scavengers",
+            "D": "consumers"
+          },
+          "correct_answer": "B",
+          "explanation": "Decomposers (saprophytes)."
+        },
+        {
+          "question_number": 30,
+          "exam_reference": "1987:Q45",
+          "question": "Which of the following relates to edaphic factors?",
+          "has_diagram": false,
+          "options": {
+            "A": "The structure of the earth's surface",
+            "B": "The influence of living organisms on each other",
+            "C": "Temperature, rainfall and humidity",
+            "D": "The influence of soils on plants and animals"
+          },
+          "correct_answer": "D",
+          "explanation": "Edaphic factors are soil-related factors (pH, texture, water, humus, minerals)."
+        },
+        {
+          "question_number": 31,
+          "exam_reference": "1987:Q49",
+          "question": "Nitrifying bacteria are important because they",
+          "has_diagram": false,
+          "options": {
+            "A": "release nitrogen to the atmosphere",
+            "B": "convert atmospheric nitrogen to ammonia",
+            "C": "combine ammonia with nitrogen",
+            "D": "oxidize ammonium salts to nitrates"
+          },
+          "correct_answer": "D",
+          "explanation": "Oxidize ammonium salts -> nitrites -> nitrates."
+        },
+        {
+          "question_number": 32,
+          "exam_reference": "1988:Q38",
+          "question": "The turbidity of a pond can be measured using the",
+          "has_diagram": false,
+          "options": {
+            "A": "anemometer",
+            "B": "Secchi disc",
+            "C": "theodolite",
+            "D": "hydrometer"
+          },
+          "correct_answer": "B",
+          "explanation": "Secchi disc."
+        },
+        {
+          "question_number": 33,
+          "exam_reference": "1988:Q42",
+          "question": "Which of the following has the greatest influence on the distribution of animals in marine and fresh water habitats?",
+          "has_diagram": false,
+          "options": {
+            "A": "pH",
+            "B": "Salinity",
+            "C": "Water current",
+            "D": "Turbidity"
+          },
+          "correct_answer": "B",
+          "explanation": "Salinity is the primary factor distinguishing marine and freshwater organisms (book key prints A)."
+        },
+        {
+          "question_number": 34,
+          "exam_reference": "1988:Q43",
+          "question": "Which of these groups of animals is likely to be found in fresh water?",
+          "has_diagram": false,
+          "options": {
+            "A": "Blood worm, pond skater and scorpion",
+            "B": "Blood worm, pond skater and dragonfly larva",
+            "C": "Pond skater, scorpion and dragonfly larva",
+            "D": "Pond skater, bloodworm and ant-lion"
+          },
+          "correct_answer": "B",
+          "explanation": "Blood worms, pond skaters, and dragonfly larvae all inhabit freshwater ponds."
+        },
+        {
+          "question_number": 35,
+          "exam_reference": "1988:Q44",
+          "question": "One of the characteristics of plants in the savanna is the",
+          "has_diagram": false,
+          "options": {
+            "A": "possession of thin, smooth barks",
+            "B": "possession of large tap roots",
+            "C": "production of seedlings on mother plant",
+            "D": "possession of thick, flaky barks"
+          },
+          "correct_answer": "D",
+          "explanation": "Thick, corky/flaky barks resist seasonal savanna bush fires and reduce water loss."
+        },
+        {
+          "question_number": 36,
+          "exam_reference": "1988:Q50",
+          "question": "Dead plants and animals are decomposed by bacteria and fungi into",
+          "has_diagram": false,
+          "options": {
+            "A": "nitrates",
+            "B": "nitrites",
+            "C": "amino acids",
+            "D": "ammonia"
+          },
+          "correct_answer": "D",
+          "explanation": "Putrefaction (ammonification) releases ammonia/ammonium compounds."
+        },
+        {
+          "question_number": 37,
+          "exam_reference": "1989:Q40",
+          "question": "In an ecosystem, the LEAST efficient energy transfer link is from",
+          "has_diagram": false,
+          "options": {
+            "A": "producers to primary consumers",
+            "B": "sun to producers",
+            "C": "primary consumers to secondary consumers",
+            "D": "secondary consumers to decomposers"
+          },
+          "correct_answer": "B",
+          "explanation": "Producers convert only ~1% of solar energy into chemical energy, whereas subsequent trophic transfers are ~10–20% efficient."
+        },
+        {
+          "question_number": 38,
+          "exam_reference": "1989:Q49",
+          "question": "Use the vegetation profile figure above to answer questions 38 and 39. In which of the habitats will the plants show xeromorphic features most prominently?",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634358/jamquest/questions/5152.jpg",
+          "diagram_description": "Four vegetation profiles P (dense rainforest), Q, R, and X (sparse treeless desert/arid scrub).",
+          "options": {
+            "A": "X",
+            "B": "R",
+            "C": "P",
+            "D": "Q"
+          },
+          "correct_answer": "A",
+          "explanation": "X is the driest (treeless) habitat, where plants exhibit pronounced xeromorphic adaptations."
+        },
+        {
+          "question_number": 39,
+          "exam_reference": "1989:Q50",
+          "question": "Which ecological factor exerts the greatest influence on the structure of the profiles?",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634361/jamquest/questions/5153.jpg",
+          "diagram_description": "Same vegetation profiles diagram as Q38.",
+          "options": {
+            "A": "Topographic",
+            "B": "Edaphic",
+            "C": "Biotic",
+            "D": "Climatic"
+          },
+          "correct_answer": "D",
+          "explanation": "Climatic factors (primarily rainfall and temperature) govern biome vegetation structure."
+        },
+        {
+          "question_number": 40,
+          "exam_reference": "1990:Q41",
+          "question": "In a savanna ecosystem, the abiotic factors include",
+          "has_diagram": false,
+          "options": {
+            "A": "legumes, temperature and sandy soil",
+            "B": "water, temperature and soil",
+            "C": "minerals, oxygen and reptile",
+            "D": "water, soil and grasses"
+          },
+          "correct_answer": "B",
+          "explanation": "Water, temperature, and soil are all abiotic."
+        },
+        {
+          "question_number": 41,
+          "exam_reference": "1990:Q42",
+          "question": "Use the food web figure above to answer questions 41 and 42. Which organism is an omnivore?",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634365/jamquest/questions/5155.jpg",
+          "diagram_description": "Food web showing cowpea/maize eaten by grasshopper, weevils, and mouse; mouse also eats grasshopper/weevils; praying mantis eats grasshopper; hawk eats mouse and praying mantis.",
+          "options": {
+            "A": "Praying mantis",
+            "B": "Hawk",
+            "C": "Mouse",
+            "D": "Grasshopper"
+          },
+          "correct_answer": "C",
+          "explanation": "Mouse feeds on both plants (cowpea/maize) and animals (insects)."
+        },
+        {
+          "question_number": 42,
+          "exam_reference": "1990:Q43",
+          "question": "Which of the organisms will have the lowest population in an ecosystem?",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634392/jamquest/questions/5156.jpg",
+          "diagram_description": "Same food web diagram as Q41.",
+          "options": {
+            "A": "Hawk",
+            "B": "Cowpea",
+            "C": "Praying mantis",
+            "D": "Mouse"
+          },
+          "correct_answer": "A",
+          "explanation": "Hawk is the apex predator (fewest individuals in a pyramid of numbers)."
+        },
+        {
+          "question_number": 43,
+          "exam_reference": "1990:Q44",
+          "question": "The salinity of a brackish environment",
+          "has_diagram": false,
+          "options": {
+            "A": "increases immediately after rain",
+            "B": "increases at the end of the rainy season",
+            "C": "decreases with increase in micro-organisms",
+            "D": "increases during the dry season"
+          },
+          "correct_answer": "D",
+          "explanation": "Evaporation and reduced freshwater inflow during the dry season increase estuarine/brackish salinity."
+        },
+        {
+          "question_number": 44,
+          "exam_reference": "1990:Q50",
+          "question": "Free nitrogen is released to the atmosphere by",
+          "has_diagram": false,
+          "options": {
+            "A": "nitrogen-fixing bacteria",
+            "B": "nitrifying bacteria",
+            "C": "denitrifying bacteria",
+            "D": "saprophytic bacteria"
+          },
+          "correct_answer": "C",
+          "explanation": "Denitrifying bacteria (book key prints A by typo)."
+        },
+        {
+          "question_number": 45,
+          "exam_reference": "1991:Q41",
+          "question": "The most important factors which influence an organism's way of life in its habitat are",
+          "has_diagram": false,
+          "options": {
+            "A": "the physical and biotic environment",
+            "B": "food and water availability",
+            "C": "temperature, water, light and predator-prey relationship",
+            "D": "competition for food and space"
+          },
+          "correct_answer": "C",
+          "explanation": "Book key: C (temperature, water, light, and predator-prey interactions)."
+        },
+        {
+          "question_number": 46,
+          "exam_reference": "1991:Q42",
+          "question": "Organisms in an ecosystem are usually grouped according to their trophic level as",
+          "has_diagram": false,
+          "options": {
+            "A": "carnivores and epiphytes",
+            "B": "consumers and parasites",
+            "C": "producers and consumers",
+            "D": "producers and saprophytes"
+          },
+          "correct_answer": "C",
+          "explanation": "Producers (autotrophs) and consumers (heterotrophs)."
+        },
+        {
+          "question_number": 47,
+          "exam_reference": "1991:Q43",
+          "question": "The above diagram represents a competitive interaction between organisms in communities I and II. Which of the following statements is CORRECT?",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634393/jamquest/questions/5161.jpg",
+          "diagram_description": "Population vs Time graph showing curve I rising and stabilizing while curve II declines to zero on the time axis.",
+          "options": {
+            "A": "The population of I was higher than II at the beginning of the experiment",
+            "B": "II was wiped out from the environment at the end of the experiment",
+            "C": "The population of II was always lower than that of I",
+            "D": "The population of I was lower at the end of the experiment than at the beginning"
+          },
+          "correct_answer": "B",
+          "explanation": "Curve II drops to zero, showing competitive exclusion/extinction of community II."
+        },
+        {
+          "question_number": 48,
+          "exam_reference": "1991:Q44",
+          "question": "A food web is more stable than a food chain because",
+          "has_diagram": false,
+          "options": {
+            "A": "it contains more organisms",
+            "B": "it has greater energy source",
+            "C": "it is not easy to destroy",
+            "D": "every organism has an alternative food source"
+          },
+          "correct_answer": "D",
+          "explanation": "Interconnected food chains provide alternative feeding pathways if one species declines."
+        },
+        {
+          "question_number": 49,
+          "exam_reference": "1992:Q6",
+          "question": "The flowering period of plants in a habitat is determined by the",
+          "has_diagram": false,
+          "options": {
+            "A": "duration of sunlight",
+            "B": "intensity and duration of rainfall",
+            "C": "relative humidity of the atmosphere",
+            "D": "temperature of the habitat"
+          },
+          "correct_answer": "A",
+          "explanation": "Photoperiodism: day length (duration of sunlight) triggers flowering."
+        },
+        {
+          "question_number": 50,
+          "exam_reference": "1992:Q33",
+          "question": "A population is defined as a collection of similar organisms that",
+          "has_diagram": false,
+          "options": {
+            "A": "behave in the same way",
+            "B": "interbreed freely",
+            "C": "are found in the same habitat",
+            "D": "eat the same food"
+          },
+          "correct_answer": "B",
+          "explanation": "Similar organisms of the same species capable of interbreeding freely in a habitat."
+        },
+        {
+          "question_number": 51,
+          "exam_reference": "1992:Q34",
+          "question": "In a typical predator food chain involving secondary and tertiary consumers, the organisms become progressively",
+          "has_diagram": false,
+          "options": {
+            "A": "smaller and more numerous along the food chain",
+            "B": "equal in number and size along the food chain",
+            "C": "larger and fewer along the food chain",
+            "D": "parasitized along the food chain as consumers get bigger"
+          },
+          "correct_answer": "C",
+          "explanation": "Predators generally increase in body size and decrease in number up the food chain."
+        },
+        {
+          "question_number": 52,
+          "exam_reference": "1992:Q35",
+          "question": "Use the ecological pyramid figure above to answer questions 52 and 53. Which level of the pyramid has the least total stored energy?",
+          "has_diagram": true,
+          "diagram_description": "Four-level ecological pyramid from bottom to top: E (Algae), F (Tadpole), G (Tilapia), H (Shark).",
+          "options": {
+            "A": "E",
+            "B": "F",
+            "C": "G",
+            "D": "H"
+          },
+          "correct_answer": "D",
+          "explanation": "Total stored energy decreases at each trophic level, so top level H (Shark) has the least."
+        },
+        {
+          "question_number": 53,
+          "exam_reference": "1992:Q36",
+          "question": "Which organism in the pyramid functions as a tertiary consumer?",
+          "has_diagram": true,
+          "diagram_description": "Same ecological pyramid as Q52.",
+          "options": {
+            "A": "Algae",
+            "B": "Shark",
+            "C": "Tadpole",
+            "D": "Tilapia"
+          },
+          "correct_answer": "B",
+          "explanation": "Algae (producer) -> Tadpole (1°) -> Tilapia (2°) -> Shark (3° / tertiary consumer)."
+        },
+        {
+          "question_number": 54,
+          "exam_reference": "1992:Q37",
+          "question": "Mangrove swamp can be found",
+          "has_diagram": false,
+          "options": {
+            "A": "on a sea shore with flat terrain",
+            "B": "where a river meets the sea",
+            "C": "on a mud flat near the sea",
+            "D": "where two rivers meet"
+          },
+          "correct_answer": "B",
+          "explanation": "Estuaries/deltas where rivers meet the sea form brackish mangrove swamps."
+        },
+        {
+          "question_number": 55,
+          "exam_reference": "1992:Q48",
+          "question": "Which of the following factors is LEAST likely to affect the animals living in a fresh water habitat?",
+          "has_diagram": false,
+          "options": {
+            "A": "Turbidity",
+            "B": "Temperature",
+            "C": "pH",
+            "D": "Salinity"
+          },
+          "correct_answer": "D",
+          "explanation": "Fresh water has negligible dissolved salt (very low salinity)."
+        },
+        {
+          "question_number": 56,
+          "exam_reference": "1993:Q35",
+          "question": "What is the term used to describe the sum total of biotic and abiotic factors in the environment of the organism?",
+          "has_diagram": false,
+          "options": {
+            "A": "Habitat",
+            "B": "Biome",
+            "C": "Ecosystem",
+            "D": "Ecological niche"
+          },
+          "correct_answer": "C",
+          "explanation": "Ecosystem."
+        },
+        {
+          "question_number": 57,
+          "exam_reference": "1993:Q36",
+          "question": "Important abiotic factors which affect all plants and animals in the habitat are",
+          "has_diagram": false,
+          "options": {
+            "A": "temperature and turbidity",
+            "B": "rainfall and relative humidity",
+            "C": "salinity and wind direction",
+            "D": "temperature and rainfall"
+          },
+          "correct_answer": "D",
+          "explanation": "Temperature and rainfall are the two dominant climatic factors."
+        },
+        {
+          "question_number": 58,
+          "exam_reference": "1993:Q37",
+          "question": "The most important physical factor which affects an organism living in the intertidal zone of the seashore is",
+          "has_diagram": false,
+          "options": {
+            "A": "pH",
+            "B": "salinity",
+            "C": "wave action",
+            "D": "temperature"
+          },
+          "correct_answer": "C",
+          "explanation": "Strong wave action and tidal exposure challenge intertidal organisms."
+        },
+        {
+          "question_number": 59,
+          "exam_reference": "1993:Q38",
+          "question": "At which trophic level would the highest accumulation of a non-biodegradable substance occur?",
+          "has_diagram": false,
+          "options": {
+            "A": "Primary producers",
+            "B": "Tertiary consumers",
+            "C": "Primary consumers",
+            "D": "Secondary consumers"
+          },
+          "correct_answer": "B",
+          "explanation": "Biomagnification concentrates persistent non-biodegradable toxins (like DDT, mercury) highest in tertiary/apex consumers."
+        },
+        {
+          "question_number": 60,
+          "exam_reference": "1993:Q40",
+          "question": "Which of the following instruments is NOT used in measuring abiotic factors in any habitat?",
+          "has_diagram": false,
+          "options": {
+            "A": "Microscope",
+            "B": "Thermometer",
+            "C": "Hygrometer",
+            "D": "Wind vane"
+          },
+          "correct_answer": "A",
+          "explanation": "A microscope is a laboratory viewing instrument, not an abiotic field meter."
+        },
+        {
+          "question_number": 61,
+          "exam_reference": "1994:Q15",
+          "question": "The nitrifying bacteria, Nitrosomonas, convert ammonia to",
+          "has_diagram": false,
+          "options": {
+            "A": "nitrites",
+            "B": "nitric acid",
+            "C": "nitrates",
+            "D": "nitrous oxide"
+          },
+          "correct_answer": "A",
+          "explanation": "Nitrosomonas oxidizes ammonia/ammonium to nitrites (NO₂⁻)."
+        },
+        {
+          "question_number": 62,
+          "exam_reference": "1994:Q30",
+          "question": "Use the list of ecological constituents below to answer questions 62 and 63: 1. Mango 2. Spear grass 3. Goat 4. Sheep 5. Temperature 6. Beans 7. Rock 8. Water. Items 1–4 can be regarded as",
+          "has_diagram": false,
+          "options": {
+            "A": "a population",
+            "B": "a community",
+            "C": "an ecosystem",
+            "D": "a niche"
+          },
+          "correct_answer": "B",
+          "explanation": "Different species living together form a biotic community."
+        },
+        {
+          "question_number": 63,
+          "exam_reference": "1994:Q31",
+          "question": "The physical factors are represented by",
+          "has_diagram": false,
+          "options": {
+            "A": "1, 5, 6",
+            "B": "4, 5, 7",
+            "C": "5, 7, 8",
+            "D": "6, 7, 8"
+          },
+          "correct_answer": "C",
+          "explanation": "Temperature (5), Rock (7), and Water (8) are physical (abiotic) factors."
+        },
+        {
+          "question_number": 64,
+          "exam_reference": "1994:Q32",
+          "question": "Which of the following sets is made up of decomposers?",
+          "has_diagram": false,
+          "options": {
+            "A": "Rhizopus, earthworm and protozoa",
+            "B": "Mushroom, Rhizopus and bacteria",
+            "C": "Bacteria, earthworm and nematodes",
+            "D": "Earthworm, sedges and platyhelminthes"
+          },
+          "correct_answer": "B",
+          "explanation": "Fungi (mushroom, Rhizopus) and bacteria are true micro-decomposers."
+        },
+        {
+          "question_number": 65,
+          "exam_reference": "1994:Q33",
+          "question": "The correct order in a food chain involving the organisms 1. Grasses 2. Hawks 3. Snakes 4. Grasshopper 5. Lizards is",
+          "has_diagram": false,
+          "options": {
+            "A": "1 -> 2 -> 3 -> 4 -> 5",
+            "B": "5 -> 4 -> 3 -> 2 -> 1",
+            "C": "1 -> 4 -> 5 -> 3 -> 2",
+            "D": "3 -> 2 -> 4 -> 5 -> 1"
+          },
+          "correct_answer": "C",
+          "explanation": "Grasses (1) -> Grasshopper (4) -> Lizards (5) -> Snakes (3) -> Hawks (2)."
+        },
+        {
+          "question_number": 66,
+          "exam_reference": "1994:Q34",
+          "question": "The organisms with the least number of individuals in a pyramid of numbers are the",
+          "has_diagram": false,
+          "options": {
+            "A": "secondary consumers",
+            "B": "tertiary consumers",
+            "C": "primary producers",
+            "D": "primary consumers"
+          },
+          "correct_answer": "B",
+          "explanation": "Tertiary consumers (top of the pyramid)."
+        },
+        {
+          "question_number": 67,
+          "exam_reference": "1994:Q35",
+          "question": "Use the list of biomes below to answer questions 67 and 68: 1. Desert 2. Rain forest 3. Southern Guinea Savanna 4. Northern Guinea Savanna. A biome with a low annual rainfall, few scattered trees within a dense layer of grasses and found in Kano and Katsina States is",
+          "has_diagram": false,
+          "options": {
+            "A": "1",
+            "B": "2",
+            "C": "3",
+            "D": "4"
+          },
+          "correct_answer": "D",
+          "explanation": "Northern Guinea / Sudan Savanna covers Kano and Katsina States."
+        },
+        {
+          "question_number": 68,
+          "exam_reference": "1994:Q36",
+          "question": "A biome where small mammals undergo aestivation for long periods is",
+          "has_diagram": false,
+          "options": {
+            "A": "1",
+            "B": "2",
+            "C": "3",
+            "D": "4"
+          },
+          "correct_answer": "A",
+          "explanation": "Desert (1)."
+        },
+        {
+          "question_number": 69,
+          "exam_reference": "1995:Q31",
+          "question": "The depth of illumination in a water body can be measured with a",
+          "has_diagram": false,
+          "options": {
+            "A": "photometer",
+            "B": "Secchi disc",
+            "C": "hydrometer",
+            "D": "anemometer"
+          },
+          "correct_answer": "B",
+          "explanation": "Secchi disc measures light penetration/turbidity in water (book key prints A for light intensity)."
+        },
+        {
+          "question_number": 70,
+          "exam_reference": "1995:Q32",
+          "question": "In a food chain involving a primary producer, a primary consumer as well as a secondary consumer, the sharing of trophic energy is in the form that the",
+          "has_diagram": false,
+          "options": {
+            "A": "primary consumer has more energy than the primary producer",
+            "B": "secondary consumer takes up all the energy contents of the primary consumer",
+            "C": "energy is shared equally between the three groups of organisms",
+            "D": "secondary consumer gets only a small portion of the energy contained in the primary producer"
+          },
+          "correct_answer": "D",
+          "explanation": "About 90% of energy is lost as heat at each trophic transfer, so secondary consumers receive only a small fraction."
+        },
+        {
+          "question_number": 71,
+          "exam_reference": "1995:Q33",
+          "question": "In spite of the removal of carbon dioxide from the atmosphere, its amount remains more or less constant because",
+          "has_diagram": false,
+          "options": {
+            "A": "it is produced by green plants during photosynthesis",
+            "B": "it is produced during respiration by animals",
+            "C": "it is absorbed in ocean water",
+            "D": "green plants release it during the day"
+          },
+          "correct_answer": "B",
+          "explanation": "Respiration (by plants and animals), combustion, and decay continuously replenish atmospheric CO₂."
+        },
+        {
+          "question_number": 72,
+          "exam_reference": "1995:Q34",
+          "question": "In a tropical rain forest, non-epiphytic ferns and fern allies occur as",
+          "has_diagram": false,
+          "options": {
+            "A": "middle storey species",
+            "B": "upper storey species",
+            "C": "shade-loving species",
+            "D": "emergent species"
+          },
+          "correct_answer": "C",
+          "explanation": "Non-epiphytic ferns grow on the humid, shaded forest floor."
+        },
+        {
+          "question_number": 73,
+          "exam_reference": "1997:Q33",
+          "question": "The speed of wind can be measured with an instrument called",
+          "has_diagram": false,
+          "options": {
+            "A": "hydrometer",
+            "B": "Secchi disc",
+            "C": "anemometer",
+            "D": "wind vane"
+          },
+          "correct_answer": "C",
+          "explanation": "Anemometer."
+        },
+        {
+          "question_number": 74,
+          "exam_reference": "1997:Q34",
+          "question": "Which organism in the food-web illustrated above is an omnivore?",
+          "has_diagram": true,
+          "diagram_description": "Food web with rice, grasshopper, weevils, rat, praying mantis, and hawk.",
+          "options": {
+            "A": "Weevils",
+            "B": "Rat",
+            "C": "Hawk",
+            "D": "Praying mantis"
+          },
+          "correct_answer": "B",
+          "explanation": "Rat eats both rice (plant) and insects (animals)."
+        },
+        {
+          "question_number": 75,
+          "exam_reference": "1997:Q37",
+          "question": "The Southern Guinea Savanna differs from the Northern Guinea Savanna in that it has",
+          "has_diagram": false,
+          "options": {
+            "A": "lower rainfall and shorter grasses",
+            "B": "less grasses and scattered trees",
+            "C": "more rainfall and taller grasses",
+            "D": "less arboreal and burrowing animals"
+          },
+          "correct_answer": "C",
+          "explanation": "Bordering the rainforest, Southern Guinea Savanna receives more rainfall and supports taller grasses and denser trees."
+        },
+        {
+          "question_number": 76,
+          "exam_reference": "1998:Q28",
+          "question": "A group of organisms of different species living in a particular area is described as a",
+          "has_diagram": false,
+          "options": {
+            "A": "colony",
+            "B": "community",
+            "C": "population",
+            "D": "niche"
+          },
+          "correct_answer": "B",
+          "explanation": "Community."
+        },
+        {
+          "question_number": 77,
+          "exam_reference": "1998:Q29",
+          "question": "Which of the following is the direct consequence of transferring energy from one trophic level to another?",
+          "has_diagram": false,
+          "options": {
+            "A": "Increase in biomass",
+            "B": "A decrease in the efficiency of energy conversion",
+            "C": "An increase in the numbers of resulting individuals",
+            "D": "A decrease in the resulting biomass"
+          },
+          "correct_answer": "D",
+          "explanation": "Energy loss at each step leads to a progressive decrease in total biomass supported at higher trophic levels."
+        },
+        {
+          "question_number": 78,
+          "exam_reference": "1998:Q30",
+          "question": "The condition that encourages denitrification is",
+          "has_diagram": false,
+          "options": {
+            "A": "low soil oxygen",
+            "B": "high soil nitrogen",
+            "C": "absence of soil bacteria",
+            "D": "lightning and thunderstorm"
+          },
+          "correct_answer": "A",
+          "explanation": "Anaerobic/waterlogged (low soil oxygen) conditions favour denitrifying bacteria (book key prints B)."
+        },
+        {
+          "question_number": 79,
+          "exam_reference": "1998:Q32",
+          "question": "The sequence of the biomes in Nigeria from Port Harcourt to Damaturu is",
+          "has_diagram": false,
+          "options": {
+            "A": "estuarine -> rain forest -> Guinea savanna -> Sahel savanna",
+            "B": "rain forest -> Guinea savanna -> estuarine -> desert",
+            "C": "estuarine -> Guinea savanna -> rain forest -> Sahel savanna",
+            "D": "rain forest -> estuarine -> Guinea savanna -> desert"
+          },
+          "correct_answer": "A",
+          "explanation": "South to North: Estuarine/Mangrove (Port Harcourt) -> Rainforest -> Guinea Savanna -> Sudan/Sahel Savanna (Damaturu, Yobe)."
+        },
+        {
+          "question_number": 80,
+          "exam_reference": "1998:Q37",
+          "question": "Use the resource utilization graph above to answer questions 80 and 81. The unrestricted pattern is represented by",
+          "has_diagram": true,
+          "diagram_description": "Graph of resource consumption/production over time with curves I (sharp peak and crash), II (steady plateau), III, IV.",
+          "options": {
+            "A": "I",
+            "B": "II",
+            "C": "III",
+            "D": "IV"
+          },
+          "correct_answer": "A",
+          "explanation": "Curve I rises sharply to a peak then crashes (unrestricted exploitation)."
+        },
+        {
+          "question_number": 81,
+          "exam_reference": "1998:Q38",
+          "question": "The line that represents efficient recycling combined with stringent conservation is",
+          "has_diagram": true,
+          "diagram_description": "Same resource utilization graph as Q80.",
+          "options": {
+            "A": "IV",
+            "B": "III",
+            "C": "II",
+            "D": "I"
+          },
+          "correct_answer": "C",
+          "explanation": "Curve II maintains a steady, sustainable balance over time."
+        },
+        {
+          "question_number": 82,
+          "exam_reference": "1999:Q36",
+          "question": "Floating microscopic heterotrophs are mostly grouped as",
+          "has_diagram": false,
+          "options": {
+            "A": "phytoplankton",
+            "B": "zooplankton",
+            "C": "microbes",
+            "D": "nekton"
+          },
+          "correct_answer": "B",
+          "explanation": "Zooplankton are microscopic heterotrophic (animal-like) drifters; phytoplankton are photosynthetic."
+        },
+        {
+          "question_number": 83,
+          "exam_reference": "1999:Q40",
+          "question": "Use the food web diagram above to answer questions 83 and 84. Primary consumers are found in",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634394/jamquest/questions/5197.jpg",
+          "diagram_description": "Numbered food web diagram (1: producer/plant, 2, 3, 7: herbivores/primary consumers, 4: lizard, 5: top consumer).",
+          "options": {
+            "A": "1, 2 and 3",
+            "B": "1, 3 and 7",
+            "C": "2, 3 and 7",
+            "D": "2, 4 and 5"
+          },
+          "correct_answer": "C",
+          "explanation": "2, 3, and 7 feed directly on the producer (1)."
+        },
+        {
+          "question_number": 84,
+          "exam_reference": "1999:Q41",
+          "question": "The biomass is likely to increase in the sequence",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634397/jamquest/questions/5198.jpg",
+          "diagram_description": "Same numbered food web diagram as Q83.",
+          "options": {
+            "A": "1 -> 2 -> 4 -> 5",
+            "B": "1 -> 3 -> 4 -> 5",
+            "C": "3 -> 5 -> 6 -> 7",
+            "D": "5 -> 4 -> 3 -> 1"
+          },
+          "correct_answer": "D",
+          "explanation": "Biomass increases going down the food chain from top consumers (5) back to producers (1)."
+        },
+        {
+          "question_number": 85,
+          "exam_reference": "1999:Q42",
+          "question": "Which of the following characterizes the white mangrove?",
+          "has_diagram": false,
+          "options": {
+            "A": "Prop roots",
+            "B": "Buttress roots",
+            "C": "Breathing roots",
+            "D": "Stilt roots"
+          },
+          "correct_answer": "C",
+          "explanation": "White mangrove has breathing roots (pneumatophores); red mangrove has stilt roots."
+        },
+        {
+          "question_number": 86,
+          "exam_reference": "1999:Q50",
+          "question": "The most important environmental factor which epiphytes in the rain forest compete for is",
+          "has_diagram": false,
+          "options": {
+            "A": "water",
+            "B": "nutrient",
+            "C": "light",
+            "D": "space"
+          },
+          "correct_answer": "D",
+          "explanation": "Epiphytes grow high on tree branches for light and compete primarily for limited attachment space (book key: D)."
+        },
+        {
+          "question_number": 87,
+          "exam_reference": "2000:Q29",
+          "question": "Atmospheric nitrogen is converted to soil nitrogen for plant use by",
+          "has_diagram": false,
+          "options": {
+            "A": "nitrification and combustion",
+            "B": "putrefaction and lightning",
+            "C": "lightning and nitrification",
+            "D": "combustion and putrefaction"
+          },
+          "correct_answer": "C",
+          "explanation": "Lightning fixes N₂ into nitrates, and nitrification converts soil ammonia into usable nitrates."
+        },
+        {
+          "question_number": 88,
+          "exam_reference": "2000:Q30",
+          "question": "I. High birth rate and high immigration rate II. Low birth rate and high immigration rate III. Low mortality rate and low emigration rate IV. High mortality rate and high emigration rate. Which combination of the above can cause rapid overcrowding in climax biotic communities and human settlements?",
+          "has_diagram": false,
+          "options": {
+            "A": "II and III",
+            "B": "I and III",
+            "C": "I and IV",
+            "D": "I and II"
+          },
+          "correct_answer": "B",
+          "explanation": "High birth + high immigration (I) combined with low death + low emigration (III) causes rapid overcrowding."
+        },
+        {
+          "question_number": 89,
+          "exam_reference": "2000:Q36",
+          "question": "In a food chain, each succeeding level in a forward direction represents",
+          "has_diagram": false,
+          "options": {
+            "A": "an increase in the number of individuals",
+            "B": "a decrease in the number of individuals",
+            "C": "an increase in the biomass of individuals",
+            "D": "a gain in the total energy being transferred"
+          },
+          "correct_answer": "B",
+          "explanation": "Pyramid of numbers: individual count decreases at each higher trophic level."
+        },
+        {
+          "question_number": 90,
+          "exam_reference": "2014:Q33",
+          "question": "The study of how and why population size changes over time is",
+          "has_diagram": false,
+          "options": {
+            "A": "population estimation",
+            "B": "population dynamics",
+            "C": "population ecology",
+            "D": "population cycles"
+          },
+          "correct_answer": "B",
+          "explanation": "Population dynamics."
+        }
+      ]
+    }
+  ]
+}

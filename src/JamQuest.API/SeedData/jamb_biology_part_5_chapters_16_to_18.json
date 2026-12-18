@@ -1,0 +1,2983 @@
+{
+  "book": "Jamb Series Remix - Past Questions and Answers on Biology",
+  "author": "Sam O. Adedara",
+  "part": 5,
+  "part_title": "(Chapters 16–18)",
+  "chapters_included": [
+    16,
+    17,
+    18
+  ],
+  "total_chapters": 3,
+  "total_questions": 201,
+  "chapters": [
+    {
+      "chapter": 16,
+      "title": "REPRODUCTION IN FLOWERING PLANTS, GERMINATION, FRUIT AND SEED DISPERSAL",
+      "total_questions": 110,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "1978:Q45",
+          "question": "Which of these is not a characteristic of wind pollinated flowers?",
+          "has_diagram": false,
+          "options": {
+            "A": "Smaller quantities of sticky pollen produced",
+            "B": "Feathery styles of stigmas pendulously hang outside the flower",
+            "C": "Small, inconspicuous scentless flowers",
+            "D": "Large anthers which are loosely attached to filaments",
+            "E": "Light pollen grains produced in large quantities from anthers"
+          },
+          "correct_answer": "A",
+          "explanation": "Small quantities of sticky pollen are characteristic of insect-pollinated flowers; wind-pollinated flowers produce abundant light, smooth, powdery pollen."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "1978:Q46",
+          "question": "A germinating seed requires oxygen which is essential for",
+          "has_diagram": false,
+          "options": {
+            "A": "converting carbohydrate into glucose",
+            "B": "transporting energy from one part of the plant to another",
+            "C": "the production of energy by oxidizing essential carbohydrates",
+            "D": "hydrolysis of proteins",
+            "E": "the formation of water molecules within the germinating seed"
+          },
+          "correct_answer": "C",
+          "explanation": "Oxygen is required for aerobic respiration to oxidize stored carbohydrates and release energy for growth."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "1979:Q14",
+          "question": "The region of cell division in a root is",
+          "has_diagram": false,
+          "options": {
+            "A": "root cap",
+            "B": "endodermis",
+            "C": "xylem",
+            "D": "piliferous layer",
+            "E": "meristem"
+          },
+          "correct_answer": "E",
+          "explanation": "Apical meristem contains actively dividing cells responsible for primary growth."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "1979:Q15",
+          "question": "Which of the statements below is not characteristic of wind pollinated flowers?",
+          "has_diagram": false,
+          "options": {
+            "A": "Stigmas are usually large and feathery",
+            "B": "Nectary is usually absent",
+            "C": "The pollen grains have rough spiny surfaces",
+            "D": "The flowers are not scented",
+            "E": "The pollen is light and smooth"
+          },
+          "correct_answer": "C",
+          "explanation": "Rough, spiny, sticky pollen grains are characteristic of insect-pollinated flowers."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "1979:Q24",
+          "question": "The plumule is best described as",
+          "has_diagram": false,
+          "options": {
+            "A": "part of the cotyledon",
+            "B": "part of the endosperm",
+            "C": "a miniature shoot",
+            "D": "structure near the micropyle",
+            "E": "structure opposite the hilum"
+          },
+          "correct_answer": "C",
+          "explanation": "The plumule is the embryonic (miniature) shoot; the radicle is the embryonic root."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "1979:Q25",
+          "question": "A dry indehiscent, winged fruit formed from one carpel is known as a",
+          "has_diagram": false,
+          "options": {
+            "A": "schizocarp",
+            "B": "caryopsis",
+            "C": "samara",
+            "D": "nut",
+            "E": "follicle"
+          },
+          "correct_answer": "C",
+          "explanation": "A samara is a dry indehiscent winged fruit (e.g. Dipterocarpus, Combretum)."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "1979:Q29",
+          "question": "In which of the following tissues do the cells have the ability to divide?",
+          "has_diagram": false,
+          "options": {
+            "A": "Meristem",
+            "B": "Sclerenchyma",
+            "C": "Phloem",
+            "D": "Collenchyma",
+            "E": "Pith"
+          },
+          "correct_answer": "A",
+          "explanation": "Meristematic tissue consists of actively dividing cells."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "1979:Q38",
+          "question": "The maize grain is regarded as a fruit and not a seed because",
+          "has_diagram": false,
+          "options": {
+            "A": "it is covered by a sheath of leaves",
+            "B": "the testa and fruit wall fuse after fertilization",
+            "C": "it has both endosperm and cotyledon",
+            "D": "it has coleorhiza and coleoptile",
+            "E": "the pericarp and seed coat are separate"
+          },
+          "correct_answer": "B",
+          "explanation": "Maize grain is a caryopsis (one-seeded dry indehiscent fruit) where the pericarp (fruit wall) is fused with the testa (seed coat)."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "1979:Q40",
+          "question": "Figure 2 is a section of a drupe. The part numbered 2 is",
+          "has_diagram": true,
+          "diagram_description": "Longitudinal section of a drupe (mango) with labels 1 (epicarp), 2 (mesocarp), 3 (endocarp), 4 (seed).",
+          "options": {
+            "A": "epicarp",
+            "B": "endocarp",
+            "C": "mesocarp",
+            "D": "seed",
+            "E": "pericarp"
+          },
+          "correct_answer": "C",
+          "explanation": "2 is the fleshy/fibrous middle layer (mesocarp)."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "1979:Q41",
+          "question": "The one-seeded fruit in which the pericarp and seed coat have become fused together is known as",
+          "has_diagram": false,
+          "options": {
+            "A": "achene",
+            "B": "samara",
+            "C": "caryopsis",
+            "D": "legume",
+            "E": "drupe"
+          },
+          "correct_answer": "C",
+          "explanation": "Caryopsis (e.g. maize, rice, wheat)."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "1980:Q11",
+          "question": "A true fruit is formed from",
+          "has_diagram": false,
+          "options": {
+            "A": "a fertilized ovary and other floral parts",
+            "B": "a fertilized ovary",
+            "C": "a fertilized ovary and calyx",
+            "D": "a fertilized ovary and fleshy receptacle",
+            "E": "an unfertilized ovary and other floral parts"
+          },
+          "correct_answer": "B",
+          "explanation": "A true fruit develops solely from a fertilized ovary; false fruits include other floral parts (e.g. receptacle)."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "1980:Q12",
+          "question": "Water is required for seed germination to take place because it",
+          "has_diagram": false,
+          "options": {
+            "A": "activates the enzymes",
+            "B": "softens the testa",
+            "C": "liberates energy for growth",
+            "D": "permits radicle growth",
+            "E": "allows oxygen to diffuse into the seed"
+          },
+          "correct_answer": "A",
+          "explanation": "Water primarily dissolves and activates hydrolytic enzymes to mobilize stored food (and also softens the testa)."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "1980:Q21",
+          "question": "For pollination and fruit formation, the essential part(s) of the flower should be the",
+          "has_diagram": false,
+          "options": {
+            "A": "corolla",
+            "B": "ovary",
+            "C": "pistil (gynoecium)",
+            "D": "ovules",
+            "E": "receptacle"
+          },
+          "correct_answer": "C",
+          "explanation": "The pistil (stigma, style, ovary) receives pollen and develops into the fruit."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "1980:Q23",
+          "question": "Use Fig. 3 (vertical section of maize grain) to answer questions 14 and 15. The testa",
+          "has_diagram": true,
+          "diagram_description": "Vertical section of a maize grain with labels 1 (fused pericarp + testa), 2 (endosperm), 3 (cotyledon/scutellum), 4 (plumule), 5 (radicle).",
+          "options": {
+            "A": "is normally absent",
+            "B": "is included in the part numbered (1)",
+            "C": "is fused with the part numbered (3)",
+            "D": "is the part numbered (1)",
+            "E": "surrounds the parts numbered (4) and (5)"
+          },
+          "correct_answer": "B",
+          "explanation": "In maize (caryopsis), the testa is fused with the pericarp as layer (1)."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "1980:Q24",
+          "question": "Reserved food material is",
+          "has_diagram": true,
+          "diagram_description": "Same vertical section of maize grain as Q14.",
+          "options": {
+            "A": "stored in the parts numbered (2) and (3)",
+            "B": "stored in the part numbered (3) only",
+            "C": "stored in the parts numbered (4) and (5)",
+            "D": "not concentrated in any particular part",
+            "E": "found in all parts except (1)"
+          },
+          "correct_answer": "A",
+          "explanation": "Food is stored primarily in the endosperm (2) and also in the cotyledon/scutellum (3)."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "1981:Q1",
+          "question": "Use the carpel/ovule diagram above to answer questions 16 and 17. The correct figured sequence for the following labelled parts (stigma, ovary wall, embryo sac, integument and micropyle) is",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634267/jamquest/questions/4734.jpg",
+          "diagram_description": "Longitudinal section of a pistil during fertilization with labels 1 (ovary wall), 2 (stigma), 3 (integument), 4 (embryo sac), 5 (micropyle).",
+          "options": {
+            "A": "1, 2, 4, 5, 3",
+            "B": "2, 4, 1, 3, 5",
+            "C": "2, 1, 4, 3, 5",
+            "D": "1, 4, 3, 2, 5",
+            "E": "3, 1, 4, 2, 5"
+          },
+          "correct_answer": "C",
+          "explanation": "Stigma (2), ovary wall (1), embryo sac (4), integument (3), micropyle (5)."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "1981:Q2",
+          "question": "Which structure becomes the seed coat after fertilization?",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634268/jamquest/questions/4735.jpg",
+          "diagram_description": "Same pistil/ovule diagram as Q16.",
+          "options": {
+            "A": "1",
+            "B": "2",
+            "C": "3",
+            "D": "4",
+            "E": "5"
+          },
+          "correct_answer": "C",
+          "explanation": "The integuments (3) develop into the seed coat (testa and tegmen)."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "1981:Q3",
+          "question": "Which of the following is NOT true of wind-pollinated flowers?",
+          "has_diagram": false,
+          "options": {
+            "A": "Large amount of pollen produced",
+            "B": "Light smooth pollen grains",
+            "C": "Small inconspicuous flowers",
+            "D": "Scented petals",
+            "E": "Large pendulous anthers"
+          },
+          "correct_answer": "D",
+          "explanation": "Wind-pollinated flowers lack scent and nectar."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "1981:Q6",
+          "question": "Where is the food stored in a yam plant?",
+          "has_diagram": false,
+          "options": {
+            "A": "Stem",
+            "B": "Bud",
+            "C": "Adventitious root",
+            "D": "Leaves",
+            "E": "Tap root"
+          },
+          "correct_answer": "A",
+          "explanation": "Yam is a swollen underground stem tuber."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "1981:Q35",
+          "question": "A fruit formed from a single flower having several free carpels is",
+          "has_diagram": false,
+          "options": {
+            "A": "a multiple fruit",
+            "B": "a dry dehiscent fruit",
+            "C": "a dry indehiscent fruit",
+            "D": "a simple fruit",
+            "E": "an aggregate fruit"
+          },
+          "correct_answer": "E",
+          "explanation": "Aggregate fruits (e.g. strawberry, custard apple) develop from an apocarpous pistil (several free carpels in one flower)."
+        },
+        {
+          "question_number": 21,
+          "exam_reference": "1981:Q36",
+          "question": "If the anthers of a flower mature before the stigma, the condition is termed",
+          "has_diagram": false,
+          "options": {
+            "A": "epigyny",
+            "B": "hypogyny",
+            "C": "protogyny",
+            "D": "protandry",
+            "E": "perigyny"
+          },
+          "correct_answer": "D",
+          "explanation": "Protandry (anthers mature first) promotes cross-pollination; protogyny is when stigmas mature first."
+        },
+        {
+          "question_number": 22,
+          "exam_reference": "1981:Q44",
+          "question": "A plant which has a horizontal underground stem is",
+          "has_diagram": false,
+          "options": {
+            "A": "rhizome",
+            "B": "corm",
+            "C": "creeper",
+            "D": "tuber",
+            "E": "bulb"
+          },
+          "correct_answer": "A",
+          "explanation": "Rhizome (e.g. ginger, canna lily)."
+        },
+        {
+          "question_number": 23,
+          "exam_reference": "1982:Q15",
+          "question": "An onion bulb stores its food in the",
+          "has_diagram": false,
+          "options": {
+            "A": "stem",
+            "B": "leaves",
+            "C": "roots",
+            "D": "cotyledon",
+            "E": "branches"
+          },
+          "correct_answer": "B",
+          "explanation": "Food is stored in the thick fleshy leaf bases."
+        },
+        {
+          "question_number": 24,
+          "exam_reference": "1982:Q30",
+          "question": "Any dry fruit which can break into several parts each containing one seed is a",
+          "has_diagram": false,
+          "options": {
+            "A": "capsule",
+            "B": "aggregate fruit",
+            "C": "legume",
+            "D": "schizocarp",
+            "E": "follicle"
+          },
+          "correct_answer": "D",
+          "explanation": "A schizocarp splits into one-seeded units called mericarps."
+        },
+        {
+          "question_number": 25,
+          "exam_reference": "1982:Q32",
+          "question": "The maize grain is regarded as a fruit and not a seed because",
+          "has_diagram": false,
+          "options": {
+            "A": "it has a coleorhiza",
+            "B": "it has a coleoptile",
+            "C": "of the relatively large endosperm",
+            "D": "there is the remains of a style",
+            "E": "of the relatively small scutellum"
+          },
+          "correct_answer": "D",
+          "explanation": "Fruits characteristically possess two scars: attachment to receptacle and remains of the style."
+        },
+        {
+          "question_number": 26,
+          "exam_reference": "1982:Q47",
+          "question": "In epigeal germination, it is the",
+          "has_diagram": false,
+          "options": {
+            "A": "epicotyl that elongates fast",
+            "B": "hypocotyl that elongates fast",
+            "C": "hypogeal that elongates fast",
+            "D": "plumule that elongates fast",
+            "E": "roots that elongate fast"
+          },
+          "correct_answer": "B",
+          "explanation": "Rapid elongation of the hypocotyl pushes the cotyledons above the soil (epigeal)."
+        },
+        {
+          "question_number": 27,
+          "exam_reference": "1983:Q17",
+          "question": "Use Fig. 1 (vertical section of onion bulb) to answer this question. Which of the labelled parts in the figure will develop into a new bulb?",
+          "has_diagram": true,
+          "diagram_description": "Vertical section of an onion bulb with labels 1 (young leaf base), 2 (fleshy leaf base), 3 (axillary/lateral bud), 4 (adventitious root), 5 (reduced stem).",
+          "options": {
+            "A": "1",
+            "B": "4",
+            "C": "2",
+            "D": "3",
+            "E": "5"
+          },
+          "correct_answer": "D",
+          "explanation": "3 is the axillary (lateral) bud, which grows into a new bulb."
+        },
+        {
+          "question_number": 28,
+          "exam_reference": "1983:Q18",
+          "question": "In the onion bulb, food is stored in the",
+          "has_diagram": false,
+          "options": {
+            "A": "stem",
+            "B": "lateral buds",
+            "C": "cotyledons",
+            "D": "outer scale leaves",
+            "E": "leaf bases"
+          },
+          "correct_answer": "E",
+          "explanation": "Fleshy leaf bases."
+        },
+        {
+          "question_number": 29,
+          "exam_reference": "1983:Q19",
+          "question": "Groundnut is not really a 'nut' in the biological sense because",
+          "has_diagram": false,
+          "options": {
+            "A": "it is harvested from inside the ground",
+            "B": "its pericarp is not hard and tough",
+            "C": "the fruit is succulent",
+            "D": "it is a berry",
+            "E": "it is an achene"
+          },
+          "correct_answer": "B",
+          "explanation": "Botanically, groundnut is a legume (many-seeded pod) lacking the hard woody one-seeded pericarp of a true nut."
+        },
+        {
+          "question_number": 30,
+          "exam_reference": "1983:Q20",
+          "question": "What type of fruit is formed from a single flower having several free carpels?",
+          "has_diagram": false,
+          "options": {
+            "A": "Multiple fruit",
+            "B": "Simple fruit",
+            "C": "Aggregate fruit",
+            "D": "Dehiscent fruit",
+            "E": "Indehiscent fruit"
+          },
+          "correct_answer": "C",
+          "explanation": "Aggregate fruit."
+        },
+        {
+          "question_number": 31,
+          "exam_reference": "1983:Q26",
+          "question": "Banana, plantain and pineapple can be grouped together because they",
+          "has_diagram": false,
+          "options": {
+            "A": "produce small seeds",
+            "B": "are multiple fruits",
+            "C": "produce suckers",
+            "D": "have runners",
+            "E": "have bulbils"
+          },
+          "correct_answer": "C",
+          "explanation": "All three are vegetatively propagated by suckers."
+        },
+        {
+          "question_number": 32,
+          "exam_reference": "1983:Q38",
+          "question": "The tuber of cassava is NOT a stem tuber because it",
+          "has_diagram": false,
+          "options": {
+            "A": "is distended with food reserve",
+            "B": "has an aerial shoot portion",
+            "C": "has other structures that could be called roots",
+            "D": "lacks axillary buds",
+            "E": "has a bark over its stored food"
+          },
+          "correct_answer": "D",
+          "explanation": "Cassava is a root tuber; unlike stem tubers (yam, Irish potato), it lacks scale leaves and axillary buds ('eyes')."
+        },
+        {
+          "question_number": 33,
+          "exam_reference": "1984:Q19",
+          "question": "Underground stems which grow horizontally through the soil are",
+          "has_diagram": false,
+          "options": {
+            "A": "bulbs",
+            "B": "rhizomes",
+            "C": "runners",
+            "D": "corms",
+            "E": "stolons"
+          },
+          "correct_answer": "B",
+          "explanation": "Rhizomes."
+        },
+        {
+          "question_number": 34,
+          "exam_reference": "1984:Q28",
+          "question": "A flowering plant is monoecious if",
+          "has_diagram": false,
+          "options": {
+            "A": "the androecium is found on one plant",
+            "B": "the gynoecium is monocarpous",
+            "C": "it produces essential organs",
+            "D": "the gynoecium and androecium are on the same plant",
+            "E": "the flowers are unisexual"
+          },
+          "correct_answer": "D",
+          "explanation": "A monoecious plant bears separate male and female flowers on the same plant (e.g. maize)."
+        },
+        {
+          "question_number": 35,
+          "exam_reference": "1984:Q29",
+          "question": "How many nuclei are found in a pollen tube during fertilization?",
+          "has_diagram": false,
+          "options": {
+            "A": "2",
+            "B": "3",
+            "C": "5",
+            "D": "6",
+            "E": "7"
+          },
+          "correct_answer": "B",
+          "explanation": "3 nuclei: one tube nucleus and two generative (male gamete) nuclei."
+        },
+        {
+          "question_number": 36,
+          "exam_reference": "1985:Q30",
+          "question": "The maize grain is a fruit and not a seed because it",
+          "has_diagram": false,
+          "options": {
+            "A": "has a large endosperm",
+            "B": "is formed from an ovary",
+            "C": "is a monocotyledon",
+            "D": "has no plumule and radicle",
+            "E": "has a hypogeal germination"
+          },
+          "correct_answer": "B",
+          "explanation": "A fruit develops from a fertilized ovary (whereas a seed develops from an ovule)."
+        },
+        {
+          "question_number": 37,
+          "exam_reference": "1985:Q31",
+          "question": "If a flower is protandrous then it",
+          "has_diagram": false,
+          "options": {
+            "A": "must be unisexual",
+            "B": "has an undeveloped androecium",
+            "C": "has no androecium",
+            "D": "must be insect pollinated",
+            "E": "can prevent self pollination"
+          },
+          "correct_answer": "E",
+          "explanation": "Anthers maturing before the stigma prevents self-pollination and promotes cross-pollination."
+        },
+        {
+          "question_number": 38,
+          "exam_reference": "1985:Q32",
+          "question": "For pollen to be released in Crotalaria, the insect must depress the",
+          "has_diagram": false,
+          "options": {
+            "A": "wing",
+            "B": "keel",
+            "C": "standard",
+            "D": "antepetalous stamen",
+            "E": "antesepalous stamen"
+          },
+          "correct_answer": "B",
+          "explanation": "The stamens and pistil of Crotalaria are enclosed within the keel petals."
+        },
+        {
+          "question_number": 39,
+          "exam_reference": "1985:Q33",
+          "question": "Irish potato is a",
+          "has_diagram": false,
+          "options": {
+            "A": "bulb",
+            "B": "taproot",
+            "C": "rhizome",
+            "D": "root tuber",
+            "E": "stem tuber"
+          },
+          "correct_answer": "E",
+          "explanation": "Irish potato is a stem tuber; sweet potato is a root tuber (book key prints D by typo while stating Irish potato - stem tuber)."
+        },
+        {
+          "question_number": 40,
+          "exam_reference": "1985:Q37",
+          "question": "Germination which results in the cotyledons being brought above ground is called",
+          "has_diagram": false,
+          "options": {
+            "A": "hypocotyl",
+            "B": "epicotyl",
+            "C": "epigeal",
+            "D": "hypogeal",
+            "E": "plumule"
+          },
+          "correct_answer": "C",
+          "explanation": "Epigeal germination."
+        },
+        {
+          "question_number": 41,
+          "exam_reference": "1986:Q34",
+          "question": "Use the figure above (Vertical section of a maize grain) to answer questions 41 to 43. Which of the labelled parts will develop into a new maize plant?",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634269/jamquest/questions/4759.jpg",
+          "diagram_description": "Vertical section of a maize grain with labels 1 (fused pericarp/seed coat), 2 (endosperm), 3 (embryo), 4, 5.",
+          "options": {
+            "A": "2",
+            "B": "3",
+            "C": "4",
+            "D": "5"
+          },
+          "correct_answer": "B",
+          "explanation": "3 is the embryo (plumule + radicle)."
+        },
+        {
+          "question_number": 42,
+          "exam_reference": "1986:Q35",
+          "question": "The structure labelled 1 is the",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634270/jamquest/questions/4760.jpg",
+          "diagram_description": "Same maize grain section as Q41.",
+          "options": {
+            "A": "plumule",
+            "B": "radicle",
+            "C": "cell membrane",
+            "D": "seed coat"
+          },
+          "correct_answer": "D",
+          "explanation": "1 is the fused fruit wall and seed coat."
+        },
+        {
+          "question_number": 43,
+          "exam_reference": "1986:Q36",
+          "question": "The main function of the structure labelled 2 is to",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634271/jamquest/questions/4761.jpg",
+          "diagram_description": "Same maize grain section as Q41.",
+          "options": {
+            "A": "protect the inner parts of the seed",
+            "B": "nourish the embryo and the growing parts",
+            "C": "keep the inner parts moist",
+            "D": "maintain the shape of the seed"
+          },
+          "correct_answer": "B",
+          "explanation": "2 is the nutritive endosperm storing starch/food for the germinating embryo."
+        },
+        {
+          "question_number": 44,
+          "exam_reference": "1987:Q28",
+          "question": "The pineapple fruit is best described as",
+          "has_diagram": false,
+          "options": {
+            "A": "aggregate, succulent and indehiscent",
+            "B": "aggregate, succulent and dehiscent",
+            "C": "multiple, succulent and indehiscent",
+            "D": "multiple, succulent and dehiscent"
+          },
+          "correct_answer": "C",
+          "explanation": "Pineapple develops from an entire inflorescence -> multiple (compound), succulent, indehiscent fruit (sorosis)."
+        },
+        {
+          "question_number": 45,
+          "exam_reference": "1987:Q29",
+          "question": "The flower shown above is",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634272/jamquest/questions/4763.jpg",
+          "diagram_description": "Half-flower diagram showing all four whorls (sepals, petals, stamens, carpels) with an inferior ovary.",
+          "options": {
+            "A": "complete, regular, hermaphroditic with superior ovary",
+            "B": "incomplete, regular, staminate with inferior ovary",
+            "C": "complete, regular, hermaphroditic with inferior ovary",
+            "D": "incomplete, irregular, pistillate with superior ovary"
+          },
+          "correct_answer": "C",
+          "explanation": "Complete, regular (actinomorphic), bisexual/hermaphroditic flower with an inferior ovary."
+        },
+        {
+          "question_number": 46,
+          "exam_reference": "1987:Q30",
+          "question": "A flower showing radial symmetry is said to be",
+          "has_diagram": false,
+          "options": {
+            "A": "pentamerous",
+            "B": "protandrous",
+            "C": "protogynous",
+            "D": "actinomorphic"
+          },
+          "correct_answer": "D",
+          "explanation": "Actinomorphic = regular (radially symmetrical); zygomorphic = irregular (bilaterally symmetrical)."
+        },
+        {
+          "question_number": 47,
+          "exam_reference": "1987:Q31",
+          "question": "A samara differs from a cypsela by having",
+          "has_diagram": false,
+          "options": {
+            "A": "an extended pericarp",
+            "B": "a hard pericarp",
+            "C": "a pericarp fused with the seed coat",
+            "D": "some hairy outgrowths on the pericarp"
+          },
+          "correct_answer": "A",
+          "explanation": "Samara has a wing-like extended pericarp; cypsela (e.g. Tridax) has a hairy pappus from the calyx."
+        },
+        {
+          "question_number": 48,
+          "exam_reference": "1987:Q32",
+          "question": "The plantain reproduces asexually by",
+          "has_diagram": false,
+          "options": {
+            "A": "suckers",
+            "B": "buds",
+            "C": "fragments",
+            "D": "spores"
+          },
+          "correct_answer": "A",
+          "explanation": "Suckers."
+        },
+        {
+          "question_number": 49,
+          "exam_reference": "1988:Q28",
+          "question": "A dry dehiscent fruit which breaks up into one-seeded parts is a",
+          "has_diagram": false,
+          "options": {
+            "A": "schizocarp",
+            "B": "capsule",
+            "C": "follicle",
+            "D": "legume"
+          },
+          "correct_answer": "A",
+          "explanation": "Schizocarp."
+        },
+        {
+          "question_number": 50,
+          "exam_reference": "1988:Q29",
+          "question": "Airspaces are characteristic of seeds or fruits dispersed by",
+          "has_diagram": false,
+          "options": {
+            "A": "birds",
+            "B": "water",
+            "C": "wind",
+            "D": "explosive mechanism"
+          },
+          "correct_answer": "B",
+          "explanation": "Air spaces confer buoyancy for water dispersal (e.g. coconut, water lily)."
+        },
+        {
+          "question_number": 51,
+          "exam_reference": "1988:Q30",
+          "question": "In vegetative propagation, which of the following requires part of another plant to develop?",
+          "has_diagram": false,
+          "options": {
+            "A": "Scion",
+            "B": "Bulb",
+            "C": "Rhizome",
+            "D": "Sucker"
+          },
+          "correct_answer": "A",
+          "explanation": "In grafting, a scion is joined onto the rooted stock of another plant."
+        },
+        {
+          "question_number": 52,
+          "exam_reference": "1988:Q31",
+          "question": "Which of these plant groups are normally propagated by asexual means?",
+          "has_diagram": false,
+          "options": {
+            "A": "Banana, yam, pineapple and cassava",
+            "B": "Yam, cassava, rubber and banana",
+            "C": "Yam, cassava, orange and banana",
+            "D": "Banana, cassava, coffee and pineapple"
+          },
+          "correct_answer": "A",
+          "explanation": "Banana (suckers), yam (stem tubers), pineapple (suckers/crowns), and cassava (stem cuttings)."
+        },
+        {
+          "question_number": 53,
+          "exam_reference": "1988:Q33",
+          "question": "The radicle of a bean seedling grows most rapidly in the region",
+          "has_diagram": false,
+          "options": {
+            "A": "of the root tip",
+            "B": "just above the root tip",
+            "C": "just around the root tip",
+            "D": "just below the root tip"
+          },
+          "correct_answer": "B",
+          "explanation": "The region of cell division and elongation lies just behind/above the protective root cap (book key prints D)."
+        },
+        {
+          "question_number": 54,
+          "exam_reference": "1989:Q28",
+          "question": "Wind-pollinated flowers usually have",
+          "has_diagram": false,
+          "options": {
+            "A": "rough pollen grains",
+            "B": "sticky stigmas",
+            "C": "small and short stigmas",
+            "D": "long styles"
+          },
+          "correct_answer": "D",
+          "explanation": "Long styles/feathery stigmas hang outside the flower to trap airborne pollen."
+        },
+        {
+          "question_number": 55,
+          "exam_reference": "1989:Q29",
+          "question": "The components of castor oil seed and the maize grain are similar EXCEPT for the",
+          "has_diagram": false,
+          "options": {
+            "A": "number of cotyledons",
+            "B": "location of the embryo",
+            "C": "number of radicles",
+            "D": "number of plumules"
+          },
+          "correct_answer": "A",
+          "explanation": "Castor oil seed is a dicot (2 cotyledons); maize is a monocot (1 cotyledon)."
+        },
+        {
+          "question_number": 56,
+          "exam_reference": "1989:Q30",
+          "question": "A corm differs from a bulb in that",
+          "has_diagram": false,
+          "options": {
+            "A": "its stem is the main food storage organ",
+            "B": "it has a flattened disc-shaped stem",
+            "C": "buds are absent in the axils of the leaves",
+            "D": "adventitious roots are present"
+          },
+          "correct_answer": "A",
+          "explanation": "A corm (e.g. cocoyam) stores food in its swollen vertical stem; a bulb (onion) stores food in fleshy leaf bases."
+        },
+        {
+          "question_number": 57,
+          "exam_reference": "1990:Q30",
+          "question": "The type of placentation shown in the figure above is",
+          "has_diagram": true,
+          "diagram_description": "Cross-section of an ovary showing ovules attached along the outer/peripheral wall (parietal placentation, e.g. pawpaw).",
+          "options": {
+            "A": "parietal",
+            "B": "marginal",
+            "C": "axile",
+            "D": "free-central"
+          },
+          "correct_answer": "A",
+          "explanation": "Parietal placentation (ovules on inner wall of ovary)."
+        },
+        {
+          "question_number": 58,
+          "exam_reference": "1990:Q31",
+          "question": "Fruits which develop without fertilization are described as",
+          "has_diagram": false,
+          "options": {
+            "A": "simple",
+            "B": "parthenocarpic",
+            "C": "aggregate",
+            "D": "compound"
+          },
+          "correct_answer": "B",
+          "explanation": "Parthenocarpic fruits (e.g. seedless banana, pineapple)."
+        },
+        {
+          "question_number": 59,
+          "exam_reference": "1990:Q32",
+          "question": "The elephant grass is propagated vegetatively by means of",
+          "has_diagram": false,
+          "options": {
+            "A": "corms",
+            "B": "bulbs",
+            "C": "suckers",
+            "D": "stolon"
+          },
+          "correct_answer": "D",
+          "explanation": "Stolons (and rhizomes)."
+        },
+        {
+          "question_number": 60,
+          "exam_reference": "1991:Q33",
+          "question": "A collection of achenes formed from several carpels of a flower is",
+          "has_diagram": false,
+          "options": {
+            "A": "a multiple fruit",
+            "B": "an aggregate fruit",
+            "C": "a schizocarp",
+            "D": "a simple fruit"
+          },
+          "correct_answer": "B",
+          "explanation": "Aggregate fruit (etaerio of achenes, e.g. strawberry)."
+        },
+        {
+          "question_number": 61,
+          "exam_reference": "1991:Q34",
+          "question": "Vegetative propagation is described as asexual reproduction because",
+          "has_diagram": false,
+          "options": {
+            "A": "reproductive organs are not involved",
+            "B": "new individuals are not formed",
+            "C": "many new plants are produced",
+            "D": "there is no exchange of genetic materials"
+          },
+          "correct_answer": "D",
+          "explanation": "No fusion of gametes or genetic recombination occurs; offspring are clones of one parent."
+        },
+        {
+          "question_number": 62,
+          "exam_reference": "1991:Q35",
+          "question": "Epigeal germination can be found in",
+          "has_diagram": false,
+          "options": {
+            "A": "sorghum",
+            "B": "maize",
+            "C": "millet",
+            "D": "groundnut"
+          },
+          "correct_answer": "D",
+          "explanation": "Groundnut (dicot) is epigeal; cereals (sorghum, maize, millet) are hypogeal."
+        },
+        {
+          "question_number": 63,
+          "exam_reference": "1992:Q10",
+          "question": "An onion is a bulb because it",
+          "has_diagram": false,
+          "options": {
+            "A": "has a tuberous stem",
+            "B": "has a reduced stem and thick fleshy leaves",
+            "C": "has adventitious roots",
+            "D": "bears many buds at the nodes"
+          },
+          "correct_answer": "B",
+          "explanation": "A bulb has a short disc-shaped stem surrounded by concentric fleshy leaf bases."
+        },
+        {
+          "question_number": 64,
+          "exam_reference": "1992:Q25",
+          "question": "Double fertilization in higher plants is significant because it ensures the",
+          "has_diagram": false,
+          "options": {
+            "A": "formation of a fertile embryo",
+            "B": "formation of a fertile embryo and the endosperm",
+            "C": "development of the seed",
+            "D": "development of the fruit"
+          },
+          "correct_answer": "B",
+          "explanation": "One male gamete fuses with the egg (diploid embryo) and the second fuses with the definitive nucleus (triploid endosperm)."
+        },
+        {
+          "question_number": 65,
+          "exam_reference": "1992:Q27",
+          "question": "Hypogeal germination is characterized by the",
+          "has_diagram": false,
+          "options": {
+            "A": "emergence of the plumule out of the ground",
+            "B": "provision of nourishment by the endosperm",
+            "C": "elongation of the hypocotyl",
+            "D": "elongation of the epicotyl"
+          },
+          "correct_answer": "D",
+          "explanation": "In hypogeal germination, the epicotyl elongates rapidly while cotyledons stay underground."
+        },
+        {
+          "question_number": 66,
+          "exam_reference": "1992:Q28",
+          "question": "Fruits which develop without fertilization of the ovule are",
+          "has_diagram": false,
+          "options": {
+            "A": "false",
+            "B": "multiple",
+            "C": "aggregate",
+            "D": "parthenocarpic"
+          },
+          "correct_answer": "D",
+          "explanation": "Parthenocarpic."
+        },
+        {
+          "question_number": 67,
+          "exam_reference": "1993:Q27",
+          "question": "The main function of the petal of a flower is to",
+          "has_diagram": false,
+          "options": {
+            "A": "attract pollination agents",
+            "B": "protect the flower while still in bud",
+            "C": "serve as landing stage for insects",
+            "D": "protect the inner parts from desiccation"
+          },
+          "correct_answer": "A",
+          "explanation": "Brightly coloured petals attract insect/bird pollinators."
+        },
+        {
+          "question_number": 68,
+          "exam_reference": "1993:Q29",
+          "question": "Use the diagram above (Germination of Seeds) to answer questions 68 and 69. In H, the cotyledons are carried above the soil because",
+          "has_diagram": true,
+          "diagram_description": "Stages of epigeal germination of a bean seedling with foliage leaves (G) and cotyledons carried above soil (H).",
+          "options": {
+            "A": "the epicotyl grows faster than the hypocotyl",
+            "B": "the hypocotyl grows faster than the epicotyl",
+            "C": "both grow at the same rate",
+            "D": "the epicotyl outgrows the radicle"
+          },
+          "correct_answer": "B",
+          "explanation": "Faster elongation of the hypocotyl lifts the cotyledons above ground."
+        },
+        {
+          "question_number": 69,
+          "exam_reference": "1993:Q30",
+          "question": "The function of the structure labelled G is to",
+          "has_diagram": true,
+          "diagram_description": "Same seed germination diagram as Q68 (G: first foliage leaves).",
+          "options": {
+            "A": "carry out initial photosynthesis for the seedling",
+            "B": "protect the young leaves from mechanical damage",
+            "C": "protect the young leaves from sunlight",
+            "D": "protect the young leaves from insects"
+          },
+          "correct_answer": "A",
+          "explanation": "G represents the green first foliage leaves carrying out initial photosynthesis."
+        },
+        {
+          "question_number": 70,
+          "exam_reference": "1994:Q26",
+          "question": "The fleshy base of a flower to which the different floral parts are attached is known as",
+          "has_diagram": false,
+          "options": {
+            "A": "calyx",
+            "B": "sepals",
+            "C": "thalamus",
+            "D": "hypothalamus"
+          },
+          "correct_answer": "C",
+          "explanation": "Thalamus (receptacle)."
+        },
+        {
+          "question_number": 71,
+          "exam_reference": "1995:Q21",
+          "question": "Use the diagram above (placentation) to answer questions 71 and 72. The type of placentation shown is",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634273/jamquest/questions/4789.jpg",
+          "diagram_description": "Cross-section of a legume pod showing ovules attached along one margin (marginal placentation).",
+          "options": {
+            "A": "axial",
+            "B": "marginal",
+            "C": "parietal",
+            "D": "central"
+          },
+          "correct_answer": "B",
+          "explanation": "Marginal placentation."
+        },
+        {
+          "question_number": 72,
+          "exam_reference": "1995:Q22",
+          "question": "An example of a plant having the placentation shown is",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634289/jamquest/questions/4790.jpg",
+          "diagram_description": "Same marginal placentation diagram as Q71.",
+          "options": {
+            "A": "Allamanda",
+            "B": "Hibiscus",
+            "C": "Water lily",
+            "D": "Pride of Barbados"
+          },
+          "correct_answer": "D",
+          "explanation": "Pride of Barbados (Caesalpinia) is a legume with marginal placentation."
+        },
+        {
+          "question_number": 73,
+          "exam_reference": "1995:Q23",
+          "question": "The term caryopsis is used to describe a fruit in which the",
+          "has_diagram": false,
+          "options": {
+            "A": "testa and pericarp are separate",
+            "B": "seed and endocarp are fused",
+            "C": "testa and pericarp are fused",
+            "D": "seed coat and fruit wall are impermeable"
+          },
+          "correct_answer": "C",
+          "explanation": "Testa and pericarp are fused together."
+        },
+        {
+          "question_number": 74,
+          "exam_reference": "1997:Q26",
+          "question": "Use the diagram above (ovule) to answer questions 74 and 75. The function of the part labelled V is for the passage of",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634291/jamquest/questions/4792.jpg",
+          "diagram_description": "Longitudinal section of an ovule showing integument (I), definitive nucleus (II), egg cell/ovum (III), synergids (IV), and micropyle (V).",
+          "options": {
+            "A": "pollen tube and pollen nucleus",
+            "B": "air, water and pollen nucleus",
+            "C": "air, antipodal cells and ovum",
+            "D": "synergids and egg cell"
+          },
+          "correct_answer": "B",
+          "explanation": "V is the micropyle, allowing entry of pollen tube/nuclei during fertilization and air/water during germination."
+        },
+        {
+          "question_number": 75,
+          "exam_reference": "1997:Q27",
+          "question": "The female gamete is represented by",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634292/jamquest/questions/4793.jpg",
+          "diagram_description": "Same ovule diagram as Q74.",
+          "options": {
+            "A": "I",
+            "B": "II",
+            "C": "III",
+            "D": "IV"
+          },
+          "correct_answer": "C",
+          "explanation": "III is the egg cell (ovum)."
+        },
+        {
+          "question_number": 76,
+          "exam_reference": "1997:Q28",
+          "question": "The type of vegetative reproduction illustrated in the diagram above is",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634293/jamquest/questions/4794.jpg",
+          "diagram_description": "Bryophyllum leaf with tiny plantlets growing from notches along the leaf margin.",
+          "options": {
+            "A": "grafting",
+            "B": "adventitious bud",
+            "C": "sucker",
+            "D": "aerial layering"
+          },
+          "correct_answer": "B",
+          "explanation": "Bryophyllum propagates vegetatively via foliar adventitious buds."
+        },
+        {
+          "question_number": 77,
+          "exam_reference": "1997:Q29",
+          "question": "Coconut and oil palm fruits can be grouped as",
+          "has_diagram": false,
+          "options": {
+            "A": "berry",
+            "B": "legume",
+            "C": "capsule",
+            "D": "drupe"
+          },
+          "correct_answer": "D",
+          "explanation": "Both have a thin epicarp, fibrous mesocarp, and hard stony endocarp (drupes)."
+        },
+        {
+          "question_number": 78,
+          "exam_reference": "1997:Q3",
+          "question": "Which of the following is the youngest plant tissue?",
+          "has_diagram": false,
+          "options": {
+            "A": "Meristem",
+            "B": "Phloem",
+            "C": "Epidermis",
+            "D": "Xylem"
+          },
+          "correct_answer": "A",
+          "explanation": "Meristems produce newly formed, undifferentiated cells."
+        },
+        {
+          "question_number": 79,
+          "exam_reference": "1998:Q22",
+          "question": "Use the diagram above (half-flower) to answer questions 79 and 80. The ovary represented is",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634294/jamquest/questions/4797.jpg",
+          "diagram_description": "Longitudinal section of an epigynous flower with labels I (petal/corolla), II (stamen), III (pistil), IV (sepal/calyx) above an inferior ovary.",
+          "options": {
+            "A": "half-superior",
+            "B": "inferior",
+            "C": "superior",
+            "D": "half-inferior"
+          },
+          "correct_answer": "B",
+          "explanation": "Other floral whorls arise above the embedded ovary -> inferior ovary."
+        },
+        {
+          "question_number": 80,
+          "exam_reference": "1998:Q23",
+          "question": "The corolla is partly represented by",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634295/jamquest/questions/4798.jpg",
+          "diagram_description": "Same half-flower diagram as Q79.",
+          "options": {
+            "A": "I",
+            "B": "II",
+            "C": "III",
+            "D": "IV"
+          },
+          "correct_answer": "A",
+          "explanation": "I is a petal (part of the corolla)."
+        },
+        {
+          "question_number": 81,
+          "exam_reference": "1998:Q25",
+          "question": "A dry fruit formed from two or more carpels containing several seeds is a",
+          "has_diagram": false,
+          "options": {
+            "A": "follicle",
+            "B": "legume",
+            "C": "capsule",
+            "D": "schizocarp"
+          },
+          "correct_answer": "C",
+          "explanation": "A capsule develops from a syncarpous pistil of two or more carpels (e.g. okra, cotton)."
+        },
+        {
+          "question_number": 82,
+          "exam_reference": "1999:Q25",
+          "question": "Insects visit flowers in order to",
+          "has_diagram": false,
+          "options": {
+            "A": "feed on the nectar",
+            "B": "deposit pollen on the stigma",
+            "C": "pollinate the flowers",
+            "D": "transfer pollen from anthers"
+          },
+          "correct_answer": "A",
+          "explanation": "Insects visit flowers for nectar/pollen food; pollination occurs inadvertently."
+        },
+        {
+          "question_number": 83,
+          "exam_reference": "1999:Q26",
+          "question": "In epigeal germination, the cotyledons are",
+          "has_diagram": false,
+          "options": {
+            "A": "carried above the ground by the elongating hypocotyl",
+            "B": "pulled underground by the elongating hypocotyl",
+            "C": "pulled underground by the elongating epicotyl",
+            "D": "carried above the ground by the elongating epicotyl"
+          },
+          "correct_answer": "A",
+          "explanation": "Elongating hypocotyl carries cotyledons above ground."
+        },
+        {
+          "question_number": 84,
+          "exam_reference": "2000:Q25",
+          "question": "Use the coconut fruit section diagram above to answer questions 84 and 85. The part labelled II is the",
+          "has_diagram": true,
+          "diagram_description": "Longitudinal section of a coconut drupe showing epicarp (I), thick fibrous mesocarp (II), stony endocarp (III), and seed.",
+          "options": {
+            "A": "mesocarp",
+            "B": "pericarp",
+            "C": "endocarp",
+            "D": "epicarp"
+          },
+          "correct_answer": "A",
+          "explanation": "II is the fibrous mesocarp (husk)."
+        },
+        {
+          "question_number": 85,
+          "exam_reference": "2000:Q26",
+          "question": "The fruit represented is mainly dispersed by",
+          "has_diagram": true,
+          "diagram_description": "Same coconut drupe diagram as Q84.",
+          "options": {
+            "A": "animals",
+            "B": "water",
+            "C": "wind",
+            "D": "birds"
+          },
+          "correct_answer": "B",
+          "explanation": "Air-filled fibrous mesocarp makes coconut buoyant for water dispersal."
+        },
+        {
+          "question_number": 86,
+          "exam_reference": "2001:Q41",
+          "question": "Which of the following is likely to encourage inbreeding in plants?",
+          "has_diagram": false,
+          "options": {
+            "A": "Dioecious",
+            "B": "Protandrous",
+            "C": "Monoecious",
+            "D": "Hermaphrodite"
+          },
+          "correct_answer": "D",
+          "explanation": "Hermaphroditic (bisexual) flowers have both anthers and stigma together, favouring self-pollination/inbreeding."
+        },
+        {
+          "question_number": 87,
+          "exam_reference": "2002:Q2",
+          "question": "In corms, food is usually stored in the",
+          "has_diagram": false,
+          "options": {
+            "A": "leaves",
+            "B": "stems",
+            "C": "roots",
+            "D": "buds"
+          },
+          "correct_answer": "B",
+          "explanation": "Corms store food in their swollen underground stems."
+        },
+        {
+          "question_number": 88,
+          "exam_reference": "2002:Q5",
+          "question": "A flower that has both stamens and pistil is said to be",
+          "has_diagram": false,
+          "options": {
+            "A": "staminate",
+            "B": "pistillate",
+            "C": "perfect",
+            "D": "imperfect"
+          },
+          "correct_answer": "C",
+          "explanation": "A bisexual flower with both essential whorls is called a perfect flower."
+        },
+        {
+          "question_number": 89,
+          "exam_reference": "2002:Q14",
+          "question": "Plants tend to prevent overcrowding by means of efficient",
+          "has_diagram": false,
+          "options": {
+            "A": "water uptake",
+            "B": "seed germination",
+            "C": "pollination",
+            "D": "seed dispersal"
+          },
+          "correct_answer": "D",
+          "explanation": "Seed dispersal spreads offspring away from the parent plant to reduce competition and overcrowding."
+        },
+        {
+          "question_number": 90,
+          "exam_reference": "2002:Q38",
+          "question": "In which of the following groups of fruits is the pericarp inseparable from the seed coat?",
+          "has_diagram": false,
+          "options": {
+            "A": "Nut",
+            "B": "Follicle",
+            "C": "Cypsela",
+            "D": "Caryopsis"
+          },
+          "correct_answer": "D",
+          "explanation": "Caryopsis."
+        },
+        {
+          "question_number": 91,
+          "exam_reference": "2003:Q21",
+          "question": "The best method of propagating sugarcane is by",
+          "has_diagram": false,
+          "options": {
+            "A": "grafting",
+            "B": "seed sowing",
+            "C": "layering",
+            "D": "stem cuttings"
+          },
+          "correct_answer": "D",
+          "explanation": "Sugarcane is propagated vegetatively via stem cuttings."
+        },
+        {
+          "question_number": 92,
+          "exam_reference": "2003:Q27",
+          "question": "An example of a caryopsis is",
+          "has_diagram": false,
+          "options": {
+            "A": "coconut",
+            "B": "maize grain",
+            "C": "guava",
+            "D": "tomato"
+          },
+          "correct_answer": "B",
+          "explanation": "Maize grain."
+        },
+        {
+          "question_number": 93,
+          "exam_reference": "2004:Q25",
+          "question": "Use the flower diagram above to answer questions 93 and 94. The part labelled II is the",
+          "has_diagram": true,
+          "diagram_description": "Flower diagram with labels I (filament/petal), II (anther), III (stigma), IV (ovary).",
+          "options": {
+            "A": "style",
+            "B": "filament",
+            "C": "stigma",
+            "D": "anther"
+          },
+          "correct_answer": "D",
+          "explanation": "II is the anther."
+        },
+        {
+          "question_number": 94,
+          "exam_reference": "2004:Q26",
+          "question": "The process of pollination involves the transfer of pollens from",
+          "has_diagram": true,
+          "diagram_description": "Same flower diagram as Q93.",
+          "options": {
+            "A": "I to II",
+            "B": "II to III",
+            "C": "III to IV",
+            "D": "IV to I"
+          },
+          "correct_answer": "B",
+          "explanation": "Pollination transfers pollen from anther (II) to stigma (III)."
+        },
+        {
+          "question_number": 95,
+          "exam_reference": "2004:Q28",
+          "question": "Epigeal germination of a seed is characterized by",
+          "has_diagram": false,
+          "options": {
+            "A": "more rapid elongation of the hypocotyl than the epicotyl",
+            "B": "more rapid elongation of the epicotyl than the hypocotyl",
+            "C": "equal growth rate of both the hypocotyl and epicotyl",
+            "D": "lack of growth of the hypocotyl"
+          },
+          "correct_answer": "A",
+          "explanation": "Hypocotyl elongates faster than epicotyl."
+        },
+        {
+          "question_number": 96,
+          "exam_reference": "2005:Q27",
+          "question": "Use the diagram above (germinating seedling) to answer questions 96 and 97. The main function of the structure labelled I is to",
+          "has_diagram": true,
+          "diagram_description": "Germinating bean seedling emerging above soil level with first foliage leaves/cotyledons labelled I.",
+          "options": {
+            "A": "store food for the young plant",
+            "B": "pull the young shoot above the ground",
+            "C": "store water for the seedling",
+            "D": "protect the young plumule"
+          },
+          "correct_answer": "D",
+          "explanation": "I protects the delicate young plumule as it emerges (and stores food/photosynthesizes; book key: D)."
+        },
+        {
+          "question_number": 97,
+          "exam_reference": "2005:Q28",
+          "question": "The type of germination illustrated is termed",
+          "has_diagram": true,
+          "diagram_description": "Same germinating seedling diagram as Q96.",
+          "options": {
+            "A": "hypogeal",
+            "B": "epicotyl",
+            "C": "epigeal",
+            "D": "hypocotyl"
+          },
+          "correct_answer": "C",
+          "explanation": "Cotyledons are lifted above the soil -> epigeal germination."
+        },
+        {
+          "question_number": 98,
+          "exam_reference": "2006:Q13",
+          "question": "Water is necessary for a germinating seed because it",
+          "has_diagram": false,
+          "options": {
+            "A": "promotes aerobic respiration",
+            "B": "activates the enzymes",
+            "C": "wets the soil for proper germination",
+            "D": "protects the seed from desiccation"
+          },
+          "correct_answer": "B",
+          "explanation": "Water activates the seed's digestive enzymes."
+        },
+        {
+          "question_number": 99,
+          "exam_reference": "2008:Q6",
+          "question": "In plants, the structure that performs a similar function with the testis in mammals is the",
+          "has_diagram": false,
+          "options": {
+            "A": "stigma",
+            "B": "filament",
+            "C": "anther",
+            "D": "receptacle"
+          },
+          "correct_answer": "C",
+          "explanation": "Anthers produce male gametes (pollen grains), analogous to testes producing sperm."
+        },
+        {
+          "question_number": 100,
+          "exam_reference": "2008:Q23",
+          "question": "Use the maize plant diagram above to answer questions 100 and 101. The illustration is a typical example of a plant pollinated by",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634296/jamquest/questions/4818.jpg",
+          "diagram_description": "Maize plant diagram showing terminal male tassel (I), silky styles (II), axial female cob (III), and parallel-veined leaves (IV).",
+          "options": {
+            "A": "wind",
+            "B": "man",
+            "C": "insects",
+            "D": "birds"
+          },
+          "correct_answer": "A",
+          "explanation": "Maize is wind-pollinated."
+        },
+        {
+          "question_number": 101,
+          "exam_reference": "2008:Q24",
+          "question": "The male inflorescence is labelled",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634298/jamquest/questions/4819.jpg",
+          "diagram_description": "Same maize plant diagram as Q100.",
+          "options": {
+            "A": "I",
+            "B": "II",
+            "C": "III",
+            "D": "IV"
+          },
+          "correct_answer": "A",
+          "explanation": "I is the terminal male inflorescence (tassel)."
+        },
+        {
+          "question_number": 102,
+          "exam_reference": "2009:Q23",
+          "question": "Use the Hibiscus flower diagram above to answer questions 102 and 103. The male sex cells are contained in the part labelled",
+          "has_diagram": true,
+          "diagram_description": "Longitudinal section of a Hibiscus flower with labels I (stigma), II (anthers on staminal tube), III (ovary), IV (large petals).",
+          "options": {
+            "A": "I",
+            "B": "II",
+            "C": "III",
+            "D": "IV"
+          },
+          "correct_answer": "B",
+          "explanation": "II points to the anthers containing pollen grains."
+        },
+        {
+          "question_number": 103,
+          "exam_reference": "2009:Q24",
+          "question": "The likely pollinating agent of the flower is",
+          "has_diagram": true,
+          "diagram_description": "Same Hibiscus flower diagram as Q102.",
+          "options": {
+            "A": "wind",
+            "B": "water",
+            "C": "insect",
+            "D": "man"
+          },
+          "correct_answer": "C",
+          "explanation": "Large, bright petals (IV) indicate insect pollination."
+        },
+        {
+          "question_number": 104,
+          "exam_reference": "2009:Q26",
+          "question": "In a bean seed, absorption of water at the beginning of germination is through the",
+          "has_diagram": false,
+          "options": {
+            "A": "hilum",
+            "B": "micropyle",
+            "C": "testa",
+            "D": "plumule"
+          },
+          "correct_answer": "B",
+          "explanation": "Water enters the seed through the tiny pore called the micropyle."
+        },
+        {
+          "question_number": 105,
+          "exam_reference": "2011:Q17",
+          "question": "An example of an endospermous seed is",
+          "has_diagram": false,
+          "options": {
+            "A": "cotton seed",
+            "B": "bean seed",
+            "C": "maize grain",
+            "D": "cashew nut"
+          },
+          "correct_answer": "C",
+          "explanation": "Maize grain stores food in a prominent endosperm; bean, cotton, and cashew are non-endospermous (cotyledonous)."
+        },
+        {
+          "question_number": 106,
+          "exam_reference": "2012:Q23",
+          "question": "An example of a fruit that develops from a single carpel is",
+          "has_diagram": false,
+          "options": {
+            "A": "okro",
+            "B": "tomato",
+            "C": "bean",
+            "D": "orange"
+          },
+          "correct_answer": "C",
+          "explanation": "Bean (legume) develops from a monocarpous pistil (single carpel)."
+        },
+        {
+          "question_number": 107,
+          "exam_reference": "2013:Q32",
+          "question": "The transfer of pollen grains from the anther to a receptive stigma is",
+          "has_diagram": false,
+          "options": {
+            "A": "placentation",
+            "B": "pollination",
+            "C": "fertilization",
+            "D": "propagation"
+          },
+          "correct_answer": "B",
+          "explanation": "Pollination."
+        },
+        {
+          "question_number": 108,
+          "exam_reference": "2013:Q33",
+          "question": "The male reproductive organ of a flower is the",
+          "has_diagram": false,
+          "options": {
+            "A": "stamen",
+            "B": "petal",
+            "C": "sepal",
+            "D": "carpel"
+          },
+          "correct_answer": "A",
+          "explanation": "Stamen (anther + filament)."
+        },
+        {
+          "question_number": 109,
+          "exam_reference": "2014:Q20",
+          "question": "An example of an organ of perennation in plants is",
+          "has_diagram": false,
+          "options": {
+            "A": "rhizome",
+            "B": "seed",
+            "C": "petal of a flower",
+            "D": "calyx of flower"
+          },
+          "correct_answer": "A",
+          "explanation": "Underground stems like rhizomes persist through unfavourable seasons to produce new shoots."
+        },
+        {
+          "question_number": 110,
+          "exam_reference": "2014:Q22",
+          "question": "I. Growth is mainly apical II. Growth is specific with definite shape III. Growth is throughout life. Which of the above correctly describes the growth pattern in plants?",
+          "has_diagram": false,
+          "options": {
+            "A": "I, II and III only",
+            "B": "II and III",
+            "C": "I and II only",
+            "D": "I and III only"
+          },
+          "correct_answer": "D",
+          "explanation": "Plant growth is localized at apices/meristems (I) and continues throughout life (III), producing an indefinite shape."
+        }
+      ]
+    },
+    {
+      "chapter": 17,
+      "title": "REPRODUCTION IN ANIMALS, GROWTH AND DEVELOPMENT",
+      "total_questions": 49,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "1978:Q21",
+          "question": "At fertilization",
+          "has_diagram": false,
+          "options": {
+            "A": "one chromosome from the male joins another from the female",
+            "B": "one gene from the male combines with another from the female",
+            "C": "the male nucleus fuses with the female nucleus",
+            "D": "one set of chromosomes combines with another set from the female",
+            "E": "one cell from the male fuses with another from the female"
+          },
+          "correct_answer": "C",
+          "explanation": "Fertilization is the fusion of the haploid male gamete nucleus with the haploid female gamete nucleus to form a diploid zygote."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "1978:Q24",
+          "question": "During reproduction of the organism in this Fig. (Amoeba), the first structure to divide is",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634299/jamquest/questions/4830.jpg",
+          "diagram_description": "Amoeba diagram with numbered parts 1–5 (2: cytoplasm, 3: nucleus).",
+          "options": {
+            "A": "1",
+            "B": "2",
+            "C": "3",
+            "D": "4",
+            "E": "5"
+          },
+          "correct_answer": "C",
+          "explanation": "In binary fission, the nucleus (3) divides first (karyokinesis), followed by division of the cytoplasm (cytokinesis)."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "1978:Q39",
+          "question": "Identical twins are produced under one of the following conditions:",
+          "has_diagram": false,
+          "options": {
+            "A": "Two ova fertilized at the same time by two sperms",
+            "B": "One ovum fertilized, divides to give two embryos",
+            "C": "One ovum fertilized, twins formed shortly before birth",
+            "D": "Two ova fertilized by one sperm",
+            "E": "One ovum fertilized by two sperms"
+          },
+          "correct_answer": "B",
+          "explanation": "Identical (monozygotic) twins arise when a single fertilized ovum (zygote) splits into two separate embryos."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "1980:Q17",
+          "question": "The organ through which food and oxygen are supplied to the human embryo and which also prevents harmful materials from reaching the embryo is the",
+          "has_diagram": false,
+          "options": {
+            "A": "amnion",
+            "B": "uterus",
+            "C": "placenta",
+            "D": "umbilical cord",
+            "E": "fallopian tube"
+          },
+          "correct_answer": "C",
+          "explanation": "The placenta mediates exchange of nutrients, O₂, and wastes while acting as a selective placental barrier."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "1981:Q33",
+          "question": "Which of the following statements is NOT true of menstruation?",
+          "has_diagram": false,
+          "options": {
+            "A": "It occurs monthly",
+            "B": "The discharge contains amniotic fluid",
+            "C": "It signifies no conception",
+            "D": "It involves the lining of uterus",
+            "E": "It may cause pains"
+          },
+          "correct_answer": "B",
+          "explanation": "Amniotic fluid is only produced by the amnion during pregnancy; menstruation signifies no conception."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "1982:Q5",
+          "question": "In human reproduction, the zygote formed as a result of fertilization gets attached to the wall of the uterus. The process is called",
+          "has_diagram": false,
+          "options": {
+            "A": "sexual reproduction",
+            "B": "cohesion",
+            "C": "pregnancy",
+            "D": "implantation",
+            "E": "viviparity"
+          },
+          "correct_answer": "D",
+          "explanation": "Implantation into the uterine endometrium."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "1982:Q24",
+          "question": "In man, identical twins occur when",
+          "has_diagram": false,
+          "options": {
+            "A": "an ovum is fertilized by a sperm and then divides into two, each forming a separate embryo",
+            "B": "an ovum is fertilized forming an embryo",
+            "C": "two ova are fertilized at the same time each forming an embryo",
+            "D": "two ova are fertilized by a single sperm each forming an embryo after fertilization",
+            "E": "one ovum first divides into two and each half is fertilized by a sperm before developing into an embryo"
+          },
+          "correct_answer": "A",
+          "explanation": "Single fertilized ovum splitting into two genetically identical embryos."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "1983:Q28",
+          "question": "In what order do the following structures develop during the metamorphosis of the toad? 1. External gills 2. Internal gills 3. Forelimbs 4. Hindlimbs 5. Mouth",
+          "has_diagram": false,
+          "options": {
+            "A": "1, 2, 3, 4, 5",
+            "B": "1, 5, 2, 4, 3",
+            "C": "1, 3, 4, 5, 2",
+            "D": "5, 3, 4, 1, 2",
+            "E": "5, 4, 3, 2, 1"
+          },
+          "correct_answer": "B",
+          "explanation": "External gills (1) -> mouth (5) -> internal gills (2) -> hindlimbs (4) -> forelimbs (3)."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "1984:Q10",
+          "question": "The mammalian organ through which nourishment and oxygen diffuse into a developing embryo is called",
+          "has_diagram": false,
+          "options": {
+            "A": "amnion",
+            "B": "chorion",
+            "C": "umbilical cord",
+            "D": "oviduct",
+            "E": "placenta"
+          },
+          "correct_answer": "E",
+          "explanation": "Placenta."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "1986:Q37",
+          "question": "Gestation in mammals is the period",
+          "has_diagram": false,
+          "options": {
+            "A": "required for growth after birth",
+            "B": "between the formation of the foetus and birth",
+            "C": "of development from zygote to birth",
+            "D": "before the formation of the zygote"
+          },
+          "correct_answer": "C",
+          "explanation": "Gestation is the pregnancy period from conception (zygote) to birth (parturition)."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "1987:Q33",
+          "question": "Growth can best be determined in a population of Spirogyra by measuring the",
+          "has_diagram": false,
+          "options": {
+            "A": "total lengths of the filaments",
+            "B": "total widths of the filaments",
+            "C": "rate of photosynthesis in the population",
+            "D": "dry weight of the organism"
+          },
+          "correct_answer": "A",
+          "explanation": "Measuring total filament length tracks non-destructive linear growth of Spirogyra (dry weight is also used generally; book key: A)."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "1988:Q32",
+          "question": "In a mammal, the placenta performs functions similar to those of the",
+          "has_diagram": false,
+          "options": {
+            "A": "lungs, kidneys and digestive system",
+            "B": "lungs, heart and nervous system",
+            "C": "liver, intestines and reproductive system",
+            "D": "intestines, heart and digestive system"
+          },
+          "correct_answer": "A",
+          "explanation": "Placenta handles gas exchange (lungs), waste removal (kidneys), and nutrient supply (digestive system)."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "1989:Q31",
+          "question": "Exponential increase in the population of an organism is a characteristic feature of",
+          "has_diagram": false,
+          "options": {
+            "A": "binary fission",
+            "B": "sexual reproduction",
+            "C": "budding",
+            "D": "vegetative propagation"
+          },
+          "correct_answer": "A",
+          "explanation": "Binary fission doubles cell numbers each generation (1 -> 2 -> 4 -> 8 -> 16...), giving exponential growth."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "1989:Q32",
+          "question": "The irreversible life process by which new protoplasm is added to increase the size and weight of an organism can be termed",
+          "has_diagram": false,
+          "options": {
+            "A": "anabolism",
+            "B": "catabolism",
+            "C": "growth",
+            "D": "development"
+          },
+          "correct_answer": "C",
+          "explanation": "Definition of biological growth."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "1989:Q36",
+          "question": "During cell division, the two strands of chromosomes are joined at a point called",
+          "has_diagram": false,
+          "options": {
+            "A": "spindle",
+            "B": "chromatid",
+            "C": "centromere",
+            "D": "aster"
+          },
+          "correct_answer": "C",
+          "explanation": "Sister chromatids are held together at the centromere."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "1990:Q29",
+          "question": "During mammalian embryo development, large amounts of oestrogen and progesterone are produced in the",
+          "has_diagram": false,
+          "options": {
+            "A": "umbilical cord",
+            "B": "amnion",
+            "C": "placenta",
+            "D": "amniotic fluid"
+          },
+          "correct_answer": "C",
+          "explanation": "The placenta acts as an endocrine organ secreting progesterone and oestrogen to maintain pregnancy."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "1991:Q32",
+          "question": "The function of the epididymis in mammals is the",
+          "has_diagram": false,
+          "options": {
+            "A": "expulsion of urine",
+            "B": "storage of sperms",
+            "C": "circulation of blood",
+            "D": "activation of sperms"
+          },
+          "correct_answer": "B",
+          "explanation": "The coiled epididymis stores and matures spermatozoa produced in the seminiferous tubules."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "1992:Q26",
+          "question": "In mammalian development, the function of the yolk is to",
+          "has_diagram": false,
+          "options": {
+            "A": "supply nutrients to the embryo",
+            "B": "act as the shock absorber to the foetus",
+            "C": "supply air to the embryo",
+            "D": "facilitate the process of excretion in the foetus"
+          },
+          "correct_answer": "A",
+          "explanation": "The yolk sac supplies early nourishment before the placenta takes over."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "1992:Q29",
+          "question": "Use the growth curve figure above to answer questions 19 and 20. Which part of the curve represents the fastest rate of growth?",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634300/jamquest/questions/4847.jpg",
+          "diagram_description": "Sigmoid growth curve (growth vs time) showing total grand period K, initial lag phase N, steep exponential phase M, and deceleration phase L.",
+          "options": {
+            "A": "K",
+            "B": "L",
+            "C": "M",
+            "D": "N"
+          },
+          "correct_answer": "C",
+          "explanation": "M is the steepest part of the sigmoid curve (fastest growth rate)."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "1992:Q30",
+          "question": "The grand period of growth is represented by",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634301/jamquest/questions/4848.jpg",
+          "diagram_description": "Same sigmoid growth curve as Q19.",
+          "options": {
+            "A": "N",
+            "B": "M",
+            "C": "L",
+            "D": "K"
+          },
+          "correct_answer": "D",
+          "explanation": "K spans the entire grand period of growth."
+        },
+        {
+          "question_number": 21,
+          "exam_reference": "1994:Q25",
+          "question": "In animals, meiosis comes",
+          "has_diagram": false,
+          "options": {
+            "A": "after fertilization",
+            "B": "after every mitotic division",
+            "C": "before fertilization",
+            "D": "before every mitotic division"
+          },
+          "correct_answer": "C",
+          "explanation": "Meiosis produces haploid gametes (gametogenesis) before fertilization."
+        },
+        {
+          "question_number": 22,
+          "exam_reference": "1995:Q24",
+          "question": "The sex of a foetus is determined during",
+          "has_diagram": false,
+          "options": {
+            "A": "meiosis",
+            "B": "copulation",
+            "C": "fertilization",
+            "D": "placentation"
+          },
+          "correct_answer": "C",
+          "explanation": "Sex is determined at fertilization depending on whether an X-bearing or Y-bearing sperm fertilizes the X-bearing ovum."
+        },
+        {
+          "question_number": 23,
+          "exam_reference": "1995:Q25",
+          "question": "Biological growth refers strictly to an increase in the",
+          "has_diagram": false,
+          "options": {
+            "A": "protoplasm of an organism",
+            "B": "number of organisms",
+            "C": "size of an organism",
+            "D": "development of form"
+          },
+          "correct_answer": "A",
+          "explanation": "Irreversible increase in protoplasm (biomass/dry mass)."
+        },
+        {
+          "question_number": 24,
+          "exam_reference": "1997:Q42",
+          "question": "During binary fission in lower organisms, the nucleus is known to undergo",
+          "has_diagram": false,
+          "options": {
+            "A": "mitosis",
+            "B": "meiosis",
+            "C": "fragmentation",
+            "D": "mutation"
+          },
+          "correct_answer": "A",
+          "explanation": "Mitotic division ensures genetically identical daughter cells."
+        },
+        {
+          "question_number": 25,
+          "exam_reference": "1998:Q24",
+          "question": "The most reliable estimate of growth is by measuring changes in",
+          "has_diagram": false,
+          "options": {
+            "A": "length",
+            "B": "volume",
+            "C": "surface area",
+            "D": "dry weight"
+          },
+          "correct_answer": "D",
+          "explanation": "Dry weight eliminates fluctuations caused by water content, making it the most accurate measure of growth."
+        },
+        {
+          "question_number": 26,
+          "exam_reference": "1998:Q26",
+          "question": "The outermost embryonic membrane in the mammal is the",
+          "has_diagram": false,
+          "options": {
+            "A": "amnion",
+            "B": "chorion",
+            "C": "allantois",
+            "D": "yolk sac"
+          },
+          "correct_answer": "B",
+          "explanation": "The chorion is the outermost embryonic membrane (book key prints C by typo while stating 'Chorion - outermost')."
+        },
+        {
+          "question_number": 27,
+          "exam_reference": "1999:Q24",
+          "question": "Fertilization in humans usually takes place in the",
+          "has_diagram": false,
+          "options": {
+            "A": "lower part of the uterus",
+            "B": "upper part of the uterus",
+            "C": "lower part of the oviduct",
+            "D": "upper part of the oviduct"
+          },
+          "correct_answer": "D",
+          "explanation": "Fertilization occurs in the upper (ampullary) region of the oviduct/Fallopian tube."
+        },
+        {
+          "question_number": 28,
+          "exam_reference": "1999:Q27",
+          "question": "Bacteria multiply rapidly by means of",
+          "has_diagram": false,
+          "options": {
+            "A": "budding",
+            "B": "fragmentation",
+            "C": "binary fission",
+            "D": "spore formation"
+          },
+          "correct_answer": "C",
+          "explanation": "Binary fission."
+        },
+        {
+          "question_number": 29,
+          "exam_reference": "2000:Q20",
+          "question": "For growth to occur in organisms, the rate of",
+          "has_diagram": false,
+          "options": {
+            "A": "food storage must be low",
+            "B": "catabolism must exceed that of anabolism",
+            "C": "anabolism must exceed that of catabolism",
+            "D": "food storage must be high"
+          },
+          "correct_answer": "C",
+          "explanation": "Constructive metabolism (anabolism) must exceed destructive metabolism (catabolism)."
+        },
+        {
+          "question_number": 30,
+          "exam_reference": "2003:Q22",
+          "question": "In mammalian males, the excretory and reproductive systems share the",
+          "has_diagram": false,
+          "options": {
+            "A": "ureter",
+            "B": "vas deferens",
+            "C": "urethra",
+            "D": "testes"
+          },
+          "correct_answer": "C",
+          "explanation": "The male urethra conveys both urine and semen (urogenital duct)."
+        },
+        {
+          "question_number": 31,
+          "exam_reference": "2003:Q43",
+          "question": "The type of reproduction that leads to variation in animal and plant populations is",
+          "has_diagram": false,
+          "options": {
+            "A": "budding",
+            "B": "sexual",
+            "C": "vegetative",
+            "D": "asexual"
+          },
+          "correct_answer": "B",
+          "explanation": "Sexual reproduction involves meiosis and genetic recombination, producing variation."
+        },
+        {
+          "question_number": 32,
+          "exam_reference": "2004:Q24",
+          "question": "The type of reproduction that is common to both Hydra and yeast is",
+          "has_diagram": false,
+          "options": {
+            "A": "conjugation",
+            "B": "binary fission",
+            "C": "grafting",
+            "D": "budding"
+          },
+          "correct_answer": "D",
+          "explanation": "Both Hydra and yeast reproduce asexually by budding."
+        },
+        {
+          "question_number": 33,
+          "exam_reference": "2005:Q25",
+          "question": "Use the male urogenital system diagram above to answer questions 33 and 34. The structure labelled I originates from the",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634302/jamquest/questions/4861.jpg",
+          "diagram_description": "Male mammalian urogenital system showing ureter (I), seminal vesicle (II), sperm duct/vas deferens (III), and urethra (IV).",
+          "options": {
+            "A": "liver",
+            "B": "kidney",
+            "C": "small intestine",
+            "D": "stomach"
+          },
+          "correct_answer": "B",
+          "explanation": "I is the ureter originating from the kidney."
+        },
+        {
+          "question_number": 34,
+          "exam_reference": "2005:Q26",
+          "question": "Birth control by vasectomy is achieved by severing the structure labelled",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634303/jamquest/questions/4862.jpg",
+          "diagram_description": "Same male urogenital system diagram as Q33.",
+          "options": {
+            "A": "I",
+            "B": "II",
+            "C": "III",
+            "D": "IV"
+          },
+          "correct_answer": "C",
+          "explanation": "Vasectomy severs/ties the vas deferens (sperm duct, III)."
+        },
+        {
+          "question_number": 35,
+          "exam_reference": "2006:Q3",
+          "question": "Use the reproduction modes diagram above to answer questions 35 and 36. Sexual reproduction is illustrated in",
+          "has_diagram": true,
+          "diagram_description": "Four modes of reproduction: I (conjugation in Paramecium), II (binary fission/budding), III (asexual), IV (foliar adventitious buds on Bryophyllum leaf).",
+          "options": {
+            "A": "II",
+            "B": "I",
+            "C": "III",
+            "D": "IV"
+          },
+          "correct_answer": "B",
+          "explanation": "I illustrates conjugation (sexual reproduction in Paramecium)."
+        },
+        {
+          "question_number": 36,
+          "exam_reference": "2006:Q4",
+          "question": "A plant that exhibits the type of reproduction shown in IV is",
+          "has_diagram": true,
+          "diagram_description": "Same four reproduction modes diagram as Q35.",
+          "options": {
+            "A": "Cola",
+            "B": "ginger",
+            "C": "Bryophyllum",
+            "D": "sugarcane"
+          },
+          "correct_answer": "C",
+          "explanation": "IV shows marginal leaf buds characteristic of Bryophyllum."
+        },
+        {
+          "question_number": 37,
+          "exam_reference": "2006:Q10",
+          "question": "Use the human foetus in uterus diagram above to answer questions 37 and 38. The part labelled IV is for",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634304/jamquest/questions/4865.jpg",
+          "diagram_description": "Human foetus in uterus showing oviduct (I), placenta (II), uterine wall/myometrium (III), and amnion/amniotic fluid (IV).",
+          "options": {
+            "A": "excretion",
+            "B": "nourishment",
+            "C": "protection",
+            "D": "respiration"
+          },
+          "correct_answer": "C",
+          "explanation": "IV is the amnion/amniotic fluid, which cushions and protects the foetus from mechanical shock."
+        },
+        {
+          "question_number": 38,
+          "exam_reference": "2006:Q11",
+          "question": "The organ through which the embryo receives food, water and oxygen is labelled",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634305/jamquest/questions/4866.jpg",
+          "diagram_description": "Same human foetus in uterus diagram as Q37.",
+          "options": {
+            "A": "III",
+            "B": "IV",
+            "C": "II",
+            "D": "I"
+          },
+          "correct_answer": "C",
+          "explanation": "II is the placenta."
+        },
+        {
+          "question_number": 39,
+          "exam_reference": "2008:Q25",
+          "question": "During ovulation, an egg is released from the",
+          "has_diagram": false,
+          "options": {
+            "A": "corpus luteum",
+            "B": "ovarian funnel",
+            "C": "Graafian follicle",
+            "D": "fallopian tube"
+          },
+          "correct_answer": "C",
+          "explanation": "The mature Graafian follicle ruptures to release the ovum (and becomes the corpus luteum)."
+        },
+        {
+          "question_number": 40,
+          "exam_reference": "2008:Q26",
+          "question": "Use the yeast population growth curve above to answer questions 40 and 41. The part labelled I represents the",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634306/jamquest/questions/4868.jpg",
+          "diagram_description": "Sigmoid population growth curve of yeast (Population vs Time) showing I (lag phase), II (acceleration/log phase), III (steady/exponential phase), and IV (stationary phase).",
+          "options": {
+            "A": "stationary phase",
+            "B": "lag phase",
+            "C": "log phase",
+            "D": "steady phase"
+          },
+          "correct_answer": "B",
+          "explanation": "I is the initial lag phase as yeast cells adapt before rapid division."
+        },
+        {
+          "question_number": 41,
+          "exam_reference": "2008:Q27",
+          "question": "The part labelled IV indicates that the yeast population has",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634307/jamquest/questions/4869.jpg",
+          "diagram_description": "Same yeast population growth curve as Q40.",
+          "options": {
+            "A": "reached its maximum size",
+            "B": "reached senescence",
+            "C": "stopped metabolizing food",
+            "D": "started dying"
+          },
+          "correct_answer": "A",
+          "explanation": "IV is the stationary phase (carrying capacity / maximum population size)."
+        },
+        {
+          "question_number": 42,
+          "exam_reference": "2009:Q25",
+          "question": "The reproductive system of a male mammal is made up of",
+          "has_diagram": false,
+          "options": {
+            "A": "claspers, prostate gland, sperm duct and vas deferens",
+            "B": "testis, prostate gland, sperm duct and vas deferens",
+            "C": "oviduct, urethra, testis and sperm duct",
+            "D": "testis, uterus, prostate gland and sperm duct"
+          },
+          "correct_answer": "B",
+          "explanation": "Option B contains only male mammalian structures (A has claspers of sharks; C/D have female oviduct/uterus)."
+        },
+        {
+          "question_number": 43,
+          "exam_reference": "2010:Q24",
+          "question": "In the male reproductive system of a mammal, sperm is stored in the",
+          "has_diagram": false,
+          "options": {
+            "A": "urethra",
+            "B": "epididymis",
+            "C": "seminiferous tubules",
+            "D": "vas deferens"
+          },
+          "correct_answer": "B",
+          "explanation": "Epididymis."
+        },
+        {
+          "question_number": 44,
+          "exam_reference": "2010:Q50",
+          "question": "The barrier between maternal and foetal blood is the",
+          "has_diagram": false,
+          "options": {
+            "A": "liver",
+            "B": "umbilical cord",
+            "C": "uterine wall",
+            "D": "placenta"
+          },
+          "correct_answer": "D",
+          "explanation": "The placental barrier prevents direct mixing of maternal and foetal blood."
+        },
+        {
+          "question_number": 45,
+          "exam_reference": "2011:Q27",
+          "question": "The type of asexual reproduction that is common to both Paramecium and protists is",
+          "has_diagram": false,
+          "options": {
+            "A": "fragmentation",
+            "B": "fission",
+            "C": "budding",
+            "D": "sporulation"
+          },
+          "correct_answer": "B",
+          "explanation": "Binary fission (book key prints D by typo while writing 'Binary fission in paramecium and protists')."
+        },
+        {
+          "question_number": 46,
+          "exam_reference": "2012:Q14",
+          "question": "In the mammalian male reproductive system, the part that serves as a passage for both urine and semen is the",
+          "has_diagram": false,
+          "options": {
+            "A": "urethra",
+            "B": "ureter",
+            "C": "bladder",
+            "D": "seminal vesicle"
+          },
+          "correct_answer": "A",
+          "explanation": "Urethra."
+        },
+        {
+          "question_number": 47,
+          "exam_reference": "2012:Q24",
+          "question": "Use the female reproductive system diagram above to answer questions 47 and 48. The developing embryo is usually contained in the part labelled",
+          "has_diagram": true,
+          "diagram_description": "Human female reproductive system showing oviduct/Fallopian tube (I), uterus (II), ovary (III), and vagina (IV).",
+          "options": {
+            "A": "IV",
+            "B": "III",
+            "C": "II",
+            "D": "I"
+          },
+          "correct_answer": "C",
+          "explanation": "II is the uterus (womb), where the embryo implants and develops."
+        },
+        {
+          "question_number": 48,
+          "exam_reference": "2012:Q25",
+          "question": "The function of the part labelled III is to",
+          "has_diagram": true,
+          "diagram_description": "Same female reproductive system diagram as Q47.",
+          "options": {
+            "A": "produce egg cells",
+            "B": "protect sperms during fertilization",
+            "C": "secrete hormones during coitus",
+            "D": "protect the developing embryo"
+          },
+          "correct_answer": "A",
+          "explanation": "III is the ovary, which produces ova (egg cells) and female sex hormones."
+        },
+        {
+          "question_number": 49,
+          "exam_reference": "2014:Q41",
+          "question": "When the adults have reached a certain degree of weakness, the process of binary fission is replaced by conjugation in",
+          "has_diagram": false,
+          "options": {
+            "A": "Paramecium",
+            "B": "Euglena",
+            "C": "Amoeba",
+            "D": "Plasmodium"
+          },
+          "correct_answer": "A",
+          "explanation": "Paramecium switches from binary fission to sexual conjugation under unfavourable conditions or after many asexual generations."
+        }
+      ]
+    },
+    {
+      "chapter": 18,
+      "title": "HOMEOSTASIS, ENDOCRINE SYSTEM, PLANT HORMONES",
+      "total_questions": 42,
+      "questions": [
+        {
+          "question_number": 1,
+          "exam_reference": "1978:Q17",
+          "question": "The hormone which tones up the muscles of a person in time of danger is from the",
+          "has_diagram": false,
+          "options": {
+            "A": "thyroid gland",
+            "B": "pancreas",
+            "C": "adrenal gland",
+            "D": "liver",
+            "E": "spleen"
+          },
+          "correct_answer": "C",
+          "explanation": "Adrenaline from the adrenal medulla prepares the body for 'fight or flight'."
+        },
+        {
+          "question_number": 2,
+          "exam_reference": "1979:Q28",
+          "question": "A gland in the human body secretes two hormones, one of which causes a disease called diabetes when there is a deficiency. Which of these organs produces the hormones?",
+          "has_diagram": false,
+          "options": {
+            "A": "Spleen",
+            "B": "Parathyroid",
+            "C": "Adrenal body",
+            "D": "Thyroid",
+            "E": "Pancreas"
+          },
+          "correct_answer": "E",
+          "explanation": "The pancreas (islets of Langerhans) secretes insulin and glucagon; insulin deficiency causes diabetes mellitus."
+        },
+        {
+          "question_number": 3,
+          "exam_reference": "1980:Q16",
+          "question": "The conversion of excess amino acids into urea occurs in the",
+          "has_diagram": false,
+          "options": {
+            "A": "kidney",
+            "B": "pancreas",
+            "C": "villi",
+            "D": "liver",
+            "E": "spleen"
+          },
+          "correct_answer": "D",
+          "explanation": "Deamination of excess amino acids into urea occurs in the liver."
+        },
+        {
+          "question_number": 4,
+          "exam_reference": "1980:Q33",
+          "question": "Which of the following hormones is produced during fright or when agitated?",
+          "has_diagram": false,
+          "options": {
+            "A": "Insulin",
+            "B": "Adrenalin",
+            "C": "Thyroxine",
+            "D": "Pituitrin",
+            "E": "Progesterone"
+          },
+          "correct_answer": "B",
+          "explanation": "Adrenalin (epinephrine)."
+        },
+        {
+          "question_number": 5,
+          "exam_reference": "1981:Q15",
+          "question": "Which of the following is NOT a function of the liver?",
+          "has_diagram": false,
+          "options": {
+            "A": "Regulation of blood sugar",
+            "B": "Storage of iron",
+            "C": "Formation of bile",
+            "D": "Breakdown of excess amino acids",
+            "E": "Excretion of urea from the blood"
+          },
+          "correct_answer": "E",
+          "explanation": "The liver produces urea, but the kidneys excrete urea from the blood."
+        },
+        {
+          "question_number": 6,
+          "exam_reference": "1985:Q25",
+          "question": "Which of the following organs regulates the amount of amino acids and glucose in the body?",
+          "has_diagram": false,
+          "options": {
+            "A": "Kidney",
+            "B": "Liver",
+            "C": "Pancreas",
+            "D": "Spleen",
+            "E": "Stomach"
+          },
+          "correct_answer": "B",
+          "explanation": "The liver regulates blood glucose (glycogenesis/glycogenolysis) and amino acids (deamination)."
+        },
+        {
+          "question_number": 7,
+          "exam_reference": "1985:Q38",
+          "question": "The mammalian endocrine system is responsible for",
+          "has_diagram": false,
+          "options": {
+            "A": "transmitting impulses",
+            "B": "regulating body temperature",
+            "C": "regulating osmotic pressure of blood",
+            "D": "chemical co-ordination",
+            "E": "the manufacture of blood"
+          },
+          "correct_answer": "D",
+          "explanation": "The endocrine system achieves chemical coordination via blood-borne hormones."
+        },
+        {
+          "question_number": 8,
+          "exam_reference": "1986:Q30",
+          "question": "Deamination occurs in the",
+          "has_diagram": false,
+          "options": {
+            "A": "kidney",
+            "B": "pancreas",
+            "C": "spleen",
+            "D": "liver"
+          },
+          "correct_answer": "D",
+          "explanation": "Liver."
+        },
+        {
+          "question_number": 9,
+          "exam_reference": "1986:Q40",
+          "question": "The hormone which regulates the amount of glucose in the blood is called",
+          "has_diagram": false,
+          "options": {
+            "A": "adrenalin",
+            "B": "auxins",
+            "C": "insulin",
+            "D": "thyroxin"
+          },
+          "correct_answer": "C",
+          "explanation": "Insulin lowers blood glucose by converting excess glucose to glycogen."
+        },
+        {
+          "question_number": 10,
+          "exam_reference": "1987:Q35",
+          "question": "A severe deficiency of thyroxin results in",
+          "has_diagram": false,
+          "options": {
+            "A": "diabetes mellitus",
+            "B": "sexual underdevelopment",
+            "C": "cretinism",
+            "D": "gigantism"
+          },
+          "correct_answer": "C",
+          "explanation": "Thyroxine deficiency in infancy/childhood causes cretinism (stunted physical and mental development)."
+        },
+        {
+          "question_number": 11,
+          "exam_reference": "1989:Q39",
+          "question": "Unlike auxins, gibberellins",
+          "has_diagram": false,
+          "options": {
+            "A": "induce the formation of adventitious roots",
+            "B": "do not affect leaf and fruit abscission",
+            "C": "cannot stimulate stem elongation",
+            "D": "are quite effective as herbicides"
+          },
+          "correct_answer": "B",
+          "explanation": "Auxins inhibit abscission and induce adventitious roots/act as herbicides in excess; gibberellins do not control abscission."
+        },
+        {
+          "question_number": 12,
+          "exam_reference": "1989:Q33",
+          "question": "Fruit enlargement can be induced by spraying young ovary with",
+          "has_diagram": false,
+          "options": {
+            "A": "cytokinin, abscisic acid and ethylene",
+            "B": "gibberellin, ethylene and abscisic acid",
+            "C": "auxin, abscisic acid and ethylene",
+            "D": "auxin, cytokinin and gibberellin"
+          },
+          "correct_answer": "D",
+          "explanation": "Auxins, cytokinins, and gibberellins are the three growth-promoting plant hormones."
+        },
+        {
+          "question_number": 13,
+          "exam_reference": "1989:Q34",
+          "question": "A fundamental similarity between nervous and hormonal systems is that both",
+          "has_diagram": false,
+          "options": {
+            "A": "involve chemical transmission",
+            "B": "have widespread effects",
+            "C": "shed chemicals into the blood stream",
+            "D": "evoke rapid responses"
+          },
+          "correct_answer": "A",
+          "explanation": "Both rely on chemical substances (neurotransmitters at synapses; hormones in blood)."
+        },
+        {
+          "question_number": 14,
+          "exam_reference": "1991:Q36",
+          "question": "A dwarf plant can be stimulated to grow to normal height by the application of",
+          "has_diagram": false,
+          "options": {
+            "A": "thyroxin",
+            "B": "gibberellin",
+            "C": "insulin",
+            "D": "kinin"
+          },
+          "correct_answer": "B",
+          "explanation": "Gibberellins strongly stimulate stem internode elongation in dwarf plant varieties."
+        },
+        {
+          "question_number": 15,
+          "exam_reference": "1993:Q31",
+          "question": "When it is cold, the blood vessels of the skin",
+          "has_diagram": false,
+          "options": {
+            "A": "dilate to increase the amount of blood flowing to the skin",
+            "B": "constrict to reduce the amount of blood flowing to the skin",
+            "C": "dilate to reduce the amount of blood flowing to the skin",
+            "D": "constrict to increase the amount of blood flowing to the skin"
+          },
+          "correct_answer": "B",
+          "explanation": "Vasoconstriction reduces blood flow near the skin surface to conserve body heat."
+        },
+        {
+          "question_number": 16,
+          "exam_reference": "1993:Q33",
+          "question": "What would happen to a man whose pancreas has been surgically removed?",
+          "has_diagram": false,
+          "options": {
+            "A": "The level of blood sugar would increase",
+            "B": "The glycogen content of the liver would increase",
+            "C": "His blood pressure would decrease",
+            "D": "His weight would increase appreciably"
+          },
+          "correct_answer": "A",
+          "explanation": "Without pancreatic insulin, glucose cannot be stored as glycogen and blood sugar rises (hyperglycaemia)."
+        },
+        {
+          "question_number": 17,
+          "exam_reference": "1994:Q6",
+          "question": "In Amoeba, osmoregulation is carried out by the",
+          "has_diagram": false,
+          "options": {
+            "A": "pseudopodium",
+            "B": "food vacuole",
+            "C": "contractile vacuole",
+            "D": "nucleus"
+          },
+          "correct_answer": "C",
+          "explanation": "Contractile vacuole."
+        },
+        {
+          "question_number": 18,
+          "exam_reference": "1995:Q27",
+          "question": "The gland directly affecting metabolic rate, growth and development is known as",
+          "has_diagram": false,
+          "options": {
+            "A": "adrenal gland",
+            "B": "thyroid gland",
+            "C": "mammary gland",
+            "D": "parathyroid gland"
+          },
+          "correct_answer": "B",
+          "explanation": "Thyroid gland (secretes thyroxine)."
+        },
+        {
+          "question_number": 19,
+          "exam_reference": "1997:Q30",
+          "question": "The substance that is responsible for apical dominance in plants is known as",
+          "has_diagram": false,
+          "options": {
+            "A": "gibberellin",
+            "B": "tannin",
+            "C": "auxin",
+            "D": "kinin"
+          },
+          "correct_answer": "C",
+          "explanation": "Auxins produced at the terminal bud inhibit lateral buds (apical dominance)."
+        },
+        {
+          "question_number": 20,
+          "exam_reference": "1998:Q15",
+          "question": "Regulation of blood sugar level takes place in the",
+          "has_diagram": false,
+          "options": {
+            "A": "pancreas",
+            "B": "ileum",
+            "C": "liver",
+            "D": "kidney"
+          },
+          "correct_answer": "C",
+          "explanation": "The liver converts glucose to glycogen and vice versa under the control of pancreatic hormones."
+        },
+        {
+          "question_number": 21,
+          "exam_reference": "1999:Q29",
+          "question": "Use the mammalian skin diagram above to answer questions 21 and 22. The part labelled III is for",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634308/jamquest/questions/4898.jpg",
+          "diagram_description": "Mammalian skin section showing nerve endings (I, IV), sweat gland (II), and subcutaneous fat layer (III).",
+          "options": {
+            "A": "protection",
+            "B": "insulation",
+            "C": "lubrication",
+            "D": "growth"
+          },
+          "correct_answer": "B",
+          "explanation": "III is the subcutaneous adipose (fat) layer for thermal insulation."
+        },
+        {
+          "question_number": 22,
+          "exam_reference": "1999:Q30",
+          "question": "The structure labelled II is known as",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634310/jamquest/questions/4899.jpg",
+          "diagram_description": "Same mammalian skin diagram as Q21.",
+          "options": {
+            "A": "sweat gland",
+            "B": "lymph vessel",
+            "C": "blood vessel",
+            "D": "nerve ending"
+          },
+          "correct_answer": "A",
+          "explanation": "II is the coiled sweat gland."
+        },
+        {
+          "question_number": 23,
+          "exam_reference": "2000:Q9",
+          "question": "In which part of the human body does the secretion of the growth hormone occur?",
+          "has_diagram": false,
+          "options": {
+            "A": "Head region",
+            "B": "Waist region",
+            "C": "Neck region",
+            "D": "Gonads"
+          },
+          "correct_answer": "A",
+          "explanation": "Growth hormone is secreted by the anterior pituitary gland at the base of the brain (head region)."
+        },
+        {
+          "question_number": 24,
+          "exam_reference": "2000:Q33",
+          "question": "Which of the following growth activities in plants is brought about by gibberellins?",
+          "has_diagram": false,
+          "options": {
+            "A": "Rapid cell division",
+            "B": "Tropic response",
+            "C": "Cell elongation",
+            "D": "Main stem elongation"
+          },
+          "correct_answer": "C",
+          "explanation": "Gibberellins promote cell elongation (and main stem elongation; book key: C)."
+        },
+        {
+          "question_number": 25,
+          "exam_reference": "2001:Q13",
+          "question": "Urea formation occurs in the",
+          "has_diagram": false,
+          "options": {
+            "A": "heart",
+            "B": "liver",
+            "C": "lung",
+            "D": "kidney"
+          },
+          "correct_answer": "B",
+          "explanation": "Liver."
+        },
+        {
+          "question_number": 26,
+          "exam_reference": "2002:Q43",
+          "question": "Use the human endocrine system diagram above to answer questions 26 and 27. The gland usually found in the position labelled I is the",
+          "has_diagram": true,
+          "diagram_description": "Human body outline showing endocrine glands: I (pituitary in head), II (thyroid in neck), III (adrenal/pancreas in abdomen), IV (gonads/testes in pelvis).",
+          "options": {
+            "A": "adrenal",
+            "B": "thyroid",
+            "C": "pancreatic",
+            "D": "pituitary"
+          },
+          "correct_answer": "D",
+          "explanation": "I is the pituitary gland in the head."
+        },
+        {
+          "question_number": 27,
+          "exam_reference": "2002:Q44",
+          "question": "A hormone secreted at IV serves to",
+          "has_diagram": true,
+          "diagram_description": "Same human endocrine system diagram as Q26.",
+          "options": {
+            "A": "facilitate the development of facial hairs",
+            "B": "raise the level of calcium ions in the blood",
+            "C": "lower blood glucose level",
+            "D": "make the body react to emergencies"
+          },
+          "correct_answer": "A",
+          "explanation": "IV represents the testes (gonads), which secrete testosterone for male secondary sexual characteristics (e.g. facial hair)."
+        },
+        {
+          "question_number": 28,
+          "exam_reference": "2003:Q23",
+          "question": "Metabolic production of urea is carried out in the",
+          "has_diagram": false,
+          "options": {
+            "A": "urinary bladder and kidney",
+            "B": "liver",
+            "C": "pancreas",
+            "D": "kidney and Malpighian tubule"
+          },
+          "correct_answer": "B",
+          "explanation": "Liver."
+        },
+        {
+          "question_number": 29,
+          "exam_reference": "2003:Q29",
+          "question": "The most important hormone that induces the ripening of fruit is",
+          "has_diagram": false,
+          "options": {
+            "A": "ethylene",
+            "B": "indole acetic acid",
+            "C": "gibberellin",
+            "D": "cytokinin"
+          },
+          "correct_answer": "A",
+          "explanation": "Ethylene (ethene) gas hastens fruit ripening."
+        },
+        {
+          "question_number": 30,
+          "exam_reference": "2004:Q30",
+          "question": "If a nursing mother is not producing enough milk, her hormonal system is probably deficient in",
+          "has_diagram": false,
+          "options": {
+            "A": "prolactin",
+            "B": "testosterone",
+            "C": "thyroxin",
+            "D": "insulin"
+          },
+          "correct_answer": "A",
+          "explanation": "Prolactin (from the anterior pituitary) stimulates milk production."
+        },
+        {
+          "question_number": 31,
+          "exam_reference": "2005:Q31",
+          "question": "Which of the following is a homeostatic response in humans?",
+          "has_diagram": false,
+          "options": {
+            "A": "Withdrawing the hand from a hot object",
+            "B": "The mouth getting watery when food is sighted",
+            "C": "Yawning owing to tiredness",
+            "D": "Shivering in a cold environment"
+          },
+          "correct_answer": "D",
+          "explanation": "Shivering generates metabolic heat to maintain constant internal body temperature (thermoregulation)."
+        },
+        {
+          "question_number": 32,
+          "exam_reference": "2006:Q29",
+          "question": "The part of the mammalian skin involved in temperature regulation is the",
+          "has_diagram": false,
+          "options": {
+            "A": "sweat gland",
+            "B": "hair papilla",
+            "C": "hair follicle",
+            "D": "sebaceous gland"
+          },
+          "correct_answer": "A",
+          "explanation": "Evaporation of sweat from sweat glands cools the body."
+        },
+        {
+          "question_number": 33,
+          "exam_reference": "2007:Q17",
+          "question": "In mammals, the organ directly on top of the kidney is the",
+          "has_diagram": false,
+          "options": {
+            "A": "thyroid gland",
+            "B": "adrenal gland",
+            "C": "pancreas",
+            "D": "prostate gland"
+          },
+          "correct_answer": "B",
+          "explanation": "Adrenal (suprarenal) glands sit directly atop the kidneys."
+        },
+        {
+          "question_number": 34,
+          "exam_reference": "2007:Q21",
+          "question": "Use the human endocrine system diagram above to answer questions 34 and 35. Insulin is produced by the endocrine organ labelled",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634311/jamquest/questions/4911.jpg",
+          "diagram_description": "Human endocrine system diagram with labels I (pituitary), II (thyroid), III (pancreas), IV (gonads).",
+          "options": {
+            "A": "IV",
+            "B": "III",
+            "C": "II",
+            "D": "I"
+          },
+          "correct_answer": "B",
+          "explanation": "III is the pancreas (islets of Langerhans)."
+        },
+        {
+          "question_number": 35,
+          "exam_reference": "2007:Q22",
+          "question": "The function of the structure labelled I is to",
+          "has_diagram": true,
+          "image_url": "https://res.cloudinary.com/q7vguib4/image/upload/v1797634312/jamquest/questions/4912.jpg",
+          "diagram_description": "Same human endocrine system diagram as Q34.",
+          "options": {
+            "A": "stimulate the development of secondary sexual characters",
+            "B": "prepare the body for any emergency",
+            "C": "maintain proper glucose concentration in the blood",
+            "D": "regulate the activities of other endocrine glands"
+          },
+          "correct_answer": "D",
+          "explanation": "I is the pituitary ('master gland'), which secretes tropic hormones regulating other endocrine glands."
+        },
+        {
+          "question_number": 36,
+          "exam_reference": "2010:Q44",
+          "question": "Thyroxine and adrenalin are examples of hormones which control",
+          "has_diagram": false,
+          "options": {
+            "A": "tongue rolling",
+            "B": "behavioural patterns",
+            "C": "colour variation",
+            "D": "blood grouping"
+          },
+          "correct_answer": "B",
+          "explanation": "Hormones such as thyroxine and adrenaline influence physiological and behavioural responses."
+        },
+        {
+          "question_number": 37,
+          "exam_reference": "2011:Q25",
+          "question": "Which of the following organs regulates the levels of water, salts, hydrogen ions and urea in the mammalian blood?",
+          "has_diagram": false,
+          "options": {
+            "A": "Bladder",
+            "B": "Colon",
+            "C": "Liver",
+            "D": "Kidney"
+          },
+          "correct_answer": "D",
+          "explanation": "Kidneys maintain osmoregulation, acid-base balance, and urea excretion."
+        },
+        {
+          "question_number": 38,
+          "exam_reference": "2012:Q26",
+          "question": "Plant growth can be artificially stimulated by the addition of",
+          "has_diagram": false,
+          "options": {
+            "A": "gibberellin",
+            "B": "kinin",
+            "C": "abscisic acid",
+            "D": "ethylene"
+          },
+          "correct_answer": "A",
+          "explanation": "Gibberellin promotes stem elongation and germination."
+        },
+        {
+          "question_number": 39,
+          "exam_reference": "2013:Q34",
+          "question": "The gland that is found just below the hypothalamus is the",
+          "has_diagram": false,
+          "options": {
+            "A": "adrenal",
+            "B": "pituitary",
+            "C": "thyroid",
+            "D": "parathyroid"
+          },
+          "correct_answer": "B",
+          "explanation": "The pituitary gland hangs directly beneath the hypothalamus via the pituitary stalk (infundibulum)."
+        },
+        {
+          "question_number": 40,
+          "exam_reference": "2013:Q35",
+          "question": "The most important plant hormone is",
+          "has_diagram": false,
+          "options": {
+            "A": "abscisic acid",
+            "B": "auxin",
+            "C": "gibberellin",
+            "D": "cytokinin"
+          },
+          "correct_answer": "B",
+          "explanation": "Auxin (principally IAA) is the most important plant growth hormone."
+        },
+        {
+          "question_number": 41,
+          "exam_reference": "2013:Q37",
+          "question": "A deficiency of anti-diuretic hormone (ADH) results in",
+          "has_diagram": false,
+          "options": {
+            "A": "drastic dehydration",
+            "B": "eliminating dehydration",
+            "C": "increasing dehydration",
+            "D": "decreasing dehydration"
+          },
+          "correct_answer": "A",
+          "explanation": "ADH deficiency causes diabetes insipidus (excessive dilute urination / diuresis), leading to drastic dehydration."
+        },
+        {
+          "question_number": 42,
+          "exam_reference": "2013:Q38",
+          "question": "Oestrogen is a hormone that is synthesized in the",
+          "has_diagram": false,
+          "options": {
+            "A": "testis",
+            "B": "anterior pituitary",
+            "C": "adrenal cortex",
+            "D": "ovaries"
+          },
+          "correct_answer": "D",
+          "explanation": "Ovaries synthesize oestrogen and progesterone."
+        }
+      ]
+    }
+  ]
+}
