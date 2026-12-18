@@ -56,7 +56,8 @@ public class GetStudyNoteLibraryQueryHandler(
                 effective.Id,
                 effective.Title,
                 effective.Status,
-                effective.UpdatedAtUtc));
+                effective.UpdatedAtUtc,
+                effective.RequestFocus));
         }
 
         foreach (var saved in savedTopics)
@@ -73,7 +74,8 @@ public class GetStudyNoteLibraryQueryHandler(
                 null,
                 published.Title,
                 published.Status,
-                published.UpdatedAt));
+                published.UpdatedAt,
+                null));
         }
 
         return items

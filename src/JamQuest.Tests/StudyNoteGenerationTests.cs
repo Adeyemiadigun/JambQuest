@@ -455,6 +455,41 @@ public sealed class ProcessStudyNoteGenerationJobTests
     }
 
     [Fact]
+    public async Task Personal_PassesNoteRequestFocusToBuildGenerationContext()
+    {
+        var personalNote = PersonalNote("focus on SI units and conversions");
+        var job = PersonalJob(personalNote.Id);
+        var harness = new PipelineHarness(job, PersonalCtx(), personalNote: personalNote);
+        harness.Ai
+            .Setup(m => m.GradeAsync(It.IsAny<StudyNoteGenerationContext>(), It.IsAny<GeneratedStudyNote>(), It.IsAny<IReadOnlyList<VideoCandidate>>(), It.IsAny<CancellationToken>()))
+            .ReturnsAsync(Grade(65, relevance: new Dictionary<string, int> { [VideoUrlA] = 70 }));
+
+        var result = await harness.Handler.Handle(new ProcessStudyNoteGenerationJobCommand(job.Id), CancellationToken.None);
+
+        result.FinalStatus.Should().Be(StudyNoteJobStatus.Completed);
+        harness.StudyNotes.Verify(
+            m => m.BuildGenerationContextAsync(Topic42, 9, 12, "focus on SI units and conversions", It.IsAny<CancellationToken>()),
+            Times.Once);
+    }
+
+    [Fact]
+    public async Task Shared_PassesNullFocusToBuildGenerationContext()
+    {
+        var job = SharedJob();
+        var harness = new PipelineHarness(job, SharedCtx());
+        harness.Ai
+            .Setup(m => m.GradeAsync(It.IsAny<StudyNoteGenerationContext>(), It.IsAny<GeneratedStudyNote>(), It.IsAny<IReadOnlyList<VideoCandidate>>(), It.IsAny<CancellationToken>()))
+            .ReturnsAsync(Grade(90));
+
+        var result = await harness.Handler.Handle(new ProcessStudyNoteGenerationJobCommand(job.Id), CancellationToken.None);
+
+        result.FinalStatus.Should().Be(StudyNoteJobStatus.Completed);
+        harness.StudyNotes.Verify(
+            m => m.BuildGenerationContextAsync(Topic42, null, 12, null, It.IsAny<CancellationToken>()),
+            Times.Once);
+    }
+
+    [Fact]
     public async Task Shared_OverlongCriticisms_AreTruncatedFromEndToFitBreakdownColumn()
     {
         var job = SharedJob();
@@ -774,9 +809,9 @@ public sealed class ProcessStudyNoteGenerationJobTests
     private static StudyNoteGenerationJob PersonalJob(int studentStudyNoteId) =>
         new(GenerationKind.Personal, Topic42, requestedByUserId: 9, studentStudyNoteId, DateTime.UtcNow);
 
-    private static StudentStudyNote PersonalNote()
+    private static StudentStudyNote PersonalNote(string? requestFocus = null)
     {
-        var note = new StudentStudyNote(userId: 9, Topic42, DateTime.UtcNow);
+        var note = new StudentStudyNote(userId: 9, Topic42, DateTime.UtcNow, requestFocus);
         EntityTestHelpers.SetId(note, 321);
         return note;
     }
@@ -788,7 +823,7 @@ public sealed class ProcessStudyNoteGenerationJobTests
         new(Topic42, 1, "Physics", "Motion", [], [], new PersonalStudyContext(55, 3, ["unit_errors"], ["A missed stem"]));
 
     private static GeneratedStudyNote Draft(string query = DefaultQuery, string content = "Motion content body") =>
-        new("Motion Basics", content, "key concepts", "v = u + at", "worked example", query, "study-note-v1");
+        new("Motion Basics", content, "key concepts", "v = u + at", "worked example", query, "study-note-v2");
 
     private static StudyNoteGrade Grade(int score, IReadOnlyList<string>? criticisms = null, IReadOnlyDictionary<string, int>? relevance = null) =>
         new(score, new Dictionary<string, int> { ["accuracy"] = score }, criticisms ?? [], relevance ?? new Dictionary<string, int>());
@@ -824,7 +859,7 @@ public sealed class ProcessStudyNoteGenerationJobTests
 
             Jobs.Setup(m => m.GetTrackedByIdAsync(job.Id, It.IsAny<CancellationToken>())).ReturnsAsync(job);
             Jobs.Setup(m => m.CountCreatedSinceAsync(It.IsAny<DateTime>(), It.IsAny<CancellationToken>())).ReturnsAsync(jobsCreatedToday);
-            StudyNotes.Setup(m => m.BuildGenerationContextAsync(Topic42, It.IsAny<int?>(), 12, It.IsAny<CancellationToken>())).ReturnsAsync(context);
+            StudyNotes.Setup(m => m.BuildGenerationContextAsync(Topic42, It.IsAny<int?>(), 12, It.IsAny<string?>(), It.IsAny<CancellationToken>())).ReturnsAsync(context);
             StudyNotes.Setup(m => m.GetTrackedByTopicIdAsync(Topic42, It.IsAny<CancellationToken>())).ReturnsAsync((StudyNote?)null);
             StudyNotes
                 .Setup(m => m.AddAsync(It.IsAny<StudyNote>(), It.IsAny<CancellationToken>()))
@@ -1496,6 +1531,107 @@ public sealed class PersonalStudyNoteApiTests
     }
 
     [Fact]
+    public async Task RequestPersonal_WithFocus_StoresTrimmedFocusOnCreatedNote()
+    {
+        var harness = new PersonalApiHarness();
+        harness.StudentNotes
+            .Setup(m => m.GetLatestForTopicAsync(StudentUser, Topic42, It.IsAny<CancellationToken>()))
+            .ReturnsAsync((StudentStudyNote?)null);
+
+        var result = await harness.RequestHandler().Handle(
+            new RequestPersonalStudyNoteCommand(StudentUser, Topic42, "  focus on unit conversions  "), CancellationToken.None);
+
+        result.Id.Should().Be(CreatedNoteId);
+        result.RequestFocus.Should().Be("focus on unit conversions");
+        harness.AddedNote.Should().NotBeNull();
+        harness.AddedNote!.RequestFocus.Should().Be("focus on unit conversions");
+        harness.Queue.Verify(
+            m => m.EnqueueAsync(GenerationKind.Personal, Topic42, StudentUser, CreatedNoteId, It.IsAny<CancellationToken>()),
+            Times.Once);
+    }
+
+    [Fact]
+    public async Task RequestPersonal_WithWhitespaceFocus_StoresNullFocus()
+    {
+        var harness = new PersonalApiHarness();
+        harness.StudentNotes
+            .Setup(m => m.GetLatestForTopicAsync(StudentUser, Topic42, It.IsAny<CancellationToken>()))
+            .ReturnsAsync((StudentStudyNote?)null);
+
+        var result = await harness.RequestHandler().Handle(
+            new RequestPersonalStudyNoteCommand(StudentUser, Topic42, "   "), CancellationToken.None);
+
+        result.RequestFocus.Should().BeNull();
+        harness.AddedNote.Should().NotBeNull();
+        harness.AddedNote!.RequestFocus.Should().BeNull();
+    }
+
+    [Fact]
+    public async Task RequestPersonal_ProcessingIdempotent_WithNewFocus_ReturnsExistingNoteUnchanged()
+    {
+        var harness = new PersonalApiHarness();
+        var note = ProcessingNote(requestFocus: "original focus on graphs");
+        SetupLatest(harness, note);
+        harness.Jobs
+            .Setup(m => m.GetByStudentStudyNoteIdAsync(NoteId, It.IsAny<CancellationToken>()))
+            .ReturnsAsync(JobFor(note, StudyNoteJobStatus.Running));
+
+        var result = await harness.RequestHandler().Handle(
+            new RequestPersonalStudyNoteCommand(StudentUser, Topic42, "replacement focus"), CancellationToken.None);
+
+        result.Id.Should().Be(NoteId);
+        result.RequestFocus.Should().Be("original focus on graphs");
+        note.RequestFocus.Should().Be("original focus on graphs");
+        harness.StudentNotes.Verify(
+            m => m.AddAsync(It.IsAny<StudentStudyNote>(), It.IsAny<CancellationToken>()), Times.Never);
+        harness.Queue.Verify(
+            m => m.EnqueueAsync(It.IsAny<string>(), It.IsAny<int>(), It.IsAny<int>(), It.IsAny<int?>(), It.IsAny<CancellationToken>()),
+            Times.Never);
+    }
+
+    [Fact]
+    public async Task RequestPersonal_ReadyWithinCooldown_WithNewFocus_ReturnsExistingNoteUnchanged()
+    {
+        var harness = new PersonalApiHarness();
+        var note = ReadyNote(
+            createdAtUtc: DateTime.UtcNow.AddHours(-2),
+            completedAtUtc: DateTime.UtcNow.AddHours(-1),
+            requestFocus: "original focus on graphs");
+        SetupLatest(harness, note);
+
+        var result = await harness.RequestHandler().Handle(
+            new RequestPersonalStudyNoteCommand(StudentUser, Topic42, "replacement focus"), CancellationToken.None);
+
+        result.Id.Should().Be(NoteId);
+        result.Status.Should().Be(StudentStudyNoteStatus.Ready);
+        result.RequestFocus.Should().Be("original focus on graphs");
+        note.RequestFocus.Should().Be("original focus on graphs");
+        harness.StudentNotes.Verify(
+            m => m.AddAsync(It.IsAny<StudentStudyNote>(), It.IsAny<CancellationToken>()), Times.Never);
+        harness.Queue.Verify(
+            m => m.EnqueueAsync(It.IsAny<string>(), It.IsAny<int>(), It.IsAny<int>(), It.IsAny<int?>(), It.IsAny<CancellationToken>()),
+            Times.Never);
+    }
+
+    [Fact]
+    public void StudentStudyNote_OverlongRequestFocus_ThrowsArgumentException()
+    {
+        Action act = () => _ = new StudentStudyNote(StudentUser, Topic42, DateTime.UtcNow, new string('x', 501));
+
+        act.Should().Throw<ArgumentException>();
+    }
+
+    [Fact]
+    public void RequestPersonalValidator_RejectsFocusLongerThan500()
+    {
+        var validator = new RequestPersonalStudyNoteCommandValidator();
+
+        validator.Validate(new RequestPersonalStudyNoteCommand(StudentUser, Topic42, null)).IsValid.Should().BeTrue();
+        validator.Validate(new RequestPersonalStudyNoteCommand(StudentUser, Topic42, new string('x', 500))).IsValid.Should().BeTrue();
+        validator.Validate(new RequestPersonalStudyNoteCommand(StudentUser, Topic42, new string('x', 501))).IsValid.Should().BeFalse();
+    }
+
+    [Fact]
     public async Task RequestPersonal_QueueDedupesToDifferentNote_FailsDuplicateAndReturnsExistingNote()
     {
         var harness = new PersonalApiHarness();
@@ -1847,7 +1983,7 @@ public sealed class PersonalStudyNoteApiTests
         var topic = new Topic(1, "Motion", 1);
         EntityTestHelpers.SetId(topic, Topic42);
         EntityTestHelpers.SetPrivateProperty(topic, nameof(Topic.Subject), subject);
-        var personal = ReadyNote(id: NoteId, createdAtUtc: personalUpdated.AddHours(-1), completedAtUtc: personalUpdated);
+        var personal = ReadyNote(id: NoteId, createdAtUtc: personalUpdated.AddHours(-1), completedAtUtc: personalUpdated, requestFocus: "focus on graph slopes");
         EntityTestHelpers.SetPrivateProperty(personal, nameof(StudentStudyNote.Topic), topic);
 
         harness.StudentNotes
@@ -1893,6 +2029,7 @@ public sealed class PersonalStudyNoteApiTests
         result[0].Title.Should().Be("Optics Basics");
         result[0].Status.Should().Be(StudyNoteStatus.Published);
         result[0].UpdatedAtUtc.Should().Be(savedUpdated);
+        result[0].RequestFocus.Should().BeNull();
 
         result[1].Kind.Should().Be("personal");
         result[1].TopicId.Should().Be(Topic42);
@@ -1902,6 +2039,7 @@ public sealed class PersonalStudyNoteApiTests
         result[1].Title.Should().Be("Motion Basics");
         result[1].Status.Should().Be(StudentStudyNoteStatus.Ready);
         result[1].UpdatedAtUtc.Should().Be(personalUpdated);
+        result[1].RequestFocus.Should().Be("focus on graph slopes");
     }
 
     [Fact]
@@ -1988,17 +2126,17 @@ public sealed class PersonalStudyNoteApiTests
             .Setup(m => m.GetTrackedByIdAsync(note.Id, It.IsAny<CancellationToken>()))
             .ReturnsAsync(note);
 
-    private static StudentStudyNote ProcessingNote(int id = NoteId, DateTime? createdAtUtc = null)
+    private static StudentStudyNote ProcessingNote(int id = NoteId, DateTime? createdAtUtc = null, string? requestFocus = null)
     {
-        var note = new StudentStudyNote(StudentUser, Topic42, createdAtUtc ?? DateTime.UtcNow);
+        var note = new StudentStudyNote(StudentUser, Topic42, createdAtUtc ?? DateTime.UtcNow, requestFocus);
         EntityTestHelpers.SetId(note, id);
         return note;
     }
 
-    private static StudentStudyNote ReadyNote(int id = NoteId, DateTime createdAtUtc = default, DateTime completedAtUtc = default)
+    private static StudentStudyNote ReadyNote(int id = NoteId, DateTime createdAtUtc = default, DateTime completedAtUtc = default, string? requestFocus = null)
     {
         var created = createdAtUtc == default ? DateTime.UtcNow.AddHours(-2) : createdAtUtc;
-        var note = ProcessingNote(id, created);
+        var note = ProcessingNote(id, created, requestFocus);
         note.Complete(
             "Motion Basics",
             "Motion content body",
@@ -2010,7 +2148,7 @@ public sealed class PersonalStudyNoteApiTests
             suggestedSearchQuery: "Physics Motion JAMB explained",
             grade: 80,
             breakdownJson: "{}",
-            promptVersion: "study-note-personal-v1",
+            promptVersion: "study-note-personal-v2",
             generatorModel: "gen-model",
             verifierModel: "ver-model",
             utcNow: completedAtUtc == default ? created : completedAtUtc);

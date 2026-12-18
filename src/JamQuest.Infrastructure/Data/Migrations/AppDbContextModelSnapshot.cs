@@ -16,7 +16,7 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
     // If you encounter a merge conflict in the line below, it means you need to
     // discard one of the migration branches and recreate its migrations on top of
     // the other branch. See https://aka.ms/efcore-docs-migrations-conflicts for more info.
-    public override string LastMigrationId => "20261212171840_AddAiStudyNotes";
+    public override string LastMigrationId => "20261214110925_AddStudentStudyNoteRequestFocus";
 
     protected override void BuildModel(ModelBuilder modelBuilder)
     {
@@ -625,6 +625,10 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
                 b.Property<string>("PromptVersion")
                     .HasMaxLength(50)
                     .HasColumnType("character varying(50)");
+
+                b.Property<string>("RequestFocus")
+                    .HasMaxLength(500)
+                    .HasColumnType("character varying(500)");
 
                 b.Property<string>("Status")
                     .IsRequired()

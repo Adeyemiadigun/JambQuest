@@ -46,6 +46,6 @@
     "MaxPersonalGenerationsPerDayPerStudent": 5,
     "MaxGenerationsPerDay": 200,
     "MaxYouTubeSearchesPerDay": 100,
-    "SampleQuestionCount": 12
+    "SampleQuestionCount": 20
   }
 }

@@ -2,7 +2,10 @@ using JamQuest.Application.Options;
 
 namespace JamQuest.Application.Features.StudyNotes.Commands;
 
-public record RequestPersonalStudyNoteCommand(int UserId, int TopicId) : IRequest<StudentStudyNoteDto>;
+/// <summary>Optional JSON body for <c>POST topic/{topicId}/request-personal</c>.</summary>
+public record RequestPersonalStudyNoteRequest(string? FocusText);
+
+public record RequestPersonalStudyNoteCommand(int UserId, int TopicId, string? FocusText = null) : IRequest<StudentStudyNoteDto>;
 
 public class RequestPersonalStudyNoteCommandValidator : AbstractValidator<RequestPersonalStudyNoteCommand>
 {
@@ -10,6 +13,7 @@ public class RequestPersonalStudyNoteCommandValidator : AbstractValidator<Reques
     {
         RuleFor(x => x.UserId).GreaterThan(0).WithMessage("Valid user is required.");
         RuleFor(x => x.TopicId).GreaterThan(0).WithMessage("Valid topic is required.");
+        RuleFor(x => x.FocusText).MaximumLength(500);
     }
 }
 
@@ -91,7 +95,8 @@ public class RequestPersonalStudyNoteCommandHandler(
                 "The daily AI study-note generation limit has been reached. Try again tomorrow.");
         }
 
-        var note = new StudentStudyNote(command.UserId, command.TopicId, utcNow);
+        var focusText = string.IsNullOrWhiteSpace(command.FocusText) ? null : command.FocusText.Trim();
+        var note = new StudentStudyNote(command.UserId, command.TopicId, utcNow, focusText);
         await studentStudyNoteRepository.AddAsync(note, ct);
         await unitOfWork.CommitAsync(ct);
 

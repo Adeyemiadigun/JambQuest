@@ -75,6 +75,7 @@ internal sealed class StudyNoteRepository : Repository<StudyNote>, IStudyNoteRep
         int topicId,
         int? userId,
         int sampleCount,
+        string? focusText = null,
         CancellationToken ct = default)
     {
         var topic = await Db.Topics
@@ -151,7 +152,8 @@ internal sealed class StudyNoteRepository : Repository<StudyNote>, IStudyNoteRep
                 bestScore,
                 attemptsInTopic,
                 topErrorCategories,
-                missedStems.Select(TrimStem).ToList());
+                missedStems.Select(TrimStem).ToList(),
+                focusText);
         }
 
         return new StudyNoteGenerationContext(

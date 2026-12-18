@@ -426,6 +426,7 @@ export interface StudentStudyNoteDto {
   errorMessage: string | null;
   createdAtUtc: string;
   completedAtUtc: string | null;
+  requestFocus?: string | null;
 }
 
 export interface StudyNoteJobDto {
@@ -466,6 +467,7 @@ export interface RevisionLibraryItemDto {
   title: string;
   status: string;
   updatedAtUtc: string;
+  requestFocus?: string | null;
 }
 
 export type StudyNoteReviewAction = "approve" | "reject";

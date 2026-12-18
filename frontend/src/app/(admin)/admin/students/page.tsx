@@ -259,7 +259,7 @@ export default function AdminStudentsPage() {
                     tickLine={false}
                   />
                   <Tooltip contentStyle={CHART_TOOLTIP_STYLE} />
-                  <Legend iconType="circle" wrapperStyle={{ fontSize: 11 }} />
+                  <Legend iconType="circle" iconSize={10} wrapperStyle={{ fontSize: 11 }} />
                   <Bar
                     dataKey="attemptingStudents"
                     name="Students"
@@ -274,7 +274,7 @@ export default function AdminStudentsPage() {
       ) : null}
 
       {/* Roster controls */}
-      <div className="flex flex-col gap-3 border-y border-[var(--color-border-hairline)] py-3 lg:flex-row lg:items-center lg:justify-between">
+      <div className="flex min-w-0 flex-col gap-3 border-y border-[var(--color-border-hairline)] py-3 lg:flex-row lg:items-center lg:justify-between">
         <FluidTabs
           items={STATUS_TABS}
           value={status}
@@ -384,15 +384,16 @@ export default function AdminStudentsPage() {
             ))}
           </div>
 
-          <div className="flex flex-wrap items-center justify-between gap-3">
-            <p className="font-mono-tabular text-xs text-[var(--color-text-muted)]">
+          <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between sm:gap-3">
+            <p className="w-full font-mono-tabular text-xs text-[var(--color-text-muted)] sm:w-auto">
               Page {roster?.page ?? 1} of {roster?.totalPages || 1} ·{" "}
               {roster?.totalCount ?? 0} student
               {(roster?.totalCount ?? 0) === 1 ? "" : "s"}
             </p>
-            <div className="flex items-center gap-2">
+            <div className="flex w-full items-center justify-between gap-2 sm:w-auto sm:justify-end">
               <Button
                 variant="ghost"
+                className="flex-1 sm:flex-none"
                 onClick={() => setPage((current) => Math.max(1, current - 1))}
                 disabled={page <= 1 || rosterQuery.isFetching}
               >
@@ -401,6 +402,7 @@ export default function AdminStudentsPage() {
               </Button>
               <Button
                 variant="ghost"
+                className="flex-1 sm:flex-none"
                 onClick={() => setPage((current) => current + 1)}
                 disabled={
                   !roster || page >= roster.totalPages || rosterQuery.isFetching
@@ -682,7 +684,7 @@ function StatusPill({ status }: { status: string }) {
   return (
     <span
       className={cn(
-        "inline-flex items-center rounded-[3px] border px-1.5 py-0.5 text-[10px] font-medium uppercase tracking-[0.08em]",
+        "inline-flex shrink-0 items-center whitespace-nowrap rounded-[3px] border px-1.5 py-0.5 text-[10px] font-medium uppercase tracking-[0.08em]",
         STATUS_STYLES[status] ?? STATUS_STYLES.dormant
       )}
     >
@@ -753,7 +755,7 @@ function RosterCard({
         </p>
         <StatusPill status={row.status} />
       </div>
-      <div className="mt-2 grid grid-cols-3 gap-2 font-mono-tabular text-[11px] text-[var(--color-text-muted)]">
+      <div className="mt-2 flex flex-wrap gap-x-4 gap-y-1 font-mono-tabular text-[11px] text-[var(--color-text-muted)]">
         <span>Seen {formatSeen(row.lastActiveAt)}</span>
         <span>{row.attemptCount} attempts</span>
         <span>{formatMinutes(row.studyMinutes)}</span>

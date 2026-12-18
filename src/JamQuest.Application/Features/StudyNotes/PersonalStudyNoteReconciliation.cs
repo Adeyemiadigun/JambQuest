@@ -23,7 +23,8 @@ internal static class StudentStudyNoteDtoMapper
         note.AiGrade,
         note.ErrorMessage,
         note.CreatedAtUtc,
-        note.CompletedAtUtc);
+        note.CompletedAtUtc,
+        note.RequestFocus);
 }
 
 /// <summary>

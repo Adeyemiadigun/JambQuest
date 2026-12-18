@@ -130,6 +130,50 @@ describe("AdminStudentsPage student detail", () => {
     api.getSummary.mockResolvedValue(summaryPayload);
   });
 
+  it("pins the mobile layout classes on FluidTabs, pagination, roster card and status pill", async () => {
+    renderPage();
+
+    await screen.findAllByText("student@example.com");
+
+    const tablist = screen.getByRole("tablist", {
+      name: /Filter students by activity/i,
+    });
+    const tablistClasses = tablist.className.split(/\s+/);
+    expect(tablistClasses).toContain("w-full");
+    expect(tablistClasses).toContain("min-w-0");
+    expect(tablistClasses).toContain("max-w-full");
+
+    const previous = screen.getByRole("button", { name: /previous/i });
+    const paginationRow = previous.parentElement;
+    if (!paginationRow) throw new Error("pagination button row did not render");
+    const paginationClasses = paginationRow.className.split(/\s+/);
+    expect(paginationClasses).toContain("w-full");
+    expect(paginationClasses).toContain("sm:w-auto");
+    expect(paginationClasses).toContain("sm:justify-end");
+    const previousClasses = previous.className.split(/\s+/);
+    expect(previousClasses).toContain("flex-1");
+    expect(previousClasses).toContain("sm:flex-none");
+
+    const metaRow = screen.getByText("2 attempts").parentElement;
+    if (!metaRow) throw new Error("roster card meta row did not render");
+    const metaClasses = metaRow.className.split(/\s+/);
+    expect(metaClasses).toContain("flex-wrap");
+    expect(metaClasses).toContain("gap-x-4");
+    expect(metaClasses).not.toContain("grid-cols-3");
+
+    // The FluidTabs strip also renders an "Active" label span; the status
+    // pills are the uppercase spans.
+    const pills = screen
+      .getAllByText("Active")
+      .filter((el) => el.className.split(/\s+/).includes("uppercase"));
+    expect(pills.length).toBeGreaterThan(0);
+    for (const pill of pills) {
+      const pillClasses = pill.className.split(/\s+/);
+      expect(pillClasses).toContain("shrink-0");
+      expect(pillClasses).toContain("whitespace-nowrap");
+    }
+  });
+
   it("opens a student detail whose scoreTrend is a bare array without crashing", async () => {
     renderPage();
 

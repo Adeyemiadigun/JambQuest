@@ -148,6 +148,11 @@ export default function RevisionPage() {
                         <span className="block text-xs text-[var(--color-text-muted)]">
                           {itemMeta(item)}
                         </span>
+                        {item.requestFocus ? (
+                          <span className="block truncate text-xs text-[var(--color-text-muted)]">
+                            Focus: {item.requestFocus}
+                          </span>
+                        ) : null}
                         {item.status === "failed" ? (
                           <span className="block text-xs leading-relaxed text-[var(--color-status-fail)]">
                             This version could not be generated. Request a new

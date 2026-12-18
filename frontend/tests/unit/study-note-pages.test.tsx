@@ -323,6 +323,129 @@ describe("TopicStudyNotePage", () => {
     expect(screen.getByRole("alert")).toHaveTextContent(/Could not save this note\./);
   });
 
+  it("hides Save and shows the revision link immediately when a ready personal version exists in the library", async () => {
+    api.getLibrary.mockResolvedValue([
+      {
+        kind: "personal",
+        topicId: 21,
+        topicName: "Projectile Motion",
+        subjectName: "Physics",
+        noteId: 5,
+        title: "My projectile notes",
+        status: "ready",
+        updatedAtUtc: "2026-12-13T10:05:00Z",
+        requestFocus: null,
+      },
+    ]);
+
+    renderPage();
+    await screen.findByText("Projectile Motion");
+
+    const link = await screen.findByRole("link", { name: /revision library/i });
+    expect(link).toHaveAttribute("href", "/revision");
+    expect(screen.queryByRole("button", { name: /save note/i })).not.toBeInTheDocument();
+    expect(screen.queryByRole("button", { name: /^saved$/i })).not.toBeInTheDocument();
+    expect(screen.queryByRole("button", { name: /make my version/i })).not.toBeInTheDocument();
+    expect(api.getMineById).not.toHaveBeenCalled();
+  });
+
+  it("resumes polling on load when a processing personal version exists in the library", async () => {
+    api.getLibrary.mockResolvedValue([
+      {
+        kind: "personal",
+        topicId: 21,
+        topicName: "Projectile Motion",
+        subjectName: "Physics",
+        noteId: 7,
+        title: "My projectile notes",
+        status: "processing",
+        updatedAtUtc: "2026-12-13T10:05:00Z",
+        requestFocus: null,
+      },
+    ]);
+    api.getMineById.mockResolvedValue(personalNote({ id: 7, status: "processing" }));
+
+    renderPage();
+    await screen.findByText("Projectile Motion");
+
+    expect(await screen.findByText(/Preparing your version/i)).toBeInTheDocument();
+    await waitFor(() => expect(api.getMineById).toHaveBeenCalledWith(7));
+    expect(screen.getByRole("button", { name: /preparing/i })).toBeDisabled();
+    expect(
+      screen.queryByLabelText(/What should your version focus on/i)
+    ).not.toBeInTheDocument();
+  });
+
+  it("starts idle with the focus field when the library personal version failed", async () => {
+    api.getLibrary.mockResolvedValue([
+      {
+        kind: "personal",
+        topicId: 21,
+        topicName: "Projectile Motion",
+        subjectName: "Physics",
+        noteId: 5,
+        title: "My projectile notes",
+        status: "failed",
+        updatedAtUtc: "2026-12-13T10:05:00Z",
+        requestFocus: null,
+      },
+    ]);
+
+    renderPage();
+    await screen.findByText("Projectile Motion");
+
+    expect(
+      await screen.findByLabelText(/What should your version focus on\? \(optional\)/i)
+    ).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: /make my version/i })).toBeEnabled();
+    expect(screen.queryByRole("link", { name: /revision library/i })).not.toBeInTheDocument();
+    expect(api.getMineById).not.toHaveBeenCalled();
+  });
+
+  it("submits the trimmed focus text with the personal request and counts characters live", async () => {
+    renderPage();
+    await screen.findByText("Projectile Motion");
+
+    const textarea = await screen.findByLabelText(
+      /What should your version focus on\? \(optional\)/i
+    );
+    expect(textarea).toHaveAttribute(
+      "placeholder",
+      "e.g. More practice on vernier calliper readings; less on SI units"
+    );
+    expect((textarea as HTMLTextAreaElement).maxLength).toBe(500);
+
+    fireEvent.change(textarea, { target: { value: "  vernier calliper readings  " } });
+    expect(screen.getByText("29/500")).toBeInTheDocument();
+
+    fireEvent.click(screen.getByRole("button", { name: /make my version/i }));
+
+    await waitFor(() =>
+      expect(api.requestPersonal).toHaveBeenCalledWith(21, "vernier calliper readings")
+    );
+  });
+
+  it("retains the focus text when the personal request is rejected", async () => {
+    api.requestPersonal.mockRejectedValue(
+      new ApiError({ status: 429, title: "Too Many Requests", detail: "You can request another version in 23 hours." })
+    );
+
+    renderPage();
+    await screen.findByText("Projectile Motion");
+
+    const textarea = await screen.findByLabelText(
+      /What should your version focus on\? \(optional\)/i
+    );
+    fireEvent.change(textarea, { target: { value: "vernier calliper readings" } });
+    fireEvent.click(screen.getByRole("button", { name: /make my version/i }));
+
+    expect(await screen.findByText(/You can request another version in 23 hours\./)).toBeInTheDocument();
+    expect(
+      screen.getByLabelText(/What should your version focus on\? \(optional\)/i)
+    ).toHaveValue("vernier calliper readings");
+    expect(screen.getByRole("button", { name: /make my version/i })).toBeEnabled();
+  });
+
   it("invalidates the library query after a successful save so the toggle refetches", async () => {
     const savedItem = {
       kind: "saved",
@@ -640,6 +763,18 @@ describe("RevisionPage", () => {
     } finally {
       vi.useRealTimers();
     }
+  });
+
+  it("shows the requested focus line for a personal item with a focus", async () => {
+    api.getLibrary.mockResolvedValue([
+      libraryItem({ requestFocus: "More practice on vernier calliper readings" }),
+    ]);
+
+    renderRevisionPage();
+
+    expect(
+      await screen.findByText(/Focus: More practice on vernier calliper readings/)
+    ).toBeInTheDocument();
   });
 
   it("polls the library while an item is processing and stops once it is ready", async () => {
