@@ -6,6 +6,7 @@ import { useMutation, useQueryClient } from "@tanstack/react-query";
 import {
   ArrowLeft,
   ArrowRight,
+  Calculator,
   Clock,
   Eraser,
   Flag,
@@ -18,6 +19,7 @@ import {
   saveReviewSnapshot,
   useExamStore,
 } from "@/stores/exam-store";
+import { useCalculatorStore } from "@/stores/calculator-store";
 import { cn, formatDurationSeconds } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
 import { DoubleBezel } from "@/components/shared/surfaces";
@@ -27,6 +29,7 @@ import {
 } from "@/components/shared/motion";
 import { ErrorState, SkeletonBlock } from "@/components/shared/states";
 import { DiagramLightbox } from "@/components/exam/diagram-lightbox";
+import { ExamCalculator } from "@/components/exam/calculator";
 import { NavigatorGridContent } from "@/components/exam/navigator-grid";
 
 export default function ExamRunnerPage() {
@@ -56,8 +59,12 @@ export default function ExamRunnerPage() {
   const [mobileGridOpen, setMobileGridOpen] = useState(false);
   const [submitModalOpen, setSubmitModalOpen] = useState(false);
   const [offlineSubmitHold, setOfflineSubmitHold] = useState(false);
+  const [calculatorOpen, setCalculatorOpen] = useState(false);
   const [remainingSeconds, setRemainingSeconds] = useState<number | null>(null);
   const autoSubmittedRef = useRef(false);
+
+  const bindCalculator = useCalculatorStore((s) => s.bindAttempt);
+  const clearCalculatorStore = useCalculatorStore((s) => s.clearCalculator);
 
   // Hydrate from sessionStorage or fetch all paginated questions from backend.
   useEffect(() => {
@@ -110,6 +117,13 @@ export default function ExamRunnerPage() {
     };
   }, [attemptId, initializeExam, restoreFromSession]);
 
+  // Bind the attempt-scoped calculator so its expression/history survives
+  // reloads mid-exam (sessionStorage backed in the store).
+  useEffect(() => {
+    if (!Number.isFinite(attemptId) || attemptId <= 0) return;
+    bindCalculator(attemptId);
+  }, [attemptId, bindCalculator]);
+
   // Pause/resume per-question dwell timer when tab visibility changes.
   useEffect(() => {
     function onVisibilityChange() {
@@ -157,6 +171,7 @@ export default function ExamRunnerPage() {
       });
 
       clearExam(attemptId);
+      clearCalculatorStore(attemptId);
       queryClient.invalidateQueries({ queryKey: ["dashboard"] });
       queryClient.invalidateQueries({ queryKey: ["attempts", "history"] });
       queryClient.invalidateQueries({ queryKey: ["mistakes"] });
@@ -210,6 +225,9 @@ export default function ExamRunnerPage() {
   useEffect(() => {
     if (!activeQuestion) return;
     function onKeyDown(e: KeyboardEvent) {
+      // The calculator owns the keyboard while open so its number/operator
+      // keys don't collide with exam shortcuts.
+      if (calculatorOpen) return;
       const target = e.target as HTMLElement | null;
       if (
         target &&
@@ -247,7 +265,15 @@ export default function ExamRunnerPage() {
 
     window.addEventListener("keydown", onKeyDown);
     return () => window.removeEventListener("keydown", onKeyDown);
-  }, [activeIndex, activeQuestion, goToQuestion, selectOption, submitModalOpen, toggleFlag]);
+  }, [
+    activeIndex,
+    activeQuestion,
+    calculatorOpen,
+    goToQuestion,
+    selectOption,
+    submitModalOpen,
+    toggleFlag,
+  ]);
 
   // Subject tab ranges for 180-question UTME Mocks.
   const mockSubjectTabs = useMemo(() => {
@@ -337,6 +363,20 @@ export default function ExamRunnerPage() {
             >
               <SquaresFour size={16} weight="regular" />
               Grid
+            </Button>
+            <Button
+              type="button"
+              size="sm"
+              onClick={() => setCalculatorOpen((prev) => !prev)}
+              aria-label={calculatorOpen ? "Hide calculator" : "Open calculator"}
+              className="relative"
+            >
+              <Calculator size={16} weight="regular" />
+              {calculatorOpen && (
+                <span className="absolute -top-1 -right-1 flex h-2 w-2 items-center justify-center rounded-full bg-[var(--color-accent)] p-[1px]">
+                  <span className="flex h-[6px] w-[6px] rounded-full bg-white" />
+                </span>
+              )}
             </Button>
             <Button
               type="button"
@@ -651,6 +691,12 @@ export default function ExamRunnerPage() {
           </div>
         </div>
       ) : null}
+
+      {/* In-exam calculator (bottom sheet mobile / floating panel desktop) */}
+      <ExamCalculator
+        open={calculatorOpen}
+        onClose={() => setCalculatorOpen(false)}
+      />
     </div>
   );
 }
