@@ -57,7 +57,13 @@ const KEYBOARD_TOKENS: Record<string, string> = {
   "(": "(", ")": ")", "%": "%",
 };
 
-function CalculatorPanelContent({ onClose }: { onClose: () => void }) {
+function CalculatorPanelContent({
+  onClose,
+  className,
+}: {
+  onClose: () => void;
+  className?: string;
+}) {
   const expression = useCalculatorStore((s) => s.expression);
   const history = useCalculatorStore((s) => s.history);
   const lastError = useCalculatorStore((s) => s.lastError);
@@ -103,12 +109,16 @@ function CalculatorPanelContent({ onClose }: { onClose: () => void }) {
   };
 
   return (
-    <div role="group" aria-label="Calculator" className="flex h-full flex-col">
+    <div
+      role="group"
+      aria-label="Calculator"
+      className={cn("flex flex-col", className ?? "h-full")}
+    >
       {/* Display */}
-      <div className="rounded-[var(--radius-control)] border border-[var(--color-border-hairline)] bg-[var(--color-surface-canvas)] px-3.5 py-2.5">
+      <div className="shrink-0 rounded-[var(--radius-control)] border border-[var(--color-border-hairline)] bg-[var(--color-surface-canvas)] px-4 py-2">
         <div
           aria-live="polite"
-          className="min-h-[2.25rem] break-all text-right font-mono-tabular text-xl sm:text-2xl font-medium leading-snug text-[var(--color-text-primary)]"
+          className="min-h-[2rem] break-all text-right font-mono-tabular text-xl font-medium leading-snug text-[var(--color-text-primary)] sm:text-2xl"
         >
           {expression === "" ? (
             <span className="text-[var(--color-text-muted)]">0</span>
@@ -123,30 +133,31 @@ function CalculatorPanelContent({ onClose }: { onClose: () => void }) {
         ) : null}
       </div>
 
-      {/* Attempt-scoped history */}
-      <div className="mt-3 flex min-h-[3.5rem] flex-1 flex-col overflow-hidden">
-        <div className="flex items-center justify-between px-0.5 pb-1.5">
-          <span className="text-[11px] font-medium uppercase tracking-[0.08em] text-[var(--color-text-muted)]">
+      {/* Attempt-scoped history — flex-1 with min-h-0 so it absorbs spare
+          height and shrinks (scrolls) instead of pushing the keypad off-screen. */}
+      <div className="mt-3 flex min-h-0 flex-1 flex-col overflow-hidden">
+        <div className="flex shrink-0 items-center justify-between">
+          <span className="text-xs font-medium text-[var(--color-text-muted)]">
             History · this attempt
           </span>
           {history.length > 0 ? (
             <button
               type="button"
               onClick={clearHistory}
-              className="text-[11px] font-medium text-[var(--color-text-muted)] underline-offset-2 hover:text-[var(--color-status-fail)] hover:underline"
+              className="inline-flex h-11 items-center px-1 text-xs font-medium text-[var(--color-text-muted)] underline-offset-2 hover:text-[var(--color-status-fail)] hover:underline"
             >
               Clear history
             </button>
           ) : null}
         </div>
         {history.length === 0 ? (
-          <p className="flex-1 rounded-[var(--radius-control)] border border-dashed border-[var(--color-border-hairline)] px-3 py-2 text-center text-xs leading-relaxed text-[var(--color-text-muted)]">
-            Calculations you run during this paper appear here.
+          <p className="flex min-h-0 flex-1 items-center justify-center overflow-y-auto overscroll-contain rounded-[var(--radius-control)] border border-dashed border-[var(--color-border-hairline)] px-3 py-2 text-center text-xs leading-relaxed text-[var(--color-text-muted)]">
+            Calculations from this paper appear here.
           </p>
         ) : (
           <ul
             aria-label="Calculation history"
-            className="flex-1 space-y-1.5 overflow-y-auto pr-0.5"
+            className="min-h-0 flex-1 space-y-2 overflow-y-auto overscroll-contain pr-1"
           >
             {history.map((entry) => (
               <li key={entry.id}>
@@ -154,7 +165,7 @@ function CalculatorPanelContent({ onClose }: { onClose: () => void }) {
                   type="button"
                   onClick={() => useHistoryResult(entry.id)}
                   title="Tap to reuse this result"
-                  className="flex w-full items-baseline justify-between gap-2 rounded-[var(--radius-keycap)] border border-[var(--color-border-hairline)] bg-[var(--color-surface-elevated)] px-2.5 py-1.5 text-left transition-[border-color,background-color] duration-150 hover:border-[var(--color-accent)] hover:bg-[var(--color-accent-tint)]"
+                  className="flex min-h-[44px] w-full items-center justify-between gap-2 rounded-[var(--radius-keycap)] border border-[var(--color-border-hairline)] bg-[var(--color-surface-elevated)] px-3 py-2 text-left transition-[border-color,background-color] duration-150 hover:border-[var(--color-accent)] hover:bg-[var(--color-accent-tint)]"
                 >
                   <span className="truncate font-mono-tabular text-xs text-[var(--color-text-muted)]">
                     {entry.expression}
@@ -169,7 +180,7 @@ function CalculatorPanelContent({ onClose }: { onClose: () => void }) {
         )}
       </div>
 
-      {/* Keypad — min-h 48px thumb targets */}
+      {/* Keypad — 44px+ thumb targets (48px on wider phones/tablets) */}
       <div className="mt-3 grid shrink-0 grid-cols-4 gap-2">
         {KEYS.map((key) => (
           <button
@@ -178,7 +189,7 @@ function CalculatorPanelContent({ onClose }: { onClose: () => void }) {
             onClick={() => onKey(key)}
             aria-label={key.ariaLabel ?? key.label}
             className={cn(
-              "flex min-h-[48px] items-center justify-center rounded-[var(--radius-keycap)] border font-mono-tabular text-lg font-medium transition-[background-color,border-color,transform] duration-150 active:scale-[0.97]",
+              "flex min-h-[44px] items-center justify-center rounded-[var(--radius-keycap)] border px-2 font-mono-tabular text-lg font-medium transition-[background-color,border-color,transform] duration-150 active:scale-[0.97] sm:min-h-[48px]",
               key.variant === "accent"
                 ? "border-[var(--color-accent)] bg-[var(--color-accent)] text-white hover:border-[var(--color-accent-ink)]"
                 : key.variant === "muted"
@@ -211,16 +222,16 @@ export function ExamCalculator({
 
   return (
     <>
-      {/* Mobile (< lg): bottom sheet — capped at a generous fraction of the
-          viewport so the history list scrolls internally while the keypad
-          stays anchored at the bottom. */}
+      {/* Mobile (< lg): bottom sheet. Flex column so the header no longer
+          consumes height from the panel; history scrolls inside and the
+          keypad stays anchored at the bottom. */}
       <BottomSheetMotion
         open={open}
         onClose={onClose}
         ariaLabel="Calculator"
-        className="h-[88dvh] lg:hidden"
+        className="flex h-[min(88dvh,640px)] flex-col overflow-y-auto lg:hidden"
       >
-        <div className="mb-2 flex items-center justify-between">
+        <div className="mb-2 flex shrink-0 items-center justify-between">
           <h2 className="font-display text-lg font-medium text-[var(--color-text-primary)]">
             Calculator
           </h2>
@@ -233,7 +244,7 @@ export function ExamCalculator({
             <X size={18} weight="regular" />
           </button>
         </div>
-        <CalculatorPanelContent onClose={onClose} />
+        <CalculatorPanelContent onClose={onClose} className="min-h-0 flex-1" />
       </BottomSheetMotion>
 
       {/* Desktop (>= lg): floating panel anchored bottom-left, clear of the
@@ -241,9 +252,9 @@ export function ExamCalculator({
       <div
         role="dialog"
         aria-label="Calculator"
-        className="fixed bottom-[84px] left-4 z-40 hidden w-[340px] rounded-[var(--radius-shell)] border border-[var(--color-border-hairline)] bg-[var(--color-surface-elevated)] p-4 shadow-[var(--shadow-floating)] lg:block"
+        className="fixed bottom-[84px] left-4 z-40 hidden w-[340px] flex-col overflow-y-auto rounded-[var(--radius-shell)] border border-[var(--color-border-hairline)] bg-[var(--color-surface-elevated)] p-4 shadow-[var(--shadow-floating)] lg:flex lg:h-[min(640px,calc(100dvh_-_104px))]"
       >
-        <div className="mb-2.5 flex items-center justify-between">
+        <div className="mb-2 flex shrink-0 items-center justify-between">
           <h2 className="font-display text-lg font-medium text-[var(--color-text-primary)]">
             Calculator
           </h2>
@@ -256,10 +267,7 @@ export function ExamCalculator({
             <X size={18} weight="regular" />
           </button>
         </div>
-        {/* Fixed-height desktop panel: history scrolls inside, keypad stays put. */}
-        <div className="h-[430px]">
-          <CalculatorPanelContent onClose={onClose} />
-        </div>
+        <CalculatorPanelContent onClose={onClose} className="min-h-0 flex-1" />
       </div>
     </>
   );
